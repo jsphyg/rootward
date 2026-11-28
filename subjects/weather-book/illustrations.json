@@ -102,5 +102,62 @@
       "alt": "Two-panel infographic comparing wind chill (actual −10°C / 14°F feeling like −20°C / −4°F as wind strips away the body's thin warm air layer) and heat index (actual 32°C / 90°F feeling like 41°C / 105°F as humid air slows sweat evaporation).",
       "caption": "Wind chill and heat index measure stress on the body, not a change in the air's actual temperature."
     }
+  },
+  "chapter-03": {
+    "Visual Spread 3.1: The Water Cycle": {
+      "image": "chapter-03-01-water-cycle.webp",
+      "alt": "Landscape infographic from ocean across farms and forest to snowy mountains showing evaporation (~85% from oceans), transpiration (>100 L/day from a large tree), condensation, precipitation, runoff and groundwater soaking in, a boiling-kettle inset distinguishing invisible vapor from visible droplets, and a bottom timeline of how long water stays put from ~9 days in air to hundreds of thousands of years in Antarctic ice.",
+      "caption": "Water moves endlessly between ocean, air, land, and ice—spending only about nine days aloft on an average trip."
+    },
+    "Illustration 1: The rising limit": {
+      "image": "chapter-03-02-rising-limit.webp",
+      "alt": "Four clear glass jars filled to the brim with blue beads representing saturated air at 0°C (32°F), 10°C (50°F), 20°C (68°F), and 30°C (86°F), roughly doubling in size every 10°C until the 30°C jar holds about seven times as much water vapor as the freezing jar.",
+      "caption": "Each jar is saturated (100% full). Warm air simply has a bigger jar."
+    },
+    "Illustration 2: Same water, different humidity": {
+      "image": "chapter-03-03-relative-humidity.webp",
+      "alt": "Side-by-side comparison of the same amount of water vapor at sunrise (16°C / 61°F, small jar 95% full) and mid-afternoon (28°C / 82°F, larger jar 45% full), showing how warming expands air's capacity and drops relative humidity without losing any water.",
+      "caption": "No water left the air. The water stayed the same—only the jar changed size."
+    },
+    "Visual Spread 3.4: The Dew Point Scale": {
+      "image": "chapter-03-04-dew-point-scale.webp",
+      "alt": "Vertical seven-band dew point comfort scale from below 4°C (40°F, dry) up to above 24°C (75°F, oppressive), beside a comparison of two 30°C (86°F) afternoons—one crisp with a 7°C dew point and one muggy with a 24°C dew point.",
+      "caption": "The dew point tells you how much water is actually in the air—and how close the air is to forming dew, fog, or cloud."
+    },
+    "Illustration 3: Dew and frost": {
+      "image": "chapter-03-05-dew-and-frost.webp",
+      "alt": "Split dawn lawn under a clear starry sky with heat radiating upward and a center thermometer reading 2°C (36°F) at head height: left side shows dew droplets on grass and a spider web above freezing; right side shows feathery white frost crystals formed by deposition below freezing.",
+      "caption": "On clear, calm nights, the ground can be colder than the air above it. Above freezing, dew; below freezing, frost."
+    },
+    "Illustration 4: A droplet and its seed": {
+      "image": "chapter-03-06-droplet-seed.webp",
+      "alt": "Magnified 0.02 mm cloud droplet with a microscopic sea-salt crystal at its center, surrounded by labeled examples of condensation nuclei: dust, smoke/soot, pollen, and sea salt.",
+      "caption": "Every cloud droplet has a microscopic speck at its heart."
+    },
+    "Visual Spread 3.7: Four Ways to Lift Air": {
+      "image": "chapter-03-07-four-ways-lift.webp",
+      "alt": "Four side-by-side panels showing air lifted to a shared dashed dew-point cloud base by heating (convection), mountains, fronts, and convergence, plus a cloud-base calculation inset (28°C minus 16°C times 125 equals 1,500 m / ~5,000 ft).",
+      "caption": "Almost every cloud forms in rising air—lifted by heating, mountains, fronts, or colliding winds."
+    },
+    "Illustration 5: A matter of size": {
+      "image": "chapter-03-08-matter-of-size.webp",
+      "alt": "Scale comparison against a ~0.07 mm human hair showing a tiny 0.02 mm cloud droplet, a 0.2 mm drizzle drop, and a large 2 mm raindrop falling at ~6 m/sec.",
+      "caption": "One raindrop holds about a million cloud droplets."
+    },
+    "Visual Spread 3.9: How Rain Is Born": {
+      "image": "chapter-03-09-how-rain-is-born.webp",
+      "alt": "Two cross-section clouds comparing warm rain (collision and coalescence in a tropical cloud) and cold rain (supercooled droplets feeding ice crystals above the 0°C freezing level that fall as snow and melt into rain), plus a four-panel snow crystal guide by temperature.",
+      "caption": "Rain grows either by big drops swallowing smaller ones in warm clouds, or from ice crystals that start as snow in cold clouds."
+    },
+    "Illustration 6: Falling water": {
+      "image": "chapter-03-10-falling-water.webp",
+      "alt": "Four panels beneath gray clouds comparing rain (with inset showing large drops flatten like buns), fine slow-falling drizzle, virga evaporating in dry air above a sinking gust, and snow reaching a snowy field.",
+      "caption": "The cloud makes the water. The air below decides how it lands."
+    },
+    "Visual Spread 3.11: The Fog Field Guide": {
+      "image": "chapter-03-11-fog-field-guide.webp",
+      "alt": "Five-panel field guide illustrating radiation fog at dawn, valley fog pooling below clear hilltops, advection fog rolling ashore over a cold ocean current, steam fog rising off a warm lake in cold air, and upslope fog forming along a hillside.",
+      "caption": "Every kind of fog has the same cause: air at the ground cooled, or moistened, to its dew point."
+    }
   }
 }
