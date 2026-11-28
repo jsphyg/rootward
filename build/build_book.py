@@ -113,7 +113,7 @@ def to_html(md, illustrations=None):
                         f'<li>{html.escape(note)}</li>' for note in item["notes"]) + f'</{tag}>')
                 out.append('</figure>')
                 # Keep the source illustration brief, but hide it after the finished image.
-                while i < n and not re.match(r"^-{3,}$", lines[i].strip()):
+                while i < n and not re.match(r"^(-{3,}|#{1,4}\s)", lines[i].strip()):
                     i += 1
                 in_picture = False
             continue

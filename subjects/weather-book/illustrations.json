@@ -40,5 +40,67 @@
       "alt": "Wide continuous landscape infographic tracing the eight numbered steps of the weather machine from uneven sunlight over ocean and field, rising warm air, sinking cool air, surface breeze, cloud formation, condensation releasing heat, rain on the hills, and a river returning to the sea, with a 'Start again tomorrow' sun loop.",
       "caption": "The weather machine: sunlight starts a repeating exchange of heat, air, and water."
     }
+  },
+  "chapter-02": {
+    "Illustration 1: How hot versus how much heat": {
+      "image": "chapter-02-01-hot-vs-heat.webp",
+      "alt": "Infographic of a steaming mug of boiling water (~100°C / 212°F) on a wooden dock beside a wide warm summer lake (~22°C / 72°F), contrasting higher temperature in the cup with far more heat stored in the lake.",
+      "caption": "Temperature is how hot. Heat is energy moving from hot to cold."
+    },
+    "Illustration 2: Two scales": {
+      "image": "chapter-02-02-two-scales.webp",
+      "alt": "Side-by-side Celsius and Fahrenheit thermometers aligned at six reference points from −18°C / 0°F (bitter winter day) through 0°C / 32°F (water freezes), 10°C / 50°F, 20°C / 68°F, 30°C / 86°F, to 37°C / 98.6°F (body temperature), with conversion formulas below.",
+      "caption": "This book gives Celsius first. Convert with °F = (°C × 9/5) + 32, or double °C and add 30 for a quick estimate."
+    },
+    "Visual Spread 2.2: Sunlight In, Heat Out": {
+      "image": "chapter-02-03-sunlight-in-heat-out.webp",
+      "alt": "Cross-section infographic showing golden sunlight striking and reflecting off clouds, fresh snow, desert sand, grassland, forest, asphalt, and ocean; wavy infrared heat rising and being trapped by clouds and water vapor; an albedo bar below each surface; and a noon-versus-midnight energy balance inset.",
+      "caption": "The ground warms while more energy comes in than goes out, and cools once outgoing infrared takes the lead."
+    },
+    "Illustration 3: Three ways to move heat": {
+      "image": "chapter-02-04-three-ways-heat.webp",
+      "alt": "Infographic of a sunny road and meadow labeling three ways heat moves: conduction (thin shimmering layer hugging hot asphalt), convection (rising thermal lifting a circling hawk), and advection (broad horizontal wind arrow bending grass).",
+      "caption": "Conduction warms by touch, convection carries heat upward, and advection moves warm or cold air across the map."
+    },
+    "Illustration 4: Why the water stays cool": {
+      "image": "chapter-02-05-water-stays-cool.webp",
+      "alt": "Midday beach cutaway comparing hot surface sand with cooler ocean water, with four numbered callouts explaining depth of sunlight penetration, wave mixing, water's high heat capacity, and evaporation.",
+      "caption": "Four reasons water warms slowly and holds its temperature while sand swings fast."
+    },
+    "Visual Spread 2.5: Day and Night at the Coast": {
+      "image": "chapter-02-06-sea-land-breezes.webp",
+      "alt": "Stacked day and night coastline panels showing an afternoon sea breeze (cool sea air flowing inland, rising into a sea-breeze front of clouds, returning aloft) and a gentler nighttime land breeze, plus insets for Florida's two-coast sea-breeze collision and Great Lakes breezes.",
+      "caption": "By day cool air flows off the water onto warm land; by night the loop reverses, more gently."
+    },
+    "Visual Spread 2.6: A Day in the Life of a Thermometer": {
+      "image": "chapter-02-07-daily-temp-cycle.webp",
+      "alt": "24-hour temperature graph from midnight to midnight with a sky strip above, comparing five curves (clear calm day, cloudy day, desert swing, clear night over fresh snow, and a 2 PM cold front), highlighting the afternoon lag after solar noon, beside a bathtub-rule inset.",
+      "caption": "The day's peak comes hours after solar noon, and its low near sunrise—unless clouds, snow, or a front rewrite the curve."
+    },
+    "Visual Spread 2.7: The Journey of a Rising Bubble": {
+      "image": "chapter-02-08-rising-bubble.webp",
+      "alt": "Mountain cross-section with an altitude scale from 0 km to 3.5 km tracing an air parcel climbing from 25°C at sea level, cooling at ~10°C/km to 15°C at 1 km and 10°C at the 1.5 km cloud base, cooling at ~6°C/km inside clouds to −2°C at the 3.5 km summit, and sinking dry to 33°C on the far side, with a bicycle-pump and spray-can adiabatic inset.",
+      "caption": "Rising air expands and cools; sinking air is squeezed and warms—arriving warmer and drier on the far side of a mountain."
+    },
+    "Illustration 5: The bubble test": {
+      "image": "chapter-02-09-bubble-test.webp",
+      "alt": "Three side-by-side panels showing stable air (bubble colder than surroundings sinks back under a flat stratus cloud), unstable air (bubble warmer than surroundings climbs into a towering cumulus cloud), and conditionally unstable air (stable until lifted to the cloud base, then shooting upward).",
+      "caption": "Whether a nudged bubble of air sinks back or keeps climbing decides between flat clouds and towering storms."
+    },
+    "Illustration 6: A valley inversion": {
+      "image": "chapter-02-10-valley-inversion.webp",
+      "alt": "Early-morning valley cross-section showing heavy cold air draining downhill into a frosty −2°C cold pool with flat-spreading chimney smoke trapped under a warmer inversion lid, and a blooming fruit orchard in the +4°C thermal belt partway up the hillside.",
+      "caption": "On a clear, calm night, cold air pools in the valley floor while the warmer slope above forms a thermal belt."
+    },
+    "Illustration 7: The heat island": {
+      "image": "chapter-02-11-heat-island.webp",
+      "alt": "Summer night skyline cross-section from open fields through suburbs, downtown skyscrapers, a city park, and open fields again, with a glowing temperature curve peaking up to 10°C (18°F) warmer over downtown and dipping over the park.",
+      "caption": "A city stays warmer than the countryside at night, and parks create cool spots inside it."
+    },
+    "Illustration 8: Same air, different feel": {
+      "image": "chapter-02-12-wind-chill-heat-index.webp",
+      "alt": "Two-panel infographic comparing wind chill (actual −10°C / 14°F feeling like −20°C / −4°F as wind strips away the body's thin warm air layer) and heat index (actual 32°C / 90°F feeling like 41°C / 105°F as humid air slows sweat evaporation).",
+      "caption": "Wind chill and heat index measure stress on the body, not a change in the air's actual temperature."
+    }
   }
 }
