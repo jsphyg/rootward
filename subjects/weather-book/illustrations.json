@@ -159,5 +159,52 @@
       "alt": "Five-panel field guide illustrating radiation fog at dawn, valley fog pooling below clear hilltops, advection fog rolling ashore over a cold ocean current, steam fog rising off a warm lake in cold air, and upslope fog forming along a hillside.",
       "caption": "Every kind of fog has the same cause: air at the ground cooled, or moistened, to its dew point."
     }
+  },
+  "chapter-04": {
+    "Illustration 1: Building a cloud name": {
+      "image": "chapter-04-01-cloud-names.webp",
+      "alt": "Infographic showing the five Latin cloud roots (cirrus, cumulus, stratus, alto-, nimbus) with sketches above three combined examples: cirrostratus, altocumulus, and cumulonimbus.",
+      "caption": "Most cloud names are two Latin ideas glued together."
+    },
+    "Visual Spread 4.2: The Cloud Atlas": {
+      "image": "chapter-04-02-cloud-atlas.webp",
+      "alt": "Sky panorama with an altitude scale from 0 to 12+ km (40,000 ft) placing all ten main cloud types into high, middle, low, and heaped families, plus a sidebar comparing cloud heights at the poles and tropics.",
+      "caption": "Ten main types cover nearly everything in the sky, sorted by height—except heaped clouds, which grow through every level."
+    },
+    "Illustration 2: The three high clouds": {
+      "image": "chapter-04-03-high-clouds.webp",
+      "alt": "Three panels against deep blue sky showing cirrus ('mares' tails), cirrostratus (milky veil with a 22-degree sun halo), and cirrocumulus (tiny white mackerel-sky ripples).",
+      "caption": "Feathers, veils, and ripples—all made of ice crystals above 6 km (20,000 ft)."
+    },
+    "Visual Spread 4.4: Measure a Cloud with Your Hand": {
+      "image": "chapter-04-04-hand-ruler.webp",
+      "alt": "Outstretched hand held up against three sky bands comparing cirrocumulus (smaller than one pinky finger), altocumulus (one to three fingers wide), and stratocumulus (wider than three fingers), plus a sidebar showing morning altocumulus castellanus turrets leading to afternoon thunderstorms.",
+      "caption": "The same cloud pattern looks smaller the higher it is; hold your arm straight out to turn your hand into a ruler."
+    },
+    "Illustration 3: The three low clouds": {
+      "image": "chapter-04-05-low-clouds.webp",
+      "alt": "Three panels over the same hillside town comparing stratus (flat gray ceiling hiding the hilltop with drizzle), stratocumulus (lumpy gray rolls with blue gaps), and nimbostratus (thick dark rain layer with steady rain).",
+      "caption": "Flat, lumpy, or raining—two quick questions separate the gray-day clouds."
+    },
+    "Visual Spread 4.6: A Cloud Grows Up": {
+      "image": "chapter-04-06-cloud-grows-up.webp",
+      "alt": "Afternoon sequence from 10 AM to 3 PM showing a single cloud growing from fair-weather cumulus to towering cumulus, pileus cap, and a 12 km cumulonimbus with an anvil, overshooting top, rain, and lightning beside a cruising airliner.",
+      "caption": "A cumulus that keeps climbing can grow taller than airliners fly."
+    },
+    "Illustration 4: Mammatus at sunset": {
+      "image": "chapter-04-07-mammatus.webp",
+      "alt": "Sunset view of rounded orange-and-violet mammatus pouches hanging from the underside of a dark thunderstorm anvil above a peaceful farmhouse silhouette, with callouts noting they form from sinking cold air and do not mean a tornado.",
+      "caption": "Mammatus: ominous, beautiful, and usually not dangerous by itself."
+    },
+    "Visual Spread 4.8: The Shape of the Wind": {
+      "image": "chapter-04-08-shape-of-wind.webp",
+      "alt": "Four-panel infographic illustrating cloud streets over rolling air tubes, stacked lenticular clouds on mountain waves, short versus lingering jet contrails, and vertical wind shear moving cloud layers in different directions.",
+      "caption": "Cloud streets, mountain waves, contrails, and wind shear make invisible upper-air currents visible."
+    },
+    "Visual Spread 4.9: A Warm Front Approaches": {
+      "image": "chapter-04-09-warm-front.webp",
+      "alt": "Cross-section of warm air gliding gently up a cool-air wedge with clouds thickening and lowering from cirrus (~24+ hours ahead) through cirrostratus and altostratus to rainy nimbostratus, plus a cold-front comparison inset.",
+      "caption": "Thicker and lower clouds mean weather is getting closer; a cold front tells the same story faster and rougher."
+    }
   }
 }
