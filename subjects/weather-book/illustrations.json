@@ -263,5 +263,52 @@
       "alt": "Three panels showing an Omega block (tall ridge with hot H flanked by rainy Ls), a cutoff low pinched off from the main jet stream, and a strong circular versus weak wobbling polar vortex spilling Arctic air south.",
       "caption": "Most weather moves because upper currents keep flowing; when the current stalls, the weather stalls too."
     }
+  },
+  "chapter-06": {
+    "Illustration 1: Home ground": {
+      "image": "chapter-06-01-home-ground.webp",
+      "alt": "Four panels comparing uniform air-mass source regions (snowfield producing cold dry air, warm ocean producing warm humid air, desert producing hot very dry air) against mountains, where changing terrain breaks air into unsettled patches.",
+      "caption": "Air left alone over a broad, even surface takes on its character. Over mountains, it never settles."
+    },
+    "Visual Spread 6.2: The Air Masses of North America": {
+      "image": "chapter-06-02-air-masses-na.webp",
+      "alt": "Map of North America showing five air-mass source regions (cA, cP, mP, cT, mT) with arrows sweeping toward the United States, a five-row reference guide on the right, and a Europe inset showing mP, cP/cA, and cT.",
+      "caption": "Five air masses shape most of North America's weather—and a sudden jump or drop in dew point is the quickest sign a new one has arrived."
+    },
+    "Illustration 2: The leaning edge": {
+      "image": "chapter-06-03-leaning-edge.webp",
+      "alt": "Cross-section of a dense cold-air wedge hugging the ground beneath warm air forced up a shallow frontal slope into clouds, marking where the boundary touches the ground as the front on a weather map, plus real cold-front (1:50–1:100) and warm-front (1:150–1:300) slope ratios.",
+      "caption": "A front is a shallow leaning slope, not a wall; the line on a weather map marks only where it meets the ground."
+    },
+    "Visual Spread 6.5: A Cold Front Passes": {
+      "image": "chapter-06-04-cold-front.webp",
+      "alt": "Cross-section of a steep cold-air wedge lifting warm humid air into a storm line with shelf cloud and lightning, paired with an After/During/Before weather table, Anafront vs. Katafront diagrams, and the 1916 Browning, Montana 56°C (100°F) 24-hour plunge.",
+      "caption": "A cold front plows under warm air—dropping temperature and dew point sharply, shifting wind to the northwest, and turning pressure upward."
+    },
+    "Illustration 3: The four fronts on a map": {
+      "image": "chapter-06-05-four-fronts.webp",
+      "alt": "Four stacked weather-map front symbols with movement arrows: cold front (blue triangles), warm front (red half-circles), stationary front (alternating blue and red on opposite sides, stalled), and occluded front (purple combined triangles and half-circles).",
+      "caption": "The symbols always point in the direction the front is moving."
+    },
+    "Visual Spread 6.8: The Life of a Midlatitude Storm": {
+      "image": "chapter-06-06-midlatitude-storm.webp",
+      "alt": "Six-stage life cycle of a Northern Hemisphere midlatitude cyclone from stalled front through wave, open wave, mature comma cloud, occluding triple point, and fading low, beside a New England bomb cyclone inset (≥24 hPa drop in 24 hours).",
+      "caption": "Midlatitude storms are born on a front, spin up a warm and cold front around a low, peak at occlusion, and wind down."
+    },
+    "Illustration 4: Two towns, one storm": {
+      "image": "chapter-06-07-two-towns.webp",
+      "alt": "West-to-east storm track map with Town B north of the track (cold side: high clouds, rain to snow, steady snow, clearing cold) and Town A south of the track (warm-front rain, muggy warm sector, cold-front thunderstorm, clearing cool).",
+      "caption": "The same storm brings two very different days depending on which side of its track you are on."
+    },
+    "Illustration 5: The dryline": {
+      "image": "chapter-06-08-dryline.webp",
+      "alt": "West-to-east Great Plains cross-section showing hot dry desert air (dew point <5°C) meeting warm moist Gulf air (dew point >18°C) under an elevated warm inversion cap, with converging winds punching a towering thunderstorm through the broken cap.",
+      "caption": "Moist air below, a warm lid above—where heating and dryline lift break the cap, storms explode."
+    },
+    "Visual Spread 6.12: Reading Fronts on a Weather Map": {
+      "image": "chapter-06-09-reading-fronts-map.webp",
+      "alt": "Surface weather map of the central and eastern US with a 996 hPa low over Iowa, warm front east to Ohio, cold front southwest into Texas, West Texas dryline, V-shaped isobar troughs, station plots showing abrupt temperature/dew-point/wind shifts, plus station-plot decoder and dew-point map insets.",
+      "caption": "A front is where temperature, dew point, wind, and pressure all shift together along a trough of low pressure."
+    }
   }
 }
