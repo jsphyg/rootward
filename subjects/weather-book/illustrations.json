@@ -310,5 +310,67 @@
       "alt": "Surface weather map of the central and eastern US with a 996 hPa low over Iowa, warm front east to Ohio, cold front southwest into Texas, West Texas dryline, V-shaped isobar troughs, station plots showing abrupt temperature/dew-point/wind shifts, plus station-plot decoder and dew-point map insets.",
       "caption": "A front is where temperature, dew point, wind, and pressure all shift together along a trough of low pressure."
     }
+  },
+  "chapter-07": {
+    "Illustration 1: The three ingredients": {
+      "image": "chapter-07-01-three-ingredients.webp",
+      "alt": "Three panels illustrating moisture (humid ocean inflow), instability (warm rising bubble surrounded by cooler air aloft), and lift (cold front pushing warm air upward), above a combined scene showing all three building a towering thunderstorm.",
+      "caption": "Fuel, a reason to keep rising, and a push. Remove any one ingredient and the storm never starts."
+    },
+    "Visual Spread 7.2: Reading the Fuel and the Lid": {
+      "image": "chapter-07-02-cape-cin.webp",
+      "alt": "Atmospheric temperature sounding chart from 0 to 15 km showing a weather balloon's environment curve and a lifted surface parcel path, shading CIN (the blue lid near the ground) and CAPE (the large red fuel area aloft), beside a CAPE and Lifted Index severity guide.",
+      "caption": "CAPE measures the storm's fuel and CIN measures the lid holding it back—severe storms often need both until the lid breaks."
+    },
+    "Visual Spread 7.3: The Life of a Thunderstorm": {
+      "image": "chapter-07-03-life-of-thunderstorm.webp",
+      "alt": "Three-stage lifecycle of an ordinary thunderstorm from 2:00 PM Cumulus stage (all updraft) to 2:20 PM Mature stage (updraft and cold downdraft side by side with anvil, rain, and lightning) to 2:50 PM Dissipating stage (downdraft cuts off inflow), with a 12 km height scale and updraft speed comparison.",
+      "caption": "An ordinary single-cell thunderstorm lives 30 to 60 minutes before its own cold downdraft cuts off its warm fuel."
+    },
+    "Illustration 2: How shear keeps a storm alive": {
+      "image": "chapter-07-04-wind-shear.webp",
+      "alt": "Side-by-side comparison of an upright storm with no wind shear (rain falling through its own updraft) and a leaning storm with strong wind shear (rain falling downwind so warm inflow stays open), above an Instability × Wind Shear outcome matrix.",
+      "caption": "With shear, the storm leans, and the rain no longer falls on its own fuel supply."
+    },
+    "Visual Spread 7.5: Storms in a Row": {
+      "image": "chapter-07-05-storms-in-a-row.webp",
+      "alt": "Radar views of a squall line and bow echo, a side view showing the rear-inflow jet driving a shelf cloud forward, a map of the August 10, 2020 Midwest derecho (1,200 km swath, gusts up to 225 km/h), and a nighttime mesoscale convective system over Kansas and Missouri.",
+      "caption": "Organized storm lines, bow echoes, derechos, and state-sized convective systems bring fierce straight-line winds and heavy rain."
+    },
+    "Illustration 3: Spin, then tilt, then stretch": {
+      "image": "chapter-07-06-spin-tilt-stretch.webp",
+      "alt": "Three-step sequence showing wind shear creating a horizontal rolling tube of air, a strong updraft tilting the tube upright into an arch, and stretching narrowing the rising column into a faster-spinning mesocyclone.",
+      "caption": "The wind supplies the spin; the updraft stands it up and speeds it up into a rotating mesocyclone."
+    },
+    "Visual Spread 7.7: Anatomy of a Supercell": {
+      "image": "chapter-07-07-supercell-anatomy.webp",
+      "alt": "Annotated cross-section of a classic supercell showing the overshooting top, anvil, corkscrew mesocyclone, warm inflow, rain-free base, wall cloud, forward-flank downdraft, and rear-flank downdraft with clear slot, beside classic hook-echo vs. rain-wrapped radar and HP vs. LP supercell comparisons.",
+      "caption": "Supercells organize updrafts and downdrafts into a rotating machine capable of giant hail and strong tornadoes."
+    },
+    "Illustration 4: A downburst": {
+      "image": "chapter-07-08-downburst.webp",
+      "alt": "Cross-section of a plunging microburst hitting the ground and curling outward while an approaching airliner encounters sudden headwind, violent downdraft, and sudden tailwind, plus starburst tree-fall damage and dry vs. wet microburst cards.",
+      "caption": "Downburst air hits the ground hard and spreads outward in a starburst, creating severe wind shear near runways."
+    },
+    "Visual Spread 7.9: How Big Is the Hail?": {
+      "image": "chapter-07-09-hail-size.webp",
+      "alt": "Supercell cross-section tracing a hailstone looping through the supercooled growth zone above the freezing level, an onion-ring hailstone cutaway explaining clear vs. milky layers, and a relative size comparison from pea (0.6 cm) through quarter (2.5 cm, US severe threshold) to softball (10 cm).",
+      "caption": "Hail grows layer by layer in strong updrafts until it becomes too heavy to hold aloft."
+    },
+    "Illustration 5: A charged storm": {
+      "image": "chapter-07-10-charged-storm.webp",
+      "alt": "Cutaway thunderstorm showing positive charge in the upper anvil, a negative mid-cloud band (−10 to −20°C), a small positive pocket at the base, intra-cloud, cloud-to-cloud, and cloud-to-ground lightning bolts, plus a zoom-in of falling graupel colliding with rising ice crystals.",
+      "caption": "Ice rising past falling ice: each collision transfers a little electric charge until the whole storm becomes a battery."
+    },
+    "Visual Spread 7.11: Anatomy of a Strike": {
+      "image": "chapter-07-11-lightning-strike.webp",
+      "alt": "Four-panel millisecond sequence of a lightning strike (stepped leader, upward streamers, blinding >25,000°C return stroke, and 3–4 flickering strokes), a bolt-from-the-blue diagram arcing 15+ km from the anvil, upward red sprites, blue jets, and elves, and the global rate of ~45 flashes per second.",
+      "caption": "A lightning strike is a fast two-way connection between cloud and ground, often flickering three or four times down the same channel."
+    },
+    "Illustration 6: Why thunder rumbles": {
+      "image": "chapter-07-12-why-thunder-rumbles.webp",
+      "alt": "Long zigzag lightning bolt with dotted sound-travel paths showing sound arriving at a listener at 6, 9, and 14 seconds from progressively higher parts of the bolt, plus flash-to-bang distance (seconds ÷ 3 for km, ÷ 5 for miles) and lightning safety rules.",
+      "caption": "Every part of a kilometer-long bolt is a different distance away, stretching a sharp crack into a rolling rumble."
+    }
   }
 }
