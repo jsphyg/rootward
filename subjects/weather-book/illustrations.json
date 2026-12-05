@@ -263,5 +263,52 @@
       "alt": "Three panels showing an Omega block (tall ridge with hot H flanked by rainy Ls), a cutoff low pinched off from the main jet stream, and a strong circular versus weak wobbling polar vortex spilling Arctic air south.",
       "caption": "Most weather moves because upper currents keep flowing; when the current stalls, the weather stalls too."
     }
+  },
+  "chapter-06": {
+    "Illustration 1: Home ground": {
+      "image": "chapter-06-01-home-ground.webp",
+      "alt": "Four landscape panels showing air domes taking on the character of flat surfaces below—cold dry over a snowfield, warm humid over a tropical ocean, hot dry over a desert—while mountainous terrain fractures the air into mixed, unsettled patches.",
+      "caption": "Air left alone over an even surface takes on its character. Over mountains, it never settles."
+    },
+    "Visual Spread 6.2: The Air Masses of North America": {
+      "image": "chapter-06-02-air-masses-na.webp",
+      "alt": "Map of North America showing five shaded air-mass source regions with directional arrows: continental Arctic (cA), continental Polar (cP), maritime Polar (mP) from Pacific and Atlantic, continental Tropical (cT) from the Southwest deserts, and maritime Tropical (mT) from the Gulf and Caribbean, plus an inset map of Europe's air-mass mix.",
+      "caption": "Five source regions feed North American weather, from bone-dry Arctic cold to humid Gulf fuel."
+    },
+    "Illustration 2: The leaning edge": {
+      "image": "chapter-06-03-leaning-edge.webp",
+      "alt": "3D cutaway showing a dense blue wedge of cold air hugging the ground beneath warm orange air riding up a shallow sloping boundary, with a blue front line drawn where the slope meets the surface and a note that real fronts rise only 1 km per 50–300 km of ground.",
+      "caption": "Drawn steep so you can see it. Real fronts are far flatter—rising 1 km over 50–100 km for a cold front, and 150–300 km for a warm front."
+    },
+    "Visual Spread 6.5: A Cold Front Passes": {
+      "image": "chapter-06-04-cold-front.webp",
+      "alt": "Wide cross-section of a steep cold-air wedge pushing under warm air, lifting a towering cumulonimbus and shelf cloud with heavy rain, with before/during/after weather panels above three houses, anafront vs. katafront insets, and the 1916 Browning, Montana 56°C plunge.",
+      "caption": "A steep cold nose shoves warm air skyward fast, bringing a sharp line of storms followed by cooler, drier, clearer air."
+    },
+    "Illustration 3: The four fronts on a map": {
+      "image": "chapter-06-05-four-fronts.webp",
+      "alt": "Four stacked weather-map front symbols with directional motion arrows: blue cold front with triangles, red warm front with half-circles, alternating blue-and-red stationary front with opposing arrows, and purple occluded front with triangles and half-circles on the same side.",
+      "caption": "The symbols point where the front is going."
+    },
+    "Visual Spread 6.8: The Life of a Midlatitude Storm": {
+      "image": "chapter-06-06-midlatitude-storm.webp",
+      "alt": "Six-panel top-down sequence tracing a Northern Hemisphere midlatitude cyclone from a stalled front, wave, open wave, and mature comma cloud through occlusion with a labeled triple point to fading, plus a bomb cyclone inset (pressure drop of at least 24 hPa in 24 hours).",
+      "caption": "A midlatitude storm grows along a front, reaches peak strength as it occludes, and fades once cut off from warm air."
+    },
+    "Illustration 4: Two towns, one storm": {
+      "image": "chapter-06-07-two-towns.webp",
+      "alt": "Map of a cyclone tracking west to east between Town B north of the track and Town A south of the track, paired with two-day weather timelines: Town B gets high clouds, rain turning to snow, steady snow, and cold; Town A gets high clouds, rain, warm hazy sun, a thunderstorm, and clear cool air.",
+      "caption": "The same storm. Two completely different days."
+    },
+    "Illustration 5: The dryline": {
+      "image": "chapter-06-08-dryline.webp",
+      "alt": "West-to-east cross-section across the southern Great Plains showing deep hot dry air on the west meeting shallow moist Gulf air on the east beneath a warm golden cap, with converging surface winds punching through the cap into a towering anvil thunderstorm.",
+      "caption": "Moist air below, a warm lid above. Where the lid breaks, storms explode."
+    },
+    "Visual Spread 6.12: Reading Fronts on a Weather Map": {
+      "image": "chapter-06-09-reading-fronts-map.webp",
+      "alt": "Simplified US surface weather map showing a low over Iowa, a red warm front to Ohio, a blue cold front to Texas, a brown scalloped dryline, isobars bending into Vs along fronts, rain and storm bands, contrasting station plots across each front, plus a dew-point map inset and station-plot legend.",
+      "caption": "Temperature, dew point, wind direction, and V-shaped isobars all jump together across a front."
+    }
   }
 }
