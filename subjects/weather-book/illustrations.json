@@ -372,5 +372,62 @@
       "alt": "Dusk landscape showing a long zigzag lightning bolt from a 5 km storm cloud to a distant tree, with dotted sound paths arriving at a sheltered porch listener at 6, 9, and 14 seconds from progressively higher parts of the bolt, plus the flash-to-bang distance rule (seconds ÷ 3 for km, ÷ 5 for miles).",
       "caption": "Every part of a kilometer-long bolt is a different distance away, stretching a single sharp crack into a long rumble."
     }
+  },
+  "chapter-08": {
+    "Illustration 1: Funnel cloud and tornado": {
+      "image": "chapter-08-01-funnel-vs-tornado.webp",
+      "alt": "Side-by-side comparison of a smooth funnel cloud hanging partway over a calm farm field and a tornado whose ragged funnel stops above a swirling ground-level debris cloud inside a wider dashed ring of damaging wind.",
+      "caption": "Left, a funnel cloud. Right, a tornado. The spin has reached the ground even though the funnel hasn't."
+    },
+    "Visual Spread 8.2: Where and When": {
+      "image": "chapter-08-02-where-and-when.webp",
+      "alt": "US tornado frequency map highlighting Tornado Alley (peaking May–June) and the Southeast (peaking March–April and November) where Gulf moisture, dry air off the Rockies, and the jet stream meet, plus monthly bar chart, 24-hour time-of-day clock (3–9 PM peak), and global hotspots map.",
+      "caption": "Gulf moisture, dry desert air, and the jet stream meet over the central United States more often than anywhere else on Earth."
+    },
+    "Visual Spread 8.3: Where the Tornado Is Born": {
+      "image": "chapter-08-03-where-tornado-born.webp",
+      "alt": "Top-down supercell cutaway showing warm southeast inflow, forward-flank downdraft, and curving rear-flank downdraft meeting inside a kilometer-wide mesocyclone, above a side-view cross-section of the lowest kilometer where the updraft stretches wide slow surface rotation into a narrow fast-spinning funnel.",
+      "caption": "Spin made near the ground, stretched upward by the updraft: a slow wheel becomes a fast, narrow column."
+    },
+    "Visual Spread 8.4: Reading the Storm Base": {
+      "image": "chapter-08-04-reading-storm-base.webp",
+      "alt": "Storm-spotter painting of a classic supercell base from ~10 km away labeling the rain-free base, rotating wall cloud, inflow tail, bright rear-flank clear slot, lowering funnel, and ground-level debris cloud, plus a nighttime inset of blue-green power flashes.",
+      "caption": "A rotating wall cloud, clear slot, and ground debris swirl reveal a supercell's danger—while at night, power flashes may be the only visible clue."
+    },
+    "Illustration 2: Four ways to spin": {
+      "image": "chapter-08-05-four-ways-to-spin.webp",
+      "alt": "Four side-by-side panels comparing a supercell tornado under a rotating wall cloud, a thin landspout under developing cumulus, a rain-wrapped squall-line (QLCS) tornado near a shelf cloud, and a clear-sky dust devil with a gustnado inset.",
+      "caption": "Tornadoes come from storms of several kinds. Dust devils and gustnadoes don't reach the cloud, so they aren't tornadoes."
+    },
+    "Illustration 3: The life of a fair-weather waterspout": {
+      "image": "chapter-08-06-waterspout.webp",
+      "alt": "Five sequential panels of a tropical sea under flat-based cumulus showing a fair-weather waterspout forming from the water up: dark spot, spiral bands, swirling spray ring, mature funnel connecting sea to cloud, and decay.",
+      "caption": "It starts at the water, not the cloud."
+    },
+    "Visual Spread 8.7: The Shapes of Tornadoes": {
+      "image": "chapter-08-07-tornado-shapes.webp",
+      "alt": "Five painted tornado shapes side by side above identical farmhouses for scale—rope, cone, stovepipe, wedge, and rain-wrapped—above a table comparing typical tornadoes (<100 m wide, <10 min) against records like 4.2 km wide (El Reno 2013) and 350 km long (Tri-State 1925).",
+      "caption": "Shape and size don't tell you strength."
+    },
+    "Illustration 4: A tornado inside a tornado": {
+      "image": "chapter-08-08-multiple-vortex.webp",
+      "alt": "Side view of a wide tornado with three smaller suction vortices orbiting inside the main column, beside an aerial view of looping dark scoured damage tracks leveling one house while sparing its immediate neighbor.",
+      "caption": "Small vortices ride around inside the big one. Their tracks loop through the damage path."
+    },
+    "Visual Spread 8.9: The Enhanced Fujita Scale": {
+      "image": "chapter-08-09-ef-scale.webp",
+      "alt": "Six panels illustrating the same two-story wooden house and trees after EF0 (105–137 km/h) through EF5 (>322 km/h) tornadoes above a color-coded wind-speed bar, plus insets on mobile radar (~480 km/h near Moore, OK, 1999), frequency pie chart (mostly EF0–EF1), and how building quality affects damage ratings.",
+      "caption": "The Enhanced Fujita scale rates tornadoes after the fact from the damage left behind and how well structures were built."
+    },
+    "Visual Spread 8.10: The Forecast Narrows": {
+      "image": "chapter-08-10-forecast-narrows.webp",
+      "alt": "Tapering five-stage forecast funnel narrowing from 3–8 days ahead (multi-state region) through day before, morning weather-balloon checks, tornado watch (hours ahead), and tornado warning (minutes ahead for one town), plus insets on Doppler radar velocity rotation and the March 25, 1948 Tinker AFB forecast.",
+      "caption": "Forecasting narrows the threat in stages—from a multi-state outlook days ahead to a watch hours ahead and a warning minutes before impact."
+    },
+    "Illustration 5: Where to go": {
+      "image": "chapter-08-11-where-to-go.webp",
+      "alt": "Color-coded two-story house cutaway showing green best shelter (basement under stairs away from heavy appliances, family wearing helmets under mattress), yellow better shelter (small windowless interior room on lowest floor), and red areas to avoid (upper floors, windows, garage), plus warning panels for mobile homes, highway overpasses, and wide-roofed buildings.",
+      "caption": "Get low, get in, and cover your head."
+    }
   }
 }
