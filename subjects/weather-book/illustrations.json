@@ -429,5 +429,67 @@
       "alt": "Color-coded two-story house cutaway showing green best shelter (basement under stairs away from heavy appliances, family wearing helmets under mattress), yellow better shelter (small windowless interior room on lowest floor), and red areas to avoid (upper floors, windows, garage), plus warning panels for mobile homes, highway overpasses, and wide-roofed buildings.",
       "caption": "Get low, get in, and cover your head."
     }
+  },
+  "chapter-09": {
+    "Visual Spread 9.1: The World's Storm Seas": {
+      "image": "chapter-09-01-storm-seas.webp",
+      "alt": "World map shading late-summer oceans warmer than 26.5°C (80°F) in orange with curved storm tracks labeled Hurricane (North Atlantic and eastern North Pacific), Typhoon (western North Pacific), and Cyclone (Indian Ocean and South Pacific), an empty gray equatorial band, counterclockwise/clockwise spin icons, and an Atlantic June–November season bar chart peaking around September 10.",
+      "caption": "Hurricane, typhoon, and cyclone are regional names for the same warm-ocean storm—spinning counterclockwise north of the equator and clockwise south."
+    },
+    "Illustration 1: The heat engine": {
+      "image": "chapter-09-02-heat-engine.webp",
+      "alt": "Cross-section of a hurricane over warm sea (≥26.5°C / 80°F) showing evaporation storing latent heat, red surface inflow spiraling into towering eyewall thunderstorms where condensation releases heat, a calm clear eye with gently sinking air, and high-altitude outflow 12–15 km up.",
+      "caption": "Warm water in, heat released in the clouds, air out the top. The faster it runs, the more it draws from the sea."
+    },
+    "Illustration 2: Standing straight, or knocked over": {
+      "image": "chapter-09-03-wind-shear-tilt.webp",
+      "alt": "Two side-by-side hurricane cross-sections over the sea: weak wind shear lets tall thunderstorms and their warm core stay stacked straight over the surface low, while strong upper-level wind shear tilts the clouds away and leaves the surface center exposed.",
+      "caption": "Weak shear lets a tropical cyclone stack its heat straight over its center; strong shear tilts the storm and chokes it."
+    },
+    "Visual Spread 9.4: The Ladder of Names": {
+      "image": "chapter-09-04-ladder-of-names.webp",
+      "alt": "Five rising steps from Tropical disturbance through Tropical depression (≤62 km/h), Tropical storm (63–118 km/h), Hurricane or typhoon (≥119 km/h), and Major hurricane (≥178 km/h) paired with satellite cloud thumbnails, plus insets on potential tropical cyclones, rotating Atlantic name lists with retired names crossed out, and 1-minute versus 10-minute wind averaging.",
+      "caption": "As sustained winds climb, a tropical system steps from a disturbance to a numbered depression, a named storm, and a categorized hurricane."
+    },
+    "Visual Spread 9.5: Anatomy of a Hurricane": {
+      "image": "chapter-09-05-hurricane-anatomy.webp",
+      "alt": "3D angled cutaway of a hurricane labeling the calm eye, violent eyewall, central dense overcast, spiraling rainbands, surface inflow, and 12–15 km cirrus outflow, above a dual pressure-and-wind graph showing two eyewall wind peaks around the calm eye and world records (Typhoon Tip 870 hPa, Hurricane Patricia ~345 km/h).",
+      "caption": "A calm, low-pressure eye sits inside a ring of violent eyewall thunderstorms, with rainbands spiraling outward for hundreds of kilometers."
+    },
+    "Illustration 3: A new eyewall": {
+      "image": "chapter-09-06-eyewall-replacement.webp",
+      "alt": "Three top-down radar panels showing an eyewall replacement cycle: a tight inner eyewall around a tiny eye, a wider outer ring forming beyond a moat gap and starving the inner ring, and a larger eye and broader wind field emerging.",
+      "caption": "The old eyewall is replaced from outside. The storm grows larger as it does."
+    },
+    "Illustration 4: Steering by the high": {
+      "image": "chapter-09-07-steering-by-high.webp",
+      "alt": "North Atlantic map showing the clockwise Bermuda High steering three storm tracks from West Africa: one recurving northeast into a jet-stream trough, one pushed straight west into the Gulf of Mexico under a strong high, and one stalling and looping near Texas in weak steering currents.",
+      "caption": "The storm goes where the air around it goes—carried like a leaf spinning on a river."
+    },
+    "Illustration 5: Into the eye": {
+      "image": "chapter-09-08-into-the-eye.webp",
+      "alt": "Four-engine Hurricane Hunter turboprop flying out of sunlit towering eyewall clouds into a stadium-like eye while releasing a parachute dropsonde toward the sea below, with an inset of Joseph Duckworth's yellow 1943 training plane on the first deliberate flight into a hurricane.",
+      "caption": "Still the best way to measure the heart of a hurricane: fly into it."
+    },
+    "Visual Spread 9.9: How to Read a Hurricane Forecast": {
+      "image": "chapter-09-09-hurricane-forecast.webp",
+      "alt": "Southeastern US and Gulf Coast forecast map showing a white forecast cone and dashed center line marked with a red X, surrounded by much wider orange wind fields, blue coastal storm surge, far-inland green flooding rain, and red/pink coastal warning and watch stripes spilling well outside the cone.",
+      "caption": "The cone is about the center. Your danger is about everything else."
+    },
+    "Visual Spread 9.10: The Saffir–Simpson Hurricane Wind Scale": {
+      "image": "chapter-09-10-saffir-simpson.webp",
+      "alt": "Five coastal street panels showing worsening wind damage from Category 1 (119–153 km/h) to Category 5 (≥252 km/h) above a color-coded wind bar, plus insets showing what the scale does not measure (surge, rain, tornadoes, size), a small versus huge Category 3 storm, and why there is no Category 6.",
+      "caption": "The Saffir–Simpson scale rates sustained wind alone—not storm surge, flooding rain, tornadoes, or storm size."
+    },
+    "Visual Spread 9.11: How the Sea Comes Ashore": {
+      "image": "chapter-09-11-storm-surge.webp",
+      "alt": "Coastal cross-section showing fierce onshore hurricane winds pushing water up over a shallow shelf to drown coastal houses—labeling normal high tide, storm surge, storm tide (tide + surge), battering waves, and surge climbing rivers behind town—plus insets for worst surge right of track, US deaths (~9 in 10 from water), and swimming parallel to shore to escape a rip current.",
+      "caption": "Wind drives seawater ashore over shallow shelves and up coastal rivers—causing roughly nine in ten US tropical-cyclone deaths."
+    },
+    "Illustration 6: Danger far from the eye": {
+      "image": "chapter-09-12-danger-far-from-eye.webp",
+      "alt": "Map of a Gulf Coast hurricane landfall showing hazards spreading far beyond the eye: rip currents over 1,000 km ahead, storm surge right of the eye, outer-band tornadoes to the front-right, inland mountain flooding and landslides, and extratropical transition merging with the jet stream over the Northeast.",
+      "caption": "The wind is worst near the center. Everything else can be hundreds of kilometers away, and days later."
+    }
   }
 }
