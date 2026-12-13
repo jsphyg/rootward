@@ -17,14 +17,24 @@ Drop a stone in a pond. Ripples spread out in rings. A duck sitting on the water
 
 That is what a {{wave|wave}} is: a disturbance that travels, while each piece of water just [[simple-harmonic-motion|oscillates]] around its own place. The wave carries **energy** across the pond, not water.
 
+:::widget wave-lab
+pond
+caption: Drop a stone. Does the duck follow the ripple or stay by the same reeds?
+:::
+
 ## Two kinds of wave
 
 | Kind | The medium moves | Examples |
 |---|---|---|
-| {{transverse|transverse}} | at right angles to the wave's travel | ripples on water, a shaken rope, light |
+| {{transverse|transverse}} | at right angles to the wave's travel | a shaken rope, light |
 | {{longitudinal|longitudinal}} | back and forth along the wave's travel | sound, a pushed Slinky |
 
 Shake a rope up and down and a hump runs along it: transverse. Push and pull one end of a Slinky and a squeezed patch runs along it: longitudinal.
+
+:::widget wave-lab
+particles
+caption: Follow one gold dot. Which one moves along the direction the wave travels?
+:::
 
 ## Measuring a wave
 
@@ -55,7 +65,12 @@ In one period, one full wavelength passes by. So the wave moves a distance λ in
 
 $$v = \frac{\lambda}{T} = f\lambda$$
 
-The speed is mostly set by the **medium**: sound in air, light in glass, ripples on water. For a wave in a given medium, a higher frequency means a shorter wavelength, and the speed stays the same.
+The speed is mostly set by the **medium**: sound in air, light in glass, ripples on water. When the medium keeps the wave speed fixed, a higher frequency means a shorter wavelength, and the speed stays the same.
+
+:::widget wave-lab
+tune
+caption: Double the frequency from 1 Hz to 2 Hz. What happens to the distance between crests?
+:::
 
 :::example
 title: An FM radio station broadcasts at 100 MHz. Radio waves travel at $3 \times 10^8$ m/s. What is the wavelength?

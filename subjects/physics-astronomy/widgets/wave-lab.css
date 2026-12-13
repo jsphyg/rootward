@@ -1,0 +1,10 @@
+.fig.wave-lab{max-width:640px}
+.wave-lab .tank{background:#101e25;color:#f4e7b8;border:1px solid #40545a}
+.wave-lab .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px;font:13px var(--mono)}
+.wave-lab button{font:inherit;background:transparent;color:var(--accent);border:1px solid;padding:9px;cursor:pointer;border-radius:0}
+.wave-lab button:hover{background:#254147}
+.wave-lab label{flex:1 1 180px}
+.wave-lab input{display:block;width:100%;margin:10px 0 0;accent-color:var(--accent)}
+.wave-lab output{float:right;color:var(--accent)}
+.wave-lab canvas{display:block;width:100%}
+.wave-lab footer.row{background:var(--raise)}
