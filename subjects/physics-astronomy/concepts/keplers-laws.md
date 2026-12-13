@@ -19,15 +19,25 @@ Around 1600, Johannes Kepler worked for years through the careful planet measure
 
 Planets do not move on perfect circles. Each moves on an {{ellipse|ellipse}}, a stretched circle. An ellipse has two special points inside it called foci. The Sun sits at one focus; the other is empty.
 
-The **semi-major axis**, a, is half the ellipse's longest width. It works as the planet's average distance from the Sun.
+The **semi-major axis**, a, is half the ellipse's longest width. It is the average of the closest and farthest distances from the Sun.
 
 Most planets' ellipses are very nearly circles: the Earth's distance from the Sun varies by only about 3%. Comets have long, thin ellipses that swing close to the Sun and far out again.
+
+:::widget kepler
+shape
+caption: Set the stretch to zero. Where do the two foci meet?
+:::
 
 ## Law 2: equal areas
 
 Draw a line from the Sun to the planet. As the planet moves, the line sweeps out an area. Kepler found it sweeps **equal areas in equal times**.
 
 Near the Sun, the line is short, so to sweep the same area the planet must cover more ground: it moves faster. Far from the Sun, the line is long, and the planet moves slowly. The Earth is fastest in early January, when it is closest to the Sun.^[n_equal_areas]
+
+:::widget kepler
+area
+caption: Each shaded fan takes one tenth of a year. Which arc is longer?
+:::
 
 ## Law 3: the period rule
 
@@ -45,6 +55,11 @@ $$T^2 \propto a^3$$
 *Notice: the last two columns match. The period squared equals the distance cubed.*
 
 The {{astronomical-unit|astronomical unit}}, AU, is the Earth's average distance from the Sun, about $1.5 \times 10^{11}$ m. Measured in AU and years, the rule for the Sun's planets is simply $T^2 = a^3$.
+
+:::widget kepler
+race
+caption: Can you make Earth finish eight laps while the outer planet finishes one?
+:::
 
 **Where law 3 comes from.** For a circular [[orbits|orbit]], $v = \sqrt{\dfrac{GM}{r}}$ and $T = \dfrac{2\pi r}{v}$. Square the second and put in the first:
 
