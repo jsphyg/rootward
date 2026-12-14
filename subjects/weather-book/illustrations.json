@@ -491,5 +491,62 @@
       "alt": "Map of a Gulf Coast hurricane landfall showing hazards spreading far beyond the eye: rip currents over 1,000 km ahead, storm surge right of the eye, outer-band tornadoes to the front-right, inland mountain flooding and landslides, and extratropical transition merging with the jet stream over the Northeast.",
       "caption": "The wind is worst near the center. Everything else can be hundreds of kilometers away, and days later."
     }
+  },
+  "chapter-10": {
+    "Visual Spread 10.1: Four Ways Down": {
+      "image": "chapter-10-01-four-ways-down.webp",
+      "alt": "Four atmospheric temperature columns tracing a falling snowflake through freezing blue and warm red air layers into Snow (all cold), Sleet (shallow warm layer over deep cold air), Freezing rain (deep warm layer over thin cold surface sliver), and Rain (deep warm air to the ground), beside a vertical sounding illustrating the warm nose aloft.",
+      "caption": "The same snowflake. Four different endings, set by the layers below the cloud."
+    },
+    "Illustration 1: From crystal to flake to pellet": {
+      "image": "chapter-10-02-crystal-flake-graupel.webp",
+      "alt": "Three macro ice illustrations on dark navy panels comparing a single six-armed dendritic snow crystal, a fluffy aggregated snowflake of tangled crystals, and a rimed graupel pellet coated in frozen supercooled droplets.",
+      "caption": "Aggregation makes fluffy flakes; riming builds soft white graupel (neither sleet nor hail)."
+    },
+    "Illustration 2: The storm cools itself": {
+      "image": "chapter-10-03-storm-cools-itself.webp",
+      "alt": "Two scenes of the same neighborhood street one hour apart: at 8:00 AM (3°C / 37°F), melting and evaporating snowflakes draw heat from the air while rain wets the road; by 9:00 AM (0°C / 32°F), heavy snow accumulates on lawns, cars, and roofs while the warmer pavement stays wet.",
+      "caption": "Falling snow chills the air it falls through—winter storms can make some of their own cold."
+    },
+    "Visual Spread 10.4: One Centimeter of Water": {
+      "image": "chapter-10-04-one-cm-of-water.webp",
+      "alt": "Three glass jars each containing 1 cm of melted water beneath scaled snow columns beside a 25 cm ruler—comparing wet heavy snow (~6 cm, 5:1–8:1), average snow (~13 cm, ~13:1), and dry powder (~21 cm, 20:1+)—plus insets on measuring snow on a flat board and snowfall versus settling snow depth.",
+      "caption": "The same centimeter of water can fall as 6 cm of heavy wet slush or more than 20 cm of dry powder."
+    },
+    "Illustration 3: Why the bridge ices first": {
+      "image": "chapter-10-05-bridge-ices-first.webp",
+      "alt": "Nighttime highway cross-section over a river showing warm earth returning stored heat beneath the wet land approaches while cold air strips heat from both top and underside of the bridge deck, coating it in glassy black ice beside a 'Bridge Ices Before Road' sign.",
+      "caption": "Cold from above and below, with no earth underneath to warm it—bridges and overpasses freeze first."
+    },
+    "Visual Spread 10.7: The Weight of Ice": {
+      "image": "chapter-10-06-weight-of-ice.webp",
+      "alt": "Glaze-coated winter street after an ice storm showing bowed birches, a leaf-bearing oak split down the middle, delayed limb failure over a sidewalk, sagging ice-loaded power lines, a collapsed steel tower, a magnified cross-section of layered ice accretion on a twig, a ≥6 mm ice storm warning banner, and a map of the January 1998 ice storm centered on Montreal.",
+      "caption": "Clear glaze builds layer by layer on every side of branches and wires—turning a quiet rain into widespread power failure."
+    },
+    "Illustration 4: The cold wedge": {
+      "image": "chapter-10-07-cold-air-damming.webp",
+      "alt": "West-to-east cross-section from the Appalachian Mountains to the Atlantic Ocean showing a shallow dense wedge of subfreezing air trapped against the eastern slopes while warm moist Atlantic air rides over it, dropping plain rain on high peaks and freezing rain in the foothills.",
+      "caption": "Cold air dammed against the mountains. Warm air rides over it, and the rain freezes at the bottom."
+    },
+    "Visual Spread 10.9: Winter Storms of North America": {
+      "image": "chapter-10-08-winter-storms-na.webp",
+      "alt": "North America map tracing five major winter storm tracks—Alberta clipper, Colorado low, Panhandle hook, Gulf low (1993 path), and coastal Nor'easter along the I-95 corridor—with an inset showing precipitation zones inside a mature winter low (comma-head snow bands, freezing rain/sleet along the warm front, warm-sector rain, and cold wind behind).",
+      "caption": "Different storm tracks pull in different blends of cold air and ocean moisture, while a small track shift can flip big cities from rain to heavy snow."
+    },
+    "Illustration 5: A snow machine made of water": {
+      "image": "chapter-10-09-lake-effect-snow.webp",
+      "alt": "Cross-section of Arctic air crossing an unfrozen Great Lake, picking up heat and moisture to build towering snow clouds that bury a downwind hilly town while a town a few kilometers away stays under blue sky, plus a Great Lakes snowbelt map and the three-part lake-effect recipe.",
+      "caption": "The lake supplies the heat and water. The wind decides who gets buried."
+    },
+    "Illustration 6: Into the squall": {
+      "image": "chapter-10-10-into-the-squall.webp",
+      "alt": "Driver's-eye highway view showing bright sky and clear road on the left colliding with a blinding white wall of a snow squall and glowing brake lights on the right, beside US blizzard criteria (≥56 km/h wind, <400 m visibility, ≥3 hours) and snow-squall driving safety rules.",
+      "caption": "Clear road to zero visibility in seconds. A blizzard is about wind and sight, not snowfall total."
+    },
+    "Visual Spread 10.12: How Fast Cold Bites": {
+      "image": "chapter-10-11-how-fast-cold-bites.webp",
+      "alt": "Color-graded wind-chill table showing frostbite times from >30 min at −20°C wind chill down to ~5 min at −46°C, a layered winter-clothing cutaway (wicking base, insulating middle, windproof shell, mittens), plus insets on frostbite signs, hypothermia ('the umbles'), and hypothermia risk in cold rain above freezing.",
+      "caption": "The numbers are estimates, not a timer. Head inside before you need to."
+    }
   }
 }
