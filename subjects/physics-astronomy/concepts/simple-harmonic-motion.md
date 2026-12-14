@@ -23,20 +23,30 @@ Hang a mass on a spring, pull it down a little, and let go. It bobs up and down,
 
 *Notice: a bigger swing does not take longer. The mass travels further, but it also moves faster, and the two effects cancel exactly.*
 
+:::widget spring
+race
+caption: Pick a winner before you start. Each mass is 0.5 kg and each spring has a stiffness of 50 N/m.
+:::
+
 ## Why it swings
 
-By [[hookes-law|Hooke's law]], the spring always pulls the mass back toward the middle, the resting point, with a force $F = -kx$. The further from the middle, the harder the pull. Using the [[newtons-second-law|second law]]:
+By [[hookes-law|Hooke's law]], the combined force of gravity and the spring pulls the mass back toward the middle, the resting point, with a force $F = -kx$. The further from the middle, the harder the pull. Using the [[newtons-second-law|second law]]:
 
 $$a = -\frac{k}{m}x$$
 
 The acceleration always points back to the middle and is proportional to the distance from it. Any motion that obeys this rule is called {{shm|simple harmonic motion}} (SHM).
 
-Follow one swing. At the bottom, the spring pulls up hard, so the mass speeds up toward the middle. At the middle, there is no force, but the mass is moving fast, so it overshoots. Past the middle, the spring pulls back, slowing it, until it stops at the top. Then it all happens in reverse.
+Follow one swing. At the bottom, the spring pulls up hard, so the mass speeds up toward the middle. At the middle, the net force is zero, but the mass is moving fast, so it overshoots. Past the middle, gravity now wins, slowing it, until it stops at the top. Then it all happens in reverse.
 
 | Where | Speed | Force and acceleration |
 |---|---|---|
 | at either end | zero | biggest, pointing to the middle |
 | passing the middle | fastest | zero |
+
+:::widget spring
+step
+caption: Step through a swing. Where is the net force zero while the mass is still moving?
+:::
 
 ## Period and frequency
 
@@ -49,6 +59,11 @@ For a mass on a spring:
 $$T = 2\pi\sqrt{\frac{m}{k}}$$
 
 A heavier mass swings more slowly; a stiffer spring swings faster. The amplitude is not in the formula.
+
+:::widget spring
+clock
+caption: Can you make one swing last 1.00 second? The dotted line marks the resting position.
+:::
 
 ## The shape of the motion
 

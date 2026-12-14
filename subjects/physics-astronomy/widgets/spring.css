@@ -1,0 +1,10 @@
+.fig.spring{max-width:600px}
+.spring .lab{background:#101e25;color:#f4e7b8;border:1px solid #40545a}
+.spring .bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;padding:12px;font:13px var(--mono)}
+.spring button{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:10px;font:inherit;cursor:pointer;border-radius:0}
+.spring button:hover{background:#254147}
+.spring label{flex:1 1 170px}
+.spring input{display:block;width:100%;accent-color:var(--accent);margin:9px 0 0}
+.spring output{float:right;color:var(--accent)}
+.spring .controls{background:var(--raise)}
+.spring svg{font:13px monospace;fill:#eee4c5;text-anchor:middle}
