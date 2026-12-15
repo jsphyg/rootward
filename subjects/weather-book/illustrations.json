@@ -548,5 +548,67 @@
       "alt": "Color-graded wind-chill table showing frostbite times from >30 min at −20°C wind chill down to ~5 min at −46°C, a layered winter-clothing cutaway (wicking base, insulating middle, windproof shell, mittens), plus insets on frostbite signs, hypothermia ('the umbles'), and hypothermia risk in cold rain above freezing.",
       "caption": "The numbers are estimates, not a timer. Head inside before you need to."
     }
+  },
+  "chapter-11": {
+    "Visual Spread 11.1: Where the Rain Goes": {
+      "image": "chapter-11-01-where-rain-goes.webp",
+      "alt": "Cutaway landscape transitioning from forest and farm field to suburb and downtown parking lot showing blue rainwater arrows soaking deeply into forest soil versus skidding off pavement into a clogged storm drain, plus insets comparing 5 cm of rain over 2 days versus 20 minutes and illustrating a ridgeline watershed divide.",
+      "caption": "Forests drink rain while pavement sheds it instantly—and the same total rainfall can soak in over two days or flood in twenty minutes."
+    },
+    "Visual Spread 11.2: The Flood You Can't See Coming": {
+      "image": "chapter-11-02-flash-flood.webp",
+      "alt": "Mountain canyon cutaway showing a stalled thunderstorm pouring rain on bare upstream peaks, funneling a brown wall of water down a narrow gorge toward a sunny riverside campground with a green escape arrow pointing up the side slope, plus insets on the July 31, 1976 Big Thompson Canyon flood and urban underpass flash flooding.",
+      "caption": "A storm kilometers upstream can send a wall of water down a sunny canyon—climb the side slope instead of trying to outrun it."
+    },
+    "Illustration 1: A river in the sky": {
+      "image": "chapter-11-03-atmospheric-river.webp",
+      "alt": "Pacific Ocean satellite map showing a narrow turquoise moisture plume (Pineapple Express atmospheric river) stretching thousands of kilometers from Hawaii to California and carrying as much water vapor as the Mississippi River, with a cutaway of moist air forced up the Sierra Nevada to drop heavy rain and deep mountain snow.",
+      "caption": "A current of water vapor thousands of kilometers long. When it hits the mountains, it lets go."
+    },
+    "Visual Spread 11.4: Reading a River": {
+      "image": "chapter-11-04-reading-a-river.webp",
+      "alt": "Bridge-pier staff gauge color-coded from Normal through Action, Minor, Moderate, and Major flooding beside a two-week river hydrograph whose crest peaks three days after rain stops, plus insets on river ice jams and sunny-day high-tide flooding.",
+      "caption": "Big rivers can keep rising for days after the rain stops as water drains from far upstream—watch the local flood stage and forecast crest."
+    },
+    "Illustration 2: What's under the water": {
+      "image": "chapter-11-05-turn-around.webp",
+      "alt": "Dusk cutaway of a flooded road lit by headlights showing a deceptively calm surface concealing washed-out pavement and swift current, beside a water-depth scale: 15 cm (6 in) knocks an adult down, 30 cm (1 ft) floats most cars, and 60 cm (2 ft) sweeps away trucks and SUVs.",
+      "caption": "You can't see the depth, the current, or the road. Turn around, don't drown."
+    },
+    "Visual Spread 11.6: How Drought Sinks In": {
+      "image": "chapter-11-06-how-drought-sinks-in.webp",
+      "alt": "Deep landscape cutaway showing drought progressing from weeks to years through meteorological drought (sky), agricultural drought (wilted corn and cracked soil), hydrological drought (low river and dry boat dock), and falling groundwater tables, above the five U.S. Drought Monitor categories (D0 to D4).",
+      "caption": "Drought starts in the sky and ends in the ground."
+    },
+    "Illustration 3: The drying loop": {
+      "image": "chapter-11-07-drying-loop.webp",
+      "alt": "Clockwise four-medallion feedback cycle linking dry cracked soil, less evaporation, hotter ground and air, faster drying of wilted plants, and drier cloudless skies, with a callout box explaining rapid flash droughts like summer 2012.",
+      "caption": "Dry ground makes hot air. Hot air makes dry ground."
+    },
+    "Visual Spread 11.8: Under the Heat Dome": {
+      "image": "chapter-11-08-heat-dome.webp",
+      "alt": "Atmospheric cross-section of a glowing orange high-pressure heat dome with sinking air warming over dry farmland and a brick urban heat island while the jet stream steers storms around it, above a 24-hour city-versus-country temperature graph and an inset on the July 1995 Chicago heat wave (>700 deaths).",
+      "caption": "Under a heat dome, sinking air bakes dry ground and cities stay dangerously warm all night—making heat America's deadliest weather hazard."
+    },
+    "Visual Spread 11.9: When Heat Hurts": {
+      "image": "chapter-11-09-when-heat-hurts.webp",
+      "alt": "Side-by-side medical comparison of Heat Exhaustion (heavy sweating, cool clammy skin, dizziness; move to shade and hydrate) versus Heat Stroke (confusion, slurred speech, fainting, ≥40°C / 104°F; call 911 and cool fast), plus insets on full sun adding up to 8°C (15°F), hot parked cars (~10°C rise in 10 min), and the 0–4 NWS HeatRisk scale.",
+      "caption": "Treat confusion, slurred speech, or fainting in the heat as heat stroke—a medical emergency requiring immediate cooling and 911."
+    },
+    "Visual Spread 11.10: What Makes a Fire Run": {
+      "image": "chapter-11-10-fire-weather.webp",
+      "alt": "Windy hillside wildfire showing dry fuel burning uphill, wind tilting flames and throwing embers across a road to ignite spot fires and a house gutter, above insets for the Fire-Weather Triangle (Fuel, Weather, Terrain), the afternoon humidity dip, and the August 8, 2023 Lahaina downslope wind fire.",
+      "caption": "Dry fuel, afternoon low humidity, steep slopes, and strong wind turn fire into an uphill race—and wind-blown embers ignite most homes."
+    },
+    "Illustration 4: A fire builds a storm": {
+      "image": "chapter-11-11-pyrocumulonimbus.webp",
+      "alt": "Cutaway of a large mountain wildfire drawing in surface winds and spinning up a fire whirl (~230 km/h) while its smoke plume condenses into a white pyrocumulus tower and full pyrocumulonimbus thunderstorm anvil throwing lightning and erratic downdrafts, with a PM2.5 smoke inversion inset.",
+      "caption": "Hot air rises, cools, and condenses. A big fire can grow its own thunderstorm."
+    },
+    "Visual Spread 11.12: One Hillside, Four Hazards": {
+      "image": "chapter-11-12-one-hillside-four-hazards.webp",
+      "alt": "Four sequential seasonal frames of the same coastal hillside above a creekside town moving from spring drought and summer heat to late-summer wildfire and winter post-fire debris flow, above soil cutaways showing hydrophobic burned ground and an inset on the January 9, 2018 Montecito debris flows.",
+      "caption": "Drought, heat, fire, and post-fire debris flows are four chapters of the same story on the same hillside."
+    }
   }
 }
