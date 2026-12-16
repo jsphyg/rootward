@@ -672,5 +672,22 @@
       "alt": "Eastern US map showing ~25 ensemble model tracks starting bundled off the Gulf Coast and fanning wide over the Atlantic, beside a 1961 Lorenz chaos divergence plot, a 40% rain-probability explainer ('4 in 10 chance at any one spot'), and forecast skill ranges from Days 1–3 to beyond 10 days.",
       "caption": "Because tiny errors grow with chaos, forecasters run ensembles of many slightly different starts and turn their spread into probabilities."
     }
+  },
+  "chapter-13": {
+    "Visual Spread 13.4: Reading the Pattern in Two Maps": {
+      "image": "chapter-13-01-two-maps-pattern.webp",
+      "alt": "Two side-by-side maps of North America at the same moment: the 500 hPa upper-air map showing a deep trough over the Rockies and ridge over the East aligned with a surface map showing a low over Kansas, warm and cold fronts, Gulf moisture streaming north, and a 'You are here' house in Missouri's warm sector.",
+      "caption": "Upper air sets up the lift; surface maps show the fronts and moisture fuel below."
+    },
+    "Visual Spread 13.7: Five Recipes": {
+      "image": "chapter-13-02-five-recipes.webp",
+      "alt": "Six recipe cards laid out in a 3x2 grid listing atmospheric ingredients and 'What could stop it' failure modes for Thunderstorms, Fog, Heat Wave, High Wind, and Flood, plus a sixth card pointing to snow's dedicated cold-season recipe in Section 13.8.",
+      "caption": "Every hazard has a recipe of ingredients—and a set of conditions that can stop it."
+    },
+    "Visual Spread 13.11: The Ten-Minute Forecast": {
+      "image": "chapter-13-03-ten-minute-forecast.webp",
+      "alt": "Circular ten-minute forecast clock divided into seven wedges around an open three-sentence notebook: Min 1–2 start with the sky, Min 3–4 find the pattern, Min 5 look upstream, Min 6 check ingredients, Min 7–8 compare official guidance and ensembles, Min 9 ask what could change, and Min 10 write it down.",
+      "caption": "A repeatable ten-minute routine turns sky observations, maps, ingredients, and official guidance into a clear three-sentence forecast."
+    }
   }
 }
