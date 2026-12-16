@@ -610,5 +610,67 @@
       "alt": "Four sequential seasonal frames of the same coastal hillside above a creekside town moving from spring drought and summer heat to late-summer wildfire and winter post-fire debris flow, above soil cutaways showing hydrophobic burned ground and an inset on the January 9, 2018 Montecito debris flows.",
       "caption": "Drought, heat, fire, and post-fire debris flows are four chapters of the same story on the same hillside."
     }
+  },
+  "chapter-12": {
+    "Visual Spread 12.1: Who's Watching the Weather": {
+      "image": "chapter-12-01-whos-watching.webp",
+      "alt": "Cross-section from open ocean to mountains and space showing weather buoys, ships, airliners, airport surface stations, backyard stations, rising radiosonde balloons, and orbiting satellites, above a token-by-token decoder for an airport METAR report (KCAE 191356Z 22008KT 10SM FEW030 29/22 A2994).",
+      "caption": "No single instrument sees the whole ocean of air—modern forecasts stitch together surface stations, buoys, ships, airliners, balloons, and satellites."
+    },
+    "Visual Spread 12.2: Reading a Sounding": {
+      "image": "chapter-12-02-reading-sounding.webp",
+      "alt": "Simplified Skew-T atmospheric sounding from 0 to 12 km with tilted temperature gridlines, red temperature and green dew-point lines touching at a 1.5 km cloud layer and diverging in dry air aloft, an inversion lid, and wind barbs showing wind shear, plus insets on a winter freezing-rain warm nose and radiosonde balloon ascent.",
+      "caption": "Where temperature and dew-point lines touch, clouds form; where they spread apart, the air is dry—revealing lids, warm noses, and wind shear invisible from the ground."
+    },
+    "Visual Spread 12.3: Reading a Station Plot": {
+      "image": "chapter-12-03-station-plot.webp",
+      "alt": "Enlarged weather-map station plot decoding three-quarter sky cover, 29°C temperature, 22°C dew point, two rain dots, 1014.6 hPa shorthand pressure ('146'), +1.2 hPa rising trend, and a 15-knot southwest wind barb, beside a regional surface map and an inset on the June 3, 1944 Blacksod Point barometer reading.",
+      "caption": "A single station plot packs sky cover, temperature, dew point, weather, pressure, pressure trend, and wind into one compact map symbol."
+    },
+    "Visual Spread 12.4: Four Floors of the Ocean of Air": {
+      "image": "chapter-12-04-four-floors.webp",
+      "alt": "Isometric stack of four atmospheric pressure maps over North America—850 hPa (~1.5 km, rain–snow line), 700 hPa (~3 km, moisture), 500 hPa (~5.5 km, steering ridges and troughs), and 250 hPa (~10 km, jet stream)—plus insets on why pressure surfaces tilt higher over warm air and 1944–45 Pacific jet-stream balloons.",
+      "caption": "Upper-air maps slice the atmosphere by pressure—from 850 hPa near the ground up to the 250 hPa jet stream."
+    },
+    "Visual Spread 12.5: How Radar Sees": {
+      "image": "chapter-12-05-how-radar-sees.webp",
+      "alt": "NEXRAD radar dome shooting a straight microwave beam over a curving Earth—slicing a 30 km storm low, a 100 km storm at ~1.5 km, and a 200 km storm at ~4 km above an unseen tornado—beside a supercell hook echo, color-coded dBZ reflectivity table, and the April 9, 1953 Champaign, Illinois first hook echo.",
+      "caption": "Radar beams travel straight while Earth curves away—so storms far from the radar are seen only high aloft, above low-level tornadoes or shallow snow."
+    },
+    "Illustration 1: Spin on radar": {
+      "image": "chapter-12-06-spin-on-radar.webp",
+      "alt": "Two-panel comparison showing a counterclockwise-rotating storm north of a NEXRAD radar (green arrows moving toward the radar, red moving away) beside its Doppler velocity display showing a tight green-next-to-red tornado vortex signature couplet.",
+      "caption": "Toward the radar beside away from the radar: the Doppler radar's picture of spin."
+    },
+    "Visual Spread 12.7: What the Radar Can Tell Apart": {
+      "image": "chapter-12-07-dual-pol-radar.webp",
+      "alt": "Five targets struck by horizontal and vertical radar pulses—flattened big raindrop, tumbling hailstone, fluffy snowflake, bird/insect, and jumbled tornado debris—above matching Reflectivity, Velocity, and Correlation Coefficient panels revealing a low-CC debris ball, plus a winter melting-layer bright-band cutaway.",
+      "caption": "By comparing horizontal and vertical pulses, dual-polarization radar separates raindrops from hail, snowflakes, birds, and lofted tornado debris."
+    },
+    "Illustration 2: Rings at sunrise": {
+      "image": "chapter-12-08-rings-at-sunrise.webp",
+      "alt": "Dawn NEXRAD radar map of the southeastern United States showing expanding green roost rings of birds leaving lakeside roosts and a coastal sea-breeze fine line, beside a sunrise bird-flock painting and insets for dusk bats, ground clutter, anomalous propagation, and virga.",
+      "caption": "Birds leaving their roosts at sunrise appear as expanding rings—one of many non-rain echoes radar picks up."
+    },
+    "Visual Spread 12.9: Two Ways to Watch From Space": {
+      "image": "chapter-12-09-two-ways-space.webp",
+      "alt": "Earth globe watched by a distant geostationary satellite at 35,800 km viewing one full hemisphere continuously and a close polar-orbiting satellite at ~800 km scanning sharper strips ~14 times a day, with an inset of TIROS-1's April 1, 1960 first space weather photo.",
+      "caption": "Geostationary satellites watch one hemisphere nonstop from 35,800 km up; polar orbiters scan sharper strips from ~800 km."
+    },
+    "Visual Spread 12.10: One Storm, Three Views": {
+      "image": "chapter-12-10-one-storm-three-views.webp",
+      "alt": "Three satellite views of the same central US storm: Visible (lumpy overshooting tops and bright valley fog, daytime only), Infrared (cold red-purple storm tops, valley fog hidden, day and night), and Water Vapor (upper-level moisture swirls and dark dry slot), plus volcanic ash and GOES lightning-mapper insets.",
+      "caption": "Visible light shows texture, infrared measures cloud-top height day and night, and water vapor reveals upper-air flow even in clear skies."
+    },
+    "Visual Spread 12.11: Inside the Forecast Factory": {
+      "image": "chapter-12-11-forecast-factory.webp",
+      "alt": "Lewis Fry Richardson's 1922 circular theater of 64,000 human calculators beside a modern 3D atmospheric model grid (~9–25 km global, ~3 km regional) tracking temperature, pressure, wind, and moisture inside each box, above a timeline from 1922 through 1950 ENIAC to today's physics and 2023+ AI models.",
+      "caption": "Modern weather models turn Richardson's 1922 forecast factory into a 3D supercomputer grid stepping forward a few minutes at a time."
+    },
+    "Visual Spread 12.12: Many Forecasts at Once": {
+      "image": "chapter-12-12-ensemble-forecasts.webp",
+      "alt": "Eastern US map showing ~25 ensemble model tracks starting bundled off the Gulf Coast and fanning wide over the Atlantic, beside a 1961 Lorenz chaos divergence plot, a 40% rain-probability explainer ('4 in 10 chance at any one spot'), and forecast skill ranges from Days 1–3 to beyond 10 days.",
+      "caption": "Because tiny errors grow with chaos, forecasters run ensembles of many slightly different starts and turn their spread into probabilities."
+    }
   }
 }
