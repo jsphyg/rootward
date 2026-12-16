@@ -689,5 +689,47 @@
       "alt": "Circular ten-minute forecast clock divided into seven wedges around an open three-sentence notebook: Min 1–2 start with the sky, Min 3–4 find the pattern, Min 5 look upstream, Min 6 check ingredients, Min 7–8 compare official guidance and ensembles, Min 9 ask what could change, and Min 10 write it down.",
       "caption": "A repeatable ten-minute routine turns sky observations, maps, ingredients, and official guidance into a clear three-sentence forecast."
     }
+  },
+  "chapter-14": {
+    "Visual Spread 14.1: Reading a Climate Graph": {
+      "image": "chapter-14-01-climate-graph.webp",
+      "alt": "Twelve-month climograph showing blue average monthly rainfall bars, a red 30-year normal temperature curve surrounded by a pink usual-range band, and isolated extreme record dots, above three cards defining anomaly, percent of normal, and percentile.",
+      "caption": "A climograph separates the 30-year climate normal and usual range from single extreme days."
+    },
+    "Illustration 1: The tilted planet": {
+      "image": "chapter-14-02-tilted-planet.webp",
+      "alt": "Earth at four orbital positions (June and December solstices, March and September equinoxes) with its 23.5° axis always pointing the same direction in space, beside an inset showing Earth is actually closest to the Sun in early January (~147 million km) and farthest in July (~152 million km).",
+      "caption": "The axis doesn't wobble through the year. The planet carries its 23.5° tilt around the Sun."
+    },
+    "Visual Spread 14.4: Two Towns, One Latitude": {
+      "image": "chapter-14-03-two-towns-latitude.webp",
+      "alt": "Equal-scale temperature curves for San Francisco (38°N maritime, flat 11–17°C peaking in September) and Wichita (38°N continental, swinging 1–27°C peaking in July) flanking a globe marking 38°N, above an inset of Yakutsk's 55°C (−35°C to 20°C) seasonal swing.",
+      "caption": "Same sunshine, same latitude—the ocean keeps maritime climates mild and delays summer's peak."
+    },
+    "Illustration 2: The great ocean loops": {
+      "image": "chapter-14-04-ocean-currents.webp",
+      "alt": "World map of major ocean gyres turning clockwise in the Northern Hemisphere and counterclockwise in the Southern, showing warm poleward east-coast currents (Gulf Stream, Kuroshio) and cold equatorward west-coast currents (California with coastal fog, Humboldt beside the Atacama Desert), plus Franklin and Folger's 1769–70 Gulf Stream chart.",
+      "caption": "Warm water runs poleward up east coasts; cold water runs equatorward down west coasts."
+    },
+    "Visual Spread 14.7: The Planet's Wind Belts": {
+      "image": "chapter-14-05-wind-belts.webp",
+      "alt": "Globe with cutaway atmospheric cross-section showing Hadley (0–30°), Ferrel (30–60°), and Polar (60–90°) circulation cells, ITCZ/doldrums, trade winds, subtropical desert highs, westerlies, polar front, polar easterlies, and subtropical and polar jets, beside June and December seasonal-shift globes.",
+      "caption": "Rising air at the equator and sinking air near 30° explain both the rainforests and the great deserts—and the belts shift with the seasons."
+    },
+    "Visual Spread 14.9: Three Pacifics": {
+      "image": "chapter-14-06-three-pacifics.webp",
+      "alt": "Three stacked cross-sections of the tropical Pacific between Indonesia/Australia and Peru/South America comparing Neutral (steady trades, western warm pool, Peru upwelling, Walker circulation), El Niño (weak trades, warm water and storms shifting east, suppressed upwelling), and La Niña (extra-strong trades, deep cold upwelling, storms packed west).",
+      "caption": "Ocean and air push on each other—the El Niño–Southern Oscillation tips between warm and cool phases every two to seven years."
+    },
+    "Illustration 3: How El Niño and La Niña tilt the winter": {
+      "image": "chapter-14-07-enso-winter.webp",
+      "alt": "Side-by-side North America winter jet-stream maps comparing El Niño (strong southern jet, wetter cooler South, milder North, usually fewer Atlantic hurricanes) and La Niña (wavy northern jet, wetter Pacific Northwest, colder North, warmer drier South), above a five-pattern 'Other climate dice' guide (NAO, AO, PNA, MJO, PDO).",
+      "caption": "El Niño and La Niña load the seasonal dice by bending the jet stream—shifting the odds, not making promises."
+    },
+    "Illustration 4: The sliding curve": {
+      "image": "chapter-14-08-sliding-curve.webp",
+      "alt": "Overlapping bell curves comparing 1951–1980 summer temperatures with today's warmer climate (+1°C average shift), illustrating fewer cold days, many more hot days, and once-off-the-chart extremes like Lytton's 49.6°C in June 2021, above fact cards on Eunice Foote (1856) and +7% water vapor per °C.",
+      "caption": "A small shift in the average slides the entire curve—turning once-rare extremes into regular events."
+    }
   }
 }
