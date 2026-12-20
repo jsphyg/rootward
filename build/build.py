@@ -345,11 +345,14 @@ def parse_example(buf, pg, where):
     return res
 
 def parse_practice(buf, pg, where):
-    f = dict((k, v) for k, v in parse_fields(buf, ["q", "answer"]))
-    if None in f: pg.rep.err(where, "practice block lines must start with q: or answer:")
+    f = dict((k, v) for k, v in parse_fields(buf, ["q", "study", "answer"]))
+    if None in f: pg.rep.err(where, "practice block lines must start with q:, study: or answer:")
     if not f.get("q"): pg.rep.err(where, "practice has no q:")
     if not f.get("answer"): pg.rep.err(where, "practice has no answer:")
-    return {"q": pg.inline(f.get("q", ""), where), "answer": pg.inline(f.get("answer", ""), where)}
+    practice = {"q": pg.inline(f.get("q", ""), where), "answer": pg.inline(f.get("answer", ""), where)}
+    if f.get("study"):
+        practice["study"] = pg.inline(f["study"], where)
+    return practice
 
 def parse_problems(buf, pg, where):
     """A practice set: q:/answer: pairs, separated by blank lines, easiest first."""

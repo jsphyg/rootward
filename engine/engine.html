@@ -347,6 +347,8 @@ function pageHTML(id){
         s.uses.length ? `<div class="uses">Uses: ${s.uses.map(u=>`<button class="chip" data-c="${u}">${esc(title(u))}</button>`).join("")}</div>`:""}</li>`).join("")
     }</ol></section>` : "";
     const practice = c.practice ? `<details class="practice"><summary>${esc(LBL.practice)}</summary><p>${c.practice.q}</p>
+      ${c.practice.study ? `<p id="study-list">${c.practice.study}</p>
+        <button class="lnk" data-act="study" aria-controls="study-list" aria-expanded="true">Hide list</button>` : ""}
       <details class="ans"><summary>Show answer</summary><p>${c.practice.answer}</p></details></details>` : "";
     main = `${c.body}${ex}${practice}`;
   }
@@ -468,6 +470,14 @@ document.addEventListener("click", e=>{
   const act = t.closest("[data-act]");
   if(act){
     const a = act.dataset.act, id = act.dataset.id;
+    if(a==="study"){
+      const list = $("study-list");
+      list.hidden = !list.hidden;
+      act.setAttribute("aria-expanded", String(!list.hidden));
+      act.textContent = list.hidden ? "Show list" : "Hide list";
+      act.closest(".practice").querySelector(".ans").open = false;
+      return;
+    }
     if(a==="back") return back();
     if(a==="recap"){ const r=$("recap-"+id); r.hidden=!r.hidden; act.textContent = r.hidden?"Remind me":"Hide reminder"; return; }
     if(a==="ans"){ const i=parseInt(act.dataset.i,10); answered[id]=i; applyAnswer(id,i,false); return; }

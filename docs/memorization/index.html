@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Memorization Learning Web</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+
+</style>
+<style>
+/* Learning Web engine. Minimal look (Joe, 2026-11-23): almost no boxes or borders, one plain sans-serif font,
+   dark brown ground, light yellow text. Content column on the left; the concept map sits on the right. */
+:root{
+  --bg:#241811; --surface:#2b1d14; --raise:#2f2117; --ink:#f4e7b8; --muted:#bfae86; --line:#3a2a1e; --line2:#4a3626;
+  --accent:#86c9bd; --accent-soft:rgba(134,201,189,.09); --good:#b7d98c; --good-soft:rgba(183,217,140,.10);
+  --warn:#eda25e; --warn-soft:rgba(237,162,94,.10); --bad:#e8826f;
+  --display:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; --body:var(--display);
+  --mono:ui-monospace,"SF Mono",Consolas,monospace; --math:"Inter",system-ui,sans-serif;
+  --gutter-l:max(24px, env(safe-area-inset-left, 0px)); --gutter-r:max(24px, env(safe-area-inset-right, 0px));
+  color-scheme:dark;
+}
+@media (max-width:880px){:root{--gutter-l:max(16px, env(safe-area-inset-left, 0px)); --gutter-r:max(16px, env(safe-area-inset-right, 0px))}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7}
+body::after{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+header.top{background:rgba(36,24,17,.96);backdrop-filter:blur(8px);
+  display:flex;align-items:center;gap:16px;padding-block:12px;padding-left:var(--gutter-l);padding-right:var(--gutter-r);flex-wrap:wrap}
+header.top h1{font-family:var(--display);font-weight:600;font-size:1.05rem;margin:0;flex:1 1 auto}
+header.top h1 small{display:block;font-weight:400;font-size:.8rem;color:var(--muted)}
+.backbtn{border:0;background:transparent;color:var(--accent);font-size:.92rem;padding:6px 4px}
+.backbtn:hover:not([disabled]){text-decoration:underline;text-underline-offset:4px}
+.backbtn[disabled]{opacity:.35;cursor:default;color:var(--muted)}
+
+.return{background:#3a2616;color:var(--warn);
+  padding-block:8px;padding-left:var(--gutter-l);padding-right:var(--gutter-r);display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.92rem}
+.return[hidden]{display:none}
+.return .trail{flex:1 1 220px;font-size:.82rem;opacity:.85}
+.return button{border:0;background:var(--warn);color:var(--bg);font-size:.88rem;font-weight:600;padding:6px 14px;border-radius:999px}
+
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;max-width:1180px;margin:0 auto;padding-block:32px 96px;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+@media (max-width:880px){.shell{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:20px 80px}}
+main{min-width:0}
+
+nav.map{align-self:start;position:sticky;top:110px;max-height:calc(100vh - 130px);overflow:auto;padding:0 4px 0 0;font-size:.92rem}
+@media (max-width:880px){nav.map{position:static;max-height:none}}
+nav.map h2{font-weight:600;font-size:.95rem;color:var(--ink);margin:0 0 8px}
+.prog{height:3px;background:var(--line);margin:6px 0 6px;position:relative;border-radius:2px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--good);width:0;transition:width .3s}
+.progtxt{font-size:.8rem;color:var(--muted);margin-bottom:8px}
+.lvl{font-size:.8rem;font-weight:600;color:var(--muted);margin:18px 0 4px}
+.mi{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:transparent;padding:4px 6px;font-size:.92rem;border-radius:6px;color:var(--ink)}
+.mi:hover{background:var(--accent-soft)}
+.mi.on{color:var(--accent);font-weight:600}
+.mi .soon{margin-left:auto;font-size:.72rem;color:var(--muted)}
+.dot{flex:none;width:7px;height:7px;border:1.5px solid var(--muted);display:inline-block;border-radius:50%}
+.dot.v{border-color:var(--accent);background:var(--accent)}
+.dot.m{border-color:var(--good);background:var(--good)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.76rem;color:var(--muted);margin-top:18px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+
+.intro{padding:0 36px 0 0;margin-bottom:28px;font-size:.95rem;color:var(--muted);position:relative}
+.intro p{margin:.2em 0}
+.intro button.x{position:absolute;top:0;right:0;border:0;background:transparent;width:28px;height:28px;color:var(--muted);line-height:1}
+
+article{position:relative}
+.eyebrow{font-size:.85rem;color:var(--muted)}
+h1.title{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.4vw,2.8rem);line-height:1.12;letter-spacing:-.02em;margin:.15em 0 .3em;text-wrap:balance}
+.big{font-size:1.2rem;color:var(--muted);margin:0 0 1.6em;max-width:60ch}
+article h2{font-family:var(--display);font-weight:650;font-size:1.35rem;letter-spacing:-.01em;margin:2.2em 0 .5em;text-wrap:balance}
+article h3{font-size:1.05rem;margin:1.2em 0 .4em}
+article p,article li{max-width:68ch}
+p.cap{font-size:.88rem;color:var(--muted);margin-top:-.4em}
+p.cap em{font-style:normal}
+.eq{padding:4px 0 4px 2px;margin:1.1em 0;font-size:1.1rem;overflow-x:auto;overflow-y:hidden}
+.eq .katex-display{margin:0;text-align:left}
+.eq .katex-display>.katex{text-align:left}
+.katex{font-size:1.08em;text-transform:none;letter-spacing:0}
+.tex-raw{font-family:var(--mono);font-size:.9em;color:var(--warn)}
+
+button.term{border:0;background:transparent;padding:0;border-bottom:1px dotted var(--accent);color:var(--ink);font-weight:inherit}
+button.term:hover{color:var(--accent)}
+button.fn{border:0;background:transparent;color:var(--accent);font-size:.72rem;font-weight:600;vertical-align:super;line-height:1;margin-left:2px;padding:0 .15em}
+button.fn:hover{text-decoration:underline}
+button.clink{border:0;background:transparent;padding:0;color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.missing,button.missing{color:var(--warn)!important;border-color:var(--warn)!important;cursor:not-allowed;text-decoration-style:dashed}
+button.clink.missing::after{content:" (not written yet)";font-size:.8em}
+
+#pop{position:fixed;z-index:50;max-width:min(340px,calc(100vw - 24px));background:#382819;color:var(--ink);border-radius:10px;
+  box-shadow:0 12px 36px rgba(0,0,0,.5);padding:12px 14px;font-size:.92rem}
+#pop[hidden]{display:none}
+#pop b{display:block;margin-bottom:4px;font-size:.88rem;font-weight:600;color:var(--accent)}
+#pop .lnk{margin-top:10px}
+
+.lnk{border:0;background:transparent;color:var(--accent);padding:2px 0;font-size:.88rem;text-decoration:underline;text-underline-offset:4px}
+.lnk:hover{color:var(--ink)}
+.chip{border:0;background:transparent;color:var(--accent);padding:0;font-size:.88rem;margin-right:12px;text-decoration:underline;text-underline-offset:4px}
+.chip:hover{color:var(--ink)}
+
+.prereq,.stub{margin:1.6em 0}
+.prereq h2,.stub h2{margin:0 0 .4em;font-size:1rem;font-weight:600;color:var(--muted)}
+.stub h2{color:var(--warn)}
+.prereq ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.prereq li{padding:4px 0}
+.pr-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pr-head strong{flex:1 1 auto;font-weight:500}
+@media (max-width:560px){.pr-head{gap:2px 14px}.pr-head strong{flex-basis:calc(100% - 30px)}.pr-head .lnk{margin-left:20px}.pr-head .lnk+.lnk{margin-left:0}}
+.recap{margin:4px 0 8px 0;padding:0 0 0 14px;border-left:2px solid var(--line2);font-size:.93rem;color:var(--muted)}
+.stub .recap{margin-left:0}
+.recap[hidden]{display:none}
+
+.checks{margin:1.6em 0}
+.q{padding:10px 0;margin:6px 0 18px}
+.q .tag{font-size:.8rem;color:var(--muted)}
+.q .qt{margin:.2em 0 .7em}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.opt{border:0;background:var(--raise);padding:9px 14px;text-align:left;position:relative;border-radius:8px}
+.opt:hover{background:#3b2a1d}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.fb{margin-top:10px;font-size:.93rem}
+.fb.ok{color:var(--good)} .fb.no{color:var(--warn)}
+.fb .lnk{margin-left:8px;color:var(--warn)}
+
+/* Figures. Shared look for every subject's widgets. */
+.fig{margin:1.6em 0;padding:0;max-width:540px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption,.fig .cap,.wcard .cap{font-size:.86rem;color:var(--muted);margin:8px 0 2px}
+.fig.pic{max-width:640px}
+.picframe img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:6px}
+.piclink{display:flex;gap:14px;align-items:center;padding:8px 0;color:var(--accent);text-decoration:none}
+.piclink:hover strong,.piclink:hover{text-decoration:underline}
+.piclink .ico{flex:none;width:40px;height:32px;background:var(--raise);border-radius:6px;display:grid;place-items:center;font-size:.72rem}
+.piclink small{display:block;color:var(--muted);font-size:.8rem}
+.fig .credit{display:block;margin-top:4px;opacity:.8}
+.fig .credit a{color:var(--accent)}
+.fig.missing{color:var(--warn);font-size:.9rem}
+svg .ax{stroke:var(--muted);stroke-width:1.2;opacity:.7}
+svg .cv{stroke:var(--accent);stroke-width:2.6;fill:none}
+svg .ln{stroke:var(--ink);stroke-width:2;fill:none}
+svg .sec{stroke:var(--warn);stroke-width:2.2;fill:none}
+svg .tan{stroke:var(--good);stroke-width:1.8;fill:none;stroke-dasharray:6 5}
+svg .pt{fill:var(--ink)}
+svg .ptw{fill:var(--warn)}
+svg text{fill:var(--ink);font-family:var(--body);font-size:12px}
+svg .mt{fill:var(--muted)}
+svg .box{fill:var(--raise);stroke:var(--accent);stroke-width:1.2}
+.wcard{padding:0;margin:1.6em 0;max-width:580px}
+.wcard h3{margin:0 0 .5em;font-weight:600;font-size:.95rem;color:var(--muted)}
+.wcard label{font-size:.9rem}
+.wcard input[type=range]{width:100%;accent-color:var(--accent)}
+.read{margin:.6em 0 0;font-size:.98rem}
+
+.tablewrap{overflow-x:auto;max-width:100%}
+table.t{border-collapse:collapse;margin:1.1em 0;font-size:.92rem;font-variant-numeric:tabular-nums}
+table.t th,table.t td{border:0;border-bottom:1px solid var(--line);padding:6px 14px;text-align:center}
+table.t th{color:var(--muted);font-weight:600}
+table.t td:first-child,table.t th:first-child{text-align:left;padding-left:0}
+table.t .katex{font-size:1.15em}
+
+.ex{margin:1.6em 0}
+.ex .exq{font-weight:500}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:.6em 0 0}
+ol.steps li{counter-increment:s;position:relative;margin:0;padding:8px 0 8px 36px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:24px;height:24px;line-height:24px;text-align:center;font-size:.82rem;font-weight:600;
+  color:var(--bg);background:var(--accent);border-radius:50%}
+.st{font-weight:500}
+.why{color:var(--muted);font-size:.93rem}
+.uses{margin-top:4px;font-size:.82rem;color:var(--muted)}
+
+details.practice{padding:0;margin:1.4em 0}
+details.practice summary,details.ans summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--accent)}
+details.ans{margin-top:10px}
+details.pset{margin:1.2em 0 0}
+details.pset>summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--accent)}
+details.pset>summary small{font-weight:400;color:var(--muted);margin-left:6px}
+.pset .hint{font-size:.9rem;color:var(--muted);margin:.6em 0 0}
+ol.probs{padding-left:1.6em;margin:.8em 0 0}
+ol.probs>li{margin:0 0 1.1em;padding-left:4px}
+ol.probs>li::marker{color:var(--muted);font-size:.9rem}
+ol.probs details.ans{margin-top:4px}
+ol.probs details.ans summary{font-size:.86rem;font-weight:500}
+ol.probs details.ans p{margin:.3em 0 0;color:var(--muted);font-size:.95rem}
+
+.master{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:2.6em 0 .6em}
+.mbtn{border:1.5px solid var(--good);background:transparent;color:var(--good);font-size:.95rem;font-weight:600;padding:9px 20px;border-radius:999px}
+.mbtn:hover{background:var(--good-soft)}
+.mbtn.on{background:var(--good);color:var(--bg)}
+.next{margin-top:1em;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.next strong{font-size:.88rem;color:var(--muted);font-weight:500;margin-right:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+
+</style>
+
+<div class="bar">
+<header class="top">
+  <h1 id="sitetitle">Memorization Learning Web<small id="sitesub"></small></h1>
+  <button class="backbtn" id="backbtn" data-act="back" disabled>← Back to where I was</button>
+</header>
+<div class="return" id="ret" hidden></div>
+</div>
+
+<div class="shell">
+  <main id="main"></main>
+  <nav class="map" aria-label="Concept map">
+    <h2>Your map</h2>
+    <div class="prog"><i id="progbar"></i></div>
+    <div class="progtxt" id="progtxt"></div>
+    <div id="maplist"></div>
+    <div class="legend">
+      <span><i class="dot n"></i>Not yet</span>
+      <span><i class="dot v"></i>Visited</span>
+      <span><i class="dot m"></i>Got it</span>
+    </div>
+  </nav>
+</div>
+
+<div id="pop" role="dialog" hidden></div>
+
+<script>
+
+</script>
+<script>
+"use strict";
+/* ==========================================================================
+   Learning Web engine. Subject-neutral: everything specific to a subject
+   arrives in LW_DATA (built from the subject's Markdown files) and in the
+   subject's widgets (registered with LW.widget below).
+   ========================================================================== */
+const LW_DATA = {"subject": {"title": "Memorization Learning Web", "name": "Memorization", "subtitle": "From a short list to a speech", "start": "list", "storage": "learning-web-memorization-v1", "intro": {"page": "list", "html": "<p><strong>Start with five words.<\/strong> Open <strong>Try it yourself<\/strong> after the example. Hide the list and say it in order. If a link breaks, visit the idea you need and use the orange <strong>Return<\/strong> bar to come back.<\/p>\n<p>Use the map to explore other skills. Tap an underlined word for a quick definition.<\/p>"}, "labels": {"example": "Worked example", "practice": "Try it yourself", "level": "Level"}}, "concepts": [{"id": "image", "title": "Making a mental image", "prereqs": [], "big": "Give a word a specific shape, sound or movement you can call back.", "recap": "Give a word a specific shape, sound or movement you can call back. Choose a detail that rules out likely alternatives.", "check": {"q": "Which detail best distinguishes a lemon from an orange?", "options": ["A sour squeeze into tea", "A round shape", "A fruit bowl"], "answer": 0, "why": "Choose a detail that rules out likely alternatives."}, "body": "<h2>Add one detail you can sense<\/h2>\n<p>A bell can be a tiny silver dome or a heavy brass cup swinging overhead. Choose one. A <button class=\"term\" data-g=\"image\">mental image<\/button> can include the clang and the vibration in your hand.<\/p>\n<p>If pictures are faint, describe the action aloud. The aim is to recover the word, not to draw it perfectly.<\/p>", "example": {"title": "Make a bell stand out", "steps": [{"text": "Imagine pulling a coarse rope.", "why": "The feel gives you a way into the scene.", "uses": []}, {"text": "Hear the clang and name the object that made it.", "why": "Naming it checks whether the detail points to a bell.", "uses": []}]}, "practice": {"q": "Give a lemon two details. Look away and recover the word.", "answer": "Try a rough yellow peel and a burst of sour juice. Did you get lemon rather than just fruit?"}, "problems": null, "stub": false}, {"id": "cue", "title": "Choosing a retrieval cue", "prereqs": [], "big": "Start with something you will encounter when you need the answer.", "recap": "Start with something you will encounter when you need the answer. A useful prompt appears while you can still act on it.", "check": {"q": "When should a reminder to bring an umbrella appear?", "options": ["On arrival at work", "At the door before leaving", "During yesterday’s lunch"], "answer": 1, "why": "A useful prompt appears while you can still act on it."}, "body": "<h2>Catch the right moment<\/h2>\n<p>A library book on a desk is easy to miss on the way out. A note on the door handle meets your hand at the right moment. That note is a <button class=\"term\" data-g=\"cue\">retrieval cue<\/button>.<\/p>\n<p>Test both ends. Will you meet the prompt in time? Will you know what it means?<\/p>", "example": {"title": "Return a library book", "steps": [{"text": "Trace the trip from breakfast to the street.", "why": "This identifies a place you pass before leaving.", "uses": []}, {"text": "Put a note saying “Library book” beside the handle.", "why": "You still have time to pick up the book.", "uses": []}]}, "practice": {"q": "Choose a reminder for bringing a lunch from the fridge.", "answer": "A note on your keys can work if you always take them. A note inside the lunch bag depends on already finding it."}, "problems": null, "stub": false}, {"id": "associate", "title": "Connecting two ideas", "prereqs": ["cue"], "big": "Make one idea bring another to mind through a specific connection.", "recap": "Make one idea bring another to mind through a specific connection. Test the connection in the direction you will use it.", "check": {"q": "You hear “stamp” and need “garden.” How should you test?", "options": ["Read both together", "Start with garden alone", "Start with stamp alone"], "answer": 2, "why": "Test the connection in the direction you will use it."}, "body": "<h2>Practice in the direction you need<\/h2>\n<p>A ticket and a train share a purpose. A ticket and a carrot need an invented connection. Imagine paying for the ride with a carrot. Either kind of <button class=\"term\" data-g=\"associate\">association<\/button> can work.<\/p>\n<p>Try starting with the word you will actually be given. A connection can be easier to follow in one direction.<\/p>", "example": {"title": "Connect a stamp with a garden", "steps": [{"text": "Start with the stamp on a letter.", "why": "The stamp is the prompt you expect.", "uses": ["cue"]}, {"text": "Let flowers grow through its perforated edges. Cover the word garden and try again.", "why": "The flowers lead from the stamp to the garden.", "uses": ["cue"]}]}, "practice": {"q": "Use a spoon to call up the word moon.", "answer": "Imagine scooping the moon out of the night sky. Start with the spoon alone and see what comes back."}, "problems": null, "stub": false}, {"id": "link", "title": "Linking images", "prereqs": ["image", "associate"], "big": "Make the first object do something to the next one.", "recap": "Make the first object do something to the next one. A direct action joins both objects without an extra step.", "check": {"q": "Which scene connects a spoon directly to a drum?", "options": ["A spoon lies in a drawer", "A spoon beats the drum", "A drummer eats lunch"], "answer": 1, "why": "A direct action joins both objects without an extra step."}, "body": "<h2>Make the objects interact<\/h2>\n<p>A kite beside a cup leaves you guessing where to look next. A kite lifting a cup by its handle gives you an action to follow. That action is the <button class=\"term\" data-g=\"link\">link<\/button>.<\/p>\n<p>Keep both objects recognizable. Extra characters may become extra answers.<\/p>", "example": {"title": "Make a boot lead to a peach", "steps": [{"text": "Picture a muddy boot coming down.", "why": "A moving boot gives the scene a clear start.", "uses": ["image"]}, {"text": "Let it squash a peach so juice splashes up the laces.", "why": "Following the boot leads straight to the fruit.", "uses": ["associate"]}]}, "practice": {"q": "Make a pencil lead to a balloon. Cover the second word and replay.", "answer": "A sharpened pencil pops a balloon. Check that you recall balloon, not just a pop."}, "problems": null, "stub": false}, {"id": "list", "title": "Remembering a List", "prereqs": ["link"], "big": "Remember a list in order by making each item lead to the next.", "recap": "Remember a list in order by making each item lead to the next. Repair the first missing transition by connecting the last correct item to the missing one.", "check": {"q": "The list is apple, bicycle, elephant, umbrella, piano. You skip elephant. Which link needs attention first?", "options": ["Apple to bicycle", "Umbrella to piano", "Bicycle to elephant"], "answer": 2, "why": "Repair the first missing transition by connecting the last correct item to the missing one."}, "body": "<h2>Build the chain<\/h2>\n<p><strong>Apple → bicycle → elephant → umbrella → piano<\/strong><\/p>\n<p>Keep the apple as your starting point. Build a <button class=\"term\" data-g=\"list\">chain<\/button> by giving each object a turn as the starting point of the next action. Say only the five objects when you replay it.<\/p>\n<h2>Check the order<\/h2>\n<p>If you skip an item, rehearse the pair just before the gap. Then try the whole list without looking.<\/p>", "example": {"title": "Carry five words in order", "steps": [{"text": "Roll an apple onto a bicycle seat. The bicycle carries an elephant.", "why": "The bicycle ends the first scene and starts the second.", "uses": ["link"]}, {"text": "The elephant opens an umbrella. The umbrella lifts a piano. Start again with the apple.", "why": "Replaying the actions in sequence gives all five positions.", "uses": ["link"]}]}, "practice": {"q": "Connect these five items. Hide the list and say them in order before you reveal the answer.", "answer": "<strong>Candle → boat → lemon → drum → key.<\/strong> Check every position. A candle lights a boat. The boat carries a lemon. The lemon bounces on a drum. The drum spits out a key.", "study": "<strong>Candle · Boat · Lemon · Drum · Key<\/strong>"}, "problems": null, "stub": false}, {"id": "repair", "title": "Repairing a broken chain", "prereqs": ["list"], "big": "Find the first place your recall goes wrong and rebuild that pair.", "recap": "Find the first place your recall goes wrong and rebuild that pair. Start with the last item you could reach and the first one you missed.", "check": {"q": "You stop at B in A, B, C, D. What pair comes first in repair?", "options": ["B and C", "A and B", "C and D"], "answer": 0, "why": "Start with the last item you could reach and the first one you missed."}, "body": "<h2>Find the first gap<\/h2>\n<p>Suppose your list is cup, sock, pear, book. You say cup, sock, book. Practicing cup again does little for the weak <button class=\"term\" data-g=\"repair\">transition<\/button>.<\/p>\n<p>Check both sides of the missing item. You need a way into it and a way out.<\/p>", "example": {"title": "Recover the missing pear", "steps": [{"text": "Make the sock stretch around a pear.", "why": "The last correct word now leads to the gap.", "uses": ["list"]}, {"text": "Have the pear drip onto a book. Cover the list and start with cup.", "why": "A full replay tests whether the repaired part rejoins the rest.", "uses": ["list"]}]}, "practice": {"q": "For hat, fish, lamp, ring you say hat, fish, ring. What would you practice?", "answer": "Fish to lamp, then lamp to ring. Try a fish switching on a lamp that shines on a ring."}, "problems": null, "stub": false}, {"id": "group", "title": "Grouping items", "prereqs": [], "big": "Sort related things into small sets when order is flexible.", "recap": "Sort related things into small sets when order is flexible. Grouping by type may change the original sequence.", "check": {"q": "When can you safely sort by type?", "options": ["Reciting a poem exactly", "Repeating a serial number", "Shopping in any order"], "answer": 2, "why": "Grouping by type may change the original sequence."}, "body": "<h2>Sort by a shared feature<\/h2>\n<p>Milk, soap, cheese and shampoo can become two stops in a store. Each <button class=\"term\" data-g=\"group\">category<\/button> gives you a question to ask as you walk.<\/p>\n<p>Sorting can change the order. If the sequence matters, keep adjacent items together instead.<\/p>", "example": {"title": "Shop by aisle", "steps": [{"text": "Group milk and cheese under dairy.", "why": "One aisle now suggests both purchases.", "uses": []}, {"text": "Put soap and shampoo under toiletries. Recall two items at each stop.", "why": "A count helps you notice an omission.", "uses": []}]}, "practice": {"q": "Group socks, apples, pears and gloves into two sets.", "answer": "Clothing holds socks and gloves. Fruit holds apples and pears. Other useful groupings work too."}, "problems": null, "stub": false}, {"id": "chunks", "title": "Remembering long sequences in chunks", "prereqs": ["group", "list"], "big": "Split a long sequence into short runs while preserving its order.", "recap": "Split a long sequence into short runs while preserving its order. A split can add pauses but must preserve every item, including zeros.", "check": {"q": "Which split preserves 630824?", "options": ["63 08 24", "63 80 24", "63 8 24"], "answer": 0, "why": "A split can add pauses but must preserve every item, including zeros."}, "body": "<h2>Practice the joins<\/h2>\n<p>Read 581942 as 58, 19, 42. The pauses give you smaller runs to rehearse. Each run is a <button class=\"term\" data-g=\"chunks\">chunk<\/button>.<\/p>\n<p>The joins deserve their own practice. A clean first half and a clean second half can still leave a pause between them.<\/p>", "example": {"title": "Join two short lists", "steps": [{"text": "Keep sun, rain, snow together and cup, plate, fork together.", "why": "The weather and table groups have recognizable boundaries.", "uses": ["group"]}, {"text": "Picture snow filling the cup. Recite both groups without a break.", "why": "The last word of one run points to the first of the next.", "uses": ["list"]}]}, "practice": {"q": "Divide red, blue, green, cat, dog, hen. Which pair joins the runs?", "answer": "Green and cat join the color run to the animal run. Say all six in order."}, "problems": null, "stub": false}, {"id": "route", "title": "Choosing a familiar route", "prereqs": [], "big": "Choose familiar stops you can visit in a fixed order from memory.", "recap": "Choose familiar stops you can visit in a fixed order from memory. A fixed landmark stays available from one walk to the next.", "check": {"q": "Which makes the most dependable stop?", "options": ["A mug moved daily", "A built-in sink", "An empty spot that changes"], "answer": 1, "why": "A fixed landmark stays available from one walk to the next."}, "body": "<h2>Walk before you load the route<\/h2>\n<p>Stand at your front door in your imagination. Walk to the sink. Which objects always come first? Pick fixed features that look different from one another.<\/p>\n<p>Walk the <button class=\"term\" data-g=\"route\">route<\/button> twice without any list attached. If you keep changing direction, simplify it.<\/p>", "example": {"title": "Choose three kitchen stops", "steps": [{"text": "Enter through the doorway, turn left to the sink and finish at the oven.", "why": "A fixed direction settles the order.", "uses": []}, {"text": "Close your eyes and name door, sink, oven twice.", "why": "Repeated walks reveal uncertain turns before you add information.", "uses": []}]}, "practice": {"q": "Choose three stops near your bed and replay them twice.", "answer": "For example, headboard, window, wardrobe. Check that both walks match."}, "problems": null, "stub": false}, {"id": "palace", "title": "Building a memory palace", "prereqs": ["route", "link"], "big": "Place one memorable scene at each stop on a familiar walk.", "recap": "Place one memorable scene at each stop on a familiar walk. Each place can prompt its own item independently.", "check": {"q": "You forget the second item. Where can you restart?", "options": ["At the second landmark", "Only at the first word", "At a new landmark"], "answer": 0, "why": "Each place can prompt its own item independently."}, "body": "<h2>Give each stop one job<\/h2>\n<p>A <button class=\"term\" data-g=\"palace\">memory palace<\/button> works like a set of shelves you can visit in your head. Decide on the walk first. Then make each object interact with its own stop.<\/p>\n<p>Walk again with the list covered. Let the place supply the object. If two images compete, move one to a fresh stop.<\/p>", "example": {"title": "Store bread, soap and a rose", "steps": [{"text": "Walk from the door to the sink to the oven.", "why": "The route gives the three positions before you add words.", "uses": ["route"]}, {"text": "Jam the door with bread, fill the sink with soap bubbles and grow a rose through the oven handle.", "why": "An action ties each item to its own place.", "uses": ["link"]}]}, "practice": {"q": "Place a pen, a shoe and a kite at three stops. Walk again unaided.", "answer": "Pen, shoe, kite. Check each place separately if one is missing."}, "problems": null, "stub": false}, {"id": "stations", "title": "Finding your place halfway through", "prereqs": ["palace"], "big": "Number a few landmarks so you can resume a long walk partway through.", "recap": "Number a few landmarks so you can resume a long walk partway through. Subtract the starting position from the target to count moves.", "check": {"q": "From checkpoint ten, how many moves reach thirteen?", "options": ["Four", "Three", "Thirteen"], "answer": 1, "why": "Subtract the starting position from the target to count moves."}, "body": "<h2>Count from a known place<\/h2>\n<p>If stop six is the garden gate, you can jump there to find item seven. A <button class=\"term\" data-g=\"stations\">checkpoint<\/button> saves a full walk from the beginning.<\/p>\n<p>Count the checkpoint itself only once. Say the number with the place until the pair feels familiar.<\/p>", "example": {"title": "Find stop eight", "steps": [{"text": "Start at the gate, already numbered six.", "why": "There are two moves left to eight.", "uses": ["palace"]}, {"text": "Walk to bench seven and pond eight.", "why": "Counting moves avoids treating the gate as seven.", "uses": ["palace"]}]}, "practice": {"q": "Stop four is a desk, followed by a lamp and a shelf. Find six.", "answer": "Shelf. The lamp is five and the shelf is six."}, "problems": null, "stub": false}, {"id": "reuse", "title": "Keeping routes separate", "prereqs": ["palace"], "big": "Give lists that you still need distinct places to live.", "recap": "Give lists that you still need distinct places to live. Separate locations reduce competing prompts.", "check": {"q": "Two current lists collide at every stop. What helps?", "options": ["Add both to the same scene", "Reverse only the first two items", "Give each a separate route"], "answer": 2, "why": "Separate locations reduce competing prompts."}, "body": "<h2>What if two lists collide?<\/h2>\n<p>You reach the front door and see yesterday’s eggs beside today’s tickets. That competition is <button class=\"term\" data-g=\"reuse\">interference<\/button>. Choose a different walk for information you need at the same time.<\/p>\n<p>If an old list has expired, test the walk before reusing it. Move to a fresh place if old answers keep returning.<\/p>", "example": {"title": "Separate a talk from errands", "steps": [{"text": "Keep the talk in your home and put errands along a walk to the park.", "why": "Different beginnings help select the intended list.", "uses": ["palace"]}, {"text": "Before rehearsing, say “talk” and picture the front hall.", "why": "The topic selects the right starting place.", "uses": ["palace"]}]}, "practice": {"q": "Two talks use the same kitchen stops. Propose a fix.", "answer": "Move one talk to a different familiar route. Test each opening independently."}, "problems": null, "stub": false}, {"id": "peg", "title": "Number rhyme pegs", "prereqs": ["link"], "big": "Give each position a rhyming object so you can retrieve an item by number.", "recap": "Give each position a rhyming object so you can retrieve an item by number. A reusable peg always points to the same position.", "check": {"q": "When you reuse a rhyme peg, which part stays fixed across lists?", "options": ["The item stored at three", "The number and rhyme", "The order of practice"], "answer": 1, "why": "A reusable peg always points to the same position."}, "body": "<h2>Learn the rhymes first<\/h2>\n<p>One is a bun, two is a shoe, three is a tree, four is a door, five is a hive. Each <button class=\"term\" data-g=\"peg\">peg<\/button> keeps its number even when the list changes.<\/p>\n<p>Learn the rhymes first. Ask for positions out of order to check that you can jump to them.<\/p>", "example": {"title": "Put a camera in position three", "steps": [{"text": "Say “three, tree.”", "why": "The rhyme supplies the numbered object.", "uses": ["link"]}, {"text": "Picture a camera growing from a branch. Ask for three again.", "why": "Following the tree to the camera retrieves the item.", "uses": ["link"]}]}, "practice": {"q": "Place a glove at two and a book at four. Recall four before two.", "answer": "Four, door, book. Two, shoe, glove. You might slam a door on the book and stuff a shoe with the glove."}, "problems": null, "stub": false}, {"id": "shape", "title": "Number shape pegs", "prereqs": ["link"], "big": "Use the outline of a digit to suggest an object for its position.", "recap": "Use the outline of a digit to suggest an object for its position. Shape pegs depend on the written outline.", "check": {"q": "Why use a swan for 2?", "options": ["Swan rhymes with two", "It has two wings", "Its neck follows the curve"], "answer": 2, "why": "Shape pegs depend on the written outline."}, "body": "<h2>Trace the digit<\/h2>\n<p>A straight candle looks like 1. A swan’s neck curves like 2. A pair of glasses turned upright with one lens above the other looks like 8. Choose one <button class=\"term\" data-g=\"shape\">shape peg<\/button> for each digit you need.<\/p>\n<p>Sketch each from memory. If the same object suggests two digits, replace it.<\/p>", "example": {"title": "Put a violin at position two", "steps": [{"text": "Trace the curve of 2 into a swan.", "why": "The outline turns a numeral into an object.", "uses": ["link"]}, {"text": "Make the swan play the violin with its wing.", "why": "The swan now prompts the stored item.", "uses": ["link"]}]}, "practice": {"q": "Choose a shape for 1 and attach a bucket.", "answer": "A tall candle drips wax into a bucket. Start with the shape of 1 and recover bucket."}, "problems": null, "stub": false}, {"id": "digits", "title": "The Major System", "prereqs": ["cue"], "big": "Turn digits into consonant sounds and add vowels to make words.", "recap": "Turn digits into consonant sounds and add vowels to make words. For example, sun gives 02 because s is 0 and n is 2.", "check": {"q": "What does the word team encode?", "options": ["13", "31", "103"], "answer": 0, "why": "T is 1 and m is 3. The vowels add nothing."}, "body": "<h2>Read the sounds<\/h2>\n<p>In the <button class=\"term\" data-g=\"digits\">Major System<\/button>, read sounds in order. Vowels and the sounds of h, w and y add no digits. A doubled letter pronounced once counts once.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Digit<\/th><th>Sounds<\/th><th>Example<\/th><\/tr><\/thead><tbody><tr><td>0<\/td><td>s, z<\/td><td>ice<\/td><\/tr><tr><td>1<\/td><td>t, d<\/td><td>tea<\/td><\/tr><tr><td>2<\/td><td>n<\/td><td>knee<\/td><\/tr><tr><td>3<\/td><td>m<\/td><td>may<\/td><\/tr><tr><td>4<\/td><td>r<\/td><td>ray<\/td><\/tr><tr><td>5<\/td><td>l<\/td><td>low<\/td><\/tr><tr><td>6<\/td><td>sh, ch, j, zh<\/td><td>shoe<\/td><\/tr><tr><td>7<\/td><td>k, hard g<\/td><td>key<\/td><\/tr><tr><td>8<\/td><td>f, v<\/td><td>fee<\/td><\/tr><tr><td>9<\/td><td>p, b<\/td><td>pie<\/td><\/tr><\/tbody><\/table><\/div>\n<h2>Check the sound against the spelling<\/h2>\n<p>Use the ch of chin and the g of go. The middle sound of vision is zh. Try the table in both directions. For example, the sounds in map give 39, and 39 can lead back to map.<\/p>", "example": {"title": "Learn the code", "steps": [{"text": "Say the sounds in moon. M gives 3 and n gives 2.", "why": "The vowel fills the gap without adding a digit.", "uses": ["cue"]}, {"text": "Decode nose as 20. Its last sound is z.", "why": "The final sound matters more than its spelling.", "uses": ["cue"]}]}, "practice": {"q": "Encode 12 and decode fish.", "answer": "Tin gives 12. Fish gives 86 because sh is one sound."}, "problems": null, "stub": false}, {"id": "numbers", "title": "Remembering long numbers", "prereqs": ["digits", "list"], "big": "Turn pairs of digits into images and link the images in order.", "recap": "Turn pairs of digits into images and link the images in order. Every sound position matters, including a leading zero.", "check": {"q": "What must you preserve in 0832?", "options": ["Only the last three digits", "Only the number of words", "The zero in the first pair"], "answer": 2, "why": "Every sound position matters, including a leading zero."}, "body": "<h2>Turn pairs into scenes<\/h2>\n<p>For 3212, read 32 as moon and 12 as tin. Pick a familiar <button class=\"term\" data-g=\"numbers\">number word<\/button> for each pair. Make the moon fall into a tin.<\/p>\n<h2>Check for extra sounds<\/h2>\n<p>Decode every word after you recall it. An extra consonant can quietly add a digit. Keep a final single digit separate if needed.<\/p>", "example": {"title": "Remember 328612", "steps": [{"text": "Split into 32, 86, 12. Use moon, fish, tin.", "why": "Each word encodes one pair of sounds.", "uses": ["digits"]}, {"text": "Make the moon catch a fish and the fish jump into a tin. Replay and decode.", "why": "The scenes preserve the order of the pairs.", "uses": ["list"]}]}, "practice": {"q": "Use nose for 20 and moon for 32. Store 2032.", "answer": "Imagine a nose sniffing the moon. Nose gives 20, moon gives 32."}, "problems": null, "stub": false}, {"id": "dates", "title": "Remembering dates", "prereqs": ["numbers"], "big": "Attach the full year to an image of the event.", "recap": "Attach the full year to an image of the event. The event should lead to both pairs in the original order.", "check": {"q": "Which scene stores the whole year 1932?", "options": ["Badge, tub, moon", "Badge, moon", "Badge, moon, tub"], "answer": 0, "why": "The event should lead to both pairs in the original order."}, "body": "<h2>Keep the century<\/h2>\n<p>Start with something that identifies the event. Then let it act on the words for the year. A <button class=\"term\" data-g=\"dates\">date cue<\/button> should distinguish events with similar names.<\/p>\n<p>Keep the century unless you are certain it will be supplied. Check the year against your source before rehearsing.<\/p>", "example": {"title": "Remember a fictional club founded in 1912", "steps": [{"text": "Use a club badge to open a tub and tip out a tin.", "why": "The badge supplies the event and the two containers carry the year.", "uses": ["numbers"]}, {"text": "Read tub as 19 and tin as 12.", "why": "Decoding both pairs preserves the century.", "uses": ["numbers"]}]}, "practice": {"q": "A fictional studio opened in 1932. Use tub and moon.", "answer": "A studio camera films a tub catching the moon. Tub gives 19 and moon gives 32."}, "problems": null, "stub": false}, {"id": "pao", "title": "Person, action and object", "prereqs": ["group", "link"], "big": "Compress three codes into a scene by taking a different role from each.", "recap": "Compress three codes into a scene by taking a different role from each. A fixed role for each position makes the scene reversible.", "check": {"q": "Which part of the scene gives the middle code?", "options": ["Person", "Action", "Object"], "answer": 1, "why": "A fixed role for each position makes the scene reversible."}, "body": "<h2>Give each position a role<\/h2>\n<p>Start with three rows for <button class=\"term\" data-g=\"pao\">PAO<\/button>. Read down a column to see the choices for each role.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Code<\/th><th>Person<\/th><th>Action<\/th><th>Object<\/th><\/tr><\/thead><tbody><tr><td>A<\/td><td>Chef<\/td><td>Chops<\/td><td>Carrot<\/td><\/tr><tr><td>B<\/td><td>Pilot<\/td><td>Folds<\/td><td>Map<\/td><\/tr><tr><td>C<\/td><td>Drummer<\/td><td>Strikes<\/td><td>Drum<\/td><\/tr><\/tbody><\/table><\/div>\n<p>For any triple, take the person from the first row, action from the second and object from the third. Keep assignments stable. Expand only after you can decode the small table.<\/p>", "example": {"title": "Encode A C B", "steps": [{"text": "Take the chef from A and strikes from C.", "why": "The first two positions choose who acts and what happens.", "uses": ["group"]}, {"text": "Take the map from B. The chef strikes a map.", "why": "Each role identifies a different source row.", "uses": ["link"]}]}, "practice": {"q": "Encode B A C with the same table.", "answer": "The pilot chops a drum. Decode pilot as B, chops as A and drum as C."}, "problems": null, "stub": false}, {"id": "sound", "title": "Sound substitutes", "prereqs": ["associate"], "big": "Use a familiar sound to get close to an unfamiliar word.", "recap": "Use a familiar sound to get close to an unfamiliar word. The goal is to produce the original sound accurately.", "check": {"q": "What should you say last?", "options": ["The actual name", "Only the substitute", "The spelling of the substitute"], "answer": 0, "why": "The goal is to produce the original sound accurately."}, "body": "<h2>Keep the original pronunciation<\/h2>\n<p>Imagine hearing the invented name Melton. “Melt” gets you started, but the ending can disappear. A <button class=\"term\" data-g=\"sound\">sound substitute<\/button> is a stepping stone. Always return to the real pronunciation.<\/p>\n<p>Say the new word first. Choose a reminder close enough to restart it and check the parts that differ.<\/p>", "example": {"title": "Recall Melton", "steps": [{"text": "Picture ice melting on a ton of bricks.", "why": "Melt and ton suggest both parts.", "uses": ["associate"]}, {"text": "Say Melton in a natural voice and check it against the original.", "why": "The reminder can distort stress or vowels.", "uses": ["associate"]}]}, "practice": {"q": "Invent a reminder for the name Baker.", "answer": "A baker kneading dough gives the full sound. Finish by saying Baker."}, "problems": null, "stub": false}, {"id": "names", "title": "Remembering names and faces", "prereqs": ["sound", "link"], "big": "Connect a name to something you will recognize about the person.", "recap": "Connect a name to something you will recognize about the person. At a meeting the person supplies the prompt.", "check": {"q": "Which practice matches greeting someone?", "options": ["Read the name and repeat it", "See the face and supply the name", "Recognize the printed name"], "answer": 1, "why": "At a meeting the person supplies the prompt."}, "body": "<h2>Start from the person<\/h2>\n<p>When someone introduces themselves, listen and confirm the pronunciation. Pick a detail you expect to see again. Make your <button class=\"term\" data-g=\"names\">name cue<\/button> private and respectful.<\/p>\n<p>A coat can change. A familiar smile or a shared activity may be a better starting point. Test from the person to the name.<\/p>", "example": {"title": "Meet Rose at choir", "steps": [{"text": "Hear Rose clearly and picture a rose opening as she sings.", "why": "The sound gives the flower and the shared activity gives context.", "uses": ["sound"]}, {"text": "Imagine seeing her sing again. Bring back the flower and say Rose.", "why": "That is the direction you need at the next rehearsal.", "uses": ["link"]}]}, "practice": {"q": "You meet Clay in a pottery class. Create a reminder.", "answer": "Picture Clay turning clay on the wheel. Start with the person at the wheel and recover Clay."}, "problems": null, "stub": false}, {"id": "twins", "title": "Keeping similar names apart", "prereqs": ["names"], "big": "Give similar names different reminders tied to different people.", "recap": "Give similar names different reminders tied to different people. A shared feature cannot settle which name belongs to which person.", "check": {"q": "Both cues produce the same initial. What is missing?", "options": ["A longer shared prefix", "More practice with just the initial", "A distinguishing detail"], "answer": 2, "why": "A shared feature cannot settle which name belongs to which person."}, "body": "<h2>Listen for the difference<\/h2>\n<p>Maya and Mia both begin with M. If both reminders are just an M, neither settles the choice. Use a <button class=\"term\" data-g=\"twins\">contrast<\/button> you can hear and a separate scene for each person.<\/p>\n<p>Ask how each person says their name. Alternate between them in an unpredictable order.<\/p>", "example": {"title": "Separate May and Maeve", "steps": [{"text": "Imagine May turning a calendar to May and Maeve waving, if her name rhymes with wave.", "why": "The last sound distinguishes the names.", "uses": ["names"]}, {"text": "Picture each person alone and supply the name. Reverse the order.", "why": "Alternating prevents a fixed sequence from answering for you.", "uses": ["names"]}]}, "practice": {"q": "Two teammates are Bill and Jill. Give each a separate scene.", "answer": "Bill opens a bill. Jill climbs a hill. Attach each action to the correct person."}, "problems": null, "stub": false}, {"id": "words", "title": "Learning foreign words", "prereqs": ["sound", "link"], "big": "Connect the sound of a new word to its meaning in one scene.", "recap": "Connect the sound of a new word to its meaning in one scene. Practice starting from the meaning when you need to produce the new word.", "check": {"q": "You understand pato but cannot say it on demand. What should you practice?", "options": ["Pato to duck", "Duck to pato", "Reading both together"], "answer": 1, "why": "Practice starting from the meaning when you need to produce the new word."}, "body": "<h2>Practice in both directions<\/h2>\n<p>Spanish <strong>pato<\/strong> means duck. With the <button class=\"term\" data-g=\"words\">keyword method<\/button>, you might picture a duck tapping a pot. The pot helps start the sound. It leaves out part of the word.<\/p>\n<p>Listen to the original word and repeat it. Test both directions separately. Recognizing a word and producing it are different tasks.<\/p>", "example": {"title": "Learn pato", "steps": [{"text": "Picture a duck drumming on a pot.", "why": "The familiar object joins a sound hint to the meaning.", "uses": ["sound"]}, {"text": "Hear pato and answer duck. Then picture the duck and say pato.", "why": "The second trial checks whether you can supply the full word.", "uses": ["link"]}]}, "practice": {"q": "Spanish <strong>pan<\/strong> means bread. Try a scene with a frying pan.", "answer": "Imagine bread jumping out of a frying pan. Say the Spanish word with its original vowel. Verify it with a speaker or recording."}, "problems": null, "stub": false}, {"id": "meaning", "title": "Picturing abstract ideas", "prereqs": ["image"], "big": "Represent an abstract idea with a scene that shows what it does.", "recap": "Represent an abstract idea with a scene that shows what it does. Show the relationship that defines the idea.", "check": {"q": "What makes a scene specific to cooperation?", "options": ["Two people standing nearby", "A picture of a table", "People working together toward one goal"], "answer": 2, "why": "Show the relationship that defines the idea."}, "body": "<h2>Show the idea in action<\/h2>\n<p>An hourglass could mean time, patience or a deadline. For patience, picture a child waiting calmly while the sand falls. A <button class=\"term\" data-g=\"meaning\">concrete example<\/button> gives the symbol a specific job.<\/p>\n<p>Cover the label and describe why the scene fits. If your explanation fits a different idea equally well, sharpen the action.<\/p>", "example": {"title": "Picture fairness", "steps": [{"text": "Imagine two children taking equal turns on a swing.", "why": "The turns make one kind of fairness visible.", "uses": ["image"]}, {"text": "Change the scene so one child takes every turn. Name what changed.", "why": "The comparison separates fairness from the playground itself.", "uses": ["image"]}]}, "practice": {"q": "Make a scene for cooperation.", "answer": "Two people lift a table that neither can move alone. Both contributions matter."}, "problems": null, "stub": false}, {"id": "facts", "title": "Remembering facts", "prereqs": ["associate"], "big": "Store the relationship between two facts along with the facts themselves.", "recap": "Store the relationship between two facts along with the facts themselves. Naming the relationship narrows the possible answers.", "check": {"q": "Which question has a single clear target?", "options": ["What is the capital of Italy?", "Name a city in Italy.", "What goes with Italy?"], "answer": 0, "why": "Naming the relationship narrows the possible answers."}, "body": "<h2>Ask a precise question<\/h2>\n<p>Paris and France are related, but a flash of the Eiffel Tower alone does not state how. Ask a precise question. Say the <button class=\"term\" data-g=\"facts\">relationship<\/button> in a complete sentence.<\/p>\n<p>Try reversing the question. Check that only one answer fits before using it for practice.<\/p>", "example": {"title": "Remember a capital", "steps": [{"text": "Ask “What is the capital of France?” Picture a French flag over Paris.", "why": "The flag points to the country and the picture suggests the city.", "uses": ["associate"]}, {"text": "Say “Paris is the capital of France.” Then ask which country has Paris as its capital.", "why": "Both directions keep the same relationship.", "uses": ["associate"]}]}, "practice": {"q": "Turn Saturn and rings into a precise question without implying only Saturn has rings.", "answer": "What surrounds Saturn in prominent bands? Rings. Asking which planet has rings allows several answers."}, "problems": null, "stub": false}, {"id": "talk", "title": "Giving a speech from memory", "prereqs": ["palace", "meaning"], "big": "Place the main points of a talk along a route so you can speak in your own words.", "recap": "Place the main points of a talk along a route so you can speak in your own words. One useful image can prompt an idea you can phrase several ways.", "check": {"q": "What belongs at a stop for a flexible talk?", "options": ["Every syllable at once", "Only the section number", "One main point"], "answer": 2, "why": "One useful image can prompt an idea you can phrase several ways."}, "body": "<h2>One scene per point<\/h2>\n<p>Choose the message of each section before choosing its image. A <button class=\"term\" data-g=\"talk\">speaking cue<\/button> needs to bring back a whole thought. Practice turning it into a sentence twice with different wording.<\/p>\n<p>Keep a quotation or number separately if it must be exact. Start once from the middle to test recovery.<\/p>", "example": {"title": "Explain a community garden plan", "steps": [{"text": "Put empty plates at the gate, seedlings on the path and a sign-up sheet on the bench.", "why": "The scenes stand for need, proposal and invitation.", "uses": ["palace"]}, {"text": "Walk the route and explain each point. Restart at the seedlings.", "why": "A restart checks whether you can recover after a question.", "uses": ["meaning"]}]}, "practice": {"q": "Plan a talk on fixing a leaky tap with a problem, solution and result.", "answer": "At three stops try a puddle, a wrench and a dry floor. Explain each without reciting a script."}, "problems": null, "stub": false}, {"id": "lines", "title": "Learning exact wording", "prereqs": ["chunks"], "big": "Use short phrases and gradually remove prompts when wording must be exact.", "recap": "Use short phrases and gradually remove prompts when wording must be exact. Exact recall requires the original words in their original order.", "check": {"q": "You replace “sailed” with “went.” Is the line exact?", "options": ["No, a word changed", "Yes, the idea survived", "Yes, the length matches"], "answer": 0, "why": "Exact recall requires the original words in their original order."}, "body": "<h2>Fade the hints<\/h2>\n<p>For “The moon rose over the hill,” write T M R O T H. Read the line, then say it from the initials. A <button class=\"term\" data-g=\"lines\">first-letter prompt<\/button> can expose a missing small word.<\/p>\n<p>Remove the letters and compare your words with the source. Mark substitutions even when the meaning survives.<\/p>", "example": {"title": "Learn a line exactly", "steps": [{"text": "Split “A bird sings / before the sun rises” into two phrases.", "why": "The break gives two short runs to learn.", "uses": ["chunks"]}, {"text": "Use A B S B T S R, then hide it. Practice “sings before” across the join.", "why": "Removing the letters tests independent recall.", "uses": ["chunks"]}]}, "practice": {"q": "Make initials for “We sailed past the old stone wall.” Say it unaided.", "answer": "W S P T O S W. Check for “the” and both adjectives in order."}, "problems": null, "stub": false}, {"id": "books", "title": "Remembering a book", "prereqs": ["facts", "group"], "big": "Rebuild a book from chapter questions and one supporting example per answer.", "recap": "Rebuild a book from chapter questions and one supporting example per answer. Producing a claim and evidence shows which parts you can recover.", "check": {"q": "Which response best tests a chapter summary?", "options": ["Recognize the chapter title", "State the point and supporting detail with the book shut", "Copy its first paragraph"], "answer": 1, "why": "Producing a claim and evidence shows which parts you can recover."}, "body": "<h2>Turn headings into questions<\/h2>\n<p>A list of headings can feel familiar while the argument remains out of reach. Turn each into a <button class=\"term\" data-g=\"books\">chapter question<\/button> and shut the book. State the claim and a detail that supports it.<\/p>\n<p>Group chapters by the larger question they answer. Check the text before saving your summary.<\/p>", "example": {"title": "Recall a chapter about bridges", "steps": [{"text": "Ask how a suspension bridge carries its deck. Sketch the deck hanging from cables.", "why": "The question calls for a relationship rather than just a topic.", "uses": ["facts"]}, {"text": "Explain how the hangers connect the deck to the main cables. Verify against the diagram.", "why": "A specific example makes a vague answer easy to spot.", "uses": ["group"]}]}, "practice": {"q": "Turn a chapter called “Seed dispersal” into a question and an example.", "answer": "How do seeds travel away from a plant? Wind carries dandelion seeds. Check that your example appears in the chapter."}, "problems": null, "stub": false}, {"id": "recall", "title": "Practicing recall", "prereqs": ["cue"], "big": "Try to produce an answer before looking at it.", "recap": "Try to produce an answer before looking at it. An unaided attempt shows what you can retrieve independently.", "check": {"q": "When should you uncover the answer?", "options": ["After trying to produce it", "While starting to answer", "Before asking the question"], "answer": 0, "why": "An unaided attempt shows what you can retrieve independently."}, "body": "<h2>Cover the answer<\/h2>\n<p>A familiar answer can feel easy when it is in view. For a test of <button class=\"term\" data-g=\"recall\">recall<\/button>, cover it. Make a real attempt, then check against the source.<\/p>\n<p>If you draw a blank, uncover one hint. Try again later without it. Count a hinted answer separately.<\/p>", "example": {"title": "Test a new address", "steps": [{"text": "Read “14 Oak Lane” and cover it. Ask for the whole address.", "why": "The question supplies the target without supplying the answer.", "uses": ["cue"]}, {"text": "Say it, compare all three parts and correct any error.", "why": "Checking catches small substitutions such as Road for Lane.", "uses": ["cue"]}]}, "practice": {"q": "Read “Gate 6, seat 21.” Look away and name both.", "answer": "Gate 6, seat 21. Check both labels and numbers."}, "problems": null, "stub": false}, {"id": "spacing", "title": "Spacing reviews", "prereqs": ["recall"], "big": "Leave time between attempts and adjust the gap to your results.", "recap": "Leave time between attempts and adjust the gap to your results. Choose a gap that gives you a chance to recall the corrected answer.", "check": {"q": "You repeatedly forget after a week. What change fits?", "options": ["Wait a month immediately", "Try a shorter gap after correction", "Stop checking answers"], "answer": 1, "why": "Choose a gap that gives you a chance to recall the corrected answer."}, "body": "<h2>Adjust the next gap<\/h2>\n<p>Try a new fact now, later today and tomorrow. Treat this as a starting experiment. With <button class=\"term\" data-g=\"spacing\">spaced practice<\/button>, the useful gap depends on how long you need the information and how the last attempt went.<\/p>\n<p>After an easy success, try a longer gap. After a miss, correct the answer and return sooner.<\/p>", "example": {"title": "Schedule a new name", "steps": [{"text": "Recall it after the meeting and again that evening.", "why": "A break removes the help of immediate repetition.", "uses": ["recall"]}, {"text": "If it comes readily, try tomorrow. If it vanishes, check it and retry after a shorter break.", "why": "The result guides the next interval.", "uses": ["recall"]}]}, "practice": {"q": "A word comes back easily after one day. Suggest the next test.", "answer": "Try two or three days later if time allows. Shorten the gap if the next attempt fails."}, "problems": null, "stub": false}, {"id": "cards", "title": "Making review cards", "prereqs": ["recall"], "big": "Put one clear question on the front of a card and one checkable answer on the back.", "recap": "Put one clear question on the front of a card and one checkable answer on the back. A precise prompt lets you compare your response with a definite answer.", "check": {"q": "Which card is easiest to judge?", "options": ["What about rivers?", "Tell me everything about Italy.", "Which river runs through Rome?"], "answer": 2, "why": "A precise prompt lets you compare your response with a definite answer."}, "body": "<h2>Give the card one job<\/h2>\n<p>“Explain Rome” makes it hard to tell whether you succeeded. “Which river runs through Rome?” has a clear target. A <button class=\"term\" data-g=\"cards\">review card<\/button> should give enough context without giving away the answer.<\/p>\n<p>When part of an answer keeps failing, split the card. Keep a separate question for how the parts fit together.<\/p>", "example": {"title": "Repair a crowded card", "steps": [{"text": "Split “Name Italy’s capital and its river” into two prompts.", "why": "The city and river can fail independently.", "uses": ["recall"]}, {"text": "Use “Capital of Italy?” and “River through Rome?” Check Rome and Tiber separately.", "why": "Each result tells you exactly what to review.", "uses": ["recall"]}]}, "practice": {"q": "Split “What are the name and symbol of element 8?”", "answer": "What is element 8 called? Oxygen. What is the symbol for oxygen? O."}, "problems": null, "stub": false}, {"id": "mix", "title": "Choosing between similar ideas", "prereqs": ["cards"], "big": "Mix similar questions so you must choose the right idea each time.", "recap": "Mix similar questions so you must choose the right idea each time. Changing the task makes you inspect the distinguishing clue.", "check": {"q": "What makes mixing useful here?", "options": ["You always use the same method", "You must decide which method fits", "The order supplies the answer"], "answer": 1, "why": "Changing the task makes you inspect the distinguishing clue."}, "body": "<h2>Change the question<\/h2>\n<p>If every question asks for area, you know the method before reading. With <button class=\"term\" data-g=\"mix\">mixed practice<\/button> you might need area or perimeter. Look for the clue before answering.<\/p>\n<p>Learn each task separately first. Then shuffle the prompts and explain why each choice fits.<\/p>", "example": {"title": "Compare a fence and a lawn", "steps": [{"text": "Ask how much fence surrounds a garden. Trace its edge.", "why": "The boundary calls for perimeter.", "uses": ["cards"]}, {"text": "Ask how much turf covers the garden. Sweep across the inside.", "why": "The surface calls for area. The same garden can prompt different choices.", "uses": ["cards"]}]}, "practice": {"q": "Would you use area or perimeter for a frame and for glass in a window?", "answer": "Perimeter for the frame around the edge. Area for glass covering the opening."}, "problems": null, "stub": false}, {"id": "habits", "title": "Remembering to do something", "prereqs": ["associate"], "big": "Attach a future action to a clear event in your day.", "recap": "Attach a future action to a clear event in your day. A specific event tells you when to start the action.", "check": {"q": "Which plan has a clear trigger?", "options": ["I will remember later", "I should pack more often", "When I shut my laptop I will pack the charger"], "answer": 2, "why": "A specific event tells you when to start the action."}, "body": "<h2>Choose a moment to act<\/h2>\n<p>“Water the plant sometime” leaves the moment open. “When I clear breakfast, I will check the soil” gives the task a place. Rehearse the <button class=\"term\" data-g=\"habits\">if-then plan<\/button> where the event happens.<\/p>\n<p>Choose a moment when you can act. If your routine changes, move the reminder too.<\/p>", "example": {"title": "Bring a reusable bag", "steps": [{"text": "Choose the moment you pick up your keys.", "why": "That happens before you leave.", "uses": ["associate"]}, {"text": "Picture lifting the keys and reaching for the bag. Keep it nearby.", "why": "The prompt and the action happen in the same place.", "uses": ["associate"]}]}, "practice": {"q": "Choose a prompt for putting a book back in your backpack.", "answer": "When I finish reading at my desk, I will put the book in the bag beside me."}, "problems": null, "stub": false}, {"id": "systems", "title": "Choosing a memory technique", "prereqs": ["palace", "peg", "group"], "big": "Choose a technique by asking how you will need to retrieve the information.", "recap": "Choose a technique by asking how you will need to retrieve the information. A numbered peg lets the question select the position directly.", "check": {"q": "A caller wants item four without hearing one to three. Which tool directly supplies four?", "options": ["A numbered peg", "An unsorted category", "An unnumbered story"], "answer": 0, "why": "A numbered peg lets the question select the position directly."}, "body": "<h2>How will you need the answer?<\/h2>\n<p>The same ten items might be a shopping list, a numbered quiz or a talk. Decide the <button class=\"term\" data-g=\"systems\">access order<\/button> before building images.<\/p>\n<p>Group groceries by aisle when order is free. Use numbered pegs for surprise positions. Put a sequence of talking points along a familiar route.<\/p>", "example": {"title": "Prepare for a caller asking for any position", "steps": [{"text": "Imagine the caller saying “three.” Test whether you can go straight to a numbered reminder.", "why": "A route is convenient for a walk, but a jump needs a known stop.", "uses": ["palace"]}, {"text": "Attach item three to the tree and test it before item one.", "why": "The rhyme supplies the requested position immediately.", "uses": ["peg"]}]}, "practice": {"q": "Choose a method for errands by aisle and another for a speech.", "answer": "Group the errands. Walk a memory palace for the speech. Other choices work if they support the required order."}, "problems": null, "stub": false}, {"id": "review", "title": "Maintaining a personal review routine", "prereqs": ["spacing", "cards"], "big": "Use the results of each short review to plan the next one.", "recap": "Use the results of each short review to plan the next one. A missed answer needs a fresh attempt after feedback.", "check": {"q": "Which item deserves an early retry after correction?", "options": ["A repeatedly easy word", "A retired card", "A missed word"], "answer": 2, "why": "A missed answer needs a fresh attempt after feedback."}, "body": "<h2>Review before adding more<\/h2>\n<p>Put due questions ahead of new material. For each card in your <button class=\"term\" data-g=\"review\">review queue<\/button>, answer before turning it over. Mark whether it was easy, uncertain or missed.<\/p>\n<p>If the queue grows, pause new additions. Repair ambiguous questions before increasing repetitions. Retire cards you no longer need.<\/p>", "example": {"title": "Sort three cards after breakfast", "steps": [{"text": "Answer a name, a date and a word. Suppose the name was easy, the date shaky and the word missing.", "why": "Separate prompts make the weak spot visible.", "uses": ["spacing"]}, {"text": "Check the word and revisit it soon. Try the date tomorrow and the name later in the week.", "why": "Each interval reflects the last unaided attempt.", "uses": ["cards"]}]}, "practice": {"q": "Yesterday’s cards are piling up. You want ten new ones. Plan a short session.", "answer": "Review a few due cards first. Correct misses, schedule another attempt and postpone new cards if the backlog remains."}, "problems": null, "stub": false}], "external": [], "glossary": {"image": {"title": "Mental image", "def": "An imagined experience of something absent.", "concept": null}, "cue": {"title": "Retrieval cue", "def": "A prompt that helps you bring something to mind.", "concept": null}, "associate": {"title": "Association", "def": "A connection that lets one thought call up another.", "concept": null}, "link": {"title": "Link", "def": "An interaction that carries you from one item to another.", "concept": null}, "list": {"title": "Chain", "def": "A series of links in which each item prompts the following one.", "concept": null}, "repair": {"title": "Transition", "def": "The move from one item to the next.", "concept": null}, "group": {"title": "Category", "def": "A group whose members share a useful feature.", "concept": null}, "chunks": {"title": "Chunk", "def": "A few items treated as one unit.", "concept": null}, "route": {"title": "Route", "def": "An ordered walk through familiar places.", "concept": null}, "palace": {"title": "Memory palace", "def": "A familiar place used to hold a sequence of reminders.", "concept": null}, "stations": {"title": "Checkpoint", "def": "A landmark whose position you know directly.", "concept": null}, "reuse": {"title": "Interference", "def": "When an older or competing answer gets in the way.", "concept": null}, "peg": {"title": "Peg", "def": "A permanent reminder for a numbered position.", "concept": null}, "shape": {"title": "Shape peg", "def": "An object that resembles a written numeral.", "concept": null}, "digits": {"title": "Major system", "def": "A code that assigns digits to sounds.", "concept": null}, "numbers": {"title": "Number word", "def": "A word whose consonant sounds carry a sequence of digits.", "concept": null}, "dates": {"title": "Date cue", "def": "A prompt connecting an event to its date.", "concept": null}, "pao": {"title": "Pao", "def": "A person, action and object code with fixed roles.", "concept": null}, "sound": {"title": "Sound substitute", "def": "A familiar word or phrase that echoes a new sound.", "concept": null}, "names": {"title": "Name cue", "def": "A recognizable detail that leads to a name.", "concept": null}, "twins": {"title": "Contrast", "def": "A difference that separates two competing answers.", "concept": null}, "words": {"title": "Keyword method", "def": "Using a familiar sound as a bridge to a word’s meaning.", "concept": null}, "meaning": {"title": "Concrete example", "def": "A particular situation that illustrates a general idea.", "concept": null}, "facts": {"title": "Relationship", "def": "The connection expressed by words such as causes, contains or follows.", "concept": null}, "talk": {"title": "Speaking cue", "def": "A reminder of the next point in a talk.", "concept": null}, "lines": {"title": "First-letter prompt", "def": "The initial of each word in its original place.", "concept": null}, "books": {"title": "Chapter question", "def": "A prompt for the main point of one section.", "concept": null}, "recall": {"title": "Recall", "def": "Bringing information to mind without seeing the answer.", "concept": null}, "spacing": {"title": "Spaced practice", "def": "Returning to material after a break instead of repeating it all at once.", "concept": null}, "cards": {"title": "Review card", "def": "A prompt with a concealed answer for self-testing.", "concept": null}, "mix": {"title": "Mixed practice", "def": "Alternating related tasks that require different responses.", "concept": null}, "habits": {"title": "If-then plan", "def": "A specific event paired with a specific action.", "concept": null}, "systems": {"title": "Access order", "def": "The sequence in which you need to reach stored information.", "concept": null}, "review": {"title": "Review queue", "def": "A collection of prompts organized by when to try them again.", "concept": null}}};
+
+const SUBJ = LW_DATA.subject;
+const LBL = SUBJ.labels || {example:"Worked example", practice:"Try it yourself", level:"Level"};
+const C = {}; LW_DATA.concepts.forEach(c=>{ C[c.id]=c; });
+/* Pages from another subject (like calculus:exponents): recap and check show here; the page opens in that subject, in a new tab. */
+(LW_DATA.external||[]).forEach(e=>{ C[e.id] = Object.assign({prereqs:[]}, e); });
+const isExt = id => !!(C[id] && C[id].ext);
+const ORDER = LW_DATA.concepts.map(c=>c.id);
+const G = LW_DATA.glossary;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+
+/* ---------- math (KaTeX) ---------- */
+function tex(s, display){
+  if(window.katex){ try{ return katex.renderToString(String(s), {displayMode:!!display, throwOnError:false}); }catch(e){} }
+  return `<span class="tex-raw">${esc(s)}</span>`;
+}
+function typeset(root){
+  if(!root) return;
+  root.querySelectorAll("span.tex").forEach(el=>{
+    const src = el.textContent, d = el.dataset.d==="1";
+    if(window.katex){ try{ katex.render(src, el, {displayMode:d, throwOnError:false}); }catch(e){ el.classList.add("tex-raw"); } }
+    else el.classList.add("tex-raw");
+    el.classList.remove("tex"); el.classList.add("tex-done");
+  });
+}
+
+/* ---------- widget registry: subject widgets call LW.widget(name, fn) ---------- */
+const WIDGETS = {};
+const LW = { widget(name, fn){ WIDGETS[name] = fn; }, tex, typeset, esc };
+
+
+
+/* ---------- levels ---------- */
+const LEVEL = {};
+function level(id, seen){
+  if(LEVEL[id]) return LEVEL[id];
+  seen = seen || new Set(); if(seen.has(id)) return 1; seen.add(id);
+  const p = (C[id].prereqs||[]).filter(x=>C[x] && !isExt(x));
+  return LEVEL[id] = p.length ? 1 + Math.max(...p.map(x=>level(x, seen))) : 1;
+}
+
+/* ---------- state (progress is keyed by concept id) ---------- */
+let cur = null, stack = [];
+const mastered = new Set(), visited = new Set(), answered = {};
+const KEY = SUBJ.storage || "learning-web";
+try{
+  const s = JSON.parse(localStorage.getItem(KEY)||"{}");
+  (s.m||[]).forEach(x=>{ if(C[x]) mastered.add(x); });
+  (s.v||[]).forEach(x=>{ if(C[x]) visited.add(x); });
+}catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify({m:[...mastered], v:[...visited]})); }catch(e){} }
+const status = id => mastered.has(id) ? "m" : visited.has(id) ? "v" : "n";
+const title = id => C[id] ? C[id].title : id;
+
+/* ---------- rendering ---------- */
+let introDismissed = false;
+
+function mapHTML(){
+  const byLevel = {};
+  ORDER.forEach(id=>{ (byLevel[level(id)] = byLevel[level(id)] || []).push(id); });
+  return Object.keys(byLevel).sort((a,b)=>a-b).map(l=>
+    `<div class="lvl">${esc(LBL.level)} ${l}${l==1?" (start here)":""}</div>` +
+    byLevel[l].map(id=>`<button class="mi ${id===cur?'on':''}" data-c="${id}"><i class="dot ${status(id)}"></i>${esc(C[id].title)}${C[id].stub?'<span class="soon">Draft</span>':''}</button>`).join("")
+  ).join("");
+}
+
+function renderChrome(){
+  $("maplist").innerHTML = mapHTML();
+  const n = ORDER.filter(id=>mastered.has(id)).length;
+  $("progbar").style.width = (100*n/ORDER.length)+"%";
+  $("progtxt").textContent = `${n} of ${ORDER.length} marked “got it”`;
+  $("backbtn").disabled = !stack.length;
+  const ret = $("ret");
+  if(stack.length){
+    const top = stack[stack.length-1];
+    ret.hidden = false;
+    const names = stack.map(s=>title(s.id)).concat([title(cur)]).map(esc);
+    const trail = (names.length>4 ? "…  ›  " : "") + names.slice(-4).join("  ›  ");
+    ret.innerHTML = `<span>You stepped away from <b>${esc(title(top.id))}</b>.</span><span class="trail">${trail}</span><button data-act="back">← Return to ${esc(title(top.id))}</button>`;
+  }else{ ret.hidden = true; ret.innerHTML = ""; }
+}
+
+function checkHTML(id, tag){
+  const k = C[id].check;
+  return `<div class="q" data-q="${id}"><div class="tag">${esc(tag)}</div><p class="qt">${k.q}</p>
+    <div class="opts">${k.options.map((o,i)=>`<button class="opt" data-act="ans" data-id="${id}" data-i="${i}">${o}</button>`).join("")}</div>
+    <div class="fb" id="fb-${id}" aria-live="polite"></div></div>`;
+}
+
+function pageHTML(id){
+  const c = C[id];
+  const next = ORDER.filter(o=>C[o].prereqs.includes(id));
+  const prereqs = c.prereqs.filter(p=>C[p]);
+  const prereq = prereqs.length ? `
+    <section class="prereq"><h2>What you need for this</h2><ul>
+      ${prereqs.map(p=>`<li><div class="pr-head"><i class="dot ${status(p)}"></i><strong>${esc(C[p].title)}</strong>
+        <button class="lnk" data-act="recap" data-id="${p}">Remind me</button>
+        <button class="lnk" data-c="${p}">${isExt(p) ? `Open in ${esc(C[p].from)} ↗` : "Open page"}</button></div>
+        <div class="recap" id="recap-${p}" hidden>${C[p].recap}</div></li>`).join("")}
+    </ul></section>
+    <section class="checks"><h2>Check yourself first</h2>
+      <p>One quick question per idea you need. A wrong answer sends you to that page. An orange bar at the top brings you back.</p>
+      ${prereqs.map(p=>checkHTML(p, "Needed idea: "+C[p].title)).join("")}
+    </section>` : `<section class="prereq"><h2>What you need for this</h2><p>Nothing. This is a starting point.</p></section>`;
+  let main;
+  if(c.stub){
+    main = `<section class="stub"><h2>Not written yet</h2><p>This page is still being written. Here is the short version.</p><div class="recap">${c.recap}</div></section>`;
+  }else{
+    const ex = c.example ? `<section class="ex"><h2>${esc(LBL.example)}</h2><p class="exq">${c.example.title}</p><ol class="steps">${
+      c.example.steps.map(s=>`<li><div class="st">${s.text}</div>${s.why?`<div class="why">${s.why}</div>`:""}${
+        s.uses.length ? `<div class="uses">Uses: ${s.uses.map(u=>`<button class="chip" data-c="${u}">${esc(title(u))}</button>`).join("")}</div>`:""}</li>`).join("")
+    }</ol></section>` : "";
+    const practice = c.practice ? `<details class="practice"><summary>${esc(LBL.practice)}</summary><p>${c.practice.q}</p>
+      ${c.practice.study ? `<p id="study-list">${c.practice.study}</p>
+        <button class="lnk" data-act="study" aria-controls="study-list" aria-expanded="true">Hide list</button>` : ""}
+      <details class="ans"><summary>Show answer</summary><p>${c.practice.answer}</p></details></details>` : "";
+    main = `${c.body}${ex}${practice}`;
+  }
+  const ps = (!c.stub && c.problems && c.problems.length) ? c.problems : null;
+  const pset = ps ? `<details class="pset"><summary>Practice set<small>${ps.length} problems, easiest first</small></summary>
+      <p class="hint">Do as many as you need until they feel easy. Work each one out before you open its answer.</p>
+      <ol class="probs">${ps.map(p=>`<li><div>${p.q}</div><details class="ans"><summary>Answer</summary><p>${p.answer}</p></details></li>`).join("")}</ol></details>` : "";
+  const mine = `<section class="checks"><h2>Do you have it?</h2>${checkHTML(id,"Check")}${pset}</section>`;
+  const master = `<div class="master"><button class="mbtn ${mastered.has(id)?'on':''}" data-act="master" data-id="${id}" aria-pressed="${mastered.has(id)}">${mastered.has(id)?"✓ Got it":"Mark as got it"}</button>
+    <span class="progtxt" style="margin:0">Your map updates when you mark it.</span></div>
+    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing builds on this page yet.</strong></div>`}`;
+  const intro = (SUBJ.intro && !introDismissed && stack.length===0 && id===SUBJ.intro.page) ? `<div class="intro"><button class="x" data-act="dismiss" aria-label="Dismiss">×</button>${SUBJ.intro.html}</div>` : "";
+  const big = c.stub ? "" : `<p class="big">${c.big}</p>`;
+  return `${intro}<article><div class="eyebrow">${esc(LBL.level)} ${level(id)} · ${esc(SUBJ.name)}</div><h1 class="title">${esc(c.title)}</h1>${big}
+    ${prereq}${main}${mine}${master}</article>`;
+}
+
+function mountWidgets(root){
+  root.querySelectorAll(".widget[data-w]").forEach(el=>{
+    const name = el.dataset.w, f = WIDGETS[name];
+    if(!f){ el.innerHTML = `<div class="fig missing">Figure “${esc(name)}” is missing.</div>`; return; }
+    let args = {lines:[], caption:""}; try{ args = JSON.parse(el.dataset.args||"{}"); }catch(e){}
+    try{ f(el, LW, args); typeset(el); }catch(e){ console.error(e); el.innerHTML = `<div class="fig missing">Figure “${esc(name)}” failed to load.</div>`; }
+  });
+}
+/* Pictures load live from Wikimedia Commons. If this host blocks outside images,
+   show a captioned link that opens the picture in a new tab instead. */
+function mountPictures(root){
+  root.querySelectorAll(".fig.pic").forEach(fig=>{
+    const frame = fig.querySelector(".picframe");
+    const fallback = ()=>{ frame.innerHTML = `<a class="piclink" href="${esc(fig.dataset.page)}" target="_blank" rel="noopener"><span class="ico">IMG</span><span>${esc(fig.dataset.alt)}<small>Open the picture on Wikimedia Commons ↗</small></span></a>`; };
+    const img = new Image();
+    img.alt = fig.dataset.alt; img.loading = "lazy"; img.decoding = "async";
+    img.referrerPolicy = "no-referrer";
+    img.onerror = fallback;
+    img.src = fig.dataset.src;
+    frame.innerHTML = ""; frame.appendChild(img);
+    setTimeout(()=>{ if(!img.complete || !img.naturalWidth){ if(!img.complete) return; fallback(); } }, 4000);
+  });
+}
+function markMissing(root){
+  root.querySelectorAll("[data-c]").forEach(el=>{ if(!C[el.dataset.c]){ el.classList.add("missing"); el.title="This page is not written yet"; } });
+}
+
+function render(id){
+  cur = id;
+  visited.add(id); save();
+  const m = $("main");
+  m.innerHTML = pageHTML(id);
+  typeset(m);
+  Object.keys(answered).forEach(k=>{ if($("fb-"+k)) applyAnswer(k, answered[k], true); });
+  mountWidgets(m);
+  mountPictures(m);
+  markMissing(m);
+  renderChrome();
+  closePop();
+  try{ history.replaceState(null,"","#"+id); }catch(e){}
+  document.title = C[id].title + " · " + SUBJ.title;
+}
+
+function go(id){
+  if(!C[id] || id===cur) return;
+  if(isExt(id)){ window.open(C[id].ext, "_blank", "noopener"); return; }
+  stack.push({id:cur, y:window.scrollY});
+  if(stack.length>30) stack.shift();
+  render(id);
+  window.scrollTo(0,0);
+}
+function back(){
+  const e = stack.pop();
+  if(!e) return;
+  render(e.id);
+  window.scrollTo(0,e.y);
+}
+
+/* ---------- check questions ---------- */
+function applyAnswer(id, i, quiet){
+  const k = C[id].check, fb = $("fb-"+id);
+  const q = document.querySelector(`.q[data-q="${id}"]`);
+  if(!fb || !q) return;
+  q.querySelectorAll(".opt").forEach(b=>b.classList.remove("ok","no"));
+  const btn = q.querySelector(`.opt[data-i="${i}"]`);
+  if(i===k.answer){
+    btn.classList.add("ok");
+    fb.className="fb ok"; fb.innerHTML = `Correct. ${k.why}`;
+    if(!quiet){ mastered.add(id); visited.add(id); save(); renderChrome(); refreshDots(); }
+  }else{
+    btn.classList.add("no");
+    fb.className="fb no"; fb.innerHTML = `Not quite. ${k.why}` + (id!==cur ? ` <button class="lnk" data-c="${id}">Review ${esc(C[id].title)}${isExt(id) ? ` in ${esc(C[id].from)} ↗` : ""}</button>` : ` Re-read the sections above, then try again.`);
+  }
+  typeset(fb);
+}
+function refreshDots(){
+  document.querySelectorAll(".pr-head").forEach(h=>{
+    const btn = h.querySelector("[data-c]"); if(!btn) return;
+    const d = h.querySelector(".dot"); d.className = "dot "+status(btn.dataset.c);
+  });
+  const m = document.querySelector(".mbtn");
+  if(m){ const on = mastered.has(cur); m.classList.toggle("on",on); m.textContent = on?"✓ Got it":"Mark as got it"; m.setAttribute("aria-pressed",on); }
+}
+
+/* ---------- pop-ups (terms and footnotes) ---------- */
+function closePop(){ $("pop").hidden = true; $("pop").innerHTML = ""; }
+function showPop(key, el){
+  const g = G[key]; if(!g) return;
+  const pop = $("pop");
+  pop.innerHTML = `<b>${g.title}</b>${g.def}${g.concept && C[g.concept] && g.concept!==cur ? `<div><button class="lnk" data-c="${g.concept}">Open “${esc(C[g.concept].title)}”</button></div>`:""}`;
+  typeset(pop);
+  pop.hidden = false;
+  const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let x = Math.min(Math.max(12, r.left), window.innerWidth - pw - 12);
+  let y = r.bottom + 8; if(y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 8);
+  pop.style.left = x+"px"; pop.style.top = y+"px";
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e=>{
+  const t = e.target;
+  const act = t.closest("[data-act]");
+  if(act){
+    const a = act.dataset.act, id = act.dataset.id;
+    if(a==="study"){
+      const list = $("study-list");
+      list.hidden = !list.hidden;
+      act.setAttribute("aria-expanded", String(!list.hidden));
+      act.textContent = list.hidden ? "Show list" : "Hide list";
+      act.closest(".practice").querySelector(".ans").open = false;
+      return;
+    }
+    if(a==="back") return back();
+    if(a==="recap"){ const r=$("recap-"+id); r.hidden=!r.hidden; act.textContent = r.hidden?"Remind me":"Hide reminder"; return; }
+    if(a==="ans"){ const i=parseInt(act.dataset.i,10); answered[id]=i; applyAnswer(id,i,false); return; }
+    if(a==="master"){ mastered.has(id)?mastered.delete(id):mastered.add(id); save(); refreshDots(); renderChrome(); return; }
+    if(a==="dismiss"){ introDismissed=true; act.parentElement.remove(); return; }
+  }
+  const c = t.closest("[data-c]");
+  if(c){ go(c.dataset.c); return; }
+  const g = t.closest("[data-g]");
+  if(g){ const pop=$("pop"); if(!pop.hidden && pop.dataset.key===g.dataset.g){ closePop(); return; } pop.dataset.key=g.dataset.g; showPop(g.dataset.g,g); return; }
+  if(!t.closest("#pop")) closePop();
+});
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") closePop(); });
+window.addEventListener("scroll", closePop, {passive:true});
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(C[h] && !isExt(h) && h!==cur) go(h); });
+
+(function start(){
+  $("sitesub").textContent = `${SUBJ.subtitle ? SUBJ.subtitle+" · " : ""}${ORDER.length} linked concepts`;
+  const h = location.hash.slice(1);
+  render(C[h] && !isExt(h) ? h : (C[SUBJ.start] ? SUBJ.start : ORDER[0]));
+})();
+</script>

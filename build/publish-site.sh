@@ -5,6 +5,9 @@ set -e
 python3 build/build.py --subject .
 python3 build/build.py --subject subjects/world-history
 python3 build/build.py --subject subjects/physics-astronomy
+python3 build/build.py --subject subjects/memorization
+mkdir -p docs/memorization
+cp subjects/memorization/dist/memorization.html docs/memorization/index.html
 mkdir -p docs/calculus docs/world-history docs/physics-astronomy
 cp dist/calculus.html docs/calculus/index.html
 cp subjects/world-history/dist/world-history.html docs/world-history/index.html
