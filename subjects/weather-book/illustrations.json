@@ -731,5 +731,47 @@
       "alt": "Overlapping bell curves comparing 1951–1980 summer temperatures with today's warmer climate (+1°C average shift), illustrating fewer cold days, many more hot days, and once-off-the-chart extremes like Lytton's 49.6°C in June 2021, above fact cards on Eunice Foote (1856) and +7% water vapor per °C.",
       "caption": "A small shift in the average slides the entire curve—turning once-rare extremes into regular events."
     }
+  },
+  "chapter-15": {
+    "Illustration 1: Four things light can do": {
+      "image": "chapter-15-01-four-light-tricks.webp",
+      "alt": "Four side-by-side optical panels showing how white sunlight reflects off a calm lake, refracts and disperses through a prism into a rainbow spectrum, scatters blue light off tiny air molecules, and diffracts into colored rings around a tiny cloud droplet.",
+      "caption": "Bounce, bend, scatter, spread. Every optical display in the sky is built from these four."
+    },
+    "Visual Spread 15.3: The Long Road at Sunset": {
+      "image": "chapter-15-02-long-road-sunset.webp",
+      "alt": "Curved Earth atmospheric cutaway comparing a short vertical noon sunlight path (little lost, blue fills the sky) against a long slanted sunset path where blue and green scatter out leaving red light, glowing high clouds, and Earth's shadow beneath the pink Belt of Venus, plus an inset comparing clean, smoky, and September 1950 blue suns.",
+      "caption": "At sunset, sunlight travels a far longer road through the ocean of air—losing blue and green along the way until red is what's left."
+    },
+    "Illustration 2: Light inside a raindrop": {
+      "image": "chapter-15-03-inside-raindrop.webp",
+      "alt": "Large raindrop diagram showing sunlight entering at upper left, refracting and splitting into colors, reflecting off the back wall, and exiting at lower left with violet at 40° and red at 42°, beside insets showing each drop sending one color to your eye and Theodoric of Freiberg's ~1304 glass-flask experiment.",
+      "caption": "In, bend, bounce, bend, out. Every color leaves at its own angle."
+    },
+    "Visual Spread 15.6: Where the Rainbow Lives": {
+      "image": "chapter-15-04-rainbow-geometry.webp",
+      "alt": "Hillside view with the low Sun behind an observer whose shadow marks the antisolar point at the center of a double rainbow: 42° primary bow (red outside, brighter sky inside), 51° secondary bow (colors reversed), and darker Alexander's band between them, plus airplane full-circle and Sun-elevation insets.",
+      "caption": "A rainbow is an angle around the shadow of your head—brightest inside the 42° primary bow, with a reversed 51° secondary bow and dark Alexander's band outside."
+    },
+    "Visual Spread 15.9: The Ice-Crystal Sky": {
+      "image": "chapter-15-05-ice-crystal-sky.webp",
+      "alt": "Wide winter sky dome veiled in cirrostratus showing the 22° halo, sundogs, sun pillar, parhelic circle, upper tangent arc, 46° halo, and overhead circumzenithal arc around a low Sun, beside insets of hexagonal plate and column ice crystals and the high-Sun circumhorizontal arc ('fire rainbow').",
+      "caption": "Six-sided ice crystals in high cirrus clouds bend and reflect sunlight into rings, sundogs, pillars, and overhead arcs."
+    },
+    "Illustration 3: Corona or halo?": {
+      "image": "chapter-15-06-corona-vs-halo.webp",
+      "alt": "Side-by-side moonlit night skies comparing a tight, colorful diffraction corona hugging the Moon in thin altocumulus water droplets (bluish-white inside, red outside) against a wide 22° ice-crystal halo spanning one outstretched hand from the Moon in high cirrostratus.",
+      "caption": "Small and tight means water droplets (diffraction). One hand span out means ice crystals (refraction)."
+    },
+    "Illustration 4: Two kinds of mirage": {
+      "image": "chapter-15-07-two-mirages.webp",
+      "alt": "Stacked optical cutaways showing an inferior mirage over a hot road (sky light curving upward through hot surface air to look like a road puddle) and a superior mirage over a cold Arctic sea (light from a ship below the horizon bending downward through an inversion to float a lifted Fata Morgana image above).",
+      "caption": "A mirage is real light, not a hallucination—light always bends toward the colder, denser air."
+    },
+    "Visual Spread 15.12: Reading the Light": {
+      "image": "chapter-15-08-reading-the-light.webp",
+      "alt": "Panoramic optical-sky field guide organizing displays by position: coronas and iridescence near the Sun, 22° halo and sundogs one hand span out, pillars and flat-plate arcs above/below, rainbows/fogbows/glories/Earth's shadow opposite the Sun, and mirages and green flash along the horizon, plus color-order strips and fist (10°) / spread-hand (20–22°) measuring guide.",
+      "caption": "Position relative to the Sun, angular distance in hand spans, and color order tell you which optical display you're seeing—and what's floating in the sky."
+    }
   }
 }
