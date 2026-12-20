@@ -773,5 +773,32 @@
       "alt": "Panoramic optical-sky field guide organizing displays by position: coronas and iridescence near the Sun, 22° halo and sundogs one hand span out, pillars and flat-plate arcs above/below, rainbows/fogbows/glories/Earth's shadow opposite the Sun, and mirages and green flash along the horizon, plus color-order strips and fist (10°) / spread-hand (20–22°) measuring guide.",
       "caption": "Position relative to the Sun, angular distance in hand spans, and color order tell you which optical display you're seeing—and what's floating in the sky."
     }
+  },
+  "chapter-16": {
+    "Visual Spread 16.1: The World's Heaviest Rains": {
+      "image": "chapter-16-01-heaviest-rains.webp",
+      "alt": "Six progressively larger rain gauges displaying world rainfall records across different time windows: 1 minute (31.2 mm, Unionville, MD), 1 hour (305 mm, Holt, MO), 1 day (1,825 mm, Foc-Foc, Réunion), 2 days (2,493 mm, Cherrapunji, India), 3 days (3,930 mm, Cratère Commerson, Réunion), and 1 year (26.47 m, Cherrapunji).",
+      "caption": "What, where, and how long: change the time window and you're in a different drawer of the record book."
+    },
+    "Illustration 1: Good spot, bad spot": {
+      "image": "chapter-16-02-good-spot-bad-spot.webp",
+      "alt": "Side-by-side summer backyards comparing good thermometer exposure (white ventilated Stevenson screen 1.5 m above open grass reading 31°C / 88°F) against bad exposure (thermometer on a sunny brick wall over dark asphalt beside an AC exhaust reading 38°C / 100°F).",
+      "caption": "Same air, same moment—a 7°C (12°F) error just from where the thermometer sits."
+    },
+    "Illustration 2: Measuring a hailstone": {
+      "image": "chapter-16-03-measuring-hailstone.webp",
+      "alt": "Lumpy giant hailstone on a kitchen counter surrounded by calipers (diameter), soft tape measure (circumference), ruler, digital kitchen scale (weight), and zip-top freezer bag, beside a card listing famous records (Vivian, SD; Aurora, NE; Gopalganj, Bangladesh).",
+      "caption": "Three records in one stone: measure diameter, circumference, and weight next to a ruler, then seal and freeze it."
+    },
+    "Visual Spread 16.10: How a Record Is Checked": {
+      "image": "chapter-16-04-how-record-checked.webp",
+      "alt": "Provisional weather-record claim passing through five inspection gates—label, instrument, site exposure, neighboring weather, and metadata paperwork—to either a Certified or Rejected door, above case cards for El Azizia (1922, rejected 2012), Esperanza Base (2020, certified), and Seymour Island (2020, rejected).",
+      "caption": "A weather record isn't just an impressive number—it's a number that survived five gates of inspection."
+    },
+    "Illustration 3: Odds over a lifetime": {
+      "image": "chapter-16-05-odds-over-lifetime.webp",
+      "alt": "Thirty yearly calendars (Year 1 to Year 30) each with 1 red square out of 100 leading to a house, above a cumulative probability bar reaching ~26% (more than 1 in 4) over a 30-year mortgage, plus insets comparing 50-, 500-, and 1,000-year return periods and explaining why old flood odds are shifting.",
+      "caption": "A 1-in-100 chance each year adds up to about 1 in 4 over a 30-year mortgage—the weather keeps no waiting list."
+    }
   }
 }
