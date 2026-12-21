@@ -800,5 +800,32 @@
       "alt": "Thirty yearly calendars (Year 1 to Year 30) each with 1 red square out of 100 leading to a house, above a cumulative probability bar reaching ~26% (more than 1 in 4) over a 30-year mortgage, plus insets comparing 50-, 500-, and 1,000-year return periods and explaining why old flood odds are shifting.",
       "caption": "A 1-in-100 chance each year adds up to about 1 in 4 over a 30-year mortgage—the weather keeps no waiting list."
     }
+  },
+  "chapter-17": {
+    "Illustration 1: Red-sky logic": {
+      "image": "chapter-17-01-red-sky-logic.webp",
+      "alt": "Two stacked sky-over-sea panels with a sailboat and a West-to-East weather arrow: top panel shows an evening setting Sun under clear western sky lighting pink clouds to the east ('Clear sky to the west — coming your way'); bottom panel shows a morning rising Sun under clear eastern sky lighting red clouds moving in from the west ('Clouds moving in from the west — clear sky has passed'), plus an inset warning that red skies from wildfire smoke or dust are not the same clue.",
+      "caption": "In midlatitudes where weather moves west to east, a red sunset means clear air is arriving; a red sunrise means clouds are next."
+    },
+    "Illustration 2: What smoke says": {
+      "image": "chapter-17-02-what-smoke-says.webp",
+      "alt": "Three side-by-side panels of a brick chimney over a small town showing smoke plumes under different air stability: rising and mixing freely in unstable air, hitting a dashed warm inversion lid overhead and spreading flat, and sinking to hug the ground under a surface lid that traps pollution (noting Donora, PA 1948).",
+      "caption": "Smoke is an air-stability meter, not a rain gauge."
+    },
+    "Illustration 3: The warblers' detour": {
+      "image": "chapter-17-03-warblers-detour.webp",
+      "alt": "Topographic map of the southeastern United States showing a nest in the Cumberland Mountains of Tennessee, a severe storm system approaching from the west (April 2014 outbreak of 84 tornadoes), and a rust-orange dotted migration loop heading south to the Gulf Coast and back (~1,500 km / 930 mi in 5 days), alongside a circular inset of a golden-winged warbler wearing a tiny backpack geolocator that may have heard storm infrasound hundreds of km away.",
+      "caption": "Tracked golden-winged warblers fled a tornado outbreak more than a day early—possibly tipped off by low-frequency storm infrasound."
+    },
+    "Illustration 4: The cricket thermometer": {
+      "image": "chapter-17-04-cricket-thermometer.webp",
+      "alt": "Painted pale-green snowy tree cricket with raised wings chirping on a leaf beside a dual-scale Celsius and Fahrenheit thermometer illustrating Dolbear's law (1897): chirps in 8 seconds plus 5 for Celsius (~5–30°C), chirps in 15 seconds plus 40 for Fahrenheit (~40–85°F), and a blue zone below ~5°C (40°F) where crickets go quiet.",
+      "caption": "Cold-blooded, so it runs at the speed of the air—a thermometer for now, not a forecast."
+    },
+    "Visual Spread 17.12: The Folklore Scorecard": {
+      "image": "chapter-17-05-folklore-scorecard.webp",
+      "alt": "Four-column illustrated almanac scorecard grading traditional weather sayings into Strong (growing cumulus towers, 22° halo, mares' tails and mackerel sky, sudden cool gust, smell of rain, flipping leaves), Fair (red sky, low smoke, morning dew, pinecones and hair, low-flying swallows, east wind), Weak (aching joints, fish biting, calm before the storm), and Fails (groundhog's shadow ~35%, woolly bear bands, almanac long-range ~51%, counting stars in halo, cows lying down, cats washing ears, storm glass).",
+      "caption": "The question for every saying: what's happening in the air, and does it beat a guess?"
+    }
   }
 }
