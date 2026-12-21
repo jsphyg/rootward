@@ -1,0 +1,28 @@
+.algplot{padding:14px;background:#191f36;color:#f2f4ff;margin-block:18px;border:1px solid #444f72}
+.algplot svg{width:100%;max-height:330px;background:#11162a;display:block;margin:10px auto}
+.algplot output,.algplot b{color:#8be2ce;font-weight:600}
+.algplot b{float:right}
+.algplot input{display:block;width:100%;height:36px;accent-color:#8be2ce}
+.algplot p{color:#bdc7e0;font-size:14px;margin:0}
+.algpath{padding-block:12px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.algpath button,#algmap{border:1px solid var(--accent);color:var(--accent);background:var(--accent-soft);padding:10px 12px;font-size:14px}
+.algsearch{display:block;width:100%;font:inherit;color:var(--ink);background:var(--raise);border:1px solid var(--line2);padding:10px;margin:8px 0}
+.algroute .mi[hidden],.algroute .lvl[hidden]{display:none}
+.algroute .mi{min-height:42px}
+.algroute .lvl{overflow-wrap:anywhere}
+@media(min-width:881px){#algmap{display:none}}
+@media(max-width:880px){
+ .algmenu .shell main,.algmenu .return{display:none}
+ .algmenu nav.map{display:block}
+ .algweb:not(.algmenu) nav.map{display:none}
+ .algweb #backbtn{display:none}
+ .algweb header.top h1 small{font-size:11px}
+}
+.algweb{--bg:#11162a;--surface:#191f36;--raise:#232c47;--line:#303750;--line2:#444f72;--ink:#f2f4ff;--muted:#bdc7e0;--accent:#8be2ce;--warn:#ffb776;--accent-soft:#224043}
+.algweb header.top{background:#191f36;flex-wrap:nowrap}
+.algweb header.top h1{min-width:0}
+.algweb #pop{background:var(--raise)}
+.algweb #algmap{flex-shrink:0}
+.algweb .return{background:#412d24}
+.algweb .opt,.algweb .katex-display{overflow-x:auto}
+.algweb main{overflow-wrap:anywhere}

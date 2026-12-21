@@ -3,6 +3,9 @@
 # Run from the repository root:  sh build/publish-site.sh
 set -e
 python3 build/build.py --subject .
+python3 build/build.py --subject subjects/algebra
+mkdir -p docs/algebra
+cp subjects/algebra/dist/algebra.html docs/algebra/index.html
 python3 build/build.py --subject subjects/world-history
 python3 build/build.py --subject subjects/physics-astronomy
 python3 build/build.py --subject subjects/memorization

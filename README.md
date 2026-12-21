@@ -9,6 +9,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `engine/`: the page engine (one HTML template) and vendored KaTeX for math.
 - `build/`: the build script and checker. See `build/README.md`.
 - Repository root: the Calculus subject (`subject.md`, `concepts/`, `glossary.md`, `widgets/`).
+- `subjects/algebra/` covers foundations through Algebra II, with a path into precalculus.
 - `subjects/world-history/`: the World History subject (75 pages).
 - `subjects/physics-astronomy/`: the Physics and Astronomy subject (123 pages).
 - `subjects/memorization/`: Memorization (34 pages).
