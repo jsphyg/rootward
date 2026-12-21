@@ -228,7 +228,7 @@ def main():
                          "name": h2.group(1).strip() if h2 else "",
                          "words": words})
 
-    site_home = '<a href="../">Rootward</a>'
+    site_home = '<a href="../">Atlas</a>'
     for k, ch in enumerate(chapters):
         nav = f'<nav class="top">{site_home}<a href="./">{html.escape(title)}: contents</a></nav>'
         prev_l = f'<a href="{chapters[k-1]["slug"]}.html">&larr; {html.escape(chapters[k-1]["label"])}</a>' if k else "<span></span>"
