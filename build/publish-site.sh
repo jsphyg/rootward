@@ -15,6 +15,8 @@ cp subjects/physics-astronomy/dist/physics-and-astronomy.html docs/physics-astro
 python3 build/build_book.py --book subjects/weather-book --out docs/weather-book
 mkdir -p docs/banjo
 cp -R subjects/banjo/. docs/banjo/
+mkdir -p docs/roam
+cp -R subjects/roam/. docs/roam/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."

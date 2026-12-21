@@ -19,6 +19,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `project/originals/`: the first documents the project started from (rulebook, engine spec, concept list, prototype page).
 - `project/notes/`: the project's working notes (decisions, standing rules, how pages are built and published). Read `project/notes/MEMORY.md` first when picking the project back up.
 - `subjects/banjo/`: Banjo Practice Path, a standalone practice app copied to `docs/banjo/` during publication.
+- `subjects/roam/`: Roam interactive world atlas, copied to `docs/roam/` during publication.
 - `docs/`: the built site that GitHub Pages serves. Do not edit by hand.
 
 ## Picking the project back up
