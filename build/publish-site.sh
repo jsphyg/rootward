@@ -17,6 +17,8 @@ mkdir -p docs/banjo
 cp -R subjects/banjo/. docs/banjo/
 mkdir -p docs/roam
 cp -R subjects/roam/. docs/roam/
+mkdir -p docs/focus-timer
+cp -R subjects/focus-timer/. docs/focus-timer/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."
