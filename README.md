@@ -1,4 +1,4 @@
-# Rootward
+# Atlas
 
 The Learning Web: subjects written as small linked concept pages. Each page lists what you need to know first, so a reader can follow a gap back to its roots.
 
