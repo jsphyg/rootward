@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#122b27">
+  <meta name="description" content="Small, encouraging banjo lessons for five to ten minutes a day.">
+  <title>Banjo Practice Path</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body><a class="rootward" href="../">← Rootward</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#today" aria-label="Banjo Practice Path home"><svg width="34" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="23" r="10"/><path d="M9 26L31 4M27 4l5 5M6 23l6 6"/></svg>Banjo Practice Path</a>
+      <p class="side-kicker">A little playing goes a long way.</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item tuneOpen"><span>♮</span> Tuner</button>
+        <button class="nav-item active" data-view="today"><span>◉</span> Today</button>
+        <button class="nav-item" data-view="rolls"><span>♬</span> Rolls</button>
+        <button class="nav-item" data-view="guided"><span>♫</span> Skills</button>
+        <button class="nav-item" data-view="path"><span>▦</span> Lessons</button>
+        <button class="nav-item" data-view="progress"><span>◌</span> Progress</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="tiny-star">✳</span><p>No perfect sessions needed.<br>Just pick up where you left off.</p></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><svg width="34" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="23" r="10"/><path d="M9 26L31 4M27 4l5 5M6 23l6 6"/></svg>Banjo Practice Path</div><button class="tuneOpen">Tuner</button></header>
+      <div class="page-content">
+        <section class="view" id="view-rolls"></section>
+        <section class="view active" id="view-today" aria-labelledby="todayTitle">
+          <div class="day"><h1 id="todayTitle">Today</h1><span id="todayDate"></span></div><div class="hero-card">
+            <div class="hero-copy"><div class="hero-label">Daily practice &nbsp; / &nbsp; 5–10 min</div><h2 id="todayLessonTitle"></h2><p id="todayLessonDesc"></p><div class="hero-actions"><button class="primary-btn" id="startToday">Start practice &nbsp; →</button><button class="text-btn" id="resumeBtn">Resume</button></div></div>
+            <img class="instrument" src="banjo.svg" alt="">
+          </div>
+          <section class="song-card" aria-labelledby="songTodayTitle">
+            <div>
+              <h2 id="songTodayTitle"><small>Song practice</small>Twinkle, Twinkle, Little Star</h2>
+              <p id="songTodayStatus"></p>
+            </div>
+            <div class="song-actions">
+              <button class="primary-btn" type="button" id="songTodayNext"></button>
+              <button class="secondary-btn" type="button" data-goto="path">Milestones</button>
+            </div>
+          </section>
+          <details class="plan"><summary>Practice plan · 7 min</summary><div class="plan-grid" id="todayPlan"></div>
+          <div class="quiet-card next-card"><div><span class="card-icon">▤</span><h3>Coming up next</h3><p id="nextUp"></p></div><button class="inline-link" data-goto="path">See lesson path</button></div></details>
+        </section>
+
+        <section class="view" id="view-guided" aria-labelledby="guidedTitle">
+          <div class="eyebrow"><span class="line"></span> PLAY ALONG, ONE STEP AT A TIME</div><h1 id="guidedTitle">Choose a <em>technique.</em></h1><p class="intro">Choose a technique, then follow just the step in front of you.</p>
+          <div class="guided-layout"><div class="technique-panel"><h2>Choose a technique</h2><div id="techniqueList" class="technique-list"></div></div><div class="lesson-panel"><div class="lesson-top"><span class="lesson-category" id="lessonCategory"></span><span class="soft-pill" id="stepCount"></span></div><h2 id="lessonTitle"></h2><p id="lessonIntro"></p><div class="audio-guide"><div><strong>Hear how it goes</strong><p>Listen once, then try it at your own pace.</p></div><div class="audio-actions"><button class="secondary-btn" id="playExample" type="button">▶ Play example</button><button class="secondary-btn" id="playSlow" type="button">▶ Play slower</button><button class="audio-stop" id="stopExample" type="button" aria-label="Stop example" hidden>■</button></div><span id="audioStatus" role="status"></span></div><div class="diagram-wrap"><div id="diagram"></div><p id="diagramCaption"></p></div><div class="step-card"><div class="step-label" id="stepLabel"></div><h3 id="stepTitle"></h3><p id="stepBody"></p><div class="step-controls"><button class="secondary-btn" id="prevStep">Previous</button><button class="primary-btn" id="nextStep">Next step</button></div></div><p class="audio-credit">Sound guide uses recordings from a real five-string Kay banjo by Gary Campion, with an SFZ conversion by S. Christian Collins. <a href="https://github.com/sfzinstruments/FlameStudios.Kay5StringBanjo" target="_blank" rel="noopener noreferrer">Source and license</a> (GPL-3.0-or-later). Rolls and chords combine recorded notes; slides, hammer-ons, and pull-offs demonstrate pitch and timing.</p><div class="lesson-complete" id="lessonComplete" hidden><div class="complete-icon">✓</div><h3>Nice work. You showed up.</h3><p>Mark this lesson done, or repeat it whenever you like.</p><button class="primary-btn" id="markComplete">Mark lesson complete</button><button class="text-btn" id="repeatLesson">Practice it again</button></div></div></div>
+        </section>
+
+        <section class="view" id="view-path" aria-labelledby="pathTitle"><div class="eyebrow"><span class="line"></span> GROW AT YOUR OWN PACE</div><h1 id="pathTitle">Your lesson <em>path.</em></h1><p class="intro">A gentle sequence from first sounds to familiar banjo moves. You can revisit any lesson at any time.</p><section class="song-card song-roadmap" aria-labelledby="songPathTitle">
+          <div>
+            <h2 id="songPathTitle">Twinkle, Twinkle, Little Star</h2>
+            <p>Play the whole melody in open G tuning, one note at a time. Start with four notes and build up to the full song. You can hear the finished version anytime.</p>
+            <p id="songPathStatus"></p>
+            <button class="primary-btn" type="button" data-song="twinkle-full">Hear or try the full tune</button>
+          </div>
+          <ol id="songMilestones"></ol>
+        </section><button class="secondary-btn" data-goto="rolls">Practice song backup · Rolls &amp; techniques</button><div class="path-stats"><div><strong id="pathDone">0</strong><span>lessons explored</span></div><div><strong id="pathTotal">0</strong><span>small lessons</span></div></div><div id="lessonPath" class="lesson-path"></div></section>
+
+        <section class="view" id="view-progress" aria-labelledby="progressTitle"><div class="eyebrow"><span class="line"></span> EVERY MINUTE COUNTS</div><h1 id="progressTitle">Your <em>progress.</em></h1><p class="intro">A record of showing up, with space for what you noticed along the way.</p><div class="progress-grid"><div class="metric"><span>Sessions</span><strong id="sessionCount">0</strong><small>Every start counts</small></div><div class="metric"><span>Minutes practiced</span><strong id="minuteCount">0</strong><small>At your own pace</small></div><div class="metric"><span>Lessons completed</span><strong id="completedCount">0</strong><small>Repeat any time</small></div></div><div class="notes-layout"><div class="notes-card"><div class="eyebrow muted">AFTER PRACTICE</div><h2>What did you notice?</h2><p>One word is enough. Your notes stay on this device.</p><label for="easyNote">What felt easy?</label><textarea id="easyNote" rows="2" placeholder="A sound, a shape, or a small win..."></textarea><label for="confusingNote">What felt confusing?</label><textarea id="confusingNote" rows="2" placeholder="Something to slow down next time..."></textarea><label for="repeatNote">Worth repeating?</label><textarea id="repeatNote" rows="2" placeholder="A move you'd like to try again..."></textarea><button class="primary-btn" id="saveNotes">Save today's notes</button><span id="saveMessage" role="status"></span></div><div class="notes-history"><h2>Your recent notes</h2><div id="notesList"></div></div></div></section>
+      </div>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button data-view="today" class="active">Today</button><button data-view="rolls">Rolls</button><button data-view="guided">Skills</button><button data-view="path">Path</button><button data-view="progress">Notes</button></nav>
+  <script src="app.js"></script>
+  <script src="tuner.js"></script>
+</body>
+</html>

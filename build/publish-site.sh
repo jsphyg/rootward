@@ -13,6 +13,8 @@ cp dist/calculus.html docs/calculus/index.html
 cp subjects/world-history/dist/world-history.html docs/world-history/index.html
 cp subjects/physics-astronomy/dist/physics-and-astronomy.html docs/physics-astronomy/index.html
 python3 build/build_book.py --book subjects/weather-book --out docs/weather-book
+mkdir -p docs/banjo
+cp -R subjects/banjo/. docs/banjo/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."
