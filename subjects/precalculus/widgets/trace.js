@@ -6,7 +6,7 @@ LW.widget("trace", function(el, lw, args){
   const svg = el.querySelector("svg"), sl = [...el.querySelectorAll("input")], outs = el.querySelectorAll("output"), read = el.querySelector(".read"), [a,b,c,d] = C.r, k = Math.min(376/(b-a), 206/(d-c)), X = x => 12+(x-a)*k, Y = y => 218-(y-c)*k;
   function draw(){
     let t = +sl[0].value, p = C.p, end = C.t[1]; const A = K === "throw" ? +sl[1].value*Math.PI/180 : 0, V = 24.5;
-    if (K === "throw") { p = t => [V*Math.cos(A)*t, V*Math.sin(A)*t-4.9*t*t]; end = V*Math.sin(A)/4.9; outs[1].textContent = sl[1].value+"°"; t = Math.min(t,end); }
+    if (K === "throw") { p = t => [V*Math.cos(A)*t, V*Math.sin(A)*t-4.9*t*t]; end = V*Math.sin(A)/4.9; outs[1].textContent = sl[1].value+"°"; sl[0].max = (Math.ceil(end*20)/20).toFixed(2); t = Math.min(+sl[0].value,end); }
     const [x,y] = p(t); let g = "", w = ""; for (let i=0;i<=200;i++) { const q = p(end*i/200), s = X(q[0]).toFixed(1)+" "+Y(q[1]).toFixed(1); g += (i ? "L" : "M")+s; const q2 = p(t*i/200); w += (i ? "L" : "M")+X(q2[0]).toFixed(1)+" "+Y(q2[1]).toFixed(1); }
     let h = `<path class="ax" fill="none" d="M${X(a)} ${Y(0)}H${X(b)}M${X(0)} ${Y(c)}V${Y(d)}"/>`;
     const s = K === "throw" ? 20 : 2; for (let i=s;i<=b;i+=s) h += `<text class="mt" x="${X(i)}" y="${Y(0)+16}" text-anchor="middle">${i}</text>`; for (let i=K === "throw" ? 10 : s;i<=d-.5;i+=K === "throw" ? 10 : s) h += `<text class="mt" x="${X(0)-5}" y="${Y(i)+4}" text-anchor="end">${i}</text>`;
