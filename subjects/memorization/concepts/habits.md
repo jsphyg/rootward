@@ -9,6 +9,7 @@ check:
   options: ["I will remember later", "I should pack more often", "When I shut my laptop I will pack the charger"]
   answer: 2
   why: A specific event tells you when to start the action.
+  explain: ["“Later” names no moment.", "“More often” says how much, not when.", "Shutting the laptop is a clear event that starts the action."]
 ---
 
 ## Choose a moment to act
@@ -32,4 +33,35 @@ title: Bring a reusable bag
 :::practice
 q: Choose a prompt for putting a book back in your backpack.
 answer: When I finish reading at my desk, I will put the book in the bag beside me.
+:::
+
+:::drill
+type: pairs
+show: 3
+max: 6
+task: Picture each plan happening. Then give the action when you meet the trigger.
+pair: When I shut my laptop, I will = pack the charger|pack charger
+pair: When I clear breakfast, I will = check the soil|check soil
+pair: When I pick up my keys, I will = take a bag|take the bag|take reusable bag|bring a bag
+pair: When I finish reading, I will = put the book in my bag|put the book in the bag|put book in bag|pack the book
+pair: When I put the kettle on, I will = stretch
+pair: When I lock the front door, I will = check my wallet|check wallet
+pair: When I plug in my phone, I will = set the alarm|set alarm
+:::
+
+:::problems
+q: Improve “I will exercise more.”
+answer: “When I get home on Monday, I will walk for ten minutes.”
+
+q: Where should you rehearse the plan?
+answer: Where the trigger happens, or picturing that place.
+
+q: Your routine changes and breakfast moves. What do you do?
+answer: Move the plan to a new trigger.
+
+q: Why must the moment be one when you can act?
+answer: A reminder you cannot act on gets ignored.
+
+q: Make an if-then plan for taking out the bins.
+answer: “When I finish dinner on Tuesday, I will take out the bins.”
 :::

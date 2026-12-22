@@ -9,6 +9,7 @@ check:
   options: ["No, a word changed", "Yes, the idea survived", "Yes, the length matches"]
   answer: 0
   why: Exact recall requires the original words in their original order.
+  explain: ["“Went” keeps the idea but is not the word that was written.", "Exact means the same words, not only the same idea.", "The same number of words can still hold a wrong one."]
 ---
 
 ## Fade the hints
@@ -32,4 +33,33 @@ title: Learn a line exactly
 :::practice
 q: Make initials for “We sailed past the old stone wall.” Say it unaided.
 answer: W S P T O S W. Check for “the” and both adjectives in order.
+:::
+
+:::drill
+type: exact
+task: Read the line, note the first letter of each word, then hide it and type it word for word. Capitals and punctuation are ignored.
+line: The moon rose over the hill
+line: A bird sings before the sun rises
+line: We sailed past the old stone wall
+line: Every small step carried us nearer to the sea
+line: The kettle hums while the morning is still grey
+line: Leave the lamp lit until the last boat is in
+line: She counted the windows and then she counted them again
+:::
+
+:::problems
+q: Initials for “Rain fell on the roof”.
+answer: R F O T R.
+
+q: Why practise across the break between phrases?
+answer: The join is where recall often stops.
+
+q: You wrote “a” for “the”. Is it exact?
+answer: No.
+
+q: What should you do after a session with initials?
+answer: Say the line with nothing written at all.
+
+q: Split “To begin is easy but to finish takes patience” into two phrases.
+answer: “To begin is easy” and “but to finish takes patience”.
 :::

@@ -9,6 +9,7 @@ check:
   options: ["Apple to bicycle", "Umbrella to piano", "Bicycle to elephant"]
   answer: 2
   why: Repair the first missing transition by connecting the last correct item to the missing one.
+  explain: ["That pair came before the gap, and you got through it.", "That link is later in the list. Fix the first break before looking further.", "The break is where you left bicycle and failed to reach elephant."]
 ---
 
 ## Build the chain
@@ -37,4 +38,48 @@ title: Carry five words in order
 q: Connect these five items. Hide the list and say them in order before you reveal the answer.
 study: **Candle · Boat · Lemon · Drum · Key**
 answer: **Candle → boat → lemon → drum → key.** Check every position. A candle lights a boat. The boat carries a lemon. The lemon bounces on a drum. The drum spits out a key.
+:::
+
+:::drill
+type: order
+show: 5
+max: 10
+task: Build a chain: make each thing do something to the next. Then hide the list and type it back in order.
+item: apple
+item: bicycle
+item: elephant
+item: umbrella
+item: piano
+item: candle
+item: boat
+item: lemon
+item: drum
+item: key
+item: hammer
+item: turtle
+item: ladder
+item: teapot
+item: scarf
+item: cactus
+item: bucket
+item: violin
+item: pumpkin
+item: anchor
+:::
+
+:::problems
+q: How many links does a chain of six items need?
+answer: Five.
+
+q: In cup, sock, pear you forget sock. What two things can you no longer reach by chaining?
+answer: Sock and everything after it, here the pear.
+
+q: Chain these: hat, fish, lamp.
+answer: A hat scoops up a fish. The fish flicks on a lamp.
+
+q: Should you rehearse the whole list after fixing one link?
+answer: Yes. A full run shows the repaired link joins the rest.
+
+q: What is a chain poor at?
+answer: Jumping straight to an item by its number. Use pegs or a numbered route for that.
 :::

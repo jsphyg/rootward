@@ -9,6 +9,7 @@ check:
   options: ["Wait a month immediately", "Try a shorter gap after correction", "Stop checking answers"]
   answer: 1
   why: Choose a gap that gives you a chance to recall the corrected answer.
+  explain: ["A longer gap makes repeated forgetting worse.", "A shorter gap gives you a fair chance to succeed, and then you can lengthen it.", "Without checking you would not know whether you were right."]
 ---
 
 ## Adjust the next gap
@@ -32,4 +33,36 @@ title: Schedule a new name
 :::practice
 q: A word comes back easily after one day. Suggest the next test.
 answer: Try two or three days later if time allows. Shorten the gap if the next attempt fails.
+:::
+
+:::drill
+type: pairs
+show: 4
+max: 8
+task: Read these once, then answer. After saving your score, come back when the review is due and answer from memory.
+pair: Capital of Peru = Lima
+pair: Capital of Kenya = Nairobi
+pair: Capital of Norway = Oslo
+pair: Capital of Thailand = Bangkok
+pair: Capital of Egypt = Cairo
+pair: Capital of Cuba = Havana
+pair: Capital of Ghana = Accra
+pair: Capital of Chile = Santiago
+:::
+
+:::problems
+q: You recalled it easily after three days. Lengthen or shorten the gap?
+answer: Lengthen it.
+
+q: You missed it. What happens next?
+answer: Check the answer and try again sooner.
+
+q: Is there one perfect schedule?
+answer: No. It depends on your results and how long you need the information.
+
+q: Why not repeat ten times in one minute?
+answer: The answer is still fresh, so it shows little about later.
+
+q: An exam is in four days. Can a gap be a month?
+answer: No. Review within the time you have.
 :::

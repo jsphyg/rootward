@@ -9,6 +9,7 @@ check:
   options: ["Every syllable at once", "Only the section number", "One main point"]
   answer: 2
   why: One useful image can prompt an idea you can phrase several ways.
+  explain: ["Every syllable is for exact wording, not a flexible talk.", "A number says where you are, but not what to say.", "One idea per stop, which you then put in your own words."]
 ---
 
 ## One scene per point
@@ -32,4 +33,36 @@ title: Explain a community garden plan
 :::practice
 q: Plan a talk on fixing a leaky tap with a problem, solution and result.
 answer: At three stops try a puddle, a wrench and a dry floor. Explain each without reciting a script.
+:::
+
+:::drill
+type: order
+ask: positions
+show: 4
+max: 7
+task: These are the points of a short talk about a community garden. Place each on a stop of a walk, then recall them by position.
+item: need
+item: proposal
+item: site
+item: cost
+item: volunteers
+item: timetable
+item: invitation
+:::
+
+:::problems
+q: What goes at each stop?
+answer: One main point as an image.
+
+q: How do you practise wording without a script?
+answer: Say each point twice in different words.
+
+q: A question interrupts at point three. How do you get back?
+answer: Go to the third stop.
+
+q: A figure must be exact. What do you do?
+answer: Memorise it separately.
+
+q: Give an image for “the budget”.
+answer: A piggy bank cracked open on the bench.
 :::

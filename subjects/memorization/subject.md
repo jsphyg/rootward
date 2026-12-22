@@ -6,8 +6,10 @@ start: list
 storage: learning-web-memorization-v1
 plan: concept-list.md
 intro_page: list
+review: yes
+practice_sets: yes
 ---
 
-**Start with five words.** Open **Try it yourself** after the example. Hide the list and say it in order. If a link breaks, visit the idea you need and use the orange **Return** bar to come back.
+**Start with five words.** Go to **Memory drill** after the example. Study the list, hide it and type it back. If a link breaks, visit the idea you need and use the orange **Return** bar to come back.
 
 Use the map to explore other skills. Tap an underlined word for a quick definition.
