@@ -6,8 +6,8 @@ big: The power an electrical device uses is its voltage times its current; combi
 recap: Electric power is $P = IV$, in watts. Using Ohm's law, it can also be written $P = I^2R$ or $P = \dfrac{V^2}{R}$. Energy used is power × time; electricity companies charge per kilowatt-hour (kWh), 1000 W for one hour. Power lines carry current at very high voltages because, for the same power, the current is smaller, and the heat lost in the wires ($I^2R$) is far smaller.
 check:
   q: A heater runs on 230 V and draws 5 A. What is its power?
-  options: ["1150 W", "46 W", "235 W", "0.022 W"]
-  answer: 0
+  options: ["46 W", "1150 W", "235 W", "0.022 W"]
+  answer: 1
   why: $P = IV = 5 \times 230 = 1150$ W. 46 is $\frac{V}{I}$, which is the resistance in ohms. 235 adds them. 0.022 divides current by voltage.
 ---
 

@@ -6,8 +6,8 @@ big: Every mass pulls every other mass, with a force that grows with both masses
 recap: Newton's law of gravitation: $F = \dfrac{Gm_1m_2}{r^2}$, where r is the distance between the centres and $G = 6.67 \times 10^{-11}$ N·m²/kg². Double either mass and the force doubles; double the distance and it drops to a quarter (an inverse-square law). The pull is equal on both objects. At a planet's surface it gives $g = \dfrac{GM}{R^2}$.
 check:
   q: Two moons pull on each other with some force. If the distance between them tripled, what would the force become?
-  options: ["one ninth as big", "one third as big", "9 times as big", "one sixth as big"]
-  answer: 0
+  options: ["one third as big", "9 times as big", "one sixth as big", "one ninth as big"]
+  answer: 3
   why: The force goes as $\frac{1}{r^2}$, so 3 times the distance gives $\frac{1}{3^2} = \frac{1}{9}$ of the force. One third forgets to square. 9 times has it the wrong way up: further apart means weaker. One sixth doubles the 3 instead of squaring it.
 ---
 

@@ -6,8 +6,8 @@ big: The definite integral is the exact signed area under a curve between two in
 recap: $\displaystyle\int_a^b f(x)\,dx$ is the limit of the Riemann sums for f from a to b, as the number of strips grows without end. It equals the area above the x-axis minus the area below it. Useful facts: $\int_a^a f\,dx = 0$, swapping a and b flips the sign, integrals over touching stretches add, and sums and constant multiples split apart.
 check:
   q: What is $\displaystyle\int_0^4 x\,dx$?
-  options: ["8", "16", "4"]
-  answer: 0
+  options: ["16", "4", "8"]
+  answer: 2
   why: The region under $y = x$ from 0 to 4 is a triangle with base 4 and height 4. Its area is $\frac{1}{2} \cdot 4 \cdot 4 = 8$. 16 forgets the half: it is the whole square. 4 is the height at the end, not an area.
 ---
 

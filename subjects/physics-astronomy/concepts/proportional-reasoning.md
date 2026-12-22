@@ -6,8 +6,8 @@ big: Many laws of physics say how one quantity changes when another changes, so 
 recap: In direct proportion ($y = kx$), doubling x doubles y. In inverse proportion ($y = \dfrac{k}{x}$), doubling x halves y. In an inverse-square law ($y = \dfrac{k}{x^2}$), doubling x makes y a quarter as big. If x is multiplied by some factor, y is multiplied by that factor raised to the matching power.
 check:
   q: The brightness of a lamp follows an inverse-square law with distance. You move twice as far away. How bright does it look now?
-  options: ["A quarter as bright", "Half as bright", "Twice as bright", "Four times as bright"]
-  answer: 0
+  options: ["Half as bright", "A quarter as bright", "Twice as bright", "Four times as bright"]
+  answer: 1
   why: Inverse-square means $\text{brightness} = \dfrac{k}{d^2}$. Doubling d makes $d^2$ four times bigger, and dividing by something four times bigger gives a quarter. Half would be a plain inverse law, without the square. Twice and four times have the direction wrong: moving away makes a lamp dimmer, not brighter.
 ---
 

@@ -6,8 +6,8 @@ big: The Ottoman Turks built a Muslim empire that captured Constantinople in 145
 recap: The Ottoman Empire began around 1300 in Anatolia under a Turkish leader named Osman. It spread into the Balkans in the 1300s and, under Mehmed II, captured Constantinople in 1453, ending the Byzantine Empire. Under Suleiman the Magnificent in the 1500s it reached its height, ruling from Hungary to Egypt and Arabia. It used gunpowder weapons, elite Janissary soldiers and a system that let Christians and Jews run their own communities. It slowly weakened after 1700 and ended after the First World War.
 check:
   q: Why was 1453 a turning point?
-  options: ["The Ottomans captured Constantinople, ending the Byzantine Empire.", "The Ottomans were driven out of Europe for good.", "The Ottoman Empire was founded by Osman.", "The Ottomans converted to Christianity."]
-  answer: 0
+  options: ["The Ottomans were driven out of Europe for good.", "The Ottomans captured Constantinople, ending the Byzantine Empire.", "The Ottoman Empire was founded by Osman.", "The Ottomans converted to Christianity."]
+  answer: 1
   why: In 1453 Sultan Mehmed II took Constantinople, which became the Ottoman capital. The empire had been founded about 150 years earlier, and it stayed in Europe for centuries after.
 ---
 

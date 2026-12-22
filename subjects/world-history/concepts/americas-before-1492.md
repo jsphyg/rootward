@@ -6,8 +6,8 @@ big: Cut off from the rest of the world, the peoples of the Americas built their
 recap: The Americas developed separately from Asia, Africa and Europe for thousands of years. In Mesoamerica, the Maya built city-states with writing and astronomy, and the Aztecs built a tribute empire around their capital, Tenochtitlan. In the Andes, the Inca ruled a huge empire, linked by roads and run with knotted-cord records called quipu.
 check:
   q: Which of these is true of the Inca Empire?
-  options: ["It kept records with knotted cords called quipu.", "It was conquered by the Aztecs.", "Its capital was Tenochtitlan.", "It was in Mexico."]
-  answer: 0
+  options: ["It was conquered by the Aztecs.", "Its capital was Tenochtitlan.", "It was in Mexico.", "It kept records with knotted cords called quipu."]
+  answer: 3
   why: The Inca had no writing, so they recorded numbers, and perhaps more, with knotted cords. The Inca lived in the Andes of South America, far from the Aztecs, and never fought them. Tenochtitlan, in Mexico, was the Aztec capital.
 ---
 

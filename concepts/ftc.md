@@ -6,8 +6,8 @@ big: Areas and slopes are two sides of one coin. The rate at which area builds u
 recap: Part 1: if $A(x) = \int_a^x f(t)\,dt$ is the area so far, then $A'(x) = f(x)$. Part 2: if F is any antiderivative of f, then $\int_a^b f(x)\,dx = F(b) - F(a)$. Integrals and derivatives undo each other.
 check:
   q: What is $\displaystyle\int_1^3 2x\,dx$?
-  options: ["8", "4", "9"]
-  answer: 0
+  options: ["4", "9", "8"]
+  answer: 2
   why: An antiderivative of $2x$ is $x^2$. So the integral is $3^2 - 1^2 = 9 - 1 = 8$. 4 treats $2x$ as if it were the constant 2: $2 \times (3 - 1)$. 9 is $F(3)$ alone, forgetting to subtract $F(1)$.
 ---
 

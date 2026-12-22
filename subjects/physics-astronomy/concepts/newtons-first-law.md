@@ -6,8 +6,8 @@ big: An object keeps doing what it is already doing, staying still or moving in 
 recap: Newton's first law: if the net force on an object is zero, it stays at rest, or keeps moving at a constant velocity (same speed, same direction). This resistance to change is called inertia, and mass measures how much an object has. A force is needed to change motion, not to keep it going.
 check:
   q: A hockey puck slides across perfectly smooth ice at a steady 5 m/s. What net force is needed to keep it moving?
-  options: ["None", "A small forward force", "5 N forward", "A force equal to its weight"]
-  answer: 0
+  options: ["A small forward force", "5 N forward", "A force equal to its weight", "None"]
+  answer: 3
   why: With no friction, nothing slows the puck, so it keeps its velocity on its own. A net force would change its velocity. "A small forward force" is the everyday belief that motion needs a push; on rough ground that push only cancels friction. 5 N mixes up a speed with a force. Its weight is balanced by the ice pushing up and has nothing to do with keeping it moving.
 ---
 

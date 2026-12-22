@@ -6,8 +6,8 @@ big: Optimization means finding the best possible value: the biggest area, the l
 recap: To find the largest or smallest value of f on a closed interval, check the critical points inside it and both endpoints, and compare the values. For a word problem, write the quantity to optimize as a function of one variable, using the problem's limits to get rid of the others. Then find its critical points, check them, and answer the question that was asked.
 check:
   q: To find the largest value of f on the closed interval from a to b, which inputs must you check?
-  options: ["The critical points inside the interval, and both endpoints", "Only the critical points", "Only the endpoints"]
-  answer: 0
+  options: ["Only the critical points", "Only the endpoints", "The critical points inside the interval, and both endpoints"]
+  answer: 2
   why: The largest value happens either at a turning point inside the interval or at one of its ends. A critical point finds the turning points but misses an end where the graph is still climbing. The endpoints alone miss a peak in the middle. So check both kinds, and compare.
 ---
 

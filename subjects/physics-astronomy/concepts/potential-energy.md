@@ -6,8 +6,8 @@ big: Lifting something stores energy in its height, $mgh$, which it can give bac
 recap: Gravitational potential energy is $PE = mgh$, where m is the mass, g = 9.8 m/s² and h is the height above a chosen zero level. It equals the work done lifting the object at a steady speed. Only changes in height matter, and the path does not: a ramp and a ladder to the same height store the same energy.
 check:
   q: You lift a 2 kg bag from the floor onto a shelf 1.5 m up. How much potential energy does it gain?
-  options: ["29.4 J", "3 J", "14.7 J", "19.6 J"]
-  answer: 0
+  options: ["3 J", "14.7 J", "19.6 J", "29.4 J"]
+  answer: 3
   why: $PE = mgh = 2 \times 9.8 \times 1.5 = 29.4$ J. 3 J multiplies mass by height and leaves out g. 14.7 J halves the answer, as if it were kinetic energy. 19.6 J is the bag's weight in newtons, which would be the energy for a 1 m lift.
 ---
 

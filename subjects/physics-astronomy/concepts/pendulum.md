@@ -6,8 +6,8 @@ big: A pendulum making small swings is in simple harmonic motion, with a period 
 recap: For small swings, a pendulum's period is $T = 2\pi\sqrt{\dfrac{L}{g}}$, where L is the length from the pivot to the centre of the bob. The mass and (for small swings) the size of the swing do not matter. Four times the length gives twice the period. Timing a pendulum is a simple way to measure g.
 check:
   q: What is the period of a pendulum 1 m long, on Earth?
-  options: ["about 2.0 s", "about 6.28 s", "about 0.32 s", "about 0.5 s"]
-  answer: 0
+  options: ["about 6.28 s", "about 0.32 s", "about 0.5 s", "about 2.0 s"]
+  answer: 3
   why: $T = 2\pi\sqrt{\frac{L}{g}} = 2\pi\sqrt{\frac{1}{9.8}} \approx 2\pi \times 0.319 \approx 2.0$ s. 6.28 s leaves out g. 0.32 s leaves out the $2\pi$. 0.5 is the frequency in hertz, one swing per 2 seconds.
 ---
 

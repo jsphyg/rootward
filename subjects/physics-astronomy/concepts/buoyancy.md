@@ -6,8 +6,8 @@ big: A fluid pushes up on anything in it with a force equal to the weight of the
 recap: Archimedes' principle: the upward buoyant force (upthrust) equals the weight of fluid displaced, $F_b = \rho_{\text{fluid}} V_{\text{displaced}}\, g$. An object less dense than the fluid floats, sinking until it displaces its own weight of fluid; the fraction under the surface is $\dfrac{\rho_{\text{object}}}{\rho_{\text{fluid}}}$. An object denser than the fluid sinks, but still feels the upthrust, so it seems lighter.
 check:
   q: A 0.002 m³ block is held completely under water. How big is the buoyant force on it?
-  options: ["19.6 N", "2 N", "0.0196 N", "It depends on what the block is made of"]
-  answer: 0
+  options: ["2 N", "0.0196 N", "19.6 N", "It depends on what the block is made of"]
+  answer: 2
   why: It displaces 0.002 m³ of water, with mass $1000 \times 0.002 = 2$ kg and weight $2 \times 9.8 = 19.6$ N. That is the upthrust. 2 N leaves out g. 0.0196 N forgets the water's density. The material does not matter for the upthrust, only the volume of water pushed aside; the material decides whether the block then floats or sinks.
 ---
 

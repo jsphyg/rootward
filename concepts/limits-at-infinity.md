@@ -6,8 +6,8 @@ big: A limit at infinity asks where a function's output settles as x gets bigger
 recap: $\displaystyle\lim_{x \to \infty} f(x) = L$ means $f(x)$ gets as close to L as you like once x is large enough. The line $y = L$ is then a {{asymptote|horizontal asymptote}}. For a fraction of polynomials, divide every term by the highest power of x on the bottom.
 check:
   q: What is $\displaystyle\lim_{x \to \infty} \frac{3x^2 + 1}{x^2 - 5}$?
-  options: ["3", "It grows without end", "0", "$-\tfrac{1}{5}$"]
-  answer: 0
+  options: ["It grows without end", "0", "$-\tfrac{1}{5}$", "3"]
+  answer: 3
   why: For huge x, the $x^2$ terms swamp the plain numbers, so the fraction acts like $\frac{3x^2}{x^2} = 3$. "Grows without end" looks only at the top, but the bottom grows just as fast. 0 would need the bottom to grow faster. $-\tfrac{1}{5}$ is what you get by plugging in $x = 0$, which has nothing to do with large x.
 ---
 

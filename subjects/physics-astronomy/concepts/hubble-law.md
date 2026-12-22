@@ -6,8 +6,8 @@ big: Distant galaxies are all moving away from us, and the further away they are
 recap: Hubble's law: a galaxy's recession speed is proportional to its distance, $v = H_0 d$. The Hubble constant $H_0$ is about 70 km/s per megaparsec (Mpc, a million parsecs). Galaxies are not flying through space away from us; space between them is stretching, carrying them apart, and every galaxy sees the same pattern, so there is no centre. The stretching also stretches light, which causes the redshift. Since $v = H_0 d$, every galaxy took the same time, $\dfrac{1}{H_0}$, to reach its distance, about 14 billion years. Hubble's law also gives distances: measure a galaxy's redshift, and $d = \dfrac{v}{H_0}$.
 check:
   q: A galaxy recedes at 7000 km/s. With $H_0$ = 70 km/s/Mpc, how far away is it?
-  options: ["100 Mpc", "490,000 Mpc", "0.01 Mpc", "7000 Mpc"]
-  answer: 0
+  options: ["490,000 Mpc", "0.01 Mpc", "7000 Mpc", "100 Mpc"]
+  answer: 3
   why: $d = \dfrac{v}{H_0} = \dfrac{7000}{70} = 100$ Mpc. 490,000 multiplies instead of dividing. 0.01 divides the wrong way round. 7000 uses the speed as the distance.
 ---
 

@@ -6,8 +6,8 @@ big: In every direction, the sky glows faintly with microwaves: the leftover lig
 recap: For its first 380,000 years, the universe was a hot glowing fog: light kept bouncing off free electrons. When it cooled to about 3000 K, electrons joined nuclei into atoms and the light flew free. That light still fills the universe. The expansion has since stretched its wavelengths about 1100 times, so it now matches a blackbody at 2.725 K, peaking at about 1 mm, in microwaves. It was discovered by accident in 1965 by Arno Penzias and Robert Wilson. It is almost perfectly even in every direction, but has tiny ripples, about 1 part in 100,000, showing where matter was slightly denser; gravity grew these into galaxies. The CMB is the strongest evidence for the Big Bang.
 check:
   q: The CMB was released at about 3000 K and is now 2.7 K. By how much has the universe stretched since?
-  options: ["about 1100 times", "about 3000 times", "about 2.7 times", "it has not stretched; the light cooled down"]
-  answer: 0
+  options: ["about 3000 times", "about 1100 times", "about 2.7 times", "it has not stretched; the light cooled down"]
+  answer: 1
   why: Stretching lengthens wavelengths, and a blackbody's peak wavelength goes as $\frac{1}{T}$, so the temperature falls in step with the stretch: $\frac{3000}{2.7} \approx 1100$. 3000 just takes the starting temperature. 2.7 takes today's. Light does not cool like a hot object: its temperature drops only because its wavelengths stretch.
 ---
 

@@ -6,8 +6,8 @@ big: An inverse function undoes another function. It takes each output back to t
 recap: The {{inverse|inverse}} of f, written $f^{-1}$, undoes f. If $f(3) = 7$, then $f^{-1}(7) = 3$. Doing f and then $f^{-1}$ gets you back where you started: $f^{-1}(f(x)) = x$.
 check:
   q: Let $f(x) = 2x + 6$. What is $f^{-1}(10)$?
-  options: ["2", "26", "$\tfrac{1}{26}$", "$-1$"]
-  answer: 0
+  options: ["26", "$\tfrac{1}{26}$", "2", "$-1$"]
+  answer: 2
   why: Undo f's steps in reverse order. f doubles, then adds 6. So take away 6, then halve: $(10 - 6) \div 2 = 2$. Check: $f(2) = 10$. Getting 26 means f was used, not undone. Getting $\tfrac{1}{26}$ means $f^{-1}$ was read as "one over f", which it is not. Getting $-1$ means the steps were undone in the wrong order: halve first, then take away 6.
 ---
 

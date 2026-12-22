@@ -6,8 +6,8 @@ big: Power is how fast work is done or energy is transferred, in joules per seco
 recap: Power is $P = \dfrac{W}{t}$, the work done (or energy transferred) divided by the time taken. The unit is the watt: 1 W = 1 J/s. For a force F pushing something along at a speed v, $P = Fv$. A kilowatt-hour is the energy of 1000 W for one hour, 3.6 million joules.
 check:
   q: A motor does 6000 J of work in 20 s. What is its power?
-  options: ["300 W", "120,000 W", "0.0033 W", "6000 W"]
-  answer: 0
+  options: ["120,000 W", "0.0033 W", "6000 W", "300 W"]
+  answer: 3
   why: $P = \dfrac{W}{t} = \dfrac{6000}{20} = 300$ W. 120,000 W multiplies instead of dividing. 0.0033 W divides the wrong way round. 6000 W is the work, ignoring the time.
 ---
 

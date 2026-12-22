@@ -6,8 +6,8 @@ big: Nearby stars seem to shift slightly against far-away ones as the Earth goes
 recap: Parallax is the apparent shift of a nearby object against a distant background when you view it from two places. As the Earth moves from one side of its orbit to the other, nearby stars shift. The parallax angle p is half the total shift, the angle that 1 AU makes at the star. Distance in parsecs is $d = \dfrac{1}{p}$, with p in arcseconds. A star with a parallax of 1″ is 1 parsec away; all real stars have parallaxes smaller than 1″.
 check:
   q: A star has a parallax of 0.1″. How far away is it?
-  options: ["10 parsecs", "0.1 parsecs", "100 parsecs", "1 parsec"]
-  answer: 0
+  options: ["0.1 parsecs", "100 parsecs", "10 parsecs", "1 parsec"]
+  answer: 2
   why: $d = \dfrac{1}{p} = \dfrac{1}{0.1} = 10$ pc. 0.1 pc uses the parallax as the distance. 100 pc squares the 10. 1 pc would need a parallax of 1″.
 ---
 

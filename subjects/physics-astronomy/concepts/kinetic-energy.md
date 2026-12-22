@@ -6,8 +6,8 @@ big: A moving object carries energy because of its motion, $\tfrac{1}{2}mv^2$, a
 recap: Kinetic energy is $KE = \tfrac{1}{2}mv^2$, in joules. Double the mass and it doubles; double the speed and it goes up four times. The work-energy theorem says the net work done on an object equals its change in kinetic energy: $W_{\text{net}} = KE_{\text{after}} - KE_{\text{before}}$.
 check:
   q: A 2 kg ball rolls at 3 m/s. What is its kinetic energy?
-  options: ["9 J", "6 J", "18 J", "3 J"]
-  answer: 0
+  options: ["6 J", "9 J", "18 J", "3 J"]
+  answer: 1
   why: $KE = \tfrac{1}{2} \times 2 \times 3^2 = \tfrac{1}{2} \times 2 \times 9 = 9$ J. 6 J multiplies mass by speed without squaring. 18 J forgets the half. 3 J forgets to square the speed.
 ---
 

@@ -6,8 +6,8 @@ big: Most events in history have several causes working together, and historians
 recap: Most events have several causes. Long-term causes build up over years and make an event possible. A short-term cause, the trigger, sets it off. And just because something happened first does not mean it caused what came after.
 check:
   q: A forest is very dry after months without rain. Then lightning strikes and a fire starts. Which is the trigger?
-  options: ["The lightning strike", "The months without rain", "The fire", "There is no trigger, only the dry weather"]
-  answer: 0
+  options: ["The months without rain", "The fire", "The lightning strike", "There is no trigger, only the dry weather"]
+  answer: 2
   why: The lightning set the fire off at one moment. The dry months are the long-term cause: they made a big fire possible. The fire is the result, not a cause.
 ---
 

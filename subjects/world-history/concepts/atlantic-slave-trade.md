@@ -6,8 +6,8 @@ big: From the 1500s to the 1860s, European traders carried about 12.5 million en
 recap: As native populations in the Americas collapsed, Europeans turned to enslaved Africans to work plantations growing sugar, tobacco and later cotton. About 12.5 million Africans were forced onto ships, and about 10.7 million survived the voyage, called the Middle Passage. Most were captured in wars or raids inside Africa and sold to European traders for guns, cloth and other goods. Most went to Brazil and the Caribbean. The trade destroyed millions of lives, built fortunes in Europe and the Americas, and shaped the population of the Americas to this day. Britain banned the trade in 1807, and it ended by the 1860s.
 check:
   q: Where did most enslaved Africans who crossed the Atlantic end up?
-  options: ["Brazil and the Caribbean.", "The United States.", "Europe.", "Canada."]
-  answer: 0
+  options: ["The United States.", "Brazil and the Caribbean.", "Europe.", "Canada."]
+  answer: 1
   why: Most enslaved Africans were taken to sugar plantations in Brazil and the Caribbean. The area that became the United States received under 5 percent of them, and very few went to Europe or Canada.
 ---
 

@@ -6,8 +6,8 @@ big: Two great empires united much of India in ancient times: the Mauryan, whose
 recap: The Mauryan Empire (about 321 to 185 BCE) united most of India. Its emperor Ashoka, horrified by a bloody war, turned to Buddhism and ruled by moral example. The later Gupta Empire (about 320 to 550 CE) was a golden age of Hindu culture, science and mathematics, including the decimal number system with zero.
 check:
   q: Why is the emperor Ashoka famous?
-  options: ["After a bloody conquest he turned to Buddhism and promoted peace and tolerance.", "He founded Hinduism.", "He conquered China.", "He invented the decimal number system."]
-  answer: 0
+  options: ["He founded Hinduism.", "After a bloody conquest he turned to Buddhism and promoted peace and tolerance.", "He conquered China.", "He invented the decimal number system."]
+  answer: 1
   why: Horrified by the slaughter in his conquest of Kalinga, Ashoka embraced Buddhism and spread messages of nonviolence and respect for all religions. Hinduism has no founder, India's empires never conquered China, and the decimal system with zero was developed later, around the Gupta period.
 ---
 

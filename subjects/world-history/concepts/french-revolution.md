@@ -6,8 +6,8 @@ big: Starting in 1789, the people of France overthrew their king and the privile
 recap: In 1789 France was deep in debt, bread was scarce, and most people resented the privileges of nobles and clergy. When the king called the Estates-General, the commoners declared themselves a National Assembly, and Parisians stormed the Bastille. The Assembly ended noble privileges and proclaimed the Declaration of the Rights of Man. In 1792 France became a republic and in 1793 executed the king. Under Robespierre, the Reign of Terror killed thousands. In 1799 the general Napoleon Bonaparte took power, crowned himself emperor in 1804 and conquered much of Europe before his defeat in 1815.
 check:
   q: What were the three estates of old-regime France?
-  options: ["The clergy, the nobles, and everyone else.", "The king, the army and the Church.", "Paris, the provinces and the colonies.", "Farmers, merchants and workers only."]
-  answer: 0
+  options: ["The king, the army and the Church.", "The clergy, the nobles, and everyone else.", "Paris, the provinces and the colonies.", "Farmers, merchants and workers only."]
+  answer: 1
   why: French society was divided into the First Estate (clergy), the Second Estate (nobles) and the Third Estate (everyone else, about 97 percent of people). The first two had special privileges, such as paying few taxes, while the Third Estate paid most of them.
 ---
 

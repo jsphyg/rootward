@@ -6,8 +6,8 @@ big: At the centre of every atom is a tiny, dense nucleus of protons and neutron
 recap: A nucleus is made of protons (charge +e) and neutrons (no charge), together called nucleons. Z, the atomic number, counts protons and fixes the element; A, the mass number, counts all nucleons. Isotopes are versions of an element with different numbers of neutrons. The strong nuclear force holds nucleons together against the protons' electric repulsion, but only over very short distances. A nucleus has less mass than its separate parts; this mass defect times $c^2$ is the binding energy. Iron-56 has the most binding energy per nucleon, about 8.8 MeV.
 check:
   q: Carbon-14 has atomic number 6 and mass number 14. How many neutrons does it have?
-  options: ["8", "6", "14", "20"]
-  answer: 0
+  options: ["6", "14", "20", "8"]
+  answer: 3
   why: Neutrons = mass number minus atomic number = $14 - 6 = 8$. 6 is the number of protons. 14 counts protons and neutrons together. 20 adds the two numbers.
 ---
 

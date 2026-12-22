@@ -6,8 +6,8 @@ big: Light bounces off a smooth surface at the same angle it arrives, measured f
 recap: The law of reflection: the angle of incidence equals the angle of reflection, both measured from the normal, the line at right angles to the surface. A plane mirror makes an image that looks as far behind the mirror as the object is in front, the same size, and flipped left to right. A concave mirror brings parallel rays together at its focal point, half its radius of curvature from the mirror: $f = \dfrac{R}{2}$.
 check:
   q: A light ray hits a flat mirror at 30° to the mirror's surface. At what angle to the normal does it reflect?
-  options: ["60°", "30°", "120°", "90°"]
-  answer: 0
+  options: ["30°", "120°", "90°", "60°"]
+  answer: 3
   why: Angles are measured from the normal, which is at 90° to the surface. So the ray arrives at $90° - 30° = 60°$ to the normal, and reflects at 60°. 30° is measured from the surface, not the normal. 120° and 90° do not follow the law of reflection.
 ---
 

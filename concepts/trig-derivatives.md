@@ -6,8 +6,8 @@ big: The slope of the sine wave at any point is the cosine of that point. The sl
 recap: $(\sin x)' = \cos x$, $(\cos x)' = -\sin x$ and $(\tan x)' = \dfrac{1}{\cos^2 x}$, with x in radians. They rest on one limit, $\displaystyle\lim_{h \to 0} \frac{\sin h}{h} = 1$, which the squeeze theorem proves.
 check:
   q: What is the derivative of $\cos x$?
-  options: ["$-\sin x$", "$\sin x$", "$-\cos x$"]
-  answer: 0
+  options: ["$\sin x$", "$-\sin x$", "$-\cos x$"]
+  answer: 1
   why: The derivative of cosine is minus sine. Check at $x = \tfrac{\pi}{2}$: the cosine wave crosses 0 going down there, so its slope must be negative, and $-\sin\tfrac{\pi}{2} = -1$. Plain $\sin x$ forgets the minus sign, which would make the wave rise where it falls. $-\cos x$ is what you get from differentiating twice, not once.
 ---
 

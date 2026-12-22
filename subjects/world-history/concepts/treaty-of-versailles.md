@@ -6,8 +6,8 @@ big: The 1919 peace settlement punished Germany, redrew the map of Europe and th
 recap: In 1919 the victorious Allies met in Paris to make peace. The Treaty of Versailles made Germany accept blame for the war, pay huge reparations, give up land and colonies, and keep only a tiny army. Other treaties broke up Austria-Hungary and the Ottoman Empire, creating new nations in Europe and placing Arab lands under British and French control. The treaty also created the League of Nations to keep the peace, but the United States never joined. Germans called the treaty a dictated peace, and resentment of it helped Hitler rise.
 check:
   q: Which of these was a term of the Treaty of Versailles?
-  options: ["Germany had to accept blame for the war and pay reparations.", "Germany gained new colonies in Africa.", "Germany and Austria were united.", "Germany's army was made the largest in Europe."]
-  answer: 0
+  options: ["Germany gained new colonies in Africa.", "Germany and Austria were united.", "Germany had to accept blame for the war and pay reparations.", "Germany's army was made the largest in Europe."]
+  answer: 2
   why: Article 231, the "war guilt" clause, made Germany accept responsibility for the war's damage, and it had to pay reparations. Germany lost all its colonies, was forbidden to unite with Austria, and its army was cut to 100,000 men.
 ---
 

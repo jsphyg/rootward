@@ -6,8 +6,8 @@ big: After World War II, the peoples of Asia and Africa won independence from Eu
 recap: World War II left European empires weak and exposed, while nationalist movements in the colonies grew strong. India won independence from Britain in 1947, led by Gandhi's nonviolent movement, but was split into India and Pakistan amid terrible violence. Indonesia and Vietnam fought wars against the Dutch and French. In Africa, Ghana led the way in 1957, and 17 countries became independent in 1960 alone. Some independence came peacefully, some through bitter wars, as in Algeria and Kenya. The Cold War superpowers competed for the new nations' loyalty.
 check:
   q: How did Gandhi lead India's struggle for independence?
-  options: ["Through mass nonviolent protest and refusing to cooperate with British rule.", "By leading an army against the British.", "By asking Japan to invade India.", "By signing a treaty with the Soviet Union."]
-  answer: 0
+  options: ["By leading an army against the British.", "By asking Japan to invade India.", "Through mass nonviolent protest and refusing to cooperate with British rule.", "By signing a treaty with the Soviet Union."]
+  answer: 2
   why: Gandhi led millions in nonviolent campaigns, such as the Salt March of 1930, boycotts of British goods and peaceful refusal to obey unjust laws. He believed nonviolence could defeat an empire.
 ---
 

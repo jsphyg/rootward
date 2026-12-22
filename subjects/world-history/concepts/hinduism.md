@@ -6,8 +6,8 @@ big: Hinduism is one of the world's oldest living religions, grown over thousand
 recap: Hinduism developed in India over thousands of years from the Vedas, ancient sacred hymns, with no single founder. Many Hindus worship many gods as forms of one ultimate reality, Brahman. Key ideas are karma (actions have consequences), reincarnation (the soul is reborn) and dharma (one's duty). It became tied to a social order of castes.
 check:
   q: In Hindu belief, what is karma?
-  options: ["The idea that a person's actions shape their future, including their next life", "The name of the main Hindu god", "A sacred river in India", "A holy book written by Hinduism's founder"]
-  answer: 0
+  options: ["The name of the main Hindu god", "A sacred river in India", "A holy book written by Hinduism's founder", "The idea that a person's actions shape their future, including their next life"]
+  answer: 3
   why: Karma means that good and bad actions have consequences, in this life and in the next. It is an idea, not a god, a river or a book. Hinduism has no single founder and many holy books.
 ---
 

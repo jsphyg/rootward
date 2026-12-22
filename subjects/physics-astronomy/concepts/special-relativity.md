@@ -6,8 +6,8 @@ big: Light travels at the same speed for everyone, however they move; to make th
 recap: Einstein's two rules: the laws of physics are the same for everyone moving steadily, and light in a vacuum moves at c for every observer. It follows that a clock moving at speed v runs slow by the factor $\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}$ (time dilation: $t = \gamma t_0$), and a moving object is shortened along its motion by the same factor (length contraction: $L = \dfrac{L_0}{\gamma}$). Nothing with mass can reach c. At everyday speeds, γ is almost exactly 1.
 check:
   q: A spaceship flies past Earth at 0.6c. A clock on the ship ticks off 8 s. How much time passes on Earth's clocks meanwhile, as Earth measures it?
-  options: ["10 s", "6.4 s", "8 s", "13.3 s"]
-  answer: 0
+  options: ["6.4 s", "8 s", "10 s", "13.3 s"]
+  answer: 2
   why: $\gamma = \frac{1}{\sqrt{1 - 0.36}} = \frac{1}{0.8} = 1.25$, so Earth measures $1.25 \times 8 = 10$ s. The moving clock runs slow, so more time passes on Earth. 6.4 s divides instead of multiplying. 8 s ignores relativity. 13.3 s divides by 0.6 instead of using γ.
 ---
 

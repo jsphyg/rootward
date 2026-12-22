@@ -6,8 +6,8 @@ big: In the five weeks after the assassination, a quarrel between Austria-Hungar
 recap: Promised full support by Germany, Austria-Hungary declared war on Serbia on 28 July 1914. Russia prepared to defend Serbia, Germany declared war on Russia and France and invaded Belgium, and Britain declared war on Germany on 4 August.
 check:
   q: Why did Britain declare war on Germany on 4 August 1914?
-  options: ["Germany invaded Belgium, whose neutrality Britain had promised to respect.", "Britain had a treaty that required it to defend Serbia.", "Germany had attacked Britain first.", "Britain was a member of the Triple Alliance."]
-  answer: 0
+  options: ["Britain had a treaty that required it to defend Serbia.", "Germany had attacked Britain first.", "Britain was a member of the Triple Alliance.", "Germany invaded Belgium, whose neutrality Britain had promised to respect."]
+  answer: 3
   why: Britain's ties to France and Russia did not force it to fight. Germany's invasion of neutral Belgium gave Britain its reason. Britain had no treaty with Serbia, Germany had not attacked Britain, and Britain was never in the Triple Alliance.
 ---
 

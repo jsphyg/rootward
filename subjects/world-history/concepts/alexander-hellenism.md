@@ -6,8 +6,8 @@ big: Alexander the Great conquered the Persian Empire in about ten years, and af
 recap: Alexander of Macedonia conquered Greece, Egypt and the whole Persian Empire, reaching India, before dying in 323 BCE at 32. His generals split his empire into kingdoms. In this Hellenistic age, Greek became the shared language of trade and learning across the eastern Mediterranean and western Asia.
 check:
   q: What happened to Alexander's empire after he died?
-  options: ["His generals split it into several kingdoms.", "His son ruled all of it for fifty years.", "The Persians immediately took it back.", "Rome conquered it the following year."]
-  answer: 0
+  options: ["His son ruled all of it for fifty years.", "His generals split it into several kingdoms.", "The Persians immediately took it back.", "Rome conquered it the following year."]
+  answer: 1
   why: Alexander died young without an adult heir, and his generals fought over his conquests. They divided them into kingdoms, such as Ptolemaic Egypt. Persia never returned, and Rome conquered these kingdoms only gradually, over the next two to three centuries.
 ---
 

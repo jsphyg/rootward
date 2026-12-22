@@ -6,8 +6,8 @@ big: Mesopotamia, the land between the Tigris and Euphrates rivers in today's Ir
 recap: Mesopotamia is the land between the Tigris and Euphrates rivers, in modern Iraq. There the Sumerians built the first cities and invented cuneiform writing. Later, Sargon of Akkad built the first empire, and Hammurabi of Babylon issued a famous law code. Its open land was conquered by one people after another.
 check:
   q: What was Hammurabi's Code?
-  options: ["A set of laws carved on stone by a king of Babylon, about 1754 BCE", "The first writing system in the world", "A holy book about the Sumerian gods", "A peace treaty between Mesopotamia and Egypt"]
-  answer: 0
+  options: ["The first writing system in the world", "A holy book about the Sumerian gods", "A peace treaty between Mesopotamia and Egypt", "A set of laws carved on stone by a king of Babylon, about 1754 BCE"]
+  answer: 3
   why: Hammurabi, king of Babylon, had nearly 300 laws carved on a tall stone pillar for all to see. Writing was much older, about 1,500 years, by his time. The code is about crimes, trade, family and wages, not gods or treaties.
 ---
 

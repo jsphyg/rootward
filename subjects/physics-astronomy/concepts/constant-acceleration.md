@@ -6,8 +6,8 @@ big: When acceleration stays the same, four short equations connect the start ve
 recap: With constant acceleration a, start velocity u, end velocity v, time t and displacement s: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$ and $s = \tfrac{1}{2}(u + v)t$. Pick the equation that contains the three things you know and the one you want.
 check:
   q: A car moving at 10 m/s speeds up at 2 m/s² for 5 s. How far does it go in that time?
-  options: ["75 m", "50 m", "100 m", "55 m"]
-  answer: 0
+  options: ["50 m", "75 m", "100 m", "55 m"]
+  answer: 1
   why: $s = ut + \tfrac{1}{2}at^2 = 10 \times 5 + \tfrac{1}{2} \times 2 \times 25 = 50 + 25 = 75$ m. 50 m ignores the speeding up. 100 m forgets the ½. 55 m forgets to square the time.
 ---
 

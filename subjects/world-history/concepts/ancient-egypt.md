@@ -6,8 +6,8 @@ big: Ancient Egypt grew along the Nile, whose regular floods fed a kingdom that 
 recap: Egypt was a long, narrow kingdom along the Nile. The river flooded at the same time every year, leaving rich soil, so farming was reliable. Egypt was united about 3100 BCE and ruled by pharaohs, seen as gods on earth, who built pyramids as tombs. Deserts protected it, and it lasted about 3,000 years.
 check:
   q: Why could Egypt's farmers rely on their river more than Mesopotamia's farmers could?
-  options: ["The Nile flooded at about the same time every year.", "The Nile never flooded.", "Egypt had heavy rain every year.", "Egypt's farmers did not need water."]
-  answer: 0
+  options: ["The Nile never flooded.", "The Nile flooded at about the same time every year.", "Egypt had heavy rain every year.", "Egypt's farmers did not need water."]
+  answer: 1
   why: Every summer the Nile rose, spread over the fields and left fresh black soil, almost like clockwork. Mesopotamia's rivers flooded at unpredictable times. Rain in Egypt is very rare, so the yearly flood was everything.
 ---
 

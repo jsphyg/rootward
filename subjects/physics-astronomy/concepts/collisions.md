@@ -6,8 +6,8 @@ big: Momentum is kept in every collision, but kinetic energy is kept only in an 
 recap: In every collision, total momentum is conserved. In an elastic collision, total kinetic energy is also conserved, and the objects bounce apart. In an inelastic collision, some kinetic energy becomes heat, sound and bending. When the objects stick together (perfectly inelastic), $v = \dfrac{m_1u_1 + m_2u_2}{m_1 + m_2}$, and the most energy is lost. For an elastic head-on hit on a still object, $v_1 = \dfrac{m_1 - m_2}{m_1 + m_2}u$ and $v_2 = \dfrac{2m_1}{m_1 + m_2}u$.
 check:
   q: A 2 kg cart moving at 3 m/s hits a 1 kg cart at rest, and they stick together. How much kinetic energy is lost?
-  options: ["3 J", "0 J", "9 J", "6 J"]
-  answer: 0
+  options: ["0 J", "9 J", "6 J", "3 J"]
+  answer: 3
   why: Momentum: $2 \times 3 = 6$ before, so together $v = \frac{6}{3} = 2$ m/s. KE before $\tfrac{1}{2} \times 2 \times 9 = 9$ J; after $\tfrac{1}{2} \times 3 \times 4 = 6$ J. Lost: 3 J. 0 J assumes kinetic energy is always kept, but only momentum is. 9 J assumes it all goes, but the carts are still moving. 6 J is the energy left, not the energy lost.
 ---
 

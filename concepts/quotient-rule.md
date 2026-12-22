@@ -6,8 +6,8 @@ big: To find the derivative of one function divided by another, take the bottom 
 recap: $\left(\dfrac{f}{g}\right)' = \dfrac{f' g - f g'}{g^2}$. The order on top matters, because of the minus sign. A memory line: "low d-high minus high d-low, over low squared".
 check:
   q: What is the derivative of $\dfrac{x}{x + 1}$?
-  options: ["$\dfrac{1}{(x + 1)^2}$", "$\dfrac{-1}{(x + 1)^2}$", "1"]
-  answer: 0
+  options: ["$\dfrac{-1}{(x + 1)^2}$", "$\dfrac{1}{(x + 1)^2}$", "1"]
+  answer: 1
   why: Top $f = x$ with $f' = 1$. Bottom $g = x + 1$ with $g' = 1$. So $\dfrac{1 \cdot (x + 1) - x \cdot 1}{(x + 1)^2} = \dfrac{1}{(x + 1)^2}$. Getting $-1$ on top means the two halves were subtracted in the wrong order. Getting 1 divides the two derivatives, $\frac{1}{1}$, which is not the rule.
 ---
 

@@ -6,8 +6,8 @@ big: A force acting for a time gives an impulse, force times time, which equals 
 recap: Impulse is $J = F\Delta t$, in N·s, and it equals the change in momentum: $F\Delta t = \Delta p$. To stop something, the momentum change is fixed, so a longer stopping time means a smaller force. That is how airbags, crumple zones, helmets and bent knees protect you. On a force-time graph, the impulse is the area under the curve.
 check:
   q: A steady 20 N force pushes on a cart for 3 s. What impulse does it give?
-  options: ["60 N·s", "6.67 N·s", "23 N·s", "0.15 N·s"]
-  answer: 0
+  options: ["6.67 N·s", "23 N·s", "60 N·s", "0.15 N·s"]
+  answer: 2
   why: $J = F\Delta t = 20 \times 3 = 60$ N·s. 6.67 divides force by time. 23 adds them. 0.15 divides time by force.
 ---
 

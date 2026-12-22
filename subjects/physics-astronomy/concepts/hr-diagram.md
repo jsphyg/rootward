@@ -6,8 +6,8 @@ big: Plotting stars by temperature and luminosity sorts them into a few groups: 
 recap: The Hertzsprung–Russell (H–R) diagram plots luminosity (or absolute magnitude) up the side against surface temperature (or spectral class) along the bottom, with hot stars on the left. About 90% of stars sit on the main sequence, a band from hot, bright, blue stars at top left to cool, dim, red ones at bottom right; these stars are fusing hydrogen in their cores. Giants and supergiants lie above, cool but very luminous, so they must be huge. White dwarfs lie below left, hot but dim, so they must be tiny. Size follows from $L \propto R^2 T^4$. Reading a main sequence star's luminosity off the diagram gives its distance.
 check:
   q: A star is as hot as the Sun but 100 times more luminous. How does its radius compare with the Sun's?
-  options: ["10 times bigger", "100 times bigger", "the same", "10,000 times bigger"]
-  answer: 0
+  options: ["100 times bigger", "10 times bigger", "the same", "10,000 times bigger"]
+  answer: 1
   why: At the same temperature, each square metre gives out the same power, so luminosity goes as area, $R^2$. 100 times the luminosity means $R^2$ is 100 times bigger, so R is 10 times bigger. 100 forgets the square. The same ignores the extra light. 10,000 squares instead of taking the square root.
 ---
 

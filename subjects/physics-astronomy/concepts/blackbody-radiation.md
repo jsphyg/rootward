@@ -6,8 +6,8 @@ big: Every object glows with light that depends on its temperature; hotter objec
 recap: A blackbody is an ideal object that absorbs all light and glows only because of its temperature. Its glow peaks at a wavelength set by Wien's law, $\lambda_{\max} = \dfrac{b}{T}$, with $b = 2.9 \times 10^{-3}$ m·K and T in kelvin. The total power it gives out is $P = \sigma A T^4$ (Stefan-Boltzmann law), with $\sigma = 5.67 \times 10^{-8}$ W/m²K⁴. Double the temperature and it gives out 16 times the power, peaking at half the wavelength. Stars are close to blackbodies.
 check:
   q: The Sun's surface is about 5800 K. At what wavelength does its light peak?
-  options: ["about 500 nm", "about 5 nm", "about 2 m", "about 17 µm"]
-  answer: 0
+  options: ["about 5 nm", "about 2 m", "about 17 µm", "about 500 nm"]
+  answer: 3
   why: $\lambda_{\max} = \dfrac{2.9 \times 10^{-3}}{5800} = 5 \times 10^{-7}$ m $= 500$ nm, green-blue, in the middle of visible light. 5 nm slips by a factor of 100. 2 m multiplies b by T instead of dividing. 17 µm is not from the law at all; that would be a cold object around 170 K.
 ---
 

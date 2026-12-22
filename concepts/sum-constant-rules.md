@@ -6,8 +6,8 @@ big: Derivatives can be taken one piece at a time. The derivative of a sum is th
 recap: $(f + g)' = f' + g'$ and $(f - g)' = f' - g'$. A number in front rides along: $(c \cdot f)' = c \cdot f'$. A number added on its own disappears, because its slope is 0. So a long expression can be differentiated term by term.
 check:
   q: Suppose $f'(x) = 2x$ and $g'(x) = 3$. What is the derivative of $5f(x) - g(x)$?
-  options: ["$10x - 3$", "$10x - 15$", "$2x - 3$"]
-  answer: 0
+  options: ["$10x - 15$", "$10x - 3$", "$2x - 3$"]
+  answer: 1
   why: Term by term. $5f$ gives $5 \cdot 2x = 10x$. $-g$ gives $-3$. Together: $10x - 3$. Getting $10x - 15$ multiplies g's slope by 5 as well, but the 5 belongs only to f. Getting $2x - 3$ drops the 5 that should ride along.
 ---
 

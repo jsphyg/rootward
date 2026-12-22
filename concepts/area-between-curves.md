@@ -6,8 +6,8 @@ big: The area between two curves is the integral of the top curve minus the bott
 recap: If $f(x) \geq g(x)$ from a to b, the area between them is $\displaystyle\int_a^b \big(f(x) - g(x)\big)\,dx$. Find where the curves cross to get a and b. If they swap places, split the integral where they cross, so that each piece is top minus bottom.
 check:
   q: What is the area between $y = x$ and $y = x^2$, from $x = 0$ to $x = 1$?
-  options: ["$\tfrac{1}{6}$", "$\tfrac{1}{2}$", "$\tfrac{5}{6}$"]
-  answer: 0
+  options: ["$\tfrac{1}{2}$", "$\tfrac{5}{6}$", "$\tfrac{1}{6}$"]
+  answer: 2
   why: Between 0 and 1, the line is above the parabola (try $x = \tfrac{1}{2}$: $\tfrac{1}{2}$ against $\tfrac{1}{4}$). So the area is $\int_0^1 (x - x^2)\,dx = \tfrac{1}{2} - \tfrac{1}{3} = \tfrac{1}{6}$. $\tfrac{1}{2}$ is the area under the line alone. $\tfrac{5}{6}$ adds the two areas instead of subtracting.
 ---
 

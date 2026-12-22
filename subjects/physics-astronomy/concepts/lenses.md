@@ -6,8 +6,8 @@ big: A lens bends light by refraction so that rays from each point of an object 
 recap: A converging (convex) lens brings parallel rays together at its focal point; a diverging (concave) lens spreads them as if from a focal point in front. The lens equation, $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$, links the focal length f, object distance $d_o$ and image distance $d_i$. Magnification is $m = -\dfrac{d_i}{d_o}$. A positive $d_i$ means a real image on the far side (upside down); a negative $d_i$ means a virtual image on the same side as the object (upright).
 check:
   q: An object is 30 cm from a converging lens with a focal length of 10 cm. Where does the image form?
-  options: ["15 cm from the lens", "20 cm from the lens", "7.5 cm from the lens", "40 cm from the lens"]
-  answer: 0
+  options: ["20 cm from the lens", "7.5 cm from the lens", "40 cm from the lens", "15 cm from the lens"]
+  answer: 3
   why: $\dfrac{1}{d_i} = \dfrac{1}{10} - \dfrac{1}{30} = \dfrac{3}{30} - \dfrac{1}{30} = \dfrac{2}{30}$, so $d_i = 15$ cm. 20 cm subtracts the distances, $30 - 10$. 7.5 cm adds the fractions instead of subtracting. 40 cm adds the distances.
 ---
 

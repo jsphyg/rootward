@@ -6,8 +6,8 @@ big: From 1526 to the early 1700s, the Mughals, Muslim rulers descended from Cen
 recap: In 1526 Babur, a prince from Central Asia descended from Genghis Khan and the conqueror Timur, won the Battle of Panipat and founded the Mughal Empire in northern India. His grandson Akbar, who ruled from 1556 to 1605, expanded it and won the loyalty of a mostly Hindu population through religious tolerance, ending the tax on non-Muslims. Shah Jahan built the Taj Mahal. Aurangzeb pushed the empire to its largest size but fought costly wars and ended tolerance. After his death in 1707 the empire broke apart, and the British gradually took control.
 check:
   q: How did Akbar win the support of his Hindu subjects?
-  options: ["He tolerated all religions, ended the tax on non-Muslims and gave Hindus high posts.", "He forced them all to convert to Islam.", "He moved the capital to Persia.", "He banned Islam."]
-  answer: 0
+  options: ["He forced them all to convert to Islam.", "He moved the capital to Persia.", "He tolerated all religions, ended the tax on non-Muslims and gave Hindus high posts.", "He banned Islam."]
+  answer: 2
   why: Akbar, a Muslim, ruled a mostly Hindu land. He abolished the jizya, married a Hindu Rajput princess, gave Hindus high positions and held discussions among scholars of many faiths.
 ---
 

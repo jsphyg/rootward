@@ -6,8 +6,8 @@ big: An exponent is a short way to write "multiply this by itself", and it count
 recap: An {{exponent|exponent}} says how many times to multiply a thing by itself, so $x^3 = x \cdot x \cdot x$. Multiplying powers of the same base adds the exponents, so $x^2 \cdot x^3 = x^5$.
 check:
   q: Which of these is the same as $x^5$?
-  options: ["$x^2 \cdot x^3$", "$(x^2)^3$", "$x^2 + x^3$", "$5x$"]
-  answer: 0
+  options: ["$(x^2)^3$", "$x^2 + x^3$", "$5x$", "$x^2 \cdot x^3$"]
+  answer: 3
   why: $x^2 \cdot x^3$ is $(x \cdot x)(x \cdot x \cdot x)$, five x's multiplied, so $x^5$. $(x^2)^3$ is three copies of $x^2$ multiplied, which is six x's. $x^2 + x^3$ is an addition, and adding does not combine powers. $5x$ is $x + x + x + x + x$, five x's added, not multiplied.
 ---
 

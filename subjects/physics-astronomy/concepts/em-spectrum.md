@@ -6,8 +6,8 @@ big: Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and g
 recap: The electromagnetic spectrum, from longest wavelength to shortest: radio, microwave, infrared, visible light (about 700 nm red to 400 nm violet), ultraviolet, X-rays, gamma rays. All travel at c in a vacuum, so shorter wavelength means higher frequency, and also more energy carried in each tiny packet. Ultraviolet, X-rays and gamma rays carry enough to damage living cells. Astronomers use the whole spectrum, since different objects shine in different parts of it.
 check:
   q: Which of these has the shortest wavelength?
-  options: ["Gamma rays", "Radio waves", "Visible light", "Infrared"]
-  answer: 0
+  options: ["Radio waves", "Gamma rays", "Visible light", "Infrared"]
+  answer: 1
   why: Gamma rays sit at the short end of the spectrum, with wavelengths smaller than an atom. Radio waves are at the long end, from about a metre to kilometres. Visible light and infrared lie in between, with infrared longer than visible.
 ---
 

@@ -6,9 +6,9 @@ big: Where the derivative is positive, the function is going up. Where it is neg
 recap: If $f'(x) > 0$ on a stretch of inputs, f is increasing there. If $f'(x) < 0$, f is decreasing. The sign of $f'$ can only change at a critical point, so test one input between each pair of critical points. If $f'$ changes from + to − at a critical point, it is a local maximum. From − to +, a local minimum. No change: neither.
 check:
   q: $f'(x) = (x - 1)(x - 4)$. Where is f decreasing?
-  options: ["Between 1 and 4", "Below 1 and above 4", "Everywhere below 4"]
-  answer: 0
-  why: Test $x = 2$: $(2 - 1)(2 - 4) = 1 \cdot (-2) = -2$, which is negative. So f decreases between 1 and 4. Test $x = 0$: $(-1)(-4) = 4$, positive. Test $x = 5$: $(4)(1) = 4$, positive. So f increases below 1 and above 4, which is the second option backwards. The third option ignores the change at $x = 1$.
+  options: ["Below 1 and above 4", "Between 1 and 4", "Everywhere below 4"]
+  answer: 1
+  why: Test $x = 2$: $(2 - 1)(2 - 4) = 1 \cdot (-2) = -2$, which is negative. So f decreases between 1 and 4. Test $x = 0$: $(-1)(-4) = 4$, positive. Test $x = 5$: $(4)(1) = 4$, positive. So f increases below 1 and above 4, which is "Below 1 and above 4" backwards. "Everywhere below 4" ignores the change at $x = 1$.
 ---
 
 ## Up or down

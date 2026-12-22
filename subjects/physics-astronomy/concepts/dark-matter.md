@@ -6,8 +6,8 @@ big: Stars far out in galaxies orbit much too fast for the gravity of everything
 recap: If most of a galaxy's mass were in its bright centre, stars further out would orbit more slowly, with $v \propto \dfrac{1}{\sqrt{r}}$, like the planets. Instead, galaxy rotation curves stay flat: orbital speeds hold steady far beyond the visible stars. Since $M = \dfrac{v^2 r}{G}$, a flat curve means the mass inside keeps growing with distance, so there is a large halo of unseen mass. Galaxy clusters, the bending of light by gravity, and the early universe all point the same way. Dark matter makes up about 85% of all matter. It feels gravity but does not give out, absorb or reflect light, and it is not made of ordinary atoms. What it is remains one of the biggest open questions in physics.
 check:
   q: Far beyond a galaxy's visible stars, gas still orbits at the same speed as further in. What does this tell us?
-  options: ["There is a lot of unseen mass out there", "The galaxy has no mass in its outer parts", "Gravity is stronger far from the centre", "The gas is moving outward, not orbiting"]
-  answer: 0
+  options: ["The galaxy has no mass in its outer parts", "There is a lot of unseen mass out there", "Gravity is stronger far from the centre", "The gas is moving outward, not orbiting"]
+  answer: 1
   why: With $M = \frac{v^2 r}{G}$, the same speed at a larger r means more mass inside, so mass keeps adding up where nothing shines. If the outer parts had no mass, speeds would fall off like the planets'. Gravity weakens with distance, not strengthens. The motion is measured as rotation: one side of the galaxy redshifted, the other blueshifted.
 ---
 

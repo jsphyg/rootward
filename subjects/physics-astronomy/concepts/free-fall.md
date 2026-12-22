@@ -6,8 +6,8 @@ big: Without air in the way, everything near the Earth falls with the same stead
 recap: In free fall, the only thing acting is gravity, so the acceleration is $g \approx 9.8$ m/s² downward for every object, heavy or light. Use the constant-acceleration equations with $a = -9.8$ m/s² if up is positive. At the top of a throw the velocity is 0 for an instant, but the acceleration is still 9.8 m/s² downward.
 check:
   q: A ball is thrown straight up. At its highest point, what are its velocity and its acceleration?
-  options: ["velocity 0, acceleration 9.8 m/s² downward", "velocity 0, acceleration 0", "velocity 9.8 m/s downward, acceleration 0", "velocity 0, acceleration 9.8 m/s² upward"]
-  answer: 0
+  options: ["velocity 0, acceleration 0", "velocity 0, acceleration 9.8 m/s² downward", "velocity 9.8 m/s downward, acceleration 0", "velocity 0, acceleration 9.8 m/s² upward"]
+  answer: 1
   why: At the top the ball stops rising for an instant, so its velocity is 0. Gravity has not switched off, so it is still accelerating at 9.8 m/s² downward; that is why it starts falling. "Acceleration 0" is the most common mistake: if it were 0, the ball would stay hanging in the air. Gravity always pulls down, never up.
 ---
 

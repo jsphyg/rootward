@@ -6,8 +6,8 @@ big: A composite function runs one function, then feeds its output straight into
 recap: $f(g(x))$ means do g first, then put its output into f. The function done first is the {{inner|inner function}}. The one done last is the {{outer|outer function}}.
 check:
   q: Let $f(x) = x^2$ and $g(x) = x + 3$. What is $f(g(2))$?
-  options: ["25", "7", "20", "9"]
-  answer: 0
+  options: ["7", "20", "9", "25"]
+  answer: 3
   why: Work from the inside out. $g(2) = 2 + 3 = 5$, then $f(5) = 5^2 = 25$. Getting 7 means f was done first: $f(2) = 4$, then $4 + 3 = 7$. That is $g(f(2))$, the other order. Getting 20 or 9 means the two outputs $f(2) = 4$ and $g(2) = 5$ were multiplied or added, but a composite feeds one into the other.
 ---
 

@@ -6,8 +6,8 @@ big: When fusion ends, a star's core collapses into an extremely dense remnant: 
 recap: A white dwarf is the leftover core of a Sun-like star: about a Sun's mass packed into the size of the Earth, a million times denser than water. It is held up by electrons resisting being squeezed closer, which works only up to 1.4 solar masses (the Chandrasekhar limit). A heavier core, at the end of a massive star's life, collapses in under a second until its electrons and protons are crushed into neutrons; the infalling layers rebound and blast outward as a supernova, briefly as bright as a whole galaxy. The neutron star left behind is about 1.4 solar masses in a ball 20 km across, as dense as an atomic nucleus, with an escape velocity of over half the speed of light. Spinning neutron stars that sweep beams across us are pulsars. Above about 3 solar masses, nothing can stop the collapse.
 check:
   q: A neutron star has 1.4 solar masses in a radius of 10 km. About what is its escape velocity?
-  options: ["about 0.6 times the speed of light", "about 11 km/s", "about 600 km/s", "faster than light"]
-  answer: 0
+  options: ["about 11 km/s", "about 0.6 times the speed of light", "about 600 km/s", "faster than light"]
+  answer: 1
   why: $v = \sqrt{\dfrac{2GM}{R}} = \sqrt{\dfrac{2 \times 6.67 \times 10^{-11} \times 2.8 \times 10^{30}}{10^4}} \approx 1.9 \times 10^8$ m/s, about 0.64c. 11 km/s is the Earth's. 600 km/s is about the Sun's, which is far larger. Faster than light would make it a black hole, which needs it squeezed smaller still.
 ---
 

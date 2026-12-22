@@ -6,8 +6,8 @@ big: In the late 1340s a plague spread from Central Asia along trade routes and 
 recap: The Black Death was an outbreak of plague, caused by a bacterium carried by fleas on rats and other animals. It spread from Central Asia along Mongol-era trade routes, reached Europe in 1347 and killed perhaps a third to a half of Europe's people by 1351. It also struck the Middle East and North Africa. With so many dead, workers became scarce, so survivors could demand higher wages, and serfdom weakened in western Europe. Fear also led to attacks on Jews and to doubts about the Church.
 check:
   q: Why did wages rise in western Europe after the Black Death?
-  options: ["So many workers died that the survivors were scarce and could demand more.", "Kings ordered higher wages to celebrate the plague's end.", "The Church paid every peasant a salary.", "New machines made work more valuable."]
-  answer: 0
+  options: ["Kings ordered higher wages to celebrate the plague's end.", "The Church paid every peasant a salary.", "So many workers died that the survivors were scarce and could demand more.", "New machines made work more valuable."]
+  answer: 2
   why: The plague killed so many people that there were not enough workers to farm the land. Lords competed for laborers, so wages rose, even though some kings passed laws trying to hold them down.
 ---
 

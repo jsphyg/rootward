@@ -6,8 +6,8 @@ big: To find the derivative of a function inside another function, find the deri
 recap: $\dfrac{d}{dx} f(g(x)) = f'(g(x)) \cdot g'(x)$. Take the derivative of the outer layer, leaving the inside as it is. Then multiply by the derivative of the inside.
 check:
   q: What is the derivative of $(2x + 1)^3$?
-  options: ["$6(2x + 1)^2$", "$3(2x + 1)^2$", "$12$"]
-  answer: 0
+  options: ["$3(2x + 1)^2$", "$6(2x + 1)^2$", "$12$"]
+  answer: 1
   why: Outer layer $u^3$ gives $3u^2$, which is $3(2x + 1)^2$ with the inside put back. Inner layer $2x + 1$ gives 2. Multiply: $3(2x + 1)^2 \cdot 2 = 6(2x + 1)^2$. $3(2x + 1)^2$ forgot to multiply by the inner derivative. 12 changed the inside to its derivative, 2, before cubing, but the inside must be left as it is.
 ---
 

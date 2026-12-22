@@ -6,8 +6,8 @@ big: The derivative is the slope of a curve at one exact point. It says how fast
 recap: The {{derivative|derivative}} $f'(a)$ is the slope of the curve at $x = a$. Take the slope between two points, then let the second point slide onto the first: $f'(a) = \displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$.
 check:
   q: For a function f, what does $f'(a)$ tell you?
-  options: ["The slope of the curve at $x = a$", "The height of the curve at $x = a$", "The average slope between $x = 0$ and $x = a$", "The area under the curve up to $x = a$"]
-  answer: 0
+  options: ["The height of the curve at $x = a$", "The slope of the curve at $x = a$", "The average slope between $x = 0$ and $x = a$", "The area under the curve up to $x = a$"]
+  answer: 1
   why: $f'(a)$ is how steep the curve is at the single point $x = a$. The height there is $f(a)$, without the dash. An average slope uses two points far apart, but the derivative shrinks the gap to nothing. Area under a curve is a different tool, the integral.
 ---
 

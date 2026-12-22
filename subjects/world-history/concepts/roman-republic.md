@@ -6,8 +6,8 @@ big: For nearly 500 years Rome was a republic, governed by elected officials and
 recap: In 509 BCE the Romans threw out their king and set up a republic, led by two consuls elected each year and advised by the Senate. The Republic conquered Italy, defeated Carthage and came to rule the Mediterranean. Wealth, inequality and ambitious generals led to civil wars, and in 27 BCE Augustus became Rome's first emperor.
 check:
   q: Who led the government of the Roman Republic each year?
-  options: ["Two consuls, elected for one year", "A king chosen by the gods", "An emperor who ruled for life", "The oldest member of the Senate"]
-  answer: 0
+  options: ["A king chosen by the gods", "An emperor who ruled for life", "Two consuls, elected for one year", "The oldest member of the Senate"]
+  answer: 2
   why: The Romans had thrown out their last king and feared one-man rule. So they elected two consuls each year, and each could block the other. Emperors came only after the Republic ended.
 ---
 

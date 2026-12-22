@@ -6,8 +6,8 @@ big: Within 50 years of Columbus, small Spanish forces, helped by native allies 
 recap: Spanish soldiers called conquistadors conquered the Aztec Empire, led by Hernán Cortés from 1519 to 1521, and the Inca Empire, led by Francisco Pizarro from 1532. They won with steel weapons, horses and guns, with thousands of native allies who hated Aztec and Inca rule, and above all because diseases such as smallpox killed huge numbers of native people. Spain then ruled most of the Americas, forcing native people to work in mines and fields. Silver from the Americas made Spain rich. Portugal took Brazil.
 check:
   q: What was the biggest single reason that native populations in the Americas fell so sharply after 1492?
-  options: ["Diseases from Europe, such as smallpox, to which they had no immunity.", "Battles with Spanish soldiers.", "Wars between the Aztecs and the Inca.", "Earthquakes and volcanoes."]
-  answer: 0
+  options: ["Battles with Spanish soldiers.", "Wars between the Aztecs and the Inca.", "Diseases from Europe, such as smallpox, to which they had no immunity.", "Earthquakes and volcanoes."]
+  answer: 2
   why: Battles and forced labor killed many, but most deaths came from European diseases that had never existed in the Americas. People there had no immunity, so epidemics killed huge numbers, often before they ever saw a European.
 ---
 

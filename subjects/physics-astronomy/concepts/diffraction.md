@@ -6,8 +6,8 @@ big: Waves spread out as they pass through gaps and around edges, most when the 
 recap: Diffraction is the spreading of waves through a gap or round an obstacle; it is strongest when the gap is about the same size as the wavelength. A diffraction grating has many evenly spaced slits a distance d apart. Bright lines appear where $d\sin\theta = n\lambda$, for n = 0, 1, 2, ... Diffraction also limits how fine a detail any telescope can see: about $\theta \approx 1.22\dfrac{\lambda}{D}$ radians for a mirror or lens of width D.
 check:
   q: Light of wavelength 600 nm shines on a grating with 500 lines per millimetre. At what angle is the first bright line beside the centre?
-  options: ["about 17.5°", "about 0.3°", "about 72.5°", "about 36.9°"]
-  answer: 0
+  options: ["about 0.3°", "about 72.5°", "about 17.5°", "about 36.9°"]
+  answer: 2
   why: $d = \frac{1}{500}$ mm $= 2 \times 10^{-6}$ m. $\sin\theta = \frac{\lambda}{d} = \frac{6 \times 10^{-7}}{2 \times 10^{-6}} = 0.3$, so $\theta \approx 17.5°$. 0.3° treats 0.3 as the angle itself. 72.5° is $90° - 17.5°$. 36.9° is the second-order line, n = 2.
 ---
 

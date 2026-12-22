@@ -6,8 +6,8 @@ big: After driving out the Mongols in 1368, China's Ming dynasty and then the Ma
 recap: In 1368 a peasant rebel leader drove out the Mongols and founded the Ming dynasty. The Ming built the Forbidden City in Beijing, rebuilt the Great Wall, and sent Zheng He's great fleets abroad before turning inward. In 1644 the Manchus from the northeast conquered China and founded the Qing dynasty. Under strong emperors such as Kangxi and Qianlong it grew to its largest size and its population passed 300 million. The Qing traded on strict terms, especially for silver, and saw little need for European goods.
 check:
   q: What did the Qianlong emperor tell the British in 1793?
-  options: ["That China had everything it needed and did not need British goods.", "That China wanted to join the British Empire.", "That China would open all its ports to free trade.", "That China would stop selling tea."]
-  answer: 0
+  options: ["That China wanted to join the British Empire.", "That China would open all its ports to free trade.", "That China would stop selling tea.", "That China had everything it needed and did not need British goods."]
+  answer: 3
   why: When a British mission asked for more trade, Qianlong replied that China possessed all things and had no need of foreign manufactures. He kept trade limited to one port, Canton.
 ---
 

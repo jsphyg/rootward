@@ -6,8 +6,8 @@ big: Sound is a longitudinal wave of squeezed and stretched air (or any material
 recap: Sound is a longitudinal pressure wave. It needs a material to travel through, so it cannot cross empty space. In air at 20°C it travels at about 343 m/s; it is faster in water (about 1500 m/s) and faster still in steel (about 5000 m/s). A higher frequency sounds higher in pitch; a bigger amplitude sounds louder. People hear roughly 20 Hz to 20,000 Hz. An echo travels there and back, so distance = speed × time ÷ 2.
 check:
   q: You see lightning and hear the thunder 3 s later. About how far away was the strike?
-  options: ["about 1 km", "about 114 m", "about 3 km", "right overhead"]
-  answer: 0
+  options: ["about 114 m", "about 1 km", "about 3 km", "right overhead"]
+  answer: 1
   why: Light arrives almost instantly, so the 3 s is the sound's travel time: $343 \times 3 \approx 1030$ m, about 1 km. 114 m divides 343 by 3. 3 km assumes sound goes 1 km per second. "Right overhead" would mean no delay at all.
 ---
 

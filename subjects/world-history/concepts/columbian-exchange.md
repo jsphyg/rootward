@@ -6,8 +6,8 @@ big: After 1492, plants, animals, people and diseases crossed the Atlantic in bo
 recap: The Columbian Exchange was the movement of crops, animals, diseases and people between the Americas and the rest of the world after Columbus. From the Americas came maize, potatoes, tomatoes, cacao and tobacco. To the Americas came wheat, sugar cane, horses, cattle and pigs, as well as deadly diseases such as smallpox. American crops fed growing populations in Europe, Africa and China, and American silver flowed around the world. Sugar plantations in the Americas created a huge demand for enslaved African labor.
 check:
   q: Which of these crops came originally from the Americas?
-  options: ["Potatoes and maize.", "Wheat and rice.", "Sugar cane and coffee.", "Bananas and oranges."]
-  answer: 0
+  options: ["Wheat and rice.", "Potatoes and maize.", "Sugar cane and coffee.", "Bananas and oranges."]
+  answer: 1
   why: Potatoes come from the Andes and maize (corn) from Mexico. Wheat, rice, sugar cane, coffee, bananas and oranges all came from Asia, Africa or Europe and were brought to the Americas.
 ---
 

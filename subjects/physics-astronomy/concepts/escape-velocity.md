@@ -6,8 +6,8 @@ big: Launch something fast enough and gravity can never pull it back; that speed
 recap: Far from a planet, gravitational potential energy is $PE = -\dfrac{GMm}{r}$: zero at infinity, negative closer in. To escape, an object needs enough kinetic energy to climb all the way to zero: $\tfrac{1}{2}mv^2 = \dfrac{GMm}{R}$, so $v_{\text{esc}} = \sqrt{\dfrac{2GM}{R}}$. The object's mass cancels. Escape velocity is $\sqrt{2}$ times the speed of a low circular orbit.
 check:
   q: A low orbit just above the Earth needs about 7.9 km/s. Roughly what speed is needed to escape the Earth entirely?
-  options: ["about 11.2 km/s", "about 15.8 km/s", "7.9 km/s", "about 62 km/s"]
-  answer: 0
+  options: ["about 15.8 km/s", "7.9 km/s", "about 62 km/s", "about 11.2 km/s"]
+  answer: 3
   why: Orbit speed is $\sqrt{GM/R}$ and escape speed is $\sqrt{2GM/R}$, so escape is $\sqrt{2} \approx 1.41$ times as fast: $1.41 \times 7.9 \approx 11.2$ km/s. 15.8 doubles the speed instead of multiplying by $\sqrt{2}$. 7.9 km/s only keeps you circling. 62 is $7.9^2$, a square instead of a square root.
 ---
 

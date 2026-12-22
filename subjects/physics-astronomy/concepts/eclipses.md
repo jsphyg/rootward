@@ -6,8 +6,8 @@ big: A solar eclipse happens when the Moon passes in front of the Sun, and a lun
 recap: A solar eclipse happens at new moon, when the Moon lines up exactly between the Sun and Earth and its shadow falls on part of the Earth. A lunar eclipse happens at full moon, when the Moon passes through the Earth's shadow and turns a coppery red. Because the Moon's orbit is tilted about 5° to the Earth's, the three bodies line up exactly only a few times a year. If the Moon is far enough away, it looks slightly smaller than the Sun and leaves a ring: an annular eclipse.
 check:
   q: At which phase of the Moon can a lunar eclipse happen?
-  options: ["Full moon", "New moon", "First quarter", "Any phase"]
-  answer: 0
+  options: ["New moon", "First quarter", "Full moon", "Any phase"]
+  answer: 2
   why: A lunar eclipse needs the Earth between the Sun and Moon, so the Moon is opposite the Sun: full moon. At new moon, the Moon is between the Sun and Earth, which is when a solar eclipse can happen instead. At a quarter, the three bodies are at right angles, so no shadow can fall.
 ---
 

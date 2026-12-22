@@ -6,8 +6,8 @@ big: From about 1947 to 1991, the United States and the Soviet Union competed fo
 recap: After World War II, the capitalist, democratic United States and the communist Soviet Union became rival superpowers. Europe was divided by an "Iron Curtain" into a Western bloc (NATO) and a Soviet bloc (the Warsaw Pact). The United States tried to contain communism with aid and alliances. Both sides built huge nuclear arsenals, and they came closest to nuclear war in the Cuban Missile Crisis of 1962. They never fought each other directly, but fought proxy wars, such as in Korea and Vietnam, and raced each other into space.
 check:
   q: Why was it called a "cold" war?
-  options: ["The superpowers never fought each other directly.", "It was fought mostly in the Arctic.", "It took place only in winter.", "No one died in it."]
-  answer: 0
+  options: ["It was fought mostly in the Arctic.", "The superpowers never fought each other directly.", "It took place only in winter.", "No one died in it."]
+  answer: 1
   why: The United States and the Soviet Union competed in every other way but never went to war directly, partly because nuclear weapons made that too dangerous. Millions did die in "hot" proxy wars, such as in Korea and Vietnam.
 ---
 

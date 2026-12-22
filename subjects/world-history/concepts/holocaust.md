@@ -6,8 +6,8 @@ big: During World War II, Nazi Germany and its collaborators systematically murd
 recap: The Holocaust was the deliberate, state-organized murder of about six million European Jews by Nazi Germany and its collaborators between 1941 and 1945. It grew out of Nazi racism. Persecution began in 1933 with laws, boycotts and violence, then ghettos after the war began. From 1941, killing squads shot Jews in mass graves in the east, and from 1942 Jews from across Europe were sent to death camps such as Auschwitz-Birkenau. The Nazis also murdered Roma, disabled people, Soviet prisoners of war and others. The word genocide was created to describe crimes like this.
 check:
   q: About how many Jews were murdered in the Holocaust?
-  options: ["About six million, two thirds of Europe's Jews.", "About 60,000.", "About 600,000.", "About 60 million."]
-  answer: 0
+  options: ["About 60,000.", "About 600,000.", "About six million, two thirds of Europe's Jews.", "About 60 million."]
+  answer: 2
   why: About six million Jews were murdered, roughly two out of every three Jews living in Europe before the war. The figure comes from Nazi records, pre-war and post-war population counts, and the study of each country.
 ---
 

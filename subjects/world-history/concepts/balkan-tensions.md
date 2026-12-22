@@ -6,8 +6,8 @@ big: Before 1914 the Balkans were where the Ottoman Empire was shrinking, Serbia
 recap: As the Ottoman Empire lost its Balkan lands, Serbia grew stronger and Austria-Hungary feared that its own South Slavs would want to join Serbia. Austria-Hungary took over Bosnia in 1908, which angered Serbia and Russia.
 check:
   q: Why did Austria-Hungary's takeover of Bosnia in 1908 anger Serbia?
-  options: ["Many people in Bosnia were Serbs, and Serbia hoped to bring them into its own state.", "Bosnia had been part of Serbia until 1908.", "Austria-Hungary had promised Bosnia to Serbia in a treaty.", "The takeover started a war between Austria-Hungary and Serbia."]
-  answer: 0
+  options: ["Bosnia had been part of Serbia until 1908.", "Austria-Hungary had promised Bosnia to Serbia in a treaty.", "The takeover started a war between Austria-Hungary and Serbia.", "Many people in Bosnia were Serbs, and Serbia hoped to bring them into its own state."]
+  answer: 3
   why: Bosnia was Ottoman land that Austria-Hungary had occupied since 1878. Serbs were the largest group living there. Making it officially part of Austria-Hungary ended Serbian hopes of gaining it. It had never belonged to Serbia, and no war followed in 1908.
 ---
 

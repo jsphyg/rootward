@@ -6,8 +6,8 @@ big: A wave is a pattern of oscillation that travels, carrying energy from place
 recap: A wave carries energy, not matter: each bit of the medium just oscillates about its own spot. The wavelength λ is the distance from one crest to the next, the frequency f is how many crests pass each second, and the speed is $v = f\lambda$. In transverse waves the medium moves at right angles to the wave's travel; in longitudinal waves it moves back and forth along it.
 check:
   q: A wave has a frequency of 5 Hz and a wavelength of 2 m. How fast does it travel?
-  options: ["10 m/s", "2.5 m/s", "0.4 m/s", "7 m/s"]
-  answer: 0
+  options: ["2.5 m/s", "0.4 m/s", "10 m/s", "7 m/s"]
+  answer: 2
   why: $v = f\lambda = 5 \times 2 = 10$ m/s. 2.5 divides frequency by wavelength. 0.4 divides wavelength by frequency. 7 adds them.
 ---
 

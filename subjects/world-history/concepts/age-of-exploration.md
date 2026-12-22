@@ -6,8 +6,8 @@ big: From the 1400s, Portuguese and Spanish sailors searched for sea routes to t
 recap: Europeans wanted Asian spices and silk without paying middlemen such as the Ottomans and Venetians. Portugal led the way with new ships and navigation tools. Bartolomeu Dias rounded the southern tip of Africa in 1488, and Vasco da Gama reached India in 1498. Sailing west for Spain in 1492, Christopher Columbus reached the Caribbean, which he thought was Asia. Magellan's expedition sailed around the world from 1519 to 1522. These voyages linked the world's oceans for the first time.
 check:
   q: Why did Europeans look for sea routes to Asia?
-  options: ["To buy spices and other Asian goods without paying so many middlemen.", "To escape the Black Death.", "To prove that the Earth was round.", "Because the Mongols had closed the Indian Ocean."]
-  answer: 0
+  options: ["To escape the Black Death.", "To prove that the Earth was round.", "To buy spices and other Asian goods without paying so many middlemen.", "Because the Mongols had closed the Indian Ocean."]
+  answer: 2
   why: Asian spices and silk reached Europe through many hands, including Ottoman, Arab and Venetian merchants, each adding to the price. A direct sea route promised huge profits. Educated Europeans already knew the Earth was round.
 ---
 

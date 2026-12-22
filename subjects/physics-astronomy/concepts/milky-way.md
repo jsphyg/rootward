@@ -6,8 +6,8 @@ big: The Sun is one of a few hundred billion stars in the Milky Way, a flat, spi
 recap: The Milky Way is our galaxy: a thin disc of stars, gas and dust about 100,000 light-years across, with spiral arms, a central bulge, and a faint, round halo of old stars and globular clusters. It holds about 100 to 400 billion stars. The Sun lies in the disc about 26,000 light-years from the centre and orbits it at about 230 km/s, taking about 220 million years per lap. Treating that orbit like a planet's, $M = \dfrac{v^2 r}{G}$ gives the mass inside the Sun's orbit: about 100 billion solar masses. The disc holds young stars and star-forming gas; the halo holds the oldest stars. At the very centre is Sagittarius A*, a black hole of 4 million solar masses.
 check:
   q: Why does the Milky Way look like a band across the sky, rather than stars evenly all around us?
-  options: ["We are inside a flat disc, looking along it", "The stars are only in one direction from the Sun", "The band is a cloud in the Earth's atmosphere", "The band is the Sun's own light reflected"]
-  answer: 0
+  options: ["The stars are only in one direction from the Sun", "The band is a cloud in the Earth's atmosphere", "The band is the Sun's own light reflected", "We are inside a flat disc, looking along it"]
+  answer: 3
   why: Looking along the disc, you see through thousands of light-years of stars, which blur into a band. Looking out of the disc, you see few. Stars are in every direction, just many more along the disc. The band is far beyond the atmosphere, and it is starlight, not sunlight.
 ---
 

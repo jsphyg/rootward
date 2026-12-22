@@ -6,8 +6,8 @@ big: In the 1200s the Mongols, nomads from the steppes of Central Asia, built th
 recap: In 1206 Temujin united the Mongol tribes and took the title Genghis Khan. His horse archers conquered northern China and Central Asia, and his successors took Russia, Persia and Baghdad, which they sacked in 1258. Kublai Khan conquered Song China in 1279. The empire, the largest land empire ever, soon split into four khanates. The conquests were terribly destructive, but the Mongol peace that followed made the Silk Roads safer than ever, helping goods, ideas and, later, disease to travel.
 check:
   q: What was one important result of the Mongol Empire for trade?
-  options: ["It made the Silk Roads safer, so trade between Asia and Europe grew.", "It closed all trade between China and Europe.", "It moved all trade to the Atlantic Ocean.", "It ended the use of camels in trade."]
-  answer: 0
+  options: ["It closed all trade between China and Europe.", "It moved all trade to the Atlantic Ocean.", "It made the Silk Roads safer, so trade between Asia and Europe grew.", "It ended the use of camels in trade."]
+  answer: 2
   why: Once the conquests were over, the Mongols protected merchants and travelers across their huge empire. This "Mongol peace" made overland trade between China and Europe easier than ever before.
 ---
 

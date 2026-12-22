@@ -6,8 +6,8 @@ big: A measurement is a number and a unit together, and scientists everywhere us
 recap: The main SI units are the metre (m) for length, the kilogram (kg) for mass and the second (s) for time. Prefixes stand for powers of ten, such as kilo ($10^3$), centi ($10^{-2}$), milli ($10^{-3}$) and micro ($10^{-6}$). Units multiply and divide like letters, so distance in m divided by time in s gives a speed in m/s.
 check:
   q: What is 3 millimetres (3 mm) in metres?
-  options: ["$3 \times 10^{-3}$ m", "$3 \times 10^{3}$ m", "$3 \times 10^{-2}$ m", "$3 \times 10^{-6}$ m"]
-  answer: 0
+  options: ["$3 \times 10^{3}$ m", "$3 \times 10^{-2}$ m", "$3 \times 10^{-3}$ m", "$3 \times 10^{-6}$ m"]
+  answer: 2
   why: Milli means one thousandth, $10^{-3}$, so 3 mm is $3 \times 10^{-3}$ m. $10^{3}$ is kilo, the opposite direction. $10^{-2}$ is centi (centimetres). $10^{-6}$ is micro.
 ---
 

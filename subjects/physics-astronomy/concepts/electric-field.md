@@ -6,8 +6,8 @@ big: A charge changes the space around it, creating an electric field; any other
 recap: The electric field at a point is the force per coulomb a small positive test charge would feel there: $E = \dfrac{F}{q}$, in N/C. So a charge q in a field E feels $F = qE$. Around a point charge Q, $E = \dfrac{kQ}{r^2}$, pointing away from positive charges and toward negative ones. Field lines show the direction; where they crowd together, the field is strong.
 check:
   q: A 2 µC charge placed at a point feels a force of 0.01 N. What is the electric field there?
-  options: ["5000 N/C", "0.00000002 N/C", "0.02 N/C", "200 N/C"]
-  answer: 0
+  options: ["0.00000002 N/C", "0.02 N/C", "200 N/C", "5000 N/C"]
+  answer: 3
   why: $E = \dfrac{F}{q} = \dfrac{0.01}{2 \times 10^{-6}} = 5000$ N/C. $2 \times 10^{-8}$ multiplies force by charge. 0.02 forgets to turn µC into C and multiplies. 200 divides the charge by the force, upside down.
 ---
 

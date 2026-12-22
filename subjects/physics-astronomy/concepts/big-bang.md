@@ -6,8 +6,8 @@ big: Run the expansion backwards and the universe gets smaller, denser and hotte
 recap: If galaxies are moving apart now, they were closer in the past. The Big Bang theory says the universe began 13.8 billion years ago in a hot, dense state and has expanded and cooled since. It was not an explosion at a point in space: space itself expanded everywhere at once, and there is no centre. Key moments: in the first few minutes, protons and neutrons fused into hydrogen and helium; at 380,000 years, atoms formed and light could travel freely; after a few hundred million years, the first stars and galaxies lit up. Evidence: the expansion of the universe, the cosmic microwave background, and the amounts of light elements (about 75% hydrogen, 25% helium by mass). As the universe stretches, wavelengths stretch with it: $1 + z$ is how many times bigger the universe is now than when the light left.
 check:
   q: Where in space did the Big Bang happen?
-  options: ["Everywhere: all of space expanded at once", "At a point near the Milky Way", "At the centre of the universe, far from us", "Where the most distant galaxies are now"]
-  answer: 0
+  options: ["At a point near the Milky Way", "At the centre of the universe, far from us", "Where the most distant galaxies are now", "Everywhere: all of space expanded at once"]
+  answer: 3
   why: The Big Bang was not an explosion into empty space from one spot. All of space was hot and dense, and all of it expanded. So every place, including here, was part of it, and there is no centre. Any answer with a special place assumes a centre that the evidence does not show.
 ---
 

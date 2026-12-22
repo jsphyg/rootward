@@ -6,8 +6,8 @@ big: Ancient Greece was a world of small, independent city-states, such as Athen
 recap: Ancient Greece was divided by mountains and sea into many independent city-states. Athens created the first democracy, about 508 BCE, though only adult male citizens could vote. Sparta was a military state. The Greeks shared a language, gods and the Olympic Games, and their thinkers, such as Socrates, Plato and Aristotle, shaped later Western thought.
 check:
   q: Who could vote in the democracy of ancient Athens?
-  options: ["Adult male citizens only", "Every adult who lived in Athens", "Only rich landowners", "Both men and women citizens"]
-  answer: 0
+  options: ["Every adult who lived in Athens", "Adult male citizens only", "Only rich landowners", "Both men and women citizens"]
+  answer: 1
   why: Athenian democracy gave power to adult male citizens, who could vote directly on laws. Women, enslaved people and foreigners living in Athens could not vote. That was still a much wider group than in other states of the time, where one ruler or a few rich families decided.
 ---
 

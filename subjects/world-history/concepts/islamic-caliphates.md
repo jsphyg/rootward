@@ -6,8 +6,8 @@ big: Within a century of Muhammad's death, Muslim rulers called caliphs built an
 recap: After Muhammad died in 632, his successors, the caliphs, led Arab armies that took Persia and much of the Byzantine Empire. The Umayyad caliphs, ruling from Damascus, stretched the empire from Spain to India by about 750. The Abbasid caliphs moved the capital to Baghdad, where scholars translated Greek, Persian and Indian works and made advances in mathematics, medicine and science. The caliphate later broke into rival states, and the Mongols destroyed Baghdad in 1258.
 check:
   q: What happened at the House of Wisdom in Baghdad?
-  options: ["Scholars translated and built on Greek, Persian and Indian learning.", "The caliphs planned the conquest of China.", "Muhammad received the Quran.", "The Crusaders signed a peace treaty."]
-  answer: 0
+  options: ["The caliphs planned the conquest of China.", "Muhammad received the Quran.", "The Crusaders signed a peace treaty.", "Scholars translated and built on Greek, Persian and Indian learning."]
+  answer: 3
   why: Under the Abbasids, Baghdad's House of Wisdom gathered scholars who translated older works into Arabic and added discoveries of their own. The caliphate never conquered China, and Muhammad lived in Arabia long before Baghdad was founded.
 ---
 

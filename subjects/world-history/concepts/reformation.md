@@ -6,8 +6,8 @@ big: In 1517 a German monk, Martin Luther, challenged the Catholic Church, and t
 recap: In 1517 Martin Luther attacked the Church's sale of indulgences and argued that people are saved by faith alone and that the Bible, not the pope, is the final authority. Printing spread his ideas fast, and German princes protected him. Other reformers, such as John Calvin, founded more Protestant churches, and King Henry VIII broke England away from Rome. The Catholic Church answered with its own reforms. Religious wars followed for over a century, ending in Germany with the Peace of Westphalia in 1648.
 check:
   q: What did Martin Luther believe about how people are saved?
-  options: ["By faith in God alone, not by buying indulgences or doing good works.", "By obeying the pope in everything.", "By going on crusade.", "By paying taxes to the emperor."]
-  answer: 0
+  options: ["By obeying the pope in everything.", "By going on crusade.", "By faith in God alone, not by buying indulgences or doing good works.", "By paying taxes to the emperor."]
+  answer: 2
   why: Luther taught that salvation is God's free gift, received by faith. He rejected the idea that people could buy forgiveness with indulgences, and he denied that the pope had final authority.
 ---
 

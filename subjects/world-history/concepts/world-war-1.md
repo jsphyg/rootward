@@ -6,8 +6,8 @@ big: From 1914 to 1918, the great powers fought a new kind of war, an industrial
 recap: World War I began in August 1914 between the Allies (France, Britain and Russia, later joined by Italy and the United States) and the Central Powers (Germany, Austria-Hungary and the Ottoman Empire). Germany's plan for a quick victory failed, and in the west both sides dug trenches from the Channel to Switzerland. Machine guns, artillery and poison gas made attacks deadly, so millions died for little ground. Whole societies were mobilized for total war. Russia left the war after its revolution, the United States joined in 1917, and Germany agreed to an armistice on 11 November 1918. Four empires collapsed.
 check:
   q: Why did so many soldiers die on the Western Front for so little ground?
-  options: ["Machine guns and artillery made it very hard to attack across open ground against dug-in defenders.", "Generals refused to fight any battles.", "The armies had no weapons more advanced than swords.", "Most soldiers died in naval battles."]
-  answer: 0
+  options: ["Generals refused to fight any battles.", "The armies had no weapons more advanced than swords.", "Machine guns and artillery made it very hard to attack across open ground against dug-in defenders.", "Most soldiers died in naval battles."]
+  answer: 2
   why: Defenders in trenches, with machine guns, barbed wire and artillery, could cut down attackers crossing no man's land. Attacks gained a few kilometers at the cost of hundreds of thousands of lives.
 ---
 

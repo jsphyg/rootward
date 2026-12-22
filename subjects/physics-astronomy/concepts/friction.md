@@ -6,8 +6,8 @@ big: Friction is the grip between two surfaces that resists sliding; it grows wi
 recap: Friction acts along a surface, against sliding. Sliding (kinetic) friction is $f = \mu_k N$, where N is the normal force and $\mu_k$ is a number for that pair of surfaces. Before sliding starts, static friction matches the push, up to a maximum of $\mu_s N$. Usually $\mu_s$ is bigger than $\mu_k$, so starting is harder than keeping going.
 check:
   q: A 10 kg crate slides across a floor. The coefficient of kinetic friction is 0.3. How big is the friction force?
-  options: ["29.4 N", "3 N", "98 N", "0.3 N"]
-  answer: 0
+  options: ["3 N", "98 N", "29.4 N", "0.3 N"]
+  answer: 2
   why: On a flat floor the normal force equals the weight, $10 \times 9.8 = 98$ N, and $f = \mu_k N = 0.3 \times 98 = 29.4$ N. 3 N multiplies by the mass instead of the normal force. 98 N is the normal force itself. 0.3 N treats the coefficient as a force.
 ---
 

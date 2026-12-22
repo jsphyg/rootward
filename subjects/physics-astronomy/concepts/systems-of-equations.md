@@ -6,8 +6,8 @@ big: One equation cannot pin down two unknowns, but two equations together usual
 recap: To solve two equations with two unknowns, get rid of one unknown. Substitution: rearrange one equation for one letter and put that into the other equation. Elimination: add or subtract the equations (after multiplying if needed) so one letter cancels. Then check the answer in both equations.
 check:
   q: Solve $x + y = 10$ and $x - y = 2$.
-  options: ["$x = 6$, $y = 4$", "$x = 4$, $y = 6$", "$x = 8$, $y = 2$", "$x = 5$, $y = 5$"]
-  answer: 0
+  options: ["$x = 4$, $y = 6$", "$x = 8$, $y = 2$", "$x = 6$, $y = 4$", "$x = 5$, $y = 5$"]
+  answer: 2
   why: Add the equations: the y's cancel, giving $2x = 12$, so $x = 6$. Then $6 + y = 10$ gives $y = 4$. Check: $6 - 4 = 2$. "4 and 6" swaps x and y, so $x - y$ would be −2. "8 and 2" and "5 and 5" fit the first equation but not the second.
 ---
 

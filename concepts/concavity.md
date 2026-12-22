@@ -6,8 +6,8 @@ big: The second derivative says which way a curve bends. Bending up like a cup i
 recap: If $f''(x) > 0$, f is concave up there (a cup). If $f''(x) < 0$, it is concave down (a cap). An inflection point is where the concavity changes. Find candidates where $f'' = 0$ or does not exist, then check that the sign really changes. Second derivative test: if $f'(c) = 0$ and $f''(c) > 0$, c is a local minimum. If $f''(c) < 0$, it is a local maximum. If $f''(c) = 0$, the test says nothing.
 check:
   q: $f''(x) = 6x - 12$. Where is f concave up?
-  options: ["For $x > 2$", "For $x < 2$", "Only at $x = 2$"]
-  answer: 0
+  options: ["For $x < 2$", "Only at $x = 2$", "For $x > 2$"]
+  answer: 2
   why: Concave up means $f''(x) > 0$. $6x - 12 > 0$ when $x > 2$. For $x < 2$, $f''$ is negative, so f is concave down there. At $x = 2$ itself, $f'' = 0$, and the bend is switching: that is the inflection point, not a stretch of either kind.
 ---
 

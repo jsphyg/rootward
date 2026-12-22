@@ -6,8 +6,8 @@ big: A force is a push or a pull; it has a size, measured in newtons, and a dire
 recap: A force is a push or a pull, measured in newtons (N). It is a vector. A free-body diagram draws one object with an arrow for each force acting on it. The net force is the vector sum of all those forces; if they balance, the net force is zero.
 check:
   q: A box is pushed with 10 N to the east and 4 N to the west. What is the net force?
-  options: ["6 N east", "14 N east", "6 N west", "0 N"]
-  answer: 0
+  options: ["14 N east", "6 N west", "6 N east", "0 N"]
+  answer: 2
   why: The forces point opposite ways, so subtract: $10 - 4 = 6$ N, toward the bigger push, east. 14 N adds them as if both pushed east. 6 N west has the right size but points toward the weaker push. 0 N would need the two pushes to be equal.
 ---
 

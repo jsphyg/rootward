@@ -6,8 +6,8 @@ big: Resistance is how hard a component makes it for current to flow; the curren
 recap: Resistance is $R = \dfrac{V}{I}$, in ohms (Ω). Ohm's law says that for many materials at a steady temperature, R stays the same, so $V = IR$: double the voltage, double the current. A wire's resistance grows with its length and falls with its thickness. Components like lamps do not obey Ohm's law, because their resistance rises as they heat up.
 check:
   q: A 12 V battery is connected across a 4 Ω resistor. What current flows?
-  options: ["3 A", "48 A", "0.33 A", "16 A"]
-  answer: 0
+  options: ["48 A", "0.33 A", "16 A", "3 A"]
+  answer: 3
   why: $I = \dfrac{V}{R} = \dfrac{12}{4} = 3$ A. 48 A multiplies instead of dividing. 0.33 A divides the wrong way round. 16 adds them.
 ---
 

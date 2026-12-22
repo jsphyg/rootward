@@ -6,8 +6,8 @@ big: A changing magnetic field through a loop of wire makes a voltage in it; thi
 recap: Magnetic flux through a loop is $\Phi = BA$ (field times area, for a field straight through), in webers (Wb). Faraday's law: a changing flux induces a voltage, $\varepsilon = N\dfrac{\Delta\Phi}{\Delta t}$ for a coil of N turns. Faster change, more voltage. Lenz's law: the induced current flows so as to oppose the change. Transformers use this to change AC voltages: $\dfrac{V_s}{V_p} = \dfrac{N_s}{N_p}$.
 check:
   q: A transformer has 1000 turns on its primary coil and 50 on its secondary. It is connected to 230 V AC. What is the output voltage?
-  options: ["11.5 V", "4600 V", "230 V", "0 V"]
-  answer: 0
+  options: ["4600 V", "11.5 V", "230 V", "0 V"]
+  answer: 1
   why: $V_s = V_p \times \dfrac{N_s}{N_p} = 230 \times \dfrac{50}{1000} = 11.5$ V. 4600 V turns the ratio upside down. 230 V ignores the turns. 0 V would be right only for a steady (DC) supply, which makes no changing flux.
 ---
 

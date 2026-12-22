@@ -6,8 +6,8 @@ big: Calculus gives the exact velocity at a single instant, as the derivative of
 recap: If $x(t)$ is position, then velocity is $v(t) = x'(t)$ and acceleration is $a(t) = v'(t) = x''(t)$. Going back, velocity is an antiderivative of acceleration and position is an antiderivative of velocity. The "+ C" each time is fixed by the starting velocity or starting position.
 check:
   q: An object's position is $x(t) = 3t^2 + 2t$ metres. What is its velocity at t = 2 s?
-  options: ["14 m/s", "16 m/s", "6 m/s", "8 m/s"]
-  answer: 0
+  options: ["16 m/s", "6 m/s", "14 m/s", "8 m/s"]
+  answer: 2
   why: $v(t) = x'(t) = 6t + 2$, so $v(2) = 14$ m/s. 16 is $x(2)$, the position, not the velocity. 6 is the acceleration, $x''(t)$. 8 is the average velocity from 0 to 2 s, $\frac{16}{2}$, not the velocity at the instant t = 2.
 ---
 

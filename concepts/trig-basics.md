@@ -6,8 +6,8 @@ big: Sine, cosine and tangent turn an angle into a number. They start as side ra
 recap: In a right triangle, for an angle θ, $\sin\theta = \dfrac{\text{opposite}}{\text{hypotenuse}}$, $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ and $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$. On a circle of radius 1, the point at angle θ is $(\cos\theta, \sin\theta)$. Calculus measures angles in radians, where a full turn is $2\pi$.
 check:
   q: A right triangle has sides 3, 4 and 5. The angle θ is opposite the side of length 3. What is $\sin\theta$?
-  options: ["$\tfrac{3}{5}$", "$\tfrac{4}{5}$", "$\tfrac{3}{4}$", "$\tfrac{5}{3}$"]
-  answer: 0
+  options: ["$\tfrac{4}{5}$", "$\tfrac{3}{4}$", "$\tfrac{5}{3}$", "$\tfrac{3}{5}$"]
+  answer: 3
   why: Sine is opposite over hypotenuse. The hypotenuse is the longest side, 5, and the side opposite θ is 3. So $\sin\theta = \tfrac{3}{5}$. $\tfrac{4}{5}$ is adjacent over hypotenuse, which is the cosine. $\tfrac{3}{4}$ is opposite over adjacent, which is the tangent. $\tfrac{5}{3}$ is upside down.
 ---
 

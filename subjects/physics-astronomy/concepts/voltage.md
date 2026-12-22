@@ -6,8 +6,8 @@ big: Voltage is energy per charge; a 12 V battery gives every coulomb that passe
 recap: The potential difference, or voltage, between two points is the energy change per coulomb of charge moved between them: $V = \dfrac{W}{q}$, in volts (1 V = 1 J/C). So moving a charge q through a voltage V transfers energy $W = qV$. In a uniform field, $V = Ed$. An electron moved through 1 V gains 1 electron-volt (eV) of energy, $1.6 \times 10^{-19}$ J.
 check:
   q: A battery moves 2 C of charge through a 12 V lamp. How much energy does the lamp get?
-  options: ["24 J", "6 J", "0.17 J", "14 J"]
-  answer: 0
+  options: ["6 J", "24 J", "0.17 J", "14 J"]
+  answer: 1
   why: $W = qV = 2 \times 12 = 24$ J. 6 J divides voltage by charge. 0.17 divides charge by voltage. 14 adds them.
 ---
 

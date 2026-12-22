@@ -6,8 +6,8 @@ big: When a force always pulls an object back toward the middle, in proportion t
 recap: Simple harmonic motion happens when the restoring force is proportional to the displacement, $F = -kx$, as for a mass on a spring. The period is $T = 2\pi\sqrt{\dfrac{m}{k}}$, and the frequency is $f = \dfrac{1}{T}$, in hertz. The period does not depend on the amplitude. The object moves fastest through the middle and stops for an instant at each end, where its acceleration is biggest.
 check:
   q: A 0.5 kg mass bounces on a spring with $k = 50$ N/m. What is the period?
-  options: ["about 0.63 s", "0.1 s", "about 62.8 s", "about 1.59 s"]
-  answer: 0
+  options: ["0.1 s", "about 62.8 s", "about 0.63 s", "about 1.59 s"]
+  answer: 2
   why: $T = 2\pi\sqrt{\frac{m}{k}} = 2\pi\sqrt{\frac{0.5}{50}} = 2\pi\sqrt{0.01} = 2\pi \times 0.1 \approx 0.63$ s. 0.1 s leaves out the $2\pi$. 62.8 s puts the fraction upside down, $2\pi\sqrt{k/m}$. 1.59 is the frequency in hertz, not the period.
 ---
 

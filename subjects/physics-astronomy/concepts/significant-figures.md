@@ -6,8 +6,8 @@ big: The digits you write in a measurement say how precisely you know it, so an 
 recap: Significant figures are the digits that carry real information. Leading zeros (as in 0.006) never count. Trailing zeros count only when there is a decimal point (5.00 has 3). When you multiply or divide, round the answer to the fewest significant figures of any measurement you used.
 check:
   q: How many significant figures does 0.0250 have?
-  options: ["3", "4", "2", "5"]
-  answer: 0
+  options: ["4", "2", "5", "3"]
+  answer: 3
   why: The leading zeros, 0.0, only place the decimal point, so they do not count. The 2 and 5 count. The last 0 comes after the decimal point at the end, so it says "measured to this digit" and counts. That is 3. 4 counts a leading zero. 2 drops the trailing zero. 5 counts every digit.
 ---
 

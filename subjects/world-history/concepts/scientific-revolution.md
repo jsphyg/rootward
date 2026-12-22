@@ -6,8 +6,8 @@ big: Between about 1540 and 1700, European thinkers began to explain nature thro
 recap: For centuries Europeans had relied on ancient authorities and Church teaching to explain nature. In 1543 Copernicus argued that the Earth moves around the sun. Galileo's telescope, from 1609, gave evidence for this, and he was put on trial by the Church in 1633. Thinkers such as Francis Bacon and René Descartes argued for testing ideas by observation, experiment and reasoning, the basis of the scientific method. In 1687 Isaac Newton explained the motion of planets and falling objects with the same laws of motion and gravity.
 check:
   q: What was new about the scientific method?
-  options: ["Testing ideas with careful observation and experiments instead of just trusting ancient authorities.", "Using only the Bible to explain nature.", "Refusing to use mathematics.", "Copying Greek books without questioning them."]
-  answer: 0
+  options: ["Using only the Bible to explain nature.", "Refusing to use mathematics.", "Copying Greek books without questioning them.", "Testing ideas with careful observation and experiments instead of just trusting ancient authorities."]
+  answer: 3
   why: The scientific method asks people to form an idea, test it against evidence and change it if the evidence disagrees. Earlier thinkers often accepted the views of ancient writers such as Aristotle without testing them.
 ---
 

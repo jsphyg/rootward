@@ -6,8 +6,8 @@ big: Along the Indus River, in today's Pakistan and northwest India, people buil
 recap: The Indus Valley civilization flourished about 2600 to 1900 BCE in modern Pakistan and northwest India. Its cities, such as Harappa and Mohenjo-daro, had grid streets, standard bricks and covered drains. Its script has never been deciphered, so much about it is still unknown.
 check:
   q: What is one big reason we know less about the Indus Valley civilization than about ancient Egypt?
-  options: ["Its writing has never been deciphered.", "It left no ruins behind.", "It lasted only a few years.", "No archaeologist has ever dug there."]
-  answer: 0
+  options: ["It left no ruins behind.", "It lasted only a few years.", "Its writing has never been deciphered.", "No archaeologist has ever dug there."]
+  answer: 2
   why: Without being able to read their writing, we cannot learn their names, laws or beliefs from their own words. Their cities have been well excavated, and the civilization lasted about 700 years. The gap is the writing.
 ---
 

@@ -6,8 +6,8 @@ big: In the 1700s, European thinkers applied reason, the method of the Scientifi
 recap: The Enlightenment was an 18th-century movement that used reason to question tradition and authority. John Locke argued that people have natural rights to life, liberty and property, and that governments rule only with the people's consent. Montesquieu called for separating government powers, Voltaire for freedom of religion and speech, and Rousseau for rule by the will of the people. These ideas spread through books, salons and coffeehouses and inspired the American and French revolutions.
 check:
   q: What did John Locke argue governments are for?
-  options: ["To protect people's natural rights, and they rule only with the people's consent.", "To serve the king, who rules by God's will.", "To keep the Church in charge of all laws.", "To own all property on behalf of the people."]
-  answer: 0
+  options: ["To serve the king, who rules by God's will.", "To protect people's natural rights, and they rule only with the people's consent.", "To keep the Church in charge of all laws.", "To own all property on behalf of the people."]
+  answer: 1
   why: Locke said people are born with rights to life, liberty and property, and form governments to protect them. If a government breaks that trust, the people may replace it. This rejected the idea that kings rule by divine right.
 ---
 

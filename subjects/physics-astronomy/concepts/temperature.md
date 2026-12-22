@@ -6,8 +6,8 @@ big: Everything is made of jiggling particles; temperature measures how much kin
 recap: Temperature measures the average kinetic energy of the particles in a material. The Kelvin scale starts at absolute zero, the coldest possible, where the jiggling is as small as it can be: $T_{\text{K}} = T_{\text{°C}} + 273$. Thermal energy (internal energy) is the total energy of all the particles, so a big cool bath can hold more than a small hot cup. Heat is energy flowing from hotter to colder, until both reach the same temperature.
 check:
   q: What is 27°C on the Kelvin scale?
-  options: ["300 K", "246 K", "27 K", "−246 K"]
-  answer: 0
+  options: ["246 K", "300 K", "27 K", "−246 K"]
+  answer: 1
   why: Add 273: $27 + 273 = 300$ K. 246 subtracts instead of adding. 27 K forgets to convert. Kelvin temperatures are never negative, since 0 K is the coldest possible.
 ---
 

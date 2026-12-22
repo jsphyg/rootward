@@ -6,8 +6,8 @@ big: In the 1920s and 1930s, fascist movements, first in Italy under Mussolini a
 recap: Fascism is a form of extreme nationalism that rejects democracy, glorifies a single all-powerful leader, uses violence against opponents and promises national greatness. Mussolini took power in Italy in 1922. In Germany, anger at the Treaty of Versailles, fear of communism and the Depression helped Hitler's Nazi party win mass support. Appointed chancellor in 1933, Hitler quickly made himself dictator, banned other parties, persecuted Jews and others, and built up the military for war.
 check:
   q: What helped Hitler and the Nazis win mass support in Germany?
-  options: ["Anger at the Treaty of Versailles, fear of communism and the mass unemployment of the Depression.", "A long period of peace and prosperity.", "Support from the League of Nations.", "A promise to restore the Kaiser."]
-  answer: 0
+  options: ["A long period of peace and prosperity.", "Support from the League of Nations.", "A promise to restore the Kaiser.", "Anger at the Treaty of Versailles, fear of communism and the mass unemployment of the Depression."]
+  answer: 3
   why: The Nazis won few votes in the prosperous late 1920s. After the Depression hit, they promised jobs, order and an end to the "shame" of Versailles, and told the middle classes they would stop the communists. Their vote soared.
 ---
 
