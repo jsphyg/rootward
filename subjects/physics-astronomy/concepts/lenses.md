@@ -9,6 +9,7 @@ check:
   options: ["20 cm from the lens", "7.5 cm from the lens", "40 cm from the lens", "15 cm from the lens"]
   answer: 3
   why: $\dfrac{1}{d_i} = \dfrac{1}{10} - \dfrac{1}{30} = \dfrac{3}{30} - \dfrac{1}{30} = \dfrac{2}{30}$, so $d_i = 15$ cm. 20 cm subtracts the distances, $30 - 10$. 7.5 cm adds the fractions instead of subtracting. 40 cm adds the distances.
+see: [algebra:alg-rateq]
 ---
 
 ## Bending light on purpose

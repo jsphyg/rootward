@@ -9,6 +9,7 @@ check:
   options: ["50 m", "75 m", "100 m", "55 m"]
   answer: 1
   why: $s = ut + \tfrac{1}{2}at^2 = 10 \times 5 + \tfrac{1}{2} \times 2 \times 25 = 50 + 25 = 75$ m. 50 m ignores the speeding up. 100 m forgets the ½. 55 m forgets to square the time.
+see: [algebra:alg-line]
 ---
 
 ## Five quantities

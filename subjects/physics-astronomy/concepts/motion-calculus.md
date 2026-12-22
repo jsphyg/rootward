@@ -9,6 +9,7 @@ check:
   options: ["16 m/s", "6 m/s", "14 m/s", "8 m/s"]
   answer: 2
   why: $v(t) = x'(t) = 6t + 2$, so $v(2) = 14$ m/s. 16 is $x(2)$, the position, not the velocity. 6 is the acceleration, $x''(t)$. 8 is the average velocity from 0 to 2 s, $\frac{16}{2}$, not the velocity at the instant t = 2.
+see: [calculus:derivative]
 ---
 
 ## Average versus "right now"

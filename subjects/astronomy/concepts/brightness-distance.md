@@ -9,6 +9,8 @@ check:
   options: ["one ninth as bright", "one third as bright", "the same", "nine times as bright"]
   answer: 0
   why: Brightness goes as $\frac{1}{d^2}$, so three times the distance gives $\frac{1}{3^2} = \frac{1}{9}$. One third forgets to square. The same would mean brightness ignores distance. Nine times has it the wrong way up.
+see: [geometry:geo-sphere]
+same: [algebra:alg-stars]
 ---
 
 ## Bright and close, or powerful and far?

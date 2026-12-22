@@ -9,6 +9,8 @@ check:
   options: ["one third", "one eighth", "one sixth", "none"]
   answer: 1
   why: Each half-life halves what is left: $\frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \frac{1}{8}$. One third assumes a third goes each time. One sixth multiplies 3 by 2. "None" assumes the sample decays at a steady rate and finishes, but halving never reaches zero.
+see: [precalculus:pre-ln, statistics:stat-chance]
+same: [algebra:alg-half]
 ---
 
 ## Unstable nuclei

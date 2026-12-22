@@ -9,6 +9,7 @@ check:
   options: ["$x = 2$ or $x = -4$", "$x = -2$ or $x = 4$", "$x = 2$ only", "$x = 8$ or $x = -1$"]
   answer: 0
   why: Here $a = 1$, $b = 2$, $c = -8$. $b^2 - 4ac = 4 + 32 = 36$, and $\sqrt{36} = 6$. So $x = \dfrac{-2 \pm 6}{2}$, which gives 2 and −4. Check: $4 + 4 - 8 = 0$. "−2 or 4" forgets the minus in $-b$. "2 only" forgets the ±. "8 or −1" mixes up which number is which.
+same: [algebra:alg-qformula]
 ---
 
 ## When factoring runs out

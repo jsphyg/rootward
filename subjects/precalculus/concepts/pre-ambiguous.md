@@ -9,6 +9,7 @@ check:
   options: ["2", "1", "0", "Too many to count"]
   answer: 0
   why: B could be about 53.1° or 126.9°. With A = 40°, both leave a positive third angle: 86.9° and 13.1°. So both triangles exist.
+see: [geometry:geo-hl]
 ---
 
 ## A swinging side

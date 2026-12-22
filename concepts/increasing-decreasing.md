@@ -9,6 +9,7 @@ check:
   options: ["Below 1 and above 4", "Between 1 and 4", "Everywhere below 4"]
   answer: 1
   why: Test $x = 2$: $(2 - 1)(2 - 4) = 1 \cdot (-2) = -2$, which is negative. So f decreases between 1 and 4. Test $x = 0$: $(-1)(-4) = 4$, positive. Test $x = 5$: $(4)(1) = 4$, positive. So f increases below 1 and above 4, which is "Below 1 and above 4" backwards. "Everywhere below 4" ignores the change at $x = 1$.
+see: [precalculus:pre-incdec]
 ---
 
 ## Up or down

@@ -9,6 +9,7 @@ check:
   options: ["0.0005 kg/m³", "2 kg/m³", "2000 kg/m³", "0.002 kg/m³"]
   answer: 2
   why: $\rho = \dfrac{m}{V} = \dfrac{2}{0.001} = 2000$ kg/m³. 0.0005 divides volume by mass, upside down. 2 kg/m³ ignores the volume. 0.002 multiplies mass by volume.
+see: [algebra:alg-ratio]
 ---
 
 ## Heavy for its size

@@ -9,6 +9,7 @@ check:
   options: ["6", "24", "3", "12"]
   answer: 3
   why: Half of $4^2$ is 8, and 8 × 1.5 = 12. Leaving out the half gives 24. 6 is the arc length, radius times angle.
+see: [geometry:geo-circlearea]
 ---
 
 ## Sharing a pizza fairly

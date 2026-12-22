@@ -9,6 +9,7 @@ check:
   options: ["16 solar masses", "8 solar masses", "64 solar masses", "4 solar masses"]
   answer: 0
   why: $M_1 + M_2 = \dfrac{a^3}{T^2} = \dfrac{4^3}{2^2} = \dfrac{64}{4} = 16$ solar masses. 8 divides by $T^3$ instead of $T^2$. 64 forgets to divide by the period at all. 4 squares the distance instead of cubing it.
+see: [algebra:alg-orbit]
 ---
 
 ## Stars come in pairs

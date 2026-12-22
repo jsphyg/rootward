@@ -9,6 +9,7 @@ check:
   options: ["84.9 N", "49 N", "98 N", "0 N"]
   answer: 1
   why: The part along the slope is $mg\sin\theta = 98 \times \sin 30° = 98 \times 0.5 = 49$ N. 84.9 N is $mg\cos 30°$, the part pressing into the slope. 98 N is the whole weight, which points straight down, not along the slope. 0 N would mean the box has no reason to slide, which is only true on flat ground.
+see: [precalculus:pre-component]
 ---
 
 ## Steeper means faster

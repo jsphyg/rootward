@@ -9,6 +9,7 @@ check:
   options: ["26", "$\tfrac{1}{26}$", "2", "$-1$"]
   answer: 2
   why: Undo f's steps in reverse order. f doubles, then adds 6. So take away 6, then halve: $(10 - 6) \div 2 = 2$. Check: $f(2) = 10$. Getting 26 means f was used, not undone. Getting $\tfrac{1}{26}$ means $f^{-1}$ was read as "one over f", which it is not. Getting $-1$ means the steps were undone in the wrong order: halve first, then take away 6.
+same: [algebra:alg-inverse, precalculus:pre-onetoone]
 ---
 
 ## Running a function backwards

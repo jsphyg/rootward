@@ -9,6 +9,7 @@ check:
   options: ["19 m/s", "21 m/s", "20 m/s", "1 m/s"]
   answer: 1
   why: Your velocity relative to the ground is your velocity relative to the train plus the train's velocity: $1 + 20 = 21$ m/s. 19 m/s is for walking toward the back. 20 m/s leaves out your walking. 1 m/s is your speed as seen by someone sitting on the train.
+see: [precalculus:pre-vecuse]
 ---
 
 ## Who is watching?

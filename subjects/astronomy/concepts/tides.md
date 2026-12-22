@@ -9,6 +9,7 @@ check:
   options: ["The Sun makes one high tide and the Moon the other", "The Earth's spin throws water out on one side", "The Moon stretches the Earth, making a bulge on the side facing it and another on the opposite side", "The Moon goes round the Earth twice a day"]
   answer: 2
   why: The near side is pulled toward the Moon more than the Earth's centre is, and the centre more than the far side, so the oceans bulge both toward and away from the Moon. The Sun's tide adds to the same two bulges; it does not make a separate one. The spin moves places through the bulges but does not cause them. The Moon orbits once a month, not twice a day.
+see: [precalculus:pre-model]
 ---
 
 ## Two bulges

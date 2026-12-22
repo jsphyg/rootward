@@ -9,6 +9,7 @@ check:
   options: ["$2y \dfrac{dy}{dx}$", "$2y$", "$2x$"]
   answer: 0
   why: $y^2$ is a layered function: the inner layer is y, which depends on x, and the outer layer squares it. The chain rule gives the outer derivative, 2y, times the inner derivative, $\frac{dy}{dx}$. Plain $2y$ forgets the inner layer. $2x$ treats y as if it were x.
+see: [algebra:alg-circle]
 ---
 
 ## A curve that is not a function

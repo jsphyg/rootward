@@ -9,6 +9,7 @@ check:
   options: ["about 0.52°", "about 0.009°", "about 111°", "about 30°"]
   answer: 0
   why: $\theta \approx \dfrac{3474}{384{,}400} \approx 0.00904$ radians, and $0.00904 \times \dfrac{180}{\pi} \approx 0.52°$. 0.009 is the answer in radians, labelled as degrees. 111 divides distance by size, upside down. 30 is the Moon's angular size in arcminutes, not degrees.
+see: [geometry:geo-angles, geometry:geo-arcs]
 ---
 
 ## Size on the sky

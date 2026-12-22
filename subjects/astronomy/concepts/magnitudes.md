@@ -9,6 +9,7 @@ check:
   options: ["B, by 100 times", "A, by 5 times", "B, by 6 times", "A, by 100 times"]
   answer: 3
   why: Smaller magnitude means brighter, so A. The difference is 5 magnitudes, which is exactly a factor of 100. B is wrong because higher magnitudes are fainter. 5 times treats the scale as ordinary steps instead of multiplying by 2.512 each step.
+see: [algebra:alg-log]
 ---
 
 ## An ancient scale

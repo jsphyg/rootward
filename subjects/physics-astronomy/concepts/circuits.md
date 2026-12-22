@@ -9,6 +9,7 @@ check:
   options: ["2 Ω", "9 Ω", "4.5 Ω", "0.5 Ω"]
   answer: 0
   why: $\dfrac{1}{R} = \dfrac{1}{6} + \dfrac{1}{3} = \dfrac{1}{6} + \dfrac{2}{6} = \dfrac{3}{6}$, so $R = 2$ Ω. 9 Ω adds them, which is the series rule. 4.5 Ω averages them. 0.5 is $\frac{1}{R}$, before turning it upside down.
+see: [algebra:alg-addfrac]
 ---
 
 ## Two ways to wire two lamps

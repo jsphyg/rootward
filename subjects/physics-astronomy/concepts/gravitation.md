@@ -9,6 +9,7 @@ check:
   options: ["one third as big", "9 times as big", "one sixth as big", "one ninth as big"]
   answer: 3
   why: The force goes as $\frac{1}{r^2}$, so 3 times the distance gives $\frac{1}{3^2} = \frac{1}{9}$ of the force. One third forgets to square. 9 times has it the wrong way up: further apart means weaker. One sixth doubles the 3 instead of squaring it.
+see: [algebra:alg-variation]
 ---
 
 ## The apple and the Moon

@@ -9,6 +9,7 @@ check:
   options: ["There is no gravity in space", "They are too far from the Earth to feel its pull", "The station's air pressure holds them up", "They and the station are falling together, so nothing presses them against the floor"]
   answer: 3
   why: Gravity is the very thing keeping the station in orbit; the station and everyone in it fall around the Earth at the same rate, so the floor never pushes up on them. "No gravity in space" and "too far away" are both wrong: the gravity page shows g is about 8.7 m/s² there. Air pressure pushes equally in all directions and holds nothing up.
+see: [geometry:geo-circumference]
 ---
 
 ## Newton's cannon

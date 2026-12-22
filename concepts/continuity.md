@@ -9,6 +9,7 @@ check:
   options: ["$\dfrac{x^2 - 1}{x - 1}$", "$\dfrac{1}{x - 1}$", "$x^2 + 1$"]
   answer: 2
   why: $x^2 + 1$ is a polynomial, so its limit at 1 is its value, 2. $\dfrac{x^2 - 1}{x - 1}$ has a limit of 2 at 1, but no value there ($0 \div 0$), so its graph has a hole. $\dfrac{1}{x - 1}$ has no value at 1 and blows up on both sides.
+see: [precalculus:pre-holes]
 ---
 
 ## The pen test

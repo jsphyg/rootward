@@ -9,6 +9,7 @@ check:
   options: ["10", "14", "100", "about 5.3"]
   answer: 0
   why: $6^2 + 8^2 = 36 + 64 = 100$, and $\sqrt{100} = 10$. 14 adds the sides without squaring. 100 is $c^2$; it forgets the square root. About 5.3 is $\sqrt{64 - 36}$, which subtracts when it should add.
+same: [geometry:geo-pythag, precalculus:pre-pythag]
 ---
 
 ## Squares on the sides

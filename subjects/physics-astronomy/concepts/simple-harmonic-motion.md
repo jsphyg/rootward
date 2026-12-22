@@ -9,6 +9,7 @@ check:
   options: ["0.1 s", "about 62.8 s", "about 0.63 s", "about 1.59 s"]
   answer: 2
   why: $T = 2\pi\sqrt{\frac{m}{k}} = 2\pi\sqrt{\frac{0.5}{50}} = 2\pi\sqrt{0.01} = 2\pi \times 0.1 \approx 0.63$ s. 0.1 s leaves out the $2\pi$. 62.8 s puts the fraction upside down, $2\pi\sqrt{k/m}$. 1.59 is the frequency in hertz, not the period.
+see: [precalculus:pre-sinewave, precalculus:pre-period]
 ---
 
 ## A mass on a spring

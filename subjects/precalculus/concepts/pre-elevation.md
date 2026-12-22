@@ -9,6 +9,7 @@ check:
   options: ["20°", "70°", "160°", "340°"]
   answer: 0
   why: Both angles are measured from level lines, and level lines are parallel. The line of sight crosses both at the same slant. 70° is the angle from the vertical, which is the usual mix-up.
+see: [geometry:geo-indirect]
 ---
 
 ## Up from level, down from level

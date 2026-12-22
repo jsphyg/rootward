@@ -9,6 +9,7 @@ check:
   options: ["30°", "60°", "0.5°", "26.6°"]
   answer: 0
   why: Opposite and hypotenuse means sine: $\sin\theta = \frac{3}{6} = 0.5$, so $\theta = \sin^{-1}(0.5) = 30°$. 60° comes from using cosine, which needs the adjacent side. 0.5 is the ratio, not the angle; the inverse step was skipped. 26.6° is $\tan^{-1}(0.5)$, which treats 6 as the adjacent side.
+same: [precalculus:pre-findangle, precalculus:pre-arctan]
 ---
 
 ## Running sine backwards

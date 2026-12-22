@@ -9,6 +9,7 @@ check:
   options: ["about 4 × 10¹⁶ km", "about 1.3 × 10⁸ km", "about 4 × 10¹³ km", "about 6.3 × 10⁴ km"]
   answer: 2
   why: One light-year is $9.46 \times 10^{15}$ m $= 9.46 \times 10^{12}$ km, so $4.24 \times 9.46 \times 10^{12} \approx 4 \times 10^{13}$ km. $4 \times 10^{16}$ forgets to turn metres into kilometres. $1.3 \times 10^8$ km is close to the Earth-Sun distance. $6.3 \times 10^4$ is the number of AU in a light-year.
+see: [algebra:alg-scientific]
 ---
 
 ## Why new units?

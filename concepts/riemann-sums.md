@@ -9,6 +9,7 @@ check:
   options: ["10", "8", "6"]
   answer: 0
   why: Each strip is 1 wide. The right edges are at 1, 2, 3 and 4, so the heights are 1, 2, 3 and 4. Total: $(1 + 2 + 3 + 4) \cdot 1 = 10$. 8 is the true area, a triangle of base 4 and height 4, which the right-edge rectangles overshoot. 6 uses left-edge heights, 0, 1, 2 and 3.
+same: [precalculus:pre-rect]
 ---
 
 ## A question about area

@@ -9,6 +9,7 @@ check:
   options: ["$f(2) = 5$", "$f(5) = 2$", "The slope of the graph is $\tfrac{5}{2}$"]
   answer: 0
   why: A point is written (across, up), which is (input, output). So $(2, 5)$ says the input 2 gives the output 5, which is $f(2) = 5$. Reading it as $f(5) = 2$ swaps the order. One point says nothing about steepness, so it cannot give a slope.
+same: [algebra:alg-axes]
 ---
 
 ## Two number lines make a grid

@@ -9,6 +9,7 @@ check:
   options: ["$(x - 4)(x + 4)$", "$(x - 4)^2$", "$(x - 8)(x + 8)$", "It cannot be factored"]
   answer: 0
   why: $16 = 4^2$, so this is a difference of two squares, $a^2 - b^2 = (a - b)(a + b)$. Multiply back to check. $(x - 4)(x + 4) = x^2 + 4x - 4x - 16 = x^2 - 16$. The middle terms cancel. $(x - 4)^2$ gives $x^2 - 8x + 16$, and $(x - 8)(x + 8)$ gives $x^2 - 64$. It can be factored, because there is a minus sign between two squares.
+same: [algebra:alg-gcf, algebra:alg-trinomial]
 ---
 
 ## Multiplying out, then going back

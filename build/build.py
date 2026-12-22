@@ -560,6 +560,58 @@ def load_external(subj_hdr, root, wanted, rep):
         todo += [p for p in ext[w]["prereqs"] if p not in ext]
     return ext
 
+# ---------------------------------------------------------------- links between courses
+# A page header may name pages in other courses:
+#   see:  [algebra:alg-slope]   an idea from another course that this page uses
+#   same: [geometry:geo-pythag] the same idea, taught in another course
+# Each link is written once and shows on both pages. Cross-course prerequisites also show
+# on the target page as "Used in". None of this changes prerequisites, levels or saved progress.
+
+SITE = "https://jsphyg.github.io/rootward/"
+COURSES = {  # key: (folder from the repository root, web folder)
+    "calculus": (".", "calculus/"), "algebra": ("subjects/algebra", "algebra/"),
+    "geometry": ("subjects/geometry", "geometry/"), "precalculus": ("subjects/precalculus", "precalculus/"),
+    "statistics": ("subjects/statistics", "statistics/"), "physics": ("subjects/physics-astronomy", "physics-astronomy/"),
+    "astronomy": ("subjects/astronomy", "astronomy/"),
+}
+
+def as_list(v):
+    if isinstance(v, str): return [x.strip() for x in v.split(",") if x.strip() and x.strip() != "none"]
+    return v if isinstance(v, list) else []
+
+def course_links(root, rep):
+    """For the course in `root`: {page id: {"see": [...], "same": [...], "used": [...]}}."""
+    repo = HERE.parent
+    me = next((k for k, (folder, _) in COURSES.items() if (repo / folder).resolve() == root), None)
+    if not me: return {}
+    pages, info = {}, {}
+    for key, (folder, web) in COURSES.items():
+        sh, _ = split_header((repo / folder / "subject.md").read_text(encoding="utf-8"), f"{key} subject.md", Report())
+        for f in sorted((repo / folder / "concepts").glob("*.md")):
+            h, _ = split_header(f.read_text(encoding="utf-8"), f"{key}:{f.name}", Report())
+            pid = f"{key}:{f.stem}"
+            pages[pid] = h
+            info[pid] = {"title": str(h.get("title", f.stem)), "from": str(sh.get("name", key)), "url": SITE + web + "#" + f.stem}
+    out = {}
+    def add(page, kind, other):
+        cid = page.split(":", 1)[1]
+        lst = out.setdefault(cid, {}).setdefault(kind, [])
+        if info[other] not in lst: lst.append(info[other])
+    for pid, h in pages.items():
+        key = pid.split(":", 1)[0]
+        for kind in ("see", "same"):
+            for t in as_list(h.get(kind)):
+                if t not in pages:
+                    if key == me: rep.err(f"concepts/{pid.split(':',1)[1]}.md", f"{kind}: '{t}' has no concept file")
+                    continue
+                if t.split(":", 1)[0] == key: continue
+                if key == me: add(pid, kind, t)
+                if t.split(":", 1)[0] == me: add(t, "used" if kind == "see" else "same", pid)
+        if key != me:
+            for t in as_list(h.get("prereqs")):
+                if t in pages and t.split(":", 1)[0] == me: add(t, "used", pid)
+    return out
+
 # ---------------------------------------------------------------- checks
 
 def run_checks(concepts, glossary, widgets, plan, rep, ext=None):
@@ -682,6 +734,9 @@ def main():
     wanted |= {g["concept"] for g in glossary.values() if g["concept"] and ":" in g["concept"]}
     ext = load_external(subj_hdr, root, wanted, rep) if wanted else {}
     run_checks(concepts, glossary, widgets, plan, rep, ext)
+    links = course_links(root, rep)
+    for c in concepts:
+        if c["id"] in links: c["courses"] = links[c["id"]]
     # practice_sets: yes in subject.md means every written page needs a :::problems set.
     if str(subj_hdr.get("practice_sets", "")).lower() in ("yes", "true", "required"):
         for c in concepts:

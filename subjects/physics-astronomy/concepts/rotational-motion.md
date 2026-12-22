@@ -9,6 +9,8 @@ check:
   options: ["about 12.6 rad/s", "2 rad/s", "720 rad/s", "about 6.28 rad/s"]
   answer: 0
   why: Each turn is $2\pi$ rad, so 2 turns per second is $4\pi \approx 12.6$ rad/s. 2 rad/s counts turns, not radians. 720 counts degrees. 6.28 rad/s is one turn per second.
+see: [precalculus:pre-radian]
+same: [precalculus:pre-spin]
 ---
 
 ## Same spin, different speeds

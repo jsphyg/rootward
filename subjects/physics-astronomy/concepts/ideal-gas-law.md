@@ -9,6 +9,7 @@ check:
   options: ["It goes up about 12 times", "It doubles", "It stays the same, because the can is sealed", "It halves"]
   answer: 1
   why: In kelvin the gas goes from 300 K to 600 K, so with the volume fixed, the pressure doubles. "About 12 times" divides the Celsius temperatures, 327 by 27, but the law needs kelvin. The can being sealed keeps the amount of gas fixed, not the pressure. Heating raises the pressure; it does not lower it.
+see: [algebra:alg-variation]
 ---
 
 ## A gas is mostly empty space

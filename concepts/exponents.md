@@ -9,6 +9,7 @@ check:
   options: ["$(x^2)^3$", "$x^2 + x^3$", "$5x$", "$x^2 \cdot x^3$"]
   answer: 3
   why: $x^2 \cdot x^3$ is $(x \cdot x)(x \cdot x \cdot x)$, five x's multiplied, so $x^5$. $(x^2)^3$ is three copies of $x^2$ multiplied, which is six x's. $x^2 + x^3$ is an addition, and adding does not combine powers. $5x$ is $x + x + x + x + x$, five x's added, not multiplied.
+same: [algebra:alg-powers, algebra:alg-product]
 ---
 
 ## Counting multiplications

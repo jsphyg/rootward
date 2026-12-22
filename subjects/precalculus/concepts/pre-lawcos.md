@@ -9,6 +9,7 @@ check:
   options: ["$\sqrt{89}$", "3", "7", "$\sqrt{129}$"]
   answer: 2
   why: 25 + 64 − 2 × 5 × 8 × ½ = 49, and the root is 7. $\sqrt{89}$ leaves out the correction. $\sqrt{129}$ adds it instead of taking it away.
+see: [geometry:geo-pythconv]
 ---
 
 ## Closing the gap

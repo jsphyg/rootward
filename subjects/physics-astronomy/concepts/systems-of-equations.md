@@ -9,6 +9,7 @@ check:
   options: ["$x = 4$, $y = 6$", "$x = 8$, $y = 2$", "$x = 6$, $y = 4$", "$x = 5$, $y = 5$"]
   answer: 2
   why: Add the equations: the y's cancel, giving $2x = 12$, so $x = 6$. Then $6 + y = 10$ gives $y = 4$. Check: $6 - 4 = 2$. "4 and 6" swaps x and y, so $x - y$ would be −2. "8 and 2" and "5 and 5" fit the first equation but not the second.
+same: [algebra:alg-substitution, algebra:alg-eliminate]
 ---
 
 ## One equation is not enough

@@ -9,6 +9,7 @@ check:
   options: ["20 m/s", "259.2 m/s", "72,000 m/s", "1.2 m/s"]
   answer: 0
   why: $72\ \tfrac{\text{km}}{\text{h}} \times \tfrac{1000\ \text{m}}{1\ \text{km}} \times \tfrac{1\ \text{h}}{3600\ \text{s}} = \tfrac{72{,}000}{3600} = 20$ m/s. 259.2 multiplies by 3.6 instead of dividing. 72,000 changes km to m but forgets the hours. 1.2 divides by 60, as if an hour were 60 seconds.
+see: [algebra:alg-ratio]
 ---
 
 ## Same length, different numbers

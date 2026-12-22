@@ -9,6 +9,7 @@ check:
   options: ["27", "9", "243", "4"]
   answer: 3
   why: The question is "3 to what power gives 81?" $3^4 = 3 \cdot 3 \cdot 3 \cdot 3 = 81$, so the answer is 4. Getting 27 divides 81 by 3. Getting 9 takes the square root. Getting 243 multiplies 81 by 3. A logarithm is none of those. It counts how many 3's multiply to make 81.
+same: [algebra:alg-log, algebra:alg-logrules]
 ---
 
 ## The question in reverse

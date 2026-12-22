@@ -112,6 +112,14 @@ The build reads that page's header, so its title, "Remind me" recap and check qu
 The checker tests that the page exists and follows the other subject's prerequisites, so "direct prerequisites only"
 works across subjects. Physics (`subjects/physics-astronomy/`) and Astronomy (`subjects/astronomy/`) use this.
 
+## Links between courses
+
+A page header may add `see: [algebra:alg-slope]` (an idea from another course that the page uses) or
+`same: [geometry:geo-pythag]` (the same idea taught elsewhere). Write each link once: it shows at the
+foot of both pages, and cross-course prerequisites show on their target as "Used in other courses".
+These links change no prerequisites, levels or saved progress. The list of courses is `COURSES` in
+`build/build.py`; add a new math or science course there.
+
 ## Splitting a subject
 
 When pages move into a new subject, two optional `subject.md` lines keep readers from losing anything:

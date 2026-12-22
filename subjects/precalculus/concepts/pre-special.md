@@ -9,6 +9,7 @@ check:
   options: ["$\tfrac{1}{2}$", "$\tfrac{\sqrt{2}}{2}$", "$\sqrt{3}$", "$\tfrac{\sqrt{3}}{2}$"]
   answer: 3
   why: In the 1, √3, 2 triangle, the side across from 60° is √3 and the hypotenuse is 2. $\tfrac{1}{2}$ is $\sin 30°$. $\sqrt{3}$ is the tangent of 60°.
+same: [geometry:geo-special]
 ---
 
 ## Three angles worth knowing by heart

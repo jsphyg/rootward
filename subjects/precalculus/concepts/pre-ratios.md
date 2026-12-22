@@ -9,6 +9,7 @@ check:
   options: ["$\tfrac{8}{17}$", "$\tfrac{8}{15}$", "$\tfrac{17}{15}$", "$\tfrac{15}{17}$"]
   answer: 3
   why: The hypotenuse is 17. The side next to the angle is 15. Cosine is adjacent over hypotenuse. $\tfrac{8}{17}$ is the sine and $\tfrac{8}{15}$ is the tangent. $\tfrac{17}{15}$ is upside down.
+same: [geometry:geo-trig]
 ---
 
 ## Three sides, three names

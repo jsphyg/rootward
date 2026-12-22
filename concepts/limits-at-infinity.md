@@ -9,6 +9,7 @@ check:
   options: ["It grows without end", "0", "$-\tfrac{1}{5}$", "3"]
   answer: 3
   why: For huge x, the $x^2$ terms swamp the plain numbers, so the fraction acts like $\frac{3x^2}{x^2} = 3$. "Grows without end" looks only at the top, but the bottom grows just as fast. 0 would need the bottom to grow faster. $-\tfrac{1}{5}$ is what you get by plugging in $x = 0$, which has nothing to do with large x.
+see: [precalculus:pre-ends]
 ---
 
 ## Settling down far out

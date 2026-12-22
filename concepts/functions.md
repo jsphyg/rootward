@@ -9,6 +9,7 @@ check:
   options: ["3", "$-3$", "$-15$", "15"]
   answer: 3
   why: Put $(-3)$ in place of each x, in brackets. $f(-3) = (-3)^2 - 2(-3) = 9 + 6 = 15$. Getting 3 means $-2(-3)$ was taken as $-6$, but a minus times a minus is a plus. Getting $-3$ means $(-3)^2$ was taken as $-9$, but a negative times a negative is positive. Getting $-15$ is both slips at once.
+same: [algebra:alg-function]
 ---
 
 ## A rule that turns one number into another

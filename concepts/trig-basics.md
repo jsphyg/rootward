@@ -9,6 +9,7 @@ check:
   options: ["$\tfrac{4}{5}$", "$\tfrac{3}{4}$", "$\tfrac{5}{3}$", "$\tfrac{3}{5}$"]
   answer: 3
   why: Sine is opposite over hypotenuse. The hypotenuse is the longest side, 5, and the side opposite θ is 3. So $\sin\theta = \tfrac{3}{5}$. $\tfrac{4}{5}$ is adjacent over hypotenuse, which is the cosine. $\tfrac{3}{4}$ is opposite over adjacent, which is the tangent. $\tfrac{5}{3}$ is upside down.
+same: [precalculus:pre-ratios, precalculus:pre-unit]
 ---
 
 ## Same angle, same shape
