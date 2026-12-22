@@ -6,8 +6,8 @@ big: A bar chart turns each group's count into a length. It only tells the truth
 recap: A {{bar-chart|bar chart}} draws one bar for each group. The length of the bar shows the count or the share. Readers compare lengths, so the axis must start at zero. If it starts higher, small differences look huge.
 check:
   q: One bar stands for 50 and another for 55. The axis starts at 45. How do the bars look?
-  options: ["The second looks twice as tall", "The second looks a little taller", "They look the same", "The second looks 5 times as tall"]
-  answer: 0
+  options: ["The second looks a little taller", "The second looks twice as tall", "They look the same", "The second looks 5 times as tall"]
+  answer: 1
   why: Above 45, the first bar is 50 − 45 = 5 units tall and the second is 55 − 45 = 10. So the second looks twice as tall. The real difference is only 10%.
 ---
 

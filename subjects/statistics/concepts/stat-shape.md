@@ -6,8 +6,8 @@ big: Look at where the data piles up, which way it trails off, and what sits apa
 recap: To describe the shape of a histogram, say how many {{peak|peaks}} it has, whether it is {{symmetric|symmetric}} or {{skew|skewed}}, and whether there are gaps or {{outlier|outliers}}. Skew is named for the side with the long tail, not the side with the peak.
 check:
   q: Most houses in a town cost around 250,000 dollars, and a few cost over 2 million. What shape is a histogram of the prices?
-  options: ["Skewed right", "Skewed left", "Symmetric", "Two equal peaks"]
-  answer: 0
+  options: ["Skewed left", "Symmetric", "Two equal peaks", "Skewed right"]
+  answer: 3
   why: The few very high prices stretch a long tail to the right, and skew is named for the tail. Answering "left" means naming it for the pile of ordinary prices instead.
 ---
 

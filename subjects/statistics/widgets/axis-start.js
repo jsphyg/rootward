@@ -11,7 +11,7 @@ LW.widget("axis-start", function(el, lw, args){
   function draw(){
     const s = +sl.value, Y = v => B - (v-s)/(top-s)*(B-T);
     const bar = (r, x) => `<rect x="${x}" y="${Y(r[1]).toFixed(1)}" width="90" height="${(B-Y(r[1])).toFixed(1)}" style="fill:var(--accent);fill-opacity:.75"/><text x="${x+45}" y="${(Y(r[1])-7).toFixed(1)}" text-anchor="middle">${r[1]}</text><text x="${x+45}" y="${B+20}" text-anchor="middle">${r[0]}</text>`;
-    svg.innerHTML = `<path class="ax" d="M${LX} ${T-8}V${B}H380"/><text class="mt" x="${LX-8}" y="${B+4}" text-anchor="end">${s}</text>${bar(a, 100)}${bar(b, 240)}`;
+    svg.innerHTML = `<path class="ax" fill="none" d="M${LX} ${T-8}V${B}H380"/><text class="mt" x="${LX-8}" y="${B+4}" text-anchor="end">${s}</text>${bar(a, 100)}${bar(b, 240)}`;
     const looks = (b[1]-s)/(a[1]-s), real = b[1]/a[1], f = v => String(+v.toFixed(2));
     svg.setAttribute("aria-label", `Two bars on an axis that starts at ${s}. ${a[0]} is ${a[1]} ${unit} and ${b[0]} is ${b[1]} ${unit}.`);
     out.textContent = s;

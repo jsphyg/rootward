@@ -6,8 +6,8 @@ big: Data is a table. Each row is one thing you looked at, and each column is on
 recap: Data fits in a table. Each row is one {{case|case}}, meaning one person, thing or event. Each column is one {{variable|variable}}, meaning one fact recorded for every case. To name the case, ask what one row describes.
 check:
   q: A shelter keeps a table of its dogs. Each row has one dog's name, breed and weight. There are 30 rows. What is a case here?
-  options: ["One dog", "One breed", "The weight column", "The whole table"]
-  answer: 0
+  options: ["One breed", "The weight column", "One dog", "The whole table"]
+  answer: 2
   why: Each row describes one dog, so one dog is a case. Breed and weight are facts about a dog, so they are variables. The whole table is the data set.
 ---
 

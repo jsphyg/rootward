@@ -6,8 +6,8 @@ big: Count how many cases fall in each group. Then divide by the total to see ho
 recap: A {{frequency|frequency}} is a count of cases. A {{proportion|proportion}} is that count divided by the total, so it is always between 0 and 1. Multiply by 100 to get a percent. Use proportions, not counts, to compare groups of different sizes.
 check:
   q: In a class of 25 students, 10 walk to school. What proportion walk?
-  options: ["0.4", "2.5", "0.1", "10"]
-  answer: 0
+  options: ["2.5", "0.1", "10", "0.4"]
+  answer: 3
   why: Divide the part by the total: 10 ÷ 25 = 0.4, which is 40%. Getting 2.5 means the division was upside down. A proportion can never be more than 1. The number 10 is the count, not the share.
 ---
 
