@@ -29,7 +29,10 @@ cp subjects/memorization/dist/memorization.html docs/memorization/index.html
 mkdir -p docs/calculus docs/world-history docs/physics-astronomy
 cp dist/calculus.html docs/calculus/index.html
 cp subjects/world-history/dist/world-history.html docs/world-history/index.html
-cp subjects/physics-astronomy/dist/physics-and-astronomy.html docs/physics-astronomy/index.html
+cp subjects/physics-astronomy/dist/physics.html docs/physics-astronomy/index.html
+python3 build/build.py --subject subjects/astronomy
+mkdir -p docs/astronomy
+cp subjects/astronomy/dist/astronomy.html docs/astronomy/index.html
 python3 build/build_book.py --book subjects/weather-book --out docs/weather-book
 mkdir -p docs/banjo
 cp -R subjects/banjo/. docs/banjo/

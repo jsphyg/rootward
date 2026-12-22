@@ -1,7 +1,7 @@
 ---
 id: black-holes
 title: Black holes
-prereqs: [stellar-remnants, general-relativity]
+prereqs: [stellar-remnants, physics:general-relativity]
 big: A black hole is a region where matter is squeezed so small that its escape velocity exceeds the speed of light, so nothing, not even light, can get out; its edge, the event horizon, has a radius of about 3 km for every solar mass.
 recap: Set the escape velocity $\sqrt{2GM/R}$ equal to c, and you get the Schwarzschild radius $R_s = \dfrac{2GM}{c^2}$, about 3 km per solar mass. Anything squeezed inside it becomes a black hole, and its surface, the event horizon, is a point of no return. In general relativity, the black hole is spacetime curved so steeply that every path leads inward. Stellar black holes, a few to tens of solar masses, form when cores over about 3 solar masses collapse. Supermassive black holes, millions to billions of solar masses, sit at the centres of galaxies, including ours. We find them by their effects: stars and gas orbiting them, hot glowing discs, gravitational waves, and images of their shadows. Far from a black hole, its gravity is just that of its mass.
 check:
@@ -13,7 +13,7 @@ check:
 
 ## Escape faster than light
 
-From the [[escape-velocity|escape velocity page]], to leave a body of mass M from a distance R you need
+From the [[physics:escape-velocity|escape velocity page]], to leave a body of mass M from a distance R you need
 
 $$v_{\text{esc}} = \sqrt{\frac{2GM}{R}}$$
 
@@ -35,7 +35,7 @@ The Earth and Sun are not black holes because they are far bigger than these rad
 
 The sphere at the Schwarzschild radius is the {{event-horizon|event horizon}}. It is not a solid surface. Anything can fall through it, but nothing that crosses can ever come back out, or send a signal out.
 
-The escape velocity idea gives the right size, but [[general-relativity|general relativity]] gives the true picture. Mass curves spacetime, and inside the horizon it is curved so steeply that **every** path, even a light ray pointed outward, leads further in. Near the horizon, clocks run very slowly as seen from far away. A falling object seems to freeze and fade at the edge, though it falls straight through by its own clock.
+The escape velocity idea gives the right size, but [[physics:general-relativity|general relativity]] gives the true picture. Mass curves spacetime, and inside the horizon it is curved so steeply that **every** path, even a light ray pointed outward, leads further in. Near the horizon, clocks run very slowly as seen from far away. A falling object seems to freeze and fade at the edge, though it falls straight through by its own clock.
 
 An object falling in is also stretched: the pull on its near end is much stronger than on its far end, the same tidal effect that raises the Earth's [[tides|tides]], but enormously stronger. Near a small black hole, this "spaghettification" would tear a person apart.
 
@@ -61,7 +61,7 @@ title: Find the Schwarzschild radius of a black hole of 3 solar masses ($6.0 \ti
 
 1. $R_s = \dfrac{2GM}{c^2} = \dfrac{2 \times 6.67 \times 10^{-11} \times 6.0 \times 10^{30}}{(3.0 \times 10^8)^2}$.
    why: The radius where the escape velocity equals c.
-   uses: [escape-velocity]
+   uses: [physics:escape-velocity]
 
 2. Top: $8.0 \times 10^{20}$. Bottom: $9.0 \times 10^{16}$.
    why: Work out each part.

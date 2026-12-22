@@ -1,7 +1,7 @@
 ---
 id: stellar-remnants
 title: White dwarfs, neutron stars and supernovae
-prereqs: [stellar-evolution, escape-velocity]
+prereqs: [stellar-evolution, physics:escape-velocity]
 big: When fusion ends, a star's core collapses into an extremely dense remnant: a white dwarf, the size of the Earth, or, after a supernova explosion, a neutron star, the size of a city; how heavy the core is decides which.
 recap: A white dwarf is the leftover core of a Sun-like star: about a Sun's mass packed into the size of the Earth, a million times denser than water. It is held up by electrons resisting being squeezed closer, which works only up to 1.4 solar masses (the Chandrasekhar limit). A heavier core, at the end of a massive star's life, collapses in under a second until its electrons and protons are crushed into neutrons; the infalling layers rebound and blast outward as a supernova, briefly as bright as a whole galaxy. The neutron star left behind is about 1.4 solar masses in a ball 20 km across, as dense as an atomic nucleus, with an escape velocity of over half the speed of light. Spinning neutron stars that sweep beams across us are pulsars. Above about 3 solar masses, nothing can stop the collapse.
 check:
@@ -43,9 +43,9 @@ In 1054, Chinese astronomers recorded a new star bright enough to see in dayligh
 
 ## Neutron stars and pulsars
 
-A {{neutron-star|neutron star}} packs about 1.4 solar masses into a radius of about 10 km. It is as dense as an atomic nucleus: a teaspoon would weigh billions of tonnes. Its [[escape-velocity|escape velocity]] is over half the speed of light.
+A {{neutron-star|neutron star}} packs about 1.4 solar masses into a radius of about 10 km. It is as dense as an atomic nucleus: a teaspoon would weigh billions of tonnes. Its [[physics:escape-velocity|escape velocity]] is over half the speed of light.
 
-The collapse also spins it up enormously, like a skater pulling in their arms: [[angular-momentum|angular momentum]] is conserved. Many neutron stars spin many times a second and sweep beams of radio waves around like a lighthouse. Each time the beam crosses the Earth we see a pulse, so they are called **pulsars**. Jocelyn Bell Burnell discovered the first one in 1967.
+The collapse also spins it up enormously, like a skater pulling in their arms: [[physics:angular-momentum|angular momentum]] is conserved. Many neutron stars spin many times a second and sweep beams of radio waves around like a lighthouse. Each time the beam crosses the Earth we see a pulse, so they are called **pulsars**. Jocelyn Bell Burnell discovered the first one in 1967.
 
 :::example
 title: Find the density of a white dwarf of 0.6 solar masses ($1.2 \times 10^{30}$ kg) with the Earth's radius, $6.37 \times 10^6$ m.
@@ -56,7 +56,7 @@ title: Find the density of a white dwarf of 0.6 solar masses ($1.2 \times 10^{30
 
 2. Density: $\dfrac{1.2 \times 10^{30}}{1.08 \times 10^{21}}$.
    why: Density is mass divided by volume.
-   uses: [density]
+   uses: [physics:density]
 
 3. $\approx 1.1 \times 10^9$ kg/m³.
    why: Divide.

@@ -1,7 +1,7 @@
 ---
 id: solar-system-formation
 title: How the solar system formed
-prereqs: [planets, angular-momentum]
+prereqs: [planets, physics:angular-momentum]
 big: The solar system formed about 4.6 billion years ago from a collapsing, spinning cloud of gas and dust; the spin flattened it into a disc, the Sun formed at the centre, and planets built up in the disc, rocky near the hot Sun and giant further out where ice could survive.
 recap: A cloud of gas and dust collapsed under its own gravity. Conservation of angular momentum made it spin faster as it shrank, and it flattened into a spinning disc, which is why the planets orbit in one plane and one direction. The Sun formed in the hot, dense centre. In the disc, dust stuck together into planetesimals, then planets. Inside the frost line, about 3 AU, only rock and metal could stay solid, making small rocky planets; beyond it, ice was plentiful too, and giant cores grew big enough to grab hydrogen and helium gas. Radioactive dating of meteorites gives the age: 4.6 billion years.
 check:
@@ -27,7 +27,7 @@ Any story of how the solar system formed has to explain what we see:
 
 Start with a huge, cold cloud of gas (mostly hydrogen and helium) and dust, slowly turning. Something, perhaps a nearby exploding star, squeezes it, and gravity takes over. The cloud collapses.
 
-As it shrinks, it spins faster, like a skater pulling in their arms, because [[angular-momentum|angular momentum]] is conserved. Material can fall in easily along the spin axis, but spinning resists falling inward around the middle. So the cloud flattens into a spinning disc, with a dense, hot bulge at the centre.
+As it shrinks, it spins faster, like a skater pulling in their arms, because [[physics:angular-momentum|angular momentum]] is conserved. Material can fall in easily along the spin axis, but spinning resists falling inward around the middle. So the cloud flattens into a spinning disc, with a dense, hot bulge at the centre.
 
 ## The Sun and the planets
 
@@ -56,7 +56,7 @@ title: A gas cloud collapses, shrinking its radius 1000 times. If its angular mo
 
 1. Angular momentum: $I_1\omega_1 = I_2\omega_2$.
    why: Nothing outside twists the cloud.
-   uses: [angular-momentum]
+   uses: [physics:angular-momentum]
 
 2. I scales as $r^2$, so it falls by $1000^2 = 10^6$ times.
    why: For a given mass, I goes as radius squared.

@@ -110,4 +110,11 @@ List each other subject in `subject.md` with its folder and its web address:
 The build reads that page's header, so its title, "Remind me" recap and check question show on this subject's page
 (links and pop-ups in the borrowed text become plain words). "Open in Calculus" opens the page in a new tab.
 The checker tests that the page exists and follows the other subject's prerequisites, so "direct prerequisites only"
-works across subjects. Physics and Astronomy (`subjects/physics-astronomy/`) uses this.
+works across subjects. Physics (`subjects/physics-astronomy/`) and Astronomy (`subjects/astronomy/`) use this.
+
+## Splitting a subject
+
+When pages move into a new subject, two optional `subject.md` lines keep readers from losing anything:
+
+    moved: ../astronomy https://jsphyg.github.io/rootward/astronomy/     (old subject: send old links on, keep that progress)
+    carry: learning-web-physics-astronomy-v1                             (new subject: bring progress over, once)

@@ -704,11 +704,18 @@ def main():
     rep.print()
     if a.check: return 1 if rep.errors else 0
 
+    # moved: <folder> <web address>  — pages that used to be here; old links to them are sent on.
+    # carry: <storage name>          — bring saved progress over from that subject, once.
+    extra = {}
+    if subj_hdr.get("moved"):
+        folder, url = str(subj_hdr["moved"]).split()
+        extra["moved"] = {"url": url, "ids": sorted(f.stem for f in (root / folder / "concepts").glob("*.md"))}
+    if subj_hdr.get("carry"): extra["carry"] = str(subj_hdr["carry"])
     used_w = sorted({n for c in concepts for n, _ in c["_page"].widgets if n in widgets})
     data = {
         "subject": {"title": subj_hdr.get("title", "Learning Web"), "name": subj_hdr.get("name", ""), "subtitle": subj_hdr.get("subtitle", ""),
                     "start": start, "storage": subj_hdr.get("storage", "learning-web"),
-                    **({"review": True} if subj_hdr.get("review") == "yes" else {}),
+                    **({"review": True} if subj_hdr.get("review") == "yes" else {}), **extra,
                     "intro": {"page": subj_hdr.get("intro_page", start), "html": intro_html} if intro_md.strip() else None,
                     "labels": {"example": "Worked example", "practice": "Try it yourself", "level": "Level",
                                **(subj_hdr.get("labels") if isinstance(subj_hdr.get("labels"), dict) else {})}},

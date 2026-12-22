@@ -1,7 +1,7 @@
 ---
 id: planets
 title: The planets and the solar system
-prereqs: [keplers-laws]
+prereqs: [physics:keplers-laws]
 big: Eight planets orbit the Sun: four small rocky ones close in, and four giants of gas and ice further out, all following Kepler's laws; the distances are vast compared with the sizes.
 recap: The solar system has the Sun, eight planets, their moons, dwarf planets like Pluto, and countless asteroids and comets. The inner planets (Mercury, Venus, Earth, Mars) are small and rocky. The outer planets (Jupiter, Saturn, Uranus, Neptune) are giants: Jupiter and Saturn mostly hydrogen and helium, Uranus and Neptune rich in ices. The asteroid belt lies between Mars and Jupiter; beyond Neptune is the Kuiper belt. Every planet obeys Kepler's third law, $T^2 = a^3$ in years and AU.
 check:
@@ -26,7 +26,7 @@ check:
 
 *Notice: there is a big jump after Mars. The inner four are small and rocky; the outer four are giants, much further apart.*
 
-All of them obey [[keplers-laws|Kepler's laws]]: each moves on a nearly circular ellipse, faster when closer, and the years follow $T^2 = a^3$.
+All of them obey [[physics:keplers-laws|Kepler's laws]]: each moves on a nearly circular ellipse, faster when closer, and the years follow $T^2 = a^3$.
 
 ## Two kinds of planet
 
@@ -52,7 +52,7 @@ title: Using Kepler's third law, find Neptune's year. How long does sunlight tak
 
 1. $T^2 = a^3 = 30.1^3 \approx 27{,}300$.
    why: Kepler's third law in years and AU.
-   uses: [keplers-laws]
+   uses: [physics:keplers-laws]
 
 2. $T = \sqrt{27{,}300} \approx 165$ years.
    why: Take the square root.

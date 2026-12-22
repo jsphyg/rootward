@@ -299,7 +299,25 @@ try{
   (s.m||[]).forEach(x=>{ if(C[x]) mastered.add(x); });
   (s.v||[]).forEach(x=>{ if(C[x]) visited.add(x); });
 }catch(e){}
-function save(){ try{ localStorage.setItem(KEY, JSON.stringify({m:[...mastered], v:[...visited]})); }catch(e){} }
+/* moved: keep the saved progress of pages that now live in another subject, so it can be carried over there. */
+const MOVED = SUBJ.moved || null;
+function save(){ try{
+  const old = MOVED ? JSON.parse(localStorage.getItem(KEY)||"{}") : {};
+  const kept = a => (a||[]).filter(x=>MOVED && MOVED.ids.includes(x));
+  localStorage.setItem(KEY, JSON.stringify({m:[...mastered, ...kept(old.m)], v:[...visited, ...kept(old.v)]}));
+}catch(e){} }
+function sendOn(h){ if(!C[h] && MOVED && MOVED.ids.includes(h)){ location.replace(MOVED.url+"#"+h); return true; } return false; }
+/* carry: the first visit brings progress over from the subject these pages came from.
+   Physics pages were stored by plain id there; here they are "physics:<id>". */
+if(SUBJ.carry){ try{
+  if(localStorage.getItem(KEY)===null){
+    const s = JSON.parse(localStorage.getItem(SUBJ.carry)||"{}");
+    const here = x => C[x] ? x : C["physics:"+x] ? "physics:"+x : null;
+    (s.m||[]).map(here).filter(Boolean).forEach(x=>mastered.add(x));
+    (s.v||[]).map(here).filter(Boolean).forEach(x=>visited.add(x));
+    if(mastered.size || visited.size) save();
+  }
+}catch(e){} }
 const status = id => mastered.has(id) ? "m" : visited.has(id) ? "v" : "n";
 const title = id => C[id] ? C[id].title : id;
 
@@ -653,11 +671,12 @@ document.addEventListener("click", e=>{
 });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") closePop(); });
 window.addEventListener("scroll", closePop, {passive:true});
-window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(C[h] && !isExt(h) && h!==cur) go(h); });
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(!sendOn(h) && C[h] && !isExt(h) && h!==cur) go(h); });
 
 (function start(){
   $("sitesub").textContent = `${SUBJ.subtitle ? SUBJ.subtitle+" · " : ""}${ORDER.length} linked concepts`;
   const h = location.hash.slice(1);
+  if(sendOn(h)) return;
   render(C[h] && !isExt(h) ? h : (C[SUBJ.start] ? SUBJ.start : ORDER[0]));
 })();
 </script>
