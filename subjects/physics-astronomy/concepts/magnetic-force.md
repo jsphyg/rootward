@@ -6,7 +6,7 @@ big: A magnetic field pushes on a moving charge at right angles to both its moti
 recap: A charge q moving at speed v across a magnetic field B feels a force $F = qvB$ (at right angles to the field), pointing at right angles to both v and B. A still charge feels nothing. A wire of length L carrying current I across a field feels $F = BIL$. Because the force is always sideways, it does no work and bends a charged particle into a circle of radius $r = \dfrac{mv}{qB}$.
 check:
   q: A proton ($1.6 \times 10^{-19}$ C) moves at $1 \times 10^6$ m/s straight across a 0.5 T magnetic field. How big is the magnetic force on it?
-  options: ["$3.2 \\times 10^{-13}$ N", "0 N, because protons are not magnetic", "$5 \\times 10^5$ N", "$8 \\times 10^{-14}$ N"]
+  options: ["$3.2 \times 10^{-13}$ N", "0 N, because protons are not magnetic", "$5 \times 10^5$ N", "$8 \times 10^{-14}$ N"]
   answer: 3
   why: $F = qvB = 1.6 \times 10^{-19} \times 10^6 \times 0.5 = 8 \times 10^{-14}$ N. $3.2 \times 10^{-13}$ divides by 0.5 instead of multiplying. A proton need not be magnetic: any moving charge feels the force. $5 \times 10^5$ leaves out the charge.
 ---
