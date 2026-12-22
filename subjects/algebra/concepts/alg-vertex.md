@@ -20,7 +20,7 @@ Compare the heights of (x − 2)² at 1, 2 and 3. They are 1, 0 and 1. Equal ste
 {{alg-vertex|Vertex form and parabolas}} — In y = a(x − h)² + k the square vanishes at h. A positive a puts the lowest point there. A negative a makes it the highest. The symmetry line is x = h.
 
 :::widget algebra-plot
-{{vocab-vertex|vertex}}
+vertex
 caption: The lowest point follows the horizontal shift.
 :::
 
