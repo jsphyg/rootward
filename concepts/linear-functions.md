@@ -9,6 +9,7 @@ check:
   options: ["Slope $-2$, crosses the y-axis at 3", "Slope 3, crosses the y-axis at 2", "Slope 3, crosses the x-axis at $-2$", "Slope 3, crosses the y-axis at $-2$"]
   answer: 3
   why: In $y = mx + b$, the number multiplying x is the slope, so $m = 3$. The number on its own is b, including its sign, so $b = -2$. That is the height at $x = 0$: $3 \cdot 0 - 2 = -2$. Slope $-2$ with a crossing at 3 swaps m and b. A crossing at 2 drops the minus sign. Crossing the x-axis mixes up the axes: b is where the line meets the y-axis, not the x-axis.
+same: [algebra:alg-line]
 ---
 
 ## Same change, every step

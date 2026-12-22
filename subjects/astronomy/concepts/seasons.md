@@ -9,6 +9,7 @@ check:
   options: ["The tilt of the Earth's axis", "The Earth being closer to the Sun in summer", "The Sun giving out more heat in summer", "The Moon's position"]
   answer: 0
   why: The 23.5° tilt makes each hemisphere lean toward the Sun for half the year, giving higher sunlight and longer days. Distance is a common mistake: the Earth is actually closest to the Sun in January, during northern winter, and the hemispheres have opposite seasons at the same distance. The Sun's output barely changes. The Moon plays no part.
+see: [precalculus:pre-model]
 ---
 
 ## A popular mistake

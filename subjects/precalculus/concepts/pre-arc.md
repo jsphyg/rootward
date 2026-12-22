@@ -9,6 +9,7 @@ check:
   options: ["15", "$15\pi$", "6.7", "150"]
   answer: 0
   why: Each radian covers one radius length, so 1.5 radians covers 1.5 × 10 = 15. No $\pi$ is needed: it is already inside the radian. 6.7 divides instead of multiplying.
+see: [geometry:geo-arcs, geometry:geo-circumference]
 ---
 
 ## How long is the crust?

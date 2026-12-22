@@ -9,6 +9,7 @@ check:
   options: ["A mass of 20 kg", "A temperature of 20 °C", "A time of 20 s", "A wind of 20 km/h blowing east"]
   answer: 3
   why: The wind has a size (20 km/h) and a direction (east), so it is a vector. Mass, temperature and time have a size but no direction. "20 kg to the north" makes no sense, so they are scalars.
+same: [precalculus:pre-vector]
 ---
 
 ## Same size, different answer

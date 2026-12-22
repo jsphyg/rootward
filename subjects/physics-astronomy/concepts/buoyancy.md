@@ -9,6 +9,7 @@ check:
   options: ["2 N", "0.0196 N", "19.6 N", "It depends on what the block is made of"]
   answer: 2
   why: It displaces 0.002 m³ of water, with mass $1000 \times 0.002 = 2$ kg and weight $2 \times 9.8 = 19.6$ N. That is the upthrust. 2 N leaves out g. 0.0196 N forgets the water's density. The material does not matter for the upthrust, only the volume of water pushed aside; the material decides whether the block then floats or sinks.
+see: [geometry:geo-prismvol]
 ---
 
 ## Lighter in water

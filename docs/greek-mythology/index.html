@@ -561,7 +561,25 @@ try{
   (s.m||[]).forEach(x=>{ if(C[x]) mastered.add(x); });
   (s.v||[]).forEach(x=>{ if(C[x]) visited.add(x); });
 }catch(e){}
-function save(){ try{ localStorage.setItem(KEY, JSON.stringify({m:[...mastered], v:[...visited]})); }catch(e){} }
+/* moved: keep the saved progress of pages that now live in another subject, so it can be carried over there. */
+const MOVED = SUBJ.moved || null;
+function save(){ try{
+  const old = MOVED ? JSON.parse(localStorage.getItem(KEY)||"{}") : {};
+  const kept = a => (a||[]).filter(x=>MOVED && MOVED.ids.includes(x));
+  localStorage.setItem(KEY, JSON.stringify({m:[...mastered, ...kept(old.m)], v:[...visited, ...kept(old.v)]}));
+}catch(e){} }
+function sendOn(h){ if(!C[h] && MOVED && MOVED.ids.includes(h)){ location.replace(MOVED.url+"#"+h); return true; } return false; }
+/* carry: the first visit brings progress over from the subject these pages came from.
+   Physics pages were stored by plain id there; here they are "physics:<id>". */
+if(SUBJ.carry){ try{
+  if(localStorage.getItem(KEY)===null){
+    const s = JSON.parse(localStorage.getItem(SUBJ.carry)||"{}");
+    const here = x => C[x] ? x : C["physics:"+x] ? "physics:"+x : null;
+    (s.m||[]).map(here).filter(Boolean).forEach(x=>mastered.add(x));
+    (s.v||[]).map(here).filter(Boolean).forEach(x=>visited.add(x));
+    if(mastered.size || visited.size) save();
+  }
+}catch(e){} }
 const status = id => mastered.has(id) ? "m" : visited.has(id) ? "v" : "n";
 const title = id => C[id] ? C[id].title : id;
 
@@ -620,6 +638,14 @@ function checkHTML(id, tag){
     <div class="fb" id="fb-${id}" aria-live="polite"></div></div>`;
 }
 
+/* Links to pages in other courses. They open in a new tab and do not count toward progress. */
+function courseLinks(c){
+  const x = c.courses; if(!x) return "";
+  const rows = [["see","Ideas from other courses:"],["same","Also taught in:"],["used","Used in other courses:"]];
+  return rows.filter(r=>x[r[0]]).map(([k,label])=>`<div class="next"><strong>${label}</strong>${
+    x[k].map(o=>`<a class="lnk" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.from)} · ${esc(o.title)} ↗</a>`).join("")}</div>`).join("");
+}
+
 function pageHTML(id){
   const c = C[id];
   const next = ORDER.filter(o=>C[o].prereqs.includes(id));
@@ -657,7 +683,7 @@ function pageHTML(id){
   const mine = `<section class="checks"><h2>Do you have it?</h2>${checkHTML(id,"Check")}${pset}</section>`;
   const master = `<div class="master"><button class="mbtn ${mastered.has(id)?'on':''}" data-act="master" data-id="${id}" aria-pressed="${mastered.has(id)}">${mastered.has(id)?"✓ Got it":"Mark as got it"}</button>
     <span class="progtxt" style="margin:0">Your map updates when you mark it.</span></div>
-    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing builds on this page yet.</strong></div>`}`;
+    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing ${c.courses&&c.courses.used?"in this course ":""}builds on this page yet.</strong></div>`}${courseLinks(c)}`;
   const intro = (SUBJ.intro && !introDismissed && stack.length===0 && id===SUBJ.intro.page) ? `<div class="intro"><button class="x" data-act="dismiss" aria-label="Dismiss">×</button>${SUBJ.intro.html}</div>` : "";
   const big = c.stub ? "" : `<p class="big">${c.big}</p>`;
   const duebar = REVIEW ? `<div class="duebar" id="duebar" hidden></div>` : "";
@@ -915,11 +941,12 @@ document.addEventListener("click", e=>{
 });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") closePop(); });
 window.addEventListener("scroll", closePop, {passive:true});
-window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(C[h] && !isExt(h) && h!==cur) go(h); });
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(!sendOn(h) && C[h] && !isExt(h) && h!==cur) go(h); });
 
 (function start(){
   $("sitesub").textContent = `${SUBJ.subtitle ? SUBJ.subtitle+" · " : ""}${ORDER.length} linked concepts`;
   const h = location.hash.slice(1);
+  if(sendOn(h)) return;
   render(C[h] && !isExt(h) ? h : (C[SUBJ.start] ? SUBJ.start : ORDER[0]));
 })();
 </script>

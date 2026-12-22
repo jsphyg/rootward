@@ -9,6 +9,7 @@ check:
   options: ["10 N", "1000 N", "40 N", "0.25 N"]
   answer: 0
   why: Convert first: 5 cm is 0.05 m. $F = kx = 200 \times 0.05 = 10$ N. 1000 N uses 5 instead of 0.05, forgetting to convert centimetres to metres. 40 N divides 200 by 5. 0.25 N divides the stretch by k.
+see: [algebra:alg-variation]
 ---
 
 ## Hanging weights on a spring

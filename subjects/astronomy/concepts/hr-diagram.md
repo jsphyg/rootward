@@ -9,6 +9,7 @@ check:
   options: ["100 times bigger", "10 times bigger", "the same", "10,000 times bigger"]
   answer: 1
   why: At the same temperature, each square metre gives out the same power, so luminosity goes as area, $R^2$. 100 times the luminosity means $R^2$ is 100 times bigger, so R is 10 times bigger. 100 forgets the square. The same ignores the extra light. 10,000 squares instead of taking the square root.
+see: [statistics:stat-scatter]
 ---
 
 ## Sorting the stars

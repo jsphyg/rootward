@@ -9,6 +9,7 @@ check:
   options: ["246 K", "300 K", "27 K", "−246 K"]
   answer: 1
   why: Add 273: $27 + 273 = 300$ K. 246 subtracts instead of adding. 27 K forgets to convert. Kelvin temperatures are never negative, since 0 K is the coldest possible.
+see: [statistics:stat-mean]
 ---
 
 ## Jiggling particles

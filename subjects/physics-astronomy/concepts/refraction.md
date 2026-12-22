@@ -9,6 +9,7 @@ check:
   options: ["about 48.6°", "45°", "about 19.5°", "30°"]
   answer: 2
   why: $1 \times \sin 30° = 1.5 \sin\theta_2$, so $\sin\theta_2 = \frac{0.5}{1.5} \approx 0.333$ and $\theta_2 \approx 19.5°$. 48.6° multiplies by 1.5 instead of dividing, bending the wrong way. 45° multiplies the angle itself by 1.5; Snell's law works with the sines. 30° would mean no bending.
+see: [precalculus:pre-arcsin]
 ---
 
 ## The bent straw

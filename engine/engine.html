@@ -376,6 +376,14 @@ function checkHTML(id, tag){
     <div class="fb" id="fb-${id}" aria-live="polite"></div></div>`;
 }
 
+/* Links to pages in other courses. They open in a new tab and do not count toward progress. */
+function courseLinks(c){
+  const x = c.courses; if(!x) return "";
+  const rows = [["see","Ideas from other courses:"],["same","Also taught in:"],["used","Used in other courses:"]];
+  return rows.filter(r=>x[r[0]]).map(([k,label])=>`<div class="next"><strong>${label}</strong>${
+    x[k].map(o=>`<a class="lnk" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.from)} · ${esc(o.title)} ↗</a>`).join("")}</div>`).join("");
+}
+
 function pageHTML(id){
   const c = C[id];
   const next = ORDER.filter(o=>C[o].prereqs.includes(id));
@@ -413,7 +421,7 @@ function pageHTML(id){
   const mine = `<section class="checks"><h2>Do you have it?</h2>${checkHTML(id,"Check")}${pset}</section>`;
   const master = `<div class="master"><button class="mbtn ${mastered.has(id)?'on':''}" data-act="master" data-id="${id}" aria-pressed="${mastered.has(id)}">${mastered.has(id)?"✓ Got it":"Mark as got it"}</button>
     <span class="progtxt" style="margin:0">Your map updates when you mark it.</span></div>
-    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing builds on this page yet.</strong></div>`}`;
+    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing ${c.courses&&c.courses.used?"in this course ":""}builds on this page yet.</strong></div>`}${courseLinks(c)}`;
   const intro = (SUBJ.intro && !introDismissed && stack.length===0 && id===SUBJ.intro.page) ? `<div class="intro"><button class="x" data-act="dismiss" aria-label="Dismiss">×</button>${SUBJ.intro.html}</div>` : "";
   const big = c.stub ? "" : `<p class="big">${c.big}</p>`;
   const duebar = REVIEW ? `<div class="duebar" id="duebar" hidden></div>` : "";

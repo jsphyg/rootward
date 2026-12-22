@@ -9,6 +9,7 @@ check:
   options: ["2.5 m/s", "0.4 m/s", "10 m/s", "7 m/s"]
   answer: 2
   why: $v = f\lambda = 5 \times 2 = 10$ m/s. 2.5 divides frequency by wavelength. 0.4 divides wavelength by frequency. 7 adds them.
+see: [precalculus:pre-period, precalculus:pre-waveeq]
 ---
 
 ## A duck on a pond

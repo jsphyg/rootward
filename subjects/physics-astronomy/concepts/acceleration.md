@@ -9,6 +9,7 @@ check:
   options: ["5 m/s²", "2 m/s²", "75 m/s²", "3 m/s²"]
   answer: 3
   why: $a = \dfrac{\Delta v}{\Delta t} = \dfrac{25 - 10}{5} = \dfrac{15}{5} = 3$ m/s². 5 m/s² uses the end velocity, 25, instead of the change. 2 m/s² uses the start velocity. 75 multiplies the change by the time instead of dividing.
+see: [precalculus:pre-average]
 ---
 
 ## Velocity every second

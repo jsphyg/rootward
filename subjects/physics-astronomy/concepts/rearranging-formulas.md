@@ -9,6 +9,7 @@ check:
   options: ["$t = \dfrac{v}{d}$", "$t = \dfrac{d}{v}$", "$t = vd$", "$t = d - v$"]
   answer: 1
   why: Multiply both sides by t to get $vt = d$, then divide both sides by v to get $t = \dfrac{d}{v}$. Check with numbers: 100 metres in 20 seconds is 5 metres per second, and $\frac{100}{5} = 20$. $\dfrac{v}{d}$ is upside down. $vd$ multiplies when it should divide. $d - v$ undoes a division with a subtraction.
+same: [algebra:alg-formula, algebra:alg-twostep]
 ---
 
 ## A number puzzle

@@ -9,6 +9,7 @@ check:
   options: ["5 m/s", "6.67 m/s", "3.75 m/s", "0.2 m/s"]
   answer: 0
   why: $v = \dfrac{\Delta x}{\Delta t} = \dfrac{40 - 10}{8 - 2} = \dfrac{30}{6} = 5$ m/s. 6.67 uses the end position, 40, instead of the change. 3.75 divides by the end time, 8, instead of the time taken. 0.2 is time over distance, upside down.
+see: [algebra:alg-slope, precalculus:pre-average]
 ---
 
 ## Position every second

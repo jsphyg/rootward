@@ -9,6 +9,7 @@ check:
   options: ["$x^{-2}$", "$x^{-1/2}$", "$-x^{1/2}$", "$x^{1/2}$"]
   answer: 1
   why: $\sqrt{x} = x^{1/2}$, and one over a power makes the exponent negative, so $\dfrac{1}{\sqrt{x}} = x^{-1/2}$. $x^{-2}$ is $\dfrac{1}{x^2}$, one over x squared, not one over the square root. $-x^{1/2}$ is $-\sqrt{x}$, a negative number. A negative exponent does not make the answer negative. $x^{1/2}$ is $\sqrt{x}$ itself, with nothing divided.
+same: [algebra:alg-negative, algebra:alg-fracpower]
 ---
 
 ## Keep the pattern going

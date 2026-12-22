@@ -9,6 +9,8 @@ check:
   options: ["16 years", "8 years", "4 years", "64 years"]
   answer: 1
   why: $T^2 = a^3 = 4^3 = 64$, so $T = \sqrt{64} = 8$ years. 16 squares the distance instead of cubing and rooting. 4 assumes the period equals the distance. 64 is $T^2$, before the square root.
+see: [algebra:alg-ellipse]
+same: [algebra:alg-orbit]
 ---
 
 ## Patterns in the sky

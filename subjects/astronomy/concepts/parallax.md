@@ -9,6 +9,7 @@ check:
   options: ["0.1 parsecs", "100 parsecs", "10 parsecs", "1 parsec"]
   answer: 2
   why: $d = \dfrac{1}{p} = \dfrac{1}{0.1} = 10$ pc. 0.1 pc uses the parallax as the distance. 100 pc squares the 10. 1 pc would need a parallax of 1″.
+see: [geometry:geo-indirect, precalculus:pre-side]
 ---
 
 ## Your thumb's jump

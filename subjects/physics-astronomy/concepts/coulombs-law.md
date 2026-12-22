@@ -9,6 +9,7 @@ check:
   options: ["about 0.09 N", "about 90 N", "about 0.9 N", "about 0.009 N"]
   answer: 2
   why: $F = \dfrac{8.99 \times 10^9 \times (10^{-6})^2}{0.1^2} = \dfrac{8.99 \times 10^{-3}}{0.01} \approx 0.9$ N. 0.09 N divides by 0.1 instead of $0.1^2$. 90 N uses 0.01 m for the distance, misreading 10 cm. 0.009 N forgets to divide by $r^2$ at all.
+see: [algebra:alg-variation]
 ---
 
 ## Gravity's stronger cousin

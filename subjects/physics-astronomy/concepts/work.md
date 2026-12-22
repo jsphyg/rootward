@@ -9,6 +9,8 @@ check:
   options: ["500 J", "1000 J", "866 J", "0 J"]
   answer: 0
   why: Only the part of the force along the motion does work: $W = 50 \times 20 \times \cos 60° = 1000 \times 0.5 = 500$ J. 1000 J ignores the angle. 866 J uses sine, which gives the part pointing up, not along the floor. 0 J would be right only if the pull were at 90° to the motion.
+see: [precalculus:pre-component]
+same: [precalculus:pre-project]
 ---
 
 ## Effort is not work

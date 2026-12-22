@@ -9,6 +9,7 @@ check:
   options: ["$\sqrt{194}$", "8", "12", "144"]
   answer: 2
   why: The hypotenuse is the longest side, so subtract: 169 − 25 = 144, and the root is 12. Adding gives $\sqrt{194}$, which is longer than the hypotenuse. 8 subtracts before squaring. 144 is not rooted yet.
+same: [geometry:geo-pythag]
 ---
 
 ## A shortcut across a field

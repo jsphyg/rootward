@@ -9,6 +9,7 @@ check:
   options: ["$2\pi$ cm² per second", "$6\pi$ cm² per second", "$9\pi$ cm² per second"]
   answer: 1
   why: Take the derivative with respect to time: $\frac{dA}{dt} = 2\pi r \frac{dr}{dt}$. Plug in $r = 3$ and $\frac{dr}{dt} = 1$: $2\pi \cdot 3 \cdot 1 = 6\pi$. $2\pi$ forgets the radius. $9\pi$ is the area itself, not how fast it is growing.
+see: [geometry:geo-pythag, geometry:geo-simtests]
 ---
 
 ## A ripple on a pond

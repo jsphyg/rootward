@@ -9,6 +9,7 @@ check:
   options: ["5 N", "about 8.66 N", "10 N", "about 11.5 N"]
   answer: 1
   why: Horizontal is the side next to the angle, so use cosine: $10\cos 30° \approx 10 \times 0.866 = 8.66$ N. 5 N is $10\sin 30°$, the vertical part. 10 N is the whole force; a slanted pull puts only part of it sideways. 11.5 N divides by cos 30° instead of multiplying, which gives more than the whole force.
+same: [precalculus:pre-component]
 ---
 
 ## The shadow of an arrow

@@ -9,6 +9,7 @@ check:
   options: ["2 times", "8 times", "4 times", "the same"]
   answer: 2
   why: Light collected goes as the mirror's area, which goes as the diameter squared: $2^2 = 4$. Twice is the width, not the area. 8 times would be for volume, which does not matter. A bigger mirror always catches more light.
+see: [geometry:geo-circlearea]
 ---
 
 ## A bucket for light

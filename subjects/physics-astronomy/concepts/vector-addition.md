@@ -9,6 +9,7 @@ check:
   options: ["5 km", "7 km", "1 km", "25 km"]
   answer: 0
   why: The walks are at right angles, so the resultant is the hypotenuse: $\sqrt{3^2 + 4^2} = 5$ km. 7 km adds the sizes, which only works when both walks go the same way. 1 km subtracts them, which only works when they go opposite ways. 25 km is $5^2$; the square root was forgotten.
+same: [precalculus:pre-vecadd]
 ---
 
 ## Sizes do not just add

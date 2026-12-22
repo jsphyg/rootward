@@ -9,6 +9,7 @@ check:
   options: ["about 0.3°", "about 72.5°", "about 17.5°", "about 36.9°"]
   answer: 2
   why: $d = \frac{1}{500}$ mm $= 2 \times 10^{-6}$ m. $\sin\theta = \frac{\lambda}{d} = \frac{6 \times 10^{-7}}{2 \times 10^{-6}} = 0.3$, so $\theta \approx 17.5°$. 0.3° treats 0.3 as the angle itself. 72.5° is $90° - 17.5°$. 36.9° is the second-order line, n = 2.
+see: [precalculus:pre-arcsin]
 ---
 
 ## Sound round corners

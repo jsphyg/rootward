@@ -9,6 +9,7 @@ check:
   options: ["0.78 m", "1.2 m", "7.5 m", "3 m"]
   answer: 1
   why: Sideways, nothing speeds the ball up or slows it down (ignoring air), so it keeps its 3 m/s: $3 \times 0.4 = 1.2$ m. 0.78 m is how far it falls, $4.9 \times 0.4^2$, not how far out it goes. 7.5 m divides instead of multiplying. 3 m mixes up the speed with the distance.
+same: [precalculus:pre-throw, algebra:alg-launch]
 ---
 
 ## Two balls, one moment

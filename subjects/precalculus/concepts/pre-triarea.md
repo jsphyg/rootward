@@ -9,6 +9,7 @@ check:
   options: ["30", "15", "60", "26"]
   answer: 1
   why: ½ × 6 × 10 × sin 30° = 30 × 0.5 = 15. Leaving out the sine gives 30. Using the cosine gives about 26.
+see: [geometry:geo-areatri]
 ---
 
 ## A field with no height marked

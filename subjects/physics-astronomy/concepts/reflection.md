@@ -9,6 +9,7 @@ check:
   options: ["30°", "120°", "90°", "60°"]
   answer: 3
   why: Angles are measured from the normal, which is at 90° to the surface. So the ray arrives at $90° - 30° = 60°$ to the normal, and reflects at 60°. 30° is measured from the surface, not the normal. 120° and 90° do not follow the law of reflection.
+see: [geometry:geo-angles]
 ---
 
 ## Bouncing light

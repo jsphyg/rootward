@@ -9,6 +9,7 @@ check:
   options: ["Half as bright", "A quarter as bright", "Twice as bright", "Four times as bright"]
   answer: 1
   why: Inverse-square means $\text{brightness} = \dfrac{k}{d^2}$. Doubling d makes $d^2$ four times bigger, and dividing by something four times bigger gives a quarter. Half would be a plain inverse law, without the square. Twice and four times have the direction wrong: moving away makes a lamp dimmer, not brighter.
+same: [algebra:alg-variation]
 ---
 
 ## Three tables

@@ -9,6 +9,7 @@ check:
   options: ["$\sin x$", "$-\sin x$", "$-\cos x$"]
   answer: 1
   why: The derivative of cosine is minus sine. Check at $x = \tfrac{\pi}{2}$: the cosine wave crosses 0 going down there, so its slope must be negative, and $-\sin\tfrac{\pi}{2} = -1$. Plain $\sin x$ forgets the minus sign, which would make the wave rise where it falls. $-\cos x$ is what you get from differentiating twice, not once.
+see: [precalculus:pre-sinx, precalculus:pre-sumcos]
 ---
 
 ## Reading slopes off the wave

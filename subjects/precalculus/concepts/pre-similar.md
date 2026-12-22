@@ -9,6 +9,7 @@ check:
   options: ["20", "14", "15", "16"]
   answer: 0
   why: The shortest side went from 3 to 12, so everything is multiplied by 4. The longest side is 5 × 4 = 20. Adding 9 to every side gives 14, but scaling multiplies. 16 is the middle side.
+same: [geometry:geo-similar]
 ---
 
 ## Measuring a tree with a stick

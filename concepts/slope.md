@@ -9,6 +9,7 @@ check:
   options: ["$\tfrac{1}{3}$", "6", "$-3$", "3"]
   answer: 3
   why: Rise $= 8 - 2 = 6$. Run $= 3 - 1 = 2$. Slope $= 6 \div 2 = 3$. Getting $\tfrac{1}{3}$ means run was divided by rise, which is upside down. Getting 6 means the rise was never divided by the run. Getting $-3$ means the two subtractions were done in different orders: $(8 - 2) \div (1 - 3)$.
+same: [algebra:alg-slope]
 ---
 
 ## Same climb at every step

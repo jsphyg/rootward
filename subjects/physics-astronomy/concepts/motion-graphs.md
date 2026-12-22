@@ -9,6 +9,7 @@ check:
   options: ["30 m", "6 m", "0 m", "1.2 m"]
   answer: 0
   why: The area under the line is a rectangle, 6 m/s high and 5 s wide: $6 \times 5 = 30$ m. 6 m reads the height of the graph, which is the velocity, not the displacement. 0 m confuses the flat line's slope (zero acceleration) with zero motion. 1.2 m divides instead of multiplying.
+see: [algebra:alg-slope, geometry:geo-areatri]
 ---
 
 ## Two graphs of the same trip

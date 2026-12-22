@@ -9,6 +9,7 @@ check:
   options: ["about 30 years", "about 900 years", "about 5.5 years", "about 165 years"]
   answer: 3
   why: Kepler's third law: $T = \sqrt{a^3} = \sqrt{30.1^3} \approx \sqrt{27{,}300} \approx 165$ years. 30 assumes the period equals the distance. 900 squares the distance instead. 5.5 is just the square root of 30.
+see: [algebra:alg-ellipse]
 ---
 
 ## The family of the Sun

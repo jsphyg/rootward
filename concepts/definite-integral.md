@@ -9,6 +9,7 @@ check:
   options: ["16", "4", "8"]
   answer: 2
   why: The region under $y = x$ from 0 to 4 is a triangle with base 4 and height 4. Its area is $\frac{1}{2} \cdot 4 \cdot 4 = 8$. 16 forgets the half: it is the whole square. 4 is the height at the end, not an area.
+see: [precalculus:pre-sigma]
 ---
 
 ## From estimate to exact

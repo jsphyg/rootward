@@ -9,6 +9,7 @@ check:
   options: ["110°", "250°", "70°", "55°"]
   answer: 2
   why: The three angles add to 180°. Take away the two you know: 180 − 50 − 60 = 70. 110° is only the sum of the two. 250° takes them away from a full turn.
+same: [geometry:geo-angles]
 ---
 
 ## Turning on the spot

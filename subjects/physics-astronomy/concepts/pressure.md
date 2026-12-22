@@ -9,6 +9,7 @@ check:
   options: ["20,000 Pa", "18 Pa", "0.00005 Pa", "600 Pa"]
   answer: 0
   why: $P = \dfrac{F}{A} = \dfrac{600}{0.03} = 20{,}000$ Pa. 18 Pa multiplies force by area. 0.00005 divides area by force, upside down. 600 Pa ignores the area.
+see: [geometry:geo-arearect]
 ---
 
 ## Snowshoes and stilettos

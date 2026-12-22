@@ -9,6 +9,7 @@ check:
   options: ["Only the critical points", "Only the endpoints", "The critical points inside the interval, and both endpoints"]
   answer: 2
   why: The largest value happens either at a turning point inside the interval or at one of its ends. A critical point finds the turning points but misses an end where the graph is still climbing. The endpoints alone miss a peak in the middle. So check both kinds, and compare.
+see: [geometry:geo-arearect]
 ---
 
 ## The best pen

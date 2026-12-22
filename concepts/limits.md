@@ -9,6 +9,7 @@ check:
   options: ["6", "0", "3", "It does not exist"]
   answer: 0
   why: Plugging in 3 gives $0 \div 0$, which means "do more work". Factor the top: $x^2 - 9 = (x - 3)(x + 3)$. Cancel $(x - 3)$ to leave $x + 3$, which heads to $3 + 3 = 6$. "0" and "does not exist" both treat $0 \div 0$ as an answer, but it is only a signal. "3" is where x is heading, not where the output is heading.
+same: [precalculus:pre-near]
 ---
 
 ## A function with a missing point

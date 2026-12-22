@@ -9,6 +9,7 @@ check:
   options: ["490,000 Mpc", "0.01 Mpc", "7000 Mpc", "100 Mpc"]
   answer: 3
   why: $d = \dfrac{v}{H_0} = \dfrac{7000}{70} = 100$ Mpc. 490,000 multiplies instead of dividing. 0.01 divides the wrong way round. 7000 uses the speed as the distance.
+see: [algebra:alg-line, statistics:stat-fitline]
 ---
 
 ## Everything is running away

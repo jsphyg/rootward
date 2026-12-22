@@ -9,6 +9,7 @@ check:
   options: ["The height of the curve at $x = a$", "The slope of the curve at $x = a$", "The average slope between $x = 0$ and $x = a$", "The area under the curve up to $x = a$"]
   answer: 1
   why: $f'(a)$ is how steep the curve is at the single point $x = a$. The height there is $f(a)$, without the dash. An average slope uses two points far apart, but the derivative shrinks the gap to nothing. Area under a curve is a different tool, the integral.
+see: [precalculus:pre-instant, precalculus:pre-diffq]
 ---
 
 ## A curve has no single slope

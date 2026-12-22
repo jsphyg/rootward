@@ -9,6 +9,7 @@ check:
   options: ["$x^2 + 9$", "$x^2 + 3x + 9$", "$2x + 6$", "$x^2 + 6x + 9$"]
   answer: 3
   why: $(x + 3)^2$ means $(x + 3)(x + 3)$. Every term times every term gives $x^2 + 3x + 3x + 9 = x^2 + 6x + 9$. Squaring each part separately gives $x^2 + 9$, which misses the two middle terms. $x^2 + 3x + 9$ counts only one middle term. $2x + 6$ doubles the bracket instead of squaring it.
+same: [algebra:alg-multiply]
 ---
 
 ## One number times a bracket

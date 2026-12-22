@@ -9,6 +9,7 @@ check:
   options: ["66.7 N·m", "0.015 N·m", "20.3 N·m", "6 N·m"]
   answer: 3
   why: $\tau = rF = 0.3 \times 20 = 6$ N·m. 66.7 divides the force by the length. 0.015 divides the length by the force. 20.3 adds them.
+see: [precalculus:pre-component]
 ---
 
 ## Opening a door

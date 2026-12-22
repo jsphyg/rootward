@@ -9,6 +9,7 @@ check:
   options: ["$4.5 \times 10^{4}$", "$4.5 \times 10^{-3}$", "$4.5 \times 10^{-5}$", "$4.5 \times 10^{-4}$"]
   answer: 3
   why: To turn 0.00045 into 4.5, the decimal point moves 4 places to the right. The number is small, so the power is negative: $4.5 \times 10^{-4}$. $10^{4}$ would make it 45,000, a big number. $10^{-3}$ and $10^{-5}$ come from counting the places wrong: count the jumps the point makes, not the zeros.
+same: [algebra:alg-scientific]
 ---
 
 ## Numbers that are too long to write
