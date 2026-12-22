@@ -47,13 +47,7 @@ for f in sorted(glob.glob(str(src / '*' / '*.json'))):
         if name and name != 'none':
             by_name.setdefault(name.lower(), d)
 
-facts, missing = {}, []
-for c in countries:
-    iso = c['cca2'].lower()
-    d = by_name.get(c['name']['common'].lower()) or by_code.get({'gb': 'uk'}.get(iso, iso))
-    if not d:
-        missing.append(c['name']['common'])
-        continue
+def profile(d):
     note = get(d, 'Geography', 'Geography - note')
     note = re.split(r'\bnote \d+:', note)
     note = next((n.strip(' ;') for n in note if n.strip(' ;')), '')
@@ -67,7 +61,25 @@ for c in countries:
         'know': sentences(note),
         'history': sentences(get(d, 'Introduction', 'Background')),
     }
-    f = {k: v for k, v in f.items() if v and v.lower() not in ('na', 'none')}
+    return {k: v for k, v in f.items() if v and v.lower() not in ('na', 'none')}
+
+
+facts, missing = {}, []
+for c in countries:
+    iso = c['cca2'].lower()
+    d = by_name.get(c['name']['common'].lower()) or by_code.get({'gb': 'uk'}.get(iso, iso))
+    if c['cca3'] == 'PSE':
+        # The Factbook has no record for Palestine as a whole, only one for each territory.
+        parts = [(label, profile(json.loads((src / 'middle-east' / name).read_text(encoding='utf-8'))))
+                 for label, name in (('Gaza Strip', 'gz.json'), ('West Bank', 'we.json'))]
+        f = {k: '. '.join(f'{label}: {p[k]}' for label, p in parts if k in p)
+             for k in ('people', 'land', 'weather', 'peak', 'grows', 'sells')}
+        f = {k: v for k, v in f.items() if v}
+    elif d:
+        f = profile(d)
+    else:
+        missing.append(c['name']['common'])
+        continue
     if f:
         facts[c['cca3']] = f
 

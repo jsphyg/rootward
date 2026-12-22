@@ -43,11 +43,17 @@ async function start() {
   svg.call(zoom).on('dblclick.zoom', null)
   const grid = g.append('path').datum(d3.geoGraticule().step([30, 30])()).attr('stroke', '#badbdf').attr('fill', 'none').attr('stroke-width', .65)
   const lands = g.selectAll('.land').data(features).join('path').attr('class', 'land')
-    .on('click', (e, f) => quiz ? tap(lookup(f), f) : show(lookup(f), f))
+    .on('click', (e, f) => pick(lookup(f), f))
     .on('mouseenter', (e, f) => { $('#hint').textContent = quiz ? '' : lookup(f)?.name.common || f.properties.name })
     .on('mouseleave', () => { $('#hint').textContent = '' })
   const dots = g.append('g')
   const sizeDots = () => dots.selectAll('circle').attr('r', 6 / k).attr('stroke-width', 1.5 / k)
+
+  // A tap on the map answers a question, opens a country, or does nothing while the quiz is being set up.
+  function pick(c, f) {
+    if (quiz) tap(c, f)
+    else if (!document.body.classList.contains('quizzing')) show(c, f)
+  }
 
   // Small countries are hard to hit, so they get a dot: in quizzes all of them, otherwise the explored ones.
   function paint() {
@@ -57,7 +63,7 @@ async function start() {
       .classed('seen', c => seen.has(c.cca3))
       .classed('right', c => quiz?.right === c).classed('wrong', c => quiz?.wrong === c)
       .attr('cx', c => proj([c.latlng[1], c.latlng[0]])[0]).attr('cy', c => proj([c.latlng[1], c.latlng[0]])[1])
-      .on('click', (e, c) => quiz ? tap(c) : show(c))
+      .on('click', (e, c) => pick(c))
     sizeDots()
   }
 
@@ -165,7 +171,7 @@ async function start() {
     for (const name of ['kind', 'region']) for (const b of document.querySelectorAll('[data-' + name + ']')) b.onclick = () => { picked[name] = b.dataset[name]; menu(); if (name === 'region') frame(picked.region) }
     $('#begin').onclick = () => begin(false)
     if (waiting) $('#again').onclick = () => begin(true)
-    paint(); top()
+    frame(picked.region); top()
   }
 
   function begin(onlyMissed) {
@@ -189,9 +195,9 @@ async function start() {
     if (!q) return finish()
     quiz.q = q; quiz.answered = false; quiz.right = quiz.wrong = null
     lands.classed('right wrong', false)
-    frame(quiz.region)
     const { c, kind } = q
     choosing(kind !== 'find')
+    frame(quiz.region)
     let body
     if (kind === 'find') body = '<h2>Find ' + esc(c.name.common) + '</h2><p>Tap it on the map. Pinch or press + to zoom in.</p>'
     else {
@@ -259,6 +265,7 @@ async function start() {
     const total = quiz.total, score = quiz.firstTry, waiting = missed(quiz.region).length
     quiz.q = null
     choosing(false)
+    frame(quiz.region)
     $('#info').innerHTML = '<small>Round finished</small><h1>' + score + ' of ' + total + '</h1><p>' + (score === total ? 'All right the first time.' : 'right on the first try.') + '</p>'
       + '<div class="row"><button class="go" id="more">Another round</button>' + (waiting ? '<button id="again">Practice missed (' + waiting + ')</button>' : '') + '<button id="change">Change quiz</button></div>'
     $('#more').onclick = () => begin(false)
