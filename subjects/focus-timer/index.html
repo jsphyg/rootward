@@ -18,9 +18,13 @@
 <div id="setup"><select hidden id="duration"></select></div>
 <div id="ready"><button id="start" class="primary"></button></div>
 <div id="running" hidden><button id="pause" class="primary"></button><button id="end">End</button></div>
+<p id="awake" role="status" hidden>This browser can't keep your screen awake, so it may dim.</p>
+<p id="history"></p>
 </main>
 <dialog><form method="dialog"><button aria-label="Close">×</button></form><h2>Settings</h2><section class="settings" aria-label="Breathing settings">
 <label>Breathing pace<select id="pace"><option value="steady">Steady</option><option value="rest">Brief rest after exhale</option><option value="natural">Natural breathing</option></select></label>
 <label>Sphere motion<select id="motion"><option value="auto">Match device setting</option><option value="animate">Animate sphere</option><option value="still">Keep sphere still</option></select></label>
+<button type="button" id="testbell">Play the end bell</button>
+<p id="support"></p>
 </section>
 </dialog></body></html>
