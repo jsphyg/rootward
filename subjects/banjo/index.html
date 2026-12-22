@@ -16,6 +16,7 @@
       <nav class="side-nav" aria-label="Main navigation">
         <button class="nav-item tuneOpen"><span>♮</span> Tuner</button>
         <button class="nav-item active" data-view="today"><span>◉</span> Today</button>
+        <button class="nav-item" data-view="songs"><span>♪</span> Songs</button>
         <button class="nav-item" data-view="rolls"><span>♬</span> Rolls</button>
         <button class="nav-item" data-view="guided"><span>♫</span> Skills</button>
         <button class="nav-item" data-view="path"><span>▦</span> Lessons</button>
@@ -28,11 +29,16 @@
       <header class="topbar"><div class="mobile-brand"><svg width="34" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="23" r="10"/><path d="M9 26L31 4M27 4l5 5M6 23l6 6"/></svg>Banjo Practice Path</div><button class="tuneOpen">Tuner</button></header>
       <div class="page-content">
         <section class="view" id="view-rolls"></section>
+        <section class="view" id="view-songs"></section>
         <section class="view active" id="view-today" aria-labelledby="todayTitle">
           <div class="day"><h1 id="todayTitle">Today</h1><span id="todayDate"></span></div><div class="hero-card">
             <div class="hero-copy"><div class="hero-label">Daily practice &nbsp; / &nbsp; 5–10 min</div><h2 id="todayLessonTitle"></h2><p id="todayLessonDesc"></p><div class="hero-actions"><button class="primary-btn" id="startToday">Start practice &nbsp; →</button><button class="text-btn" id="resumeBtn">Resume</button></div></div>
             <img class="instrument" src="banjo.svg" alt="">
           </div>
+          <section class="song-card" aria-labelledby="playSongsTitle">
+            <div><h2 id="playSongsTitle">Play a real song</h2><p>Six old tunes with play-along, chords and note listening.</p></div>
+            <div class="song-actions"><button class="primary-btn" type="button" data-goto="songs">Choose a song</button></div>
+          </section>
           <section class="song-card" aria-labelledby="songTodayTitle">
             <div>
               <h2 id="songTodayTitle"><small>Song practice</small>Twinkle, Twinkle, Little Star</h2>
@@ -66,8 +72,9 @@
       </div>
     </main>
   </div>
-  <nav class="mobile-nav" aria-label="Mobile navigation"><button data-view="today" class="active">Today</button><button data-view="rolls">Rolls</button><button data-view="guided">Skills</button><button data-view="path">Path</button><button data-view="progress">Notes</button></nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button data-view="today" class="active">Today</button><button data-view="songs">Songs</button><button data-view="rolls">Rolls</button><button data-view="guided">Skills</button><button data-view="path">Path</button><button data-view="progress">Notes</button></nav>
   <script src="app.js"></script>
   <script src="tuner.js"></script>
+  <script src="songs.js"></script>
 </body>
 </html>
