@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas · Statistics and Probability</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+
+</style>
+<style>
+/* Learning Web engine. Minimal look (Joe, 2026-11-23): almost no boxes or borders, one plain sans-serif font,
+   dark brown ground, light yellow text. Content column on the left; the concept map sits on the right. */
+:root{
+  --bg:#241811; --surface:#2b1d14; --raise:#2f2117; --ink:#f4e7b8; --muted:#bfae86; --line:#3a2a1e; --line2:#4a3626;
+  --accent:#86c9bd; --accent-soft:rgba(134,201,189,.09); --good:#b7d98c; --good-soft:rgba(183,217,140,.10);
+  --warn:#eda25e; --warn-soft:rgba(237,162,94,.10); --bad:#e8826f;
+  --display:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; --body:var(--display);
+  --mono:ui-monospace,"SF Mono",Consolas,monospace; --math:"Inter",system-ui,sans-serif;
+  --gutter-l:max(24px, env(safe-area-inset-left, 0px)); --gutter-r:max(24px, env(safe-area-inset-right, 0px));
+  color-scheme:dark;
+}
+@media (max-width:880px){:root{--gutter-l:max(16px, env(safe-area-inset-left, 0px)); --gutter-r:max(16px, env(safe-area-inset-right, 0px))}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7}
+body::after{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+header.top{background:rgba(36,24,17,.96);backdrop-filter:blur(8px);
+  display:flex;align-items:center;gap:16px;padding-block:12px;padding-left:var(--gutter-l);padding-right:var(--gutter-r);flex-wrap:wrap}
+header.top h1{font-family:var(--display);font-weight:600;font-size:1.05rem;margin:0;flex:1 1 auto}
+header.top h1 small{display:block;font-weight:400;font-size:.8rem;color:var(--muted)}
+.backbtn{border:0;background:transparent;color:var(--accent);font-size:.92rem;padding:6px 4px}
+.backbtn:hover:not([disabled]){text-decoration:underline;text-underline-offset:4px}
+.backbtn[disabled]{opacity:.35;cursor:default;color:var(--muted)}
+
+.return{background:#3a2616;color:var(--warn);
+  padding-block:8px;padding-left:var(--gutter-l);padding-right:var(--gutter-r);display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.92rem}
+.return[hidden]{display:none}
+.return .trail{flex:1 1 220px;font-size:.82rem;opacity:.85}
+.return button{border:0;background:var(--warn);color:var(--bg);font-size:.88rem;font-weight:600;padding:6px 14px;border-radius:999px}
+
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;max-width:1180px;margin:0 auto;padding-block:32px 96px;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+@media (max-width:880px){.shell{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:20px 80px}}
+main{min-width:0}
+
+nav.map{align-self:start;position:sticky;top:110px;max-height:calc(100vh - 130px);overflow:auto;padding:0 4px 0 0;font-size:.92rem}
+@media (max-width:880px){nav.map{position:static;max-height:none}}
+nav.map h2{font-weight:600;font-size:.95rem;color:var(--ink);margin:0 0 8px}
+.prog{height:3px;background:var(--line);margin:6px 0 6px;position:relative;border-radius:2px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--good);width:0;transition:width .3s}
+.progtxt{font-size:.8rem;color:var(--muted);margin-bottom:8px}
+.lvl{font-size:.8rem;font-weight:600;color:var(--muted);margin:18px 0 4px}
+.mi{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:transparent;padding:4px 6px;font-size:.92rem;border-radius:6px;color:var(--ink)}
+.mi:hover{background:var(--accent-soft)}
+.mi.on{color:var(--accent);font-weight:600}
+.mi .soon{margin-left:auto;font-size:.72rem;color:var(--muted)}
+.dot{flex:none;width:7px;height:7px;border:1.5px solid var(--muted);display:inline-block;border-radius:50%}
+.dot.v{border-color:var(--accent);background:var(--accent)}
+.dot.m{border-color:var(--good);background:var(--good)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.76rem;color:var(--muted);margin-top:18px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+
+.intro{padding:0 36px 0 0;margin-bottom:28px;font-size:.95rem;color:var(--muted);position:relative}
+.intro p{margin:.2em 0}
+.intro button.x{position:absolute;top:0;right:0;border:0;background:transparent;width:28px;height:28px;color:var(--muted);line-height:1}
+
+article{position:relative}
+.eyebrow{font-size:.85rem;color:var(--muted)}
+h1.title{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.4vw,2.8rem);line-height:1.12;letter-spacing:-.02em;margin:.15em 0 .3em;text-wrap:balance}
+.big{font-size:1.2rem;color:var(--muted);margin:0 0 1.6em;max-width:60ch}
+article h2{font-family:var(--display);font-weight:650;font-size:1.35rem;letter-spacing:-.01em;margin:2.2em 0 .5em;text-wrap:balance}
+article h3{font-size:1.05rem;margin:1.2em 0 .4em}
+article p,article li{max-width:68ch}
+p.cap{font-size:.88rem;color:var(--muted);margin-top:-.4em}
+p.cap em{font-style:normal}
+.eq{padding:4px 0 4px 2px;margin:1.1em 0;font-size:1.1rem;overflow-x:auto;overflow-y:hidden}
+.eq .katex-display{margin:0;text-align:left}
+.eq .katex-display>.katex{text-align:left}
+.katex{font-size:1.08em;text-transform:none;letter-spacing:0}
+.tex-raw{font-family:var(--mono);font-size:.9em;color:var(--warn)}
+
+button.term{border:0;background:transparent;padding:0;border-bottom:1px dotted var(--accent);color:var(--ink);font-weight:inherit}
+button.term:hover{color:var(--accent)}
+button.fn{border:0;background:transparent;color:var(--accent);font-size:.72rem;font-weight:600;vertical-align:super;line-height:1;margin-left:2px;padding:0 .15em}
+button.fn:hover{text-decoration:underline}
+button.clink{border:0;background:transparent;padding:0;color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.missing,button.missing{color:var(--warn)!important;border-color:var(--warn)!important;cursor:not-allowed;text-decoration-style:dashed}
+button.clink.missing::after{content:" (not written yet)";font-size:.8em}
+
+#pop{position:fixed;z-index:50;max-width:min(340px,calc(100vw - 24px));background:#382819;color:var(--ink);border-radius:10px;
+  box-shadow:0 12px 36px rgba(0,0,0,.5);padding:12px 14px;font-size:.92rem}
+#pop[hidden]{display:none}
+#pop b{display:block;margin-bottom:4px;font-size:.88rem;font-weight:600;color:var(--accent)}
+#pop .lnk{margin-top:10px}
+
+.lnk{border:0;background:transparent;color:var(--accent);padding:2px 0;font-size:.88rem;text-decoration:underline;text-underline-offset:4px}
+.lnk:hover{color:var(--ink)}
+.chip{border:0;background:transparent;color:var(--accent);padding:0;font-size:.88rem;margin-right:12px;text-decoration:underline;text-underline-offset:4px}
+.chip:hover{color:var(--ink)}
+
+.prereq,.stub{margin:1.6em 0}
+.prereq h2,.stub h2{margin:0 0 .4em;font-size:1rem;font-weight:600;color:var(--muted)}
+.stub h2{color:var(--warn)}
+.prereq ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.prereq li{padding:4px 0}
+.pr-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pr-head strong{flex:1 1 auto;font-weight:500}
+@media (max-width:560px){.pr-head{gap:2px 14px}.pr-head strong{flex-basis:calc(100% - 30px)}.pr-head .lnk{margin-left:20px}.pr-head .lnk+.lnk{margin-left:0}}
+.recap{margin:4px 0 8px 0;padding:0 0 0 14px;border-left:2px solid var(--line2);font-size:.93rem;color:var(--muted)}
+.stub .recap{margin-left:0}
+.recap[hidden]{display:none}
+
+.checks{margin:1.6em 0}
+.q{padding:10px 0;margin:6px 0 18px}
+.q .tag{font-size:.8rem;color:var(--muted)}
+.q .qt{margin:.2em 0 .7em}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.opt{border:0;background:var(--raise);padding:9px 14px;text-align:left;position:relative;border-radius:8px}
+.opt:hover{background:#3b2a1d}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.fb{margin-top:10px;font-size:.93rem}
+.fb.ok{color:var(--good)} .fb.no{color:var(--warn)}
+.fb .lnk{margin-left:8px;color:var(--warn)}
+
+/* Figures. Shared look for every subject's widgets. */
+.fig{margin:1.6em 0;padding:0;max-width:540px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption,.fig .cap,.wcard .cap{font-size:.86rem;color:var(--muted);margin:8px 0 2px}
+.fig.pic{max-width:640px}
+.picframe img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:6px}
+.piclink{display:flex;gap:14px;align-items:center;padding:8px 0;color:var(--accent);text-decoration:none}
+.piclink:hover strong,.piclink:hover{text-decoration:underline}
+.piclink .ico{flex:none;width:40px;height:32px;background:var(--raise);border-radius:6px;display:grid;place-items:center;font-size:.72rem}
+.piclink small{display:block;color:var(--muted);font-size:.8rem}
+.fig .credit{display:block;margin-top:4px;opacity:.8}
+.fig .credit a{color:var(--accent)}
+.fig.missing{color:var(--warn);font-size:.9rem}
+svg .ax{stroke:var(--muted);stroke-width:1.2;opacity:.7}
+svg .cv{stroke:var(--accent);stroke-width:2.6;fill:none}
+svg .ln{stroke:var(--ink);stroke-width:2;fill:none}
+svg .sec{stroke:var(--warn);stroke-width:2.2;fill:none}
+svg .tan{stroke:var(--good);stroke-width:1.8;fill:none;stroke-dasharray:6 5}
+svg .pt{fill:var(--ink)}
+svg .ptw{fill:var(--warn)}
+svg text{fill:var(--ink);font-family:var(--body);font-size:12px}
+svg .mt{fill:var(--muted)}
+svg .box{fill:var(--raise);stroke:var(--accent);stroke-width:1.2}
+.wcard{padding:0;margin:1.6em 0;max-width:580px}
+.wcard h3{margin:0 0 .5em;font-weight:600;font-size:.95rem;color:var(--muted)}
+.wcard label{font-size:.9rem}
+.wcard input[type=range]{width:100%;accent-color:var(--accent)}
+.read{margin:.6em 0 0;font-size:.98rem}
+
+.tablewrap{overflow-x:auto;max-width:100%}
+table.t{border-collapse:collapse;margin:1.1em 0;font-size:.92rem;font-variant-numeric:tabular-nums}
+table.t th,table.t td{border:0;border-bottom:1px solid var(--line);padding:6px 14px;text-align:center}
+table.t th{color:var(--muted);font-weight:600}
+table.t td:first-child,table.t th:first-child{text-align:left;padding-left:0}
+table.t .katex{font-size:1.15em}
+
+.ex{margin:1.6em 0}
+.ex .exq{font-weight:500}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:.6em 0 0}
+ol.steps li{counter-increment:s;position:relative;margin:0;padding:8px 0 8px 36px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:24px;height:24px;line-height:24px;text-align:center;font-size:.82rem;font-weight:600;
+  color:var(--bg);background:var(--accent);border-radius:50%}
+.st{font-weight:500}
+.why{color:var(--muted);font-size:.93rem}
+.uses{margin-top:4px;font-size:.82rem;color:var(--muted)}
+
+details.practice{padding:0;margin:1.4em 0}
+details.practice summary,details.ans summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--accent)}
+details.ans{margin-top:10px}
+details.pset{margin:1.2em 0 0}
+details.pset>summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--accent)}
+details.pset>summary small{font-weight:400;color:var(--muted);margin-left:6px}
+.pset .hint{font-size:.9rem;color:var(--muted);margin:.6em 0 0}
+ol.probs{padding-left:1.6em;margin:.8em 0 0}
+ol.probs>li{margin:0 0 1.1em;padding-left:4px}
+ol.probs>li::marker{color:var(--muted);font-size:.9rem}
+ol.probs details.ans{margin-top:4px}
+ol.probs details.ans summary{font-size:.86rem;font-weight:500}
+ol.probs details.ans p{margin:.3em 0 0;color:var(--muted);font-size:.95rem}
+
+.master{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:2.6em 0 .6em}
+.mbtn{border:1.5px solid var(--good);background:transparent;color:var(--good);font-size:.95rem;font-weight:600;padding:9px 20px;border-radius:999px}
+.mbtn:hover{background:var(--good-soft)}
+.mbtn.on{background:var(--good);color:var(--bg)}
+.next{margin-top:1em;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.next strong{font-size:.88rem;color:var(--muted);font-weight:500;margin-right:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+
+</style>
+
+<div class="bar">
+<header class="top">
+  <h1 id="sitetitle">Atlas · Statistics and Probability<small id="sitesub"></small></h1>
+  <button class="backbtn" id="backbtn" data-act="back" disabled>← Back to where I was</button>
+</header>
+<div class="return" id="ret" hidden></div>
+</div>
+
+<div class="shell">
+  <main id="main"></main>
+  <nav class="map" aria-label="Concept map">
+    <h2>Your map</h2>
+    <div class="prog"><i id="progbar"></i></div>
+    <div class="progtxt" id="progtxt"></div>
+    <div id="maplist"></div>
+    <div class="legend">
+      <span><i class="dot n"></i>Not yet</span>
+      <span><i class="dot v"></i>Visited</span>
+      <span><i class="dot m"></i>Got it</span>
+    </div>
+  </nav>
+</div>
+
+<div id="pop" role="dialog" hidden></div>
+
+<script>
+
+</script>
+<script>
+"use strict";
+/* ==========================================================================
+   Learning Web engine. Subject-neutral: everything specific to a subject
+   arrives in LW_DATA (built from the subject's Markdown files) and in the
+   subject's widgets (registered with LW.widget below).
+   ========================================================================== */
+const LW_DATA = {"subject": {"title": "Atlas · Statistics and Probability", "name": "Statistics and Probability", "subtitle": "From a table of data to a model you can trust", "start": "stat-data", "storage": "atlas-statistics-v1", "intro": {"page": "stat-data", "html": "<p><strong>Start with one small table.<\/strong> The same 20 made-up commuters come back through this unit, so you can watch one set of data turn into counts, charts and a shape.<\/p>\n<p>Each page starts with what you need. If a check question trips you up, open that page, then use the orange <strong>Return<\/strong> bar to come back. Pages from Algebra open in a new tab.<\/p>"}, "labels": {"example": "Worked example", "practice": "Try it yourself", "level": "Level"}}, "concepts": [{"id": "stat-data", "title": "Data and variables", "prereqs": [], "big": "Data is a table. Each row is one thing you looked at, and each column is one fact you recorded about it.", "recap": "Data fits in a table. Each row is one <button class=\"term\" data-g=\"case\">case<\/button>, meaning one person, thing or event. Each column is one <button class=\"term\" data-g=\"variable\">variable<\/button>, meaning one fact recorded for every case. To name the case, ask what one row describes.", "check": {"q": "A shelter keeps a table of its dogs. Each row has one dog's name, breed and weight. There are 30 rows. What is a case here?", "options": ["One dog", "One breed", "The weight column", "The whole table"], "answer": 0, "why": "Each row describes one dog, so one dog is a case. Breed and weight are facts about a dog, so they are variables. The whole table is the data set."}, "body": "<h2>Start with a table<\/h2>\n<p>Suppose you ask 20 people at an office how they get to work and how long it takes. Here are the first five answers. The people are made up, but the table looks like any real one.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Person<\/th><th>Way to work<\/th><th>Minutes<\/th><th>Has a parking pass<\/th><\/tr><\/thead><tbody><tr><td>1<\/td><td>Car<\/td><td>22<\/td><td>Yes<\/td><\/tr><tr><td>2<\/td><td>Bus<\/td><td>38<\/td><td>No<\/td><\/tr><tr><td>3<\/td><td>Bike<\/td><td>14<\/td><td>No<\/td><\/tr><tr><td>4<\/td><td>Car<\/td><td>17<\/td><td>Yes<\/td><\/tr><tr><td>5<\/td><td>Car<\/td><td>62<\/td><td>Yes<\/td><\/tr><\/tbody><\/table><\/div>\n<p>Read across a row and you learn about one person. Read down a column and you see how one fact changes from person to person.<\/p>\n<p class=\"cap\"><em>Notice: every row has the same columns, in the same order. That is what makes it a table and not a pile of notes.<\/em><\/p>\n<h2>Rows are cases, columns are variables<\/h2>\n<p>One row is a <button class=\"term\" data-g=\"case\">case<\/button>. Here, a case is one person.<\/p>\n<p>One column is a <button class=\"term\" data-g=\"variable\">variable<\/button>. It is called that because it varies: the value changes from row to row. This table has three variables: way to work, minutes, and parking pass. The person number only names the row. It is a <button class=\"term\" data-g=\"label\">label<\/button>, not a fact to study.<\/p>\n<p>One cell, where a row meets a column, holds one <button class=\"term\" data-g=\"value\">value<\/button>. Person 3's value for minutes is 14.<\/p>\n<p><strong>Why set it up this way?<\/strong> Every question in statistics compares cases on some variable. If each case has its own row, you can count rows, sort by a column, or compare two columns without rearranging anything.<\/p>\n<h2>Ask what one row is<\/h2>\n<p>This is the first question to ask about any table. The answer is not always a person.<\/p>\n<ul><li>In a list of store receipts, one row is one sale. The same shopper can appear many times.<\/li><li>In a weather log, one row is one day.<\/li><li>In a table of countries, one row is one country.<\/li><\/ul>\n<p>Getting this wrong leads to wrong answers. Say a store has 500 receipts. That does not mean it had 500 shoppers. If 100 people each came 5 times, there are 500 rows and only 100 shoppers.<\/p>\n<h2>How many cases?<\/h2>\n<p>The number of cases gets the letter <strong>n<\/strong>. The office survey has n = 20. Five rows are shown above, but all 20 people are in the data.<\/p>\n<p>A blank cell is still worth noticing. If two people skipped the minutes question, there are 20 cases but only 18 values for minutes. Say which number you used.<button class=\"fn\" data-g=\"n_missing\" aria-label=\"Note 1\">1<\/button><\/p>", "example": {"title": "A gym records every visit. Each row has the member's name, the date, the time in, and the minutes stayed. One month has 900 rows. Name the case and the variables. Can you say how many members came?", "steps": [{"text": "The case is <strong>one visit<\/strong>.", "why": "Ask what one row describes. A row is made each time someone walks in, so it describes a visit and not a member.", "uses": []}, {"text": "The variables are <strong>member name, date, time in and minutes stayed<\/strong>.", "why": "Each is a fact recorded for every visit. Member name counts as one, because it changes from visit to visit.", "uses": []}, {"text": "The number of cases is <strong>n = 900<\/strong>.", "why": "There is one row per case, and there are 900 rows.", "uses": []}, {"text": "You <strong>cannot<\/strong> say that 900 members came.", "why": "One member can visit many times and fill many rows. You would have to count the different names.", "uses": []}]}, "practice": {"q": "A teacher's table has one row per student. The columns are grade level, books read this year, and favorite subject. There are 26 rows. What is a case, what are the variables, and what is n?", "answer": "A case is <strong>one student<\/strong>. The variables are <strong>grade level, books read and favorite subject<\/strong>. There is one row per student, so <strong>n = 26<\/strong>."}, "problems": [{"q": "A table has one row for each car in a parking lot, with its color and its age. What is a case?", "answer": "Each row describes <strong>one car<\/strong>, so one car is a case."}, {"q": "In the same parking lot table, name the variables.", "answer": "The facts recorded for each car are <strong>color and age<\/strong>."}, {"q": "A weather log has one row per day, with the high temperature and the rainfall. It covers all of June. What is n?", "answer": "One row is one day, and June has 30 days. <strong>n = 30<\/strong>."}, {"q": "A table of 50 songs has the columns title, length and year. Which column only names the row?", "answer": "<strong>Title<\/strong>. It tells you which song the row is about. Length and year are facts you could compare."}, {"q": "A café saves one row for every order. It has 240 rows for Monday. Someone says, \"We had 240 customers.\" What could be wrong?", "answer": "A row is an order, not a customer. <strong>One customer may have ordered more than once<\/strong>, so there may have been fewer than 240 people."}, {"q": "A survey has 40 rows. The age column has 3 blank cells. How many cases are there, and how many values of age?", "answer": "Every row is still a case, so there are <strong>40 cases<\/strong>. There are 40 − 3 = <strong>37 values of age<\/strong>."}, {"q": "A runner's table has one row per run. She ran 4 times a week for 6 weeks. The columns are date, distance and minutes. Give the case, the variables and n.", "answer": "The case is <strong>one run<\/strong>. The variables are <strong>date, distance and minutes<\/strong>. There were 4 × 6 = 24 runs, so <strong>n = 24<\/strong>."}, {"q": "You want to know whether taller players score more points in a season. What should one row be, and which two variables do you need?", "answer": "You are comparing players, so one row should be <strong>one player for one season<\/strong>. The variables are <strong>height and points scored<\/strong>."}], "stub": false}, {"id": "stat-types", "title": "Categories and measurements", "prereqs": ["stat-data"], "big": "Some variables put each case in a group. Others measure an amount. That one difference decides which charts and sums make sense.", "recap": "A <button class=\"term\" data-g=\"categorical\">categorical<\/button> variable puts each case in a group, like bus or car. A <button class=\"term\" data-g=\"quantitative\">quantitative<\/button> variable measures or counts an amount, like minutes. To tell them apart, ask whether adding two values or finding a difference would mean anything.", "check": {"q": "Which of these is a categorical variable, even though it is written with digits?", "options": ["ZIP code", "Height in inches", "Number of pets", "Minutes of sleep"], "answer": 0, "why": "A ZIP code names a place. Adding two ZIP codes, or taking one from another, tells you nothing. Height, pets and minutes are all amounts, so differences between them mean something."}, "body": "<h2>Two columns, two kinds of question<\/h2>\n<p>Look at two columns from the office survey.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Person<\/th><th>Way to work<\/th><th>Minutes<\/th><\/tr><\/thead><tbody><tr><td>1<\/td><td>Car<\/td><td>22<\/td><\/tr><tr><td>2<\/td><td>Bus<\/td><td>38<\/td><\/tr><tr><td>3<\/td><td>Bike<\/td><td>14<\/td><\/tr><\/tbody><\/table><\/div>\n<p>You can ask how many people take the bus. You can ask how much longer person 2 travels than person 1: 38 − 22 = 16 minutes. But you cannot subtract Car from Bus. The two columns hold different kinds of things.<\/p>\n<h2>Groups and amounts<\/h2>\n<p>A variable that puts each case in a group is <button class=\"term\" data-g=\"categorical\">categorical<\/button>. Way to work, eye color and blood type are all categorical. Its values are names.<\/p>\n<p>A variable that measures or counts an amount is <button class=\"term\" data-g=\"quantitative\">quantitative<\/button>. Minutes, height and number of children are all quantitative. Its values are numbers with a unit, like 22 minutes or 2 children.<\/p>\n<h2>The test: does arithmetic mean anything?<\/h2>\n<p>Take two values. Find the difference. Ask what it tells you.<\/p>\n<ul><li>38 minutes and 22 minutes: one trip is 16 minutes longer. It means something, so minutes is quantitative.<\/li><li>Jersey 38 and jersey 22: a difference of 16 tells you nothing about the players. Jersey number is categorical.<\/li><\/ul>\n<p><strong>Why digits fool people.<\/strong> Phone numbers, ZIP codes and ID numbers are names that happen to be spelled with digits. A computer will happily average them. The answer is a number, and it is useless.<\/p>\n<h2>Some groups come in order<\/h2>\n<p>Shirt sizes go small, medium, large. These are groups, but they have an order. A variable like this is called <button class=\"term\" data-g=\"ordinal\">ordinal<\/button>. It is still categorical, because the gaps are not amounts. Large minus medium has no answer.<\/p>\n<p>Star ratings sit on the border. A 4-star review is better than a 2-star review, but the step from 1 to 2 may not be the same size as the step from 4 to 5. People often average stars anyway. Treat that average with some care.<button class=\"fn\" data-g=\"n_stars\" aria-label=\"Note 1\">1<\/button><\/p>\n<h2>Counted or measured<\/h2>\n<p>Quantitative variables come in two sorts, and the difference matters later.<\/p>\n<ul><li><strong>Counted:<\/strong> number of pets can be 0, 1 or 2, with nothing in between. This is <button class=\"term\" data-g=\"discrete\">discrete<\/button>.<\/li><li><strong>Measured:<\/strong> a trip can take 22 minutes, or 22.4, or 22.41. This is <button class=\"term\" data-g=\"continuous\">continuous<\/button>.<\/li><\/ul>\n<h2>You can turn amounts into groups<\/h2>\n<p>You can sort minutes into \"under 20\" and \"20 or more\". Now it is categorical. You cannot go back. Once you only know that someone is in the \"20 or more\" group, the exact time is gone. So record the amount first and group it later.<\/p>\n<h2>Why it matters<\/h2>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th><\/th><th>Categorical<\/th><th>Quantitative<\/th><\/tr><\/thead><tbody><tr><td>Ask<\/td><td>How many in each group?<\/td><td>How big, and how spread out?<\/td><\/tr><tr><td>Draw<\/td><td>Bar chart<\/td><td>Histogram<\/td><\/tr><tr><td>Do not<\/td><td>Average the values<\/td><td>Give every value its own bar<\/td><\/tr><\/tbody><\/table><\/div>\n<p class=\"cap\"><em>Notice: you pick the tool after you know the kind of variable. Choosing the chart first is the usual mistake.<\/em><\/p>", "example": {"title": "A clinic records each patient's blood type, age in years, patient ID, and pain level (none, mild, severe). Sort the four variables.", "steps": [{"text": "Blood type is <strong>categorical<\/strong>.", "why": "The values, like A and O, are names of groups.", "uses": ["stat-data"]}, {"text": "Age is <strong>quantitative<\/strong>.", "why": "A 40-year-old is 10 years older than a 30-year-old. The difference means something.", "uses": []}, {"text": "Patient ID is <strong>categorical<\/strong>, and it is only a label.", "why": "It is written with digits, but the difference between two IDs tells you nothing. It names the row.", "uses": ["stat-data"]}, {"text": "Pain level is <strong>categorical with an order<\/strong>.", "why": "Severe is worse than mild, so there is an order. But severe minus mild is not an amount.", "uses": []}]}, "practice": {"q": "A bookstore records each book's genre, price, number of pages and shelf number. Which are quantitative?", "answer": "<strong>Price and number of pages<\/strong>. A difference in price or pages is an amount. Genre is a group. Shelf number only says where the book sits, so it is categorical."}, "problems": [{"q": "Is eye color categorical or quantitative?", "answer": "Its values are names of groups. <strong>Categorical<\/strong>."}, {"q": "Is weight in pounds categorical or quantitative?", "answer": "One dog can weigh 8 pounds more than another. <strong>Quantitative<\/strong>."}, {"q": "Is a phone number categorical or quantitative?", "answer": "Subtracting two phone numbers tells you nothing. <strong>Categorical<\/strong>, and it is only a label."}, {"q": "Is number of siblings counted or measured?", "answer": "You can have 2 or 3 siblings, but not 2.5. It is <strong>counted<\/strong>, so it is discrete."}, {"q": "Is the time to run a mile counted or measured?", "answer": "It could be 8 minutes, or 8.25, or anything between. It is <strong>measured<\/strong>, so it is continuous."}, {"q": "A survey asks, \"How often do you cook: never, sometimes, often?\" What kind of variable is this?", "answer": "The values are groups, and they go in order. <strong>Categorical with an order (ordinal)<\/strong>."}, {"q": "A computer reports that the average ZIP code of your customers is 41,327. What does that tell you?", "answer": "<strong>Nothing<\/strong>. A ZIP code is a name for a place. Averaging names has no meaning, even when the names are digits."}, {"q": "A form asks for age as a choice: under 18, 18 to 64, or 65 and over. Is this variable categorical or quantitative? What was lost?", "answer": "The answers are groups in order, so it is <strong>categorical<\/strong>. The <strong>exact ages<\/strong> are lost. You cannot tell a 20-year-old from a 60-year-old."}, {"q": "A table of cities has population, state, average July temperature and time zone. Sort the four.", "answer": "<strong>Quantitative:<\/strong> population and average July temperature. <strong>Categorical:<\/strong> state and time zone."}, {"q": "You want to know how much taller sunflowers grow with more water. Should you record height as \"short, medium, tall\" or in inches? Why?", "answer": "<strong>In inches<\/strong>. \"How much taller\" asks for a difference, and only an amount has differences. You can still sort the heights into groups afterward."}], "stub": false}, {"id": "stat-freq", "title": "Counts and proportions", "prereqs": ["stat-data", "algebra:alg-percent"], "big": "Count how many cases fall in each group. Then divide by the total to see how big a share each group has.", "recap": "A <button class=\"term\" data-g=\"frequency\">frequency<\/button> is a count of cases. A <button class=\"term\" data-g=\"proportion\">proportion<\/button> is that count divided by the total, so it is always between 0 and 1. Multiply by 100 to get a percent. Use proportions, not counts, to compare groups of different sizes.", "check": {"q": "In a class of 25 students, 10 walk to school. What proportion walk?", "options": ["0.4", "2.5", "0.1", "10"], "answer": 0, "why": "Divide the part by the total: 10 ÷ 25 = 0.4, which is 40%. Getting 2.5 means the division was upside down. A proportion can never be more than 1. The number 10 is the count, not the share."}, "body": "<h2>Tally it<\/h2>\n<p>Here is how all 20 people in the office survey get to work.<\/p>\n<p>Car, Bus, Bike, Car, Car, Car, Bus, Car, Walk, Car, Bus, Car, Bike, Car, Car, Bus, Car, Bike, Car, Bus<\/p>\n<p>It is hard to see anything in that list. So count each group.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Way to work<\/th><th>Count<\/th><\/tr><\/thead><tbody><tr><td>Car<\/td><td>11<\/td><\/tr><tr><td>Bus<\/td><td>5<\/td><\/tr><tr><td>Bike<\/td><td>3<\/td><\/tr><tr><td>Walk<\/td><td>1<\/td><\/tr><tr><td>Total<\/td><td>20<\/td><\/tr><\/tbody><\/table><\/div>\n<p class=\"cap\"><em>Notice: the counts add to 20, the number of people. If they did not, someone was missed or counted twice.<\/em><\/p>\n<p>The number of cases in a group is called its <button class=\"term\" data-g=\"frequency\">frequency<\/button>. The whole table is a <strong>frequency table<\/strong>.<\/p>\n<h2>From a count to a share<\/h2>\n<p>Is 11 a lot? It depends on how many people were asked. Eleven out of 20 is more than half. Eleven out of 2,000 is hardly anyone.<\/p>\n<p>So divide each count by the total. The result is a <button class=\"term\" data-g=\"proportion\">proportion<\/button>.<\/p>\n<p><strong>proportion = count ÷ total<\/strong><\/p>\n<p>For cars, that is 11 ÷ 20 = 0.55. To write it as a percent, multiply by 100: 55%. Percent means \"out of a hundred\", so this says that 55 out of every 100 people would drive, if the pattern held.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Way to work<\/th><th>Count<\/th><th>Proportion<\/th><th>Percent<\/th><\/tr><\/thead><tbody><tr><td>Car<\/td><td>11<\/td><td>0.55<\/td><td>55%<\/td><\/tr><tr><td>Bus<\/td><td>5<\/td><td>0.25<\/td><td>25%<\/td><\/tr><tr><td>Bike<\/td><td>3<\/td><td>0.15<\/td><td>15%<\/td><\/tr><tr><td>Walk<\/td><td>1<\/td><td>0.05<\/td><td>5%<\/td><\/tr><tr><td>Total<\/td><td>20<\/td><td>1.00<\/td><td>100%<\/td><\/tr><\/tbody><\/table><\/div>\n<p><strong>Why they add to 1.<\/strong> Everyone is in exactly one group. The pieces together make the whole, and the whole divided by itself is 1.<button class=\"fn\" data-g=\"n_rounding\" aria-label=\"Note 1\">1<\/button><\/p>\n<h2>Compare shares, not counts<\/h2>\n<p>A second office has 80 people, and 24 of them take the bus. The first office had 5 bus riders. Is the bus more popular in the second office?<\/p>\n<p>The count is much bigger: 24 against 5. But so is the office. Compare shares.<\/p>\n<ul><li>First office: 5 ÷ 20 = 0.25, or 25%.<\/li><li>Second office: 24 ÷ 80 = 0.30, or 30%.<\/li><\/ul>\n<p>The bus is a little more popular in the second office. It is not five times as popular.<\/p>\n<p><strong>Why this works.<\/strong> Dividing by the total asks, \"What part of the whole is this?\" The answer runs from 0 to 1 for any office, big or small, so the two can be compared.<\/p>\n<h2>Out of what?<\/h2>\n<p>Every percent is a percent <em>of<\/em> something. Always ask what the total was.<\/p>\n<p>Of the 11 drivers, suppose 3 are managers. Then 3 ÷ 11, about 27%, of <strong>drivers<\/strong> are managers. But 3 ÷ 20 = 15% of <strong>all the people<\/strong> are managers who drive. Both are correct. They answer different questions.<\/p>\n<h2>Going back to a count<\/h2>\n<p>If you know the total and the share, multiply. When 30% of 80 people take the bus, that is 0.30 × 80 = 24 people.<\/p>", "example": {"title": "Of 40 orders at a café, 18 were coffee, 12 were tea and the rest were juice. Find the proportion and percent for each drink.", "steps": [{"text": "Juice: 40 − 18 − 12 = 10 orders.", "why": "Every order is in one group, so the counts must add to 40.", "uses": ["stat-data"]}, {"text": "Coffee: 18 ÷ 40 = <strong>0.45, or 45%<\/strong>.", "why": "A proportion is the count divided by the total. Multiply by 100 for the percent.", "uses": ["algebra:alg-percent"]}, {"text": "Tea: 12 ÷ 40 = <strong>0.30, or 30%<\/strong>.", "why": "The total is the same 40 orders each time.", "uses": ["algebra:alg-percent"]}, {"text": "Juice: 10 ÷ 40 = <strong>0.25, or 25%<\/strong>.", "why": "Same step again.", "uses": ["algebra:alg-percent"]}, {"text": "Check: 0.45 + 0.30 + 0.25 = 1.00.", "why": "The shares of all the groups must add to the whole.", "uses": []}]}, "practice": {"q": "A parking lot has 50 cars. 20 are white, 15 are black and the rest are other colors. What percent are other colors?", "answer": "Other colors: 50 − 20 − 15 = 15 cars. Then 15 ÷ 50 = 0.30, which is <strong>30%<\/strong>."}, "problems": [{"q": "6 of 10 people like olives. What proportion is that?", "answer": "6 ÷ 10 = <strong>0.6<\/strong>."}, {"q": "Write the proportion 0.35 as a percent.", "answer": "0.35 × 100 = <strong>35%<\/strong>."}, {"q": "7 of 28 students are left-handed. What percent is that?", "answer": "7 ÷ 28 = 0.25, which is <strong>25%<\/strong>."}, {"q": "Three groups have proportions 0.5, 0.2 and one unknown. There are no other groups. Find the unknown.", "answer": "The shares add to 1. So it is 1 − 0.5 − 0.2 = <strong>0.3<\/strong>."}, {"q": "45% of 60 seats are taken. How many seats is that?", "answer": "0.45 × 60 = <strong>27 seats<\/strong>."}, {"q": "Tally these answers and give the proportion of each: yes, no, yes, yes, no, yes, yes, no.", "answer": "Yes: 5. No: 3. The total is 8. Yes is 5 ÷ 8 = <strong>0.625<\/strong>. No is 3 ÷ 8 = <strong>0.375<\/strong>. Check: they add to 1."}, {"q": "Someone reports a proportion of 1.3. How do you know it is wrong?", "answer": "A group cannot be bigger than the whole, so <strong>a proportion is never more than 1<\/strong>. The division may be upside down."}, {"q": "Team A won 18 of 24 games. Team B won 20 of 32 games. Which team won a bigger share?", "answer": "Team A: 18 ÷ 24 = 0.75. Team B: 20 ÷ 32 = 0.625. <strong>Team A<\/strong>, even though it won fewer games."}, {"q": "A town of 5,000 people had 40 car thefts. A city of 200,000 had 1,000. Where was the rate higher?", "answer": "Town: 40 ÷ 5,000 = 0.008, or 0.8%. City: 1,000 ÷ 200,000 = 0.005, or 0.5%. <strong>The town's rate was higher<\/strong>, though it had far fewer thefts."}, {"q": "A frequency table shows 12 cats, 9 dogs and 4 birds. What percent are not cats?", "answer": "The total is 12 + 9 + 4 = 25. Not cats: 9 + 4 = 13. Then 13 ÷ 25 = 0.52, or <strong>52%<\/strong>."}, {"q": "In a group of 60 people, 24 wear glasses. Of those 24, 6 also wear a hat. What percent of the people with glasses wear a hat? What percent of everyone wears both?", "answer": "Of the people with glasses: 6 ÷ 24 = 0.25, or <strong>25%<\/strong>. Of everyone: 6 ÷ 60 = 0.10, or <strong>10%<\/strong>. The total changed, so the percent changed."}, {"q": "An app has a 2% complaint rate from 50,000 users. A new version has a 3% rate from 4,000 users so far. Which had more complaints? Which looks worse for a user?", "answer": "Old: 0.02 × 50,000 = 1,000 complaints. New: 0.03 × 4,000 = 120 complaints. <strong>The old version had more complaints. The new one looks worse for each user<\/strong>, because 3% is a bigger share than 2%."}], "stub": false}, {"id": "stat-bar", "title": "Honest bar charts", "prereqs": ["stat-types", "stat-freq"], "big": "A bar chart turns each group's count into a length. It only tells the truth if every bar starts at zero.", "recap": "A <button class=\"term\" data-g=\"bar-chart\">bar chart<\/button> draws one bar for each group. The length of the bar shows the count or the share. Readers compare lengths, so the axis must start at zero. If it starts higher, small differences look huge.", "check": {"q": "One bar stands for 50 and another for 55. The axis starts at 45. How do the bars look?", "options": ["The second looks twice as tall", "The second looks a little taller", "They look the same", "The second looks 5 times as tall"], "answer": 0, "why": "Above 45, the first bar is 50 − 45 = 5 units tall and the second is 55 − 45 = 10. So the second looks twice as tall. The real difference is only 10%."}, "body": "<h2>From a table to bars<\/h2>\n<p>Here are the office survey counts again.<\/p>\n<div class=\"widget\" data-w=\"bars\" data-args=\"{&quot;lines&quot;: [&quot;Car: 11&quot;, &quot;Bus: 5&quot;, &quot;Bike: 3&quot;, &quot;Walk: 1&quot;, &quot;unit: people&quot;], &quot;caption&quot;: &quot;The car bar is a little more than twice as long as the bus bar, because 11 is a little more than twice 5.&quot;}\"><\/div>\n<p>A <button class=\"term\" data-g=\"bar-chart\">bar chart<\/button> gives each group its own bar. The length of the bar is the count. You see the biggest group at once, without reading a single number.<\/p>\n<p>The bars have gaps between them. The gaps say that these are separate groups, not points along a scale.<\/p>\n<h2>Length is the message<\/h2>\n<p>When you look at bars, you compare lengths. A bar twice as long reads as \"twice as many\". That only works if the length really does match the amount. And that only happens when the bar starts at zero.<\/p>\n<p>Drag the slider to move where the axis starts.<\/p>\n<div class=\"widget\" data-w=\"axis-start\" data-args=\"{&quot;lines&quot;: [&quot;Brand A: 80&quot;, &quot;Brand B: 84&quot;, &quot;unit: points&quot;], &quot;caption&quot;: &quot;The numbers never change. Only the starting point of the axis does.&quot;}\"><\/div>\n<p>At zero, the two scores look almost equal, and they are. Start the axis at 76, and Brand B looks twice as good.<\/p>\n<p><strong>Why it happens.<\/strong> Cutting the axis chops the same amount off every bar. Take 76 off both and you are left with 4 and 8. The <button class=\"term\" data-g=\"ratio\">ratio<\/button> of the lengths is now 2 to 1, but the ratio of the real scores is 84 ÷ 80 = 1.05.<\/p>\n<h2>How to check a bar chart<\/h2>\n<ol><li><strong>Find where the axis starts.<\/strong> If it is not zero, stop comparing lengths and read the numbers.<\/li><li><strong>Read what the bars count.<\/strong> Counts and percents can tell different stories when the groups are different sizes.<\/li><li><strong>Look at the shape of the bars.<\/strong> They should differ in length only.<\/li><\/ol>\n<p>That third point catches a common trick. Suppose a chart uses pictures of houses, and the second house is drawn twice as tall <em>and<\/em> twice as wide. Its area is 2 × 2 = 4 times as big. A doubling now looks like four times as much.<\/p>\n<h2>Put the bars in a useful order<\/h2>\n<p>Groups like car and bus have no order of their own, so sort them from biggest to smallest. The ranking is then easy to read. If the groups do have an order, like small, medium, large, keep it.<\/p>\n<h2>When zero is not needed<\/h2>\n<p>The zero rule is for bars, because bars are read by length. A line chart shows change by its slope, so it can start elsewhere, as long as the axis is clearly labeled.<button class=\"fn\" data-g=\"n_linezero\" aria-label=\"Note 1\">1<\/button><\/p>", "example": {"title": "A chart compares two phone plans. Plan X scores 72 for customer happiness and Plan Y scores 78. The axis runs from 70 to 80. How does it look, and what is true?", "steps": [{"text": "Length of the X bar: 72 − 70 = 2. Length of the Y bar: 78 − 70 = 8.", "why": "The axis starts at 70, so only the part above 70 is drawn.", "uses": []}, {"text": "The Y bar looks 8 ÷ 2 = <strong>4 times<\/strong> as tall.", "why": "Readers compare lengths.", "uses": []}, {"text": "The real scores give 78 ÷ 72 ≈ 1.08, so Y is about <strong>8% higher<\/strong>.", "why": "Compare the full amounts, measured from zero.", "uses": ["algebra:alg-percent"]}, {"text": "The fix: start the axis at 0, or show the two numbers without bars.", "why": "Then the lengths match the amounts again.", "uses": ["stat-freq"]}]}, "practice": {"q": "Two bars show 30 and 36. The axis starts at 24. How many times as tall does the second bar look? What is the real ratio?", "answer": "The drawn lengths are 30 − 24 = 6 and 36 − 24 = 12. The second looks <strong>2 times<\/strong> as tall. The real ratio is 36 ÷ 30 = <strong>1.2<\/strong>."}, "problems": [{"q": "Should you use a bar chart for favorite ice cream flavor? Why?", "answer": "<strong>Yes<\/strong>. Flavor is categorical, and a bar chart shows how many cases are in each group."}, {"q": "On a bar chart that starts at zero, one bar is 3 times as long as another. The short bar stands for 12. What does the long bar stand for?", "answer": "Lengths match amounts when the axis starts at zero. 3 × 12 = <strong>36<\/strong>."}, {"q": "Two bars show 40 and 44. The axis starts at 36. How many times as tall does the second look?", "answer": "40 − 36 = 4 and 44 − 36 = 8. It looks <strong>2 times<\/strong> as tall."}, {"q": "For the same two bars, what is the real ratio?", "answer": "44 ÷ 40 = <strong>1.1<\/strong>. The second is 10% bigger."}, {"q": "In what order would you put the bars for \"never, sometimes, often, always\"? Why?", "answer": "<strong>Keep that order<\/strong>. The groups already have one, so sorting by size would scramble it."}, {"q": "A poster shows sales doubling with two coins. The second coin is twice as wide and twice as tall as the first. What is wrong?", "answer": "The second coin covers 2 × 2 = <strong>4 times the area<\/strong>. A doubling looks like four times as much. Make both coins the same width, or use plain bars."}, {"q": "School A had 30 students absent out of 600. School B had 20 absent out of 200. Which bars would you draw to compare the schools fairly, and what would they show?", "answer": "The schools are different sizes, so draw <strong>percents<\/strong>. School A: 30 ÷ 600 = 5%. School B: 20 ÷ 200 = 10%. <strong>School B's bar is twice as long<\/strong>."}, {"q": "A news chart shows an unemployment rate of 5.0% last year and 5.5% this year. The axis starts at 4.8%. How does the change look, and what is it really?", "answer": "Drawn lengths: 5.0 − 4.8 = 0.2 and 5.5 − 4.8 = 0.7. This year looks 0.7 ÷ 0.2 = <strong>3.5 times<\/strong> as high. Really, 5.5 ÷ 5.0 = 1.1, so the rate is <strong>10% higher<\/strong> than it was, a rise of half a percentage point."}, {"q": "Two bars show 40 and 60. How many times as tall does the second look if the axis starts at 0? At 20? At 30?", "answer": "From 0: 60 ÷ 40 = <strong>1.5<\/strong>. From 20: 40 ÷ 20 = <strong>2<\/strong>. From 30: 30 ÷ 10 = <strong>3<\/strong>. The higher the axis starts, the bigger the gap looks. Only the first answer is true."}], "stub": false}, {"id": "stat-histogram", "title": "Histograms", "prereqs": ["stat-types", "stat-freq"], "big": "A histogram sorts measurements into equal ranges and draws a bar for each range, so you can see where the values pile up.", "recap": "A <button class=\"term\" data-g=\"histogram\">histogram<\/button> splits a number line into equal ranges called <button class=\"term\" data-g=\"bin\">bins<\/button>. The height of each bar is how many values fall in that bin. The bars touch, because the number line has no gaps. Changing the bin width can change what you see.", "check": {"q": "A histogram of trip times has bins of 10 minutes. The bar from 20 to 30 has height 6. What does that mean?", "options": ["6 trips took from 20 up to 30 minutes", "One trip took 6 minutes", "6% of trips took 20 minutes", "The trips took 26 minutes on average"], "answer": 0, "why": "The height is a count of cases, and the bin says which values were counted. It does not give the exact times or an average. The height would only be a percent if the axis said so."}, "body": "<h2>Why bars for each value fail<\/h2>\n<p>Here are the travel times for all 20 people in the office survey, in minutes, sorted.<\/p>\n<p>5, 8, 11, 12, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 28, 31, 34, 38, 47, 62<\/p>\n<p>Try a bar for each value. Every time appears once, so you get 20 bars of height 1. That shows nothing. Measurements rarely repeat exactly, so you have to group them.<\/p>\n<h2>Sort the values into bins<\/h2>\n<p>Cut the number line into equal ranges. Each range is a <button class=\"term\" data-g=\"bin\">bin<\/button>. Then count how many values land in each.<\/p>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th>Minutes<\/th><th>Values<\/th><th>Count<\/th><\/tr><\/thead><tbody><tr><td>0 to 10<\/td><td>5, 8<\/td><td>2<\/td><\/tr><tr><td>10 to 20<\/td><td>11, 12, 14, 16, 17, 18, 19<\/td><td>7<\/td><\/tr><tr><td>20 to 30<\/td><td>21, 22, 23, 24, 26, 28<\/td><td>6<\/td><\/tr><tr><td>30 to 40<\/td><td>31, 34, 38<\/td><td>3<\/td><\/tr><tr><td>40 to 50<\/td><td>47<\/td><td>1<\/td><\/tr><tr><td>50 to 60<\/td><td>none<\/td><td>0<\/td><\/tr><tr><td>60 to 70<\/td><td>62<\/td><td>1<\/td><\/tr><\/tbody><\/table><\/div>\n<p class=\"cap\"><em>Notice: the counts add to 20. The empty bin stays in the table, because the gap is part of the story.<\/em><\/p>\n<p><strong>What about a value on the edge?<\/strong> A trip of exactly 20 minutes could go in either bin. Pick one rule and keep it. Here, a bin includes its left edge but not its right edge, so 20 goes in \"20 to 30\".<button class=\"fn\" data-g=\"n_edges\" aria-label=\"Note 1\">1<\/button><\/p>\n<p>Draw a bar over each bin, as tall as its count. That is a <button class=\"term\" data-g=\"histogram\">histogram<\/button>.<\/p>\n<div class=\"widget\" data-w=\"bins\" data-args=\"{&quot;lines&quot;: [&quot;data: 5, 8, 11, 12, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 28, 31, 34, 38, 47, 62&quot;, &quot;widths: 2, 5, 10, 15, 20, 35&quot;, &quot;start: 10&quot;, &quot;unit: minutes&quot;], &quot;caption&quot;: &quot;Most trips take 10 to 30 minutes, and one is far longer than the rest. Drag the slider to change the width of the bins.&quot;}\"><\/div>\n<h2>The bin width changes the picture<\/h2>\n<p>Drag the slider all the way down. With bins 2 minutes wide, you get a row of short bars and gaps. You can see single people, but no pattern.<\/p>\n<p>Drag it all the way up. With bins 35 minutes wide, there are only two bars. The pattern is hidden inside them.<\/p>\n<p>Somewhere between, the picture makes sense. There is no single right width. Try a few. If something shows up at several widths, believe it. If it shows up at only one, be careful.<button class=\"fn\" data-g=\"n_howmany\" aria-label=\"Note 2\">2<\/button><\/p>\n<p><strong>Why it matters.<\/strong> Someone else chose the bins in every histogram you are shown. A different choice might tell a different story.<\/p>\n<h2>A histogram is not a bar chart<\/h2>\n<div class=\"tablewrap\"><table class=\"t\"><thead><tr><th><\/th><th>Bar chart<\/th><th>Histogram<\/th><\/tr><\/thead><tbody><tr><td>Shows<\/td><td>Groups<\/td><td>Amounts<\/td><\/tr><tr><td>Bars<\/td><td>Have gaps<\/td><td>Touch<\/td><\/tr><tr><td>Order<\/td><td>You choose<\/td><td>Fixed by the number line<\/td><\/tr><\/tbody><\/table><\/div>\n<p>The bars touch because one bin starts exactly where the last one stops. An empty space in a histogram means that no values were there.<\/p>\n<h2>Reading one<\/h2>\n<p>Count the people whose trip takes 30 minutes or more. Add the bars from 30 up: 3 + 1 + 0 + 1 = 5 people. That is 5 ÷ 20 = 25% of the office.<\/p>\n<p>You cannot count the people over 35 minutes. That cuts through the middle of a bin, and the bar does not say where inside the bin its values are.<\/p>", "example": {"title": "Ten quiz scores are 52, 58, 61, 67, 70, 74, 75, 79, 83, 95. Make a histogram table with bins 10 wide, starting at 50. What share scored 70 or more?", "steps": [{"text": "The bins are 50 to 60, 60 to 70, 70 to 80, 80 to 90 and 90 to 100.", "why": "The bins must be equal in width and cover every score from 52 to 95.", "uses": ["stat-types"]}, {"text": "50 to 60 holds 52 and 58: <strong>2<\/strong>. 60 to 70 holds 61 and 67: <strong>2<\/strong>.", "why": "A bin includes its left edge, not its right edge, so the score of 70 is not counted here.", "uses": ["stat-freq"]}, {"text": "70 to 80 holds 70, 74, 75 and 79: <strong>4<\/strong>. 80 to 90 holds 83: <strong>1<\/strong>. 90 to 100 holds 95: <strong>1<\/strong>.", "why": "The 70 goes here, by the same rule.", "uses": ["stat-freq"]}, {"text": "Check: 2 + 2 + 4 + 1 + 1 = 10.", "why": "Every score must land in exactly one bin.", "uses": []}, {"text": "Scores of 70 or more: 4 + 1 + 1 = 6, and 6 ÷ 10 = <strong>60%<\/strong>.", "why": "Add the bars from 70 up, then divide by the total.", "uses": ["stat-freq"]}]}, "practice": {"q": "The heights of 8 plants in inches are 3, 5, 6, 10, 11, 12, 14, 19. Use bins 5 wide, starting at 0. How tall is each bar?", "answer": "0 to 5 holds 3: <strong>1<\/strong>. 5 to 10 holds 5 and 6: <strong>2<\/strong>. 10 to 15 holds 10, 11, 12 and 14: <strong>4<\/strong>. 15 to 20 holds 19: <strong>1<\/strong>. Check: 1 + 2 + 4 + 1 = 8."}, "problems": [{"q": "Should you use a histogram for favorite color? Why?", "answer": "<strong>No<\/strong>. Color is categorical, and a histogram needs amounts on a number line. Use a bar chart."}, {"q": "Bins are 0 to 10, 10 to 20 and 20 to 30, with the left edge included. Where does 10 go?", "answer": "The left edge is included, so 10 goes in <strong>10 to 20<\/strong>."}, {"q": "The bars of a histogram have heights 3, 8, 6 and 3. How many values are there?", "answer": "Every value is in one bin: 3 + 8 + 6 + 3 = <strong>20<\/strong>."}, {"q": "Sort 2, 4, 5, 7, 9, 12, 13 into bins 5 wide, starting at 0. Give the counts.", "answer": "0 to 5 holds 2 and 4: <strong>2<\/strong>. 5 to 10 holds 5, 7 and 9: <strong>3<\/strong>. 10 to 15 holds 12 and 13: <strong>2<\/strong>. The total is 7."}, {"q": "Why do the bars of a histogram touch?", "answer": "<strong>One bin starts where the last one stops<\/strong>. The number line has no gaps between bins."}, {"q": "A histogram has an empty space between 40 and 50. What does it tell you?", "answer": "<strong>No values fell from 40 up to 50<\/strong>. It is a real gap in the data, not a style choice."}, {"q": "The bars for ages 0 to 20, 20 to 40, 40 to 60 and 60 to 80 have heights 5, 12, 10 and 3. What percent are 40 or older?", "answer": "The total is 5 + 12 + 10 + 3 = 30. From 40 up: 10 + 3 = 13. Then 13 ÷ 30 ≈ 0.433, or about <strong>43%<\/strong>."}, {"q": "Using the same bars, can you find how many people are 50 or older?", "answer": "<strong>No<\/strong>. Age 50 is in the middle of the 40 to 60 bin, and the bar does not say where its 10 people are. The answer is somewhere from 3 to 13."}, {"q": "A histogram of 500 values uses 2 bins. What is the likely problem, and what would you do?", "answer": "Two bars <strong>hide any pattern<\/strong> inside them. Use narrower bins, and try several widths."}, {"q": "Two students graph the same 30 values. One sees a single peak and the other sees five. How can both be right?", "answer": "They used <strong>different bin widths<\/strong>. Narrow bins turn small accidents into peaks. They should try widths in between and trust what keeps showing up."}, {"q": "Sort 12, 15, 15, 18, 20, 21, 24, 27, 30, 36 into bins 6 wide, starting at 12. What share is in the tallest bin?", "answer": "12 to 18 holds 12, 15 and 15: 3. 18 to 24 holds 18, 20 and 21: 3. 24 to 30 holds 24 and 27: 2. 30 to 36 holds 30: 1. 36 to 42 holds 36: 1. The total is 10. Two bins tie for tallest, and each has 3 ÷ 10 = <strong>30%<\/strong>."}], "stub": false}, {"id": "stat-shape", "title": "The shape of data", "prereqs": ["stat-histogram"], "big": "Look at where the data piles up, which way it trails off, and what sits apart. That is its shape.", "recap": "To describe the shape of a histogram, say how many <button class=\"term\" data-g=\"peak\">peaks<\/button> it has, whether it is <button class=\"term\" data-g=\"symmetric\">symmetric<\/button> or <button class=\"term\" data-g=\"skew\">skewed<\/button>, and whether there are gaps or <button class=\"term\" data-g=\"outlier\">outliers<\/button>. Skew is named for the side with the long tail, not the side with the peak.", "check": {"q": "Most houses in a town cost around 250,000 dollars, and a few cost over 2 million. What shape is a histogram of the prices?", "options": ["Skewed right", "Skewed left", "Symmetric", "Two equal peaks"], "answer": 0, "why": "The few very high prices stretch a long tail to the right, and skew is named for the tail. Answering \"left\" means naming it for the pile of ordinary prices instead."}, "body": "<h2>One picture, four questions<\/h2>\n<p>Go back to the travel times. The bars climb to a peak at 10 to 20 minutes, then fall away slowly to the right. After an empty stretch, one last trip sits alone at 62 minutes.<\/p>\n<p>That is a description of a shape. To describe any <button class=\"clink\" data-c=\"stat-histogram\">histogram<\/button>, answer four questions.<\/p>\n<ol><li><strong>Where are the peaks?<\/strong><\/li><li><strong>Are the two sides alike?<\/strong><\/li><li><strong>Which way is the long tail?<\/strong><\/li><li><strong>Does anything sit apart?<\/strong><\/li><\/ol>\n<p>Try them on these.<\/p>\n<div class=\"widget\" data-w=\"shapes\" data-args=\"{&quot;lines&quot;: [], &quot;caption&quot;: &quot;Pick a shape. Look at the tail first, because the tail gives the shape its name.&quot;}\"><\/div>\n<h2>Peaks<\/h2>\n<p>A <button class=\"term\" data-g=\"peak\">peak<\/button> is a place where the values pile up. One peak means there is one usual sort of case.<\/p>\n<p>Two clear peaks often mean that two different groups were mixed together. A histogram of when people arrive at a restaurant does this: one pile at lunch and another at dinner. When you see two peaks, ask what the two groups might be, and try drawing one histogram for each.<\/p>\n<h2>Two sides alike, or not<\/h2>\n<p>If the left side is close to a mirror image of the right, the shape is <button class=\"term\" data-g=\"symmetric\">symmetric<\/button>. Real data is never a perfect mirror. Close is good enough.<\/p>\n<p>If one side trails off much further, the shape is <button class=\"term\" data-g=\"skew\">skewed<\/button>. The long thin part is the <button class=\"term\" data-g=\"tail\">tail<\/button>.<\/p>\n<ul><li><strong>Skewed right:<\/strong> the tail points to the high values. Travel times, house prices and incomes often look like this.<\/li><li><strong>Skewed left:<\/strong> the tail points to the low values. Scores on an easy test look like this: most people do well, and a few do badly.<\/li><\/ul>\n<p><strong>Why right skew is so common.<\/strong> Many amounts cannot go below zero, but nothing stops them from being very large. No trip takes less than 0 minutes. A bad day can make one take 90. There is a wall on the left and open space on the right.<\/p>\n<h2>Name it for the tail<\/h2>\n<p>This trips up almost everyone. The peak of a right-skewed shape is on the <em>left<\/em>. It is still called skewed right, because the tail goes right. Find the thin end, then name it.<\/p>\n<h2>Gaps and outliers<\/h2>\n<p>A value that sits far from the rest is an <button class=\"term\" data-g=\"outlier\">outlier<\/button>. The 62-minute trip looks like one.<\/p>\n<p>An outlier is a question, not a mistake. Go and look at that case.<\/p>\n<ul><li>It may be an error, like a missing decimal point.<\/li><li>It may be real and unusual, like someone who lives two towns away.<\/li><li>It may be the most important case in the data.<\/li><\/ul>\n<p>Fix errors. Do not delete a value just because it is far away.<button class=\"fn\" data-g=\"n_outlier\" aria-label=\"Note 1\">1<\/button><\/p>\n<h2>A caution about small data<\/h2>\n<p>With 20 values, one or two people can make or break a bump. Change the bin width and see whether the shape holds. With only a few values, describe what you see and claim no more.<\/p>", "example": {"title": "A histogram shows how long 40 light bulbs lasted, with bins of 200 hours. From 0 to 1,400 hours, the bar heights are 1, 1, 2, 4, 8, 14, 10. Describe the shape.", "steps": [{"text": "There is <strong>one peak<\/strong>, at 1,000 to 1,200 hours.", "why": "The bins are 0 to 200, 200 to 400, and so on. The tallest bar, 14, is the sixth one, so it starts at 5 × 200 = 1,000.", "uses": ["stat-histogram"]}, {"text": "The two sides are <strong>not alike<\/strong>.", "why": "On the right there is one more bar and then nothing. On the left, five bars shrink slowly.", "uses": []}, {"text": "The tail points to the low values, so it is <strong>skewed left<\/strong>.", "why": "Skew is named for the long thin side.", "uses": []}, {"text": "There are <strong>no gaps<\/strong>, and nothing sits apart.", "why": "Every bin from 0 to 1,400 has at least one bulb.", "uses": ["stat-histogram"]}, {"text": "In words: most bulbs last 800 to 1,400 hours, and a few burn out early.", "why": "A shape is only useful when you say what it means for the cases. Those three bins hold 8 + 14 + 10 = 32 of the 40 bulbs.", "uses": []}]}, "practice": {"q": "A histogram of visits to a doctor last year, one value per person, has bar heights 30, 18, 9, 4, 2, 1 for 0, 1, 2, 3, 4 and 5 visits. Describe the shape.", "answer": "There is <strong>one peak, at 0 visits<\/strong>. The bars shrink toward the high values, so it is <strong>skewed right<\/strong>. There are no gaps. Most people went once or not at all, and a few went often."}, "problems": [{"q": "A histogram has a long thin tail on the left. What is it called?", "answer": "Skew is named for the tail. <strong>Skewed left<\/strong>."}, {"q": "The bar heights are 2, 5, 9, 5, 2. Describe the shape.", "answer": "One peak in the middle, and the two sides match. <strong>Symmetric, with one peak<\/strong>."}, {"q": "The bar heights are 12, 8, 4, 2, 1. Which way is it skewed?", "answer": "The bars trail off to the right. <strong>Skewed right<\/strong>."}, {"q": "The bar heights are 3, 9, 4, 1, 4, 10, 3. How many peaks are there, and what might that mean?", "answer": "There are <strong>two peaks<\/strong>, at the 9 and the 10. <strong>Two different groups may be mixed together<\/strong>."}, {"q": "Would you expect the ages of people at a playground on a Saturday to have one peak or two? Why?", "answer": "<strong>Two<\/strong>. Young children make one pile, and the adults who brought them make another."}, {"q": "Everyone in a class does well on an easy quiz except three students. Which way are the scores skewed?", "answer": "The few low scores stretch the tail to the left. <strong>Skewed left<\/strong>."}, {"q": "A histogram of people's yearly pay has most bars on the left and a thin tail far to the right. A friend says, \"It's skewed left, because everything is on the left.\" Correct them.", "answer": "Skew is named for the tail, not the pile. The tail points right, so it is <strong>skewed right<\/strong>."}, {"q": "In a table of adult heights in inches, one value is 710. What should you do?", "answer": "No adult is 710 inches tall. It is probably 71.0 with a <strong>missing decimal point<\/strong>. Check the source and fix it. If you cannot check, say so and leave it out, and report that you did."}, {"q": "The bar heights for bins 0 to 10, 10 to 20, and so on are 4, 11, 7, 3, 0, 0, 1. Describe the shape fully.", "answer": "<strong>One peak<\/strong>, at 10 to 20. The tail points to the high values, so it is <strong>skewed right<\/strong>. There is a <strong>gap from 40 to 60<\/strong>, and <strong>one value from 60 to 70 sits apart<\/strong> as a possible outlier."}, {"q": "You graph 8 values and see two peaks. Should you say there are two groups?", "answer": "<strong>Not from this alone<\/strong>. With 8 values, moving one or two changes the picture. Try other bin widths and collect more data first."}], "stub": false}], "external": [{"id": "algebra:alg-percent", "title": "Percent change", "recap": "Percent means parts per hundred of a starting amount. Multiply the original by the fraction removed and subtract it. For an increase, add it instead. To find the rate, divide the change by the original nonzero amount.", "check": {"q": "A price of 50 dollars falls by 20%. Find the new price.", "options": ["10 dollars", "60 dollars", "40 dollars"], "answer": 2, "why": "The discount is 50 × 0.2 = 10 dollars. Subtract it. That gives <strong>40 dollars<\/strong>."}, "ext": "https://jsphyg.github.io/rootward/algebra/#alg-percent", "from": "Algebra"}], "glossary": {"case": {"title": "Case", "def": "One person, thing or event that you recorded facts about. In a table of data, each row is one case. Also called an observation.", "concept": "stat-data"}, "variable": {"title": "Variable", "def": "One fact recorded for every case, like age or color. In a table of data, each column is one variable. In algebra the word means a letter that stands for a number, which is a different use.", "concept": "stat-data"}, "value": {"title": "Value", "def": "What was recorded for one case on one variable. It can be a number, like 14, or a word, like Bus.", "concept": null}, "label": {"title": "Label", "def": "Something that only names a row, like a person number or an ID. It helps you find a case, but there is nothing to learn by comparing labels.", "concept": null}, "categorical": {"title": "Categorical variable", "def": "A variable whose values are groups, like blood type or way to work. You can count how many cases are in each group.", "concept": "stat-types"}, "quantitative": {"title": "Quantitative variable", "def": "A variable whose values are amounts, like minutes or number of pets. Differences between values mean something. Also called a numerical variable.", "concept": "stat-types"}, "ordinal": {"title": "Ordinal variable", "def": "A categorical variable whose groups have an order, like small, medium, large. You can rank the groups, but the steps between them are not amounts.", "concept": null}, "discrete": {"title": "Discrete", "def": "Made of separate values with nothing in between. The number of children in a family is discrete.", "concept": null}, "continuous": {"title": "Continuous", "def": "Able to take any value in a range, however fine. Time, length and weight are continuous, though we always round them when we write them down.", "concept": null}, "frequency": {"title": "Frequency", "def": "How many cases fall in a group. It is just another word for a count.", "concept": "stat-freq"}, "proportion": {"title": "Proportion", "def": "A part divided by the whole. It is a number from 0 to 1. Multiply it by 100 to get a percent. Also called a relative frequency.", "concept": "stat-freq"}, "bar-chart": {"title": "Bar chart", "def": "A chart with one bar for each group. The length of the bar shows the count or the share. The bars have gaps between them.", "concept": "stat-bar"}, "ratio": {"title": "Ratio", "def": "How many times as big one amount is as another. You find it by dividing. The ratio of 84 to 80 is 1.05.", "concept": null}, "histogram": {"title": "Histogram", "def": "A chart of measurements sorted into equal ranges. The height of each bar is the number of values in that range. The bars touch.", "concept": "stat-histogram"}, "bin": {"title": "Bin", "def": "One of the equal ranges a histogram is cut into, like 10 to 20 minutes. Also called a class or an interval.", "concept": null}, "peak": {"title": "Peak", "def": "A place in a histogram where the bars are taller than those around them. Values pile up there. Also called a mode.", "concept": null}, "symmetric": {"title": "Symmetric", "def": "The left side is close to a mirror image of the right side.", "concept": null}, "skew": {"title": "Skewed", "def": "Lopsided, with a long tail on one side. It is named for the side with the tail. Skewed right means the tail points to high values.", "concept": "stat-shape"}, "tail": {"title": "Tail", "def": "The thin end of a histogram, where only a few values are found.", "concept": null}, "outlier": {"title": "Outlier", "def": "A value that sits far away from the rest. It may be an error, or it may be real and important.", "concept": null}, "n_missing": {"title": "Note: missing values", "def": "Blanks are not always harmless. If the people with the longest trips were the ones who skipped the question, the times you do have will look too short. It helps to ask why a value is missing.", "concept": null}, "n_stars": {"title": "Note: averaging star ratings", "def": "An average of 4.2 stars is handy for ranking. But two products can both average 3 stars when one gets all 3s and the other gets half 1s and half 5s. Looking at the count for each star tells you more.", "concept": null}, "n_rounding": {"title": "Note: when percents add to 99% or 101%", "def": "Rounding can push the total slightly off. Three equal groups are each 33.3%, which rounds to 33%, and 33 + 33 + 33 = 99. That is normal. A total like 90% or 120% means something is wrong, or that people could pick more than one answer.", "concept": null}, "n_linezero": {"title": "Note: line charts and zero", "def": "Think of a chart of body temperature. The useful range is about 97 to 104 degrees Fahrenheit. Starting at zero would flatten a dangerous fever into a straight line. A line chart can zoom in. A bar chart should not, because its length is supposed to mean something.", "concept": null}, "n_edges": {"title": "Note: other rules for edges", "def": "Some software includes the right edge instead of the left, so the same data can give slightly different bars in two programs. Neither is wrong. It matters most when many values land exactly on an edge.", "concept": null}, "n_howmany": {"title": "Note: how many bins?", "def": "A common starting point is to take the square root of the number of values. For 20 values that is about 4 or 5 bins. For 400 values it is 20. It is only a place to start.", "concept": null}, "n_outlier": {"title": "Note: is there a rule for outliers?", "def": "There are rules of thumb, and a later lesson on box plots uses one. No rule can tell you why a value is far away. You still have to look at the case.", "concept": null}}};
+
+const SUBJ = LW_DATA.subject;
+const LBL = SUBJ.labels || {example:"Worked example", practice:"Try it yourself", level:"Level"};
+const C = {}; LW_DATA.concepts.forEach(c=>{ C[c.id]=c; });
+/* Pages from another subject (like calculus:exponents): recap and check show here; the page opens in that subject, in a new tab. */
+(LW_DATA.external||[]).forEach(e=>{ C[e.id] = Object.assign({prereqs:[]}, e); });
+const isExt = id => !!(C[id] && C[id].ext);
+const ORDER = LW_DATA.concepts.map(c=>c.id);
+const G = LW_DATA.glossary;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+
+/* ---------- math (KaTeX) ---------- */
+function tex(s, display){
+  if(window.katex){ try{ return katex.renderToString(String(s), {displayMode:!!display, throwOnError:false}); }catch(e){} }
+  return `<span class="tex-raw">${esc(s)}</span>`;
+}
+function typeset(root){
+  if(!root) return;
+  root.querySelectorAll("span.tex").forEach(el=>{
+    const src = el.textContent, d = el.dataset.d==="1";
+    if(window.katex){ try{ katex.render(src, el, {displayMode:d, throwOnError:false}); }catch(e){ el.classList.add("tex-raw"); } }
+    else el.classList.add("tex-raw");
+    el.classList.remove("tex"); el.classList.add("tex-done");
+  });
+}
+
+/* ---------- widget registry: subject widgets call LW.widget(name, fn) ---------- */
+const WIDGETS = {};
+const LW = { widget(name, fn){ WIDGETS[name] = fn; }, tex, typeset, esc };
+
+/* widgets/axis-start.js */
+// Two bars and a slider that moves where the axis starts. The readout compares how the bars look with the real ratio. Used on: stat-bar.
+LW.widget("axis-start", function(el, lw, args){
+  const rows = []; let unit = "";
+  args.lines.forEach(s => { const i = s.indexOf(":"), k = s.slice(0,i).trim(), v = s.slice(i+1).trim(); if (k === "unit") unit = v; else rows.push([k, parseFloat(v)]); });
+  const [a, b] = rows, lo = Math.min(a[1], b[1]), top = Math.max(a[1], b[1]), id = "ax" + Math.random().toString(36).slice(2,8);
+  el.innerHTML = `<div class="wcard"><h3>Move the start of the axis</h3><svg viewBox="0 0 400 250" role="img"></svg>
+    <label for="${id}">The axis starts at <b><output></output></b></label><input id="${id}" type="range" min="0" max="${lo-1}" step="1" value="0">
+    <p class="read" aria-live="polite"></p><p class="cap">${args.caption}</p></div>`;
+  const svg = el.querySelector("svg"), sl = el.querySelector("input"), out = el.querySelector("output"), read = el.querySelector(".read");
+  const B=212, T=26, LX=56;
+  function draw(){
+    const s = +sl.value, Y = v => B - (v-s)/(top-s)*(B-T);
+    const bar = (r, x) => `<rect x="${x}" y="${Y(r[1]).toFixed(1)}" width="90" height="${(B-Y(r[1])).toFixed(1)}" style="fill:var(--accent);fill-opacity:.75"/><text x="${x+45}" y="${(Y(r[1])-7).toFixed(1)}" text-anchor="middle">${r[1]}</text><text x="${x+45}" y="${B+20}" text-anchor="middle">${r[0]}</text>`;
+    svg.innerHTML = `<path class="ax" d="M${LX} ${T-8}V${B}H380"/><text class="mt" x="${LX-8}" y="${B+4}" text-anchor="end">${s}</text>${bar(a, 100)}${bar(b, 240)}`;
+    const looks = (b[1]-s)/(a[1]-s), real = b[1]/a[1], f = v => String(+v.toFixed(2));
+    svg.setAttribute("aria-label", `Two bars on an axis that starts at ${s}. ${a[0]} is ${a[1]} ${unit} and ${b[0]} is ${b[1]} ${unit}.`);
+    out.textContent = s;
+    read.innerHTML = `${b[0]} <b>looks ${f(looks)} times</b> as tall. The real ratio is ${b[1]} ÷ ${a[1]} = <b>${f(real)}</b>.`;
+  }
+  sl.addEventListener("input", draw); draw();
+});
+
+/* widgets/bars.js */
+// Plain bar chart from "Label: number" lines, plus "unit:" for the axis. Bars start at zero. Used on: stat-bar.
+LW.widget("bars", function(el, lw, args){
+  const rows = [], opt = {};
+  args.lines.forEach(s => { const i = s.indexOf(":"), k = s.slice(0,i).trim(), v = s.slice(i+1).trim(); if (k === "unit") opt.unit = v; else rows.push([k, parseFloat(v)]); });
+  const W=400, R=34, L=64, max = Math.max(...rows.map(r => r[1])), H = rows.length*R + 8;
+  const X = v => v/max*(W-L-44);
+  el.innerHTML = `<figure class="fig"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart. ${rows.map(r => r[0]+": "+r[1]+" "+(opt.unit||"")).join(". ")}.">${
+    rows.map((r,i) => `<text x="${L-8}" y="${i*R+24}" text-anchor="end">${r[0]}</text><rect x="${L}" y="${i*R+8}" width="${X(r[1]).toFixed(1)}" height="${R-12}" style="fill:var(--accent);fill-opacity:.75"/><text x="${(L+X(r[1])+7).toFixed(1)}" y="${i*R+24}">${r[1]}</text>`).join("")
+    }<path class="ax" d="M${L} 2V${H-2}"/></svg><figcaption>${args.caption}</figcaption></figure>`;
+});
+
+/* widgets/bins.js */
+// Histogram with a slider for the bin width. Lines: data: numbers, widths: choices, start: first width shown, unit. A bin includes its left edge. Used on: stat-histogram.
+LW.widget("bins", function(el, lw, args){
+  const o = {}; args.lines.forEach(s => { const i = s.indexOf(":"); o[s.slice(0,i).trim()] = s.slice(i+1).trim(); });
+  const nums = s => s.split(",").map(x => parseFloat(x)), data = nums(o.data), widths = nums(o.widths), id = "bn" + Math.random().toString(36).slice(2,8);
+  el.innerHTML = `<div class="wcard"><h3>Change the width of the bins</h3><svg viewBox="0 0 400 250" role="img"></svg>
+    <label for="${id}">Each bin is <b><output></output></b> ${o.unit} wide</label><input id="${id}" type="range" min="0" max="${widths.length-1}" step="1" value="${Math.max(0, widths.indexOf(parseFloat(o.start)))}">
+    <p class="read" aria-live="polite"></p><p class="cap">${args.caption}</p></div>`;
+  const svg = el.querySelector("svg"), sl = el.querySelector("input"), out = el.querySelector("output"), read = el.querySelector(".read");
+  const L=34, R=390, T=16, B=206, end = 70;
+  function draw(){
+    const w = widths[+sl.value], n = Math.ceil(end/w), counts = Array(n).fill(0);
+    data.forEach(v => counts[Math.floor(v/w)]++);
+    const hi = Math.max(...counts), span = n*w, X = v => L + v/span*(R-L), Y = c => B - c/hi*(B-T), k = counts.indexOf(hi);
+    const step = [1,2,5,10].find(s => hi/s <= 6) || 20, tick = w*Math.ceil(n/8);
+    let h = "";
+    for (let c=0; c<=hi; c+=step) h += `<text class="mt" x="${L-7}" y="${Y(c)+4}" text-anchor="end">${c}</text>`;
+    for (let v=0; v<=span; v+=tick) h += `<text class="mt" x="${X(v).toFixed(1)}" y="${B+18}" text-anchor="middle">${v}</text>`;
+    counts.forEach((c,i) => { if (c) h += `<rect x="${X(i*w).toFixed(1)}" y="${Y(c).toFixed(1)}" width="${(X(w)-X(0)).toFixed(1)}" height="${(B-Y(c)).toFixed(1)}" style="fill:var(--accent);fill-opacity:.6;stroke:var(--bg);stroke-width:1"/>`; });
+    svg.innerHTML = `${h}<path class="ax" d="M${L} ${B}H${R}"/><text class="mt" x="${(L+R)/2}" y="${B+38}" text-anchor="middle">${o.unit}</text>`;
+    svg.setAttribute("aria-label", `Histogram of ${data.length} values with bins ${w} ${o.unit} wide. Counts from left to right: ${counts.join(", ")}.`);
+    out.textContent = w;
+    const ties = counts.filter(c => c === hi).length;
+    read.innerHTML = ties > 1 ? `${n} bins. ${ties} of them tie for tallest, with <b>${hi}</b> each.` : `${n} bins. The tallest is ${k*w} to ${(k+1)*w} ${o.unit}, with <b>${hi}</b> of the ${data.length} values.`;
+  }
+  sl.addEventListener("input", draw); draw();
+});
+
+/* widgets/shapes.js */
+// Pick one of four histogram shapes and read how to describe it. Used on: stat-shape.
+LW.widget("shapes", function(el, lw, args){
+  const S = [
+    ["Skewed right", [6,14,11,8,5,3,2,1,1], "One peak on the left. The long tail points <b>right</b>, to the high values. Think of house prices."],
+    ["Skewed left", [1,1,2,3,5,8,11,14,6], "One peak on the right. The long tail points <b>left</b>, to the low values. Think of scores on an easy test."],
+    ["Symmetric", [1,3,7,11,14,11,7,3,1], "One peak in the middle, and the two sides match. Think of the heights of ten-year-old girls."],
+    ["Two peaks", [2,8,13,7,2,6,12,8,2], "Two piles with a dip between them. <b>Two groups</b> may be mixed together."]];
+  const name = "sh" + Math.random().toString(36).slice(2,8);
+  el.innerHTML = `<div class="wcard"><h3>Four common shapes</h3><svg viewBox="0 0 400 200" role="img"></svg>
+    <p>${S.map((s,i) => `<label style="display:inline-block;margin:2px 14px 2px 0"><input type="radio" name="${name}" value="${i}"${i?"":" checked"}> ${s[0]}</label>`).join("")}</p>
+    <p class="read" aria-live="polite"></p><p class="cap">${args.caption}</p></div>`;
+  const svg = el.querySelector("svg"), read = el.querySelector(".read");
+  function draw(){
+    const s = S[+el.querySelector("input:checked").value], w = 40;
+    svg.innerHTML = s[1].map((c,i) => `<rect x="${20+i*w}" y="${180-c*11}" width="${w}" height="${c*11}" style="fill:var(--accent);fill-opacity:.6;stroke:var(--bg);stroke-width:1"/>`).join("") + `<path class="ax" d="M12 180H388"/><text class="mt" x="12" y="196">low values</text><text class="mt" x="388" y="196" text-anchor="end">high values</text>`;
+    svg.setAttribute("aria-label", `Histogram, ${s[0].toLowerCase()}. Bar heights from left to right: ${s[1].join(", ")}.`);
+    read.innerHTML = s[2];
+  }
+  el.querySelectorAll("input").forEach(r => r.addEventListener("change", draw)); draw();
+});
+
+
+/* ---------- levels ---------- */
+const LEVEL = {};
+function level(id, seen){
+  if(LEVEL[id]) return LEVEL[id];
+  seen = seen || new Set(); if(seen.has(id)) return 1; seen.add(id);
+  const p = (C[id].prereqs||[]).filter(x=>C[x] && !isExt(x));
+  return LEVEL[id] = p.length ? 1 + Math.max(...p.map(x=>level(x, seen))) : 1;
+}
+
+/* ---------- state (progress is keyed by concept id) ---------- */
+let cur = null, stack = [];
+const mastered = new Set(), visited = new Set(), answered = {};
+const KEY = SUBJ.storage || "learning-web";
+try{
+  const s = JSON.parse(localStorage.getItem(KEY)||"{}");
+  (s.m||[]).forEach(x=>{ if(C[x]) mastered.add(x); });
+  (s.v||[]).forEach(x=>{ if(C[x]) visited.add(x); });
+}catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify({m:[...mastered], v:[...visited]})); }catch(e){} }
+const status = id => mastered.has(id) ? "m" : visited.has(id) ? "v" : "n";
+const title = id => C[id] ? C[id].title : id;
+
+/* ---------- rendering ---------- */
+let introDismissed = false;
+
+function mapHTML(){
+  const byLevel = {};
+  ORDER.forEach(id=>{ (byLevel[level(id)] = byLevel[level(id)] || []).push(id); });
+  return Object.keys(byLevel).sort((a,b)=>a-b).map(l=>
+    `<div class="lvl">${esc(LBL.level)} ${l}${l==1?" (start here)":""}</div>` +
+    byLevel[l].map(id=>`<button class="mi ${id===cur?'on':''}" data-c="${id}"><i class="dot ${status(id)}"></i>${esc(C[id].title)}${C[id].stub?'<span class="soon">Draft</span>':''}</button>`).join("")
+  ).join("");
+}
+
+function renderChrome(){
+  $("maplist").innerHTML = mapHTML();
+  const n = ORDER.filter(id=>mastered.has(id)).length;
+  $("progbar").style.width = (100*n/ORDER.length)+"%";
+  $("progtxt").textContent = `${n} of ${ORDER.length} marked “got it”`;
+  $("backbtn").disabled = !stack.length;
+  const ret = $("ret");
+  if(stack.length){
+    const top = stack[stack.length-1];
+    ret.hidden = false;
+    const names = stack.map(s=>title(s.id)).concat([title(cur)]).map(esc);
+    const trail = (names.length>4 ? "…  ›  " : "") + names.slice(-4).join("  ›  ");
+    ret.innerHTML = `<span>You stepped away from <b>${esc(title(top.id))}</b>.</span><span class="trail">${trail}</span><button data-act="back">← Return to ${esc(title(top.id))}</button>`;
+  }else{ ret.hidden = true; ret.innerHTML = ""; }
+}
+
+function checkHTML(id, tag){
+  const k = C[id].check;
+  return `<div class="q" data-q="${id}"><div class="tag">${esc(tag)}</div><p class="qt">${k.q}</p>
+    <div class="opts">${k.options.map((o,i)=>`<button class="opt" data-act="ans" data-id="${id}" data-i="${i}">${o}</button>`).join("")}</div>
+    <div class="fb" id="fb-${id}" aria-live="polite"></div></div>`;
+}
+
+function pageHTML(id){
+  const c = C[id];
+  const next = ORDER.filter(o=>C[o].prereqs.includes(id));
+  const prereqs = c.prereqs.filter(p=>C[p]);
+  const prereq = prereqs.length ? `
+    <section class="prereq"><h2>What you need for this</h2><ul>
+      ${prereqs.map(p=>`<li><div class="pr-head"><i class="dot ${status(p)}"></i><strong>${esc(C[p].title)}</strong>
+        <button class="lnk" data-act="recap" data-id="${p}">Remind me</button>
+        <button class="lnk" data-c="${p}">${isExt(p) ? `Open in ${esc(C[p].from)} ↗` : "Open page"}</button></div>
+        <div class="recap" id="recap-${p}" hidden>${C[p].recap}</div></li>`).join("")}
+    </ul></section>
+    <section class="checks"><h2>Check yourself first</h2>
+      <p>One quick question per idea you need. A wrong answer sends you to that page. An orange bar at the top brings you back.</p>
+      ${prereqs.map(p=>checkHTML(p, "Needed idea: "+C[p].title)).join("")}
+    </section>` : `<section class="prereq"><h2>What you need for this</h2><p>Nothing. This is a starting point.</p></section>`;
+  let main;
+  if(c.stub){
+    main = `<section class="stub"><h2>Not written yet</h2><p>This page is still being written. Here is the short version.</p><div class="recap">${c.recap}</div></section>`;
+  }else{
+    const ex = c.example ? `<section class="ex"><h2>${esc(LBL.example)}</h2><p class="exq">${c.example.title}</p><ol class="steps">${
+      c.example.steps.map(s=>`<li><div class="st">${s.text}</div>${s.why?`<div class="why">${s.why}</div>`:""}${
+        s.uses.length ? `<div class="uses">Uses: ${s.uses.map(u=>`<button class="chip" data-c="${u}">${esc(title(u))}</button>`).join("")}</div>`:""}</li>`).join("")
+    }</ol></section>` : "";
+    const practice = c.practice ? `<details class="practice"><summary>${esc(LBL.practice)}</summary><p>${c.practice.q}</p>
+      ${c.practice.study ? `<p id="study-list">${c.practice.study}</p>
+        <button class="lnk" data-act="study" aria-controls="study-list" aria-expanded="true">Hide list</button>` : ""}
+      <details class="ans"><summary>Show answer</summary><p>${c.practice.answer}</p></details></details>` : "";
+    main = `${c.body}${ex}${practice}`;
+  }
+  const ps = (!c.stub && c.problems && c.problems.length) ? c.problems : null;
+  const pset = ps ? `<details class="pset"><summary>Practice set<small>${ps.length} problems, easiest first</small></summary>
+      <p class="hint">Do as many as you need until they feel easy. Work each one out before you open its answer.</p>
+      <ol class="probs">${ps.map(p=>`<li><div>${p.q}</div><details class="ans"><summary>Answer</summary><p>${p.answer}</p></details></li>`).join("")}</ol></details>` : "";
+  const mine = `<section class="checks"><h2>Do you have it?</h2>${checkHTML(id,"Check")}${pset}</section>`;
+  const master = `<div class="master"><button class="mbtn ${mastered.has(id)?'on':''}" data-act="master" data-id="${id}" aria-pressed="${mastered.has(id)}">${mastered.has(id)?"✓ Got it":"Mark as got it"}</button>
+    <span class="progtxt" style="margin:0">Your map updates when you mark it.</span></div>
+    ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing builds on this page yet.</strong></div>`}`;
+  const intro = (SUBJ.intro && !introDismissed && stack.length===0 && id===SUBJ.intro.page) ? `<div class="intro"><button class="x" data-act="dismiss" aria-label="Dismiss">×</button>${SUBJ.intro.html}</div>` : "";
+  const big = c.stub ? "" : `<p class="big">${c.big}</p>`;
+  return `${intro}<article><div class="eyebrow">${esc(LBL.level)} ${level(id)} · ${esc(SUBJ.name)}</div><h1 class="title">${esc(c.title)}</h1>${big}
+    ${prereq}${main}${mine}${master}</article>`;
+}
+
+function mountWidgets(root){
+  root.querySelectorAll(".widget[data-w]").forEach(el=>{
+    const name = el.dataset.w, f = WIDGETS[name];
+    if(!f){ el.innerHTML = `<div class="fig missing">Figure “${esc(name)}” is missing.</div>`; return; }
+    let args = {lines:[], caption:""}; try{ args = JSON.parse(el.dataset.args||"{}"); }catch(e){}
+    try{ f(el, LW, args); typeset(el); }catch(e){ console.error(e); el.innerHTML = `<div class="fig missing">Figure “${esc(name)}” failed to load.</div>`; }
+  });
+}
+/* Pictures load live from Wikimedia Commons. If this host blocks outside images,
+   show a captioned link that opens the picture in a new tab instead. */
+function mountPictures(root){
+  root.querySelectorAll(".fig.pic").forEach(fig=>{
+    const frame = fig.querySelector(".picframe");
+    const fallback = ()=>{ frame.innerHTML = `<a class="piclink" href="${esc(fig.dataset.page)}" target="_blank" rel="noopener"><span class="ico">IMG</span><span>${esc(fig.dataset.alt)}<small>Open the picture on Wikimedia Commons ↗</small></span></a>`; };
+    const img = new Image();
+    img.alt = fig.dataset.alt; img.loading = "lazy"; img.decoding = "async";
+    img.referrerPolicy = "no-referrer";
+    img.onerror = fallback;
+    img.src = fig.dataset.src;
+    frame.innerHTML = ""; frame.appendChild(img);
+    setTimeout(()=>{ if(!img.complete || !img.naturalWidth){ if(!img.complete) return; fallback(); } }, 4000);
+  });
+}
+function markMissing(root){
+  root.querySelectorAll("[data-c]").forEach(el=>{ if(!C[el.dataset.c]){ el.classList.add("missing"); el.title="This page is not written yet"; } });
+}
+
+function render(id){
+  cur = id;
+  visited.add(id); save();
+  const m = $("main");
+  m.innerHTML = pageHTML(id);
+  typeset(m);
+  Object.keys(answered).forEach(k=>{ if($("fb-"+k)) applyAnswer(k, answered[k], true); });
+  mountWidgets(m);
+  mountPictures(m);
+  markMissing(m);
+  renderChrome();
+  closePop();
+  try{ history.replaceState(null,"","#"+id); }catch(e){}
+  document.title = C[id].title + " · " + SUBJ.title;
+}
+
+function go(id){
+  if(!C[id] || id===cur) return;
+  if(isExt(id)){ window.open(C[id].ext, "_blank", "noopener"); return; }
+  stack.push({id:cur, y:window.scrollY});
+  if(stack.length>30) stack.shift();
+  render(id);
+  window.scrollTo(0,0);
+}
+function back(){
+  const e = stack.pop();
+  if(!e) return;
+  render(e.id);
+  window.scrollTo(0,e.y);
+}
+
+/* ---------- check questions ---------- */
+function applyAnswer(id, i, quiet){
+  const k = C[id].check, fb = $("fb-"+id);
+  const q = document.querySelector(`.q[data-q="${id}"]`);
+  if(!fb || !q) return;
+  q.querySelectorAll(".opt").forEach(b=>b.classList.remove("ok","no"));
+  const btn = q.querySelector(`.opt[data-i="${i}"]`);
+  if(i===k.answer){
+    btn.classList.add("ok");
+    fb.className="fb ok"; fb.innerHTML = `Correct. ${k.why}`;
+    if(!quiet){ mastered.add(id); visited.add(id); save(); renderChrome(); refreshDots(); }
+  }else{
+    btn.classList.add("no");
+    fb.className="fb no"; fb.innerHTML = `Not quite. ${k.why}` + (id!==cur ? ` <button class="lnk" data-c="${id}">Review ${esc(C[id].title)}${isExt(id) ? ` in ${esc(C[id].from)} ↗` : ""}</button>` : ` Re-read the sections above, then try again.`);
+  }
+  typeset(fb);
+}
+function refreshDots(){
+  document.querySelectorAll(".pr-head").forEach(h=>{
+    const btn = h.querySelector("[data-c]"); if(!btn) return;
+    const d = h.querySelector(".dot"); d.className = "dot "+status(btn.dataset.c);
+  });
+  const m = document.querySelector(".mbtn");
+  if(m){ const on = mastered.has(cur); m.classList.toggle("on",on); m.textContent = on?"✓ Got it":"Mark as got it"; m.setAttribute("aria-pressed",on); }
+}
+
+/* ---------- pop-ups (terms and footnotes) ---------- */
+function closePop(){ $("pop").hidden = true; $("pop").innerHTML = ""; }
+function showPop(key, el){
+  const g = G[key]; if(!g) return;
+  const pop = $("pop");
+  pop.innerHTML = `<b>${g.title}</b>${g.def}${g.concept && C[g.concept] && g.concept!==cur ? `<div><button class="lnk" data-c="${g.concept}">Open “${esc(C[g.concept].title)}”</button></div>`:""}`;
+  typeset(pop);
+  pop.hidden = false;
+  const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let x = Math.min(Math.max(12, r.left), window.innerWidth - pw - 12);
+  let y = r.bottom + 8; if(y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 8);
+  pop.style.left = x+"px"; pop.style.top = y+"px";
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e=>{
+  const t = e.target;
+  const act = t.closest("[data-act]");
+  if(act){
+    const a = act.dataset.act, id = act.dataset.id;
+    if(a==="study"){
+      const list = $("study-list");
+      list.hidden = !list.hidden;
+      act.setAttribute("aria-expanded", String(!list.hidden));
+      act.textContent = list.hidden ? "Show list" : "Hide list";
+      act.closest(".practice").querySelector(".ans").open = false;
+      return;
+    }
+    if(a==="back") return back();
+    if(a==="recap"){ const r=$("recap-"+id); r.hidden=!r.hidden; act.textContent = r.hidden?"Remind me":"Hide reminder"; return; }
+    if(a==="ans"){ const i=parseInt(act.dataset.i,10); answered[id]=i; applyAnswer(id,i,false); return; }
+    if(a==="master"){ mastered.has(id)?mastered.delete(id):mastered.add(id); save(); refreshDots(); renderChrome(); return; }
+    if(a==="dismiss"){ introDismissed=true; act.parentElement.remove(); return; }
+  }
+  const c = t.closest("[data-c]");
+  if(c){ go(c.dataset.c); return; }
+  const g = t.closest("[data-g]");
+  if(g){ const pop=$("pop"); if(!pop.hidden && pop.dataset.key===g.dataset.g){ closePop(); return; } pop.dataset.key=g.dataset.g; showPop(g.dataset.g,g); return; }
+  if(!t.closest("#pop")) closePop();
+});
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") closePop(); });
+window.addEventListener("scroll", closePop, {passive:true});
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(C[h] && !isExt(h) && h!==cur) go(h); });
+
+(function start(){
+  $("sitesub").textContent = `${SUBJ.subtitle ? SUBJ.subtitle+" · " : ""}${ORDER.length} linked concepts`;
+  const h = location.hash.slice(1);
+  render(C[h] && !isExt(h) ? h : (C[SUBJ.start] ? SUBJ.start : ORDER[0]));
+})();
+</script>
