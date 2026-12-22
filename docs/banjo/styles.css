@@ -128,7 +128,7 @@
 @media(max-width:940px){
 .sidebar{display:none}.topbar,.mobile-brand{display:flex;align-items:center;gap:7px}
 .mobile-brand{font-size:18px}.topbar{padding:10px 5%}
-.mobile-nav{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fffef9;grid-template-columns:repeat(5,1fr);z-index:15;padding:6px 4px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #ddd}
+.mobile-nav{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fffef9;grid-template-columns:repeat(6,1fr);z-index:15;padding:6px 4px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #ddd}
 .mobile-nav button{border:0;background:none;font:600 12px system-ui;padding:14px 0;border-radius:10px}
 }
 @media(max-width:650px){
