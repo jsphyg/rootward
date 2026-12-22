@@ -6,7 +6,7 @@ big: The Sun is a ball of hot gas held together by its own gravity; in its core,
 recap: The Sun's gravity squeezes it inward; the pressure of its hot gas pushes outward; the two balance. In the core, at about 15 million K, the proton-proton chain fuses four hydrogen nuclei into one helium nucleus, turning about 0.7% of the mass into energy by $E = mc^2$. To supply its luminosity of $3.85 \times 10^{26}$ W, the Sun loses about 4.3 million tonnes of mass per second. Energy crawls out through the radiative zone, is carried up by boiling motions in the convective zone, and leaves from the 5800 K surface, the photosphere. Above lie the chromosphere and the million-degree corona. With about 10% of its hydrogen usable, the Sun lasts about 10 billion years; it is halfway through.
 check:
   q: The Sun gives out $3.85 \times 10^{26}$ W. About how much mass does it turn into energy each second?
-  options: ["$1.3 \\times 10^{18}$ kg", "$3.85 \\times 10^{26}$ kg", "$4.3 \\times 10^9$ kg", "$4.3 \\times 10^{-9}$ kg"]
+  options: ["$1.3 \times 10^{18}$ kg", "$3.85 \times 10^{26}$ kg", "$4.3 \times 10^9$ kg", "$4.3 \times 10^{-9}$ kg"]
   answer: 2
   why: $m = \dfrac{E}{c^2} = \dfrac{3.85 \times 10^{26}}{(3 \times 10^8)^2} = \dfrac{3.85 \times 10^{26}}{9 \times 10^{16}} \approx 4.3 \times 10^9$ kg, about 4 million tonnes. $1.3 \times 10^{18}$ divides by c instead of $c^2$. $3.85 \times 10^{26}$ treats watts as kilograms. $4.3 \times 10^{-9}$ has the power of ten upside down.
 ---

@@ -6,7 +6,7 @@ big: Mass is a form of energy; a mass m holds an energy $mc^2$, which is enormou
 recap: Einstein's $E = mc^2$: any mass m has a rest energy $mc^2$, with $c^2 = 9 \times 10^{16}$ m²/s². Mass and energy are two forms of one thing, and it is their total that is conserved. When a system gives out energy E, its mass falls by $\dfrac{E}{c^2}$. In chemical reactions the change is far too small to measure; in nuclear reactions it is about a thousandth of the mass, which is why nuclear fuel is so concentrated. A particle and its antiparticle can turn entirely into energy.
 check:
   q: If 1 gram of mass were turned completely into energy, how much energy would that be?
-  options: ["$3 \\times 10^5$ J", "$9 \\times 10^{13}$ J", "$9 \\times 10^{16}$ J", "$3 \\times 10^{11}$ J"]
+  options: ["$3 \times 10^5$ J", "$9 \times 10^{13}$ J", "$9 \times 10^{16}$ J", "$3 \times 10^{11}$ J"]
   answer: 1
   why: $E = mc^2 = 0.001 \times (3 \times 10^8)^2 = 0.001 \times 9 \times 10^{16} = 9 \times 10^{13}$ J. $3 \times 10^5$ forgets to square c. $9 \times 10^{16}$ uses 1 kg instead of 1 g. $3 \times 10^{11}$ uses c without squaring and grams as kilograms.
 ---
