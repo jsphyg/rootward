@@ -42,6 +42,10 @@ $$M_1 a_1 = M_2 a_2$$
 
 where $a_1$ and $a_2$ are each star's distance from the centre of mass. If star 1's orbit is half the size of star 2's, star 1 is twice as heavy.
 
+:::widget binary
+caption: The heavier star makes the smaller circle. Orbits are circles here, five years pass each second, and the stars are drawn far too big.
+:::
+
 ## Three ways to spot a binary
 
 | Kind | How it is seen |

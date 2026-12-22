@@ -28,6 +28,10 @@ The Moon gives off no light of its own. The Sun always lights the half of the Mo
 
 Between these, there are thin **crescents** (less than half lit) and fat **gibbous** moons (more than half).
 
+:::widget moon-phases
+caption: Tap around the orbit. The half facing the Sun is always lit; only your view of it changes. This is the Northern Hemisphere view, not to scale, with rough rise and set times.
+:::
+
 ## Not the Earth's shadow
 
 A common mistake is that the dark part of the Moon is the Earth's shadow. At full moon, the Moon is on the far side of the Earth from the Sun, but slightly above or below the Earth's shadow, so it is fully lit. Only on the rare occasions it passes through the shadow is there an eclipse.

@@ -34,6 +34,10 @@ About 90% of stars are on the {{main-sequence|main sequence}}. Along it, **mass*
 
 *Notice: the diagram does not only sort stars. It also shows them at different stages of their lives. The next pages follow a star across it.*
 
+:::widget hr
+caption: Tap or drag on the chart. The small dots show where stars tend to crowd; they are illustrative, not a real star catalogue.
+:::
+
 ## Size from light and temperature
 
 A star's luminosity is its surface area times the power from each square metre. By the [[physics:blackbody-radiation|Stefan-Boltzmann law]], that power goes as $T^4$. So

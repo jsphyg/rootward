@@ -29,6 +29,10 @@ The Earth's axis is tilted by 23.5° compared with its orbit, and it keeps point
 
 *Notice: the two hemispheres always have opposite seasons.*
 
+:::widget seasons
+caption: Keep the latitude fixed and drag the date, or press Play. Watch the patch of sunlight stretch and shrink. Sizes and distances are not to scale, and the orbit is treated as a perfect circle.
+:::
+
 ## Why leaning toward the Sun warms you
 
 Two effects add together:

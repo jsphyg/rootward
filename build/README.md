@@ -20,7 +20,7 @@ cannot read, missing figures and script errors.
 | `subject.md` | Site title, start page, intro tip, which file is the concept list. |
 | `concepts/<id>.md` | One concept per file. |
 | `glossary.md` | Terms and footnotes. |
-| `widgets/<name>.js` (+ optional `.css`) | Figures. Each file calls `LW.widget("name", function(el, lw){...})`. |
+| `widgets/<name>.js` (+ optional `.css`) | Figures. Each file calls `LW.widget("name", function(el, lw){...})`. A file named `_name.js` is shared code, added before the others. |
 | `dist/calculus.html` | The built page (open in a browser). `calculus.artifact.html` is the same page for publishing. |
 
 ## What the checker tests

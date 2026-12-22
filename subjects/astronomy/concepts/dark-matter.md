@@ -25,6 +25,10 @@ In the 1970s, Vera Rubin and Kent Ford measured the [[redshift|Doppler shifts]] 
 | 4r | 100 km/s | about 200 km/s |
 | 9r | 67 km/s | about 200 km/s |
 
+:::widget dark-matter
+caption: Start with no dark matter: the outer stars lag. This is a simplified model of a galaxy like ours, and the dots are sample points, not one real survey.
+:::
+
 ## What a flat curve means
 
 From [[milky-way|the Milky Way page]], the mass inside an orbit is

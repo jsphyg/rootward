@@ -52,6 +52,10 @@ Picture a loaf of raisin bread rising in the oven. Every raisin moves away from 
 
 Galaxies close together, like those in the Local Group, are held by gravity and do not move apart. Andromeda is even approaching. The expansion wins only over large distances.
 
+:::widget expansion
+caption: The galaxies don't move through space; the space between them grows. This is a flat patch stretching at a steady rate, though the real rate has changed over time.
+:::
+
 ## The age of the universe
 
 If every galaxy has been moving away at a steady speed, how long since they were all together? Time = distance ÷ speed:

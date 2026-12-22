@@ -31,6 +31,10 @@ $$T_{\text{now}} = \frac{T_{\text{then}}}{1 + z} = \frac{3000 \text{ K}}{1100} \
 | peak wavelength | about 1 µm (near infrared) | about 1 mm (microwaves) |
 | age of the universe | 380,000 years | 13.8 billion years |
 
+:::widget cmb
+caption: Stretch space and watch the temperature fall. Particles are drawn huge and few, and the stretching is squashed to fit the screen.
+:::
+
 ## Found by accident
 
 In 1964, Arno Penzias and Robert Wilson were working with a large radio antenna in New Jersey. They found a faint hiss they could not get rid of. It came from every direction, day and night. They even cleaned out pigeon droppings from the antenna, in case they were the cause. They were not.

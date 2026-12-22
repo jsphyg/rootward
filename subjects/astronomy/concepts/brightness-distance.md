@@ -39,6 +39,10 @@ This is the same inverse-square law as for gravity, with the same reason: the sa
 | 3d | b/9 |
 | 10d | b/100 |
 
+:::widget inverse-square
+caption: Twice as far, the same light covers four squares, so each square gets a quarter. This is why a powerful far star can pass for a weak near one.
+:::
+
 ## Using it to measure distance
 
 If you know how luminous an object really is, measuring how bright it looks tells you how far away it is:

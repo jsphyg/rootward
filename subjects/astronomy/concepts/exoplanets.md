@@ -43,6 +43,10 @@ The depth gives the planet's **size**. The time between dips is its **year**, an
 
 *Notice: the two methods together are powerful. The wobble gives the mass, the transit gives the size, and mass over volume gives the [[physics:density|density]], which shows whether the planet is rock or gas.*
 
+:::widget transit
+caption: The dip tells you the planet's width and the wobble its mass. Match both to find its density. The orbit is edge-on around a Sun-like star.
+:::
+
 ## What has been found
 
 Over 5000 exoplanets are now known, and the count keeps rising. Most stars probably have planets. Many kinds have no match in our [[planets|solar system]], such as "super-Earths", between the Earth and Neptune in size, which turn out to be the most common kind.

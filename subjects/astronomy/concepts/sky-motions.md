@@ -31,6 +31,10 @@ The sky turns around two points directly above the Earth's North and South Poles
 
 How high Polaris sits above your horizon equals your latitude. At the North Pole it is straight overhead; at the equator it sits on the horizon.
 
+:::widget sky-turn
+caption: You are facing north. Watch the stars circle Polaris while the ground stays put. Only the Big Dipper (blue) and Polaris are in their real places; the other stars are scattered at random, and the Sun is left out.
+:::
+
 ## The year
 
 The Earth also orbits the Sun, once a year, at about 30 km/s. From Earth, the Sun seems to creep against the background stars, about 1° a day ($360° \div 365$), completing a loop each year. Its path is called the {{ecliptic|ecliptic}}, and the constellations along it are the zodiac.

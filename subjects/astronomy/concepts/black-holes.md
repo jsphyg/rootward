@@ -39,6 +39,10 @@ The escape velocity idea gives the right size, but [[physics:general-relativity|
 
 An object falling in is also stretched: the pull on its near end is much stronger than on its far end, the same tidal effect that raises the Earth's [[tides|tides]], but enormously stronger. Near a small black hole, this "spaghettification" would tear a person apart.
 
+:::widget black-hole
+caption: Tap to aim. The paths are calculated from general relativity for a black hole that is not spinning. The dashed circle is at 1.5 radii, where light can orbit.
+:::
+
 ## Seeing the invisible
 
 A black hole gives out no light of its own. Astronomers find them by their effects:

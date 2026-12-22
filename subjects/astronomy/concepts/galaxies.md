@@ -43,6 +43,10 @@ Between the filaments lie vast, nearly empty voids. On the largest scale, the un
 
 Galaxies in a group pull on each other and sometimes collide. The stars are so far apart that they almost never hit each other, but the gas clouds crash, setting off bursts of star formation, and the galaxies end up merged. Andromeda is heading toward us and will merge with the Milky Way in about 4 to 5 billion years, probably forming a giant elliptical.
 
+:::widget galaxy-crash
+caption: Press Play, then try other settings. Only the two heavy centres pull on the stars, with no gas and no dark halos, so these galaxies fly past instead of merging as real ones often do.
+:::
+
 ## Looking back in time
 
 Light from Andromeda left it 2.5 million years ago. We see the galaxy as it was then. The further away we look, the further back in time we see. The most distant galaxies seen, by the James Webb Space Telescope, are seen as they were only a few hundred million years after the universe began.

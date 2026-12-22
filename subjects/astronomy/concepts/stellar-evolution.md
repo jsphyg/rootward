@@ -43,6 +43,10 @@ caption: Main sequence lifetime, in billions of years (Gyr), against mass. The S
 
 *Notice: the universe is 13.8 billion years old, so no star much lighter than the Sun has ever died of old age.*
 
+:::widget life
+caption: Pick a mass and press Play. The paths are sketches with rounded values, star sizes are squashed to fit, and the slider gives each stage equal room although the main sequence is far the longest.
+:::
+
 ## Running out: the red giant
 
 When the hydrogen in the core is used up, fusion there stops. Without its heat, the core can no longer hold itself up, so it shrinks and gets hotter. Hydrogen begins fusing in a **shell** around the core, faster than before. The extra power pushes the outer layers far out, where they cool and redden.

@@ -36,6 +36,10 @@ This explains the timing:
 
 Early on, matter was packed tightly and its gravity slowed the expansion. As matter thinned out, the steady dark energy took over, a few billion years ago, and the expansion began to speed up.
 
+:::widget dark-energy
+caption: The curves come from the equations of an expanding universe. The dots are made to follow the real 1998 result; they are not the measured supernovae.
+:::
+
 ## What the universe is made of
 
 | Ingredient | Share of the total |
