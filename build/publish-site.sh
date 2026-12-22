@@ -15,6 +15,9 @@ cp subjects/precalculus/dist/precalculus-and-trigonometry.html docs/precalculus/
 python3 build/build.py --subject subjects/statistics
 mkdir -p docs/statistics
 cp subjects/statistics/dist/statistics-and-probability.html docs/statistics/index.html
+python3 build/build.py --subject subjects/greek-mythology
+mkdir -p docs/greek-mythology
+cp subjects/greek-mythology/dist/greek-mythology.html docs/greek-mythology/index.html
 python3 build/build.py --subject subjects/world-history
 python3 build/build.py --subject subjects/physics-astronomy
 python3 build/build.py --subject subjects/memorization

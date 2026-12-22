@@ -1,0 +1,8 @@
+.fig.gd{max-width:660px}
+.gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.gd-c{border:0;background:var(--raise);border-radius:10px;padding:12px 8px;text-align:center;line-height:1.35}
+.gd-c svg{display:block;width:44px;height:44px;margin:0 auto 6px;fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.gd-c strong{display:block}
+.gd-c small{display:block;color:var(--muted);font-size:.78rem}
+.gd-c.on{background:#3b2a1d;outline:2px solid var(--accent)}
+.gd-info{margin-top:12px;font-size:.95rem}

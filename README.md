@@ -15,6 +15,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/statistics/`: Statistics and Probability. All 12 units are written (89 pages). The plan is `path.md`.
 - `subjects/world-history/`: the World History subject (75 pages).
 - `subjects/physics-astronomy/`: the Physics and Astronomy subject (123 pages).
+- `subjects/greek-mythology/`: Greek Mythology. All 13 units are written (71 pages), with timelines, family trees, journey maps and a story-order game. The plan is `path.md`.
 - `subjects/memorization/`: Memorization (34 pages).
 - `subjects/weather-book/`: The Weather Book, 20 chapters shown as a plain reader (not concept pages yet). Pick-up notes: `project/notes/weather-book.md`.
 - `calculus-concept-list.md`: the Calculus plan (44 pages). Each other subject keeps its plan in its own folder.
