@@ -191,6 +191,21 @@ ol.probs details.ans p{margin:.3em 0 0;color:var(--muted);font-size:.95rem}
 .mbtn.on{background:var(--good);color:var(--bg)}
 .next{margin-top:1em;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .next strong{font-size:.88rem;color:var(--muted);font-weight:500;margin-right:4px}
+.drill{margin:1.8em 0}
+.drill h2{margin-top:0}
+.drill .sub{font-size:.9rem;color:var(--muted);margin:.4em 0}
+.drill ol,.drill ul{margin:.6em 0;padding-left:1.6em}
+.drill .items{font-size:1.1rem}
+.drill label{display:block;margin:.8em 0 .25em}
+.drill input,.drill textarea{font:inherit;font-size:max(16px,1em);color:var(--ink);background:var(--raise);border:1px solid var(--line2);border-radius:8px;padding:9px 12px;width:100%;max-width:420px}
+.drill textarea{min-height:9em;line-height:1.6}
+.drill .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:.9em}
+.drill .go{border:1.5px solid var(--accent);background:transparent;color:var(--accent);font-weight:600;padding:8px 20px;border-radius:999px}
+.drill .score{font-size:1.15rem;font-weight:600;margin:.4em 0}
+.drill .r-ok{color:var(--good)} .drill .r-no{color:var(--warn)}
+.duebar{margin:0 0 24px;font-size:.93rem;color:var(--warn)}
+.duebar .lnk{margin-left:10px}
+.mi .due{margin-left:auto;font-size:.72rem;color:var(--warn)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <style>
@@ -288,6 +303,18 @@ function save(){ try{ localStorage.setItem(KEY, JSON.stringify({m:[...mastered],
 const status = id => mastered.has(id) ? "m" : visited.has(id) ? "v" : "n";
 const title = id => C[id] ? C[id].title : id;
 
+/* ---------- spaced review (only for subjects with review: yes) ---------- */
+const REVIEW = SUBJ.review ? {} : null;
+const RKEY = KEY + "-review";
+const GAPS = [1,3,7,14,30,60];   /* days */
+const PASS = 0.8;
+const today = () => { const d = new Date(); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())/864e5); };
+if(REVIEW){ try{ const s = JSON.parse(localStorage.getItem(RKEY)||"{}"); Object.keys(s).forEach(k=>{ if(C[k] && C[k].drill) REVIEW[k]=s[k]; }); }catch(e){} }
+function saveReview(){ try{ localStorage.setItem(RKEY, JSON.stringify(REVIEW)); }catch(e){} }
+const isDue = id => !!(REVIEW && REVIEW[id] && REVIEW[id].due <= today());
+const dueList = () => ORDER.filter(isDue).sort((a,b)=>REVIEW[a].due-REVIEW[b].due);
+const inDays = n => n<=0 ? "today" : n===1 ? "tomorrow" : `in ${n} days`;
+
 /* ---------- rendering ---------- */
 let introDismissed = false;
 
@@ -296,7 +323,7 @@ function mapHTML(){
   ORDER.forEach(id=>{ (byLevel[level(id)] = byLevel[level(id)] || []).push(id); });
   return Object.keys(byLevel).sort((a,b)=>a-b).map(l=>
     `<div class="lvl">${esc(LBL.level)} ${l}${l==1?" (start here)":""}</div>` +
-    byLevel[l].map(id=>`<button class="mi ${id===cur?'on':''}" data-c="${id}"><i class="dot ${status(id)}"></i>${esc(C[id].title)}${C[id].stub?'<span class="soon">Draft</span>':''}</button>`).join("")
+    byLevel[l].map(id=>`<button class="mi ${id===cur?'on':''}" data-c="${id}"><i class="dot ${status(id)}"></i>${esc(C[id].title)}${C[id].stub?'<span class="soon">Draft</span>':''}${isDue(id)?'<span class="due">Review due</span>':''}</button>`).join("")
   ).join("");
 }
 
@@ -306,6 +333,7 @@ function renderChrome(){
   $("progbar").style.width = (100*n/ORDER.length)+"%";
   $("progtxt").textContent = `${n} of ${ORDER.length} marked “got it”`;
   $("backbtn").disabled = !stack.length;
+  renderDue();
   const ret = $("ret");
   if(stack.length){
     const top = stack[stack.length-1];
@@ -314,6 +342,13 @@ function renderChrome(){
     const trail = (names.length>4 ? "…  ›  " : "") + names.slice(-4).join("  ›  ");
     ret.innerHTML = `<span>You stepped away from <b>${esc(title(top.id))}</b>.</span><span class="trail">${trail}</span><button data-act="back">← Return to ${esc(title(top.id))}</button>`;
   }else{ ret.hidden = true; ret.innerHTML = ""; }
+}
+
+function renderDue(){
+  const bar = $("duebar"); if(!bar) return;
+  const due = dueList().filter(id=>id!==cur);
+  bar.hidden = !due.length;
+  bar.innerHTML = due.length ? `${due.length} ${due.length===1?"lesson is":"lessons are"} due for review.<button class="lnk" data-act="review" data-id="${due[0]}">Review ${esc(C[due[0]].title)} →</button>` : "";
 }
 
 function checkHTML(id, tag){
@@ -350,7 +385,8 @@ function pageHTML(id){
       ${c.practice.study ? `<p id="study-list">${c.practice.study}</p>
         <button class="lnk" data-act="study" aria-controls="study-list" aria-expanded="true">Hide list</button>` : ""}
       <details class="ans"><summary>Show answer</summary><p>${c.practice.answer}</p></details></details>` : "";
-    main = `${c.body}${ex}${practice}`;
+    const drill = c.drill ? `<section class="drill" id="drill" data-id="${id}" aria-live="polite"></section>` : "";
+    main = `${c.body}${ex}${drill}${practice}`;
   }
   const ps = (!c.stub && c.problems && c.problems.length) ? c.problems : null;
   const pset = ps ? `<details class="pset"><summary>Practice set<small>${ps.length} problems, easiest first</small></summary>
@@ -362,7 +398,8 @@ function pageHTML(id){
     ${next.length?`<div class="next"><strong>Where this leads:</strong> ${next.map(n=>`<button class="lnk" data-c="${n}">${esc(C[n].title)} →</button>`).join("")}</div>`:`<div class="next"><strong>Nothing builds on this page yet.</strong></div>`}`;
   const intro = (SUBJ.intro && !introDismissed && stack.length===0 && id===SUBJ.intro.page) ? `<div class="intro"><button class="x" data-act="dismiss" aria-label="Dismiss">×</button>${SUBJ.intro.html}</div>` : "";
   const big = c.stub ? "" : `<p class="big">${c.big}</p>`;
-  return `${intro}<article><div class="eyebrow">${esc(LBL.level)} ${level(id)} · ${esc(SUBJ.name)}</div><h1 class="title">${esc(c.title)}</h1>${big}
+  const duebar = REVIEW ? `<div class="duebar" id="duebar" hidden></div>` : "";
+  return `${duebar}${intro}<article><div class="eyebrow">${esc(LBL.level)} ${level(id)} · ${esc(SUBJ.name)}</div><h1 class="title">${esc(c.title)}</h1>${big}
     ${prereq}${main}${mine}${master}</article>`;
 }
 
@@ -400,6 +437,7 @@ function render(id){
   m.innerHTML = pageHTML(id);
   typeset(m);
   Object.keys(answered).forEach(k=>{ if($("fb-"+k)) applyAnswer(k, answered[k], true); });
+  if($("drill")) drillStart(id);
   mountWidgets(m);
   mountPictures(m);
   markMissing(m);
@@ -431,13 +469,14 @@ function applyAnswer(id, i, quiet){
   if(!fb || !q) return;
   q.querySelectorAll(".opt").forEach(b=>b.classList.remove("ok","no"));
   const btn = q.querySelector(`.opt[data-i="${i}"]`);
+  const own = k.explain && k.explain[i];   /* a note written for this exact choice */
   if(i===k.answer){
     btn.classList.add("ok");
-    fb.className="fb ok"; fb.innerHTML = `Correct. ${k.why}`;
+    fb.className="fb ok"; fb.innerHTML = `Correct. ${own || k.why}`;
     if(!quiet){ mastered.add(id); visited.add(id); save(); renderChrome(); refreshDots(); }
   }else{
     btn.classList.add("no");
-    fb.className="fb no"; fb.innerHTML = `Not quite. ${k.why}` + (id!==cur ? ` <button class="lnk" data-c="${id}">Review ${esc(C[id].title)}${isExt(id) ? ` in ${esc(C[id].from)} ↗` : ""}</button>` : ` Re-read the sections above, then try again.`);
+    fb.className="fb no"; fb.innerHTML = `Not quite. ${own || k.why}` + (id!==cur ? ` <button class="lnk" data-c="${id}">Review ${esc(C[id].title)}${isExt(id) ? ` in ${esc(C[id].from)} ↗` : ""}</button>` : own ? ` Try again.` : ` Re-read the sections above, then try again.`);
   }
   typeset(fb);
 }
@@ -448,6 +487,126 @@ function refreshDots(){
   });
   const m = document.querySelector(".mbtn");
   if(m){ const on = mastered.has(cur); m.classList.toggle("on",on); m.textContent = on?"✓ Got it":"Mark as got it"; m.setAttribute("aria-pressed",on); }
+}
+
+/* ---------- memory drills: study, hide, type back, score ---------- */
+let D = null;   /* the drill on the current page */
+const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const words = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’]/g,"").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(Boolean);
+const loose = s => words(s).filter(w=>!["a","an","the"].includes(w)).join(" ");
+const same = (typed, answer) => answer.split("|").some(a=>loose(typed)===loose(a) || (/^\s*\d[\d ]*$/.test(a) && typed.replace(/\s/g,"")===a.replace(/\s/g,"")));
+/* longest run of matches that keeps the right order: returns the matched positions in `want` */
+function inOrder(got, want){
+  const n=got.length, m=want.length, t=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--) t[i][j] = got[i]===want[j] ? t[i+1][j+1]+1 : Math.max(t[i+1][j], t[i][j+1]);
+  const hit=new Set(); for(let i=0,j=0;i<n&&j<m;){ if(got[i]===want[j]){ hit.add(j); i++; j++; } else if(t[i+1][j]>=t[i][j+1]) i++; else j++; }
+  return hit;
+}
+function drillStart(id){ D = {id, spec:C[id].drill, size:C[id].drill.show, round:null, review:false}; drillHome(); }
+function drillBox(html){ const el=$("drill"); el.innerHTML = `<h2>Memory drill</h2>` + html; }
+const btn = (act, label, cls) => `<button class="${cls||'lnk'}" data-act="${act}">${label}</button>`;
+function drillHome(){
+  const s=D.spec, r=REVIEW && REVIEW[D.id];
+  const status = !r ? "" : isDue(D.id) ? `<p class="sub">Review due. Answer from memory first, without looking.</p>` : `<p class="sub">Next review ${inDays(r.due-today())}. Last score: ${r.score}%.</p>`;
+  const start = r && r.set ? `${btn("d-review", "Recall last round from memory", isDue(D.id)?"go":"lnk")}${btn("d-new","New round", isDue(D.id)?"lnk":"go")}` : btn("d-new","Start the drill","go");
+  drillBox(`<p>${s.task}</p>${status}<div class="row">${start}${r?btn("d-stop","Stop reviewing this lesson"):""}</div>`);
+}
+/* A round is plain data, so it can be saved and asked again days later. */
+function newRound(){
+  const s=D.spec;
+  if(s.type==="exact") return {line: shuffle(s.lines)[0]};
+  if(s.type==="digits") return {digits: Array.from({length:D.size},()=>Math.floor(Math.random()*10)).join("")};
+  return {items: shuffle(s.type==="pairs" ? s.pairs : s.items).slice(0, D.size)};
+}
+function drillStudy(){
+  const s=D.spec, r=D.round;
+  let body = "";
+  if(s.type==="exact") body = `<p class="items"><strong>${r.line}</strong></p>`;
+  else if(s.type==="digits") body = `<p class="items"><strong>${r.digits}</strong></p>`;
+  else if(s.type==="pairs") body = `<ul class="items">${r.items.map(p=>`<li>${p[0]} → <strong>${p[1].split("|")[0]}</strong></li>`).join("")}</ul>`;
+  else body = `<ol class="items">${r.items.map(x=>`<li><strong>${x}</strong></li>`).join("")}</ol>`;
+  drillBox(`<p>${s.task}</p>${body}<div class="row">${btn("d-hide","Hide it and answer","go")}</div>`);
+}
+const field = (i, label) => `<label for="d${i}">${label}</label><input id="d${i}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">`;
+function drillAsk(){
+  const s=D.spec, r=D.round;
+  let body;
+  if(s.type==="exact") body = `<label for="d0">Type the line word for word.</label><textarea id="d0" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>`;
+  else if(s.type==="digits") body = field(0, `Type all ${r.digits.length} digits.`);
+  else if(s.type==="pairs"){ D.order = shuffle(r.items.map((_,i)=>i)); body = D.order.map(i=>field(i, r.items[i][0])).join(""); }
+  else if(s.ask==="positions"){ D.order = shuffle(r.items.map((_,i)=>i)); body = D.order.map(i=>field(i, `Position ${i+1}`)).join(""); }
+  else body = `<label for="d0">Type the ${r.items.length} items${s.ask==="any"?", in any order":" in order"}, one per line.</label><textarea id="d0" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>`;
+  drillBox(`${body}<div class="row">${btn("d-mark","Check my answers","go")}</div>`);
+  const first = $("drill").querySelector("input,textarea"); if(first) first.focus({preventScroll:true});
+  $("drill").scrollIntoView({block:"start"});
+}
+/* Each row: what was wanted, what was typed, right or wrong. */
+function drillMark(){
+  const s=D.spec, r=D.round, val = i => ($("d"+i) ? $("d"+i).value : "").trim();
+  let rows=[], note="";
+  if(s.type==="exact"){
+    const want=words(r.line), got=words(val(0)), hit=inOrder(got,want), extra=got.length-hit.size;
+    rows = want.map((w,j)=>({want:w, ok:hit.has(j)}));
+    for(let k=0;k<extra;k++) rows.push({want:"(extra or changed word)", ok:false});
+    note = `<p>The line: <strong>${r.line}</strong></p>`;
+  }else if(s.type==="digits"){
+    const got=val(0).replace(/\D/g,"").split(""), want=r.digits.split(""), hit=inOrder(got,want);
+    rows = want.map((w,j)=>({want:w, ok:hit.has(j)}));
+    for(let k=want.length;k<got.length;k++) rows.push({want:"(extra digit)", ok:false});
+    note = `<p>The number: <strong>${r.digits}</strong>. You typed: <strong>${esc(got.join(""))||"nothing"}</strong></p>`;
+  }else if(s.type==="pairs"){
+    rows = r.items.map((p,i)=>({want:`${p[0]} → ${p[1].split("|")[0]}`, typed:val(i), ok:same(val(i), p[1]), own:true}));
+  }else if(s.ask==="positions"){
+    rows = r.items.map((x,i)=>({want:`${i+1}. ${x}`, typed:val(i), ok:same(val(i), x), own:true}));
+  }else{
+    const any = s.ask==="any";
+    let parts = val(0).split(/[\n,;→]+/).map(x=>x.replace(/^\s*\d+[.)]\s*/,"").trim()).filter(Boolean);
+    if(parts.length===1 && r.items.every(x=>words(x).length===1)) parts = parts[0].split(/\s+/);
+    const got = parts.map(loose), want = r.items.map(loose);
+    const hit = any ? new Set(want.map((w,i)=>got.includes(w)?i:-1)) : inOrder(got, want);
+    rows = r.items.map((x,i)=>({want:any ? x : `${i+1}. ${x}`, ok:hit.has(i)}));
+    for(let k=r.items.length;k<got.length;k++) rows.push({want:"(extra item)", ok:false});
+    const miss = rows.findIndex(x=>!x.ok);
+    if(!any && miss>=0 && miss<r.items.length) note = `<p>Your first break is at position ${miss+1}. Rebuild the step leading into it.</p>`;
+  }
+  D.rows=rows; D.note=note; D.done=false;
+  drillResult();
+}
+function drillScore(){ return D.rows.filter(x=>x.ok).length / D.rows.length; }
+function drillResult(){
+  const rows=D.rows, pct=Math.round(100*drillScore()), right=rows.filter(x=>x.ok).length;
+  const list = `<ul>${rows.map((x,i)=>`<li class="${x.ok?'r-ok':'r-no'}">${x.ok?"✓":"✗"} ${x.want}${!x.ok && x.own ? ` <span class="sub">(you typed: ${esc(x.typed)||"nothing"})</span>${x.typed?` <button class="lnk" data-act="d-own" data-id="${i}">Count it as right</button>`:""}` : ""}</li>`).join("")}</ul>`;
+  drillBox(`<p class="score">${right} of ${rows.length} right (${pct}%)</p>${list}${D.note}<div class="row">${btn("d-save", REVIEW?"Save score":"Done","go")}</div>`);
+}
+/* Scores are saved once, after any "count it as right" corrections. A new round only starts the schedule,
+   because answering straight after looking says little. A recall from memory on or after the due day moves it. */
+function drillSave(){
+  const score=drillScore(), t=today(), s=D.spec;
+  let msg = score===1 ? "All correct." : score>=PASS ? "Good round." : "Look at the misses, then try again.";
+  if(score===1 && !D.review && s.max && D.size<s.max){ D.size=Math.min(s.max, D.size+(s.type==="digits"?2:1)); msg += ` The next round has ${D.size}.`; }
+  if(REVIEW){
+    let r=REVIEW[D.id];
+    if(!r) r = REVIEW[D.id] = {step:0, due:t+GAPS[0], set:D.round};
+    else if(D.review){
+      if(score<PASS){ r.step=0; r.due=t+GAPS[0]; }
+      else if(r.due<=t){ r.step=Math.min(r.step+1, GAPS.length-1); r.due=t+GAPS[r.step]; }
+    }else if(r.due>t) r.set=D.round;
+    r.score=Math.round(100*score);
+    saveReview();
+    msg += r.due<=t ? " Your review is still due: recall the last round from memory." : ` Next review ${inDays(r.due-t)}.`;
+    renderChrome();
+  }
+  drillBox(`<p class="score">${Math.round(100*score)}%</p><p>${msg}</p><div class="row">${btn("d-new","New round","go")}${REVIEW?btn("d-home","Back"):""}</div>`);
+}
+function drillAct(a, id){
+  if(a==="d-new"){ D.review=false; D.round=newRound(); if(D.spec.study===false){ drillAsk(); } else drillStudy(); }
+  else if(a==="d-review"){ D.review=true; D.round=REVIEW[D.id].set; drillAsk(); }
+  else if(a==="d-hide") drillAsk();
+  else if(a==="d-mark") drillMark();
+  else if(a==="d-own"){ D.rows[+id].ok=true; drillResult(); }
+  else if(a==="d-save") drillSave();
+  else if(a==="d-home") drillHome();
+  else if(a==="d-stop"){ delete REVIEW[D.id]; saveReview(); renderChrome(); drillHome(); }
 }
 
 /* ---------- pop-ups (terms and footnotes) ---------- */
@@ -478,6 +637,8 @@ document.addEventListener("click", e=>{
       act.closest(".practice").querySelector(".ans").open = false;
       return;
     }
+    if(a.startsWith("d-")) return drillAct(a, id);
+    if(a==="review"){ go(id); const el=$("drill"); if(el) el.scrollIntoView({block:"start"}); return; }
     if(a==="back") return back();
     if(a==="recap"){ const r=$("recap-"+id); r.hidden=!r.hidden; act.textContent = r.hidden?"Remind me":"Hide reminder"; return; }
     if(a==="ans"){ const i=parseInt(act.dataset.i,10); answered[id]=i; applyAnswer(id,i,false); return; }

@@ -69,6 +69,24 @@ easiest first, each with its own hidden answer. Write it as one block anywhere i
 One `q:` line and one `answer:` line per problem, with a blank line between problems. Long lines may wrap
 onto indented lines. Rules for what goes in a set are in style-and-rules.md, section 5b.
 
+## Memory drills, choice notes and review
+
+    :::drill
+    type: order            (order, pairs, exact or digits)
+    ask: positions         (order only: ask by position, or `any` for any order)
+    show: 5                (entries in a round; digits: length)
+    max: 10                (a perfect round grows up to this)
+    study: no              (pairs only: quiz without a study step)
+    task: What to do while studying.
+    item: apple            (order)
+    pair: tea = 1          (pairs; other accepted answers after |)
+    line: The exact line   (exact)
+    :::
+
+A check question may add `explain: ["...", "...", "..."]`, one note per option, shown instead of `why`.
+`review: yes` in `subject.md` turns on spaced review: scores are kept in the browser, and a banner lists
+lessons that are due (1, 3, 7, 14, 30, then 60 days). Nothing is sent to the reader's phone.
+
 ## Pictures (live from Wikimedia Commons, nothing stored)
 
     :::image

@@ -9,6 +9,7 @@ check:
   options: ["A numbered peg", "An unsorted category", "An unnumbered story"]
   answer: 0
   why: A numbered peg lets the question select the position directly.
+  explain: ["A numbered peg lets “four” take you straight there.", "A category says what kind of thing it is, not its position.", "A story has to be replayed from the start to count to four."]
 ---
 
 ## How will you need the answer?
@@ -32,4 +33,36 @@ title: Prepare for a caller asking for any position
 :::practice
 q: Choose a method for errands by aisle and another for a speech.
 answer: Group the errands. Walk a memory palace for the speech. Other choices work if they support the required order.
+:::
+
+:::drill
+type: pairs
+study: no
+show: 4
+max: 6
+task: For each job, type the best tool: peg, palace or group.
+pair: A quizmaster asks for items by number in any order = peg|pegs|number peg|numbered peg
+pair: A ten-minute talk with points in a fixed order = palace|memory palace
+pair: Weekend shopping, any order, several aisles = group|grouping|groups
+pair: Answering “what is rule three?” out of the blue = peg|pegs|number peg|numbered peg
+pair: Walking through the steps of opening the shop, in sequence = palace|memory palace
+pair: Packing for a trip where order does not matter = group|grouping|groups
+pair: A caller wants only your fifth agenda item = peg|pegs|number peg|numbered peg
+:::
+
+:::problems
+q: Which tool suits a short fixed list you will say in order?
+answer: A linked chain.
+
+q: What is the first question to ask?
+answer: How will I need to get the information back?
+
+q: Can a memory palace give item seven directly?
+answer: Yes, if you know which stop is seventh.
+
+q: A phone number: which technique?
+answer: Chunks, or number words with a chain.
+
+q: Twenty vocabulary words for next month: which?
+answer: Keyword images with spaced recall.
 :::

@@ -184,6 +184,7 @@ def render_blocks(text, pg):
     lines = text.split("\n")
     out, i = [], 0
     example = practice = problems = None
+    pg.drill = None
     while i < len(lines):
         st = lines[i].strip()
         if not st: i += 1; continue
@@ -223,6 +224,9 @@ def render_blocks(text, pg):
             elif kind == "problems":
                 if problems: pg.rep.err(where, "more than one :::problems (put the whole set in one block)")
                 pg.in_body = False; problems = parse_problems(buf, pg, where)
+            elif kind == "drill":
+                if pg.drill: pg.rep.err(where, "more than one :::drill")
+                pg.in_body = False; pg.drill = parse_drill(buf, pg, where)
             elif kind == "image":
                 out.append(render_image(buf, pg, where))
             else:
@@ -354,6 +358,37 @@ def parse_practice(buf, pg, where):
         practice["study"] = pg.inline(f["study"], where)
     return practice
 
+def parse_drill(buf, pg, where):
+    """A memory drill. Lines: type: (order, pairs, exact or digits), task:, show:, max:, ask: positions,
+    study: no, ask: any (score in any order), then item:, pair: prompt = answer|other, or line: entries. One entry per line."""
+    d = {"items": [], "pairs": [], "lines": []}
+    for raw in buf:
+        s = raw.strip()
+        if not s: continue
+        m = re.match(r"^(type|task|show|max|ask|study|item|pair|line):\s*(.*)$", s)
+        if not m: pg.rep.err(where, f"cannot read drill line {s!r}"); continue
+        k, v = m.group(1), m.group(2).strip()
+        if k == "item": d["items"].append(pg.inline(v, where))
+        elif k == "line": d["lines"].append(v)
+        elif k == "pair":
+            a, sep, b = v.partition(" = ")
+            if not sep or not b: pg.rep.err(where, f"pair needs 'prompt = answer': {v!r}")
+            else: d["pairs"].append([pg.inline(a, where), b])
+        elif k in ("show", "max"):
+            if v.isdigit(): d[k] = int(v)
+            else: pg.rep.err(where, f"drill {k}: must be a number")
+        elif k == "study": d["study"] = v != "no"
+        else: d[k] = pg.inline(v, where) if k == "task" else v
+    kind = d.get("type")
+    pool = {"order": d["items"], "pairs": d["pairs"], "exact": d["lines"], "digits": None}
+    if kind not in pool: pg.rep.err(where, "drill type: must be order, pairs, exact or digits")
+    if not d.get("task"): pg.rep.err(where, "drill has no task:")
+    if kind in ("order", "pairs", "digits") and not d.get("show"): pg.rep.err(where, "drill has no show:")
+    if kind in ("order", "pairs") and max(d.get("show", 0), d.get("max", 0)) > len(pool[kind]):
+        pg.rep.err(where, "drill asks for more entries than it lists")
+    if kind == "exact" and not d["lines"]: pg.rep.err(where, "exact drill has no line:")
+    return {k: v for k, v in d.items() if v != []}
+
 def parse_problems(buf, pg, where):
     """A practice set: q:/answer: pairs, separated by blank lines, easiest first."""
     groups, cur = [], []
@@ -432,6 +467,11 @@ def load_concept(path, rep):
         cpg = Page(cid, where + " check", rep, allow_refs=False)
         check = {"q": cpg.inline(str(chk.get("q", ""))), "options": [cpg.inline(str(o)) for o in (opts if isinstance(opts, list) else [])],
                  "answer": ans, "why": cpg.inline(str(chk.get("why", "")))}
+        if "explain" in chk:
+            ex = chk["explain"]
+            if not isinstance(ex, list) or not isinstance(opts, list) or len(ex) != len(opts):
+                rep.err(where, "check explain: needs one note for each option")
+            else: check["explain"] = [cpg.inline(str(x)) for x in ex]
     recap = pg.inline(str(hdr.get("recap", "")), where + " recap")
     big = pg.inline(str(hdr.get("big", "")), where + " big")
     pg.in_body = True
@@ -442,7 +482,8 @@ def load_concept(path, rep):
         if not body.strip(): rep.err(where, "has no body text (mark it status: stub if it is not written yet)")
         if not example: rep.err(where, "has no :::example worked example")
         if not practice: rep.err(where, "has no :::practice problem")
-    return {"id": cid, "title": str(hdr.get("title", cid)), "prereqs": prereqs, "big": big, "recap": recap,
+    drill = {"drill": pg.drill} if pg.drill else {}
+    return {**drill, "id": cid, "title": str(hdr.get("title", cid)), "prereqs": prereqs, "big": big, "recap": recap,
             "check": check, "body": body_html, "example": example, "practice": practice, "problems": problems, "stub": stub, "_page": pg, "_where": where}
 
 def load_plan(path):
@@ -667,6 +708,7 @@ def main():
     data = {
         "subject": {"title": subj_hdr.get("title", "Learning Web"), "name": subj_hdr.get("name", ""), "subtitle": subj_hdr.get("subtitle", ""),
                     "start": start, "storage": subj_hdr.get("storage", "learning-web"),
+                    **({"review": True} if subj_hdr.get("review") == "yes" else {}),
                     "intro": {"page": subj_hdr.get("intro_page", start), "html": intro_html} if intro_md.strip() else None,
                     "labels": {"example": "Worked example", "practice": "Try it yourself", "level": "Level",
                                **(subj_hdr.get("labels") if isinstance(subj_hdr.get("labels"), dict) else {})}},
