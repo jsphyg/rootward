@@ -1,0 +1,9 @@
+.fig.wd{max-width:520px}
+.wd svg{display:block;width:100%;height:auto}
+.wd .wd-tree path{fill:#5a4630;stroke:#5a4630;stroke-width:5;stroke-linecap:round}
+.wd .wd-tree path[fill=none]{fill:none}
+.wd-w{cursor:pointer}
+.wd .wd-w ellipse{fill:var(--raise);stroke:var(--accent);stroke-width:1.5}
+.wd .wd-w text{fill:var(--ink);font-size:14px}
+.wd .wd-w.on ellipse,.wd .wd-w:focus ellipse{fill:#3b2a1d;stroke-width:3}
+.wd .wd-info{font-size:.95rem;min-height:3.4em;text-align:center}
