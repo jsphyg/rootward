@@ -6,6 +6,9 @@ python3 build/build.py --subject .
 python3 build/build.py --subject subjects/algebra
 mkdir -p docs/algebra
 cp subjects/algebra/dist/algebra.html docs/algebra/index.html
+python3 build/build.py --subject subjects/statistics
+mkdir -p docs/statistics
+cp subjects/statistics/dist/statistics-and-probability.html docs/statistics/index.html
 python3 build/build.py --subject subjects/world-history
 python3 build/build.py --subject subjects/physics-astronomy
 python3 build/build.py --subject subjects/memorization
