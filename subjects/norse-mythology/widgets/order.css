@@ -1,0 +1,8 @@
+.mo h3{margin:0 0 .2em;font-size:1rem}
+.mo .mo-hint,.mo .mo-msg{font-size:.9rem;color:var(--muted);margin:.2em 0 .6em}
+.mo-done{margin:0 0 .4em;padding-left:1.5em}
+.mo-done li{margin:.25em 0;color:var(--good)}
+.mo-pool{display:grid;gap:8px}
+.mo-card{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;text-align:left}
+.mo-card:hover{background:#3b2a1d}
+.mo-card.no{background:var(--warn-soft);color:var(--warn)}

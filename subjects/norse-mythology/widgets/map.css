@@ -1,0 +1,13 @@
+.fig.mp{max-width:640px}
+.mp svg{border-radius:8px}
+.mp .mp-sea{fill:#1f353d}
+.mp .mp-land{fill:#5a4630}
+.mp .mp-route{fill:none;stroke:var(--warn);stroke-linejoin:round}
+.mp-stop{cursor:pointer}
+.mp .mp-hit{fill:transparent}
+.mp .mp-dot{fill:var(--ink);stroke:var(--bg)}
+.mp svg text{fill:var(--bg);font-weight:700;pointer-events:none}
+.mp .mp-stop.on .mp-dot{fill:var(--accent)}
+.mp-nav{display:flex;gap:18px;align-items:center;justify-content:center;margin-top:6px}
+.mp-count{font-size:.82rem;color:var(--muted)}
+.mp .mp-info{font-size:.95rem;min-height:3.4em;margin:.5em 0 0}

@@ -1,0 +1,11 @@
+.fig.ft{max-width:640px}
+.ft-fam{margin:0 0 18px;text-align:center}
+.ft-par{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+.ft-plus{color:var(--muted)}
+.ft-stem{width:1px;height:16px;background:var(--line2);margin:0 auto}
+.ft-kids{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;border-top:1px solid var(--line2);padding-top:10px}
+.ft-p{border:0;background:var(--raise);border-radius:8px;padding:6px 11px;font-size:.92rem}
+.ft-par .ft-p{font-weight:600}
+.ft-p.has{box-shadow:inset 0 -2px 0 rgba(134,201,189,.45)}
+.ft-p.on{background:var(--accent);color:var(--bg)}
+.ft .ft-note{font-size:.9rem;color:var(--muted);margin:.4em 0 0;min-height:1.6em}

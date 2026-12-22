@@ -1,0 +1,8 @@
+.fig.tl{max-width:640px}
+.tl ol{list-style:none;margin:0;padding:0;position:relative}
+.tl ol::before{content:"";position:absolute;left:8.4em;top:6px;bottom:6px;width:1px;background:var(--line2)}
+.tl li{display:grid;grid-template-columns:8em 1fr;gap:1.2em;padding:6px 0;position:relative;font-size:.95rem}
+.tl li::before{content:"";position:absolute;left:calc(8.4em - 4px);top:.85em;width:8px;height:8px;background:var(--accent);border-radius:50%}
+.tl .when{font-size:.86rem;font-weight:600;color:var(--accent);text-align:right}
+.tl .tl-go{font-size:.82rem;white-space:nowrap}
+@media (max-width:520px){.tl ol::before,.tl li::before{display:none}.tl li{grid-template-columns:1fr;gap:0}.tl .when{text-align:left}}

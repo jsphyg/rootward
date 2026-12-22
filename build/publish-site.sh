@@ -18,6 +18,9 @@ cp subjects/statistics/dist/statistics-and-probability.html docs/statistics/inde
 python3 build/build.py --subject subjects/greek-mythology
 mkdir -p docs/greek-mythology
 cp subjects/greek-mythology/dist/greek-mythology.html docs/greek-mythology/index.html
+python3 build/build.py --subject subjects/norse-mythology
+mkdir -p docs/norse-mythology
+cp subjects/norse-mythology/dist/norse-mythology.html docs/norse-mythology/index.html
 python3 build/build.py --subject subjects/world-history
 python3 build/build.py --subject subjects/physics-astronomy
 python3 build/build.py --subject subjects/memorization
