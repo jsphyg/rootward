@@ -827,5 +827,37 @@
       "alt": "Four-column illustrated almanac scorecard grading traditional weather sayings into Strong (growing cumulus towers, 22° halo, mares' tails and mackerel sky, sudden cool gust, smell of rain, flipping leaves), Fair (red sky, low smoke, morning dew, pinecones and hair, low-flying swallows, east wind), Weak (aching joints, fish biting, calm before the storm), and Fails (groundhog's shadow ~35%, woolly bear bands, almanac long-range ~51%, counting stars in halo, cows lying down, cats washing ears, storm glass).",
       "caption": "The question for every saying: what's happening in the air, and does it beat a guess?"
     }
+  },
+  "chapter-18": {
+    "Illustration 1: What a home station measures": {
+      "image": "chapter-18-01-what-home-station-measures.webp",
+      "alt": "Side cutaway of a house and sunny backyard showing where each home weather sensor sits: a barometer console indoors, a white slatted radiation shield on a post over open grass for temperature and humidity, a cylindrical rain gauge on a low stand for rain and snow, and a tall mast with cup anemometer and wind vane for wind speed and direction, above a bottom strip separating directly measured readings from calculated values.",
+      "caption": "A calculated number inherits every mistake of the numbers it came from."
+    },
+    "Illustration 2: The thermometer that remembers": {
+      "image": "chapter-18-02-thermometer-that-remembers.webp",
+      "alt": "Large U-shaped James Six maximum-minimum thermometer (1780) with an inverted Minimum scale on the left and a normal Maximum scale on the right, showing two rice-grain steel index markers pushed to the day's extremes by the liquid column and reset each morning with a small horseshoe magnet.",
+      "caption": "James Six, 1780: last night's low and yesterday's high, waiting for you at breakfast."
+    },
+    "Visual Spread 18.4: Siting the Station": {
+      "image": "chapter-18-03-siting-the-station.webp",
+      "alt": "Bird's-eye yard plan with color-coded siting zones: red avoid zones along the house walls, paved driveway, wooden deck, AC unit, and dryer vent; a blue cold-air pool in a low corner; green zones in the open lawn for the temperature/humidity shield and rain gauge; and a wind mast at the highest clear point, beside a checklist of siting rules for temperature, rain, wind, barometer, and station notebook.",
+      "caption": "Pick the cleanest spot your yard allows, then draw and date the plan to start your station log."
+    },
+    "Illustration 3: Two thermometers, one wet": {
+      "image": "chapter-18-04-two-thermometers-one-wet.webp",
+      "alt": "Wooden-handled sling psychrometer whirling in the shade alongside a dry-bulb thermometer at 30°C (86°F) and a wick-wrapped wet-bulb thermometer cooled by evaporation to 20°C (68°F), above desert and swamp comparison scenes showing a big temperature gap in dry air and a small gap in humid air.",
+      "caption": "The gap between the two thermometers is a measure of how thirsty the air is."
+    },
+    "Illustration 4: Inside a tipping bucket": {
+      "image": "chapter-18-05-inside-tipping-bucket.webp",
+      "alt": "Cutaway of a tipping-bucket rain gauge showing a funnel dripping into two tiny seesaw buckets over a magnet and reed switch that clicks once per 0.2 mm (0.01 in) of rain, with an inset of the bucket tipping to drain and callouts warning about leaves clogging the funnel and downpours outpacing the tips.",
+      "caption": "A seesaw that counts the rain."
+    },
+    "Visual Spread 18.11: Is It the Weather or the Instrument?": {
+      "image": "chapter-18-06-weather-or-instrument.webp",
+      "alt": "Eight-card diagnostic chart pairing strange home weather station anomalies—high afternoon temps, high night temps, calm-day temp jumps, no rain in a storm, rain on a dry day, wind stuck at zero, wind locked in one direction, and sudden pressure jumps—with their likely instrument or siting causes and fixes.",
+      "caption": "Ask first: could the weather really do this? Then ask: what is the instrument near?"
+    }
   }
 }
