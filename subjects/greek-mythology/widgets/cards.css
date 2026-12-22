@@ -1,0 +1,7 @@
+.fig.cd{max-width:640px}
+.cd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;align-items:start}
+.cd-c{border:0;background:var(--raise);border-radius:8px;padding:12px 14px;text-align:left;min-height:64px}
+.cd-c:hover{background:#3b2a1d}
+.cd-f{display:block;font-weight:600}
+.cd-b{display:block;margin-top:6px;font-size:.9rem;color:var(--muted)}
+.cd-c.on .cd-f{color:var(--accent)}
