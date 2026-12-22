@@ -603,3 +603,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+World Factbook
+Country facts in facts.json (population, land, weather, farming, exports, notes and history)
+come from the CIA World Factbook, which is in the public domain. The CIA discontinued it in
+February 2026. Copy used: https://github.com/factbook/factbook.json

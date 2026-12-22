@@ -21,6 +21,8 @@ dialog{background:#132842;color:white;border:1px solid #fff4;border-radius:22px;
 @media(max-width:500px),(max-height:690px){header{height:60px;gap:10px}main{min-height:calc(100svh - 60px);padding-bottom:24px}.orb{width:min(31svh,65vw);margin-bottom:36px}#prompt{font-size:15px}h1{font-size:16px}#setup{gap:0}}
 @media(max-width:380px){#setup button{padding:0 6px;font-size:13px}.title{font-size:31px}}
 
+#history,#awake,#support{margin:18px 0 0;font-size:14px;line-height:1.5;max-width:420px}#history,#awake{position:relative;text-shadow:0 2px 16px #10203a}
+#testbell{border:1px solid #fff5;margin-top:4px}#support{max-width:260px;opacity:.8}
 .back{display:flex;align-items:center;min-height:44px;color:inherit;font-size:14px;text-decoration:none}
 .back:hover{text-decoration:underline}
 @media(max-width:560px){h1 svg{display:none}header{gap:8px;padding:0 3%}.back,time{font-size:12px}h1{font-size:15px}}
