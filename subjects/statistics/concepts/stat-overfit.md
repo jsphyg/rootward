@@ -27,10 +27,10 @@ Your data is made of two things.
 A model cannot tell which is which. The more it can bend, the more of the noise it follows.
 
 :::widget overfit
-caption: The filled dots are the data the curve learned from. The rings are new points from the same source. Allow more bends and compare the two misses.
+caption: The filled dots are the data the curve learned from. The rings are new points from the same source. Let the curve bend more, and compare the two misses.
 :::
 
-With 1 bend, a straight line misses the pattern. This is {{underfitting|underfitting}}. With 2, it is just about right. With 9, the curve passes through every filled dot and swings wildly between them. Its miss on the old data is zero. Its miss on new points is terrible.
+At degree 1, the curve is a straight line, and it misses the pattern. This is {{underfitting|underfitting}}. At 2, it is just about right. At 9, the curve passes through every filled dot and swings wildly between them. Its miss on the old data is zero. Its miss on new points is terrible.
 
 **The miss on old data always goes down as a model gets more flexible. The miss on new data goes down and then up.** The bottom of that second curve is what you are looking for.
 
