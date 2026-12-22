@@ -14,7 +14,8 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/precalculus/`: Precalculus and Trigonometry, the bridge from Algebra to Calculus. All 12 units are written (88 pages). The plan is `path.md`.
 - `subjects/statistics/`: Statistics and Probability. All 12 units are written (89 pages). The plan is `path.md`.
 - `subjects/world-history/`: the World History subject (75 pages).
-- `subjects/physics-astronomy/`: the Physics and Astronomy subject (123 pages).
+- `subjects/physics-astronomy/`: the Physics subject (93 pages). The folder and web address keep the old name so links and saved progress still work.
+- `subjects/astronomy/`: the Astronomy subject (30 pages), which builds on Physics.
 - `subjects/greek-mythology/`: Greek Mythology. All 13 units are written (71 pages), with timelines, family trees, journey maps and a story-order game. The plan is `path.md`.
 - `subjects/memorization/`: Memorization (34 pages).
 - `subjects/weather-book/`: The Weather Book, 20 chapters shown as a plain reader (not concept pages yet). Pick-up notes: `project/notes/weather-book.md`.

@@ -1,7 +1,7 @@
 ---
 id: binary-stars
 title: Weighing stars with binary orbits
-prereqs: [keplers-laws, redshift]
+prereqs: [physics:keplers-laws, redshift]
 big: Many stars come in pairs that orbit each other; timing the orbit and measuring its size gives, through Kepler's third law, the total mass of the pair, and this is how we know the masses of stars.
 recap: A binary star is two stars orbiting their common centre of mass. Newton's version of Kepler's third law, in years, AU and solar masses, is $M_1 + M_2 = \dfrac{a^3}{T^2}$, where a is the size of the orbit and T the period. The heavier star sits closer to the centre of mass: $M_1 a_1 = M_2 a_2$, which splits the total into the two masses. Some binaries are seen as two dots (visual), some only by their spectral lines shifting back and forth (spectroscopic), some by dimming as one star passes in front of the other (eclipsing).
 check:
@@ -19,7 +19,7 @@ Binaries matter because they are the only direct way to **weigh** a star. You ca
 
 ## Kepler's law, with masses
 
-For the planets, [[keplers-laws|Kepler's third law]] says $T^2 = a^3$, in years and AU. Newton showed the full rule includes the masses involved. In years, AU and solar masses:
+For the planets, [[physics:keplers-laws|Kepler's third law]] says $T^2 = a^3$, in years and AU. Newton showed the full rule includes the masses involved. In years, AU and solar masses:
 
 $$M_1 + M_2 = \frac{a^3}{T^2}$$
 
@@ -56,7 +56,7 @@ title: Sirius and its faint partner orbit each other every 50 years, about 20 AU
 
 1. Total: $M_1 + M_2 = \dfrac{20^3}{50^2} = \dfrac{8000}{2500}$.
    why: Kepler's third law, in AU, years and solar masses.
-   uses: [keplers-laws]
+   uses: [physics:keplers-laws]
 
 2. Total $= 3.2$ solar masses.
    why: Divide.

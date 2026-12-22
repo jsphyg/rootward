@@ -1,7 +1,7 @@
 ---
 id: telescopes
 title: Telescopes
-prereqs: [lenses, em-spectrum]
+prereqs: [physics:lenses, physics:em-spectrum]
 big: A telescope's most important job is to collect light, which grows with the area of its main lens or mirror; a bigger telescope also sees finer detail, and telescopes for every part of the spectrum show different things.
 recap: A telescope's light-gathering power goes as the area of its aperture, so as $D^2$: twice the width collects four times the light. Its finest detail is limited by diffraction to about $\theta \approx 1.22\dfrac{\lambda}{D}$ radians. Magnification, $\dfrac{f_{\text{objective}}}{f_{\text{eyepiece}}}$, matters least. Refractors use lenses; nearly all big telescopes are reflectors, using mirrors. Radio, infrared, X-ray and other telescopes see different objects, and space telescopes avoid the blurring and blocking of the atmosphere.
 check:
@@ -28,7 +28,7 @@ The light collected goes as the area of the {{aperture|aperture}}, $\pi\left(\df
 
 ## Seeing detail
 
-Bigger is also sharper. From the [[diffraction|diffraction]] page, the smallest angle a telescope can separate is about
+Bigger is also sharper. From the [[physics:diffraction|diffraction]] page, the smallest angle a telescope can separate is about
 
 $$\theta \approx 1.22\,\frac{\lambda}{D}$$
 
@@ -38,7 +38,7 @@ On the ground, the atmosphere's shimmering usually blurs images to about 1″, w
 
 ## Magnification
 
-A telescope's magnification is $\dfrac{f_{\text{objective}}}{f_{\text{eyepiece}}}$, as on the [[lenses|lenses]] page. You can change it by swapping eyepieces. But too much magnification just enlarges the blur. Without enough light and sharpness, magnifying more does not help.
+A telescope's magnification is $\dfrac{f_{\text{objective}}}{f_{\text{eyepiece}}}$, as on the [[physics:lenses|lenses]] page. You can change it by swapping eyepieces. But too much magnification just enlarges the blur. Without enough light and sharpness, magnifying more does not help.
 
 ## Refractors and reflectors
 
@@ -51,7 +51,7 @@ Almost every large research telescope is a reflector. The biggest today have mir
 
 ## Every part of the spectrum
 
-Different objects shine in different parts of the [[em-spectrum|electromagnetic spectrum]], so astronomers build telescopes for each:
+Different objects shine in different parts of the [[physics:em-spectrum|electromagnetic spectrum]], so astronomers build telescopes for each:
 
 - **Radio telescopes** are huge dishes, because radio wavelengths are long. Linked across the world, they act as one Earth-sized telescope and photographed a black hole's shadow.
 - **Infrared telescopes** see through dust to newborn stars, and see the most distant galaxies, whose light is stretched to infrared. The James Webb Space Telescope works here.
@@ -62,7 +62,7 @@ title: The James Webb Space Telescope has a 6.5 m mirror and observes infrared l
 
 1. Webb: $\theta = 1.22 \times \dfrac{2 \times 10^{-6}}{6.5} \approx 3.75 \times 10^{-7}$ rad.
    why: The diffraction limit.
-   uses: [lenses]
+   uses: [physics:lenses]
 
 2. In arcseconds: $3.75 \times 10^{-7} \times 206{,}265 \approx 0.077″$.
    why: One radian is 206,265 arcseconds.
@@ -70,7 +70,7 @@ title: The James Webb Space Telescope has a 6.5 m mirror and observes infrared l
 
 3. Hubble: $1.22 \times \dfrac{5.5 \times 10^{-7}}{2.4} \times 206{,}265 \approx 0.058″$.
    why: Same formula, shorter wavelength, smaller mirror.
-   uses: [em-spectrum]
+   uses: [physics:em-spectrum]
 
 4. **Webb, about 0.08″; Hubble, about 0.06″.** They are similar: Webb's bigger mirror makes up for its longer wavelength. But Webb collects about 7 times more light.
    why: $\left(\dfrac{6.5}{2.4}\right)^2 \approx 7.3$.

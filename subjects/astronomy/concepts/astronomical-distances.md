@@ -1,7 +1,7 @@
 ---
 id: astronomical-distances
 title: Distances in space (AU, light-year, parsec)
-prereqs: [unit-conversion, velocity]
+prereqs: [physics:unit-conversion, physics:velocity]
 big: Space is so big that metres are useless; astronomers use the astronomical unit for the solar system, and the light-year and parsec for the stars and beyond.
 recap: The astronomical unit (AU) is the Earth's average distance from the Sun, $1.496 \times 10^{11}$ m. The light-year (ly) is the distance light travels in a year, $9.46 \times 10^{15}$ m, about 63,000 AU. The parsec (pc) is $3.09 \times 10^{16}$ m, or 3.26 ly; it comes from parallax. Because light takes time to travel, looking far away means looking back in time.
 check:
@@ -13,7 +13,7 @@ check:
 
 ## Why new units?
 
-The Moon is 384,000 km away. The Sun is 150 million km. The nearest star is 40 million million km. The numbers get silly fast. So astronomers use bigger rulers, and [[unit-conversion|unit conversion]] lets you move between them.
+The Moon is 384,000 km away. The Sun is 150 million km. The nearest star is 40 million million km. The numbers get silly fast. So astronomers use bigger rulers, and [[physics:unit-conversion|unit conversion]] lets you move between them.
 
 | Unit | Defined as | In metres |
 |---|---|---|
@@ -34,7 +34,7 @@ Useful links: 1 ly ≈ 63,000 AU, and 1 pc ≈ 3.26 ly.
 
 ## The light-year
 
-A {{light-year|light-year}} is a **distance**, not a time. It is how far light, at $3 \times 10^8$ m/s, goes in one year. Using distance = [[velocity|speed]] × time:
+A {{light-year|light-year}} is a **distance**, not a time. It is how far light, at $3 \times 10^8$ m/s, goes in one year. Using distance = [[physics:velocity|speed]] × time:
 
 $$1 \text{ ly} = 3 \times 10^8 \times 3.156 \times 10^7 \approx 9.46 \times 10^{15} \text{ m}$$
 
@@ -47,11 +47,11 @@ title: Show that a light-year is about 63,000 AU.
 
 1. A year in seconds: $365.25 \times 24 \times 3600 \approx 3.156 \times 10^7$ s.
    why: Days × hours × seconds per hour.
-   uses: [unit-conversion]
+   uses: [physics:unit-conversion]
 
 2. Light-year: $3 \times 10^8 \times 3.156 \times 10^7 \approx 9.46 \times 10^{15}$ m.
    why: Distance = speed × time.
-   uses: [velocity]
+   uses: [physics:velocity]
 
 3. In AU: $\dfrac{9.46 \times 10^{15}}{1.496 \times 10^{11}} \approx 63{,}200$.
    why: Divide by the metres in one AU.

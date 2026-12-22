@@ -62,7 +62,7 @@ title: Squeeze the universe's 13.8 billion years into one calendar year, startin
 
 1. Fraction of the year before today: $\dfrac{4.6}{13.8} = \dfrac{1}{3}$.
    why: 4.6 billion out of 13.8 billion years.
-   uses: [proportional-reasoning]
+   uses: [physics:proportional-reasoning]
 
 2. $\dfrac{1}{3} \times 365 \approx 122$ days before the end of the year.
    why: Scale to days.

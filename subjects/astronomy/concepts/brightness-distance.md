@@ -1,7 +1,7 @@
 ---
 id: brightness-distance
 title: Brightness and the inverse-square law
-prereqs: [proportional-reasoning, astronomical-distances]
+prereqs: [physics:proportional-reasoning, astronomical-distances]
 big: How bright a star looks depends on how much light it really gives out and how far away it is; its light spreads over a bigger and bigger sphere, so the brightness falls with the square of the distance.
 recap: A star's luminosity L is the total power it gives out, in watts. Its apparent brightness b is the power reaching each square metre here: $b = \dfrac{L}{4\pi d^2}$. Twice as far, a quarter as bright. So a faint star could be weak and close, or powerful and far. If you know L, measuring b gives the distance; objects of known luminosity, called standard candles, are how astronomers measure the far universe.
 check:
@@ -28,7 +28,7 @@ A star's light spreads out evenly in every direction. At a distance d, it is spr
 
 $$b = \frac{L}{4\pi d^2}$$
 
-This is the same inverse-square law as for gravity, with the same reason: the same total spread over a sphere whose area grows as $d^2$. It is [[proportional-reasoning|proportional reasoning]] again:
+This is the same inverse-square law as for gravity, with the same reason: the same total spread over a sphere whose area grows as $d^2$. It is [[physics:proportional-reasoning|proportional reasoning]] again:
 
 | Distance | Brightness |
 |---|---|
@@ -54,7 +54,7 @@ title: Find the Sun's brightness at the Earth, 1 AU ($1.496 \times 10^{11}$ m) a
 
 2. $b = \dfrac{3.85 \times 10^{26}}{2.81 \times 10^{23}}$.
    why: Luminosity divided by area.
-   uses: [proportional-reasoning]
+   uses: [physics:proportional-reasoning]
 
 3. $b \approx 1370$ W/m².
    why: Divide.

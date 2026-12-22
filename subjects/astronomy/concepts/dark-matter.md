@@ -13,7 +13,7 @@ check:
 
 ## The speed that would not drop
 
-In the [[keplers-laws|solar system]], almost all the mass is in the Sun, so distant planets orbit slowly. Neptune moves at 5.4 km/s; the Earth at 30 km/s. From $v = \sqrt{\dfrac{GM}{r}}$, if the mass inside stays the same, speed falls as $\dfrac{1}{\sqrt{r}}$.
+In the [[physics:keplers-laws|solar system]], almost all the mass is in the Sun, so distant planets orbit slowly. Neptune moves at 5.4 km/s; the Earth at 30 km/s. From $v = \sqrt{\dfrac{GM}{r}}$, if the mass inside stays the same, speed falls as $\dfrac{1}{\sqrt{r}}$.
 
 A galaxy's light is concentrated toward its centre. So astronomers expected the same pattern: stars far out should orbit slowly.
 
@@ -38,7 +38,7 @@ If v stays the same while r grows, M grows in step with r. Twice as far out, twi
 | Evidence | What it shows |
 |---|---|
 | galaxy clusters | in 1933, Fritz Zwicky found galaxies in the Coma cluster moving far too fast to be held together by their visible mass |
-| bending of light | mass bends light, as [[general-relativity|general relativity]] predicts; the bending around clusters shows far more mass than we see |
+| bending of light | mass bends light, as [[physics:general-relativity|general relativity]] predicts; the bending around clusters shows far more mass than we see |
 | colliding clusters | in the Bullet Cluster, the hot gas crashed and slowed, but most of the mass, mapped by bent light, passed straight through |
 | the early universe | the pattern of the oldest light in the universe needs extra matter that does not interact with light |
 

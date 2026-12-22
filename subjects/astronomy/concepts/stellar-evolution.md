@@ -62,7 +62,7 @@ When the shrinking core reaches about **100 million K**, helium starts to fuse i
 
 A planetary nebula has nothing to do with planets: through early telescopes, these glowing shells looked round like planets.
 
-Why does fusion stop at iron? [[fusion-fission|Binding energy per nucleon]] peaks at iron. Fusing anything into elements heavier than iron takes energy instead of giving it. A core of iron has no fuel left at all. What happens next is the subject of the next page.
+Why does fusion stop at iron? [[physics:fusion-fission|Binding energy per nucleon]] peaks at iron. Fusing anything into elements heavier than iron takes energy instead of giving it. A core of iron has no fuel left at all. What happens next is the subject of the next page.
 
 ## We are made of star stuff
 

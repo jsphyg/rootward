@@ -1,7 +1,7 @@
 ---
 id: tides
 title: Tides
-prereqs: [gravitation, moon-phases]
+prereqs: [physics:gravitation, moon-phases]
 big: The Moon pulls harder on the near side of the Earth than on the far side; this difference stretches the oceans into two bulges, one toward the Moon and one away, so most coasts get two high tides a day.
 recap: Tides come from the difference in the Moon's gravity across the Earth. The near side is pulled more than the Earth's centre, and the centre more than the far side, so the Earth is stretched along the Earth-Moon line, making two ocean bulges. As the Earth turns, a place passes through both bulges: two high tides about every 24 h 50 min. The Sun adds a tide about half as strong. When Sun and Moon line up (new and full moon), tides are biggest (spring tides); at quarter moons they are smallest (neap tides).
 check:
@@ -15,7 +15,7 @@ check:
 
 Most coasts get two high tides and two low tides each day. The Moon causes them, but not simply by "pulling the water up". If that were all, there would be one bulge toward the Moon, and one high tide a day.
 
-The key is that [[gravitation|gravity]] weakens with distance. The Moon pulls on every part of the Earth, but:
+The key is that [[physics:gravitation|gravity]] weakens with distance. The Moon pulls on every part of the Earth, but:
 
 | Part of the Earth | Distance from the Moon | Moon's pull |
 |---|---|---|
@@ -55,7 +55,7 @@ title: Compare the Sun's tidal effect on the Earth with the Moon's. Sun: $2.0 \t
 
 1. Mass ratio, Sun to Moon: $\dfrac{2.0 \times 10^{30}}{7.35 \times 10^{22}} \approx 2.7 \times 10^7$.
    why: The Sun is 27 million times more massive.
-   uses: [gravitation]
+   uses: [physics:gravitation]
 
 2. Distance ratio, cubed: $\left(\dfrac{3.84 \times 10^8}{1.5 \times 10^{11}}\right)^3 = (0.00256)^3 \approx 1.7 \times 10^{-8}$.
    why: The Sun is about 390 times further, and tides fall as the cube of distance.

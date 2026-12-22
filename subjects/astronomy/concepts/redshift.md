@@ -1,7 +1,7 @@
 ---
 id: redshift
 title: Redshift and blueshift
-prereqs: [doppler-effect, spectra]
+prereqs: [physics:doppler-effect, physics:spectra]
 big: When a star or galaxy moves away from us, the lines in its spectrum shift to longer, redder wavelengths; moving toward us, they shift blue. The size of the shift gives the speed along our line of sight.
 recap: The Doppler effect for light shifts every spectral line by the same fraction. The redshift is $z = \dfrac{\Delta\lambda}{\lambda}$, and for speeds well below light's, $v \approx cz$. A redshift (longer wavelength) means moving away; a blueshift (shorter) means moving toward us. Only motion along the line of sight shows up. Redshifts are used to find star speeds, detect unseen companions and planets, and measure the expansion of the universe.
 check:
@@ -13,7 +13,7 @@ check:
 
 ## Shifted fingerprints
 
-The [[spectra|spectra]] page showed that each element makes lines at exact wavelengths. In a star's spectrum, astronomers spot the familiar pattern of hydrogen, calcium or iron lines. But often the whole pattern is shifted a little, every line by the same fraction. That shift is the [[doppler-effect|Doppler effect]].
+The [[physics:spectra|spectra]] page showed that each element makes lines at exact wavelengths. In a star's spectrum, astronomers spot the familiar pattern of hydrogen, calcium or iron lines. But often the whole pattern is shifted a little, every line by the same fraction. That shift is the [[physics:doppler-effect|Doppler effect]].
 
 | Line | Normal wavelength | Seen in a receding galaxy |
 |---|---|---|
@@ -51,7 +51,7 @@ title: A hydrogen line at 656.3 nm is seen in a galaxy at 662.9 nm. Find its red
 
 1. $\Delta\lambda = 662.9 - 656.3 = 6.6$ nm.
    why: Seen minus normal.
-   uses: [spectra]
+   uses: [physics:spectra]
 
 2. $z = \dfrac{6.6}{656.3} \approx 0.0101$.
    why: Fractional change.
@@ -59,7 +59,7 @@ title: A hydrogen line at 656.3 nm is seen in a galaxy at 662.9 nm. Find its red
 
 3. $v \approx cz = 3 \times 10^5 \text{ km/s} \times 0.0101 \approx 3000$ km/s.
    why: For small z, the speed is c times z.
-   uses: [doppler-effect]
+   uses: [physics:doppler-effect]
 
 4. **z ≈ 0.01; moving away at about 3000 km/s.**
    why: Positive z is a redshift.

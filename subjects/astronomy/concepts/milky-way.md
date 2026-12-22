@@ -1,7 +1,7 @@
 ---
 id: milky-way
 title: The Milky Way
-prereqs: [stellar-evolution, orbits]
+prereqs: [stellar-evolution, physics:orbits]
 big: The Sun is one of a few hundred billion stars in the Milky Way, a flat, spinning disc about 100,000 light-years across with a bulge and a giant black hole at its centre; the Sun orbits the centre once every 220 million years or so.
 recap: The Milky Way is our galaxy: a thin disc of stars, gas and dust about 100,000 light-years across, with spiral arms, a central bulge, and a faint, round halo of old stars and globular clusters. It holds about 100 to 400 billion stars. The Sun lies in the disc about 26,000 light-years from the centre and orbits it at about 230 km/s, taking about 220 million years per lap. Treating that orbit like a planet's, $M = \dfrac{v^2 r}{G}$ gives the mass inside the Sun's orbit: about 100 billion solar masses. The disc holds young stars and star-forming gas; the halo holds the oldest stars. At the very centre is Sagittarius A*, a black hole of 4 million solar masses.
 check:
@@ -36,7 +36,7 @@ The galaxy holds roughly **100 to 400 billion stars**. The number is hard to pin
 
 In the 1910s, Harlow Shapley mapped the globular clusters and found they are centred on a point far away in the direction of Sagittarius. The Sun is not at the centre, but about **26,000 light-years** out, in the disc, between two spiral arms.
 
-Like a planet round the Sun, the Sun [[orbits|orbits]] the centre of the galaxy:
+Like a planet round the Sun, the Sun [[physics:orbits|orbits]] the centre of the galaxy:
 
 | Quantity | Value |
 |---|---|
@@ -59,7 +59,7 @@ title: The Sun orbits at 230 km/s, 26,000 light-years ($2.46 \times 10^{20}$ m) 
 
 1. $M = \dfrac{v^2 r}{G} = \dfrac{(2.3 \times 10^5)^2 \times 2.46 \times 10^{20}}{6.67 \times 10^{-11}}$.
    why: Gravity provides the centripetal force for the Sun's orbit.
-   uses: [orbits]
+   uses: [physics:orbits]
 
 2. Top: $5.29 \times 10^{10} \times 2.46 \times 10^{20} \approx 1.30 \times 10^{31}$.
    why: Square the speed, then multiply.

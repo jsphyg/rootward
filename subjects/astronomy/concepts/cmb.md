@@ -21,7 +21,7 @@ That light is the {{cmb|cosmic microwave background}}, or CMB. It is the oldest 
 
 ## Stretched into microwaves
 
-At release, the light matched a [[blackbody-radiation|blackbody]] at 3000 K, glowing orange like a cool star. Since then the universe has stretched about 1100 times, and the light's wavelengths have stretched with it. By Wien's law, a longer peak wavelength is a lower temperature:
+At release, the light matched a [[physics:blackbody-radiation|blackbody]] at 3000 K, glowing orange like a cool star. Since then the universe has stretched about 1100 times, and the light's wavelengths have stretched with it. By Wien's law, a longer peak wavelength is a lower temperature:
 
 $$T_{\text{now}} = \frac{T_{\text{then}}}{1 + z} = \frac{3000 \text{ K}}{1100} \approx 2.7 \text{ K}$$
 
@@ -52,7 +52,7 @@ title: Find the peak wavelength of the CMB today, at 2.725 K.
 
 1. Wien's law: $\lambda_{\max} = \dfrac{2.9 \times 10^{-3}}{T}$.
    why: The peak of a blackbody spectrum.
-   uses: [blackbody-radiation]
+   uses: [physics:blackbody-radiation]
 
 2. $\lambda_{\max} = \dfrac{2.9 \times 10^{-3}}{2.725}$.
    why: Substitute today's temperature.
@@ -64,7 +64,7 @@ title: Find the peak wavelength of the CMB today, at 2.725 K.
 
 4. **About 1 mm: microwaves.** That is why it is called the microwave background.
    why: Wavelengths from about 1 mm to 30 cm are microwaves.
-   uses: [em-spectrum]
+   uses: [physics:em-spectrum]
 :::
 
 :::practice

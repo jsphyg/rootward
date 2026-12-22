@@ -1,7 +1,7 @@
 ---
 id: stellar-spectra
 title: What starlight tells us (temperature and makeup)
-prereqs: [spectra, blackbody-radiation]
+prereqs: [physics:spectra, physics:blackbody-radiation]
 big: A star's colour gives its surface temperature, and the dark lines in its spectrum show what it is made of; sorting stars by their spectra gives the spectral classes O, B, A, F, G, K, M, from hottest to coolest.
 recap: A star's light is close to a blackbody spectrum, so its colour and peak wavelength give its surface temperature by Wien's law. Its outer layers make absorption lines, which reveal the elements present and also depend strongly on temperature. Stars are sorted into spectral classes O, B, A, F, G, K, M, from about 40,000 K (blue) down to about 3000 K (red). The Sun is a G star at 5800 K. Almost all stars are mostly hydrogen and helium.
 check:
@@ -15,11 +15,11 @@ check:
 
 Look at the constellation Orion on a winter night. Betelgeuse, at one shoulder, is orange-red. Rigel, at the opposite foot, is blue-white. The difference is temperature.
 
-Stars glow almost like [[blackbody-radiation|blackbodies]], so Wien's law applies: the hotter the surface, the shorter the peak wavelength. Red stars are cool; blue stars are hot.
+Stars glow almost like [[physics:blackbody-radiation|blackbodies]], so Wien's law applies: the hotter the surface, the shorter the peak wavelength. Red stars are cool; blue stars are hot.
 
 ## The spectral classes
 
-In the early 1900s, astronomers at Harvard, led by Annie Jump Cannon and Cecilia Payne, sorted hundreds of thousands of star [[spectra|spectra]]. They settled on seven main classes, arranged by temperature:
+In the early 1900s, astronomers at Harvard, led by Annie Jump Cannon and Cecilia Payne, sorted hundreds of thousands of star [[physics:spectra|spectra]]. They settled on seven main classes, arranged by temperature:
 
 | Class | Surface temperature | Colour | Strongest lines | Example |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ title: A star's light peaks at 290 nm. What is its temperature and spectral clas
 
 1. Wien's law: $T = \dfrac{2.9 \times 10^{-3}}{\lambda_{\max}} = \dfrac{2.9 \times 10^{-3}}{2.9 \times 10^{-7}}$.
    why: The peak wavelength gives the temperature.
-   uses: [blackbody-radiation]
+   uses: [physics:blackbody-radiation]
 
 2. $T = 10{,}000$ K.
    why: Divide.
@@ -52,7 +52,7 @@ title: A star's light peaks at 290 nm. What is its temperature and spectral clas
 
 3. 10,000 K is at the boundary of classes A and B.
    why: Read off the table.
-   uses: [spectra]
+   uses: [physics:spectra]
 
 4. **About 10,000 K; a hot A or cool B star, blue-white**, with very strong hydrogen lines.
    why: Hydrogen lines are strongest around this temperature.

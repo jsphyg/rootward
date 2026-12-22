@@ -74,7 +74,7 @@ title: Show that $\frac{1}{H_0}$, with $H_0$ = 70 km/s/Mpc, is about 14 billion 
 
 2. $H_0 = \dfrac{70 \text{ km/s}}{3.086 \times 10^{19} \text{ km}} \approx 2.27 \times 10^{-18}$ per second.
    why: The km cancel, leaving a rate per second.
-   uses: [unit-conversion]
+   uses: [physics:unit-conversion]
 
 3. $\dfrac{1}{H_0} \approx 4.4 \times 10^{17}$ s.
    why: Take the reciprocal.

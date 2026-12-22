@@ -1,8 +1,8 @@
-# Physics and Astronomy: Concept List
+# Physics: Concept List
 
-Approved by Joe on 2026-11-24 (all 123 pages; first counted as 124 by mistake). Writing starts at the beginning, Part A first.
+Approved by Joe on 2026-11-24 (as part of Physics and Astronomy). Writing starts at the beginning, Part A first.
 
-The planned concept web for an introductory physics and astronomy course, with the math it needs. Each concept lists its **direct** prerequisites only. No loops.
+The planned concept web for an introductory physics course, with the math it needs. Each concept lists its **direct** prerequisites only. No loops.
 
 - `calculus:<id>` means an existing page in the Calculus subject. It is reused, not rewritten.
 - Physics is taught with algebra first. Pages marked (calc) show the calculus version and are optional side trips; nothing else depends on them.
@@ -158,62 +158,12 @@ Reused from Calculus: exponents, negative and fractional exponents, factoring, f
 | radioactive-decay | Radioactive decay and half-life | nuclear-physics, calculus:exponential-functions | ✅ |
 | fusion-fission | Fusion and fission | nuclear-physics | ✅ |
 
-## Part C: Astronomy
-
-### Level 10: The sky and the solar system
-
-| id | Concept | Prerequisites | Status |
-|---|---|---|---|
-| angular-size | Angles in the sky (angular size) | calculus:trig-basics | ✅ |
-| sky-motions | Day, year and the turning sky | angular-size | ✅ |
-| seasons | The seasons | sky-motions | ✅ |
-| moon-phases | Phases of the Moon | sky-motions | ✅ |
-| eclipses | Eclipses | moon-phases | ✅ |
-| tides | Tides | gravitation, moon-phases | ✅ |
-| planets | The planets and the solar system | keplers-laws | ✅ |
-| solar-system-formation | How the solar system formed | planets, angular-momentum | ✅ |
-| telescopes | Telescopes | lenses, em-spectrum | ✅ |
-| astronomical-distances | Distances in space (AU, light-year, parsec) | unit-conversion, velocity | ✅ |
-| parallax | Measuring distance by parallax | angular-size, astronomical-distances | ✅ |
-
-### Level 11: Stars
-
-| id | Concept | Prerequisites | Status |
-|---|---|---|---|
-| brightness-distance | Brightness and the inverse-square law | proportional-reasoning, astronomical-distances | ✅ |
-| magnitudes | The magnitude scale | brightness-distance, calculus:logarithms | ✅ |
-| stellar-spectra | What starlight tells us (temperature and makeup) | spectra, blackbody-radiation | ✅ |
-| redshift | Redshift and blueshift | doppler-effect, spectra | ✅ |
-| binary-stars | Weighing stars with binary orbits | keplers-laws, redshift | ✅ |
-| hr-diagram | The Hertzsprung–Russell diagram | magnitudes, stellar-spectra | ✅ |
-| the-sun | The Sun: how a star shines | fusion-fission, blackbody-radiation | ✅ |
-| star-formation | How stars form | hr-diagram, the-sun | ✅ |
-| stellar-evolution | The life of a star | star-formation | ✅ |
-| stellar-remnants | White dwarfs, neutron stars and supernovae | stellar-evolution, escape-velocity | ✅ |
-| black-holes | Black holes | stellar-remnants, general-relativity | ✅ |
-| exoplanets | Planets around other stars | redshift, planets | ✅ |
-
-### Level 12: Galaxies and the universe
-
-| id | Concept | Prerequisites | Status |
-|---|---|---|---|
-| milky-way | The Milky Way | stellar-evolution, orbits | ✅ |
-| dark-matter | Dark matter | milky-way | ✅ |
-| galaxies | Other galaxies | milky-way | ✅ |
-| hubble-law | The expanding universe (Hubble's law) | galaxies, redshift | ✅ |
-| big-bang | The Big Bang | hubble-law | ✅ |
-| cmb | The cosmic microwave background | big-bang | ✅ |
-| dark-energy | Dark energy | big-bang | ✅ |
-
----
-
 ## Learning paths
 
 - **The whole course:** every page above, Part A first.
 - **Math toolkit only:** Part A, for anyone who needs the math for physics.
-- **Astronomy fast path:** units → scientific notation → gravitation → orbits → Kepler's laws → spectra → stars → galaxies. Earlier pages are pulled in only when a check question shows a gap.
 
 ## Notes
 
-- Physics and math pages get textbook-style practice sets. Descriptive astronomy pages (seasons, Moon phases, galaxies) get short sets, since there is less to calculate.
+- Physics and math pages get textbook-style practice sets. Astronomy is its own course, in `subjects/astronomy/`.
 - Every page's math and facts are checked before anyone learns from it.

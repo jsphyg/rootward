@@ -32,7 +32,7 @@ A nudge often starts it: a nearby exploding star, or two clouds colliding, squee
 | ignition | the core reaches about 10 million K and hydrogen fusion starts | |
 | main sequence | fusion's pressure stops the collapse; the star is stable | billions of years |
 
-As gas falls in, it loses gravitational [[potential-energy|potential energy]], which becomes heat. That is why a {{protostar|protostar}} shines before it has any fusion. The leftover disc around it is where planets can form, as in the [[solar-system-formation|birth of the solar system]].
+As gas falls in, it loses gravitational [[physics:potential-energy|potential energy]], which becomes heat. That is why a {{protostar|protostar}} shines before it has any fusion. The leftover disc around it is where planets can form, as in the [[solar-system-formation|birth of the solar system]].
 
 On the [[hr-diagram|H–R diagram]], a protostar starts cool and large, at the right, and moves toward the main sequence as it shrinks and heats. **Where it lands depends on its mass**: heavy stars land at the hot, bright top left, light ones at the cool, dim bottom right. Heavy stars also form much faster.
 
@@ -51,7 +51,7 @@ title: Before fusion, could the Sun shine just by shrinking? The energy released
 
 1. $\dfrac{GM^2}{R} = \dfrac{6.67 \times 10^{-11} \times (2.0 \times 10^{30})^2}{6.96 \times 10^8}$.
    why: The gravitational energy given up by falling together.
-   uses: [potential-energy]
+   uses: [physics:potential-energy]
 
 2. $\approx 3.8 \times 10^{41}$ J.
    why: Work out the numerator, $2.67 \times 10^{50}$, then divide.
@@ -67,7 +67,7 @@ title: Before fusion, could the Sun shine just by shrinking? The energy released
 :::
 
 :::practice
-q: A collapsing cloud core shrinks to a tenth of its radius. By [[angular-momentum|conservation of angular momentum]], how much faster does it spin?
+q: A collapsing cloud core shrinks to a tenth of its radius. By [[physics:angular-momentum|conservation of angular momentum]], how much faster does it spin?
 answer: Spin goes as $\frac{1}{R^2}$, so **100 times faster**.
 :::
 

@@ -1,7 +1,7 @@
 ---
 id: the-sun
 title: The Sun: how a star shines
-prereqs: [fusion-fission, blackbody-radiation]
+prereqs: [physics:fusion-fission, physics:blackbody-radiation]
 big: The Sun is a ball of hot gas held together by its own gravity; in its core, at about 15 million K, hydrogen fuses into helium, turning 4 million tonnes of mass into energy every second, enough to keep it shining for about 10 billion years.
 recap: The Sun's gravity squeezes it inward; the pressure of its hot gas pushes outward; the two balance. In the core, at about 15 million K, the proton-proton chain fuses four hydrogen nuclei into one helium nucleus, turning about 0.7% of the mass into energy by $E = mc^2$. To supply its luminosity of $3.85 \times 10^{26}$ W, the Sun loses about 4.3 million tonnes of mass per second. Energy crawls out through the radiative zone, is carried up by boiling motions in the convective zone, and leaves from the 5800 K surface, the photosphere. Above lie the chromosphere and the million-degree corona. With about 10% of its hydrogen usable, the Sun lasts about 10 billion years; it is halfway through.
 check:
@@ -21,7 +21,7 @@ The deeper you go, the more weight presses down, so the gas there must be hotter
 
 ## The fire in the core
 
-Only in the core is it hot enough for [[fusion-fission|fusion]]. Hydrogen nuclei, protons, crash together fast enough to overcome their electric repulsion. In a series of steps called the **proton-proton chain**, four protons end up as one helium nucleus:
+Only in the core is it hot enough for [[physics:fusion-fission|fusion]]. Hydrogen nuclei, protons, crash together fast enough to overcome their electric repulsion. In a series of steps called the **proton-proton chain**, four protons end up as one helium nucleus:
 
 $$4\ {}^{1}\text{H} \rightarrow {}^{4}\text{He} + \text{energy}$$
 
@@ -46,7 +46,7 @@ The energy's journey out takes a very long time.
 | core | fusion makes the energy |
 | radiative zone | light is absorbed and given out again countless times, zigzagging outward; estimates of the time this takes range from about 10,000 to over 100,000 years |
 | convective zone | the gas boils: hot blobs rise, cool and sink, like a pan of soup |
-| photosphere | the visible surface, 5800 K, where light finally escapes; it glows almost like a [[blackbody-radiation|blackbody]] |
+| photosphere | the visible surface, 5800 K, where light finally escapes; it glows almost like a [[physics:blackbody-radiation|blackbody]] |
 | chromosphere and corona | thin outer layers; the corona is strangely hot, over a million K |
 
 **Sunspots** are dark patches on the photosphere where strong magnetic fields block the boiling. They are about 4000 K, cooler than their surroundings, so they look dark by contrast. Their numbers rise and fall in an 11-year cycle.
@@ -60,11 +60,11 @@ title: Estimate the Sun's lifetime. It has $2.0 \times 10^{30}$ kg of mass; 10% 
 
 1. Mass turned into energy: $0.007 \times 0.1 \times 2.0 \times 10^{30} = 1.4 \times 10^{27}$ kg.
    why: 0.7% of the 10% that fuses.
-   uses: [fusion-fission]
+   uses: [physics:fusion-fission]
 
 2. Energy: $E = mc^2 = 1.4 \times 10^{27} \times 9 \times 10^{16} \approx 1.3 \times 10^{44}$ J.
    why: Mass becomes energy.
-   uses: [fusion-fission]
+   uses: [physics:fusion-fission]
 
 3. Time: $\dfrac{1.3 \times 10^{44}}{3.85 \times 10^{26}} \approx 3.3 \times 10^{17}$ s.
    why: Energy divided by power gives time.

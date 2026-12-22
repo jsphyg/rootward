@@ -35,7 +35,7 @@ About 90% of stars are on the {{main-sequence|main sequence}}. Along it, **mass*
 
 ## Size from light and temperature
 
-A star's luminosity is its surface area times the power from each square metre. By the [[blackbody-radiation|Stefan-Boltzmann law]], that power goes as $T^4$. So
+A star's luminosity is its surface area times the power from each square metre. By the [[physics:blackbody-radiation|Stefan-Boltzmann law]], that power goes as $T^4$. So
 
 $$L \propto R^2 T^4, \qquad \frac{R}{R_\odot} = \sqrt{\frac{L}{L_\odot}} \times \left(\frac{5800 \text{ K}}{T}\right)^2$$
 

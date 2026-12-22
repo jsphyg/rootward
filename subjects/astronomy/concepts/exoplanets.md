@@ -39,9 +39,9 @@ $$\text{fraction dimmed} = \left(\frac{R_{\text{planet}}}{R_{\text{star}}}\right
 | Jupiter (a tenth of the Sun's radius) | about 1% |
 | Earth (a hundredth of the Sun's radius) | about 0.008% |
 
-The depth gives the planet's **size**. The time between dips is its **year**, and [[keplers-laws|Kepler's third law]] then gives its **distance** from the star. Space telescopes like Kepler and TESS have found thousands of planets this way, by watching hundreds of thousands of stars at once.
+The depth gives the planet's **size**. The time between dips is its **year**, and [[physics:keplers-laws|Kepler's third law]] then gives its **distance** from the star. Space telescopes like Kepler and TESS have found thousands of planets this way, by watching hundreds of thousands of stars at once.
 
-*Notice: the two methods together are powerful. The wobble gives the mass, the transit gives the size, and mass over volume gives the [[density|density]], which shows whether the planet is rock or gas.*
+*Notice: the two methods together are powerful. The wobble gives the mass, the transit gives the size, and mass over volume gives the [[physics:density|density]], which shows whether the planet is rock or gas.*
 
 ## What has been found
 
@@ -62,7 +62,7 @@ title: A Sun-like star's light dips by 1% every 3 months. Find the planet's size
 
 3. Its year is 3 months, 0.25 years, so $a^3 = T^2 = 0.0625$ and $a = 0.0625^{1/3}$.
    why: Kepler's third law, for a star of one solar mass.
-   uses: [keplers-laws]
+   uses: [physics:keplers-laws]
 
 4. **A Jupiter-sized planet about 0.4 AU from its star**, about where Mercury is in our system.
    why: $0.0625^{1/3} \approx 0.40$.
