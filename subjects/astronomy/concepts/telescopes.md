@@ -37,6 +37,10 @@ radians. A wider aperture, or a shorter wavelength, gives finer detail.
 
 On the ground, the atmosphere's shimmering usually blurs images to about 1″, whatever the telescope's size. Modern telescopes fight this with **adaptive optics**: mirrors that flex hundreds of times a second to undo the blurring. Or the telescope is put in space.
 
+:::widget telescope
+caption: Each picture is 4″ wide, brightened so you can always see it. The rings are real: they come from light bending at the mirror's edge. The air is treated as a simple 1″ blur, which adaptive optics can beat.
+:::
+
 ## Magnification
 
 A telescope's magnification is $\dfrac{f_{\text{objective}}}{f_{\text{eyepiece}}}$, as on the [[physics:lenses|lenses]] page. You can change it by swapping eyepieces. But too much magnification just enlarges the blur. Without enough light and sharpness, magnifying more does not help.

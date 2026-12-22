@@ -35,6 +35,10 @@ In the early 1900s, astronomers at Harvard, led by Annie Jump Cannon and Cecilia
 
 A common memory aid: "Oh Be A Fine Girl/Guy, Kiss Me". Each class is split into ten steps, 0 to 9; the Sun is G2.
 
+:::widget star-color
+caption: Watch which dark lines appear as you heat the star. The curve follows Planck's law; the line strengths are a sketch of which lines are strong, not exact depths.
+:::
+
 ## What stars are made of
 
 The lines also reveal the elements present. In 1925, Cecilia Payne showed that the big differences between spectra are mostly due to temperature, not makeup, and that stars are overwhelmingly **hydrogen and helium**: about 73% and 25% by mass for the Sun, with everything else just 2%. This surprised everyone at the time; it is now one of the foundations of astronomy.

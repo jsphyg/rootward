@@ -21,6 +21,10 @@ check:
 | who can see it | only people in the Moon's small shadow | everyone on the night side of the Earth |
 | how long | totality lasts at most about 7 minutes | totality can last over an hour |
 
+:::widget eclipse
+caption: This is the view from one spot on Earth, drawn to scale in angle. The Moon's orbit is tilted about 5°, so most months it passes too high or too low and nothing happens.
+:::
+
 ## Solar eclipses
 
 At new moon, the Moon is between the Earth and Sun. If it lines up exactly, its shadow falls on the Earth. In the darkest part of the shadow, the Sun is completely covered: a **total** eclipse. The sky goes dark, stars come out, and the Sun's faint outer atmosphere, the corona, glows around the black Moon. Nearby, people see a **partial** eclipse, with a bite out of the Sun.

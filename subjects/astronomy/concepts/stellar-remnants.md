@@ -23,6 +23,10 @@ A star lives by balancing gravity against the pressure of its hot gas, as in [[t
 
 The "refusing to be squeezed" is a quantum effect: particles like electrons and neutrons cannot be packed into the same state, so they resist being crowded, however cold they are.
 
+:::widget collapse
+caption: Set the core's mass, then let go. The mass limits are rounded, and the upper limit for neutron stars is not known exactly.
+:::
+
 ## White dwarfs
 
 A Sun-like star ends by puffing off its outer layers, leaving its carbon and oxygen core: a {{white-dwarf|white dwarf}}. It has about 0.6 solar masses in a ball the size of the Earth.

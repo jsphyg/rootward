@@ -22,6 +22,10 @@ The [[physics:spectra|spectra]] page showed that each element makes lines at exa
 
 *Notice: both lines are shifted by about 1%. The pattern is the same; it has just slid to longer wavelengths.*
 
+:::widget doppler
+caption: Crests crowd together ahead of the star and spread out behind it. The waves are drawn with the speed exaggerated 5 times; the line positions use the exact formula.
+:::
+
 ## Measuring the shift
 
 The **redshift** z is the fractional change in wavelength:

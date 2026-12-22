@@ -24,6 +24,10 @@ The {{parallax|parallax angle}} p is half of the total shift: the angle that 1 A
 
 $$p \approx \frac{1 \text{ AU}}{d} \quad (\text{in radians})$$
 
+:::widget parallax
+caption: The top view is measured in arcseconds. The bottom view is not to scale: real stars are hundreds of thousands of times further away than the Earth is from the Sun.
+:::
+
 ## The parsec
 
 Astronomers chose a unit to make this neat. The {{parsec|parsec}} ("parallax arcsecond") is the distance at which 1 AU makes an angle of exactly 1″. Then

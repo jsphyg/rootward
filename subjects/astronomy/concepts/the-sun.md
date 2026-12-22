@@ -51,6 +51,10 @@ The energy's journey out takes a very long time.
 
 **Sunspots** are dark patches on the photosphere where strong magnetic fields block the boiling. They are about 4000 K, cooler than their surroundings, so they look dark by contrast. Their numbers rise and fall in an 11-year cycle.
 
+:::widget sun-walk
+caption: A flat cartoon with giant steps: halve the step and the trip takes about four times as many. Real steps are under a centimetre, so light takes tens of thousands of years instead of 2 seconds.
+:::
+
 ## How long it lasts
 
 Only the core, about a tenth of the Sun's hydrogen, gets hot enough to fuse. That fuel, burning at today's rate, lasts about **10 billion years**. The Sun is about 4.6 billion years old, so it is roughly halfway through its life.

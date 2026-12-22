@@ -30,6 +30,10 @@ So the oceans pile up in **two** bulges: one facing the Moon, one on the opposit
 
 The Moon moves along its orbit as the Earth turns, so the Earth takes about 24 hours 50 minutes to bring a place back under the Moon. High tides come about every **12 hours 25 minutes**, a little later each day.
 
+:::widget tides
+caption: Watch the town pass through two bulges a day. The bulges are hugely exaggerated; real coastlines change the timing and height a great deal.
+:::
+
 ## How big is the stretch?
 
 The difference in pull is tiny. The Moon's gravity at the Earth is about $3.3 \times 10^{-5}$ m/s², and it differs between the centre and the near side by only about $1.1 \times 10^{-6}$ m/s², about a ten-millionth of g. But it acts on whole oceans, and gives tides of about half a metre in open sea. Coastlines and bays funnel the water, and some places get tides over 10 m.

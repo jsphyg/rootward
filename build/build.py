@@ -767,6 +767,8 @@ def main():
         extra["moved"] = {"url": url, "ids": sorted(f.stem for f in (root / folder / "concepts").glob("*.md"))}
     if subj_hdr.get("carry"): extra["carry"] = str(subj_hdr["carry"])
     used_w = sorted({n for c in concepts for n, _ in c["_page"].widgets if n in widgets})
+    if used_w:  # widgets/_name.js is shared code for a subject's figures; it goes first
+        used_w = sorted(set(used_w) | {n for n in widgets if n.startswith("_")})
     data = {
         "subject": {"title": subj_hdr.get("title", "Learning Web"), "name": subj_hdr.get("name", ""), "subtitle": subj_hdr.get("subtitle", ""),
                     "start": start, "storage": subj_hdr.get("storage", "learning-web"),
