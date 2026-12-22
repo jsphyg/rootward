@@ -6,8 +6,8 @@ big: When a source of waves moves toward you, the waves bunch up and you hear a 
 recap: A moving source squashes the waves ahead of it and stretches those behind. For sound from a source moving at $v_s$, the frequency you hear is $f' = f\dfrac{v}{v - v_s}$ when it approaches and $f' = f\dfrac{v}{v + v_s}$ when it moves away, where v is the speed of sound. For light, a receding source is redshifted and an approaching one blueshifted, with $\dfrac{\Delta\lambda}{\lambda} \approx \dfrac{v}{c}$ for speeds well below light's.
 check:
   q: An ambulance's siren sounds at 700 Hz. It drives toward you at 20 m/s, and sound travels at 340 m/s. What frequency do you hear?
-  options: ["about 744 Hz", "about 661 Hz", "720 Hz", "700 Hz"]
-  answer: 0
+  options: ["about 661 Hz", "720 Hz", "700 Hz", "about 744 Hz"]
+  answer: 3
   why: Approaching: $f' = 700 \times \frac{340}{340 - 20} = 700 \times \frac{340}{320} \approx 744$ Hz. 661 Hz is what you hear once it has passed and is moving away. 720 Hz just adds the speed to the frequency, which mixes up different units. 700 Hz is what the crew in the ambulance hear.
 ---
 

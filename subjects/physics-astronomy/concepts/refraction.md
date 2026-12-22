@@ -6,8 +6,8 @@ big: Light slows down in glass and water, and when it crosses into them at an an
 recap: A material's refractive index is $n = \dfrac{c}{v}$, how many times slower light is in it than in a vacuum. Crossing a boundary at an angle, light bends: Snell's law, $n_1\sin\theta_1 = n_2\sin\theta_2$, angles from the normal. Entering a slower material it bends toward the normal; leaving, away. Going from slow to fast, beyond the critical angle $\sin\theta_c = \dfrac{n_2}{n_1}$, all the light reflects back: total internal reflection. Different colours bend by slightly different amounts, which splits white light into a rainbow.
 check:
   q: Light goes from air into glass ($n = 1.5$) at 30° to the normal. At what angle to the normal does it travel in the glass?
-  options: ["about 19.5°", "about 48.6°", "45°", "30°"]
-  answer: 0
+  options: ["about 48.6°", "45°", "about 19.5°", "30°"]
+  answer: 2
   why: $1 \times \sin 30° = 1.5 \sin\theta_2$, so $\sin\theta_2 = \frac{0.5}{1.5} \approx 0.333$ and $\theta_2 \approx 19.5°$. 48.6° multiplies by 1.5 instead of dividing, bending the wrong way. 45° multiplies the angle itself by 1.5; Snell's law works with the sines. 30° would mean no bending.
 ---
 

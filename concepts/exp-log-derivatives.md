@@ -6,8 +6,8 @@ big: The function $e^x$ is its own derivative. Its slope at every point equals i
 recap: $(e^x)' = e^x$ and $(\ln x)' = \dfrac{1}{x}$. For any other base, $(b^x)' = b^x \ln b$ and $(\log_b x)' = \dfrac{1}{x \ln b}$. The extra $\ln b$ is why calculus prefers base e, where $\ln e = 1$.
 check:
   q: What is the slope of $y = \ln x$ at $x = 5$?
-  options: ["$\tfrac{1}{5}$", "$\ln 5$", "5", "$e^5$"]
-  answer: 0
+  options: ["$\ln 5$", "5", "$\tfrac{1}{5}$", "$e^5$"]
+  answer: 2
   why: The derivative of $\ln x$ is $\tfrac{1}{x}$, so at $x = 5$ the slope is $\tfrac{1}{5}$. $\ln 5$ is the height of the curve there, not its slope. 5 and $e^5$ come from mixing up $\ln x$ with $e^x$, whose slope equals its height.
 ---
 

@@ -6,8 +6,8 @@ big: The eastern half of the Roman Empire survived the fall of the west and last
 recap: The Byzantine Empire was the eastern Roman Empire, which survived after the west fell in 476. Ruled from Constantinople, it spoke Greek and followed Orthodox Christianity. Under Justinian in the 500s it collected Roman law and built the Hagia Sophia. It slowly lost land to Arabs, Turks and western crusaders, and fell to the Ottoman Turks in 1453. It passed Greek learning, Roman law and Orthodox Christianity on to Russia, the Balkans and western Europe.
 check:
   q: What was the Byzantine Empire?
-  options: ["The eastern half of the Roman Empire, which survived until 1453.", "A Germanic kingdom that replaced Rome in the west.", "An Arab empire based in Baghdad.", "The first empire of ancient Greece."]
-  answer: 0
+  options: ["A Germanic kingdom that replaced Rome in the west.", "An Arab empire based in Baghdad.", "The eastern half of the Roman Empire, which survived until 1453.", "The first empire of ancient Greece."]
+  answer: 2
   why: The Byzantine Empire was the continuation of the Roman Empire in the east, ruled from Constantinople. The Germanic kingdoms took over the west, Baghdad was the capital of the Abbasid caliphs, and ancient Greece came many centuries earlier.
 ---
 

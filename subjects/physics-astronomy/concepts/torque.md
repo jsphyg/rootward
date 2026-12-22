@@ -6,8 +6,8 @@ big: How strongly a force turns something depends on the force and on how far fr
 recap: Torque is $\tau = rF\sin\theta$, where r is the distance from the pivot to where the force acts and θ is the angle between the force and that line. When the force is at right angles, $\tau = rF$. The unit is the newton-metre, N·m. A longer handle gives more torque for the same force; a force pointed straight at the pivot gives none.
 check:
   q: You pull with 20 N at right angles on the end of a spanner 0.3 m long. What torque do you apply to the bolt?
-  options: ["6 N·m", "66.7 N·m", "0.015 N·m", "20.3 N·m"]
-  answer: 0
+  options: ["66.7 N·m", "0.015 N·m", "20.3 N·m", "6 N·m"]
+  answer: 3
   why: $\tau = rF = 0.3 \times 20 = 6$ N·m. 66.7 divides the force by the length. 0.015 divides the length by the force. 20.3 adds them.
 ---
 

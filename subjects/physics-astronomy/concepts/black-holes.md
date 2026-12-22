@@ -6,8 +6,8 @@ big: A black hole is a region where matter is squeezed so small that its escape 
 recap: Set the escape velocity $\sqrt{2GM/R}$ equal to c, and you get the Schwarzschild radius $R_s = \dfrac{2GM}{c^2}$, about 3 km per solar mass. Anything squeezed inside it becomes a black hole, and its surface, the event horizon, is a point of no return. In general relativity, the black hole is spacetime curved so steeply that every path leads inward. Stellar black holes, a few to tens of solar masses, form when cores over about 3 solar masses collapse. Supermassive black holes, millions to billions of solar masses, sit at the centres of galaxies, including ours. We find them by their effects: stars and gas orbiting them, hot glowing discs, gravitational waves, and images of their shadows. Far from a black hole, its gravity is just that of its mass.
 check:
   q: What is the Schwarzschild radius of a black hole of 10 solar masses?
-  options: ["about 30 km", "about 3 km", "about 300 km", "about 10 km"]
-  answer: 0
+  options: ["about 3 km", "about 30 km", "about 300 km", "about 10 km"]
+  answer: 1
   why: $R_s$ grows in step with mass, about 3 km per solar mass, so 10 solar masses gives about 30 km. 3 km is for 1 solar mass. 300 km uses 100 solar masses, or squares the 10. 10 km takes 1 km per solar mass.
 ---
 

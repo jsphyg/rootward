@@ -6,8 +6,8 @@ big: Heat and work are both ways of moving energy; the total is always kept (fir
 recap: First law: $\Delta U = Q - W$. The change in a system's internal energy equals the heat put in minus the work it does. Second law: heat flows by itself only from hotter to colder, and no heat engine can turn all its heat into work. Its efficiency (work out ÷ heat in) can be at most $1 - \dfrac{T_{\text{cold}}}{T_{\text{hot}}}$, in kelvin. Third law: absolute zero can never quite be reached.
 check:
   q: An engine runs between a hot side at 327°C and a cold side at 27°C. What is the highest efficiency it could possibly have?
-  options: ["50%", "about 92%", "100%, if it is well built", "200%"]
-  answer: 0
+  options: ["about 92%", "100%, if it is well built", "200%", "50%"]
+  answer: 3
   why: In kelvin, the temperatures are 600 K and 300 K: $1 - \frac{300}{600} = 0.5$, so 50%. About 92% uses Celsius, $1 - \frac{27}{327}$, but the limit needs kelvin. 100% is impossible by the second law, however good the engine. More than 100% would make energy from nothing.
 ---
 

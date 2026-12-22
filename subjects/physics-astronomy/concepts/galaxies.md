@@ -6,8 +6,8 @@ big: The Milky Way is one of hundreds of billions of galaxies, each a vast syste
 recap: Until the 1920s, many astronomers thought the Milky Way was the whole universe. In 1924, Edwin Hubble found pulsing stars of known luminosity in the Andromeda "nebula" and showed it was about 2.5 million light-years away: a separate galaxy. Galaxies come in three main shapes: spirals (flat discs with arms and young stars), ellipticals (smooth balls of old stars with little gas) and irregulars. Galaxies gather into groups and clusters; ours, the Local Group, has the Milky Way, Andromeda and dozens of small galaxies. Collisions reshape them: Andromeda and the Milky Way will merge in about 4 to 5 billion years. The observable universe holds hundreds of billions of galaxies or more. Looking far away is looking back in time.
 check:
   q: How did Edwin Hubble show that Andromeda is a separate galaxy?
-  options: ["He measured its distance using stars of known luminosity", "He saw its spiral arms", "He measured its parallax", "He found it was made of gas"]
-  answer: 0
+  options: ["He saw its spiral arms", "He measured its parallax", "He found it was made of gas", "He measured its distance using stars of known luminosity"]
+  answer: 3
   why: Hubble found pulsing stars whose luminosity is known from their pulse rate. Comparing that with how bright they looked gave a distance far beyond the Milky Way. Spiral arms had been seen before, but did not settle how far away it was. Its parallax is far too small to measure. It is made of stars, not just gas.
 ---
 

@@ -6,8 +6,8 @@ big: Eight planets orbit the Sun: four small rocky ones close in, and four giant
 recap: The solar system has the Sun, eight planets, their moons, dwarf planets like Pluto, and countless asteroids and comets. The inner planets (Mercury, Venus, Earth, Mars) are small and rocky. The outer planets (Jupiter, Saturn, Uranus, Neptune) are giants: Jupiter and Saturn mostly hydrogen and helium, Uranus and Neptune rich in ices. The asteroid belt lies between Mars and Jupiter; beyond Neptune is the Kuiper belt. Every planet obeys Kepler's third law, $T^2 = a^3$ in years and AU.
 check:
   q: Neptune is 30.1 AU from the Sun. About how long is its year?
-  options: ["about 165 years", "about 30 years", "about 900 years", "about 5.5 years"]
-  answer: 0
+  options: ["about 30 years", "about 900 years", "about 5.5 years", "about 165 years"]
+  answer: 3
   why: Kepler's third law: $T = \sqrt{a^3} = \sqrt{30.1^3} \approx \sqrt{27{,}300} \approx 165$ years. 30 assumes the period equals the distance. 900 squares the distance instead. 5.5 is just the square root of 30.
 ---
 

@@ -6,8 +6,8 @@ big: A stretched or squashed spring stores energy, $\tfrac{1}{2}kx^2$, because t
 recap: A spring stretched or squashed by x stores elastic potential energy $E = \tfrac{1}{2}kx^2$. The half appears because the force grows from 0 up to $kx$, so the average force is $\tfrac{1}{2}kx$. On a force-stretch graph, the energy is the area of the triangle under the line. Double the stretch and the energy goes up four times.
 check:
   q: A spring with $k = 200$ N/m is stretched by 0.1 m. How much energy does it store?
-  options: ["1 J", "2 J", "20 J", "10 J"]
-  answer: 0
+  options: ["2 J", "1 J", "20 J", "10 J"]
+  answer: 1
   why: $E = \tfrac{1}{2}kx^2 = \tfrac{1}{2} \times 200 \times 0.01 = 1$ J. 2 J leaves out the half. 20 J is $kx$, which is the force in newtons, not an energy. 10 J is $\tfrac{1}{2}kx$, which forgets to square the stretch.
 ---
 

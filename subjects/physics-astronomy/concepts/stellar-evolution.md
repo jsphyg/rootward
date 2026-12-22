@@ -6,8 +6,8 @@ big: A star's mass decides its whole life: heavy stars burn their fuel fast and 
 recap: On the main sequence, luminosity rises steeply with mass, roughly $L \propto M^{3.5}$, so the lifetime $t \propto \dfrac{M}{L} \propto M^{-2.5}$; the Sun's is 10 billion years. When the core's hydrogen runs out, the core shrinks and heats, hydrogen fuses in a shell around it, and the outer layers swell and cool: a red giant. The core then fuses helium into carbon at about 100 million K. A star like the Sun ends by puffing off its outer layers as a planetary nebula, leaving a white dwarf. A star over about 8 solar masses fuses heavier and heavier elements up to iron, then its core collapses and it explodes as a supernova. Stars make almost every element heavier than helium.
 check:
   q: A star has 4 times the Sun's mass. Roughly how long is its main sequence life? (The Sun's is 10 billion years.)
-  options: ["about 300 million years", "about 40 billion years", "about 2.5 billion years", "about 10 billion years"]
-  answer: 0
+  options: ["about 40 billion years", "about 300 million years", "about 2.5 billion years", "about 10 billion years"]
+  answer: 1
   why: Lifetime goes as $M^{-2.5}$: $4^{-2.5} = \frac{1}{32}$, and $\frac{10 \text{ billion}}{32} \approx 300$ million years. 40 billion assumes more fuel means a longer life, forgetting the much faster burning. 2.5 billion divides by 4, as if luminosity rose only in step with mass. 10 billion ignores mass entirely.
 ---
 

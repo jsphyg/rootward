@@ -6,8 +6,8 @@ big: Scientific notation writes any number as a number between 1 and 10 times a 
 recap: A number in scientific notation looks like $a \times 10^n$, where a is at least 1 and less than 10. A positive n means a big number ($3 \times 10^4 = 30{,}000$). A negative n means a small one ($3 \times 10^{-4} = 0.0003$). To multiply, multiply the front numbers and add the powers.
 check:
   q: Write $0.00045$ in scientific notation.
-  options: ["$4.5 \times 10^{-4}$", "$4.5 \times 10^{4}$", "$4.5 \times 10^{-3}$", "$4.5 \times 10^{-5}$"]
-  answer: 0
+  options: ["$4.5 \times 10^{4}$", "$4.5 \times 10^{-3}$", "$4.5 \times 10^{-5}$", "$4.5 \times 10^{-4}$"]
+  answer: 3
   why: To turn 0.00045 into 4.5, the decimal point moves 4 places to the right. The number is small, so the power is negative: $4.5 \times 10^{-4}$. $10^{4}$ would make it 45,000, a big number. $10^{-3}$ and $10^{-5}$ come from counting the places wrong: count the jumps the point makes, not the zeros.
 ---
 

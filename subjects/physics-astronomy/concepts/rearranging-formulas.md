@@ -6,8 +6,8 @@ big: To find an unknown, undo what was done to it, one step at a time, and alway
 recap: To solve for a letter, undo each thing done to it, last step first, doing the same to both sides. For example, $v = \dfrac{d}{t}$ becomes $d = vt$ (multiply both sides by t), and then $t = \dfrac{d}{v}$ (divide both sides by v).
 check:
   q: Solve $v = \dfrac{d}{t}$ for t.
-  options: ["$t = \dfrac{d}{v}$", "$t = \dfrac{v}{d}$", "$t = vd$", "$t = d - v$"]
-  answer: 0
+  options: ["$t = \dfrac{v}{d}$", "$t = \dfrac{d}{v}$", "$t = vd$", "$t = d - v$"]
+  answer: 1
   why: Multiply both sides by t to get $vt = d$, then divide both sides by v to get $t = \dfrac{d}{v}$. Check with numbers: 100 metres in 20 seconds is 5 metres per second, and $\frac{100}{5} = 20$. $\dfrac{v}{d}$ is upside down. $vd$ multiplies when it should divide. $d - v$ undoes a division with a subtraction.
 ---
 

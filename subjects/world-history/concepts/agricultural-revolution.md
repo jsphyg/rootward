@@ -6,8 +6,8 @@ big: About 12,000 years ago people began to grow crops and raise animals, and th
 recap: Starting about 10,000 BCE in southwest Asia, and soon after in several other places on its own, people began to farm. Farming fed more people from less land, so people settled in villages, populations grew, and some food could be stored as a surplus.
 check:
   q: Why is the change to farming called a revolution, even though it took thousands of years?
-  options: ["It changed almost everything about how people lived.", "It happened suddenly, within a single lifetime.", "It began with an uprising against hunters.", "It spread from one village to the whole world."]
-  answer: 0
+  options: ["It happened suddenly, within a single lifetime.", "It began with an uprising against hunters.", "It spread from one village to the whole world.", "It changed almost everything about how people lived."]
+  answer: 3
   why: "Revolution" here means a total change, not a fast one. Farming changed where people lived, how many there were, what they owned and how they were organized. It was not sudden or violent, and it began separately in several places rather than spreading from one.
 ---
 

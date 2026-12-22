@@ -6,8 +6,8 @@ big: Forces always come in pairs: if one object pushes or pulls on another, the 
 recap: Newton's third law: when A exerts a force on B, B exerts a force on A that is equal in size and opposite in direction. The two forces act on different objects, so they never cancel each other out. Walking, swimming and rockets all work by pushing something backward and being pushed forward.
 check:
   q: A big truck crashes into a small car. Compared with the force of the truck on the car, the force of the car on the truck is
-  options: ["equal in size", "smaller", "larger", "zero"]
-  answer: 0
+  options: ["smaller", "larger", "equal in size", "zero"]
+  answer: 2
   why: The two forces are a third-law pair, so they are always equal in size and opposite in direction. The car is damaged more because it has less mass, so the same force changes its motion more, not because it is pushed harder. "Smaller" is the common belief. "Zero" would mean the truck feels nothing, but trucks get dented too.
 ---
 

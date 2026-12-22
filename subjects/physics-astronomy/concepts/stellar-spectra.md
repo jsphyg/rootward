@@ -6,8 +6,8 @@ big: A star's colour gives its surface temperature, and the dark lines in its sp
 recap: A star's light is close to a blackbody spectrum, so its colour and peak wavelength give its surface temperature by Wien's law. Its outer layers make absorption lines, which reveal the elements present and also depend strongly on temperature. Stars are sorted into spectral classes O, B, A, F, G, K, M, from about 40,000 K (blue) down to about 3000 K (red). The Sun is a G star at 5800 K. Almost all stars are mostly hydrogen and helium.
 check:
   q: Which spectral class has the hottest stars?
-  options: ["O", "M", "G", "A"]
-  answer: 0
+  options: ["M", "G", "O", "A"]
+  answer: 2
   why: The classes run O, B, A, F, G, K, M from hottest to coolest, so O stars are hottest, over 30,000 K and blue. M stars are the coolest and red. G stars, like the Sun, are in the middle. A stars are hot, about 10,000 K, but not the hottest.
 ---
 

@@ -6,8 +6,8 @@ big: The Moon pulls harder on the near side of the Earth than on the far side; t
 recap: Tides come from the difference in the Moon's gravity across the Earth. The near side is pulled more than the Earth's centre, and the centre more than the far side, so the Earth is stretched along the Earth-Moon line, making two ocean bulges. As the Earth turns, a place passes through both bulges: two high tides about every 24 h 50 min. The Sun adds a tide about half as strong. When Sun and Moon line up (new and full moon), tides are biggest (spring tides); at quarter moons they are smallest (neap tides).
 check:
   q: Why are there two high tides a day rather than one?
-  options: ["The Moon stretches the Earth, making a bulge on the side facing it and another on the opposite side", "The Sun makes one high tide and the Moon the other", "The Earth's spin throws water out on one side", "The Moon goes round the Earth twice a day"]
-  answer: 0
+  options: ["The Sun makes one high tide and the Moon the other", "The Earth's spin throws water out on one side", "The Moon stretches the Earth, making a bulge on the side facing it and another on the opposite side", "The Moon goes round the Earth twice a day"]
+  answer: 2
   why: The near side is pulled toward the Moon more than the Earth's centre is, and the centre more than the far side, so the oceans bulge both toward and away from the Moon. The Sun's tide adds to the same two bulges; it does not make a separate one. The spin moves places through the bulges but does not cause them. The Moon orbits once a month, not twice a day.
 ---
 

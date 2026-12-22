@@ -6,8 +6,8 @@ big: From 1791 to 1804, enslaved people in the French colony of Saint-Domingue r
 recap: Saint-Domingue, today's Haiti, was France's richest colony, where about half a million enslaved Africans grew sugar and coffee. Inspired partly by the French Revolution's talk of rights, they revolted in 1791. Led by Toussaint Louverture, a formerly enslaved man, they won freedom, and France abolished slavery in 1794. When Napoleon tried to restore slavery, his army was defeated. In 1804 Jean-Jacques Dessalines declared Haiti independent. It was the only successful revolt of enslaved people to found a country.
 check:
   q: What made the Haitian Revolution unique?
-  options: ["It was the only revolt by enslaved people that created an independent country.", "It was the first revolution in the Americas.", "It was led by French nobles.", "It made Haiti part of Spain."]
-  answer: 0
+  options: ["It was the first revolution in the Americas.", "It was the only revolt by enslaved people that created an independent country.", "It was led by French nobles.", "It made Haiti part of Spain."]
+  answer: 1
   why: Enslaved people revolted many times in history, but only in Haiti did they defeat their masters and European armies and found their own nation. The American Revolution came earlier, and Haiti's leaders were formerly enslaved people, not nobles.
 ---
 

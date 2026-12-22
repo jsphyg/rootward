@@ -6,8 +6,8 @@ big: After Rome fell, western Europe broke into small kingdoms where power reste
 recap: After the western Roman Empire fell, western Europe split into small kingdoms, often attacked by Vikings and other raiders. Kings gave land to lords in return for military service, and lords did the same for knights. Most people were peasants, many of them serfs bound to a lord's manor. The Roman Catholic Church, led by the pope, was the one institution that reached everywhere and kept learning alive in monasteries. Historians call this period the Middle Ages, from about 500 to 1500.
 check:
   q: What was the basic deal at the heart of feudalism?
-  options: ["A lord gave land to a vassal, and the vassal promised loyalty and military service.", "Peasants elected their lords every year.", "The king paid every soldier a salary from taxes.", "Merchants ruled cities and hired armies."]
-  answer: 0
+  options: ["Peasants elected their lords every year.", "A lord gave land to a vassal, and the vassal promised loyalty and military service.", "The king paid every soldier a salary from taxes.", "Merchants ruled cities and hired armies."]
+  answer: 1
   why: Feudalism was built on land in exchange for service. Kings had little money for salaries, so they paid in land. Peasants did not elect their lords, and merchant-run cities came later.
 ---
 

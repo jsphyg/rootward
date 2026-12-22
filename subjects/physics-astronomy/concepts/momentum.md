@@ -6,8 +6,8 @@ big: Momentum is mass times velocity, a measure of how hard a moving object is t
 recap: Momentum is $p = mv$, in kg·m/s. It is a vector, pointing the way the object moves, so direction matters: take one direction as positive. Newton's second law can be written $F = \dfrac{\Delta p}{\Delta t}$: the net force equals the rate of change of momentum. A bounce changes momentum more than a stop, because the direction reverses.
 check:
   q: A 0.5 kg ball moves at 4 m/s. What is its momentum?
-  options: ["2 kg·m/s", "8 kg·m/s", "4 kg·m/s", "0.125 kg·m/s"]
-  answer: 0
+  options: ["8 kg·m/s", "2 kg·m/s", "4 kg·m/s", "0.125 kg·m/s"]
+  answer: 1
   why: $p = mv = 0.5 \times 4 = 2$ kg·m/s. 8 multiplies the mass by the speed squared. 4 is the kinetic energy in joules, $\tfrac{1}{2}mv^2$. 0.125 divides the mass by the speed.
 ---
 

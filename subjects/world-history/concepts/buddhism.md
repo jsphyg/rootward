@@ -6,8 +6,8 @@ big: Buddhism began in India around 500 BCE with the teachings of Siddhartha Gau
 recap: Buddhism was founded in northern India around 500 BCE by Siddhartha Gautama, called the Buddha, "the awakened one". He taught that life involves suffering caused by craving, and that following the Eightfold Path leads to nirvana, the end of suffering and of rebirth. Buddhism rejected caste and spread across Asia.
 check:
   q: According to the Buddha, what causes suffering?
-  options: ["Craving and attachment: wanting things to be other than they are", "Bad luck sent by the gods", "Being born into a low caste", "Not making enough sacrifices at the temple"]
-  answer: 0
+  options: ["Bad luck sent by the gods", "Being born into a low caste", "Not making enough sacrifices at the temple", "Craving and attachment: wanting things to be other than they are"]
+  answer: 3
   why: The Buddha taught that suffering comes from craving and clinging to things that do not last. He rejected the idea that caste or rituals decide a person's fate. That is the second of his Four Noble Truths.
 ---
 

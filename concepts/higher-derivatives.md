@@ -6,8 +6,8 @@ big: The derivative is itself a function, so you can take its derivative too. Th
 recap: The second derivative, $f''(x)$ or $\dfrac{d^2y}{dx^2}$, is the derivative of $f'(x)$. It measures how quickly the slope changes. If $f'' > 0$, the slope is increasing and the curve bends upward. If $f'' < 0$, it bends downward. If position is $s(t)$, then $s'(t)$ is velocity and $s''(t)$ is acceleration. You can keep going: $f'''$, $f^{(4)}$, and so on.
 check:
   q: If $f(x) = x^3$, what is $f''(x)$?
-  options: ["$6x$", "$3x^2$", "$6$"]
-  answer: 0
+  options: ["$3x^2$", "$6x$", "$6$"]
+  answer: 1
   why: First derivative: $f'(x) = 3x^2$. Take the derivative again: $f''(x) = 3 \cdot 2x = 6x$. $3x^2$ stops after one step. $6$ goes one step too far: it is the third derivative.
 ---
 

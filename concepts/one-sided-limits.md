@@ -6,8 +6,8 @@ big: A one-sided limit looks at just one side. It asks where the output heads as
 recap: $\displaystyle\lim_{x \to a^-} f(x)$ is where $f(x)$ heads as x approaches a from the left (from smaller numbers). $\displaystyle\lim_{x \to a^+} f(x)$ is the same from the right. The ordinary limit exists only when both sides exist and are equal.
 check:
   q: Let $f(x) = x + 1$ for $x < 2$, and $f(x) = 2x + 1$ for $x \geq 2$. What is $\displaystyle\lim_{x \to 2^-} f(x)$?
-  options: ["3", "5", "It does not exist"]
-  answer: 0
+  options: ["5", "3", "It does not exist"]
+  answer: 1
   why: The small minus means "from the left", so only inputs below 2 count. There the rule is $x + 1$, which heads to $2 + 1 = 3$. 5 is the limit from the right, and also $f(2)$, but neither is on the left side. "Does not exist" is true of the two-sided limit, because the sides disagree, but each one-sided limit exists on its own.
 ---
 

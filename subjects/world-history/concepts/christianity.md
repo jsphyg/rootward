@@ -6,8 +6,8 @@ big: Christianity began as a movement within Judaism, following Jesus of Nazaret
 recap: Christianity grew from the teachings of Jesus, a Jewish teacher in Roman-ruled Judea who was crucified around 30 CE. His followers believed he rose from the dead and was the Messiah, or Christ. Spread by missionaries such as Paul along Roman roads, it was at first persecuted, then legalized by Constantine in 313 and made Rome's official religion in 380.
 check:
   q: How did Christianity go from a persecuted faith to the official religion of Rome?
-  options: ["Emperor Constantine legalized and favored it, and a later emperor made it official in 380.", "Jesus became the Roman emperor.", "Rome conquered a Christian kingdom.", "It was the official religion from the start."]
-  answer: 0
+  options: ["Jesus became the Roman emperor.", "Emperor Constantine legalized and favored it, and a later emperor made it official in 380.", "Rome conquered a Christian kingdom.", "It was the official religion from the start."]
+  answer: 1
   why: Christians were persecuted at times for nearly three centuries. Constantine legalized Christianity in 313 and favored it, and Emperor Theodosius made it the official religion in 380. Jesus was executed by Roman authorities, and no Christian kingdom existed for Rome to conquer.
 ---
 

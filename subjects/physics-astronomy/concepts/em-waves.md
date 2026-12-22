@@ -6,8 +6,8 @@ big: A changing magnetic field makes an electric field, and a changing electric 
 recap: An electromagnetic wave is linked electric and magnetic fields, each changing and so creating the other, at right angles to each other and to the direction of travel (a transverse wave). It needs no material, so it crosses empty space. In a vacuum all electromagnetic waves travel at $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \approx 3.00 \times 10^8$ m/s, and $c = f\lambda$. Light, radio, X-rays and the rest are all this same kind of wave.
 check:
   q: In empty space, how does the speed of a radio wave compare with the speed of visible light?
-  options: ["They are the same", "Radio is faster, because its waves are longer", "Light is faster, because its frequency is higher", "Radio waves cannot travel through empty space"]
-  answer: 0
+  options: ["Radio is faster, because its waves are longer", "Light is faster, because its frequency is higher", "They are the same", "Radio waves cannot travel through empty space"]
+  answer: 2
   why: All electromagnetic waves travel at c in a vacuum, about $3 \times 10^8$ m/s, whatever their frequency. Longer wavelength just means lower frequency, with $f\lambda$ the same. Radio waves cross space easily; that is how we talk to spacecraft.
 ---
 

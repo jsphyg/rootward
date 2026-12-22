@@ -6,8 +6,8 @@ big: When objects push on each other with no outside force, the total momentum o
 recap: With no net outside force, the total momentum of a group of objects stays the same: total before = total after. It follows from the third law: the objects push on each other with equal and opposite forces for the same time, so their momentum changes cancel. If everything starts at rest, the total is zero, so the pieces fly apart with momenta that are equal and opposite.
 check:
   q: Two skaters stand still on ice, 60 kg and 40 kg. They push apart. The 60 kg skater moves off at 2 m/s. What does the 40 kg skater do?
-  options: ["3 m/s the other way", "2 m/s the other way", "1.33 m/s the other way", "3 m/s the same way"]
-  answer: 0
+  options: ["2 m/s the other way", "1.33 m/s the other way", "3 m/s the other way", "3 m/s the same way"]
+  answer: 2
   why: The total momentum starts at 0, so it stays 0: $60 \times 2 = 120$, and the other skater needs $-120$: $v = \dfrac{120}{40} = 3$ m/s the opposite way. 2 m/s assumes equal speeds, but the lighter skater moves faster. 1.33 m/s divides the wrong way round, $\frac{40 \times 2}{60}$. "The same way" would make the total 240, not 0.
 ---
 

@@ -6,8 +6,8 @@ big: The Earth spins once a day, making the Sun and stars seem to wheel across t
 recap: The Earth spins on its axis, so the whole sky seems to turn around us, 360° in a day, or 15° every hour, around points above the Earth's poles. The star Polaris sits close to the north pole of the sky, at an altitude equal to your latitude. As the Earth orbits the Sun, the Sun appears to move about 1° per day against the stars, so each star rises about 4 minutes earlier each night, and different constellations are up at night in different seasons.
 check:
   q: How many degrees does the sky appear to turn in one hour?
-  options: ["15°", "1°", "24°", "60°"]
-  answer: 0
+  options: ["1°", "24°", "15°", "60°"]
+  answer: 2
   why: The sky turns a full 360° in about 24 hours, and $360 \div 24 = 15°$ per hour. 1° is how far the Sun drifts against the stars in a day. 24 is the number of hours. 60 is the number of minutes in an hour.
 ---
 

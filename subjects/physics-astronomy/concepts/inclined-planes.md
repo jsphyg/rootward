@@ -6,8 +6,8 @@ big: On a slope, split an object's weight into a part that pulls it down the slo
 recap: On a slope at angle θ, the weight mg splits into $mg\sin\theta$ down the slope and $mg\cos\theta$ into the slope. The normal force is $N = mg\cos\theta$. With no friction, the acceleration down the slope is $g\sin\theta$. With sliding friction, $a = g(\sin\theta - \mu_k\cos\theta)$.
 check:
   q: A 10 kg box sits on a smooth 30° slope. How big is the part of its weight that pulls it down the slope?
-  options: ["49 N", "84.9 N", "98 N", "0 N"]
-  answer: 0
+  options: ["84.9 N", "49 N", "98 N", "0 N"]
+  answer: 1
   why: The part along the slope is $mg\sin\theta = 98 \times \sin 30° = 98 \times 0.5 = 49$ N. 84.9 N is $mg\cos 30°$, the part pressing into the slope. 98 N is the whole weight, which points straight down, not along the slope. 0 N would mean the box has no reason to slide, which is only true on flat ground.
 ---
 

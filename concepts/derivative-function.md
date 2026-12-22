@@ -6,8 +6,8 @@ big: The derivative is a function of its own. Give it any input x, and it gives 
 recap: $f'(x)$ takes an input x and returns the slope of f there. Where f rises, $f'$ is positive. Where f falls, $f'$ is negative. Where f is flat, as at a peak or a valley, $f' = 0$. It is also written $\dfrac{dy}{dx}$.
 check:
   q: For $f(x) = x^2$, the derivative is $f'(x) = 2x$. What is $f'(-3)$?
-  options: ["$-6$", "9", "6"]
-  answer: 0
+  options: ["9", "6", "$-6$"]
+  answer: 2
   why: Put $-3$ into the derivative, not into f: $f'(-3) = 2 \cdot (-3) = -6$. The curve is falling there, so the slope is negative. 9 is $f(-3)$, the height, not the slope. 6 drops the minus sign.
 ---
 

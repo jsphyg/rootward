@@ -6,8 +6,8 @@ big: The solar system formed about 4.6 billion years ago from a collapsing, spin
 recap: A cloud of gas and dust collapsed under its own gravity. Conservation of angular momentum made it spin faster as it shrank, and it flattened into a spinning disc, which is why the planets orbit in one plane and one direction. The Sun formed in the hot, dense centre. In the disc, dust stuck together into planetesimals, then planets. Inside the frost line, about 3 AU, only rock and metal could stay solid, making small rocky planets; beyond it, ice was plentiful too, and giant cores grew big enough to grab hydrogen and helium gas. Radioactive dating of meteorites gives the age: 4.6 billion years.
 check:
   q: Why do all the planets orbit the Sun in nearly the same flat plane and the same direction?
-  options: ["They formed from one spinning disc of gas and dust", "The Sun's gravity pulls them into a plane", "They were captured one by one from space", "Kepler's laws require it"]
-  answer: 0
+  options: ["The Sun's gravity pulls them into a plane", "They were captured one by one from space", "They formed from one spinning disc of gas and dust", "Kepler's laws require it"]
+  answer: 2
   why: The collapsing cloud spun faster as it shrank and flattened into a disc; planets formed in that disc and kept its spin. The Sun's gravity pulls toward its centre and does not prefer any plane. Captured planets would orbit at random tilts and directions. Kepler's laws describe orbits in any plane.
 ---
 

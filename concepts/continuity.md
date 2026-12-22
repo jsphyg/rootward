@@ -6,8 +6,8 @@ big: A function is continuous at a point if its graph has no break there. You co
 recap: f is {{continuous|continuous}} at a when $\displaystyle\lim_{x \to a} f(x) = f(a)$. That needs three things: f has a value at a, f has a limit at a, and the two are equal. Polynomials, roots, exponentials, logs, sine and cosine are continuous wherever they are defined.
 check:
   q: Which of these functions is continuous at $x = 1$?
-  options: ["$x^2 + 1$", "$\dfrac{x^2 - 1}{x - 1}$", "$\dfrac{1}{x - 1}$"]
-  answer: 0
+  options: ["$\dfrac{x^2 - 1}{x - 1}$", "$\dfrac{1}{x - 1}$", "$x^2 + 1$"]
+  answer: 2
   why: $x^2 + 1$ is a polynomial, so its limit at 1 is its value, 2. $\dfrac{x^2 - 1}{x - 1}$ has a limit of 2 at 1, but no value there ($0 \div 0$), so its graph has a hole. $\dfrac{1}{x - 1}$ has no value at 1 and blows up on both sides.
 ---
 

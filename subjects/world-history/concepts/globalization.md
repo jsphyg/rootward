@@ -6,8 +6,8 @@ big: Since the end of the Cold War, trade, investment, technology and travel hav
 recap: Globalization is the growing connection of the world's economies, cultures and peoples. After 1991, almost every country joined the world market economy. Container ships and cheap transport, the internet and mobile phones, and trade agreements such as the World Trade Organization, founded in 1995, linked distant places. China and India grew fast, and the share of people in extreme poverty fell sharply. But globalization also brought factory closures in rich countries, growing inequality, financial crises that spread worldwide, pandemics and climate change, problems no country can solve alone.
 check:
   q: Which of these is an effect of globalization since 1990?
-  options: ["The share of the world's people in extreme poverty fell sharply.", "World trade fell sharply.", "Most countries closed their borders to trade.", "The internet was replaced by telegraph lines."]
-  answer: 0
+  options: ["World trade fell sharply.", "The share of the world's people in extreme poverty fell sharply.", "Most countries closed their borders to trade.", "The internet was replaced by telegraph lines."]
+  answer: 1
   why: As countries such as China and India joined world trade and grew fast, the share of people living in extreme poverty fell from over a third in 1990 to under a tenth by the late 2010s. World trade grew, not fell.
 ---
 

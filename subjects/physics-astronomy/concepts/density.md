@@ -6,8 +6,8 @@ big: Density is how much mass is packed into each bit of space, mass divided by 
 recap: Density is $\rho = \dfrac{m}{V}$, mass divided by volume, in kg/m³ (or g/cm³). Water is 1000 kg/m³, which is 1 g/cm³. Density belongs to the material, not the object: cut a block in half and each half has the same density. Rearranged, $m = \rho V$ and $V = \dfrac{m}{\rho}$.
 check:
   q: A 2 kg metal block has a volume of 0.001 m³. What is its density?
-  options: ["2000 kg/m³", "0.0005 kg/m³", "2 kg/m³", "0.002 kg/m³"]
-  answer: 0
+  options: ["0.0005 kg/m³", "2 kg/m³", "2000 kg/m³", "0.002 kg/m³"]
+  answer: 2
   why: $\rho = \dfrac{m}{V} = \dfrac{2}{0.001} = 2000$ kg/m³. 0.0005 divides volume by mass, upside down. 2 kg/m³ ignores the volume. 0.002 multiplies mass by volume.
 ---
 

@@ -6,8 +6,8 @@ big: A thrown object moves sideways at a steady speed while it falls exactly lik
 recap: Split a projectile's motion into sideways and up-down. Sideways: no acceleration, so $x = u_x t$. Up-down: free fall, with $a = -9.8$ m/s². Find the launch components with $u_x = u\cos\theta$ and $u_y = u\sin\theta$, use the vertical motion to find the time, then use that time for the sideways distance.
 check:
   q: A ball rolls off a table at 3 m/s and lands 0.4 s later. How far from the table's edge does it land?
-  options: ["1.2 m", "0.78 m", "7.5 m", "3 m"]
-  answer: 0
+  options: ["0.78 m", "1.2 m", "7.5 m", "3 m"]
+  answer: 1
   why: Sideways, nothing speeds the ball up or slows it down (ignoring air), so it keeps its 3 m/s: $3 \times 0.4 = 1.2$ m. 0.78 m is how far it falls, $4.9 \times 0.4^2$, not how far out it goes. 7.5 m divides instead of multiplying. 3 m mixes up the speed with the distance.
 ---
 

@@ -6,8 +6,8 @@ big: Between 1775 and 1783, thirteen British colonies in North America fought fo
 recap: After the Seven Years' War, Britain taxed its American colonies to pay its debts. Colonists, who had no members in Parliament, protested "no taxation without representation." Fighting began in 1775. In 1776 the Declaration of Independence, written mainly by Thomas Jefferson, used Locke's ideas to justify breaking away. With help from France, the colonists won at Yorktown in 1781, and Britain recognized independence in 1783. The Constitution of 1787 created a republic with separated powers, though slavery remained.
 check:
   q: What did the colonists mean by "no taxation without representation"?
-  options: ["Britain had no right to tax them because they had no elected members in Parliament.", "They refused to pay any taxes at all, to anyone.", "They wanted Britain to pay taxes to them.", "Only the king, not Parliament, could tax them."]
-  answer: 0
+  options: ["They refused to pay any taxes at all, to anyone.", "They wanted Britain to pay taxes to them.", "Only the king, not Parliament, could tax them.", "Britain had no right to tax them because they had no elected members in Parliament."]
+  answer: 3
   why: The colonists argued that, as British subjects, they could only be taxed by a government in which they were represented. They had their own colonial assemblies but no seats in the British Parliament, which was passing the taxes.
 ---
 

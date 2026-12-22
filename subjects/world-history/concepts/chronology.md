@@ -6,8 +6,8 @@ big: Historians place every event on one shared line of years, and group long st
 recap: Years are counted from year 1. Years before it are BCE and count down toward 1, so 500 BCE is earlier than 300 BCE. Years after it are CE and count up. There is no year 0. A century is 100 years, so the 1800s are the 19th century.
 check:
   q: Which came first, an event in 500 BCE or an event in 300 BCE?
-  options: ["The event in 500 BCE", "The event in 300 BCE", "They are the same year", "You cannot tell without the month"]
-  answer: 0
+  options: ["The event in 300 BCE", "The event in 500 BCE", "They are the same year", "You cannot tell without the month"]
+  answer: 1
   why: BCE years count down toward year 1, so a bigger BCE number is further back in time. 500 BCE came 200 years before 300 BCE. Reading BCE like an ordinary number, where bigger means later, gives the wrong answer.
 ---
 

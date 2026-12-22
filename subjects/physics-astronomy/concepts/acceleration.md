@@ -6,8 +6,8 @@ big: Acceleration is how fast velocity changes, found by dividing the change in 
 recap: Acceleration is change in velocity divided by time, $a = \dfrac{\Delta v}{\Delta t}$, in m/s² (metres per second, every second). When a and v have the same sign, the object speeds up. When they have opposite signs, it slows down.
 check:
   q: A car goes from 10 m/s to 25 m/s in 5 s. What is its acceleration?
-  options: ["3 m/s²", "5 m/s²", "2 m/s²", "75 m/s²"]
-  answer: 0
+  options: ["5 m/s²", "2 m/s²", "75 m/s²", "3 m/s²"]
+  answer: 3
   why: $a = \dfrac{\Delta v}{\Delta t} = \dfrac{25 - 10}{5} = \dfrac{15}{5} = 3$ m/s². 5 m/s² uses the end velocity, 25, instead of the change. 2 m/s² uses the start velocity. 75 multiplies the change by the time instead of dividing.
 ---
 

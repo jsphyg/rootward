@@ -6,8 +6,8 @@ big: In 221 BCE the Qin dynasty united China by force into one empire, and the H
 recap: The Qin dynasty united China in 221 BCE. Its ruler, the First Emperor, standardized writing, money and measures, and ruled harshly with Legalism; the dynasty collapsed in 206 BCE. The Han dynasty (206 BCE to 220 CE) kept the unified empire but ruled through Confucian officials, opened the Silk Roads and saw the invention of paper.
 check:
   q: Which of these did the Qin First Emperor do to unify China?
-  options: ["Made everyone use the same writing, coins and measures", "Made Confucianism the official philosophy of the state", "Built the Great Wall exactly as it stands today", "Opened trade along the Silk Roads"]
-  answer: 0
+  options: ["Made Confucianism the official philosophy of the state", "Built the Great Wall exactly as it stands today", "Opened trade along the Silk Roads", "Made everyone use the same writing, coins and measures"]
+  answer: 3
   why: The First Emperor standardized writing, money, weights and even cart axles across China. Making Confucianism official and opening the Silk Roads were Han achievements. He joined earlier walls into a long northern wall, but most of the Great Wall seen today was built much later, under the Ming.
 ---
 

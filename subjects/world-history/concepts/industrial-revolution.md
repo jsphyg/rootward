@@ -6,8 +6,8 @@ big: Starting in Britain around 1760, machines powered by water, coal and steam 
 recap: The Industrial Revolution began in Britain around 1760, when new machines for spinning and weaving cotton moved work from homes into factories. James Watt's improved steam engine, burning coal, powered factories, then railways and steamships. Britain had coal, iron, money to invest, colonies and markets, and many inventors. Cities grew fast, with crowded slums, long hours and child labor. Industry spread to Europe, the United States and Japan, and made industrial nations far richer and more powerful than the rest of the world.
 check:
   q: What powered most factories and railways in the Industrial Revolution?
-  options: ["Steam engines that burned coal.", "Electricity from power stations.", "Windmills.", "Oil-burning engines."]
-  answer: 0
+  options: ["Electricity from power stations.", "Windmills.", "Oil-burning engines.", "Steam engines that burned coal."]
+  answer: 3
   why: James Watt's improved steam engine, fueled by coal, was the key power source. Electricity and oil engines became important only near the end of the 1800s, in what is sometimes called the second industrial revolution.
 ---
 

@@ -6,8 +6,8 @@ big: The energy needed to warm something depends on its mass, how much warmer it
 recap: The energy to change a temperature is $Q = mc\Delta T$, where m is the mass, ΔT the temperature change, and c the specific heat capacity: the energy to warm 1 kg by 1°C. Water's c is about 4200 J/kg·°C, much more than most materials. Melting or boiling takes energy without changing the temperature: $Q = mL$, with L the latent heat.
 check:
   q: How much energy does it take to warm 2 kg of water by 10°C? (Water's c is 4200 J/kg·°C.)
-  options: ["84,000 J", "8400 J", "42,000 J", "840 J"]
-  answer: 0
+  options: ["8400 J", "42,000 J", "84,000 J", "840 J"]
+  answer: 2
   why: $Q = mc\Delta T = 2 \times 4200 \times 10 = 84{,}000$ J. 8400 J leaves out the 10°C. 42,000 J leaves out the second kilogram. 840 J drops a zero from 8400.
 ---
 

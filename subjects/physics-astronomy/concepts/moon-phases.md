@@ -6,8 +6,8 @@ big: The Sun always lights half of the Moon; as the Moon orbits the Earth, we se
 recap: The Moon makes no light; it reflects sunlight, and the Sun always lights the half facing it. As the Moon orbits the Earth, we see changing fractions of the lit half: new, crescent, first quarter, gibbous, full, then back. The cycle takes 29.5 days, a little longer than the 27.3 days the Moon takes to orbit once, because the Earth moves along its orbit meanwhile. Phases are not caused by the Earth's shadow. The Moon always keeps the same face toward us.
 check:
   q: What causes the phases of the Moon?
-  options: ["How much of the Moon's sunlit half we can see from Earth", "The Earth's shadow covering part of the Moon", "Clouds on the Moon", "The Moon's distance from the Sun changing"]
-  answer: 0
+  options: ["The Earth's shadow covering part of the Moon", "Clouds on the Moon", "The Moon's distance from the Sun changing", "How much of the Moon's sunlit half we can see from Earth"]
+  answer: 3
   why: The Sun always lights half the Moon. As the Moon orbits, we see that half from different angles, from none of it to all of it. The Earth's shadow only falls on the Moon during a lunar eclipse, which is rare. The Moon has no clouds. Its distance from the Sun hardly changes.
 ---
 

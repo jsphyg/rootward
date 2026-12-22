@@ -6,8 +6,8 @@ big: When things touch, a surface pushes straight back on whatever presses on it
 recap: The normal force is a surface's push, straight out from the surface. On a flat floor with nothing else pushing up or down, it equals the weight. Tension is the pull of a rope or cable, along its length, and is the same all along a light rope. Neither has a fixed size: work it out from the other forces and the acceleration.
 check:
   q: A 10 kg box rests on a flat floor. What is the normal force on it?
-  options: ["98 N upward", "10 N upward", "98 N downward", "0 N"]
-  answer: 0
+  options: ["10 N upward", "98 N upward", "98 N downward", "0 N"]
+  answer: 1
   why: The box is still, so the forces balance: the floor pushes up as hard as gravity pulls down, $10 \times 9.8 = 98$ N. 10 N mixes up the mass with a force. 98 N downward is the box's weight, not the floor's push. 0 N would leave the weight unbalanced, and the box would fall through the floor.
 ---
 

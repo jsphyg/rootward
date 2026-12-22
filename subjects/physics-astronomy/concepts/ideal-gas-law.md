@@ -6,8 +6,8 @@ big: For a gas, pressure times volume is proportional to the amount of gas and i
 recap: The ideal gas law is $PV = nRT$: P is the pressure in Pa, V the volume in m³, n the amount of gas in moles, T the temperature in kelvin, and $R = 8.31$ J/(mol·K). For a fixed amount of gas, $\dfrac{P_1V_1}{T_1} = \dfrac{P_2V_2}{T_2}$. At a fixed temperature, halving the volume doubles the pressure; at a fixed volume, doubling the kelvin temperature doubles the pressure. Always use kelvin.
 check:
   q: A sealed, rigid can of gas is heated from 27°C to 327°C. What happens to the pressure inside?
-  options: ["It doubles", "It goes up about 12 times", "It stays the same, because the can is sealed", "It halves"]
-  answer: 0
+  options: ["It goes up about 12 times", "It doubles", "It stays the same, because the can is sealed", "It halves"]
+  answer: 1
   why: In kelvin the gas goes from 300 K to 600 K, so with the volume fixed, the pressure doubles. "About 12 times" divides the Celsius temperatures, 327 by 27, but the law needs kelvin. The can being sealed keeps the amount of gas fixed, not the pressure. Heating raises the pressure; it does not lower it.
 ---
 

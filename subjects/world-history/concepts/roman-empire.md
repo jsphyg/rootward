@@ -6,8 +6,8 @@ big: From 27 BCE Rome was ruled by emperors, and for about two centuries its emp
 recap: Augustus became Rome's first emperor in 27 BCE. For about 200 years, the Pax Romana, the empire was largely peaceful. It stretched from Britain to the Middle East and was held together by the army, roads, Latin, Roman law and citizenship. In the 300s Emperor Constantine became Christian and founded Constantinople, and the empire later split into east and west.
 check:
   q: What was the Pax Romana?
-  options: ["About 200 years of relative peace and stability across the Roman Empire", "A peace treaty between Rome and Persia", "The Roman code of law", "The official religion of Rome"]
-  answer: 0
+  options: ["A peace treaty between Rome and Persia", "About 200 years of relative peace and stability across the Roman Empire", "The Roman code of law", "The official religion of Rome"]
+  answer: 1
   why: Pax Romana means "Roman peace". It describes roughly 27 BCE to 180 CE, when the empire had few major wars inside its borders, and trade and travel flourished. It was a period, not a treaty, a law code or a religion.
 ---
 

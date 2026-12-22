@@ -6,8 +6,8 @@ big: Electrons in an atom can only have certain fixed energies, like the rungs o
 recap: An atom's electrons can only be in certain energy levels. For hydrogen, $E_n = -\dfrac{13.6 \text{ eV}}{n^2}$, for n = 1, 2, 3, ... The lowest level, n = 1, is the ground state. An electron dropping from a higher level to a lower one gives out a photon whose energy is exactly the difference: $hf = E_{\text{upper}} - E_{\text{lower}}$. An atom can absorb a photon only if its energy exactly matches a jump up. 13.6 eV frees hydrogen's electron completely.
 check:
   q: A hydrogen electron drops from level n = 2 to the ground state, n = 1. What energy does the photon carry?
-  options: ["10.2 eV", "13.6 eV", "3.4 eV", "17.0 eV"]
-  answer: 0
+  options: ["13.6 eV", "3.4 eV", "10.2 eV", "17.0 eV"]
+  answer: 2
   why: $E_2 = -\frac{13.6}{4} = -3.4$ eV and $E_1 = -13.6$ eV. The difference is $-3.4 - (-13.6) = 10.2$ eV. 13.6 eV is the energy to free the electron from the ground state. 3.4 eV is the size of $E_2$ alone. 17.0 eV adds the two instead of subtracting.
 ---
 

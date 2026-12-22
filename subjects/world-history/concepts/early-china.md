@@ -6,8 +6,8 @@ big: China's first recorded kingdoms, the Shang and Zhou, grew along the Yellow 
 recap: The Shang dynasty (about 1600 to 1046 BCE) ruled along the Yellow River and left the earliest Chinese writing, on oracle bones. The Zhou overthrew them in 1046 BCE and claimed the Mandate of Heaven: the belief that Heaven lets a just ruler govern and takes that right away from a bad one.
 check:
   q: What was the Mandate of Heaven?
-  options: ["The belief that Heaven gave a just ruler the right to rule, and could take it away", "A rule that the oldest son always became king", "A holy book written on oracle bones", "A treaty that split China between the Shang and the Zhou"]
-  answer: 0
+  options: ["A rule that the oldest son always became king", "A holy book written on oracle bones", "A treaty that split China between the Shang and the Zhou", "The belief that Heaven gave a just ruler the right to rule, and could take it away"]
+  answer: 3
   why: The Zhou said Heaven chose rulers for their goodness. A cruel or failing ruler lost Heaven's support, which made rebellion against him right. It was an idea about why rulers deserved power, not a rule of inheritance, a book or a treaty.
 ---
 

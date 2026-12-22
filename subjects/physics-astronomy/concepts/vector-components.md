@@ -6,8 +6,8 @@ big: Any slanted vector can be split into a sideways part and an up-down part, c
 recap: A vector of size A at angle θ above the x direction has components $A_x = A\cos\theta$ (across) and $A_y = A\sin\theta$ (up). Going back: $A = \sqrt{A_x^2 + A_y^2}$ and $\theta = \tan^{-1}\!\left(\dfrac{A_y}{A_x}\right)$.
 check:
   q: A rope pulls with a force of 10 N at 30° above the horizontal. What is the horizontal component?
-  options: ["about 8.66 N", "5 N", "10 N", "about 11.5 N"]
-  answer: 0
+  options: ["5 N", "about 8.66 N", "10 N", "about 11.5 N"]
+  answer: 1
   why: Horizontal is the side next to the angle, so use cosine: $10\cos 30° \approx 10 \times 0.866 = 8.66$ N. 5 N is $10\sin 30°$, the vertical part. 10 N is the whole force; a slanted pull puts only part of it sideways. 11.5 N divides by cos 30° instead of multiplying, which gives more than the whole force.
 ---
 

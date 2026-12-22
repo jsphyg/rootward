@@ -6,8 +6,8 @@ big: A velocity is always measured by someone, and observers moving differently 
 recap: Velocity depends on the observer, called the frame of reference. The velocity of A relative to the ground is A's velocity relative to B plus B's velocity relative to the ground: $\vec{v}_{A,\text{ground}} = \vec{v}_{A,B} + \vec{v}_{B,\text{ground}}$. In a line, same directions add and opposite directions subtract; at angles, add them as vectors.
 check:
   q: You walk toward the front of a train at 1 m/s. The train moves at 20 m/s. How fast are you moving relative to the ground?
-  options: ["21 m/s", "19 m/s", "20 m/s", "1 m/s"]
-  answer: 0
+  options: ["19 m/s", "21 m/s", "20 m/s", "1 m/s"]
+  answer: 1
   why: Your velocity relative to the ground is your velocity relative to the train plus the train's velocity: $1 + 20 = 21$ m/s. 19 m/s is for walking toward the back. 20 m/s leaves out your walking. 1 m/s is your speed as seen by someone sitting on the train.
 ---
 

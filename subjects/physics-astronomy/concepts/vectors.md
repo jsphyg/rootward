@@ -6,8 +6,8 @@ big: A vector is a quantity with both a size and a direction, like "5 metres nor
 recap: A vector has a size (its magnitude) and a direction, like a velocity of 30 km/h east. A scalar has only a size, like a mass of 3 kg. A vector is drawn as an arrow. Written as (across, up), such as (3, 4), its size is $\sqrt{3^2 + 4^2} = 5$.
 check:
   q: Which of these is a vector?
-  options: ["A wind of 20 km/h blowing east", "A mass of 20 kg", "A temperature of 20 °C", "A time of 20 s"]
-  answer: 0
+  options: ["A mass of 20 kg", "A temperature of 20 °C", "A time of 20 s", "A wind of 20 km/h blowing east"]
+  answer: 3
   why: The wind has a size (20 km/h) and a direction (east), so it is a vector. Mass, temperature and time have a size but no direction. "20 kg to the north" makes no sense, so they are scalars.
 ---
 

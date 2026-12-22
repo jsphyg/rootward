@@ -6,8 +6,8 @@ big: Between 1808 and 1826, most of Spain's and Portugal's colonies in the Ameri
 recap: Spanish colonies had a strict social order with Spanish-born officials at the top and American-born creoles below them. When Napoleon conquered Spain in 1808, colonists began to govern themselves. In Mexico, Father Hidalgo's 1810 revolt began a long struggle that won independence in 1821. In South America, Simón Bolívar in the north and José de San Martín in the south led armies that freed the continent by 1825. Brazil broke from Portugal peacefully in 1822 under a prince of its own royal family. Independence brought new nations, but power mostly stayed with the creole elite.
 check:
   q: Who mostly led the Latin American independence movements?
-  options: ["Creoles: people of European descent born in the Americas.", "Spanish-born officials sent from Spain.", "The Portuguese king.", "Enslaved Africans, as in Haiti."]
-  answer: 0
+  options: ["Spanish-born officials sent from Spain.", "The Portuguese king.", "Creoles: people of European descent born in the Americas.", "Enslaved Africans, as in Haiti."]
+  answer: 2
   why: Creoles were wealthy and educated but shut out of the highest posts by Spanish-born officials. Leaders such as Bolívar and San Martín were creoles. Unlike in Haiti, the movements were mostly led from the top of colonial society.
 ---
 

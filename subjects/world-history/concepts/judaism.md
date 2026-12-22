@@ -6,8 +6,8 @@ big: Judaism is the religion of the Jewish people, the first major faith to wors
 recap: Judaism grew among the ancient Israelites, a people of the eastern Mediterranean with roots in Mesopotamia. It teaches that there is one God, who made a covenant with the Jewish people. Its scriptures form the Hebrew Bible. Judaism survived conquest and exile, and it is the foundation of both Christianity and Islam.
 check:
   q: What made the religion of the ancient Israelites different from most religions around them?
-  options: ["They worshipped only one God.", "They built temples.", "They had priests.", "They wrote their holy texts in cuneiform."]
-  answer: 0
+  options: ["They built temples.", "They had priests.", "They worshipped only one God.", "They wrote their holy texts in cuneiform."]
+  answer: 2
   why: Almost every people of the time worshipped many gods. The Israelites came to believe in one God only. Temples and priests were common everywhere, so they were not what made Judaism different. Its scriptures were written in Hebrew, not cuneiform.
 ---
 

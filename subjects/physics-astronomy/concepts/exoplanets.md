@@ -6,8 +6,8 @@ big: Thousands of planets have been found orbiting other stars, mostly not by se
 recap: An exoplanet is a planet orbiting another star. Planets are too faint to see next to their stars, so most are found indirectly. The radial velocity method spots the star's wobble: as the planet tugs it, the star's lines redshift and blueshift; a bigger shift means a heavier planet. The transit method spots the dip in starlight when the planet crosses the star; the fraction dimmed is $\left(\dfrac{R_{\text{planet}}}{R_{\text{star}}}\right)^2$, giving the planet's size. The time between dips is the year, and Kepler's third law gives the distance. The first planet around a Sun-like star was found in 1995; over 5000 are now known. The habitable zone is the range of distances where water could be liquid.
 check:
   q: A planet passes in front of a Sun-like star and dims it by 1%. How big is the planet compared with the star?
-  options: ["one tenth of the star's radius", "one hundredth of the star's radius", "one thousandth of the star's radius", "the same size"]
-  answer: 0
+  options: ["one hundredth of the star's radius", "one tenth of the star's radius", "one thousandth of the star's radius", "the same size"]
+  answer: 1
   why: The dip is the fraction of the star's disc blocked: $\left(\frac{R_p}{R_s}\right)^2 = 0.01$, so $\frac{R_p}{R_s} = \sqrt{0.01} = 0.1$. One hundredth forgets that area goes as radius squared. One thousandth makes the same slip worse. The same size would blot out the whole star.
 ---
 

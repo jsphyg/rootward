@@ -6,8 +6,8 @@ big: Between about 1880 and 1914, European powers divided almost all of Africa a
 recap: In 1880 Europeans ruled only about a tenth of Africa, mostly along the coasts. At the Berlin Conference of 1884 to 1885, European powers set rules for claiming African land, with no Africans present. By 1914 they ruled about nine tenths of the continent; only Ethiopia and Liberia stayed independent. Ethiopia defeated an Italian invasion at Adwa in 1896. Colonial rule was often brutal, as in King Leopold's Congo, where forced labor for rubber killed huge numbers. The borders drawn then are still most of Africa's borders today.
 check:
   q: Which African country defeated a European invasion and stayed independent?
-  options: ["Ethiopia, which beat Italy at the Battle of Adwa in 1896.", "Egypt, which defeated Britain.", "The Congo, which drove out Belgium.", "South Africa, which defeated Germany."]
-  answer: 0
+  options: ["Egypt, which defeated Britain.", "The Congo, which drove out Belgium.", "South Africa, which defeated Germany.", "Ethiopia, which beat Italy at the Battle of Adwa in 1896."]
+  answer: 3
   why: Under Emperor Menelik II, Ethiopia's army, armed with modern rifles, crushed the Italians at Adwa. Egypt came under British control in 1882, and the Congo was ruled by King Leopold and then Belgium.
 ---
 

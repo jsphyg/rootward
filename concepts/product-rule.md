@@ -6,8 +6,8 @@ big: To find the derivative of two functions multiplied together, take the first
 recap: $(f \cdot g)' = f' \cdot g + f \cdot g'$. Each factor takes a turn being differentiated while the other stays as it is, and the two results are added. It is **not** $f' \cdot g'$.
 check:
   q: What is the derivative of $x^2(x + 1)$?
-  options: ["$3x^2 + 2x$", "$2x$", "$2x(x + 1)$"]
-  answer: 0
+  options: ["$2x$", "$2x(x + 1)$", "$3x^2 + 2x$"]
+  answer: 2
   why: Let $f = x^2$ and $g = x + 1$, so $f' = 2x$ and $g' = 1$. Then $f'g + fg' = 2x(x + 1) + x^2 \cdot 1 = 2x^2 + 2x + x^2 = 3x^2 + 2x$. Check by expanding first: $x^3 + x^2$ has derivative $3x^2 + 2x$. Getting $2x$ multiplies the two derivatives, $2x \cdot 1$. Getting $2x(x + 1)$ stops after the first half of the rule.
 ---
 

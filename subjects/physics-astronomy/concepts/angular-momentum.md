@@ -6,8 +6,8 @@ big: A spinning object has angular momentum, its resistance to turning times its
 recap: The moment of inertia I measures how hard something is to spin up; for a small mass m at distance r, $I = mr^2$. Angular momentum is $L = I\omega$, in kg·m²/s. A net torque changes it: $\tau = I\alpha$. With no outside torque, L stays the same, so if I gets smaller, ω gets bigger: $I_1\omega_1 = I_2\omega_2$. That is why a skater spins faster with arms pulled in.
 check:
   q: A skater spins at 2 turns per second with a moment of inertia of 4 kg·m². Pulling the arms in drops it to 1.6 kg·m². How fast is the spin now?
-  options: ["5 turns per second", "0.8 turns per second", "2 turns per second", "3.2 turns per second"]
-  answer: 0
+  options: ["0.8 turns per second", "5 turns per second", "2 turns per second", "3.2 turns per second"]
+  answer: 1
   why: Angular momentum stays the same: $4 \times 2 = 1.6 \times \omega$, so $\omega = \frac{8}{1.6} = 5$ turns per second. 0.8 multiplies by the new I instead of dividing. 2 assumes nothing changes. 3.2 multiplies 2 by 1.6.
 ---
 

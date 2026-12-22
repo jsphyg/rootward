@@ -6,8 +6,8 @@ big: Unstable nuclei break down at random, giving out radiation; you cannot say 
 recap: Unstable nuclei decay by giving out alpha particles (helium nuclei: A down 4, Z down 2), beta particles (electrons, as a neutron turns into a proton: Z up 1), or gamma rays (high-energy photons: no change in A or Z). Each nucleus decays at random, but in a large sample, half decays every half-life T: $N = N_0\left(\tfrac{1}{2}\right)^{t/T} = N_0 e^{-\lambda t}$, with decay constant $\lambda = \dfrac{\ln 2}{T}$. Carbon dating uses carbon-14's half-life of 5730 years.
 check:
   q: A sample of a radioactive isotope is left for three half-lives. What fraction is left?
-  options: ["one eighth", "one third", "one sixth", "none"]
-  answer: 0
+  options: ["one third", "one eighth", "one sixth", "none"]
+  answer: 1
   why: Each half-life halves what is left: $\frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \frac{1}{8}$. One third assumes a third goes each time. One sixth multiplies 3 by 2. "None" assumes the sample decays at a steady rate and finishes, but halving never reaches zero.
 ---
 

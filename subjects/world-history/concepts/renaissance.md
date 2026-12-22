@@ -6,8 +6,8 @@ big: From about 1350 to 1600, starting in the rich city-states of Italy, Europea
 recap: The Renaissance, meaning "rebirth", began in Italian city-states such as Florence in the 1300s and spread across Europe by the 1500s. Scholars called humanists studied ancient Greek and Roman texts, helped by Greek scholars and books from the Byzantine world. Rich patrons paid artists such as Leonardo da Vinci and Michelangelo, who used perspective and studied the human body to make art more lifelike. Printing with movable type, developed by Gutenberg around 1450, spread the new ideas fast.
 check:
   q: What did Renaissance humanists mainly do?
-  options: ["Study ancient Greek and Roman writings and value human ability and achievement.", "Reject all learning from the past.", "Try to end the Catholic Church.", "Explore the Americas."]
-  answer: 0
+  options: ["Reject all learning from the past.", "Study ancient Greek and Roman writings and value human ability and achievement.", "Try to end the Catholic Church.", "Explore the Americas."]
+  answer: 1
   why: Humanists looked back to classical Greece and Rome for models of good writing, thinking and living, and celebrated what humans could achieve. Most stayed Christians, and exploration was a separate, though related, story.
 ---
 

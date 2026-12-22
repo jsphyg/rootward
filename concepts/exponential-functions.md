@@ -6,8 +6,8 @@ big: An exponential function has x in the exponent, like $2^x$. It grows or shri
 recap: An {{exponential|exponential function}} looks like $f(x) = a \cdot b^x$. Start at a, then multiply by b for every step of 1 in x. If b is bigger than 1 it grows. If b is between 0 and 1 it shrinks. The most important base is $e \approx 2.718$.
 check:
   q: If $f(x) = 3 \cdot 2^x$, what is $f(3)$?
-  options: ["24", "216", "18", "27"]
-  answer: 0
+  options: ["216", "18", "27", "24"]
+  answer: 3
   why: The exponent belongs only to the 2, so work it out first. $2^3 = 8$, then $3 \cdot 8 = 24$. Getting 216 means $3 \cdot 2$ was done first, giving $6^3$. Getting 18 treats $2^x$ as $2x$, which is $2 \cdot 3 = 6$. Getting 27 swaps the base and the exponent, giving $3 \cdot 3^2$.
 ---
 

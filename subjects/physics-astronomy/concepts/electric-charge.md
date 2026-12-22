@@ -6,8 +6,8 @@ big: Matter carries electric charge, positive or negative; like charges push apa
 recap: There are two kinds of charge, positive and negative. Like charges repel; opposite charges attract. Protons carry $+e$ and electrons $-e$, where $e = 1.6 \times 10^{-19}$ C (coulombs). Objects get charged by gaining or losing electrons; the total charge never changes. In conductors, like metals, electrons move freely; in insulators, like plastic, they stay put.
 check:
   q: A balloon rubbed on hair picks up $1 \times 10^{12}$ extra electrons. What is its charge?
-  options: ["$-1.6 \\times 10^{-7}$ C", "$+1.6 \\times 10^{-7}$ C", "$-1 \\times 10^{12}$ C", "$-6.25 \\times 10^{30}$ C"]
-  answer: 0
+  options: ["$+1.6 \\times 10^{-7}$ C", "$-1 \\times 10^{12}$ C", "$-6.25 \\times 10^{30}$ C", "$-1.6 \\times 10^{-7}$ C"]
+  answer: 3
   why: Each electron carries $-1.6 \times 10^{-19}$ C, so $10^{12}$ of them make $-1.6 \times 10^{-7}$ C. Positive would mean it lost electrons. $-10^{12}$ C counts electrons, not coulombs. $-6.25 \times 10^{30}$ divides by e instead of multiplying.
 ---
 

@@ -6,8 +6,8 @@ big: A function is a rule that takes a number in and gives exactly one number ba
 recap: A {{function|function}} turns each {{input|input}} into exactly one {{output|output}}. To find $f(3)$, put 3 in place of every x in the rule. If $f(x) = x^2 + 1$, then $f(3) = 3^2 + 1 = 10$.
 check:
   q: If $f(x) = x^2 - 2x$, what is $f(-3)$?
-  options: ["15", "3", "$-3$", "$-15$"]
-  answer: 0
+  options: ["3", "$-3$", "$-15$", "15"]
+  answer: 3
   why: Put $(-3)$ in place of each x, in brackets. $f(-3) = (-3)^2 - 2(-3) = 9 + 6 = 15$. Getting 3 means $-2(-3)$ was taken as $-6$, but a minus times a minus is a plus. Getting $-3$ means $(-3)^2$ was taken as $-9$, but a negative times a negative is positive. Getting $-15$ is both slips at once.
 ---
 

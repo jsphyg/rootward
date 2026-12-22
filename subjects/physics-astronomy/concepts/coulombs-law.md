@@ -6,8 +6,8 @@ big: The electric force between two charges grows with each charge and falls wit
 recap: Coulomb's law: $F = \dfrac{kq_1q_2}{r^2}$, with $k = 8.99 \times 10^9$ N·m²/C². Double either charge and the force doubles; double the distance and it falls to a quarter. Like charges repel, opposite charges attract. Between a proton and an electron, the electric force is about $10^{39}$ times stronger than gravity.
 check:
   q: Two small charges of 1 µC each are 0.1 m apart. How big is the force between them?
-  options: ["about 0.9 N", "about 0.09 N", "about 90 N", "about 0.009 N"]
-  answer: 0
+  options: ["about 0.09 N", "about 90 N", "about 0.9 N", "about 0.009 N"]
+  answer: 2
   why: $F = \dfrac{8.99 \times 10^9 \times (10^{-6})^2}{0.1^2} = \dfrac{8.99 \times 10^{-3}}{0.01} \approx 0.9$ N. 0.09 N divides by 0.1 instead of $0.1^2$. 90 N uses 0.01 m for the distance, misreading 10 cm. 0.009 N forgets to divide by $r^2$ at all.
 ---
 

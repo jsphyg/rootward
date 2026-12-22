@@ -6,8 +6,8 @@ big: Planets move on ellipses with the Sun at one focus, speed up when closer to
 recap: Kepler's three laws. 1: each planet moves on an ellipse, with the Sun at one focus. 2: a line from the Sun to the planet sweeps out equal areas in equal times, so a planet moves fastest when nearest the Sun. 3: the period squared is proportional to the average distance cubed, $T^2 \propto a^3$. With T in years and a in astronomical units (AU), $T^2 = a^3$ for anything orbiting the Sun.
 check:
   q: An asteroid orbits the Sun at an average distance of 4 AU. How long does one orbit take?
-  options: ["8 years", "16 years", "4 years", "64 years"]
-  answer: 0
+  options: ["16 years", "8 years", "4 years", "64 years"]
+  answer: 1
   why: $T^2 = a^3 = 4^3 = 64$, so $T = \sqrt{64} = 8$ years. 16 squares the distance instead of cubing and rooting. 4 assumes the period equals the distance. 64 is $T^2$, before the square root.
 ---
 

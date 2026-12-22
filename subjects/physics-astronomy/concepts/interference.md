@@ -6,8 +6,8 @@ big: When two waves meet, they simply add up; crest on crest makes a bigger wave
 recap: The principle of superposition: where waves overlap, the total displacement is the sum of each wave's displacement. In step (crest meets crest), they add: constructive interference. Half a wave out of step (crest meets trough), they cancel: destructive interference. From two sources in step, a path difference of a whole number of wavelengths gives loud or bright; a whole number plus a half gives quiet or dark.
 check:
   q: Two speakers play the same note in step, with a wavelength of 0.5 m. You stand 3.0 m from one and 3.25 m from the other. What do you hear?
-  options: ["quiet: the waves cancel", "loud: the waves add", "twice as loud, because there are two speakers", "the same as with one speaker"]
-  answer: 0
+  options: ["loud: the waves add", "quiet: the waves cancel", "twice as loud, because there are two speakers", "the same as with one speaker"]
+  answer: 1
   why: The path difference is 0.25 m, half a wavelength, so crests from one speaker arrive with troughs from the other, and they cancel. Loud would need a whole number of wavelengths. Two speakers do not simply double the sound everywhere: where you stand decides whether they add or cancel.
 ---
 

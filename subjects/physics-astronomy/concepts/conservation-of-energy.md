@@ -6,8 +6,8 @@ big: Energy is never made or destroyed, only changed from one form to another, s
 recap: Energy changes form but the total never changes. Without friction, $KE + PE$ stays constant: $\tfrac{1}{2}mv_1^2 + mgh_1 = \tfrac{1}{2}mv_2^2 + mgh_2$. An object dropped from height h reaches $v = \sqrt{2gh}$, whatever its mass. Friction turns some energy into heat, which is still energy, just not useful motion.
 check:
   q: A stone is dropped from 5 m. Ignoring air, how fast is it going when it hits the ground?
-  options: ["about 9.9 m/s", "98 m/s", "49 m/s", "7.0 m/s"]
-  answer: 0
+  options: ["98 m/s", "49 m/s", "7.0 m/s", "about 9.9 m/s"]
+  answer: 3
   why: All the PE becomes KE: $mgh = \tfrac{1}{2}mv^2$, so $v^2 = 2gh = 2 \times 9.8 \times 5 = 98$ and $v = \sqrt{98} \approx 9.9$ m/s. 98 is $v^2$, before the square root. 49 is $gh$ without the 2 or the root. 7.0 is $\sqrt{49}$, which leaves out the 2.
 ---
 

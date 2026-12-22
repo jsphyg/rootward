@@ -6,8 +6,8 @@ big: After the Qing dynasty fell in 1912, China endured decades of division, inv
 recap: The Qing dynasty fell in 1912, but China broke apart under rival warlords. Two parties fought to reunite it: the Nationalists, led by Chiang Kai-shek, and the Communists, inspired by the Russian Revolution and led by Mao Zedong. After surviving the Long March and fighting the Japanese invasion, the Communists won the civil war and founded the People's Republic of China in 1949. Mao's Great Leap Forward caused a famine that killed tens of millions, and his Cultural Revolution brought chaos. After Mao died in 1976, Deng Xiaoping opened China's economy, and it grew at record speed.
 check:
   q: Who won China's civil war in 1949?
-  options: ["The Communists, led by Mao Zedong.", "The Nationalists, led by Chiang Kai-shek.", "Japan.", "The Qing dynasty."]
-  answer: 0
+  options: ["The Nationalists, led by Chiang Kai-shek.", "Japan.", "The Communists, led by Mao Zedong.", "The Qing dynasty."]
+  answer: 2
   why: Mao's Communists defeated Chiang Kai-shek's Nationalists, who fled to the island of Taiwan. Mao proclaimed the People's Republic of China on 1 October 1949. Japan had been defeated in 1945, and the Qing had fallen in 1912.
 ---
 

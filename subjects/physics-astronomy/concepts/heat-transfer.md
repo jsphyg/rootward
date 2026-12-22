@@ -6,8 +6,8 @@ big: Heat moves in three ways: through materials by particles passing on their j
 recap: Conduction passes heat through a material, particle to particle; metals conduct well, and air, wool and foam insulate. Convection carries heat by moving fluid: warm fluid is less dense and rises, cool fluid sinks. Radiation carries heat as electromagnetic waves, mostly infrared, and needs no material, so it can cross space. Hotter objects radiate much more, and dark, dull surfaces absorb and give out radiation better than shiny ones.
 check:
   q: How does heat from the Sun reach the Earth?
-  options: ["Radiation", "Conduction", "Convection", "All three equally"]
-  answer: 0
+  options: ["Conduction", "Convection", "Radiation", "All three equally"]
+  answer: 2
   why: Space between the Sun and Earth is almost empty, and only radiation can cross a vacuum. Conduction needs touching particles and convection needs a moving fluid; neither has anything to work through in space.
 ---
 

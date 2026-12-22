@@ -6,8 +6,8 @@ big: In the 600s CE, Muhammad, a merchant from Mecca in Arabia, preached a new m
 recap: Islam began in Arabia in the early 600s CE, when Muhammad began preaching that there is only one God. Muslims believe God revealed the Quran to him. He moved to Medina in 622, then returned to take Mecca in 630, and by his death in 632 most of Arabia had accepted Islam. Muslims follow the Five Pillars. Islam shares many prophets with Judaism and Christianity. A dispute over who should lead after Muhammad later split Muslims into Sunni and Shia.
 check:
   q: Which statement about early Islam is correct?
-  options: ["Muhammad preached that there is one God, the same God worshiped by Jews and Christians.", "Islam began in Egypt around 100 CE.", "Muslims believe Muhammad was God.", "Islam teaches that Abraham and Moses were not prophets."]
-  answer: 0
+  options: ["Islam began in Egypt around 100 CE.", "Muslims believe Muhammad was God.", "Muhammad preached that there is one God, the same God worshiped by Jews and Christians.", "Islam teaches that Abraham and Moses were not prophets."]
+  answer: 2
   why: Islam is monotheistic and teaches that God is the God of Abraham, also worshiped by Jews and Christians. It began in Arabia in the 600s. Muslims see Muhammad as a human prophet, the last of many, including Abraham, Moses and Jesus.
 ---
 

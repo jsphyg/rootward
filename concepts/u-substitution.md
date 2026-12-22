@@ -8,7 +8,7 @@ check:
   q: What is $\int 2x(x^2 + 1)^3\,dx$?
   options: ["$\dfrac{(x^2 + 1)^4}{4} + C$", "$\dfrac{2x(x^2 + 1)^4}{4} + C$", "$\dfrac{x^2(x^2 + 1)^4}{4} + C$"]
   answer: 0
-  why: Let $u = x^2 + 1$. Then $du = 2x\,dx$, which is exactly the rest of the integral. So it becomes $\int u^3\,du = \frac{u^4}{4} + C = \frac{(x^2 + 1)^4}{4} + C$. Differentiating checks it: $\frac{4(x^2 + 1)^3 \cdot 2x}{4} = 2x(x^2 + 1)^3$. The second option keeps the $2x$, but the substitution has already used it up. The third integrates the $2x$ separately, as if it were a product of two separate integrals.
+  why: Let $u = x^2 + 1$. Then $du = 2x\,dx$, which is exactly the rest of the integral. So it becomes $\int u^3\,du = \frac{u^4}{4} + C = \frac{(x^2 + 1)^4}{4} + C$. Differentiating checks it: $\frac{4(x^2 + 1)^3 \cdot 2x}{4} = 2x(x^2 + 1)^3$. $\dfrac{2x(x^2 + 1)^4}{4} + C$ keeps the $2x$, but the substitution has already used it up. $\dfrac{x^2(x^2 + 1)^4}{4} + C$ integrates the $2x$ separately, as if it were a product of two separate integrals.
 ---
 
 ## The chain rule, read backwards

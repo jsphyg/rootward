@@ -6,8 +6,8 @@ big: Slope says how steep a straight line is. It is how far the line rises for e
 recap: {{slope|Slope}} = rise ÷ run. Pick two points on the line. Divide the change in height by the change across: $\dfrac{y_2 - y_1}{x_2 - x_1}$. A slope of 3 means the line goes up 3 for every 1 step right.
 check:
   q: What is the slope of the line through $(1, 2)$ and $(3, 8)$?
-  options: ["3", "$\tfrac{1}{3}$", "6", "$-3$"]
-  answer: 0
+  options: ["$\tfrac{1}{3}$", "6", "$-3$", "3"]
+  answer: 3
   why: Rise $= 8 - 2 = 6$. Run $= 3 - 1 = 2$. Slope $= 6 \div 2 = 3$. Getting $\tfrac{1}{3}$ means run was divided by rise, which is upside down. Getting 6 means the rise was never divided by the run. Getting $-3$ means the two subtractions were done in different orders: $(8 - 2) \div (1 - 3)$.
 ---
 

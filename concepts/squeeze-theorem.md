@@ -6,8 +6,8 @@ big: If a function is trapped between two others, and those two head to the same
 recap: If $g(x) \leq f(x) \leq h(x)$ for x near a, and both $g(x)$ and $h(x)$ head to L as $x \to a$, then $f(x)$ heads to L as well. It finds limits of functions too messy to handle directly.
 check:
   q: For x near 0, $1 - x^2 \leq f(x) \leq 1 + x^2$. What is $\displaystyle\lim_{x \to 0} f(x)$?
-  options: ["1", "0", "2", "You cannot tell without a formula for f"]
-  answer: 0
+  options: ["0", "1", "2", "You cannot tell without a formula for f"]
+  answer: 1
   why: The lower bound $1 - x^2$ heads to 1, and the upper bound $1 + x^2$ heads to 1. f is stuck between them, so it heads to 1 too. You do not need f's formula: that is the whole point of the squeeze. 0 is where $x^2$ heads, not the bounds. 2 adds the two bounds.
 ---
 

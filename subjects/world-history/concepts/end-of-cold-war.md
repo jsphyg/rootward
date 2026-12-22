@@ -6,8 +6,8 @@ big: Between 1989 and 1991, communist rule collapsed across Eastern Europe, the 
 recap: By the 1980s the Soviet economy was stagnating, a costly war in Afghanistan dragged on, and the arms race strained its budget. Mikhail Gorbachev, Soviet leader from 1985, introduced openness (glasnost) and economic reform (perestroika) and refused to use force to keep Eastern Europe communist. In 1989 peaceful revolutions swept the region, and on 9 November the Berlin Wall was opened. Germany reunited in 1990. In December 1991 the Soviet Union dissolved into 15 independent states, and the Cold War was over.
 check:
   q: Why did communist governments in Eastern Europe fall so quickly in 1989?
-  options: ["Gorbachev made clear the Soviet army would not step in to save them, and people protested peacefully in huge numbers.", "The United States invaded Eastern Europe.", "NATO won a war against the Warsaw Pact.", "The communist parties voted to join the Soviet Union."]
-  answer: 0
+  options: ["The United States invaded Eastern Europe.", "NATO won a war against the Warsaw Pact.", "The communist parties voted to join the Soviet Union.", "Gorbachev made clear the Soviet army would not step in to save them, and people protested peacefully in huge numbers."]
+  answer: 3
   why: Earlier revolts, in Hungary in 1956 and Czechoslovakia in 1968, were crushed by Soviet tanks. In 1989 Gorbachev refused to send them. Without that threat, mass peaceful protest brought the governments down. There was no war.
 ---
 

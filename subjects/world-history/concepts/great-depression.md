@@ -6,8 +6,8 @@ big: After the US stock market crashed in 1929, the world fell into the worst ec
 recap: In the 1920s the US economy boomed, and American loans helped Germany pay its reparations. In October 1929 the New York stock market crashed. Banks failed, businesses closed and Americans called in their loans to Europe. Countries raised tariffs, and world trade collapsed. By 1932 to 1933, about a quarter of American workers and about a third of German workers had no job. Governments responded in different ways: the United States with Roosevelt's New Deal, Germany by turning to Hitler. The Depression lasted through the 1930s.
 check:
   q: How did the Great Depression spread from the United States to Germany?
-  options: ["American banks called back the loans that had kept Germany's economy going.", "Germany invaded the United States.", "Germany's stock market crashed first and spread to America.", "The League of Nations banned trade with Germany."]
-  answer: 0
+  options: ["Germany invaded the United States.", "Germany's stock market crashed first and spread to America.", "The League of Nations banned trade with Germany.", "American banks called back the loans that had kept Germany's economy going."]
+  answer: 3
   why: In the 1920s, American loans helped Germany pay reparations and rebuild. After the crash, US lenders needed their money back, and Germany's economy collapsed. The crash started in New York, and the League never banned trade with Germany.
 ---
 

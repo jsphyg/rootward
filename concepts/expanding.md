@@ -6,8 +6,8 @@ big: Expanding means multiplying out brackets, so that things multiplied togethe
 recap: Multiply every term in one bracket by every term in the other, then add the results. For example, $(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6$.
 check:
   q: What is $(x + 3)^2$ multiplied out?
-  options: ["$x^2 + 6x + 9$", "$x^2 + 9$", "$x^2 + 3x + 9$", "$2x + 6$"]
-  answer: 0
+  options: ["$x^2 + 9$", "$x^2 + 3x + 9$", "$2x + 6$", "$x^2 + 6x + 9$"]
+  answer: 3
   why: $(x + 3)^2$ means $(x + 3)(x + 3)$. Every term times every term gives $x^2 + 3x + 3x + 9 = x^2 + 6x + 9$. Squaring each part separately gives $x^2 + 9$, which misses the two middle terms. $x^2 + 3x + 9$ counts only one middle term. $2x + 6$ doubles the bracket instead of squaring it.
 ---
 

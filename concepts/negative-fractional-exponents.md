@@ -6,8 +6,8 @@ big: A negative exponent means "divide instead of multiply", and a fraction expo
 recap: A negative exponent means one over the power, so $x^{-2} = \dfrac{1}{x^2}$. A fraction exponent is a root, so $x^{1/2} = \sqrt{x}$ and $x^{1/3}$ is the cube root of x.
 check:
   q: Which of these is the same as $\dfrac{1}{\sqrt{x}}$?
-  options: ["$x^{-1/2}$", "$x^{-2}$", "$-x^{1/2}$", "$x^{1/2}$"]
-  answer: 0
+  options: ["$x^{-2}$", "$x^{-1/2}$", "$-x^{1/2}$", "$x^{1/2}$"]
+  answer: 1
   why: $\sqrt{x} = x^{1/2}$, and one over a power makes the exponent negative, so $\dfrac{1}{\sqrt{x}} = x^{-1/2}$. $x^{-2}$ is $\dfrac{1}{x^2}$, one over x squared, not one over the square root. $-x^{1/2}$ is $-\sqrt{x}$, a negative number. A negative exponent does not make the answer negative. $x^{1/2}$ is $\sqrt{x}$ itself, with nothing divided.
 ---
 

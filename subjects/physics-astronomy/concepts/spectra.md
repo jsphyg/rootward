@@ -6,8 +6,8 @@ big: Spread light out into its colours and you get a spectrum; hot dense things 
 recap: There are three kinds of spectrum. A hot, dense object gives a continuous spectrum, all colours. A hot, thin gas gives an emission spectrum, bright lines at its own wavelengths. Cool gas in front of a hotter source gives an absorption spectrum, a rainbow with dark lines at those same wavelengths. Because each element's lines come from its own energy levels, spectra reveal what stars and gas clouds are made of, and their Doppler shifts reveal how fast they move.
 check:
   q: White light from a hot lamp passes through cool hydrogen gas, then through a grating. What do you see?
-  options: ["A rainbow with dark lines at hydrogen's wavelengths", "Only a few bright lines at hydrogen's wavelengths", "A plain rainbow with no lines", "Nothing, because the gas blocks all the light"]
-  answer: 0
+  options: ["Only a few bright lines at hydrogen's wavelengths", "A plain rainbow with no lines", "A rainbow with dark lines at hydrogen's wavelengths", "Nothing, because the gas blocks all the light"]
+  answer: 2
   why: The cool hydrogen absorbs photons that match its energy jumps, removing just those wavelengths, so they show up as dark gaps in the rainbow. Bright lines alone come from hot glowing gas with no bright source behind it. A plain rainbow ignores the gas. The gas only absorbs the matching wavelengths and lets the rest through.
 ---
 

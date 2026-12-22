@@ -6,8 +6,8 @@ big: The western half of the Roman Empire fell in 476 CE, not in one blow, but a
 recap: The western Roman Empire fell in 476 CE, when a Germanic general removed the last emperor. Long-term causes, such as unstable government, money troubles and an overstretched army, weakened it, while Germanic peoples, pushed by the Huns, moved in. The eastern half survived for nearly a thousand more years as the Byzantine Empire.
 check:
   q: Which is the best description of why the western Roman Empire fell?
-  options: ["Many problems built up together: weak government, money troubles, a stretched army and invasions.", "It was destroyed in a single great battle.", "A plague killed almost everyone in the west.", "The eastern Roman Empire conquered it."]
-  answer: 0
+  options: ["It was destroyed in a single great battle.", "A plague killed almost everyone in the west.", "Many problems built up together: weak government, money troubles, a stretched army and invasions.", "The eastern Roman Empire conquered it."]
+  answer: 2
   why: Historians see the fall as the result of many causes over a long time. There was no single decisive battle or plague, and the eastern half did not conquer the west; it survived on its own as the Byzantine Empire.
 ---
 

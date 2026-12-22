@@ -6,8 +6,8 @@ big: Astronomers rank star brightness by magnitude, an old scale where smaller n
 recap: Apparent magnitude m measures how bright a star looks. Lower is brighter: magnitude 1 is brighter than magnitude 6, and very bright objects have negative magnitudes. A difference of 5 magnitudes is a factor of 100 in brightness, so 1 magnitude is a factor of $100^{1/5} \approx 2.512$. In general, $m_1 - m_2 = -2.5\log_{10}\dfrac{b_1}{b_2}$. Absolute magnitude M is the magnitude a star would have at 10 parsecs, and $m - M = 5\log_{10}\dfrac{d}{10}$, with d in parsecs.
 check:
   q: Star A has magnitude 1 and star B has magnitude 6. Which looks brighter, and by how much?
-  options: ["A, by 100 times", "B, by 100 times", "A, by 5 times", "B, by 6 times"]
-  answer: 0
+  options: ["B, by 100 times", "A, by 5 times", "B, by 6 times", "A, by 100 times"]
+  answer: 3
   why: Smaller magnitude means brighter, so A. The difference is 5 magnitudes, which is exactly a factor of 100. B is wrong because higher magnitudes are fainter. 5 times treats the scale as ordinary steps instead of multiplying by 2.512 each step.
 ---
 

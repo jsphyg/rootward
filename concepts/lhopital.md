@@ -6,8 +6,8 @@ big: When a limit comes out as 0 over 0, or infinity over infinity, you can repl
 recap: If $f(x) \to 0$ and $g(x) \to 0$ as $x \to a$ (or both head to infinity), then $\displaystyle\lim \frac{f(x)}{g(x)} = \lim \frac{f'(x)}{g'(x)}$, as long as the right side exists. Differentiate the top and the bottom separately. This is not the quotient rule. Use it only on 0 over 0 or infinity over infinity, and you may need it more than once.
 check:
   q: Use L'Hôpital's rule to find $\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
-  options: ["4", "0", "2"]
-  answer: 0
+  options: ["0", "2", "4"]
+  answer: 2
   why: Plugging in gives $\frac{0}{0}$, so the rule applies. Differentiate top and bottom separately: $\frac{2x}{1}$. At $x = 2$ that is 4. Factoring agrees: $\frac{(x - 2)(x + 2)}{x - 2} = x + 2 \to 4$. 0 is only the top's value. 2 is where x is heading, not the limit.
 ---
 

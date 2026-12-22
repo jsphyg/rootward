@@ -6,8 +6,8 @@ big: Electric current is a flow of charge, measured as how many coulombs pass a 
 recap: Current is the rate of flow of charge: $I = \dfrac{Q}{t}$, in amperes (amps, A), where 1 A is 1 coulomb per second. In metal wires, the moving charges are electrons. By an old convention, current is drawn flowing from + to −, the opposite way to the electrons. A current needs a complete loop, a circuit, to flow.
 check:
   q: 6 C of charge passes a point in a wire in 3 s. What is the current?
-  options: ["2 A", "18 A", "0.5 A", "3 A"]
-  answer: 0
+  options: ["18 A", "0.5 A", "2 A", "3 A"]
+  answer: 2
   why: $I = \dfrac{Q}{t} = \dfrac{6}{3} = 2$ A. 18 multiplies charge by time. 0.5 divides time by charge. 3 A is just the time.
 ---
 

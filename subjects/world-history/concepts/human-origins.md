@@ -6,8 +6,8 @@ big: Modern humans first appeared in Africa about 300,000 years ago, and over te
 recap: Modern humans, Homo sapiens, appeared in Africa about 300,000 years ago. They lived as hunter-gatherers, moving to find food. From about 70,000 to 50,000 years ago groups spread out of Africa, and by at least 15,000 years ago people had reached the Americas.
 check:
   q: Where did modern humans first appear?
-  options: ["Africa", "Europe", "Asia", "The Americas"]
-  answer: 0
+  options: ["Europe", "Africa", "Asia", "The Americas"]
+  answer: 1
   why: The oldest fossils of modern humans, and the greatest genetic variety among living people, are both in Africa. Europe has famous cave paintings, but modern humans arrived there only about 45,000 years ago. The Americas were the last major region people reached.
 ---
 

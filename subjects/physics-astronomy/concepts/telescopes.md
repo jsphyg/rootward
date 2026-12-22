@@ -6,8 +6,8 @@ big: A telescope's most important job is to collect light, which grows with the 
 recap: A telescope's light-gathering power goes as the area of its aperture, so as $D^2$: twice the width collects four times the light. Its finest detail is limited by diffraction to about $\theta \approx 1.22\dfrac{\lambda}{D}$ radians. Magnification, $\dfrac{f_{\text{objective}}}{f_{\text{eyepiece}}}$, matters least. Refractors use lenses; nearly all big telescopes are reflectors, using mirrors. Radio, infrared, X-ray and other telescopes see different objects, and space telescopes avoid the blurring and blocking of the atmosphere.
 check:
   q: Telescope B's mirror is twice as wide as telescope A's. How much more light does B collect?
-  options: ["4 times", "2 times", "8 times", "the same"]
-  answer: 0
+  options: ["2 times", "8 times", "4 times", "the same"]
+  answer: 2
   why: Light collected goes as the mirror's area, which goes as the diameter squared: $2^2 = 4$. Twice is the width, not the area. 8 times would be for volume, which does not matter. A bigger mirror always catches more light.
 ---
 

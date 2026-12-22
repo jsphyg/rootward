@@ -6,8 +6,8 @@ big: Zoom in close enough on a smooth curve and it looks like a straight line, i
 recap: Near $x = a$, $f(x) \approx f(a) + f'(a)(x - a)$. In words, the new value is about the old value plus the rate times the change. The estimate is excellent close to a and gets worse further away.
 check:
   q: $f(4) = 2$ and $f'(4) = \tfrac{1}{4}$. What is the best quick estimate of $f(4.2)$?
-  options: ["2.05", "2.2", "2.25", "1.95"]
-  answer: 0
+  options: ["2.2", "2.25", "1.95", "2.05"]
+  answer: 3
   why: Old value plus rate times change: $2 + \tfrac{1}{4} \cdot 0.2 = 2 + 0.05 = 2.05$. 2.2 adds the change 0.2 without multiplying by the rate. 2.25 adds the rate itself. 1.95 subtracts when x went up.
 ---
 

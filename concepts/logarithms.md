@@ -6,8 +6,8 @@ big: A logarithm answers the question "what power?". $\log_b x$ is the exponent 
 recap: $\log_b x = y$ means $b^y = x$. So $\log_2 8 = 3$, because $2^3 = 8$. The {{log|logarithm}} is the inverse of $b^x$. The natural log, $\ln x$, uses base $e \approx 2.718$.
 check:
   q: What is $\log_3 81$?
-  options: ["4", "27", "9", "243"]
-  answer: 0
+  options: ["27", "9", "243", "4"]
+  answer: 3
   why: The question is "3 to what power gives 81?" $3^4 = 3 \cdot 3 \cdot 3 \cdot 3 = 81$, so the answer is 4. Getting 27 divides 81 by 3. Getting 9 takes the square root. Getting 243 multiplies 81 by 3. A logarithm is none of those. It counts how many 3's multiply to make 81.
 ---
 

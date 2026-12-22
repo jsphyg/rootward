@@ -6,8 +6,8 @@ big: By 1914 Europe's strongest countries had split into two camps, so a quarrel
 recap: Germany and Austria-Hungary were allies, with Italy also tied to them on paper (the Triple Alliance). France and Russia were allies, and Britain had friendly understandings with both (the Triple Entente). A war involving one member could pull in its partners.
 check:
   q: Which country was in the Triple Alliance before 1914, but did not fight on Germany's side?
-  options: ["Italy", "Russia", "The Ottoman Empire", "Britain"]
-  answer: 0
+  options: ["Russia", "The Ottoman Empire", "Britain", "Italy"]
+  answer: 3
   why: Italy joined the Triple Alliance in 1882, but stayed neutral in 1914 and joined the other side in 1915. Russia and Britain were never in the Triple Alliance. The Ottoman Empire did fight alongside Germany from late 1914, but it was never a member of the Triple Alliance.
 ---
 

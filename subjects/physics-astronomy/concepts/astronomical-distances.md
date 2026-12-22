@@ -6,8 +6,8 @@ big: Space is so big that metres are useless; astronomers use the astronomical u
 recap: The astronomical unit (AU) is the Earth's average distance from the Sun, $1.496 \times 10^{11}$ m. The light-year (ly) is the distance light travels in a year, $9.46 \times 10^{15}$ m, about 63,000 AU. The parsec (pc) is $3.09 \times 10^{16}$ m, or 3.26 ly; it comes from parallax. Because light takes time to travel, looking far away means looking back in time.
 check:
   q: The nearest star beyond the Sun, Proxima Centauri, is 4.24 light-years away. About how far is that in kilometres?
-  options: ["about 4 × 10¹³ km", "about 4 × 10¹⁶ km", "about 1.3 × 10⁸ km", "about 6.3 × 10⁴ km"]
-  answer: 0
+  options: ["about 4 × 10¹⁶ km", "about 1.3 × 10⁸ km", "about 4 × 10¹³ km", "about 6.3 × 10⁴ km"]
+  answer: 2
   why: One light-year is $9.46 \times 10^{15}$ m $= 9.46 \times 10^{12}$ km, so $4.24 \times 9.46 \times 10^{12} \approx 4 \times 10^{13}$ km. $4 \times 10^{16}$ forgets to turn metres into kilometres. $1.3 \times 10^8$ km is close to the Earth-Sun distance. $6.3 \times 10^4$ is the number of AU in a light-year.
 ---
 
