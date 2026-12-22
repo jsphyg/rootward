@@ -5,3 +5,4 @@
 .cd-f{display:block;font-weight:600}
 .cd-b{display:block;margin-top:6px;font-size:.9rem;color:var(--muted)}
 .cd-c.on .cd-f{color:var(--accent)}
+.cd-b[hidden]{display:none}
