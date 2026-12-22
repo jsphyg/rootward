@@ -6,8 +6,8 @@ big: A histogram sorts measurements into equal ranges and draws a bar for each r
 recap: A {{histogram|histogram}} splits a number line into equal ranges called {{bin|bins}}. The height of each bar is how many values fall in that bin. The bars touch, because the number line has no gaps. Changing the bin width can change what you see.
 check:
   q: A histogram of trip times has bins of 10 minutes. The bar from 20 to 30 has height 6. What does that mean?
-  options: ["6 trips took from 20 up to 30 minutes", "One trip took 6 minutes", "6% of trips took 20 minutes", "The trips took 26 minutes on average"]
-  answer: 0
+  options: ["One trip took 6 minutes", "6 trips took from 20 up to 30 minutes", "6% of trips took 20 minutes", "The trips took 26 minutes on average"]
+  answer: 1
   why: The height is a count of cases, and the bin says which values were counted. It does not give the exact times or an average. The height would only be a percent if the axis said so.
 ---
 

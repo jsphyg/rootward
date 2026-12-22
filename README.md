@@ -10,7 +10,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `build/`: the build script and checker. See `build/README.md`.
 - Repository root: the Calculus subject (`subject.md`, `concepts/`, `glossary.md`, `widgets/`).
 - `subjects/algebra/` covers foundations through Algebra II, with a path into precalculus.
-- `subjects/statistics/`: Statistics and Probability. Unit 1 of 12 is written (6 of 89 planned pages). The plan is `path.md`.
+- `subjects/statistics/`: Statistics and Probability. All 12 units are written (89 pages). The plan is `path.md`.
 - `subjects/world-history/`: the World History subject (75 pages).
 - `subjects/physics-astronomy/`: the Physics and Astronomy subject (123 pages).
 - `subjects/memorization/`: Memorization (34 pages).

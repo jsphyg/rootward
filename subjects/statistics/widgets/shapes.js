@@ -12,7 +12,7 @@ LW.widget("shapes", function(el, lw, args){
   const svg = el.querySelector("svg"), read = el.querySelector(".read");
   function draw(){
     const s = S[+el.querySelector("input:checked").value], w = 40;
-    svg.innerHTML = s[1].map((c,i) => `<rect x="${20+i*w}" y="${180-c*11}" width="${w}" height="${c*11}" style="fill:var(--accent);fill-opacity:.6;stroke:var(--bg);stroke-width:1"/>`).join("") + `<path class="ax" d="M12 180H388"/><text class="mt" x="12" y="196">low values</text><text class="mt" x="388" y="196" text-anchor="end">high values</text>`;
+    svg.innerHTML = s[1].map((c,i) => `<rect x="${20+i*w}" y="${180-c*11}" width="${w}" height="${c*11}" style="fill:var(--accent);fill-opacity:.6;stroke:var(--bg);stroke-width:1"/>`).join("") + `<path class="ax" fill="none" d="M12 180H388"/><text class="mt" x="12" y="196">low values</text><text class="mt" x="388" y="196" text-anchor="end">high values</text>`;
     svg.setAttribute("aria-label", `Histogram, ${s[0].toLowerCase()}. Bar heights from left to right: ${s[1].join(", ")}.`);
     read.innerHTML = s[2];
   }

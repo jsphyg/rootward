@@ -16,7 +16,7 @@ LW.widget("bins", function(el, lw, args){
     for (let c=0; c<=hi; c+=step) h += `<text class="mt" x="${L-7}" y="${Y(c)+4}" text-anchor="end">${c}</text>`;
     for (let v=0; v<=span; v+=tick) h += `<text class="mt" x="${X(v).toFixed(1)}" y="${B+18}" text-anchor="middle">${v}</text>`;
     counts.forEach((c,i) => { if (c) h += `<rect x="${X(i*w).toFixed(1)}" y="${Y(c).toFixed(1)}" width="${(X(w)-X(0)).toFixed(1)}" height="${(B-Y(c)).toFixed(1)}" style="fill:var(--accent);fill-opacity:.6;stroke:var(--bg);stroke-width:1"/>`; });
-    svg.innerHTML = `${h}<path class="ax" d="M${L} ${B}H${R}"/><text class="mt" x="${(L+R)/2}" y="${B+38}" text-anchor="middle">${o.unit}</text>`;
+    svg.innerHTML = `${h}<path class="ax" fill="none" d="M${L} ${B}H${R}"/><text class="mt" x="${(L+R)/2}" y="${B+38}" text-anchor="middle">${o.unit}</text>`;
     svg.setAttribute("aria-label", `Histogram of ${data.length} values with bins ${w} ${o.unit} wide. Counts from left to right: ${counts.join(", ")}.`);
     out.textContent = w;
     const ties = counts.filter(c => c === hi).length;
