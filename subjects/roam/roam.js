@@ -43,11 +43,17 @@ async function start() {
   svg.call(zoom).on('dblclick.zoom', null)
   const grid = g.append('path').datum(d3.geoGraticule().step([30, 30])()).attr('stroke', '#badbdf').attr('fill', 'none').attr('stroke-width', .65)
   const lands = g.selectAll('.land').data(features).join('path').attr('class', 'land')
-    .on('click', (e, f) => quiz ? tap(lookup(f), f) : show(lookup(f), f))
+    .on('click', (e, f) => pick(lookup(f), f))
     .on('mouseenter', (e, f) => { $('#hint').textContent = quiz ? '' : lookup(f)?.name.common || f.properties.name })
     .on('mouseleave', () => { $('#hint').textContent = '' })
   const dots = g.append('g')
   const sizeDots = () => dots.selectAll('circle').attr('r', 6 / k).attr('stroke-width', 1.5 / k)
+
+  // A tap on the map answers a question, opens a country, or does nothing while the quiz is being set up.
+  function pick(c, f) {
+    if (quiz) tap(c, f)
+    else if (!document.body.classList.contains('quizzing')) show(c, f)
+  }
 
   // Small countries are hard to hit, so they get a dot: in quizzes all of them, otherwise the explored ones.
   function paint() {
@@ -57,7 +63,7 @@ async function start() {
       .classed('seen', c => seen.has(c.cca3))
       .classed('right', c => quiz?.right === c).classed('wrong', c => quiz?.wrong === c)
       .attr('cx', c => proj([c.latlng[1], c.latlng[0]])[0]).attr('cy', c => proj([c.latlng[1], c.latlng[0]])[1])
-      .on('click', (e, c) => quiz ? tap(c) : show(c))
+      .on('click', (e, c) => pick(c))
     sizeDots()
   }
 
