@@ -63,6 +63,8 @@ Any multiple works too: 6, 8, 10 is the first one doubled.
 
 If three sides fit $a^2 + b^2 = c^2$, the triangle has a right angle. Builders use this. Measure 3 feet along one wall and 4 feet along the other. If the gap between the marks is exactly 5 feet, the corner is square.
 
+Geometry has more on this: [[geometry:geo-pythag|the Pythagorean theorem and why it is true]].
+
 :::example
 title: A 10-foot ladder leans on a wall with its foot 6 feet out. How high does it reach? If you pull the foot out to 8 feet, how far does the top drop?
 

@@ -56,6 +56,8 @@ $$\frac{\text{side in the big one}}{\text{same side in the small one}}$$
 
 is the same for all three pairs. Put the unknown on top if you can. It makes the last step a single multiplication.
 
+Geometry has more on this: [[geometry:geo-similar|similar shapes]].
+
 :::example
 title: A 6-foot person stands 10 feet from a street lamp. The person's shadow is 5 feet long. How tall is the lamp?
 

@@ -59,6 +59,8 @@ In a **right triangle**, one angle uses up 90°. The other two share the remaini
 
 Angles often get Greek letters. The most common is $\theta$, called *theta* and said "THAY-tuh". It is only a name for an unknown number, like $x$.
 
+Geometry has more on this: [[geometry:geo-angles|angles and how to measure them]].
+
 :::example
 title: A right triangle has one angle of 35°. A straight ramp makes that 35° angle with the ground. Find the other sharp angle, and the angle between the ramp and the ground measured on the outside.
 

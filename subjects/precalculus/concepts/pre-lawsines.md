@@ -50,6 +50,8 @@ You use only two of the three fractions at a time. Pick the complete pair and th
 
 You are on one bank and want the distance to a tree on the other. Walk 100 meters along your bank. Measure the angle to the tree from each end. Now you have two angles and the side between them. That is enough, and nobody gets wet.
 
+Geometry has more on this: [[geometry:geo-triangle|kinds of triangles]].
+
 :::example
 title: From two points 100 meters apart on a river bank, a tree on the far side is seen at angles of 65° and 72° to the bank. How far is the tree from the first point, where the angle is 65°?
 
