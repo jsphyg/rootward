@@ -165,7 +165,7 @@ async function start() {
     for (const name of ['kind', 'region']) for (const b of document.querySelectorAll('[data-' + name + ']')) b.onclick = () => { picked[name] = b.dataset[name]; menu(); if (name === 'region') frame(picked.region) }
     $('#begin').onclick = () => begin(false)
     if (waiting) $('#again').onclick = () => begin(true)
-    paint(); top()
+    frame(picked.region); top()
   }
 
   function begin(onlyMissed) {
@@ -189,9 +189,9 @@ async function start() {
     if (!q) return finish()
     quiz.q = q; quiz.answered = false; quiz.right = quiz.wrong = null
     lands.classed('right wrong', false)
-    frame(quiz.region)
     const { c, kind } = q
     choosing(kind !== 'find')
+    frame(quiz.region)
     let body
     if (kind === 'find') body = '<h2>Find ' + esc(c.name.common) + '</h2><p>Tap it on the map. Pinch or press + to zoom in.</p>'
     else {
@@ -259,6 +259,7 @@ async function start() {
     const total = quiz.total, score = quiz.firstTry, waiting = missed(quiz.region).length
     quiz.q = null
     choosing(false)
+    frame(quiz.region)
     $('#info').innerHTML = '<small>Round finished</small><h1>' + score + ' of ' + total + '</h1><p>' + (score === total ? 'All right the first time.' : 'right on the first try.') + '</p>'
       + '<div class="row"><button class="go" id="more">Another round</button>' + (waiting ? '<button id="again">Practice missed (' + waiting + ')</button>' : '') + '<button id="change">Change quiz</button></div>'
     $('#more').onclick = () => begin(false)
