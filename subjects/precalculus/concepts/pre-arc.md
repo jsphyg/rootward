@@ -50,6 +50,8 @@ The formula has three letters. If you know two of them, you can find the third.
 
 $$\theta = \frac{s}{r} \qquad r = \frac{s}{\theta}$$
 
+Geometry has more on this: [[geometry:geo-arcs|arcs and central angles]].
+
 :::example
 title: A swing hangs on 2.5-meter ropes. It moves through an angle of 80° from one side to the other. How far does the seat travel?
 

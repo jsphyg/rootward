@@ -6,6 +6,9 @@ python3 build/build.py --subject .
 python3 build/build.py --subject subjects/algebra
 mkdir -p docs/algebra
 cp subjects/algebra/dist/algebra.html docs/algebra/index.html
+python3 build/build.py --subject subjects/geometry
+mkdir -p docs/geometry
+cp subjects/geometry/dist/geometry.html docs/geometry/index.html
 python3 build/build.py --subject subjects/precalculus
 mkdir -p docs/precalculus
 cp subjects/precalculus/dist/precalculus-and-trigonometry.html docs/precalculus/index.html
