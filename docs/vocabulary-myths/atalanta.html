@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live from the Footrace · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Atalanta. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A curving racetrack with three golden apples rolling away from it"><rect width="1000" height="430" fill="#3b2412"/><path d="M-40 120C240 60 470 150 560 240S840 430 1060 372" fill="none" stroke="#c8642d" stroke-width="150"/><g fill="none" stroke="#f4e7b8" stroke-width="4"><path d="M-40 46C270-14 526 92 622 196S870 356 1060 298M-40 194C210 134 414 208 498 284S810 504 1060 446"/><path d="M-40 120C240 60 470 150 560 240S840 430 1060 372" stroke-dasharray="26 20" stroke-opacity=".6"/></g><g transform="translate(330 300) scale(1.15)"><circle r="26" fill="#eda25e" opacity=".2" transform="scale(1.5)"/><path d="M0-17C-10-28-30-22-29 0C-28 20-12 30 0 25C12 30 28 20 29 0C30-22 10-28 0-17Z" fill="#f6c667"/><path d="M0-17Q0-30 9-36" stroke="#7c3516" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M4-26Q20-38 30-26Q16-18 4-26Z" fill="#86c9bd"/></g><g transform="translate(640 92) scale(1.3)"><circle r="26" fill="#eda25e" opacity=".2" transform="scale(1.5)"/><path d="M0-17C-10-28-30-22-29 0C-28 20-12 30 0 25C12 30 28 20 29 0C30-22 10-28 0-17Z" fill="#f6c667"/><path d="M0-17Q0-30 9-36" stroke="#7c3516" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M4-26Q20-38 30-26Q16-18 4-26Z" fill="#86c9bd"/></g><g transform="translate(392 372) scale(0.8)"><circle r="26" fill="#eda25e" opacity=".2" transform="scale(1.5)"/><path d="M0-17C-10-28-30-22-29 0C-28 20-12 30 0 25C12 30 28 20 29 0C30-22 10-28 0-17Z" fill="#f6c667"/><path d="M0-17Q0-30 9-36" stroke="#7c3516" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M4-26Q20-38 30-26Q16-18 4-26Z" fill="#86c9bd"/></g></svg>
+<figcaption>Three apples and one track. Notice that none of them lands on it.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 7 of 41, the Greek myth of Atalanta</p>
+<h1>Live from the Footrace</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Seven older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="icarus.html">Story 6: Flight Notes</a><a href="aphrodite.html">Story 8: The Perfect Woman Has Some Notes</a></nav>
+<article id="story">
+<p><b>Kleo:</b> Good morning, and welcome back to the track! I’m Kleo.</p>
+<p><b>Dromas:</b> And I’m Dromas. Lovely day for it. Dry ground, no wind, and a very full graveyard.</p>
+<p><b>Kleo:</b> For anyone just joining us, here’s how it works. Atalanta does not want to get married.</p>
+<p><b>Dromas:</b> An oracle told her it would end badly.</p>
+<p><b>Kleo:</b> So her terms <button class="term" data-w="stipulate">stipulate</button> that she’ll marry any man who can beat her in a footrace. And if he loses?</p>
+<p><b>Dromas:</b> Then he loses everything, Kleo. From the neck up.</p>
+<p><b>Kleo:</b> How many is that so far?</p>
+<p><b>Dromas:</b> I stopped counting. Out of respect.</p>
+<p><b>Kleo:</b> And the terms don’t <button class="term" data-w="stipulate">stipulate</button> that anybody has to enter.</p>
+<p><b>Dromas:</b> They do not! And yet here comes another one.</p>
+<h2>The runners</h2>
+<p><b>Kleo:</b> Tell us about the champion.</p>
+<p><b>Dromas:</b> <button class="term" data-w="formidable">Formidable</button>. I’ve seen her give a man a head start, stop to fix her sandal, and be waiting for him at the finish. The kids around here try to <button class="term" data-w="mimic">mimic</button> that stride of hers, that little flick of the heel, and they fall over. She’s at the <button class="term" data-w="apex">apex</button> of her career.</p>
+<p><b>Kleo:</b> And the challenger is Hippomenes, who wasn’t even on the list this morning.</p>
+<p><b>Dromas:</b> He was sitting right there in the third row! Telling everybody what idiots these men were, risking their necks for a wife. Then she threw off her cloak to run, and he stopped in the middle of a word.</p>
+<p><b>Kleo:</b> I’ve got his form here. Under “past races” he has written “no.”</p>
+<p><b>Dromas:</b> What’s he got under “plan”?</p>
+<p><b>Kleo:</b> It just says “Aphrodite.”</p>
+<p><b>Dromas:</b> Hm. Is he carrying something? There’s something round down the front of his tunic. There are three of them.</p>
+<p><b>Kleo:</b> The <button class="term" data-w="ostensible">ostensible</button> reason is lunch.</p>
+<p><b>Dromas:</b> Now, that’s odd. She’s gone over to talk to him. She’s telling him not to run.</p>
+<p><b>Kleo:</b> Has she ever done that before?</p>
+<p><b>Dromas:</b> Never. She says he’s too young. She says go home. He’s shaking his head. They’re on the line.</p>
+<h2>The race</h2>
+<p><b>Kleo:</b> And they’re off!</p>
+<p><b>Dromas:</b> And she’s gone. One length. Two lengths. She isn’t even breathing hard.</p>
+<p><b>Kleo:</b> He’s quick, though! He’s quicker than the last one!</p>
+<p><b>Dromas:</b> The last one was quick too, Kleo.</p>
+<p><b>Kleo:</b> This is a woman who can <button class="term" data-w="outstrip">outstrip</button> a deer. I’m not being nice, she’s done it.</p>
+<p><b>Dromas:</b> Into the first turn, and he’s reaching into his tunic, and he’s thrown something! What is that?</p>
+<p><b>Kleo:</b> It’s an apple!</p>
+<p><b>Dromas:</b> It’s <em>gold!</em> It’s rolling right off the track!</p>
+<p><b>Kleo:</b> She’s looking at it. She’s slowing down. Dromas, she has <em>stopped!</em></p>
+<p><b>Dromas:</b> He’s trying to <button class="term" data-w="entice">entice</button> her off the course, and it’s working! Is that legal?</p>
+<p><b>Kleo:</b> I’m checking. It says a man may not push her, trip her, or otherwise <button class="term" data-w="impede">impede</button> her. It doesn’t say anything about fruit.</p>
+<p><b>Dromas:</b> He’s in front! There is a man in front! Listen to this crowd!</p>
+<p><b>Kleo:</b> Here she comes. She’s got the apple. And she’s past him. She passed him while she was admiring it.</p>
+<p><b>Dromas:</b> Second apple! Other side!</p>
+<p><b>Kleo:</b> She’s already <em>got</em> one!</p>
+<p><b>Dromas:</b> You’d think another one would be <button class="term" data-w="superfluous">superfluous</button>.</p>
+<p><b>Kleo:</b> You would think so. Off she goes. And do you see what he’s doing here? He can’t outrun her. So he’s killing her <button class="term" data-w="momentum">momentum</button>. Every time she gets up to speed, she has to stop and start again from nothing.</p>
+<p><b>Dromas:</b> It’s more <button class="term" data-w="intricate">intricate</button> than it looks, this. He has to judge the slope, and the roll, and how far.</p>
+<p><b>Kleo:</b> She’s level with him. She’s ahead. This is the last stretch!</p>
+<p><b>Dromas:</b> And he’s finished. His mouth is open. He has got nothing left.</p>
+<p><b>Kleo:</b> He’s got one left!</p>
+<p><b>Dromas:</b> He’s praying, and he throws it, oh, that’s a long one! That’s way out in the field!</p>
+<p><b>Kleo:</b> She’s seen it. She isn’t going. She’s looking at the apple. She’s looking at <em>him</em>.</p>
+<p><b>Dromas:</b> Just run, girl!</p>
+<p><b>Kleo:</b> She’s going for it!</p>
+<p><b>Dromas:</b> <em>Why?</em></p>
+<p><b>Kleo:</b> She’s got it, and look at her arm! It’s heavy! I’d swear that apple just got heavier! A load like that would <button class="term" data-w="impede">impede</button> a horse!</p>
+<p><b>Dromas:</b> She’s coming back, she’s flying, but he has all the <button class="term" data-w="momentum">momentum</button> now! Ten steps! Five!</p>
+<p><b>Kleo:</b> Hippomenes! <em>Hippomenes!</em> He’s done it! He’s flat on his face, but he’s done it!</p>
+<h2>After the race</h2>
+<p><b>Dromas:</b> Thirty years I’ve been in this job.</p>
+<p><b>Kleo:</b> She’s walking over to him. She’s putting down the apples. No, she’s keeping the apples. She’s helping him up.</p>
+<p><b>Dromas:</b> You know what bothers me? That third one. She had time to think. I’ve watched her for years, and she is very <button class="term" data-w="adept">adept</button> at knowing when a race is won. She looked at the apple, and then she looked at him.</p>
+<p><b>Kleo:</b> You’re not saying that she let him win.</p>
+<p><b>Dromas:</b> I’m saying nobody could ever <button class="term" data-w="entice">entice</button> that woman into something she didn’t want to do.</p>
+<p><b>Kleo:</b> The record book will say that he managed to <button class="term" data-w="outstrip">outstrip</button> her.</p>
+<p><b>Dromas:</b> The record book didn’t see her face.</p>
+<p><b>Kleo:</b> Well, they’ll make a <button class="term" data-w="formidable">formidable</button> couple.</p>
+<p><b>Dromas:</b> One small thing. I’ve had a note from the temple. Has he thanked Aphrodite for the apples yet?</p>
+<p><b>Kleo:</b> He’s... no. They’re leaving. They do look happy.</p>
+<p><b>Dromas:</b> Somebody ought to run after him. She’s <button class="term" data-w="meticulous">meticulous</button> about thank-yous, Aphrodite. She keeps a list.</p>
+<p><b>Kleo:</b> Oh, I’m sure it’ll be fine.</p>
+<p><em>Later that day the couple were turned into lions. The result of the race still stands.</em></p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li aria-current="page">Live from the Footrace<small>you are here</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid, <em>Metamorphoses</em>, book 10. From him: the oracle, the deadly terms, Hippomenes laughing at the others until he saw her, Atalanta wishing he wouldn’t run, the three apples, the third one growing heavier, the missing thank-you, and the lions.</p>
+<p class="note">Made up here: the two sportscasters and everything they say. Ovid leaves it open whether Atalanta wanted to lose, though he says that she wasn’t sure herself.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "stipulate": [ "STIP-yoo-layt", "verb", "To state exactly what must be done as part of an agreement.", [ "The rule says exactly what must happen.", "Nobody is forced to run." ], "From a Latin word for making a firm deal."
+ ],
+ "formidable": [ "FOR-mih-duh-bul", "adjective", "So strong or impressive that it is a little frightening.", [ "She is frighteningly good.", "Nobody would want to face the two of them." ], "From Latin <em>formido</em>, fear."
+ ],
+ "outstrip": [ "owt-STRIP", "verb", "To go faster than, or do better than, someone else.", [ "She can run faster than a deer.", "The record will say that he was faster." ], "<em>Strip</em> is an old word for moving fast."
+ ],
+ "entice": [ "en-TYSS", "verb", "To tempt someone by offering something they want.", [ "He tempts her with gold.", "Nobody could tempt her against her will." ], "Think of an ad that promises a prize."
+ ],
+ "impede": [ "im-PEED", "verb", "To slow something down or get in its way.", [ "The rules say you can’t get in her way.", "The weight would slow down a horse." ], "From Latin for having your feet caught. <em>Ped</em> is foot, as in pedal."
+ ],
+ "momentum": [ "moh-MEN-tum", "noun", "The force that keeps a moving thing going.", [ "Each stop kills her speed.", "He is the one with speed behind him now." ], "From Latin for movement."
+ ],
+ "mimic": [ "MIM-ik", "verb", "To copy the way someone or something speaks, moves or looks.", [ "The kids copy the way she runs." ], "From the same root as <em>mime</em>."
+ ],
+ "apex": [ "AY-peks", "noun", "The highest point of something.", [ "She is the best she has ever been." ], "A Latin word for a tip or a peak."
+ ],
+ "ostensible": [ "ah-STEN-sih-bul", "adjective", "Given as the reason, though the real one may be different.", [ "It’s what he says. It isn’t the truth." ], "From Latin <em>ostendere</em>, to show. It is the reason you show people."
+ ],
+ "superfluous": [ "soo-PUR-floo-us", "adjective", "More than is needed, so it adds nothing.", [ "She already has one, so why stop for another?" ], "From Latin for overflowing. The cup was already full."
+ ],
+ "intricate": [ "IN-trih-kut", "adjective", "Full of small, detailed parts that fit together.", [ "There are many small things to get right." ], "From a Latin word for tangles."
+ ],
+ "adept": [ "uh-DEPT", "adjective", "Very good at something, through skill or practice.", [ "She is very good at judging a race." ], "From a Latin word for someone who has reached a goal. Watch out for <em>adapt</em>, which means change."
+ ],
+ "meticulous": [ "muh-TIK-yuh-lus", "adjective", "Very careful about every small detail.", [ "Aphrodite notices every missing thank-you." ], "From Latin <em>metus</em>, fear. Think of someone afraid to miss a thing."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"mimic":"The Girl Who Answered","apex":"Flight Notes","ostensible":"The Queen Who Checked","superfluous":"The King Who Got His Wish","intricate":"The Case Against Arachne","adept":"The Case Against Arachne","meticulous":"The Queen Who Checked"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "impede",
+  "t": "It says a man may not push her, trip her, or otherwise <u>impede</u> her.",
+  "s": "As used in the text, what does the word “impede” most nearly mean?",
+  "o": [
+   "Insult",
+   "Overtake",
+   "Hinder",
+   "Help"
+  ],
+  "a": 2,
+  "y": "Pushing and tripping are both ways to slow someone down. Overtaking her is the whole point of the race."
+ },
+ {
+  "w": "momentum",
+  "t": "The campaign began slowly. After the first big rally, though, donations doubled, volunteers poured in, and every week seemed to push the next one along. It had gained ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "momentum",
+   "permission",
+   "modesty",
+   "balance"
+  ],
+  "a": 0,
+  "y": "Each week pushes the next, like something already moving."
+ },
+ {
+  "w": "entice",
+  "t": "He’s trying to <u>entice</u> her off the course, and it’s working!",
+  "s": "As used in the text, what does the word “entice” most nearly mean?",
+  "o": [
+   "Push",
+   "Scare",
+   "Follow",
+   "Tempt"
+  ],
+  "a": 3,
+  "y": "He uses gold, not force. Pushing is against the rules."
+ },
+ {
+  "w": "stipulate",
+  "t": "The painter agreed to lend her work to the museum. The contract did ______ one thing: nobody was to photograph it with a flash.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "forget",
+   "stipulate",
+   "predict",
+   "suggest"
+  ],
+  "a": 1,
+  "y": "A contract sets firm terms. “Suggest” is too weak, because nobody has to follow a suggestion."
+ },
+ {
+  "w": "ostensible",
+  "t": "There’s something round down the front of his tunic. There are three of them.<br>The <u>ostensible</u> reason is lunch.",
+  "s": "As used in the text, what does the word “ostensible” most nearly mean?",
+  "o": [
+   "Best",
+   "Hidden",
+   "Claimed",
+   "Funniest"
+  ],
+  "a": 2,
+  "y": "Lunch is what we’re supposed to think. This word came from the third story."
+ },
+ {
+  "w": "formidable",
+  "t": "The young chess player studied her opponent’s record: forty wins, no losses, and most of them over in under an hour. She knew that he would be a ______ rival.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "formidable",
+   "friendly",
+   "careless",
+   "transient"
+  ],
+  "a": 0,
+  "y": "A record like that would worry anybody."
+ },
+ {
+  "w": "outstrip",
+  "t": "This is a woman who can <u>outstrip</u> a deer.",
+  "s": "As used in the text, what does the word “outstrip” most nearly mean?",
+  "o": [
+   "Catch",
+   "Frighten",
+   "Track",
+   "Outrun"
+  ],
+  "a": 3,
+  "y": "They are talking about her speed. You can catch a deer with a trap, but you can’t outrun one that way."
+ },
+ {
+  "w": "superfluous",
+  "t": "The new edition has a glossary, an index and clear headings. A separate guide to using the book would be ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "essential",
+   "superfluous",
+   "formidable",
+   "popular"
+  ],
+  "a": 1,
+  "y": "The book already has everything you need, so a guide adds nothing."
+ }
+];
+const KEY='vocab-atalanta-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','atalanta')}catch(e){}</script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fifty Cows · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Hermes, one day old. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Round brushy footprints and backward hoofprints crossing a moonlit field, with a cradle under a blanket at the end of them"><rect width="1000" height="430" fill="#20243d"/><g fill="#f4e7b8"><circle cx="261" cy="83" r="1.3"/><circle cx="640" cy="27" r="1.7000000000000002"/><circle cx="19" cy="77" r="2.1"/><circle cx="398" cy="53" r="2.5"/><circle cx="777" cy="135" r="1.3"/><circle cx="156" cy="143" r="1.7000000000000002"/><circle cx="535" cy="77" r="2.1"/><circle cx="914" cy="117" r="2.5"/><circle cx="293" cy="83" r="1.3"/><circle cx="672" cy="155" r="1.7000000000000002"/><circle cx="51" cy="153" r="2.1"/><circle cx="430" cy="77" r="2.5"/><circle cx="809" cy="107" r="1.3"/><circle cx="188" cy="63" r="1.7000000000000002"/><circle cx="567" cy="125" r="2.1"/><circle cx="946" cy="113" r="2.5"/><circle cx="325" cy="27" r="1.3"/><circle cx="704" cy="47" r="1.7000000000000002"/><circle cx="83" cy="173" r="2.1"/><circle cx="462" cy="45" r="2.5"/><circle cx="841" cy="23" r="1.3"/><circle cx="220" cy="107" r="1.7000000000000002"/><circle cx="599" cy="117" r="2.1"/><circle cx="978" cy="53" r="2.5"/><circle cx="357" cy="95" r="1.3"/><circle cx="736" cy="63" r="1.7000000000000002"/><circle cx="115" cy="137" r="2.1"/><circle cx="494" cy="137" r="2.5"/><circle cx="873" cy="63" r="1.3"/><circle cx="252" cy="95" r="1.7000000000000002"/><circle cx="631" cy="53" r="2.1"/><circle cx="10" cy="117" r="2.5"/><circle cx="389" cy="107" r="1.3"/><circle cx="768" cy="23" r="1.7000000000000002"/><circle cx="147" cy="45" r="2.1"/><circle cx="526" cy="173" r="2.5"/><circle cx="905" cy="47" r="1.3"/><circle cx="284" cy="27" r="1.7000000000000002"/><circle cx="663" cy="113" r="2.1"/><circle cx="42" cy="125" r="2.5"/><circle cx="421" cy="63" r="1.3"/><circle cx="800" cy="107" r="1.7000000000000002"/><circle cx="179" cy="77" r="2.1"/><circle cx="558" cy="153" r="2.5"/><circle cx="937" cy="155" r="1.3"/><circle cx="316" cy="83" r="1.7000000000000002"/><circle cx="695" cy="117" r="2.1"/><circle cx="74" cy="77" r="2.5"/><circle cx="453" cy="143" r="1.3"/><circle cx="832" cy="135" r="1.7000000000000002"/><circle cx="211" cy="53" r="2.1"/><circle cx="590" cy="77" r="2.5"/><circle cx="969" cy="27" r="1.3"/><circle cx="348" cy="83" r="1.7000000000000002"/><circle cx="727" cy="65" r="2.1"/><circle cx="106" cy="153" r="2.5"/><circle cx="485" cy="167" r="1.3"/><circle cx="864" cy="107" r="1.7000000000000002"/><circle cx="243" cy="153" r="2.1"/><circle cx="622" cy="125" r="2.5"/><circle cx="1" cy="23" r="1.3"/><circle cx="380" cy="27" r="1.7000000000000002"/><circle cx="759" cy="137" r="2.1"/><circle cx="138" cy="173" r="2.5"/><circle cx="517" cy="135" r="1.3"/><circle cx="896" cy="23" r="1.7000000000000002"/><circle cx="275" cy="17" r="2.1"/><circle cx="654" cy="117" r="2.5"/><circle cx="33" cy="143" r="1.3"/><circle cx="412" cy="95" r="1.7000000000000002"/></g><circle cx="170" cy="86" r="46" fill="#f4e7b8"/><circle cx="154" cy="76" r="7" fill="#d9c98f"/><circle cx="184" cy="100" r="9" fill="#d9c98f"/><path d="M0 250C140 206 260 226 420 232S700 170 1000 190V430H0Z" fill="#4d5a78"/><path d="M0 280C300 262 700 270 1000 262V430H0Z" fill="#6d7a94"/><g transform="translate(180 300) scale(0.7)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(250 318) scale(0.8)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(210 340) scale(0.9)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(330 316) scale(0.8)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(300 352) scale(1)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(400 340) scale(0.95)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(380 376) scale(1.1)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(480 362) scale(1)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(250 384) scale(1.1)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(540 392) scale(1.2)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(140 366) scale(1)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(450 404) scale(1.25)" fill="#2b1f33"><path d="M-14 8C-18-10-8-18-2-14L-2 10zM14 8C18-10 8-18 2-14L2 10z"/></g><g transform="translate(560 322) scale(0.8) rotate(-14)"><ellipse cx="4" rx="26" ry="15" fill="#2b1f33"/><path d="M-14-8L18-8M-18 0H24M-14 8L18 8" stroke="#6d7a94" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M-20-6l-22-7M-22 0h-26M-20 6l-22 7" stroke="#2b1f33" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(630 342) scale(0.9) rotate(-5)"><ellipse cx="4" rx="26" ry="15" fill="#2b1f33"/><path d="M-14-8L18-8M-18 0H24M-14 8L18 8" stroke="#6d7a94" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M-20-6l-22-7M-22 0h-26M-20 6l-22 7" stroke="#2b1f33" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(690 326) scale(0.8) rotate(4)"><ellipse cx="4" rx="26" ry="15" fill="#2b1f33"/><path d="M-14-8L18-8M-18 0H24M-14 8L18 8" stroke="#6d7a94" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M-20-6l-22-7M-22 0h-26M-20 6l-22 7" stroke="#2b1f33" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(760 346) scale(0.95) rotate(13)"><ellipse cx="4" rx="26" ry="15" fill="#2b1f33"/><path d="M-14-8L18-8M-18 0H24M-14 8L18 8" stroke="#6d7a94" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M-20-6l-22-7M-22 0h-26M-20 6l-22 7" stroke="#2b1f33" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(820 328) scale(0.85) rotate(22)"><ellipse cx="4" rx="26" ry="15" fill="#2b1f33"/><path d="M-14-8L18-8M-18 0H24M-14 8L18 8" stroke="#6d7a94" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M-20-6l-22-7M-22 0h-26M-20 6l-22 7" stroke="#2b1f33" stroke-width="4" stroke-linecap="round"/></g>
+ <path d="M700 264C706 130 780 70 860 74S1000 150 1010 264Z" fill="#33283a"/><path d="M790 264C790 180 820 136 868 136S944 180 944 264Z" fill="#c8782d"/><path d="M806 246q60 34 122 0l-10-44h-102z" fill="#8a4b20"/><path d="M798 268q68-30 138 0" stroke="#8a4b20" stroke-width="9" fill="none"/><path d="M812 208q54-38 110 0l4 14q-60-14-118 0z" fill="#86c9bd"/><circle cx="850" cy="188" r="20" fill="#e0ae82"/><path d="M832 180q10-20 32-10" stroke="#7c3f1e" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M838 190q5 4 10 0" stroke="#2b1710" stroke-width="3" fill="none"/><circle cx="860" cy="189" r="4" fill="#1b110c"/><path d="M846 200q8 5 14-1" stroke="#7c2a12" stroke-width="3" fill="none"/></svg>
+<figcaption>The hoofprints go in. They don’t come out.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 30 of 41, the Greek myth of Hermes, one day old</p>
+<h1>Fifty Cows</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="twins.html">Story 29: None of Us Let Her In</a><a href="hephaestus.html">Story 31: A Chair for My Mother</a></nav>
+<article id="story">
+<p>The cows were missing.</p>
+<p>I’d had a hundred of them at sundown, up in the high meadow at Pieria. I counted twice. Now I had fifty and a bull. I’m Apollo. I do music, medicine, archery and the truth. I don’t get robbed.</p>
+<p>I got down on one knee and looked at the ground.</p>
+<p>There were hoofprints, all right. They went from the road to the middle of the field, and there they stopped. According to those tracks, nobody had taken my cows <em>out</em>. Fifty cows had walked <em>in</em>, from nowhere, and vanished. And next to them ran another set of prints, big and round and brushy, like nothing I’d ever seen. It looked as if somebody had gone for a walk with a bush on each foot.</p>
+<p>I’ve chased giants. I’ve shot a python the size of a river. I’ll admit it, I sat down for a minute.</p>
+<h2>The witness</h2>
+<p>I found an old man in a vineyard at Onchestus, digging.</p>
+<p>“See any cows?” I said.</p>
+<p>He leaned on his spade. He was <button class="term" data-w="skeptical">skeptical</button> of me from the start. “I see all kinds of things on this road,” he said.</p>
+<p>I waited. I can wait a long time. I’m going to live forever.</p>
+<p>“There was a kid,” he said.</p>
+<p>“What kind of kid?”</p>
+<p>“Small. He was walking the cows backward. He had a stick, and he kept swinging around to look behind him. He offered me good wine if I’d keep my mouth shut.”</p>
+<p>“How small?”</p>
+<p>The old man held his hand above the ground, thought about it, and moved it down.</p>
+<p>“He could talk,” he said. “But I wouldn’t say that he could <em>walk</em>. Not for long.”</p>
+<h2>The cave</h2>
+<p>The trail went cold on Mount Cyllene, outside a nice clean cave with a nymph in it. Her name was Maia. She had shadows under her eyes. She’d had a baby the day before.</p>
+<p>“Mind if I look around?” I said.</p>
+<p>I went through the place. I found nectar, and silver spoons, and little blankets. In the corner there was a cradle. In the cradle there was a baby, one day old, with his eyes shut tight and the covers up to his chin. He was sleeping very hard.</p>
+<p>I’ve seen a lot of babies. They don’t peek.</p>
+<p>“All right,” I said. “Where are they?”</p>
+<p>One eye opened. It was a bright one. “Where are what?” he said.</p>
+<p>“He talks,” I told Maia.</p>
+<p>“He’s <button class="term" data-w="precocious">precocious</button>,” she said, in the voice of somebody who has been awake for a day and a half. “He started this morning.”</p>
+<p>“I’m Hermes,” he said. “I was born yesterday. I mean it, you can ask anybody. My feet are soft, look. What’s a cow? I’ve only heard the word. I like milk, and sleep, and warm baths. If it got around that you’d come in here to arrest a <em>baby</em>, people would laugh at you. I’m only thinking of you.”</p>
+<p>It was the best thing I’d ever heard. He was working without notes. You could see him <button class="term" data-w="improvise">improvise</button> it, one word ahead of himself, like a man running across a river on the backs of crocodiles.</p>
+<p>“You’re the <button class="term" data-w="culprit">culprit</button>,” I said.</p>
+<p>“I’ll swear on my father’s head that I didn’t do it.”</p>
+<p>“Who’s your father?”</p>
+<p>He told me.</p>
+<p>“Oh, for crying out loud,” I said. “You’re my <em>brother</em>.”</p>
+<h2>The evidence</h2>
+<p>I started to put it together.</p>
+<p>The sandals were under the bed. He had woven them himself, out of twigs with the leaves still on. There was mud on them. That was enough to <button class="term" data-w="incriminate">incriminate</button> anybody. There was also a tortoise shell, with some strings across it, that he pushed under the blanket with his foot when he saw me looking.</p>
+<p>“Those are my mother’s,” he said, about the sandals.</p>
+<p>“They’re four inches long.”</p>
+<p>“She has small feet.”</p>
+<p>I picked him up. He sneezed at me, on purpose. I put him down again, and he strolled out of the cave in front of me with his blanket around his ears, and said over his shoulder, “If you’re going to <button class="term" data-w="fabricate">fabricate</button> a case against me out of nothing but mud and a twig, let’s take it to Dad.”</p>
+<p>So we did. It’s a long climb. He asked me to carry him twice.</p>
+<h2>The hearing</h2>
+<p>Zeus was on his throne. He looked at me, and he looked at what was next to me, which came up to my shin.</p>
+<p>“That’s a fine prisoner,” he said. “Did you catch him by yourself?”</p>
+<p>I gave him the facts. I gave him the tracks, the old man, and the sandals. I thought that I laid it out pretty well.</p>
+<p>Then it was the kid’s turn. He pulled up his blanket. He was the picture of hurt feelings.</p>
+<p>“Father,” he said, “I’ll be <button class="term" data-w="candid">candid</button> with you, because I don’t know how to tell a lie. He came into our house this morning looking for cows. He didn’t bring one witness. He said that he’d throw me into Tartarus. And he is very big and strong, and I was born yesterday. Do I look like a cattle thief? I never drove any cows <em>home</em>. I never even stepped over the doorsill. May I be struck by lightning if I did.” He looked up at the lightning. “Not that you should.”</p>
+<p>Every word of that was true, by the way. He hadn’t driven them home. He’d driven them to a cave at Pylos. And he hadn’t stepped over the sill. He had gone in through the keyhole, sideways, like a bit of fog. He didn’t have to <button class="term" data-w="fabricate">fabricate</button> a thing. I’ve been in the truth business my whole life, and I never saw anybody use it like that.</p>
+<p>And he winked at Zeus.</p>
+<p>Zeus laughed until the plates rattled. It’s hard to run a trial after that. I’d come up there to have him found guilty, and he had come up to have the court <button class="term" data-w="exonerate">exonerate</button> him, and what we got was an old man wiping his eyes. “Go on, the two of you,” he said. “Show your brother where the cows are.”</p>
+<h2>Pylos</h2>
+<p>It was dark when we got there. He rolled a rock away from the mouth of a cave, and out they came, blinking. I counted. There were forty-eight.</p>
+<p>There were two hides stretched out on a rock.</p>
+<p>“You ate them?”</p>
+<p>“I didn’t eat <em>any</em>,” he said. “I cooked them. I cut the meat up into twelve pieces, one for each of the great gods. It was a sacrifice.”</p>
+<p>“There are eleven great gods.”</p>
+<p>“I know,” he said. “I’m the other one.”</p>
+<p>You had to hand it to him. He could <button class="term" data-w="rationalize">rationalize</button> anything. He’d steal your cow, and by the end you would feel that he’d done you an honor.</p>
+<p>But I was tired, and I was angry, and it was my cow. I told him so. I told him that he was a thief, and that being little and funny didn’t <button class="term" data-w="exonerate">exonerate</button> him, and that one day he’d take something from somebody who couldn’t spare it. I may have raised my voice.</p>
+<p>He didn’t have an answer ready, which was a first. He looked at the hides. He was one day old, and it was way past his bedtime.</p>
+<p>“I wanted to be somebody,” he said. “We live in a cave. Nobody comes. I heard about you all up there, with your houses, and I thought that if I did something big, you’d have to come and look for me.”</p>
+<p>“You could have sent a note.”</p>
+<p>“Would you have come?”</p>
+<p>I thought about that one. I’m supposed to be <button class="term" data-w="candid">candid</button>, so I said, “No.”</p>
+<p>It was quiet, except for the cows. I guess that he didn’t like it quiet, because he reached into his blanket and pulled out the tortoise shell.</p>
+<h2>The thing with the strings</h2>
+<p>He had found the tortoise on his doorstep, that first morning, before any of the rest of it. He’d stretched seven strings across the shell to see what would happen.</p>
+<p>Now he played it.</p>
+<p>I’ve told you that I do music. I had a flute, back then, and I had a pretty high opinion of myself. I’d never heard <em>that</em>. It was as if somebody had opened a window in the dark. He sang about how the world began, and the gods, each one in order, and what each of them was for. He was making it up as he went along. He could really <button class="term" data-w="improvise">improvise</button>. And when he got to me, he had it exactly right.</p>
+<p>He stopped. My face was wet. It was probably the fog.</p>
+<p>“What do you want for it?” I said.</p>
+<p>He was a kid, but he was <button class="term" data-w="pragmatic">pragmatic</button>. “What have you got?”</p>
+<p>“Fifty cows,” I said.</p>
+<p>And I swear that he pretended to think it over.</p>
+<p>So that’s how it was settled. I got the lyre, and I’ve hardly put it down since. He got the herd. I threw in my whip, and later on I gave him a gold staff with a couple of snakes on it, and he made himself a set of pipes that same night because he can’t sit still. He swore that he’d never steal from me again. He’s kept that, more or less. He took my bow while he was swearing it, but he gave it back.</p>
+<p>They made him the messenger of the gods, which is a good job for a fast talker. He’s the <button class="term" data-w="patron">patron</button> of travelers, and also of thieves. He says that it saves time.</p>
+<p>There are people who say I went easy on him. They say that I let a <button class="term" data-w="precocious">precocious</button> kid with a sad story <button class="term" data-w="rationalize">rationalize</button> his way out of a felony. Maybe so. I still have the sandals. I kept them as evidence, in case I ever needed something to <button class="term" data-w="incriminate">incriminate</button> him with.</p>
+<p>I take them out sometimes. They’re four inches long, and he did a very neat job on the heels.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li aria-current="page">Fifty Cows<small>you are here</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows the Homeric <em>Hymn to Hermes</em>: born at dawn, a thief by evening, the backward cattle, the brushwood sandals, the old man at Onchestus, the keyhole, the false innocence, Zeus laughing, the twelve portions, the lyre and the trade. Hermes really does say that he was born yesterday. The bow is from the Roman poet Horace.</p>
+<p class="note">Made up here: Apollo as a detective, the sandals kept as evidence, and Hermes saying why he did it.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "precocious": [ "prih-KOH-shus", "adjective", "Unusually clever or grown-up for someone so young.", [ "He’s very advanced for one day old.", "He was clever for his age." ], "From Latin for ripening early. It was first said of fruit."
+ ],
+ "improvise": [ "IM-pruh-vyz", "verb", "To make something up as you go, without planning.", [ "He makes up his defense as he goes.", "He makes up the song as he goes." ], "From Latin for not seen ahead of time."
+ ],
+ "incriminate": [ "in-KRIM-uh-nayt", "verb", "To make someone look guilty of a crime.", [ "The sandals make him look guilty.", "They could still prove that he did it." ], "It puts someone <em>in</em> the <em>crime</em>."
+ ],
+ "fabricate": [ "FAB-rih-kayt", "verb", "To make something up in order to deceive, or to build something.", [ "He says that Apollo is making it up.", "He doesn’t have to invent anything." ], "From Latin for a workshop. You can fabricate a car or an alibi."
+ ],
+ "exonerate": [ "ig-ZON-uh-rayt", "verb", "To clear someone of blame.", [ "He wanted the court to clear him.", "Being cute doesn’t clear him." ], "From Latin <em>onus</em>, a burden. You take the weight off."
+ ],
+ "rationalize": [ "RASH-uh-nul-yz", "verb", "To invent a sensible-sounding excuse for something you did.", [ "He can find a noble excuse for anything.", "He excused his way out of trouble." ], "You give it a <em>rational</em> reason after the fact."
+ ],
+ "skeptical": [ "SKEP-tih-kul", "adjective", "Not ready to believe something without proof.", [ "The old man doesn’t trust him." ], "From a Greek word for looking at something carefully."
+ ],
+ "culprit": [ "KUL-prit", "noun", "The person who did the wrong thing, or the cause of a problem.", [ "Apollo means the thief." ], "From old courtroom shorthand. <em>Culpa</em> is Latin for fault."
+ ],
+ "candid": [ "KAN-did", "adjective", "Honest and direct, even when the truth is unwelcome.", [ "He claims that he’ll be honest.", "Apollo has to be honest." ], "From Latin <em>candidus</em>, bright white. Think of a truth with nothing covering it."
+ ],
+ "pragmatic": [ "prag-MAT-ik", "adjective", "Practical, more interested in what works than in ideas.", [ "He goes straight to the price." ], "From Greek <em>pragma</em>, a thing done."
+ ],
+ "patron": [ "PAY-trun", "noun", "A person or a god who protects and supports someone or something.", [ "He protects travelers and thieves." ], "From Latin <em>pater</em>, father. Regular customers are called patrons too."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"skeptical":"The Boy Who Wanted Proof","culprit":"The Word for It","candid":"The Boy Who Wanted Proof","pragmatic":"By One Vote","patron":"By One Vote"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "precocious",
+  "t": "“He’s <u>precocious</u>,” she said, in the voice of somebody who has been awake for a day and a half. “He started this morning.”",
+  "s": "As used in the text, what does the word “precocious” most nearly mean?",
+  "o": [
+   "Often sick",
+   "Hard to feed",
+   "Very shy",
+   "Advanced for his age"
+  ],
+  "a": 3,
+  "y": "He was born yesterday, and he is already talking."
+ },
+ {
+  "w": "incriminate",
+  "t": "There was mud on them. That was enough to <u>incriminate</u> anybody.",
+  "s": "As used in the text, what does the word “incriminate” most nearly mean?",
+  "o": [
+   "Make very angry",
+   "Make look guilty",
+   "Put to sleep",
+   "Prove honest"
+  ],
+  "a": 1,
+  "y": "The muddy sandals point to him."
+ },
+ {
+  "w": "exonerate",
+  "t": "She had spent eleven years in prison. New evidence finally ______ her, and the judge apologized in open court.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "fabricated",
+   "ostracized",
+   "exonerated",
+   "incriminated"
+  ],
+  "a": 2,
+  "y": "The evidence cleared her of blame."
+ },
+ {
+  "w": "fabricate",
+  "t": "“If you’re going to <u>fabricate</u> a case against me out of nothing but mud and a twig, let’s take it to Dad.”",
+  "s": "As used in the text, what does the word “fabricate” most nearly mean?",
+  "o": [
+   "Make up",
+   "Pay for",
+   "Drop",
+   "Solve"
+  ],
+  "a": 0,
+  "y": "He says that there is nothing real behind it."
+ },
+ {
+  "w": "improvise",
+  "t": "Her notes had blown out of the window, so she had to ______. The audience never knew that she was making it up as she went.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "rationalize",
+   "concede",
+   "improvise",
+   "memorize"
+  ],
+  "a": 2,
+  "y": "She had no plan to follow."
+ },
+ {
+  "w": "rationalize",
+  "t": "He could <u>rationalize</u> anything. He’d steal your cow, and by the end you would feel that he’d done you an honor.",
+  "s": "As used in the text, what does the word “rationalize” most nearly mean?",
+  "o": [
+   "Tell the truth about",
+   "Find a good-sounding excuse for",
+   "Understand quickly",
+   "Steal without being seen"
+  ],
+  "a": 1,
+  "y": "He makes bad behavior sound reasonable."
+ },
+ {
+  "w": "skeptical",
+  "t": "He was <u>skeptical</u> of me from the start.",
+  "s": "As used in the text, what does the word “skeptical” most nearly mean?",
+  "o": [
+   "Unaware",
+   "Fond",
+   "Afraid",
+   "Doubtful"
+  ],
+  "a": 3,
+  "y": "He leans on his spade and gives nothing away. This word came from the story of Phaethon."
+ },
+ {
+  "w": "pragmatic",
+  "t": "He was a kid, but he was <u>pragmatic</u>. “What have you got?”",
+  "s": "As used in the text, what does the word “pragmatic” most nearly mean?",
+  "o": [
+   "Practical",
+   "Musical",
+   "Greedy",
+   "Tired"
+  ],
+  "a": 0,
+  "y": "He goes straight to business. This word came from the vote in Athens."
+ }
+];
+const KEY='vocab-hermes-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','hermes')}catch(e){}</script>
+</body>
+</html>

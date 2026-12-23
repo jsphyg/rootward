@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flight Notes · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Daedalus and Icarus. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Two great wings made of rows of feathers, spread below a small hot sun"><rect width="1000" height="430" fill="#7c3516"/><circle cx="500" cy="70" r="150" fill="#eda25e" opacity=".22"/><circle cx="500" cy="70" r="98" fill="#eda25e" opacity=".3"/><circle cx="500" cy="70" r="50" fill="#f6c667"/><path d="M0 372Q60 360 120 372T240 372T360 372T480 372T600 372T720 372T840 372T960 372T1080 372V430H0Z" fill="#241811"/><g id="wg" transform="translate(500 176)"><g><path d="M0 0C39.199999999999996 -13 89.60000000000001 -12 112 0C89.60000000000001 12 39.199999999999996 13 0 0" transform="translate(26 0) rotate(-6)" fill="#d9bf87"/><path d="M0 0C42.525 -13 97.2 -12 121.5 0C97.2 12 42.525 13 0 0" transform="translate(30.6 3.4) rotate(2.1999999999999993)" fill="#f1e2b6"/><path d="M0 0C45.849999999999994 -13 104.80000000000001 -12 131 0C104.80000000000001 12 45.849999999999994 13 0 0" transform="translate(35.2 6.8) rotate(10.399999999999999)" fill="#d9bf87"/><path d="M0 0C49.175 -13 112.4 -12 140.5 0C112.4 12 49.175 13 0 0" transform="translate(39.8 10.2) rotate(18.599999999999998)" fill="#f1e2b6"/><path d="M0 0C52.5 -13 120 -12 150 0C120 12 52.5 13 0 0" transform="translate(44.4 13.6) rotate(26.799999999999997)" fill="#d9bf87"/><path d="M0 0C55.824999999999996 -13 127.60000000000001 -12 159.5 0C127.60000000000001 12 55.824999999999996 13 0 0" transform="translate(49 17) rotate(35)" fill="#f1e2b6"/><path d="M0 0C59.15 -13 135.20000000000002 -12 169 0C135.20000000000002 12 59.15 13 0 0" transform="translate(53.599999999999994 20.4) rotate(43.199999999999996)" fill="#d9bf87"/><path d="M0 0C62.474999999999994 -13 142.8 -12 178.5 0C142.8 12 62.474999999999994 13 0 0" transform="translate(58.199999999999996 23.8) rotate(51.39999999999999)" fill="#f1e2b6"/><path d="M0 0C65.8 -13 150.4 -12 188 0C150.4 12 65.8 13 0 0" transform="translate(62.8 27.2) rotate(59.599999999999994)" fill="#d9bf87"/><path d="M0 0C69.125 -13 158 -12 197.5 0C158 12 69.125 13 0 0" transform="translate(67.4 30.599999999999998) rotate(67.8)" fill="#f1e2b6"/><path d="M0 0C72.44999999999999 -13 165.60000000000002 -12 207 0C165.60000000000002 12 72.44999999999999 13 0 0" transform="translate(72 34) rotate(76)" fill="#d9bf87"/><path d="M0 0C75.77499999999999 -13 173.20000000000002 -12 216.5 0C173.20000000000002 12 75.77499999999999 13 0 0" transform="translate(76.6 37.4) rotate(84.19999999999999)" fill="#f1e2b6"/><path d="M0 0C79.1 -13 180.8 -12 226 0C180.8 12 79.1 13 0 0" transform="translate(81.19999999999999 40.8) rotate(92.39999999999999)" fill="#d9bf87"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(24 -4) rotate(-12)" fill="#a5572a"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(29 0) rotate(-3)" fill="#c8642d"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(34 4) rotate(6)" fill="#a5572a"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(39 8) rotate(15)" fill="#c8642d"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(44 12) rotate(24)" fill="#a5572a"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(49 16) rotate(33)" fill="#c8642d"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(54 20) rotate(42)" fill="#a5572a"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(59 24) rotate(51)" fill="#c8642d"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(64 28) rotate(60)" fill="#a5572a"/><path d="M0 0C18-9 48-9 60 0C48 9 18 9 0 0" transform="translate(69 32) rotate(69)" fill="#c8642d"/></g></g><use href="#wg" transform="matrix(-1 0 0 1 1000 0)"/><path d="M488 168h24v44h-24z" fill="#5b2c17"/></svg>
+<figcaption>Shortest feather to longest, tied and waxed. Notice how close the sun is.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 6 of 41, the Greek myth of Daedalus and Icarus</p>
+<h1>Flight Notes</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Two older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="narcissus.html">Story 5: The Girl Who Answered</a><a href="atalanta.html">Story 7: Live from the Footrace</a></nav>
+<article id="story">
+<p><em>From the notebook of Daedalus, builder, kept in a tower on the island of Crete.</em></p>
+<h3>Day 1</h3>
+<p>The king has locked us in. He says I know too much about his maze. That is fair, since I built it. He won’t kill me, because he may want something else built. So he will <button class="term" data-w="confine">confine</button> us up here until I am too old to be any use to anybody.</p>
+<p>The boy asked how long that would be. I said not long. I’m a poor liar.</p>
+<h3>Day 2</h3>
+<p>Ways out. By the stairs: guards. By sea: every ship belongs to King Minos, and every ship is searched. By land: it is an island.</p>
+<p>He owns the ground, and he owns the water. I stood at the window for an hour. He doesn’t own that.</p>
+<h3>Day 5</h3>
+<p>Gulls. They come to the sill for our bread, and I have begun to <button class="term" data-w="exploit">exploit</button> this without shame. One crust is worth about six feathers. The boy is better at it than I am. He has given them all names.</p>
+<h3>Day 9</h3>
+<p>Lay the feathers in a row, shortest to longest, like the pipes of a shepherd’s flute. Tie them in the middle with thread. Seal the ends with wax. Then bend the whole thing a little at a time. The strain is greatest at the <button class="term" data-w="apex">apex</button> of the curve, so use double thread there.</p>
+<p>I am being <button class="term" data-w="meticulous">meticulous</button>. The boy is not. He chases the small feathers when the wind takes them, and he sticks his thumb in my wax. He has cost me two days. I told him so, and he laughed.</p>
+<p>I have kept the piece of wax with the thumbprint in it. I don’t know why.</p>
+<h3>Day 14</h3>
+<p>It works. I hung above the floor of this room for a count of ten.</p>
+<p>The boy says I looked like an angry chicken. He also says it is the most <button class="term" data-w="ingenious">ingenious</button> thing that anyone has ever made. I am writing that down, because there is nobody else here to say it.</p>
+<h3>Day 15</h3>
+<p>I had better write this down too.</p>
+<p>I once had a nephew. My sister sent him to me to learn the trade. He was twelve. One day he looked at the backbone of a fish and invented the saw. He was more <button class="term" data-w="ingenious">ingenious</button> than I am, and people were beginning to notice.</p>
+<p>He and I went up onto the high rock in Athens, by Athena’s temple. Only one of us came down by the stairs.</p>
+<p>I said that he had slipped. That is how I came to be living on Crete.</p>
+<p>There is a story that the goddess caught him halfway and turned him into a partridge. I have never looked into it.</p>
+<p>The boy wants to know why I don’t sleep.</p>
+<h3>Day 16</h3>
+<p>Rules. He is to say them back to me at breakfast and at supper.</p>
+<p>One: <button class="term" data-w="moderation">moderation</button>. Not high, not low.</p>
+<p>Two: too low, and the spray will soak the feathers, and they won’t be <button class="term" data-w="buoyant">buoyant</button>.</p>
+<p>Three: too high, and the sun will get at the wax.</p>
+<p>Four: don’t steer by the stars. Steer by me.</p>
+<p>He can say them in his sleep. He does say them in his sleep.</p>
+<h3>Day 17</h3>
+<p>Clear sky. We go at first light. My hands shook when I did up his straps. I kissed him, and he wiped it off.</p>
+<h3>Day 17, written afterward</h3>
+<p>We stepped off the sill together. There is a drop, and you’re certain that you have made a mistake, and then the air picks you up. I have built temples. I never built anything like that.</p>
+<p>A man who was fishing dropped his rod. A shepherd sat down on the ground. They took us for gods. I’m afraid I waved.</p>
+<p>I kept looking back. He was there each time, in the middle of the sky, just as I had told him. Once he tried a little swoop, and looked across to see if I minded. He was so <button class="term" data-w="buoyant">buoyant</button>, so completely happy, that I laughed out loud. I have gone over that. I laughed. I think he took it for a yes.</p>
+<p>I turned to look for the next island. It can’t have been thirty beats of the wings.</p>
+<p>A farmer told me the rest. He said that at the <button class="term" data-w="apex">apex</button> of the climb the boy wasn’t flapping at all. He had his arms straight out, and he was just looking. The farmer said it was the most beautiful thing he had ever seen. He thought I would want to know.</p>
+<p>I heard him call me. I turned around, and the sky was empty. I shouted, “Where are you? Where should I look?” Then I saw the feathers on the water.</p>
+<p>I did not see him <button class="term" data-w="plummet">plummet</button>. I tell people that I did, because they ask.</p>
+<h3>Day 18</h3>
+<p>The island had no name, so I have given it his.</p>
+<p>I am told that the lesson is <button class="term" data-w="moderation">moderation</button>. People tell me this quite kindly, as if I hadn’t written the rule myself. It’s a good rule. But he had been <button class="term" data-w="confine">confined</button> for as long as he could remember, first to an island and then to a room. I showed him a place without any walls, and I told him to stay in the middle of it.</p>
+<h3>Day 19</h3>
+<p>There is a partridge on the wall beside the grave. It has been there since morning.</p>
+<p>They are heavy birds. They fly low, and they build their nests on the ground, and people say they won’t go near a high place, because they remember what it is to <button class="term" data-w="plummet">plummet</button>.</p>
+<p>It is looking at me.</p>
+<p>I said my nephew’s name. It clapped its wings.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li aria-current="page">Flight Notes<small>you are here</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid, <em>Metamorphoses</em>, book 8. From him: the king who owned the land and the sea, the feathers and wax, the boy playing with them, the advice to stay in the middle, the fisherman and the shepherd, the feathers on the water, the island’s name, and the partridge that was once his nephew.</p>
+<p class="note">Made up here: the notebook and its days, the gulls, the thumbprint, and the farmer’s story. Ovid only says that people below looked up and saw them. The Greek writers say it was a murder that sent Daedalus away from Athens.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "confine": [ "kun-FYN", "verb", "To keep someone or something inside limits.", [ "The king will keep them locked in the tower.", "He has always been shut in somewhere." ], "From Latin <em>finis</em>, end or border."
+ ],
+ "apex": [ "AY-peks", "noun", "The highest point of something.", [ "The highest point of the curved wing.", "The highest point of the flight." ], "A Latin word for a tip or a peak."
+ ],
+ "ingenious": [ "in-JEEN-yus", "adjective", "Very clever and inventive.", [ "His son thinks the wings are very clever.", "The boy was the better inventor." ], "A cousin of <em>engine</em>, which once meant any clever device. Don’t mix it up with <em>ingenuous</em>, which means innocent."
+ ],
+ "moderation": [ "mod-uh-RAY-shun", "noun", "Staying between too much and too little.", [ "Not too high and not too low.", "Everyone tells him what he already knew." ], "From the same root as <em>modest</em>."
+ ],
+ "buoyant": [ "BOY-unt", "adjective", "Able to float. It also means cheerful and hopeful.", [ "Wet wings can’t hold you up.", "He is light and full of joy." ], "Think of a <em>buoy</em>, which always bobs back up."
+ ],
+ "plummet": [ "PLUM-it", "verb", "To fall straight down, very fast.", [ "He never saw his son fall.", "The bird knows what a long fall is like." ], "A plummet was a lead weight on a string. Lead is <em>plumbum</em> in Latin."
+ ],
+ "exploit": [ "ik-SPLOYT", "verb", "To use a person or a situation for your own gain, often unfairly.", [ "He makes use of the greedy gulls." ], "It can be neutral too: a plant can exploit a patch of sun. As a noun, an <em>exploit</em> is a daring deed."
+ ],
+ "meticulous": [ "muh-TIK-yuh-lus", "adjective", "Very careful about every small detail.", [ "He is careful about every detail." ], "From Latin <em>metus</em>, fear. Think of someone afraid to miss a thing."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"exploit":"The Queen Who Checked","meticulous":"The Queen Who Checked"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "ingenious",
+  "t": "He also says it is the most <u>ingenious</u> thing that anyone has ever made.",
+  "s": "As used in the text, what does the word “ingenious” most nearly mean?",
+  "o": [
+   "Dangerous",
+   "Clever",
+   "Heavy",
+   "Honest"
+  ],
+  "a": 1,
+  "y": "The boy is praising an invention. It is dangerous as well, but he doesn’t mean that."
+ },
+ {
+  "w": "confine",
+  "t": "To protect the rare frogs, the biologists did not ______ them in tanks. They let them live free in the marsh and kept visitors out.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "release",
+   "study",
+   "feed",
+   "confine"
+  ],
+  "a": 3,
+  "y": "The frogs live free, so they were not shut in."
+ },
+ {
+  "w": "buoyant",
+  "t": "He was so <u>buoyant</u>, so completely happy, that I laughed out loud.",
+  "s": "As used in the text, what does the word “buoyant” most nearly mean?",
+  "o": [
+   "Cheerful",
+   "Floating",
+   "Reckless",
+   "Proud"
+  ],
+  "a": 0,
+  "y": "This is the trap that the SAT likes. The word can mean floating, and he is in the air, but “so completely happy” tells you which meaning is wanted."
+ },
+ {
+  "w": "plummet",
+  "t": "For three weeks the price of the stock had crept upward. Then the company announced that its new drug did not work, and the price began to ______, losing half its value in one morning.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "improve",
+   "wander",
+   "plummet",
+   "settle"
+  ],
+  "a": 2,
+  "y": "Losing half in one morning is a fast, steep fall."
+ },
+ {
+  "w": "apex",
+  "t": "He said that at the <u>apex</u> of the climb the boy wasn’t flapping at all.",
+  "s": "As used in the text, what does the word “apex” most nearly mean?",
+  "o": [
+   "Start",
+   "Top",
+   "Middle",
+   "Speed"
+  ],
+  "a": 1,
+  "y": "He has flown as high as he will go."
+ },
+ {
+  "w": "moderation",
+  "t": "The coach did not ban sweets. She asked for ______: one dessert after a game, and none on the days when nobody trained.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "secrecy",
+   "sacrifice",
+   "confusion",
+   "moderation"
+  ],
+  "a": 3,
+  "y": "One dessert is neither none nor too many."
+ },
+ {
+  "w": "exploit",
+  "t": "They come to the sill for our bread, and I have begun to <u>exploit</u> this without shame. One crust is worth about six feathers.",
+  "s": "As used in the text, what does the word “exploit” most nearly mean?",
+  "o": [
+   "Take advantage of",
+   "Put a stop to",
+   "Keep a record of",
+   "Feel sorry about"
+  ],
+  "a": 0,
+  "y": "He uses their hunger to get feathers. This word came from the third story."
+ },
+ {
+  "w": "ingenious",
+  "t": "The village had no money for a pump. Its schoolteacher found an ______ solution. She linked the children’s seesaw to an old piston, and now the well fills the tank whenever they play.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "expensive",
+   "ordinary",
+   "ingenious",
+   "accidental"
+  ],
+  "a": 2,
+  "y": "It is a smart and inventive answer to a hard problem."
+ }
+];
+const KEY='vocab-icarus-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','icarus')}catch(e){}</script>
+</body>
+</html>

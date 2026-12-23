@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Girl Who Answered · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Echo and Narcissus. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A white flower leaning over a dark pool, with its reflection and rings spreading on the water"><rect width="1000" height="430" fill="#1b110c"/><g fill="#f4e7b8"><circle cx="485" cy="55" r="1.3"/><circle cx="864" cy="59" r="1.7000000000000002"/><circle cx="243" cy="49" r="2.1"/><circle cx="622" cy="25" r="2.5"/><circle cx="1" cy="107" r="1.3"/><circle cx="380" cy="55" r="1.7000000000000002"/><circle cx="759" cy="109" r="2.1"/><circle cx="138" cy="29" r="2.5"/></g><path d="M0 196 120 120 250 178 390 96 540 170 690 92 830 168 1000 104V240H0Z" fill="#3a2014"/><rect y="226" width="1000" height="204" fill="#1d4a4b"/><g fill="none" stroke="#86c9bd" stroke-width="3" stroke-opacity=".5"><ellipse cx="452" cy="330" rx="60" ry="13"/><ellipse cx="452" cy="330" rx="118" ry="27"/><ellipse cx="452" cy="330" rx="186" ry="44"/></g><g transform="translate(560 238) scale(1.15 -.95)" opacity=".38"><path d="M0 0C-4 -60 -14 -100 -44 -134" fill="none" stroke="#7fa06a" stroke-width="8" stroke-linecap="round"/><path d="M6 0C22 -50 20 -90 8 -124M-12 0C-40 -40 -60 -50 -86 -56" fill="none" stroke="#5f7d50" stroke-width="9" stroke-linecap="round"/><g transform="translate(-52 -142) rotate(-32)"><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(0)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(60)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(120)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(180)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(240)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(300)"/><circle r="15" fill="#f6c667"/><circle r="8" fill="#eda25e"/></g></g><path d="M530 238C600 214 780 206 1000 214V250C800 262 620 258 530 238Z" fill="#5b2c17"/><g transform="translate(560 232) scale(1.15)"><path d="M0 0C-4 -60 -14 -100 -44 -134" fill="none" stroke="#7fa06a" stroke-width="8" stroke-linecap="round"/><path d="M6 0C22 -50 20 -90 8 -124M-12 0C-40 -40 -60 -50 -86 -56" fill="none" stroke="#5f7d50" stroke-width="9" stroke-linecap="round"/><g transform="translate(-52 -142) rotate(-32)"><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(0)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(60)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(120)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(180)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(240)"/><path d="M0 0C-17 -20 -15 -46 0 -58C15 -46 17 -20 0 0" fill="#f7f0d8" transform="rotate(300)"/><circle r="15" fill="#f6c667"/><circle r="8" fill="#eda25e"/></g></g></svg>
+<figcaption>The water is almost still. Notice what the flower is looking at.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 5 of 41, the Greek myth of Echo and Narcissus</p>
+<h1>The Girl Who Answered</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. One older word comes back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="arachne.html">Story 4: The Case Against Arachne</a><a href="icarus.html">Story 6: Flight Notes</a></nav>
+<article id="story">
+<p>I used to talk all day long. You should know that about me first.</p>
+<p>I’m telling you this inside my own head, because it’s the only place where I can start a sentence.</p>
+<p>Hera used to come down our mountain, looking for her husband. He would be off somewhere with one of my friends. So I would stop her on the path and talk. I talked about the weather, and her shoes, and a dream I’d had, until my friend had time to run. I was good at it. I did it more than once.</p>
+<p>When Hera worked it out, she didn’t shout. “You have had a lot of use out of that tongue,” she said. “You’ll have less now.”</p>
+<p>After that I could never speak first. I could only give back the last few words that somebody else had said.</p>
+<p>People think that I <button class="term" data-w="mimic">mimic</button> them, the way a mean child does. I don’t. I would have given anything for one word of my own.</p>
+<p>The other nymphs decided that I had grown <button class="term" data-w="reticent">reticent</button>. They thought it suited me.</p>
+<h2>The trees</h2>
+<p>Then I saw him.</p>
+<p>He was out hunting deer. Everybody who met him wanted him to look at them. He was <button class="term" data-w="aloof">aloof</button> with all of them. He would look at you as if you were weather. Girls loved him, and boys loved him, and he had the same <button class="term" data-w="scorn">scorn</button> for every one.</p>
+<p>I would like to say that I saw something deeper in him. I didn’t. He was beautiful, and I was as <button class="term" data-w="superficial">superficial</button> as everybody else.</p>
+<p>I followed him, from one tree to the next. After a while he lost his friends, and he stopped and called out.</p>
+<p>“Is anyone here?”</p>
+<p>“Here,” I said.</p>
+<p>He turned all the way around. “Come to me!”</p>
+<p>“Come to me!” I said, and I had never meant anything so much.</p>
+<p>He waited. Nobody came. “Why are you running away from me?”</p>
+<p>“Away from me?”</p>
+<p>“Let’s meet,” he said. “Right here.”</p>
+<p>“Right here,” I said.</p>
+<p>I have thought about that more than about all the rest of my life. It was a conversation. Everything I said in it was true. I had only borrowed the words.</p>
+<p>So I came out of the trees with my arms open.</p>
+<p>“Get off,” he said. “I’d die before I’d let you love me.”</p>
+<p>“Love me,” I said.</p>
+<p>He was already running.</p>
+<h2>The pool</h2>
+<p>I kept to the caves after that. I faded. It took a while. First you couldn’t see me unless you knew where to look, and then there was nothing left to see. They say that my bones are rocks now. The voice stayed.</p>
+<p>Someone else had loved him too, and been laughed at. That one lifted his hands to the sky and said, let him love somebody, and let him never have them. I couldn’t have asked for that. I can’t ask for anything. But a goddess was listening.</p>
+<p>There was a pool in those woods that nobody had ever touched. No goats drank there. No leaf had ever dropped in it. He came to it hot and tired, and he lay down on his stomach to drink, and he saw someone.</p>
+<p>I was there. I was in the rocks.</p>
+<p>He fell in love as fast as I had, and for the same <button class="term" data-w="superficial">superficial</button> reason. He smiled, and the boy in the water smiled. He cried, and it cried. He thought that this was what it felt like to be understood.</p>
+<p>When he reached in to touch the face, it broke up into rings. It was the most <button class="term" data-w="transient">transient</button> thing in the world. One breath could end it. He learned to hold very still and wait for it to come back.</p>
+<p>It can only <button class="term" data-w="mimic">mimic</button> you, I wanted to tell him. I would know.</p>
+<p>He got there by himself in the end. “It’s me,” he said.</p>
+<p>“Me,” I said.</p>
+<p>He didn’t <button class="term" data-w="feign">feign</button> surprise. He just went on looking. Knowing didn’t help him. All his life he had been <button class="term" data-w="aloof">aloof</button> from everybody, and now there was one person he could not walk away from.</p>
+<p>So he stayed, and he faded, just as I had. I had every right to <button class="term" data-w="scorn">scorn</button> him by then. I tried. I couldn’t make it last.</p>
+<p>Near the end he looked down into the water. “Goodbye,” he said.</p>
+<p>“Goodbye,” I said.</p>
+<p>It is the only time that we both said the same thing and both meant it.</p>
+<h2>The flower</h2>
+<p>When they came to bury him, there was nobody to bury. There was a flower, with white petals around a yellow middle, leaning over the water. You’ve seen them. They come up at the very start of spring, and they are <button class="term" data-w="transient">transient</button> too, a couple of weeks and then gone.</p>
+<p>I’m still here.</p>
+<p>People say the hills are <button class="term" data-w="reticent">reticent</button>. It’s only that nobody has said anything to them lately. You have to go first. I’m sorry about that. It isn’t how I would have it.</p>
+<p>So go on. Stand somewhere high up and shout. Say something kind, if you can, because I’ll have to say it too.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li aria-current="page">The Girl Who Answered<small>you are here</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid, <em>Metamorphoses</em>, book 3. From him: Echo keeping the queen of the gods talking, the punishment, the conversation in the trees, the prayer of someone he had laughed at, the untouched pool, the last goodbye, and the flower.</p>
+<p class="note">Made up here: Echo’s own thoughts, and the last page, where she asks you to shout first. In Ovid, Narcissus also goes on looking at himself in the river of the dead.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "mimic": [ "MIM-ik", "verb", "To copy the way someone or something speaks, moves or looks.", [ "She says it isn’t copying to be mean.", "The water only copies him." ], "From the same root as <em>mime</em>."
+ ],
+ "reticent": [ "RET-ih-sunt", "adjective", "Quiet, and slow to share thoughts or feelings.", [ "The others think she has become a quiet person.", "People say the hills keep things to themselves." ], "From Latin <em>tacere</em>, to be silent."
+ ],
+ "aloof": [ "uh-LOOF", "adjective", "Cool and distant, not joining in with other people.", [ "He keeps his distance from everyone.", "He never needed anybody before." ], "An old sailing word for keeping your ship away from the shore."
+ ],
+ "scorn": [ "SKORN", "noun or verb", "A strong feeling that someone is not worth your respect. To scorn someone is to treat them that way.", [ "He looks down on everyone who loves him.", "She has good reason to look down on him." ], "It is stronger than dislike. You look down on what you scorn."
+ ],
+ "superficial": [ "soo-pur-FISH-ul", "adjective", "Only on the surface, not deep.", [ "She only saw his looks.", "He too falls for a beautiful face and nothing else." ], "From Latin for on the face. It shares <em>super</em>, above, with <em>superfluous</em>."
+ ],
+ "transient": [ "TRAN-shunt", "adjective", "Lasting only a short time.", [ "A breath is enough to make it vanish.", "The flower is gone in two weeks." ], "From Latin for going across. It is just passing through."
+ ],
+ "feign": [ "FAYN", "verb", "To pretend to feel or do something.", [ "He doesn’t pretend to be surprised." ], "A cousin of <em>fiction</em>. Both come from a Latin word for making things up."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"feign":"The Queen Who Checked"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "aloof",
+  "t": "He was <u>aloof</u> with all of them. He would look at you as if you were weather.",
+  "s": "As used in the text, what does the word “aloof” most nearly mean?",
+  "o": [
+   "Distant",
+   "Rude",
+   "Friendly",
+   "Nervous"
+  ],
+  "a": 0,
+  "y": "He looks at people as if they aren’t people. “Rude” is close, but the picture is of someone far away, not someone insulting you."
+ },
+ {
+  "w": "reticent",
+  "t": "Friends said that the poet was ______ about her childhood. If someone asked where she grew up, she would smile, name the town, and ask about the weather.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "proud",
+   "confused",
+   "reticent",
+   "talkative"
+  ],
+  "a": 2,
+  "y": "She gives almost nothing away and changes the subject."
+ },
+ {
+  "w": "transient",
+  "t": "It was the most <u>transient</u> thing in the world. One breath could end it.",
+  "s": "As used in the text, what does the word “transient” most nearly mean?",
+  "o": [
+   "Beautiful",
+   "Brief",
+   "Delicate",
+   "Strange"
+  ],
+  "a": 1,
+  "y": "One breath ends it, so it doesn’t last. A reflection is delicate too, but the word is about time."
+ },
+ {
+  "w": "superficial",
+  "t": "The first inspection was ______. The team spent ten minutes looking at the outside of the bridge and never opened the panels, where the cracks were later found.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "thorough",
+   "expensive",
+   "unfair",
+   "superficial"
+  ],
+  "a": 3,
+  "y": "They only looked at the surface."
+ },
+ {
+  "w": "scorn",
+  "t": "Girls loved him, and boys loved him, and he had the same <u>scorn</u> for every one.",
+  "s": "As used in the text, what does the word “scorn” most nearly mean?",
+  "o": [
+   "Affection",
+   "Curiosity",
+   "Contempt",
+   "Pity"
+  ],
+  "a": 2,
+  "y": "He looks down on all of them alike. Pity would mean that he felt sorry for them."
+ },
+ {
+  "w": "mimic",
+  "t": "Some harmless snakes have the same red and black bands as a deadly one. Because they ______ its colors, birds leave them alone.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "mimic",
+   "avoid",
+   "fade",
+   "scorn"
+  ],
+  "a": 0,
+  "y": "They copy the look of the dangerous snake."
+ },
+ {
+  "w": "feign",
+  "t": "“It’s me,” he said. “Me,” I said. He didn’t <u>feign</u> surprise.",
+  "s": "As used in the text, what does the word “feign” most nearly mean?",
+  "o": [
+   "Feel",
+   "Fake",
+   "Hide",
+   "Show"
+  ],
+  "a": 1,
+  "y": "He could have acted surprised, and he didn’t bother. This word came from the third story. “Show” misses the idea of pretending."
+ },
+ {
+  "w": "transient",
+  "t": "The desert blooms for about nine days after a heavy rain. Photographers travel a long way to catch the display, knowing how ______ it is.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "ordinary",
+   "colorful",
+   "reticent",
+   "transient"
+  ],
+  "a": 3,
+  "y": "Nine days is short. It may be colorful as well, but they hurry because it won’t last."
+ }
+];
+const KEY='vocab-narcissus-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','narcissus')}catch(e){}</script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Before There Was a Here · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Chaos, Earth and Sky. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A girl and her grandmother on a flat rooftop at night, under a sky full of stars"><rect width="1000" height="430" fill="#1c1626"/><g fill="#f4e7b8"><circle cx="291" cy="63" r="1.3"/><circle cx="670" cy="187" r="1.7000000000000002"/><circle cx="49" cy="87" r="2.1"/><circle cx="428" cy="93" r="2.5"/><circle cx="807" cy="205" r="1.3"/><circle cx="186" cy="93" r="1.7000000000000002"/><circle cx="565" cy="87" r="2.1"/><circle cx="944" cy="187" r="2.5"/><circle cx="323" cy="63" r="1.3"/><circle cx="702" cy="45" r="1.7000000000000002"/><circle cx="81" cy="133" r="2.1"/><circle cx="460" cy="327" r="2.5"/><circle cx="839" cy="297" r="1.3"/><circle cx="218" cy="43" r="1.7000000000000002"/><circle cx="597" cy="225" r="2.1"/><circle cx="976" cy="183" r="2.5"/><circle cx="355" cy="247" r="1.3"/><circle cx="734" cy="87" r="1.7000000000000002"/><circle cx="113" cy="33" r="2.1"/><circle cx="492" cy="85" r="2.5"/><circle cx="871" cy="243" r="1.3"/><circle cx="250" cy="177" r="1.7000000000000002"/><circle cx="629" cy="217" r="2.1"/><circle cx="8" cy="33" r="2.5"/><circle cx="387" cy="285" r="1.3"/><circle cx="766" cy="313" r="1.7000000000000002"/><circle cx="145" cy="117" r="2.1"/><circle cx="524" cy="27" r="2.5"/><circle cx="903" cy="43" r="1.3"/><circle cx="282" cy="165" r="1.7000000000000002"/><circle cx="661" cy="63" r="2.1"/><circle cx="40" cy="67" r="2.5"/><circle cx="419" cy="177" r="1.3"/><circle cx="798" cy="63" r="1.7000000000000002"/><circle cx="177" cy="55" r="2.1"/><circle cx="556" cy="153" r="2.5"/><circle cx="935" cy="27" r="1.3"/><circle cx="314" cy="7" r="1.7000000000000002"/><circle cx="693" cy="93" r="2.1"/><circle cx="72" cy="285" r="2.5"/><circle cx="451" cy="253" r="1.3"/><circle cx="830" cy="327" r="1.7000000000000002"/><circle cx="209" cy="177" r="2.1"/><circle cx="588" cy="133" r="2.5"/><circle cx="967" cy="195" r="1.3"/><circle cx="346" cy="33" r="1.7000000000000002"/><circle cx="725" cy="307" r="2.1"/><circle cx="104" cy="27" r="2.5"/><circle cx="483" cy="183" r="1.3"/><circle cx="862" cy="115" r="1.7000000000000002"/><circle cx="241" cy="153" r="2.1"/><circle cx="620" cy="297" r="2.5"/><circle cx="999" cy="217" r="1.3"/><circle cx="378" cy="243" r="1.7000000000000002"/><circle cx="757" cy="45" r="2.1"/><circle cx="136" cy="283" r="2.5"/><circle cx="515" cy="297" r="1.3"/><circle cx="894" cy="87" r="1.7000000000000002"/><circle cx="273" cy="313" r="2.1"/><circle cx="652" cy="315" r="2.5"/><circle cx="31" cy="93" r="1.3"/><circle cx="410" cy="307" r="1.7000000000000002"/><circle cx="789" cy="297" r="2.1"/><circle cx="168" cy="63" r="2.5"/><circle cx="547" cy="265" r="1.3"/><circle cx="926" cy="243" r="1.7000000000000002"/><circle cx="305" cy="327" r="2.1"/><circle cx="684" cy="187" r="2.5"/><circle cx="63" cy="153" r="1.3"/><circle cx="442" cy="225" r="1.7000000000000002"/><circle cx="821" cy="73" r="2.1"/><circle cx="200" cy="27" r="2.5"/><circle cx="579" cy="87" r="1.3"/><circle cx="958" cy="253" r="1.7000000000000002"/><circle cx="337" cy="195" r="2.1"/><circle cx="716" cy="243" r="2.5"/><circle cx="95" cy="67" r="1.3"/><circle cx="474" cy="327" r="1.7000000000000002"/><circle cx="853" cy="33" r="2.1"/><circle cx="232" cy="175" r="2.5"/><circle cx="611" cy="93" r="1.3"/><circle cx="990" cy="117" r="1.7000000000000002"/><circle cx="369" cy="247" r="2.1"/><circle cx="748" cy="153" r="2.5"/><circle cx="127" cy="165" r="1.3"/><circle cx="506" cy="283" r="1.7000000000000002"/><circle cx="885" cy="177" r="2.1"/><circle cx="264" cy="177" r="2.5"/><circle cx="643" cy="283" r="1.3"/><circle cx="22" cy="165" r="1.7000000000000002"/><circle cx="401" cy="153" r="2.1"/><circle cx="780" cy="247" r="2.5"/><circle cx="159" cy="117" r="1.3"/><circle cx="538" cy="93" r="1.7000000000000002"/><circle cx="917" cy="175" r="2.1"/><circle cx="296" cy="33" r="2.5"/><circle cx="675" cy="327" r="1.3"/><circle cx="54" cy="67" r="1.7000000000000002"/><circle cx="433" cy="243" r="2.1"/><circle cx="812" cy="195" r="2.5"/><circle cx="191" cy="253" r="1.3"/><circle cx="570" cy="87" r="1.7000000000000002"/><circle cx="949" cy="27" r="2.1"/><circle cx="328" cy="73" r="2.5"/><circle cx="707" cy="225" r="1.3"/><circle cx="86" cy="153" r="1.7000000000000002"/><circle cx="465" cy="187" r="2.1"/><circle cx="844" cy="327" r="2.5"/><circle cx="223" cy="243" r="1.3"/><circle cx="602" cy="265" r="1.7000000000000002"/><circle cx="981" cy="63" r="2.1"/><circle cx="360" cy="297" r="2.5"/><circle cx="739" cy="307" r="1.3"/><circle cx="118" cy="93" r="1.7000000000000002"/><circle cx="497" cy="315" r="2.1"/><circle cx="876" cy="313" r="2.5"/><circle cx="255" cy="87" r="1.3"/><circle cx="634" cy="297" r="1.7000000000000002"/><circle cx="13" cy="283" r="2.1"/><circle cx="392" cy="45" r="2.5"/><circle cx="771" cy="243" r="1.3"/><circle cx="150" cy="217" r="1.7000000000000002"/><circle cx="529" cy="297" r="2.1"/><circle cx="908" cy="153" r="2.5"/><circle cx="287" cy="115" r="1.3"/><circle cx="666" cy="183" r="1.7000000000000002"/><circle cx="45" cy="27" r="2.1"/><circle cx="424" cy="307" r="2.5"/><circle cx="803" cy="33" r="1.3"/><circle cx="182" cy="195" r="1.7000000000000002"/><circle cx="561" cy="133" r="2.1"/><circle cx="940" cy="177" r="2.5"/><circle cx="319" cy="327" r="1.3"/><circle cx="698" cy="253" r="1.7000000000000002"/><circle cx="77" cy="285" r="2.1"/><circle cx="456" cy="93" r="2.5"/><circle cx="835" cy="7" r="1.3"/><circle cx="214" cy="27" r="1.7000000000000002"/><circle cx="593" cy="153" r="2.1"/><circle cx="972" cy="55" r="2.5"/><circle cx="351" cy="63" r="1.3"/><circle cx="730" cy="177" r="1.7000000000000002"/><circle cx="109" cy="67" r="2.1"/><circle cx="488" cy="63" r="2.5"/><circle cx="867" cy="165" r="1.3"/><circle cx="246" cy="43" r="1.7000000000000002"/><circle cx="625" cy="27" r="2.1"/><circle cx="4" cy="117" r="2.5"/><circle cx="383" cy="313" r="1.3"/><circle cx="762" cy="285" r="1.7000000000000002"/></g><g fill="#f4e7b8"><circle cx="873" cy="59" r="2.4"/><circle cx="252" cy="183" r="2.8"/><circle cx="631" cy="133" r="3.2"/><circle cx="10" cy="189" r="3.6"/><circle cx="389" cy="71" r="2.4"/><circle cx="768" cy="59" r="2.8"/><circle cx="147" cy="153" r="3.2"/><circle cx="526" cy="73" r="3.6"/><circle cx="905" cy="99" r="2.4"/><circle cx="284" cy="231" r="2.8"/><circle cx="663" cy="189" r="3.2"/><circle cx="42" cy="253" r="3.6"/><circle cx="421" cy="143" r="2.4"/><circle cx="800" cy="139" r="2.8"/><circle cx="179" cy="241" r="3.2"/><circle cx="558" cy="169" r="3.6"/><circle cx="937" cy="203" r="2.4"/><circle cx="316" cy="63" r="2.8"/><circle cx="695" cy="29" r="3.2"/><circle cx="74" cy="101" r="3.6"/></g><path d="M0 330C160 312 300 322 430 316S800 306 1000 326V430H0Z" fill="#2d1d1d"/><g fill="#5b3420"><rect x="40" y="318" width="110" height="112"/><rect x="170" y="338" width="86" height="92"/><rect x="800" y="326" width="120" height="104"/></g><g fill="#f6c667"><rect x="66" y="348" width="16" height="22"/><rect x="838" y="356" width="16" height="22"/><rect x="880" y="356" width="16" height="22"/></g>
+ <rect x="280" y="352" width="450" height="78" fill="#a5572a"/><rect x="268" y="340" width="474" height="18" rx="4" fill="#c97b3f"/><path d="M340 340h330l-14-12H354z" fill="#86c9bd"/>
+ <g><path d="M392 334q10-28 60-26l86 6q18 4 14 20z" fill="#7c3f6e"/><circle cx="374" cy="312" r="22" fill="#c98a5e"/><path d="M352 312a22 22 0 0 1 44-6q-10-8-22-6-14 2-22 12z" fill="#e8dcc4"/><circle cx="352" cy="318" r="10" fill="#e8dcc4"/><path d="M430 312q-4-34 26-52" stroke="#c98a5e" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+ <g><path d="M578 334q8-20 42-18l44 4q10 4 8 14z" fill="#eda25e"/><circle cx="562" cy="318" r="17" fill="#c98a5e"/><path d="M545 318a17 17 0 0 1 34-6q-8-4-18-3-10 1-16 9z" fill="#2b1710"/></g><g fill="#5a2a4a"><circle cx="700" cy="324" r="8"/><circle cx="714" cy="326" r="7"/><circle cx="707" cy="314" r="7"/></g></svg>
+<figcaption>It was too hot to sleep. Look at the parts between the stars.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 22 of 41, the Greek myth of Chaos, Earth and Sky</p>
+<h1>Before There Was a Here</h1>
+<p class="lead">Four new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="creatures.html">Story 21: You Didn’t Hear It from Me</a><a href="kronos.html">Story 23: One Night’s Work</a></nav>
+<article id="story">
+<p>“What was there before the house?” said the girl.</p>
+<p>They were up on the roof, because it was too hot to sleep. Her grandmother had brought the blanket and the figs.</p>
+<p>“A field,” said her grandmother.</p>
+<p>“And before the field?”</p>
+<p>“Trees.”</p>
+<p>“And before trees? Before everything?”</p>
+<p>Her grandmother ate a fig and thought about it. “All right,” she said. “But lie down for this one.”</p>
+<h2>Before</h2>
+<p>“First there was Chaos,” she said.</p>
+<p>“Like my room.”</p>
+<p>“No. We say it that way now, but it used to mean something else. It meant a gap. A wide, open gap, with no sides. It was <button class="term" data-w="primordial">primordial</button>, and that means it was there at the very beginning, before there was even a word for beginning.”</p>
+<p>The girl looked up. “What color was it?”</p>
+<p>“It didn’t have one. It was <button class="term" data-w="homogeneous">homogeneous</button>. Do you know what I mean? If you stir honey into milk, you can go on until every spoonful is the same as every other spoonful. It was like that. There wasn’t a here in it or a there. If you’d walked for a year, you’d have been in the same place, only there was no place, and no year.”</p>
+<p>“And no me.”</p>
+<p>“And no you. You’ll have to imagine it without anybody imagining it.”</p>
+<p>The girl tried this for a while. A dog barked, down in the town, and she said that the dog had spoiled it.</p>
+<h2>The first ones</h2>
+<p>“Then there was Earth,” said her grandmother.</p>
+<p>“Who made her?”</p>
+<p>“That’s what I asked. My grandmother said that nobody made her. She was <button class="term" data-w="spontaneous">spontaneous</button>. She just came, the way a laugh does. You don’t plan it, and nobody hands it to you, and there it is.”</p>
+<p>“That’s not an answer.”</p>
+<p>“It’s an old answer. It’s nearly three thousand years old. So, Earth came, wide and solid, and for the first time there was a place to stand. And under her was Tartarus, the deep place, which was dark and <button class="term" data-w="inhospitable">inhospitable</button> and still is. And then came Love.”</p>
+<p>“Already? Who was there to love?”</p>
+<p>“Hardly anyone,” said her grandmother. “But think about it. You’ve got four things in the whole world, and each of them is perfectly happy by itself. Nothing would ever have happened. Somebody had to want to go nearer to somebody else. So Love had to come early.”</p>
+<p>The girl moved over so that their shoulders touched, and pretended that she was reaching for the figs.</p>
+<h2>Night</h2>
+<p>“Out of the gap came the dark,” her grandmother said, “and out of the dark came Night. That’s her, up there. And here is the part I like. Do you know who Night’s daughter was?”</p>
+<p>“A bat.”</p>
+<p>“Day.”</p>
+<p>The girl sat up. “<em>Day</em> came out of <em>Night</em>?”</p>
+<p>“She did. The bright one is the child of the dark one. They live in the same house, those two, but they’re never at home together. When one comes in, the other goes out, and they say good evening on the step.” She pulled the blanket straight. “It’s <button class="term" data-w="perpetual">perpetual</button>. It has gone on every day since, and it will go on when I’m not here to tell you about it.”</p>
+<p>“You’ll be here.”</p>
+<p>“Have another fig,” said her grandmother.</p>
+<h2>The lid</h2>
+<p>“Now, Earth was by herself, and she looked up, and there was nothing over her. So she made something. She made Sky, as big as she was, so that he’d fit her on every side, like a lid on a pot. She made the hills. She made the sea, all on her own, and it was salty and it wouldn’t lie down.”</p>
+<p>“So it wasn’t <button class="term" data-w="homogeneous">homogeneous</button> anymore.”</p>
+<p>“No, it had lumps in it. That’s when things got interesting.”</p>
+<p>“Were the hills <button class="term" data-w="spontaneous">spontaneous</button> too?”</p>
+<p>“No, I think that she meant every bit of that.”</p>
+<p>“And then what?”</p>
+<p>“Then Earth and Sky had children, and what children! Twelve Titans, six girls and six boys, as tall as weather. After them came the Cyclopes, three brothers with one eye each. After them came three more, and every one of those had fifty heads and a hundred hands. All of them were her <button class="term" data-w="progeny">progeny</button>. And they had <button class="term" data-w="progeny">progeny</button> of their own, and so did those, and it went on and on, until in the end there was a very small one who won’t go to sleep.”</p>
+<p>The girl looked at her own two hands, front and back. “I’m related to a hundred-hander?”</p>
+<p>“If you go back far enough, you’re related to the sea.”</p>
+<p>This seemed to be a good deal to take in. She lay down again. From here, on her back, the edge of the roof had gone, and the town had gone, and there was only what was over her. It didn’t look like a lid.</p>
+<p>“It must have been lonely,” she said. “In the gap.”</p>
+<p>“There was nobody there to be lonely.”</p>
+<p>“I know. But I think that it’s still there a bit. In between.” She pointed. “There’s more dark than stars. The stars are <button class="term" data-w="negligible">negligible</button>, really. If you added them all up.”</p>
+<p>Her grandmother looked for some time. She had been hearing this story, and telling it, for about seventy years, and she had always hurried through the <button class="term" data-w="primordial">primordial</button> part to get to the giants.</p>
+<p>“Do you know,” she said, “I never thought of that.”</p>
+<p>“You can use it,” said the girl. “When you tell it to somebody else.”</p>
+<p>It had cooled down at last. There was a little wind off the sea. The two of them went on looking up, at the stars and then at the parts between the stars, and after a while the girl’s questions got further and further apart, and her grandmother answered the last few quite softly, in case she was only asking them in her sleep.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The four new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li aria-current="page">Before There Was a Here<small>you are here</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The order of things follows Hesiod’s <em>Theogony</em>, a Greek poem from about 700 BC: Chaos, Earth, Tartarus, Love, Night, Day, Sky, the hills, the sea and Earth’s children. In Hesiod, <em>chaos</em> does mean something like a gap. Night and Day greeting each other on the doorstep is his too.</p>
+<p class="note">Made up here: the girl, the grandmother, the roof and the figs. The idea that Love had to come early is the grandmother’s.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "primordial": [ "pry-MOR-dee-ul", "adjective", "Existing from the very beginning of the world or of time.", [ "The gap was there first of all.", "She means the part before anything existed." ], "From Latin <em>primus</em>, first, and a word for beginning. <em>Prime</em> is a relative."
+ ],
+ "homogeneous": [ "hoh-muh-JEE-nee-us", "adjective", "The same all the way through, or made up of things that are all alike.", [ "The gap was the same everywhere.", "Now there were different things in it." ], "Greek <em>homos</em>, same, and <em>genos</em>, kind."
+ ],
+ "spontaneous": [ "spon-TAY-nee-us", "adjective", "Happening by itself, without being planned or caused from outside.", [ "Earth came on her own.", "The girl asks if the hills just happened too." ], "From Latin for of its own free will."
+ ],
+ "progeny": [ "PROJ-uh-nee", "noun", "Children, or all of the descendants of a person, animal or plant.", [ "She means all of Earth’s children.", "Their children, and so on down." ], "It shares the root <em>gen</em>, birth, with <em>generation</em>."
+ ],
+ "inhospitable": [ "in-hoh-SPIT-uh-bul", "adjective", "Unfriendly to guests, or hard to live in.", [ "It’s no place to live." ], "<em>In</em>, not, and the root of <em>hospitality</em>."
+ ],
+ "perpetual": [ "pur-PECH-oo-ul", "adjective", "Going on forever, or seeming to.", [ "Night and Day take turns forever." ], "From a Latin word for unbroken."
+ ],
+ "negligible": [ "NEG-lih-juh-bul", "adjective", "So small that it hardly matters.", [ "There’s so little star and so much dark." ], "Related to <em>neglect</em>. It is small enough to ignore."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"inhospitable":"The Giant They Made in the Morning","perpetual":"How to Cheat Death in Nine Easy Steps","negligible":"The Boy Who Wanted Proof"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "primordial",
+  "t": "Scientists believe that simple living things first appeared in the ______ ocean, billions of years before there were any plants or animals on land.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "polluted",
+   "primordial",
+   "tranquil",
+   "inhospitable"
+  ],
+  "a": 1,
+  "y": "It is the ocean from the very beginning, billions of years ago."
+ },
+ {
+  "w": "homogeneous",
+  "t": "“It was <u>homogeneous</u>. Do you know what I mean?”",
+  "s": "As used in the text, what does the word “homogeneous” most nearly mean?",
+  "o": [
+   "Full of danger",
+   "Hard to find",
+   "Very bright",
+   "The same all through"
+  ],
+  "a": 3,
+  "y": "She compares it to honey stirred into milk until every spoonful is alike."
+ },
+ {
+  "w": "spontaneous",
+  "t": "“She was <u>spontaneous</u>. She just came, the way a laugh does.”",
+  "s": "As used in the text, what does the word “spontaneous” most nearly mean?",
+  "o": [
+   "Not planned or caused by anyone",
+   "Easily hurt",
+   "Very funny",
+   "Late to arrive"
+  ],
+  "a": 0,
+  "y": "Nobody plans a laugh, and nobody hands it to you."
+ },
+ {
+  "w": "progeny",
+  "t": "All of them were her <u>progeny</u>.",
+  "s": "As used in the text, what does the word “progeny” most nearly mean?",
+  "o": [
+   "Enemies",
+   "Servants",
+   "Children",
+   "Ideas"
+  ],
+  "a": 2,
+  "y": "They are the Titans, the Cyclopes and the others that Earth gave birth to."
+ },
+ {
+  "w": "spontaneous",
+  "t": "No one had organized the party. A few neighbors brought out chairs, somebody found a guitar, and it became a ______ celebration that lasted until midnight.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "tedious",
+   "homogeneous",
+   "formal",
+   "spontaneous"
+  ],
+  "a": 3,
+  "y": "It happened by itself, without a plan."
+ },
+ {
+  "w": "homogeneous",
+  "t": "The two towns could not be more different. One is a mix of forty languages. The other is so ______ that every family on the main street has the same last name.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "homogeneous",
+   "generous",
+   "spontaneous",
+   "turbulent"
+  ],
+  "a": 0,
+  "y": "Everyone there is alike."
+ },
+ {
+  "w": "negligible",
+  "t": "“The stars are <u>negligible</u>, really. If you added them all up.”",
+  "s": "As used in the text, what does the word “negligible” most nearly mean?",
+  "o": [
+   "Too bright to count",
+   "Far too old",
+   "Too small to matter",
+   "Badly arranged"
+  ],
+  "a": 2,
+  "y": "There’s so much more dark than stars. This word came from the story of Phaethon."
+ },
+ {
+  "w": "perpetual",
+  "t": "“It’s <u>perpetual</u>. It has gone on every day since, and it will go on when I’m not here to tell you about it.”",
+  "s": "As used in the text, what does the word “perpetual” most nearly mean?",
+  "o": [
+   "Easy to miss",
+   "Never ending",
+   "A little sad",
+   "Hard to explain"
+  ],
+  "a": 1,
+  "y": "Night and Day have always taken turns. This word came from the story of Sisyphus."
+ }
+];
+const KEY='vocab-chaos-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','chaos')}catch(e){}</script>
+</body>
+</html>

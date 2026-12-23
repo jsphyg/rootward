@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Bone · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Thor on the road to Utgard. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A giant glove lying on a dark hill with a light in its thumb"><rect width="1000" height="430" fill="#141d22"/><g fill="#f4e7b8"><circle cx="679" cy="77" r="1.3"/><circle cx="58" cy="81" r="1.7000000000000002"/><circle cx="437" cy="71" r="2.1"/><circle cx="816" cy="47" r="2.5"/><circle cx="195" cy="9" r="1.3"/><circle cx="574" cy="77" r="1.7000000000000002"/><circle cx="953" cy="11" r="2.1"/><circle cx="332" cy="51" r="2.5"/><circle cx="711" cy="77" r="1.3"/><circle cx="90" cy="89" r="1.7000000000000002"/><circle cx="469" cy="87" r="2.1"/><circle cx="848" cy="71" r="2.5"/><circle cx="227" cy="41" r="1.3"/><circle cx="606" cy="117" r="1.7000000000000002"/><circle cx="985" cy="59" r="2.1"/><circle cx="364" cy="107" r="2.5"/><circle cx="743" cy="21" r="1.3"/><circle cx="122" cy="41" r="1.7000000000000002"/></g><path d="M-10 250l24 -70 24 70z" fill="#1a2420"/><path d="M44 250l24 -111 24 111z" fill="#1a2420"/><path d="M98 250l24 -92 24 92z" fill="#1a2420"/><path d="M152 250l24 -73 24 73z" fill="#1a2420"/><path d="M206 250l24 -114 24 114z" fill="#1a2420"/><path d="M260 250l24 -95 24 95z" fill="#1a2420"/><path d="M314 250l24 -76 24 76z" fill="#1a2420"/><path d="M368 250l24 -117 24 117z" fill="#1a2420"/><path d="M422 250l24 -98 24 98z" fill="#1a2420"/><path d="M476 250l24 -79 24 79z" fill="#1a2420"/><path d="M530 250l24 -120 24 120z" fill="#1a2420"/><path d="M584 250l24 -101 24 101z" fill="#1a2420"/><path d="M638 250l24 -82 24 82z" fill="#1a2420"/><path d="M692 250l24 -123 24 123z" fill="#1a2420"/><path d="M746 250l24 -104 24 104z" fill="#1a2420"/><path d="M800 250l24 -85 24 85z" fill="#1a2420"/><path d="M854 250l24 -126 24 126z" fill="#1a2420"/><path d="M908 250l24 -107 24 107z" fill="#1a2420"/><path d="M962 250l24 -88 24 88z" fill="#1a2420"/><path d="M1016 250l24 -129 24 129z" fill="#1a2420"/><rect y="246" width="1000" height="184" fill="#26332c"/><path d="M0 300Q500 200 1000 300V430H0Z" fill="#1e2a24"/>
+ <path d="M300 352C288 300 300 262 330 252L640 214C700 206 716 226 712 244C740 246 748 268 730 280C750 288 748 312 726 316C738 328 726 350 700 348L470 372C400 384 316 392 300 352Z" fill="#a5683d"/><path d="M640 246L712 244M640 280L730 280M640 314L726 316" stroke="#6e4327" stroke-width="5" stroke-linecap="round"/><path d="M450 268C462 218 520 170 566 178C592 184 586 210 566 222C540 238 530 262 524 290Z" fill="#b87a4b"/><path d="M450 268C462 218 520 170 566 178" fill="none" stroke="#6e4327" stroke-width="5"/>
+ <ellipse cx="316" cy="318" rx="34" ry="62" transform="rotate(8 316 318)" fill="#1b110c"/><ellipse cx="316" cy="318" rx="34" ry="62" transform="rotate(8 316 318)" fill="none" stroke="#d9a94f" stroke-width="8"/><ellipse cx="548" cy="200" rx="22" ry="14" transform="rotate(-24 548 200)" fill="#f6c667"/><ellipse cx="548" cy="200" rx="44" ry="30" transform="rotate(-24 548 200)" fill="#f6c667" opacity=".2"/><g fill="#1b110c"><circle cx="270" cy="346" r="9"/><path d="M260 388l4-32h12l4 32z"/></g><path d="M270 362l-22 14M248 366v18" stroke="#9aa0a3" stroke-width="6" stroke-linecap="round"/></svg>
+<figcaption>They thought that it was a hall. Notice the small room on the side.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 17 of 41, the Norse myth of Thor on the road to Utgard</p>
+<h1>The Bone</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="skadi.html">Story 16: Nine Nights and Nine Nights</a><a href="utgard.html">Story 18: Now That You Are Outside</a></nav>
+<article id="story">
+<p>Okay, so the first thing is that I did it. I broke the bone. Nobody has ever asked me straight out, so I’m just saying it.</p>
+<p>We had a farm and it wasn’t a good one. My mother was the most <button class="term" data-w="frugal">frugal</button> person alive. She would boil the same onion twice. So you have to imagine what it was like when a cart came down our road with two goats pulling it, and Thor got out, and Loki got out, and they wanted to stay the night, and there was nothing in the house. And Thor said not to worry about supper. And he killed his own goats.</p>
+<p>Both of them! He cooked them! There was so much meat that my sister Roskva started to cry.</p>
+<p>He spread the two skins out by the fire and he said to eat all we wanted, but to put the bones on the skins, and not to break any. He said it to everybody but he was looking at me.</p>
+<p>And I had this leg. And the thing about a leg is that the best part is inside. You have to split it with a knife. I was fourteen and I’d been hungry for about a year, and Loki leaned over and said that nobody would ever know. So I did it. It was so good. I’m sorry, but it was. And I put the bone back on the skin with the split side down.</p>
+<p>In the morning Thor held his hammer over the skins, and the goats got up.</p>
+<p>I know. We all just stood there. They got up and shook themselves, and one of them started eating our broom, completely <button class="term" data-w="oblivious">oblivious</button>, as if being dead was nothing. And the other one took a step, and its back leg was wrong.</p>
+<p>I never heard a room go so quiet. Thor’s eyebrows came right down over his eyes. His knuckles went white. My father got on his knees and began to <button class="term" data-w="implore">implore</button> him, and said he could have the farm, he could have everything, which would have taken about a minute to hand over. And my mother said that it must have been <button class="term" data-w="inadvertent">inadvertent</button>, sir. It was an accident. The boy would never.</p>
+<p>Everybody looked at me. I tried to <button class="term" data-w="evade">evade</button> their eyes, but there was nowhere to put mine. And I could have just said yes.</p>
+<p>I said, “It was me. It wasn’t an accident. I was hungry.”</p>
+<p>I still don’t know why that worked. He sort of let his breath go. He said, “Right. You’re coming with me.” And Roskva said that she was coming too, because somebody would have to watch me. That was how we <button class="term" data-w="compensate">compensated</button> him for the goat. Two children for one leg. I know it sounds <button class="term" data-w="exorbitant">exorbitant</button>, but I’d have gone for free.</p>
+<h2>East</h2>
+<p>We left the goats with my father to get better, and we walked. Nobody tells you about gods, that it’s mostly walking. We got across the sea and then it was trees, for days and days. It was <button class="term" data-w="arduous">arduous</button> and I loved it. I’d never been farther than the mill. I think that wanting to go somewhere had always been in me, only <button class="term" data-w="dormant">dormant</button>, like a seed when it’s winter, and I didn’t know until I went. I got to carry the bag, because I’m fast. I can beat a dog.</p>
+<p>Loki talks the whole time. Thor doesn’t. It’s <button class="term" data-w="disconcerting">disconcerting</button>, because you walk along behind him for an hour, thinking that he’s angry with you, and then he turns around and says, “Look, a heron.”</p>
+<h2>The hall</h2>
+<p>So it got dark, and we found this hall. The door was as wide as the whole building. There wasn’t any furniture and there wasn’t any fire, and we were too tired to care. The floor was sort of soft.</p>
+<p>In the middle of the night the ground shook. I mean the floor went up and down like a boat. There was a roar, and it stopped, and then there was another one. We ran, and there was a little side room, and we got in it, me and Roskva and Loki. And Thor sat down in the doorway with his hammer across his knees and his back to us. He sat there all night. The noise kept coming, and each time it came he would lean forward a bit.</p>
+<p>Roskva said, “What if it gets in?”</p>
+<p>He didn’t turn around. He said, “Then it’ll have to come past me.”</p>
+<p>And I thought, <em>I broke your goat.</em></p>
+<p>When it got light we went out, and there was a giant lying on the grass, and that was the noise. He was snoring. I’d seen him the night before! I thought that he was a hill! He was like one of those mountains that everybody thinks is <button class="term" data-w="dormant">dormant</button>, until one day. He sat up. He scratched. He was so <button class="term" data-w="oblivious">oblivious</button> that he nearly put his hand down on top of us.</p>
+<p>“You’ll be Thor,” he said. “Have you been moving my glove?”</p>
+<p>And he reached over our heads and picked up the hall.</p>
+<p>It was his glove. We had slept in his <em>glove</em>. The side room was the thumb. That is the most <button class="term" data-w="disconcerting">disconcerting</button> thing that has ever happened to me, and I’ve seen goats get up.</p>
+<h2>The bag</h2>
+<p>He said his name was Skrymir, and he was really nice about it. He said he’d walk with us. He put all our food in his own bag and carried it. When it got dark he lay down under an oak tree and told us to go ahead and have supper.</p>
+<p>And Thor couldn’t undo the knot. <em>Thor</em> couldn’t. He pulled at it until his face was purple.</p>
+<p>We hadn’t eaten all day. Roskva had one crust in her pocket. She was being <button class="term" data-w="frugal">frugal</button> with it, the way our mother is, turning it around and taking a tiny bit from each side. And I saw Thor look at her. And then he got up and walked over to the giant, and held the hammer in both hands, and hit him on the head.</p>
+<p>I heard it. It was horrible.</p>
+<p>Skrymir opened one eye. He said, “Did a leaf fall on me?”</p>
+<p>Nobody slept. At midnight Thor did it again, and it was a lot harder, and the hammer went right in. I shut my eyes.</p>
+<p>“Was that an acorn?” said Skrymir.</p>
+<p>And just before it got light, Thor ran at him. He ran the whole way across the clearing. He hit him with everything he had. It went in up to the handle. And Skrymir sat up and rubbed his cheek and said there must be birds in that tree, because they’d dropped a twig on him, and was it time to get up?</p>
+<p>I had seen Thor angry. I’d never seen him not know what to do.</p>
+<p>Skrymir told us that there was a castle up ahead called Utgard, and that he was one of the small ones there, and that we shouldn’t show off. If we had any sense, he said, we would go home. Then he went away north with his bag, whistling. And we stood there.</p>
+<p>Loki said that home sounded good to him.</p>
+<p>And Thor looked at me. I don’t know why it was me. I said I wasn’t tired at all.</p>
+<p>It was a lie, and it wasn’t <button class="term" data-w="inadvertent">inadvertent</button> either.</p>
+<p>He nodded. He went and got our bag, with nothing in it, and put it on his own shoulder. He carried it himself that day.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li aria-current="page">The Bone<small>you are here</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>, in <em>Gylfaginning</em>. From it: the goats, the split bone, the two children taken as payment, the glove, the bag that won’t open, and the leaf, the acorn and the twig. A poem in the <em>Poetic Edda</em> says that Loki was to blame for the lame goat.</p>
+<p class="note">Made up here: Thjalfi’s way of talking, his age, the confession, the onion, and the heron.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "frugal": [ "FROO-gul", "adjective", "Careful with money and food, wasting nothing.", [ "She wastes nothing, not even an onion.", "She makes one crust last." ], "It is kinder than <em>stingy</em>. A frugal person is sensible."
+ ],
+ "oblivious": [ "uh-BLIV-ee-us", "adjective", "Not noticing what is going on around you.", [ "The goat doesn’t seem to notice what happened to it.", "He hasn’t noticed that they’re there." ], "From Latin for forgetting, as in <em>oblivion</em>."
+ ],
+ "inadvertent": [ "in-ud-VUR-tunt", "adjective", "Done by accident, without meaning to.", [ "His mother says he didn’t mean it.", "He told that lie on purpose." ], "<em>In</em>, not, and Latin <em>advertere</em>, to turn your mind to something."
+ ],
+ "dormant": [ "DOR-munt", "adjective", "Asleep or inactive for now, but able to wake up.", [ "The wish was there, asleep.", "It’s like a volcano that everyone thinks is asleep." ], "From Latin <em>dormire</em>, to sleep, as in <em>dormitory</em>."
+ ],
+ "disconcerting": [ "dis-kun-SUR-ting", "adjective", "Making you feel uneasy or confused.", [ "Thor’s silence makes him uneasy.", "It’s unsettling to find that you slept in a glove." ], "If a <em>concert</em> is everyone playing together, this is what throws them off."
+ ],
+ "implore": [ "im-PLOR", "verb", "To beg someone with great feeling.", [ "His father begs Thor." ], "From Latin <em>plorare</em>, to cry out."
+ ],
+ "evade": [ "ih-VAYD", "verb", "To escape or avoid something, usually by being clever.", [ "He tries not to look at anyone." ], "From Latin for walking out."
+ ],
+ "compensate": [ "KOM-pun-sayt", "verb", "To give someone something to make up for a loss.", [ "The children go with Thor to pay for the goat." ], "From Latin for weighing two things against each other on a scale."
+ ],
+ "exorbitant": [ "ig-ZOR-bih-tunt", "adjective", "Of a price or demand, far too high.", [ "Two children is a high price for a leg." ], "Latin <em>ex</em>, out of, and <em>orbita</em>, a track. The price has left its orbit."
+ ],
+ "arduous": [ "AR-joo-us", "adjective", "Very hard and tiring.", [ "Walking for days was hard." ], "From Latin <em>arduus</em>, steep. It suits a hill."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"implore":"The Boy Who Wanted Proof","evade":"How to Cheat Death in Nine Easy Steps","compensate":"Nine Nights and Nine Nights","exorbitant":"This Is the Wall","arduous":"How to Cheat Death in Nine Easy Steps"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "inadvertent",
+  "t": "The email went to the whole school instead of to one teacher. The principal explained that the mistake was ______. She had pressed the wrong button.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "deliberate",
+   "inadvertent",
+   "amusing",
+   "frequent"
+  ],
+  "a": 1,
+  "y": "She pressed the wrong button, so she didn’t mean to."
+ },
+ {
+  "w": "frugal",
+  "t": "My mother was the most <u>frugal</u> person alive. She would boil the same onion twice.",
+  "s": "As used in the text, what does the word “frugal” most nearly mean?",
+  "o": [
+   "Unwilling to waste",
+   "Bad at cooking",
+   "Hard to please",
+   "Fond of soup"
+  ],
+  "a": 0,
+  "y": "Boiling an onion twice is a way of getting all you can from it."
+ },
+ {
+  "w": "dormant",
+  "t": "The seeds had been sealed in a clay jar for two thousand years. Given water and light, one of them sprouted. It had been ______ all that time.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "ruined",
+   "growing",
+   "stolen",
+   "dormant"
+  ],
+  "a": 3,
+  "y": "It wasn’t dead. It was inactive, and then it woke up."
+ },
+ {
+  "w": "disconcerting",
+  "t": "It’s <u>disconcerting</u>, because you walk along behind him for an hour, thinking that he’s angry with you, and then he turns around and says, “Look, a heron.",
+  "s": "As used in the text, what does the word “disconcerting” most nearly mean?",
+  "o": [
+   "Boring",
+   "Funny",
+   "Unsettling",
+   "Exhausting"
+  ],
+  "a": 2,
+  "y": "An hour of not knowing is what makes him uneasy."
+ },
+ {
+  "w": "oblivious",
+  "t": "With his headphones on, Tom walked straight through the wet cement, ______ to the workers who were shouting at him.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "grateful",
+   "indignant",
+   "similar",
+   "oblivious"
+  ],
+  "a": 3,
+  "y": "He didn’t notice them at all."
+ },
+ {
+  "w": "inadvertent",
+  "t": "And my mother said that it must have been <u>inadvertent</u>, sir. It was an accident.",
+  "s": "As used in the text, what does the word “inadvertent” most nearly mean?",
+  "o": [
+   "Cruel",
+   "Necessary",
+   "Unintended",
+   "Unusual"
+  ],
+  "a": 2,
+  "y": "The next sentence says it in plain words."
+ },
+ {
+  "w": "arduous",
+  "t": "It was <u>arduous</u> and I loved it. I’d never been farther than the mill.",
+  "s": "As used in the text, what does the word “arduous” most nearly mean?",
+  "o": [
+   "Exhausting",
+   "Beautiful",
+   "Dull",
+   "Secret"
+  ],
+  "a": 0,
+  "y": "“And I loved it” is a surprise because the walking was hard. This word came from the story of Sisyphus."
+ },
+ {
+  "w": "evade",
+  "t": "I tried to <u>evade</u> their eyes, but there was nowhere to put mine.",
+  "s": "As used in the text, what does the word “evade” most nearly mean?",
+  "o": [
+   "Cover",
+   "Avoid",
+   "Follow",
+   "Count"
+  ],
+  "a": 1,
+  "y": "He doesn’t want to look back at anyone. This word came from the story of Sisyphus."
+ }
+];
+const KEY='vocab-road-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','road')}catch(e){}</script>
+</body>
+</html>

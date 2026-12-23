@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Case Against Arachne · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Arachne. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A spider web stretched between two reeds, with a small spider at work near the middle"><rect width="1000" height="430" fill="#1b110c"/><g fill="#f4e7b8"><circle cx="291" cy="193" r="1.3"/><circle cx="670" cy="117" r="1.7000000000000002"/><circle cx="49" cy="147" r="2.1"/><circle cx="428" cy="83" r="2.5"/><circle cx="807" cy="125" r="1.3"/><circle cx="186" cy="73" r="1.7000000000000002"/><circle cx="565" cy="127" r="2.1"/><circle cx="944" cy="87" r="2.5"/><circle cx="323" cy="153" r="1.3"/></g><g fill="none" stroke="#7c3f1e" stroke-width="15" stroke-linecap="round"><path d="M296 450Q286 220 322 -10M700 450Q716 220 676 -10"/></g><path d="M322 60Q240 20 190 60Q250 80 316 96ZM704 210Q790 170 840 214Q770 232 706 244Z" fill="#5b2c17"/><g transform="translate(500 205)" fill="none" stroke="#e8d9ae" stroke-width="1.7" stroke-opacity=".8"><path d="M0 0L228.3 27.5"/><path d="M0 0L193.8 123.9"/><path d="M0 0L120.8 195.7"/><path d="M0 0L24.0 228.7"/><path d="M0 0L-77.7 216.5"/><path d="M0 0L-163.9 161.4"/><path d="M0 0L-217.7 74.3"/><path d="M0 0L-228.3 -27.5"/><path d="M0 0L-193.8 -123.9"/><path d="M0 0L-120.8 -195.7"/><path d="M0 0L-24.0 -228.7"/><path d="M0 0L77.7 -216.5"/><path d="M0 0L163.9 -161.4"/><path d="M0 0L217.7 -74.3"/><path d="M25.8 3.1Q22.0 7.9 21.9 14.0Q16.4 16.7 13.7 22.1Q7.6 22.1 2.7 25.9Q-2.8 23.2 -8.8 24.5Q-12.6 19.7 -18.5 18.2Q-19.9 12.3 -24.6 8.4Q-23.3 2.4 -25.8 -3.1Q-22.0 -7.9 -21.9 -14.0Q-16.4 -16.7 -13.7 -22.1Q-7.6 -22.1 -2.7 -25.9Q2.8 -23.2 8.8 -24.5Q12.6 -19.7 18.5 -18.2Q19.9 -12.3 24.6 -8.4Q23.3 -2.4 25.8 3.1"/><path d="M46.7 5.6Q39.8 14.3 39.6 25.3Q29.7 30.1 24.7 40.0Q13.7 40.0 4.9 46.7Q-5.1 42.0 -15.9 44.2Q-22.8 35.6 -33.5 33.0Q-36.0 22.2 -44.5 15.2Q-42.1 4.4 -46.7 -5.6Q-39.8 -14.3 -39.6 -25.3Q-29.7 -30.1 -24.7 -40.0Q-13.7 -40.0 -4.9 -46.7Q5.1 -42.0 15.9 -44.2Q22.8 -35.6 33.5 -33.0Q36.0 -22.2 44.5 -15.2Q42.1 -4.4 46.7 5.6"/><path d="M67.5 8.1Q57.6 20.7 57.3 36.6Q42.9 43.6 35.7 57.9Q19.8 57.9 7.1 67.6Q-7.3 60.8 -23.0 64.0Q-33.0 51.6 -48.5 47.7Q-52.1 32.2 -64.4 22.0Q-60.9 6.4 -67.5 -8.1Q-57.6 -20.7 -57.3 -36.6Q-42.9 -43.6 -35.7 -57.9Q-19.8 -57.9 -7.1 -67.6Q7.3 -60.8 23.0 -64.0Q33.0 -51.6 48.5 -47.7Q52.1 -32.2 64.4 -22.0Q60.9 -6.4 67.5 8.1"/><path d="M88.4 10.7Q75.4 27.0 75.0 47.9Q56.2 57.1 46.8 75.7Q25.9 75.8 9.3 88.5Q-9.6 79.5 -30.0 83.8Q-43.1 67.5 -63.4 62.4Q-68.2 42.1 -84.2 28.7Q-79.7 8.3 -88.4 -10.7Q-75.4 -27.0 -75.0 -47.9Q-56.2 -57.1 -46.8 -75.7Q-25.9 -75.8 -9.3 -88.5Q9.6 -79.5 30.0 -83.8Q43.1 -67.5 63.4 -62.4Q68.2 -42.1 84.2 -28.7Q79.7 -8.3 88.4 10.7"/><path d="M109.2 13.2Q93.2 33.4 92.7 59.2Q69.5 70.5 57.8 93.6Q32.0 93.7 11.5 109.4Q-11.9 98.3 -37.1 103.5Q-53.3 83.4 -78.4 77.2Q-84.2 52.0 -104.1 35.5Q-98.5 10.3 -109.2 -13.2Q-93.2 -33.4 -92.7 -59.2Q-69.5 -70.5 -57.8 -93.6Q-32.0 -93.7 -11.5 -109.4Q11.9 -98.3 37.1 -103.5Q53.3 -83.4 78.4 -77.2Q84.2 -52.0 104.1 -35.5Q98.5 -10.3 109.2 13.2"/><path d="M130.1 15.7Q111.0 39.8 110.4 70.6Q82.7 84.0 68.8 111.5Q38.1 111.6 13.7 130.3Q-14.1 117.1 -44.2 123.3Q-63.5 99.3 -93.4 91.9Q-100.3 61.9 -124.0 42.3Q-117.3 12.3 -130.1 -15.7Q-111.0 -39.8 -110.4 -70.6Q-82.7 -84.0 -68.8 -111.5Q-38.1 -111.6 -13.7 -130.3Q14.1 -117.1 44.2 -123.3Q63.5 -99.3 93.4 -91.9Q100.3 -61.9 124.0 -42.3Q117.3 -12.3 130.1 15.7"/><path d="M150.9 18.2Q128.8 46.2 128.1 81.9Q96.0 97.5 79.9 129.3Q44.2 129.5 15.8 151.2Q-16.4 135.8 -51.3 143.1Q-73.7 115.3 -108.3 106.6Q-116.4 71.9 -143.9 49.1Q-136.1 14.3 -150.9 -18.2Q-128.8 -46.2 -128.1 -81.9Q-96.0 -97.5 -79.9 -129.3Q-44.2 -129.5 -15.8 -151.2Q16.4 -135.8 51.3 -143.1Q73.7 -115.3 108.3 -106.6Q116.4 -71.9 143.9 -49.1Q136.1 -14.3 150.9 18.2"/><path d="M171.8 20.7Q146.6 52.6 145.8 93.2Q109.2 111.0 90.9 147.2Q50.3 147.4 18.0 172.1Q-18.6 154.6 -58.4 162.8Q-83.9 131.2 -123.3 121.4Q-132.5 81.8 -163.7 55.9Q-154.9 16.2 -171.8 -20.7Q-146.6 -52.6 -145.8 -93.2Q-109.2 -111.0 -90.9 -147.2Q-50.3 -147.4 -18.0 -172.1Q18.6 -154.6 58.4 -162.8Q83.9 -131.2 123.3 -121.4Q132.5 -81.8 163.7 -55.9Q154.9 -16.2 171.8 20.7"/><path d="M192.6 23.2Q164.3 59.0 163.5 104.5Q122.5 124.4 101.9 165.1Q56.4 165.2 20.2 192.9Q-20.9 173.3 -65.5 182.6Q-94.0 147.1 -138.2 136.1Q-148.6 91.7 -183.6 62.6Q-173.6 18.2 -192.6 -23.2Q-164.3 -59.0 -163.5 -104.5Q-122.5 -124.4 -101.9 -165.1Q-56.4 -165.2 -20.2 -192.9Q20.9 -173.3 65.5 -182.6Q94.0 -147.1 138.2 -136.1Q148.6 -91.7 183.6 -62.6Q173.6 -18.2 192.6 23.2"/></g><g transform="translate(548 262) rotate(30)" stroke="#eda25e" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-6-4C-26-20-34-14-42 2M-8 0C-28-6-36 4-40 18M6-4C26-20 34-14 42 2M8 0C28-6 36 4 40 18M-6 6C-20 12-26 22-24 36M6 6C20 12 26 22 24 36"/><ellipse cy="12" rx="13" ry="17" fill="#eda25e" stroke="none"/><circle cy="-8" r="9" fill="#eda25e" stroke="none"/></g></svg>
+<figcaption>Somebody is still working. Notice that there is no fault in it.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 4 of 41, the Greek myth of Arachne</p>
+<h1>The Case Against Arachne</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="penelope.html">Story 3: The Queen Who Checked</a><a href="narcissus.html">Story 5: The Girl Who Answered</a></nav>
+<article id="story">
+<p><em>Heard on the bank of the river Pactolus, in Lydia. The river himself is the judge, because nobody else would do it.</em></p>
+<h2>First witness: a nymph from the vineyards</h2>
+<p>I walked down the mountain to watch her work. We all did.</p>
+<p>She wasn’t anybody. Her father dyed wool. Her mother was dead. The house was about the size of a boat. But you should have seen her hands. She was so <button class="term" data-w="adept">adept</button> that I never saw the thread move. There was wool, and then there was cloth.</p>
+<p>No, she never said she was better than a goddess. Not at first. What happened was, somebody told her, “Athena must have taught you.” And she said, “No. I taught me.”</p>
+<p>Was that rude? I suppose. She could have shown a little more <button class="term" data-w="deference">deference</button>. It was also true.</p>
+<p>She did add that Athena was welcome to come down and try to beat her. Yes. I had forgotten that part.</p>
+<h2>Second witness: the goddess Athena, who did not wish to sit</h2>
+<p>I went disguised as an old woman with a stick. I often do. People are <button class="term" data-w="candid">candid</button> with old women.</p>
+<p>I gave her good advice. I said, be the best weaver of all the humans, and nobody will mind. But ask the goddess to forgive you, and she will.</p>
+<p>She told me to save my advice for my daughters. She told me that my mind was going.</p>
+<p>So I took off the disguise. Everyone else in the room went down on the floor. The girl turned red, and then she turned back to her loom. I have fought giants who showed me more <button class="term" data-w="deference">deference</button>.</p>
+<p>Did I go there to <button class="term" data-w="provoke">provoke</button> her? I am a goddess. I offer people chances.</p>
+<h2>Third witness: a spinner who lives next door</h2>
+<p>You want me to describe the two cloths. All right.</p>
+<p>The goddess’s cloth had twelve gods on it, sitting up straight in tall chairs. In the middle was the olive tree she gave to Athens. In each corner was a little picture of somebody who had annoyed a god, and what they got turned into, in case anyone had missed the point. It was perfect. It was like being told off by a wall.</p>
+<p>The girl’s cloth had gods on it too. Hers weren’t sitting down.</p>
+<p>There was Zeus, pretending to be a bull so he could carry off a princess. It was so <button class="term" data-w="intricate">intricate</button> that you could see the princess pulling up her feet to keep them out of the waves. There was Zeus as a swan. There was Zeus as an eagle. There was Poseidon as a horse. One after another, all the way across, every god caught in the middle of a trick.</p>
+<p>It was the most <button class="term" data-w="irreverent">irreverent</button> thing I ever saw in my life, and I couldn’t stop looking at it.</p>
+<p><em>The witness was asked whether anything in the picture was untrue.</em></p>
+<p><em>The witness asked for some water.</em></p>
+<p>No, she said. That was the trouble with it.</p>
+<h2>The goddess is called back</h2>
+<p><em>She was asked if there was any fault in the girl’s work. She said that it was <button class="term" data-w="irreverent">irreverent</button>. The judge said that was not the question.</em></p>
+<p><em>She looked at the river for some time.</em></p>
+<p>I <button class="term" data-w="concede">concede</button> that there was no fault in it. I looked. I looked for one dropped thread.</p>
+<p><em>And when she couldn’t find one?</em></p>
+<p>I tore it up. Then I hit her on the head with the shuttle.</p>
+<p><em>Once?</em></p>
+<p>Four times.</p>
+<p><em>Envy was called, as an expert, and was able to <button class="term" data-w="corroborate">corroborate</button> this. She said she had gone over the girl’s cloth for an hour, which is her job, and had gone home with a headache.</em></p>
+<h2>The ruling</h2>
+<p>I am told that I am not <button class="term" data-w="impartial">impartial</button>. That is correct. That girl washed her wool in me from the time she was four. I will do my best.</p>
+<p>It has been said here that she managed to <button class="term" data-w="provoke">provoke</button> a goddess, and that anyone might lose her temper. It is a <button class="term" data-w="plausible">plausible</button> argument. We have all lost our tempers with someone rude.</p>
+<p>But the goddess did not lose her temper when the girl was rude. She lost it when the girl was good.</p>
+<p>No one disputes the rest. The goddess sprinkled her with the juice of an herb. Her hair fell out. She shrank. Her fingers grew long and thin and became legs. The goddess says that she did it out of pity. The court is <button class="term" data-w="skeptical">skeptical</button>.</p>
+<p>It is not a crime to be <button class="term" data-w="adept">adept</button> at something. It is not even a crime to say so, though it is seldom wise. The goddess herself has <button class="term" data-w="concede">conceded</button> that the work had no fault in it. So the court finds for the girl.</p>
+<p>The court also finds that it has no power whatever over goddesses. Nobody has. That is what was wrong from the start.</p>
+<p>Does the girl wish to say anything?</p>
+<p><em>Note by the clerk: She did not answer. She was found between two reeds, just above the judge. She had been working since the first witness spoke. It was very <button class="term" data-w="intricate">intricate</button>, and there was no fault in it, and she did not look up.</em></p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li aria-current="page">The Case Against Arachne<small>you are here</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid, <em>Metamorphoses</em>, book 6. From him: the humble family, the nymphs who come to watch, the old woman in disguise, what each cloth showed, the four blows, the herb, and the fact that not even Envy could find a mistake.</p>
+<p class="note">Made up here: the whole court case, the river as judge, and the last note by the clerk. Left out: in Ovid, Arachne is in despair before the goddess changes her.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "adept": [ "uh-DEPT", "adjective", "Very good at something, through skill or practice.", [ "Her hands are so skilled that you can’t follow them.", "Being good at weaving is no crime." ], "From a Latin word for someone who has reached a goal. Watch out for <em>adapt</em>, which means change."
+ ],
+ "deference": [ "DEF-ur-uns", "noun", "Polite respect for someone’s wishes or position.", [ "She could have been more respectful.", "Even giants were more polite to her." ], "From <em>defer</em>, to give way to someone."
+ ],
+ "provoke": [ "pruh-VOHK", "verb", "To make someone angry on purpose, or to cause a reaction.", [ "Did she go there to start a fight?", "The girl is accused of making a goddess angry." ], "From Latin <em>vocare</em>, to call. You call the anger out."
+ ],
+ "intricate": [ "IN-trih-kut", "adjective", "Full of small, detailed parts that fit together.", [ "Even the tiniest details are there.", "She is still weaving something finely detailed." ], "From a Latin word for tangles."
+ ],
+ "irreverent": [ "ih-REV-ur-unt", "adjective", "Not showing respect for things people usually treat as serious or holy.", [ "The picture makes the gods look bad.", "It is the goddess’s only complaint." ], "<em>Ir</em> means not, and to <em>revere</em> is to respect deeply."
+ ],
+ "concede": [ "kun-SEED", "verb", "To admit that something is true, often without wanting to.", [ "She admits it, and she doesn’t enjoy it.", "The goddess has already admitted it." ], "From Latin <em>cedere</em>, to give way."
+ ],
+ "candid": [ "KAN-did", "adjective", "Honest and direct, even when the truth is unwelcome.", [ "People tell old women the truth." ], "From Latin <em>candidus</em>, bright white. Think of a truth with nothing covering it."
+ ],
+ "corroborate": [ "kuh-ROB-uh-rayt", "verb", "To back up a claim with more evidence.", [ "Envy backs up what the goddess has just admitted." ], "From Latin <em>robur</em>, strength. You make a claim stronger."
+ ],
+ "impartial": [ "im-PAR-shul", "adjective", "Fair, and not on anyone’s side.", [ "He knows the girl, so he can’t be neutral." ], "<em>Im</em> means not, and being <em>partial</em> means favoring one side."
+ ],
+ "plausible": [ "PLAW-zuh-bul", "adjective", "Easy to believe. It could be true, but it isn’t proven.", [ "It sounds reasonable, before you think about it." ], "From the same Latin word as <em>applaud</em>. It once meant worth clapping for."
+ ],
+ "skeptical": [ "SKEP-tih-kul", "adjective", "Not ready to believe something without proof.", [ "The judge doesn’t quite believe her." ], "From a Greek word for looking at something carefully."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"candid":"The Boy Who Wanted Proof","corroborate":"The Boy Who Wanted Proof","impartial":"The King Who Got His Wish","plausible":"The Queen Who Checked","skeptical":"The Boy Who Wanted Proof"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "concede",
+  "t": "I <u>concede</u> that there was no fault in it. I looked. I looked for one dropped thread.",
+  "s": "As used in the text, what does the word “concede” most nearly mean?",
+  "o": [
+   "Pretend",
+   "Admit",
+   "Hope",
+   "Complain"
+  ],
+  "a": 1,
+  "y": "She looked hard for a mistake and couldn’t find one, so she has to say so."
+ },
+ {
+  "w": "provoke",
+  "t": "A zookeeper asked visitors not to tap on the glass. The snakes were calm most of the time, she explained, but steady tapping could ______ them into striking.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "impress",
+   "comfort",
+   "deceive",
+   "provoke"
+  ],
+  "a": 3,
+  "y": "Tapping makes a calm snake strike. It causes an angry reaction."
+ },
+ {
+  "w": "irreverent",
+  "t": "There was Poseidon as a horse. One after another, all the way across, every god caught in the middle of a trick. It was the most <u>irreverent</u> thing I ever saw in my life, and I couldn’t stop looking at it.",
+  "s": "As used in the text, what does the word “irreverent” most nearly mean?",
+  "o": [
+   "Disrespectful",
+   "Colorful",
+   "Confusing",
+   "Expensive"
+  ],
+  "a": 0,
+  "y": "Gods are supposed to look grand. These ones look foolish. It was colorful too, no doubt, but that isn’t why she is shocked."
+ },
+ {
+  "w": "adept",
+  "t": "At first the new surgeon needed twenty minutes to tie the finest stitches. After a year of daily practice she had become so ______ that she could tie them in two, without looking down.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "anxious",
+   "irreverent",
+   "adept",
+   "fortunate"
+  ],
+  "a": 2,
+  "y": "A year of practice made her skilled. It wasn’t luck."
+ },
+ {
+  "w": "deference",
+  "t": "I have fought giants who showed me more <u>deference</u>.",
+  "s": "As used in the text, what does the word “deference” most nearly mean?",
+  "o": [
+   "Anger",
+   "Fear",
+   "Kindness",
+   "Respect"
+  ],
+  "a": 3,
+  "y": "Athena is offended that the girl went straight back to her loom. She expected respect. “Fear” is close, but she is complaining about manners."
+ },
+ {
+  "w": "intricate",
+  "t": "From across the room the old map looks simple. Under a magnifying glass it turns out to be remarkably ______, with every street, well and garden gate drawn in lines thinner than a hair.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "inaccurate",
+   "intricate",
+   "modern",
+   "plain"
+  ],
+  "a": 1,
+  "y": "Every street and gate, in hair-thin lines, means a lot of fine detail."
+ },
+ {
+  "w": "skeptical",
+  "t": "The goddess says that she did it out of pity. The court is <u>skeptical</u>.",
+  "s": "As used in the text, what does the word “skeptical” most nearly mean?",
+  "o": [
+   "Grateful",
+   "Bored",
+   "Doubtful",
+   "Convinced"
+  ],
+  "a": 2,
+  "y": "After what he has heard, the judge doesn’t believe it was pity. This word came from the first story."
+ },
+ {
+  "w": "impartial",
+  "t": "The two brothers asked their mother to decide which one had won the bet. An hour later they agreed that she was too fond of the younger one to be ______, and they went to find a stranger.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "impartial",
+   "intricate",
+   "honest",
+   "strict"
+  ],
+  "a": 0,
+  "y": "She favors one brother, so she can’t be fair to both. She might still be honest."
+ }
+];
+const KEY='vocab-arachne-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','arachne')}catch(e){}</script>
+</body>
+</html>

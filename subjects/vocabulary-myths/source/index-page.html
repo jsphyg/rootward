@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vocabulary Myths · Atlas</title>
+<meta name="description" content="{N} Greek and Norse myths retold as short stories that teach {W} SAT-level words, with a quiz that brings back the ones you miss.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a></nav>
+<figure>
+<!--HERO-->
+</figure>
+<main>
+<h1>Vocabulary Myths</h1>
+<p>{N} Greek and Norse myths, retold as short stories, with {W} SAT-level words worked into them. A story takes about five minutes.</p>
+<div class="go"><a id="start" href="phaethon.html">Start with story 1</a><a class="alt" href="review.html">Word review quiz</a></div>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><b>Read.</b> Tap an underlined word to see what it means. If you’ve met it in an earlier story, it asks you to remember first.</li>
+<li><b>Take the short quiz</b> at the end of the story. It’s about eight questions, in the style of the SAT.</li>
+<li><b>Come back to the word review.</b> It mixes the words from every story you’ve read and brings back the ones you miss.</li>
+</ol>
+<p class="muted" style="margin-top:14px">The stories build on each other, so it’s best to go in order. Your progress stays in this browser, on this device.</p>
+
+<!--SETS-->
+
+<h2>About these stories</h2>
+<p class="note">The stories, definitions and questions were written by Claude, an AI. Each plot was checked against translations or summaries of the old Greek, Roman and Icelandic texts, and every story ends by saying what is myth and what was made up. No scholar has checked them.</p>
+<p class="note">The myths are old, and some are sad, violent or frightening. They’re told with care, for teenagers and adults.</p>
+<p class="note">The SAT has no official word list, so the words were picked by hand. SAT is a trademark of the College Board, which has nothing to do with this course.</p>
+</main>
+<script>
+try{
+  const T={TITLES},last=localStorage.getItem('vocab-last'),b=document.getElementById('start');
+  if(last&&last!=='phaethon'&&Object.hasOwn(T,last)){b.href=last+'.html';b.textContent='Carry on with “'+T[last]+'”'}
+  document.querySelectorAll('.done').forEach(e=>{const a=JSON.parse(localStorage.getItem('vocab-'+e.dataset.k+'-v1')||'{}');e.hidden=Object.keys(a||{}).length<+e.dataset.n});
+}catch(e){}
+</script>
+</body>
+</html>
