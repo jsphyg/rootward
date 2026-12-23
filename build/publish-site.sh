@@ -47,6 +47,9 @@ cp -R subjects/theremin/. docs/theremin/
 mkdir -p docs/orbit
 # Built from jsphyg/orbit-calculator with "python3 pack.py"; copy assets/ here to update.
 cp -R subjects/orbit/. docs/orbit/
+python3 subjects/macbeth/source/build.py
+mkdir -p docs/macbeth
+cp -R subjects/macbeth/dist/. docs/macbeth/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."

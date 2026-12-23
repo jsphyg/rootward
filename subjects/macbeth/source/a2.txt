@@ -1,0 +1,473 @@
+== 2.1
+WHERE|a|Court of Macbeth’s castle.|t|Court|Courtyard. It's an open yard in the middle of the castle.
+WHO|Banquo and his son Fleance. Then Macbeth, first with a servant and then alone.
+WANT|Banquo wants to sleep and is afraid to. Macbeth wants everyone else in bed.
+BEFORE|Macbeth and his wife have agreed to kill King Duncan tonight, while he sleeps in their house. It's now after midnight.
+@ 0-4
+> Banquo comes in with his son Fleance, who carries a torch.
+> Banquo: How late is it, son?
+> Fleance: The moon has set. I haven't heard the clock.
+> Banquo: The moon sets at twelve.
+> Fleance: Then I think it's later than that, sir.
+w|How goes the night|"How much of the night has gone?"
+b|The moon is down|Plays were put on in daylight, with no lights to dim. So the characters have to tell you that it's dark. This is the darkest night there could be: no moon.
+@ 5
+> Banquo: Here, hold my sword. They're saving money in heaven, because all the candles are out. Take this as well. I'm so tired that I feel as heavy as lead, but I don't want to sleep. Kind powers, hold back the terrible thoughts that come to us when we rest.
+j|husbandry in heaven|"Husbandry" is being careful with money. The stars are heaven's candles, and somebody up there is saving on candles. It's a small joke, and it tells you that there are no stars either.
+o|Take thee that too|unsure He hands over something else, probably his belt with a dagger on it. He's taking his weapons off for bed. |
+p|heavy summons|Sleep is calling him, and it's as heavy as lead.
+o|merciful powers|Angels, probably. He's praying.
+t|repose|Rest, sleep.
+?|What are Banquo's "cursed thoughts"?|He doesn't say here. A few lines down he admits that he dreamed about the witches. They promised that his children would be kings. So he may be tempted too, or he may suspect what Macbeth is thinking. The difference is what he does about it: Banquo prays for help against the thoughts.
+@ 6-8
+> Macbeth comes in with a servant carrying a torch.
+> Banquo: Give me my sword. Who's there?
+> Macbeth: A friend.
+j|A friend|It's what you'd answer in the dark. Think about who says it, and on which night.
+?|Why does he grab his sword?|This is a friend's house, full of guests, and Banquo is still jumpy. He doesn't feel safe here. He isn't sure why, but you know.
+@ 9
+> Banquo: Aren't you in bed yet, sir? The king is asleep. He's been in a wonderful mood, and he sent big tips down to your servants. He's giving your wife this diamond, to thank her for being such a kind hostess. He ended his day as happy as anyone can be.
+o|largess|Generous gifts, like big tips.
+t|offices|The working part of the house, where the servants cook and wash. He means the servants.
+o|withal|With.
+w|shut up|He finished his day, or he went into his room and closed the curtains of his bed.
+?|Why tell us about the diamond?|So that it hurts. The king's last act today is to send presents to the people who are planning to kill him.
+@ 10
+> Macbeth: We didn't have time to prepare. We'd have liked to do much more, but we could only do what we could.
+w|became the servant to defect|"What we wanted to do had to obey what we lacked." He's being modest about the dinner.
+@ 11-13
+> Banquo: It was all fine. Last night I dreamed about the three witches. Some of what they told you has come true.
+> Macbeth: I don't think about them. But when we can find a free hour, let's have a talk about it, if you have time.
+> Banquo: Whenever you like.
+t|entreat an hour to serve|Find an hour that suits us.
+?|Is Macbeth telling the truth?|No. He thinks about nothing else. It's the first lie he tells to his friend in this play, and it's a small one.
+@ 14-17
+> Macbeth: If you stick with me when the time comes, there'll be honor in it for you.
+> Banquo: As long as I don't lose any honor by trying to get more, and I can keep my heart clean and stay loyal to the king, I'll listen.
+> Macbeth: Sleep well, then.
+> Banquo: Thank you, sir. You too.
+> Banquo and Fleance leave.
+o|cleave to my consent|Take my side.
+w|when 'tis|"When the time comes." He doesn't say what time, or for what.
+o|augment|Make bigger.
+p|bosom franchised|A free heart, one that doesn't owe anything to anybody bad.
+o|allegiance clear|My loyalty to the king with no stain on it.
+?|What just happened between them?|Macbeth held out a bribe without saying that it was one. Banquo said no without saying that he'd understood. They're polite, and each of them now knows a little about the other. This is the choice that Macbeth could have made too.
+@ 18:0-1
+> Macbeth: (to the servant) Go and tell your mistress to ring the bell when my drink is ready. Then go to bed.
+> The servant leaves.
+b|She strike upon the bell|The drink is an excuse. The bell is a signal.
+@ 18:2-8
+> Is this a dagger that I see in front of me, with its handle toward my hand? Come here, let me hold you. I can't touch you, but I can still see you. Deadly vision, can't I feel you the way I can see you? Or are you only a dagger in my mind, made up by a brain with a fever?
+w|I have thee not|"I'm not holding you." He tries to take it, and his hand closes on nothing. "Thee" and "thou" here are the dagger. He talks to it as if it were alive.
+t|fatal vision|Deadly, or sent by fate. Both fit.
+t|sensible|Able to be felt.
+o|heat-oppressed|Squeezed by heat, as in a fever.
+?|Is there a real dagger?|No. Nobody else is there, and he knows that it might be his own mind. A production can show you one or not. Most actors stare at empty air, so you watch a man see something that isn't there. A different question is whether the witches sent it. The play doesn't say.
+@ 18:9-17
+> I still see you, looking as solid as this one that I'm pulling out now. You're leading me the way I was already going, and you're the tool I was going to use. Either my eyes are fools, or they're the only sense I have that's telling the truth. I can still see you, and now there's blood on your blade and your handle, and that wasn't there before. There's no such thing. It's the bloody plan that's making me see this.
+o|palpable|Solid, easy to touch.
+t|marshall'st me|You lead me, like an officer showing someone to their place.
+w|made the fools o' the other senses|His other senses say that there's nothing here. So either his eyes are being silly, or they're the only ones that are right.
+o|dudgeon|The wooden handle of a dagger.
+o|gouts|Big drops.
+t|informs|Takes shape.
+@ 18:18-25
+> On this half of the world, nature looks dead now, and bad dreams trick people asleep behind their curtains. The witches are making offerings to their goddess. And murder, like a thin old man woken by his guard dog, the wolf, moves toward his target with quiet steps, like a ghost. You, solid ground...
+w|the one half-world|The half of the world where it's night.
+t|abuse|Trick, deceive.
+b|curtain'd sleep|Beds had curtains all round, to keep out the cold.
+b|Hecate|The goddess of witches and magic. Say "HEK-it" in this play.
+p|wither'd murder|He turns murder into a person: a thin, dried-up man creeping through the night. The wolf is his watchman, and the howl tells him the time.
+p|Tarquin|A Roman prince who crept through a house at night to rape a woman named Lucrece. Shakespeare wrote a long poem about it. Macbeth picks one of the worst men in history to compare his own walk to, so he isn't fooling himself.
+@ 18:26-30
+> ...don't listen to my feet or where they're going. I'm afraid that even your stones will tell on me, and break this horrible silence that suits the moment so well. While I stand here making threats, he's still alive. Talking cools down the heat of doing.
+o|prate of my whereabout|Chatter about where I am. He's afraid that the stones will give him away.
+w|take the present horror from the time|The horror is the dead silence. A noise would break it, and the silence suits what he's about to do.
+@ 18:31-33
+> A bell rings. I'm going, and it's as good as done. The bell is calling me. Don't hear it, Duncan. It's your funeral bell, and it's calling you to heaven or to hell.
+p|knell|The slow bell that's rung when somebody has died. His wife's signal and Duncan's funeral bell are the same sound.
+?|Has he made up his mind?|His feet have. Look at how he puts it: the dagger leads him, the bell invites him, "it is done". He never says "I'm going to kill him". He talks as if it's happening to him.
+EXPLAIN|Late at night Banquo can't rest, and he politely turns down Macbeth's hint about a favor. Left alone, Macbeth sees a dagger floating in the air with its handle toward him. He knows that it may only be in his mind. He follows it anyway, and when the bell rings he goes up to kill the king.
+
+== 2.2
+WHERE|a|The same.
+WHO|Lady Macbeth, waiting in the courtyard. Then Macbeth, coming down from the king's room.
+WANT|She wants it over with. He wants to undo it.
+BEFORE|The bell was her signal. Macbeth has gone up to the king's bedroom. She has drugged the guards, and now she can only listen.
+@ 0-1:3
+> Lady Macbeth comes in, alone.
+> The drink that knocked them out has made me brave. It put out their fire and lit mine. Listen! Quiet! That was only the owl. It's the night watchman who brings the grimmest good night of all. He's doing it now.
+t|quench'd|Put out, like a fire. It put the guards to sleep.
+p|fatal bellman|The owl's cry was said to mean that somebody would die. A bellman also rang a bell for prisoners on the night before they were hanged.
+w|He is about it|"He's doing it at this moment." She won't name it.
+@ 1:4-7
+> The doors are open, and the drunken servants are snoring when they should be on guard. I put something in their drinks. It was so strong that life and death are fighting over them.
+t|surfeited grooms|Servants who have had far too much. A groom here is any servant, not a man at his wedding.
+j|mock their charge|Their job is to guard the king. Their snoring makes a joke of it.
+o|possets|A bedtime drink of hot milk with ale or wine.
+@ 2-3
+> Macbeth: (offstage) Who's there? Hello?
+> Lady Macbeth: Oh no. I'm afraid that they've woken up and it isn't done. If we try it and fail, we're ruined. Listen! I put their daggers out ready for him. He couldn't have missed them. If he hadn't looked like my father while he was asleep, I'd have done it myself.
+w|The attempt and not the deed|"Trying it, and not finishing it."
+t|Confounds|Ruins, destroys.
+?|She couldn't do it?|She says so. Last night she asked the spirits to fill her with cruelty and boasted about what she could do to her own baby. Then she stood over an old man asleep, thought of her father, and couldn't. She isn't as hard as she wants to be. This is the first crack, and it's easy to miss, because she says it so fast.
+@ 4-11
+> Macbeth comes in.
+> Lady Macbeth: My husband!
+> Macbeth: I've done it. Didn't you hear a noise?
+> Lady Macbeth: I heard the owl scream and the crickets. Didn't you say something?
+> Macbeth: When?
+> Lady Macbeth: Just now.
+> Macbeth: As I was coming down?
+> Lady Macbeth: Yes.
+w|I have done the deed|That's how we learn that the king is dead. Shakespeare doesn't show the murder. We only hear it from the bottom of the stairs, like her.
+b|crickets|Like the owl, a cricket in the house was thought to be a sign of death.
+j|When?|Four tiny lines, almost whispered. They're two frightened people in the dark, jumping at every sound. Read them out loud and fast and you'll feel it.
+@ 12-15
+> Macbeth: Listen! Who's sleeping in the second bedroom?
+> Lady Macbeth: Donalbain.
+> Macbeth: (looking at his hands) This is a miserable sight.
+> Lady Macbeth: It's silly to say that it's a miserable sight.
+b|Donalbain|The king's younger son.
+t|sorry|Sad, miserable. He means the blood on his hands. It isn't an apology.
+@ 16-19
+> Macbeth: One of them laughed in his sleep, and one shouted "Murder!" They woke each other up. I stood there and listened. But they said their prayers and went back to sleep.
+> Lady Macbeth: There are two of them sleeping in there.
+> Macbeth: One said "God bless us!" and the other said "Amen", as if they could see me with these executioner's hands. I listened to how scared they were, and when they said "God bless us", I couldn't say "Amen".
+> Lady Macbeth: Don't think about it so hard.
+b|two lodged together|unsure Probably the king's two sons, or a son and someone else. It could also be the two guards. |
+o|address'd them|Got themselves ready.
+p|hangman's hands|A hangman also had to cut up the bodies of traitors, so his hands would be covered in blood.
+w|Listening their fear|"Listening to their fear."
+@ 20-21
+> Macbeth: But why couldn't I say "Amen"? I needed a blessing more than anyone, and the word got stuck in my throat.
+> Lady Macbeth: We mustn't think about it like that. If we do, it'll drive us mad.
+o|wherefore|Why.
+?|Why does one word matter so much?|"Amen" is what you say to join in a prayer. He believes in God, and he has just found out that he can't pray. To him that's proof that he's cut off for good. She treats it like a silly worry. He's telling her that he has lost his soul.
+w|it will make us mad|She means it as "stop fussing". Remember that she said it.
+@ 22-23
+> Macbeth: I thought I heard a voice shout, "No more sleep! Macbeth is murdering sleep." Innocent sleep, that knits our tangled worries back together. Sleep, the end of each day, the bath after hard work, the ointment for sore minds, the main course at life's table...
+> Lady Macbeth: What are you talking about?
+p|ravell'd sleave|A tangled bunch of silk thread. Worry gets our minds in knots, and sleep untangles them. It sounds like a sleeve with a hole in it, and that picture works as well.
+t|second course|The main dish. In those days it came second.
+j|What do you mean?|He's in the middle of one of the most beautiful things ever written about sleep, and she cuts him off like someone with a job to finish.
+?|Why sleep?|He killed a man who was sleeping, and so he feels that he has killed sleep itself. People with a clear conscience sleep well. He's thinking that he never will again.
+@ 24
+> Macbeth: It kept shouting to the whole house, "No more sleep! Glamis has murdered sleep, so Cawdor will never sleep again. Macbeth will never sleep again."
+b|Glamis|All three names are him. The witches greeted him by these titles, and now the voice uses them. The gifts have turned into a curse.
+@ 25
+> Lady Macbeth: Who was it that shouted? My brave lord, you're letting your strength go slack when you think like a sick man. Go and get some water, and wash that dirty evidence off your hands. Why did you bring the daggers down here? They have to be found up there. Take them back, and smear blood on the servants.
+p|unbend|Loosen, like a bow with the string let off. He told her he'd "bend up" for this. Now he's gone slack.
+t|filthy witness|Evidence. The blood could give them away.
+j|Why did you bring these daggers|He has been waving them about this whole time, and she's only just noticed. The one simple part of the plan was to leave them with the guards.
+@ 26-27
+> Macbeth: I'm not going back. I'm afraid to think about what I've done. I don't dare look at it again.
+> Lady Macbeth: You weak man! Give me the daggers. Sleeping people and dead people are only like pictures. Only children are scared of a painting of the devil. If he's still bleeding, I'll paint the servants' faces with it. It has to look as if they did it.
+> She goes out. Someone knocks.
+o|Infirm|Weak.
+j|gild|Paint with gold. People called blood "golden". It's also a grim pun: she'll gild them so that they carry the guilt.
+?|What's the difference between them?|She thinks that this is a problem of evidence: move the daggers, wash your hands, go to bed. He knows it's a problem of what he is now. She's right about tonight.
+@ 28
+> Macbeth: Where's that knocking coming from? What's wrong with me, when every noise scares me? Whose hands are these? They're tearing my eyes out. Could all the water in the sea wash this blood off my hand? No. My hand would turn all the seas red instead. It would make the green water one solid red.
+o|Whence|From where.
+o|appals|Terrifies. It also means "turns pale".
+b|Neptune|The Roman god of the sea.
+o|multitudinous|Huge and many.
+o|incarnadine|Turn blood red. After two giant words, he says the same thing again in the plainest ones he can: "making the green one red".
+w|the green one red|"The green sea all one red."
+@ 29-30
+> Lady Macbeth comes back.
+> Lady Macbeth: My hands are the same color as yours now, but I'd be ashamed to have a heart as white as yours. I hear knocking at the south gate. Let's go to our room. A little water will clear us of this. See how easy it is! You've lost your nerve. Listen, more knocking. Put on your dressing gown, in case we get called and people see that we've been up. Don't stand there so lost in your thoughts.
+p|heart so white|White for fear. A coward's heart was supposed to have no blood in it.
+w|A little water clears us of this deed|Set this beside what he just said. He thinks that the whole ocean couldn't do it. She thinks that a bowl will do. Remember this line.
+w|Your constancy|"Your courage has walked off and left you alone."
+t|nightgown|A dressing gown. They need to look as if they've just got out of bed.
+t|watchers|People who have stayed awake.
+@ 31
+> Macbeth: If I have to face what I did, I'd rather not know who I am. Wake Duncan up with your knocking! I wish you could!
+> They leave.
+w|To know my deed|"If I must understand what I've done, it would be better to lose touch with myself."
+?|Does he regret it?|Yes, completely, about ten minutes too late. His last words in the scene are a wish that the dead man would wake up. Whoever says that Macbeth is just a monster should read this page.
+EXPLAIN|Macbeth has killed the king, and it breaks him. He couldn't say "Amen", and he heard a voice saying that he'd never sleep again. He even brought the daggers downstairs by mistake. His wife takes them back, tells him that a little water will fix it, and pulls him off to bed as somebody starts knocking at the gate.
+== 2.3
+WHERE|a|The same.|b|The same|The same place as the scene before: the yard of Macbeth's castle, at Inverness.
+WHO|The porter, who looks after the castle gate and is still drunk. Then two lords, Macduff and Lennox. In the end, nearly everyone in the castle.
+WANT|The porter wants to be left alone, and then he wants a tip. Macduff has come to wake the king. Macbeth and his wife need to look surprised.
+BEFORE|The king is dead upstairs, and only two people know it. They've gone to wash. The knocking at the gate hasn't stopped.
+@ 0
+> Knocking offstage. The porter comes on.
+b|Knocking within|The same knocking ended the last scene, and it terrified Macbeth. Now the same sound becomes a comedy routine.
+@ 1~Here's a knocking indeed
+> That's some knocking! If you were the man on the gate of hell, you'd be turning that key all day.
+j|porter of hell-gate|This starts the game. He's hung over and bored, so he pretends to be the doorman of hell and lets sinners in one by one. The joke we get and he doesn't: there has just been a murder in the house. He is guarding a kind of hell.
+t|old|Plenty of. He'd have plenty of key turning to do, because so many people go to hell.
+?|Why put a comedian right after a murder?|For three reasons. You need to breathe after the killing. It also stretches the suspense, because someone is about to find the body and this man won't hurry up. And jokes feel darker when you know what's upstairs. In simple terms, it's called comic relief, but here it makes things worse as well as lighter.
+@ 1~[Knocking within.] Knock, knock, knock! Who's there, i' the name
+> Knock, knock, knock! Who's there, in the devil's name? It's a farmer who hanged himself because the harvest was going to be good. You're just in time! I hope you brought plenty of handkerchiefs. You'll be sweating for it here.
+j|Knock, knock, knock!|He's playing both parts, the knocker and the doorman. It looks like a modern knock-knock joke, but it isn't one, because there's no punch line on a name. Shakespeare probably didn't invent the phrase either. It's in a play by Ben Jonson from around 1597, some years before this one.
+b|Beelzebub|One of the chief devils.
+j|a farmer|The first sinner. This farmer stored up his grain and waited for a bad harvest, so that he could sell it to hungry people at a high price. Then it looked like a good year, prices were going to fall, and he was ruined. He's in hell for greed, and for killing himself.
+t|plenty|A big harvest. Good news for everyone but him.
+o|come in time|You've come at a good moment.
+t|napkins|Handkerchiefs, to wipe off the sweat.
+o|enow|Enough.
+j|sweat|Two meanings: hell is hot, and he's going to suffer for what he did.
+@ 1~[Knocking within.] Knock, knock! Who's there, in the other
+> Knock, knock! Who's there, in the name of... that other devil? My word, it's a double-talker. He could swear an oath on one side of the scales, and then swear the opposite on the other. He committed plenty of treason for God's sake, but he couldn't double-talk his way into heaven. Come on in, double-talker.
+j|the other devil's name|He seems to have forgotten what the other devil is called. He's drunk.
+o|Faith|"By my faith." It's a mild oath, like "honestly" or "my word".
+b|equivocator|Someone who misleads you without quite telling a lie. In 1606 this was a hot topic. A priest, Henry Garnet, was tried over the Gunpowder Plot, a plan to blow up the king and Parliament. He defended giving misleading answers under oath to protect people, and he was hanged. Most scholars think this joke is about him. One of his false names was "Farmer", so the first joke may be about him too.
+p|both the scales|Like the scales that Justice holds. He could put a true-sounding oath on each side, so whichever way things tipped, he was covered.
+b|treason enough for God's sake|He betrayed his king and said that he did it for his religion.
+j|could not equivocate to heaven|You can fool a judge with clever wording, but you can't fool God.
+?|Is this just a joke about the news?|It started as one. It also names what the play is about. The witches do the same kind of thing: what they say is true, and it still misleads. A drunk man at a gate explains the plot, and nobody is listening. Keep the word "equivocate" in mind.
+@ 1~[Knocking within.] Knock, knock, knock! Who's there? Faith
+> Knock, knock, knock! Who's there? Why, it's an English tailor, sent here for stealing cloth out of a pair of French breeches. Come in, tailor. You can heat up your iron here.
+j|an English tailor|The third sinner. Tailors were a favorite target. You gave them the cloth, and people always suspected them of keeping some of it.
+t|French hose|unsure Breeches, a kind of short trousers. Explanations differ. Either they were so baggy that nobody would miss the stolen cloth, or they were so tight that only a master thief could steal any. |
+j|roast your goose|A "goose" was a tailor's heavy iron, named for its handle, which is shaped like a goose's neck. Hell is hot enough to heat it. It isn't our phrase "your goose is cooked", which seems to be much later.
+@ 1~[Knocking within.] Knock, knock; never at quiet!
+> Knock, knock. No peace at all! And what are you? But it's too cold here to be hell. I'm done playing the devil's doorman. I was going to let in someone from every job, all the people who take the pretty path to the fire that never goes out. Coming, coming! And please, don't forget the porter. (He opens the gate.)
+o|never at quiet|Never any peace.
+j|too cold for hell|The game falls apart, because he's standing in a freezing Scottish castle before dawn.
+j|devil-porter it|He turns "devil's porter" into a verb. "I won't devil-porter anymore."
+p|primrose way|A path lined with pretty flowers. The road to hell is pleasant, and that's why people take it. Shakespeare liked this picture and used it in Hamlet too.
+t|bonfire|A huge fire. Here it's a cheerful word for hell.
+t|remember the porter|Give me a tip. He's holding out his hand to the noblemen he just kept standing in the cold. The actor may well have held it out to the audience too.
+@ 2-5
+> Macduff and Lennox come in.
+> Macduff: Did you go to bed so late, my friend, that you're still lying there now?
+> Porter: To be honest, sir, we were drinking until about three in the morning. And drink, sir, gives you three things.
+> Macduff: And what three things are those?
+o|carousing|Drinking and partying.
+b|the second cock|The second time the rooster crowed, which people put at about three in the morning.
+o|provoker|Something that causes or stirs up.
+b|What three things|Macduff is feeding him the line. He's playing along, like the straight man in a comedy act.
+@ 6~Marry, sir, nose-painting
+> Well, sir: a red nose, sleep, and the need to pee. As for sex, it gives you that and takes it away. It gives you the wish to, but not the ability.
+t|Marry|Nothing to do with weddings. It's a worn-down form of "by the Virgin Mary", and it just means "well" or "indeed".
+j|nose-painting|Heavy drinkers get red noses, so drink is a painter.
+o|Lechery|Lust.
+j|the performance|Drink makes a man want sex, and then leaves him unable to get an erection. The whole speech from here on is about that one fact.
+@ 6~therefore, much drink
+> So you could say that drink plays a double game with a man's lust. It builds him up and ruins him. It urges him on and pulls him back. It talks him into it and then discourages him. It gets him up and then lets him down. In the end it tricks him to sleep, lays him out flat, and leaves him there.
+j|an equivocator with lechery|Back to his favorite word. Drink says yes and no at once, exactly like the double-talker he let into hell.
+j|makes him stand to|The rudest line. On the surface, "stand to" is a soldier's order, to stand ready and fight. Underneath, it's about getting an erection and losing it.
+j|giving him the lie|At least two meanings. To "give someone the lie" was to call him a liar. Drink also makes him lie down. Some editors hear a third one: "lye" could mean urine, which is one of the three things on his list.
+?|Is this only a dirty joke?|It's a very good dirty joke, but listen to it again with Macbeth in mind. Something fills a man with desire, eggs him on, and then leaves him with nothing. That's drink and lust. It's also the witches and Macbeth.
+@ 7-8
+> Macduff: I think drink laid you out flat last night.
+> Porter: It did, sir. It got me right by the throat. But I paid it back. I was too strong for it, I think. It got me off my feet a few times, but I managed to throw it. Or throw it up.
+j|gave thee the lie|Macduff joins in. Drink called you a liar, and it put you on your back.
+j|i' the very throat|To say that a man "lied in his throat" was the worst way to call him a liar. The throat is also where the drink went down.
+o|requited|Paid back.
+j|took up my legs|He describes being drunk as a wrestling match. Drink grabbed his legs, which means that he couldn't stand.
+t|made a shift|Managed. "I found a way."
+j|cast him|The punch line. In wrestling, to "cast" someone is to throw him to the ground. It also means to vomit. He won the match by throwing up.
+@ 9-11
+> Macduff: Is your master awake? (Macbeth comes on.) Our knocking has woken him. Here he comes.
+o|stirring|Awake and moving about.
+?|Why does the laughter stop here?|Because Macbeth walks in. Macduff assumes that the knocking woke him. We know he never went to bed. Everything Macduff says from here is polite and ordinary, and all of it is horrible, because the king is lying dead upstairs.
+@ 12-17
+> Lennox: Good morning, sir.
+> Macbeth: Good morning to you both.
+> Macduff: Is the king awake yet, my lord?
+> Macbeth: Not yet.
+> Macduff: He told me to wake him early. I'm nearly late.
+> Macbeth: I'll take you to him.
+o|Good morrow|Good morning.
+j|Not yet|Two words, and he keeps his face straight.
+t|timely|Early.
+@ 18-20
+> Macduff: I know that you're glad to do it, but it's still a bother for you.
+> Macbeth: Work we enjoy doesn't feel like work. This is the door.
+> Macduff: I'll go in, then. That's the job he gave me.
+> Macduff goes into the king's room.
+t|physics|Cures. It's the old word for medicine, not the science.
+j|This is the door|He stops there. He can't make himself open it.
+t|limited|Appointed, given to him.
+@ 21-22
+> Lennox: Is the king leaving today?
+> Macbeth: Yes. That was his plan.
+j|he did appoint so|He starts to say "He does", and then changes it to "that was the plan". It's a tiny slip.
+@ 23-25
+> Lennox: It was a wild night. Our chimneys were blown down where we were sleeping. People say that they heard weeping in the air, and strange death screams, and terrible voices warning of fires and chaos to come. The owl hooted all night long. Some say that the earth had a fever and shook.
+> Macbeth: It was a rough night.
+> Lennox: I'm young, but I can't remember another one like it.
+t|combustion|Fire and uproar.
+o|obscure bird|The bird of darkness, the owl again.
+j|'Twas a rough night|Lennox gives him eight lines about storms, screams and earthquakes. Macbeth's answer is one of the great understatements in theater. Audiences usually laugh, nervously.
+?|Does the weather really know?|In this play it does. People in 1606 believed that the king was part of the order of nature, so killing him would shake everything else. Even if you don't believe it, it gives you the feeling that the whole world has heard.
+@ 26-29
+> Macduff comes back.
+> Macduff: Horror, horror, horror! There are no words for it, and no mind can take it in.
+> Macbeth and Lennox: What's wrong?
+> Macduff: Chaos has made its greatest work. A murderer has broken into God's own temple and stolen the life out of it.
+w|Tongue nor heart|"Neither the tongue can say it nor the heart can believe it."
+t|Confusion|Destruction.
+o|sacrilegious|Against God. It's the word for robbing a church.
+p|anointed temple|He mixes two pictures from the Bible. A king was "anointed", touched with holy oil when he was crowned. The body was also called a temple. So killing a king is like smashing up a church.
+@ 30-32
+> Macbeth: What are you saying? The life?
+> Lennox: Do you mean the king?
+> Macduff: Go into the room and see something that will blind you. Don't ask me to describe it. Look, and then say it yourselves. (Macbeth and Lennox go in.) Wake up, wake up! Ring the alarm bell! Murder and treason! Banquo, Donalbain, Malcolm, wake up! Shake off your soft sleep, which only looks like death, and see the real thing. Get up and see what the end of the world looks like! Malcolm, Banquo, rise up as if from your graves, and walk like ghosts to match this horror! Ring the bell!
+b|Gorgon|A monster in Greek myth, like Medusa. If you looked at her, you turned to stone.
+p|downy sleep|Soft, like feathers.
+p|death's counterfeit|A copy of death. Remember Lady Macbeth saying that sleeping people and dead people "are but as pictures".
+b|great doom's image|A picture of Judgment Day, when the dead were supposed to get up out of their graves. That's why he tells them to rise like spirits.
+t|countenance|Fit in with, or face up to.
+@ 33-35
+> A bell rings. Lady Macbeth comes in.
+> Lady Macbeth: What's going on? Why is that awful trumpet calling everyone in the house out of bed? Tell me!
+> Macduff: Oh, gentle lady, you mustn't hear it from me. If I told a woman, the words would kill her on the spot.
+p|trumpet calls to parley|A trumpet that calls two armies out to talk. She means the bell.
+j|O gentle lady|He's protecting a delicate woman from hearing about a murder. She smeared the blood on the guards herself.
+t|repetition|Telling it, reporting it.
+@ 36-39
+> Banquo comes in.
+> Macduff: Oh Banquo, Banquo! Our king has been murdered.
+> Lady Macbeth: How terrible! What, in our house?
+> Banquo: It would be too cruel anywhere. Dear Duff, please take it back. Tell me that it isn't true.
+j|What, in our house?|It's nearly the wrong thing to say. A king is dead, and she's thinking about how it looks. Banquo's answer may be a gentle slap.
+o|prithee|Please.
+@ 40-41
+> Macbeth and Lennox come back with Ross.
+> Macbeth: If I'd died an hour before this, I'd have had a happy life. From now on, nothing in human life matters. It's all toys. Honor and goodness are dead. The wine of life has been poured out, and only the muck at the bottom is left in the cellar.
+t|chance|Event, thing that happened.
+o|mortality|Human life.
+o|lees|The muddy bits left at the bottom of a wine barrel.
+j|vault|The wine cellar, and also the sky over our heads. All that's left under heaven is the dregs.
+?|Is he lying here?|This is the clever part. He's acting, to look innocent. But every word is also true for him. His life would have been a happy one if he'd died before this. For once his fake speech and his real feelings are the same.
+@ 42-46
+> Malcolm and Donalbain come in.
+> Donalbain: What's wrong?
+> Macbeth: You are, and you don't know it. The spring that your blood comes from has dried up.
+> Macduff: Your father the king has been murdered.
+> Malcolm: Oh! Who did it?
+o|amiss|Wrong. "What's wrong?" "Something is wrong with you."
+p|fountain of your blood|He means their father. It's a fancy way to say it, and nobody understands. Macduff has to tell them in five plain words.
+@ 47
+> Lennox: It looks as if his guards did it. Their hands and faces were covered in blood, and so were their daggers. We found them on their pillows, not even wiped. They stared at us as if they were out of their minds. Nobody should have trusted them with a life.
+p|badged|Marked with blood, as servants were marked with a badge to show who they worked for.
+j|unwiped we found|What murderer puts the bloody knife on his own pillow and goes to sleep? Lennox says "as it seem'd", so perhaps he's wondering too.
+t|distracted|Out of their minds, confused. They were still drugged.
+@ 48-49
+> Macbeth: Oh, but now I'm sorry that I was so angry and killed them.
+> Macduff: Why did you do that?
+j|I did kill them|He slips it in as if he were ashamed of his temper. The two men who might have said "we were drugged" can't say anything now.
+o|Wherefore|Why. Macduff is the only person who asks.
+@ 50
+> Macbeth: Who can be wise and shocked, calm and furious, loyal and cool, all at the same moment? Nobody. My love for him ran faster than my good sense. There was Duncan, his silver skin covered in lines of golden blood. His wounds were like a hole in a wall that ruin could march in through. And there were the murderers, dyed in the color of their work, and their daggers dressed in blood. Who could have held back, if he had a heart to love the king and the courage to show it?
+t|expedition|Speed. It ran ahead of reason, which makes you pause.
+p|silver skin laced|He describes the body like a rich coat: silver cloth with gold trimming. It's too pretty. He's trying too hard.
+p|breach in nature|A breach is a hole that an enemy makes in a city wall.
+p|breech'd with gore|The daggers were wearing breeches, short trousers, made of blood. It's a very strange picture.
+?|Was killing the guards part of the plan?|No. The plan was only to blame them. He made this up on his own, and it's his second crime. It gets rid of two witnesses, but it makes Macduff ask a question.
+@ 51-52
+> Lady Macbeth: Help me away from here!
+> Macduff: Look after the lady.
+?|Does she really faint?|Shakespeare doesn't say. She may be faking it, because her husband is talking too much and someone has to stop him. Or it may be real: she's just heard about two more deaths that weren't in the plan. Actors play it both ways, and either one works.
+@ 53-55
+> Malcolm: (to Donalbain) Why are we keeping quiet? This concerns us more than anyone.
+> Donalbain: (to Malcolm) What can we say here? Our death may be hiding in any little hole, ready to jump out at us. Let's get away. We haven't even started to cry yet.
+> Malcolm: (to Donalbain) And our grief hasn't started to move yet, either.
+t|argument|Subject, matter. It's their father, so they should be the ones to speak.
+p|auger-hole|A tiny hole made with a drill. Danger could be hiding anywhere.
+w|Upon the foot of motion|"Ready to move." Their sorrow is still too fresh to show or to act on.
+@ 56-58
+> Banquo: Look after the lady. (She's carried out.) When we've put some clothes on, because we'll catch cold standing here half dressed, let's meet and look into this bloody business. We're all shaken by fears and doubts. I put myself in God's hands, and from there I'll fight whatever secret plan is behind this treason.
+> Macduff: So will I.
+> Everyone: So will we all.
+j|naked frailties|Our weak bare bodies. They've all jumped out of bed, so they really are half naked. He also means that they've all shown their feelings.
+t|scruples|Doubts.
+w|undivulged pretence|"The secret plan that hasn't been uncovered." He doesn't believe that it was only two drunk servants.
+@ 59-60
+> Macbeth: Let's get dressed quickly and meet in the hall.
+> Everyone: Agreed.
+> Everybody leaves except Malcolm and Donalbain.
+w|put on manly readiness|"Get dressed", and also "pull ourselves together".
+@ 61-62
+> Malcolm: What are you going to do? Let's not stay with them. A false man finds it easy to show a sorrow that he doesn't feel. I'm going to England.
+> Donalbain: And I'm going to Ireland. We'll be safer if we split up. Here, there are daggers behind people's smiles. The closer someone is to us by blood, the more likely he is to spill ours.
+o|consort|Keep company.
+t|office|Job, thing to do.
+p|daggers in men's smiles|He has never heard about the dagger in the air, or about "look like the innocent flower". He's guessed it anyway.
+w|the near in blood|"The nearer the relative, the nearer to murder." Macbeth is their father's cousin. They may already suspect him.
+@ 63
+> Malcolm: The murderer's arrow hasn't finished flying, and the safest thing is not to be standing where it lands. So let's get on our horses. Never mind polite goodbyes. We should just slip away. There's nothing wrong with stealing off when nobody here has any mercy.
+p|murderous shaft|An arrow. One king is dead, and his sons are next in line.
+t|dainty|Fussy, too polite.
+j|steals itself|A play on words. To "steal away" is to sneak off, and it's the only kind of theft that's allowed.
+?|Is it smart to run?|It keeps them alive. It also makes them look guilty, and it leaves the throne empty. You can see how Macbeth might enjoy that.
+EXPLAIN|A drunk doorman pretends to guard the gate of hell and tells rude jokes. Then Macduff goes to wake the king and finds him murdered. Macbeth acts shocked and admits that he has killed the two guards in a rage, his wife faints or pretends to, and the king's two sons don't trust anyone, so they run away.
+
+== 2.4
+WHERE|a|Outside Macbeth’s castle.
+WHO|Ross and an old man. Then Macduff.
+WANT|To make sense of what has happened.
+BEFORE|It's not long afterward. The king has been found dead, and his sons have disappeared.
+@ 0-1
+> Old Man: I can remember seventy years clearly. In all that time I've seen terrible hours and strange things, but this awful night has made everything I knew before look like nothing.
+b|Threescore and ten|Seventy. A score is twenty. In the Bible, seventy years is the length of a human life, so he speaks for all of living memory.
+t|sore|Severe, terrible.
+w|trifled former knowings|"Made all my earlier experiences look like trifles."
+?|Who is this old man?|Nobody. He has no name and he never comes back. He's there so that we can hear what ordinary people think.
+@ 2
+> Ross: Yes, good old man. You can see that the sky is upset by what men do, and it's frowning on this bloody stage. By the clock it's daytime, but the dark is choking the sun. Is night stronger now, or is day ashamed? Why is the earth buried in darkness when it should be kissed by the light?
+j|bloody stage|The world is a theater. The actor could look up as he said it, because the roof over the stage was painted with stars and called "the heavens".
+p|travelling lamp|The sun, which travels across the sky.
+o|predominance|Power over the other. It's a word from astrology.
+p|entomb|Bury. It's dark at noon, as if the earth were in its grave.
+@ 3
+> Old Man: It isn't natural, just like the murder. Last Tuesday a falcon was flying proudly at its highest point, and an owl that eats mice attacked it and killed it.
+o|towering|Climbing in circles, high up. It's a hunter's word.
+p|a mousing owl|A falcon is a king's bird. An owl hunts mice near the ground. So something low has killed something high, against the order of nature. He may not know how exact that is.
+@ 4-6:1
+> Ross: And here's a thing that's strange but true. Duncan's horses, beautiful and fast, the best of their kind, went wild, broke out of their stables and fought against everyone, as if they wanted war with human beings.
+> Old Man: They say that the horses ate each other.
+> Ross: They did. I saw it with my own eyes, and I couldn't believe it. Here comes good Macduff.
+t|minions|Favorites, darlings.
+o|Contending|Fighting.
+t|eat|Ate. It was an old past form, said like "et".
+?|Are we meant to believe this?|Yes, in the world of the play. When the king is killed, everything that should obey stops obeying. Day is dark, small birds kill great ones, and horses turn on people and on each other.
+@ 7-11
+> Macduff comes in.
+> Ross: How are things going now, sir?
+> Macduff: Can't you see?
+> Ross: Do they know who did this terrible thing?
+> Macduff: The men that Macbeth killed.
+j|Why, see you not?|It's short and sour. Macduff isn't happy, and he doesn't want to say why.
+w|Those that Macbeth hath slain|He gives the official story. He doesn't say that he believes it, and he reminds us who made sure that they can't answer.
+@ 12-13
+> Ross: What a terrible day! What did they hope to get out of it?
+> Macduff: Somebody paid them. Malcolm and Donalbain, the king's two sons, have slipped away and run, so people suspect them.
+t|pretend|Intend, hope for.
+o|suborn'd|Bribed to do something wrong.
+@ 14
+> Ross: That's against nature too! Stupid, wasteful ambition, that eats up the very thing that keeps it alive! Then it's most likely that Macbeth will be king.
+t|Thriftless|Wasteful.
+p|ravin up|Gobble down, like a starving animal. He means a son who kills his own father. The line fits someone else better.
+o|sovereignty|The position of king.
+@ 15-17
+> Macduff: He's been chosen already, and he's gone to Scone to be crowned.
+> Ross: Where is Duncan's body?
+> Macduff: They've taken it to Colmekill, the holy place where the kings before him are buried.
+b|Scone|The place near Perth where Scottish kings were crowned. Say "Skoon". It has nothing to do with the thing you eat with jam.
+o|invested|Dressed in the robes of a king and crowned.
+b|Colmekill|The island of Iona, off Scotland's west coast. Many early Scottish kings were said to be buried there.
+?|Why was it so easy?|The king's sons ran, so they look guilty. Macbeth is the king's cousin and the hero of the war. Nobody had to be forced. The witches said "king hereafter", and hardly any time has gone by.
+@ 18-21
+> Ross: Are you going to Scone?
+> Macduff: No, cousin. I'm going home to Fife.
+> Ross: Well, I'm going.
+> Macduff: Then I hope you see things done well there. Goodbye. Let's hope that our old clothes don't turn out more comfortable than our new ones!
+b|I'll to Fife|Fife is Macduff's own land. He isn't going to see the new king crowned. To miss it is a quiet insult, and everybody will notice.
+o|adieu|Goodbye, in French.
+p|our old robes|It's the clothes picture again. "I hope that the new king doesn't fit us worse than the old one did."
+@ 22-23
+> Ross: Goodbye, old father.
+> Old Man: God's blessing go with you, and with everyone who wants to turn bad into good and enemies into friends!
+o|benison|Blessing.
+?|Which side is Ross on?|It's hard to tell. He talks as if he's shocked, and then he goes to the party. Watch him. He gets on with everyone.
+EXPLAIN|An old man and Ross talk about how strange nature has become: it's dark in the daytime, an owl has killed a falcon, and the king's horses ate each other. Macduff tells them the official story, that the king's sons paid the guards to do it. Macbeth is about to be crowned, and Macduff chooses not to go.
