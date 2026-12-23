@@ -921,5 +921,17 @@
       "alt": "Sixty-second clock dial divided into four 15-second outdoor observing steps: 0–15 sec The Ground, 15–30 sec Low & Overhead, 30–45 sec High & Far, and 45–60 sec The Trend.",
       "caption": "Write one line in your log. Tomorrow, look again."
     }
+  },
+  "chapter-20": {
+    "Visual Spread 20.2: From Outlook to Warning": {
+      "image": "chapter-20-01-from-outlook-to-warning.webp",
+      "alt": "Horizontal alert funnel narrowing left to right from 1. Outlook (days ahead, multi-state region, 5-level risk bar) to 2. Watch (hours ahead, several counties, get ready) to 3. Warning (minutes ahead/now, single town, act now), with a side box for Advisory and five example pairs across the bottom.",
+      "caption": "Watch: get ready. Warning: go."
+    },
+    "Visual Spread 20.7: The Weather Watcher's Ten Rules": {
+      "image": "chapter-20-02-weather-watchers-ten-rules.webp",
+      "alt": "Framed two-column poster of the Weather Watcher's Ten Rules, each paired with a matte-gouache icon: 1. Look up every day, 2. Write it down, 3. Watch the trend, not the moment, 4. Look upwind, 5. Use more than one source, 6. Know how likely, and how bad, 7. A watch means get ready; a warning means go, 8. When thunder roars, go indoors, 9. Turn around, don't drown, and 10. Keep score, and keep wondering.",
+      "caption": "Wonder keeps you looking up; doubt keeps you honest."
+    }
   }
 }
