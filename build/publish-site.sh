@@ -50,6 +50,7 @@ cp -R subjects/orbit/. docs/orbit/
 python3 subjects/macbeth/source/build.py
 mkdir -p docs/macbeth
 cp -R subjects/macbeth/dist/. docs/macbeth/
+python3 subjects/shakespeare/publish.py docs/shakespeare
 mkdir -p docs/vocabulary-myths
 # Built with "sh subjects/vocabulary-myths/source/build.sh" (needs Node).
 cp -R subjects/vocabulary-myths/site/. docs/vocabulary-myths/

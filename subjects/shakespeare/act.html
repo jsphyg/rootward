@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}, Act {{ACT}} · Atlas</title>
+<meta name="description" content="Act {{ACT}} of Shakespeare's {{TITLE}} with a plain version beside every line and notes on the words, jokes and situations.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../play.css">
+</head>
+<body data-mode="full" data-play="{{SLUG}}">
+<div class="wrap crumbs"><a href="../../">Atlas</a> / <a href="../">Shakespeare</a> / <a href="./">{{TITLE}}</a></div>
+<div class="wrap acthead"><h1>Act {{WORD}}</h1>
+<details class="box"><summary>What the underlines mean</summary><div class="key">
+<p><b class="k-o n0">Dotted blue</b> is an old word, or a sentence in a strange order.</p>
+<p><b class="k-t n0">Dashed orange</b> is a trap. You know the word, but it meant something else then.</p>
+<p><b class="k-j n0">Solid green</b> is a joke, a pun or an insult.</p>
+<p><b class="k-p n0">Thin pink</b> is a picture he is painting, or some background.</p></div></details></div>
+<div class="bar"><div class="wrap"><nav aria-label="Scenes">{{NAV}}</nav>
+<div class="mode" role="group" aria-label="How much help"><button data-m="full">All the help</button><button data-m="notes">Notes only</button><button data-m="play">Just the play</button></div></div></div>
+<main class="wrap" id="text">
+{{SCENES}}
+{{RECAP}}
+<div class="next">{{NEXT}}</div>
+</main>
+<div id="pop" role="dialog" tabindex="-1" aria-label="Note" hidden></div>
+<script>window.NOTES={{NOTES}};</script>
+<script src="../play.js"></script>
+</body>
+</html>

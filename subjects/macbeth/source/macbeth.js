@@ -15,7 +15,10 @@ function show(i){shut();const t=terms[i];if(!t)return;cur=i;t.classList.add('on'
  pop.hidden=false;pop.scrollTop=0;
  const r=t.getBoundingClientRect(),low=phone.matches?innerHeight-pop.offsetHeight-14:innerHeight-20;
  if(r.bottom>low||r.top<120)scrollBy({top:r.bottom>low&&phone.matches?r.bottom-low:r.top-innerHeight*.35,behavior:'instant'});
- place();$('#pv').onclick=()=>show(i-1);$('#nx').onclick=()=>show(i+1);$('#cl').onclick=()=>shut(true)}
+ place();
+ /* the keyboard follows the note: into the window, along with Previous and Next, and back to the word on closing */
+ const go=(id,d)=>{$(id).onclick=()=>{show(i+d);const b=$(id);b.hidden?pop.focus({preventScroll:true}):b.focus({preventScroll:true})}};
+ pop.focus({preventScroll:true});go('#pv',-1);go('#nx',1);$('#cl').onclick=()=>shut(true)}
 terms.forEach(t=>{t.setAttribute('aria-haspopup','dialog');t.setAttribute('aria-expanded','false')});
 const off=()=>document.body.dataset.mode==='play';
 document.addEventListener('click',e=>{const t=e.target.closest('.n');if(t&&!off()){const i=terms.indexOf(t);i===cur?shut():show(i)}else if(e.target.isConnected&&!pop.contains(e.target))shut();
