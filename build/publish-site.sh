@@ -42,6 +42,9 @@ mkdir -p docs/focus-timer
 cp -R subjects/focus-timer/. docs/focus-timer/
 mkdir -p docs/motion-chimes
 cp -R subjects/motion-chimes/. docs/motion-chimes/
+mkdir -p docs/orbit
+# Built from jsphyg/orbit-calculator with "python3 pack.py"; copy assets/ here to update.
+cp -R subjects/orbit/. docs/orbit/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."
