@@ -149,7 +149,7 @@ function chime(cell,strength,delay=0){
 const video=$('v'),fx=$('fx'),g=fx.getContext('2d');
 const small=document.createElement('canvas');small.width=W;small.height=H;
 const sg=small.getContext('2d',{willReadFrequently:true});
-let fileUrl=null,stream=null,prev=null,timer=0,rings=[],started=0,lock=null,busyStarting=false;
+let fileUrl=null,stream=null,prev=null,timer=0,rings=[],started=0,lock=null,busyStarting=false,turn=0;   // a newer choice of picture cancels an older one still opening
 window.stats={frames:0,notes:0,shaky:0};
 const say=t=>{$('msg').textContent=t;$('msg').hidden=!t;};
 
@@ -198,12 +198,15 @@ function stop(){
 }
 async function start(){
   if(busyStarting)return;busyStarting=true;
+  const mine=++turn;
   try{
     audio();                            // must happen on the tap, before any waiting
     chime(10,0.6);chime(12,0.5,0.25);   // hello notes, so you know sound works
     $('why').hidden=true;
     say('Asking for the camera...');
-    stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:640},height:{ideal:480}}});
+    const cam=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:640},height:{ideal:480}}});
+    if(mine!==turn){cam.getTracks().forEach(t=>t.stop());return;}
+    stream=cam;
     video.srcObject=stream;await video.play();
     started=performance.now()/1000;prev=null;
     say('Getting ready...');
@@ -211,10 +214,11 @@ async function start(){
     timer=setInterval(frame,80);
     keepAwake();
   }catch(e){
+    if(mine!==turn)return;
     if(stream)stop();
     say(e.name==='NotFoundError'?'No camera was found on this device.':'The camera did not open. See below.');
     explain(e);
-  }finally{busyStarting=false;}
+  }finally{if(mine===turn)busyStarting=false;}
 }
 // say what the phone answered, so the cause can be found
 async function explain(e){
@@ -225,16 +229,18 @@ async function explain(e){
 }
 async function playFile(file){
   if(stream)stop();
+  const mine=++turn;busyStarting=false;
   try{
     audio();chime(10,0.6);
     fileUrl=URL.createObjectURL(file);
     video.muted=true;video.loop=true;video.src=fileUrl;await video.play();
+    if(mine!==turn)return;
     stream={getTracks:()=>[]};started=performance.now()/1000-1;prev=null;
     say('');$('why').hidden=true;
     $('go').textContent='Stop';$('go').className='on';
     timer=setInterval(frame,80);
     keepAwake();
-  }catch(e){stop();say('That video would not play. Try another one.');}
+  }catch(e){if(mine!==turn)return;stop();say('That video would not play. Try another one.');}
 }
 $('file').onchange=()=>{const f=$('file').files[0];$('file').value='';if(f)playFile(f);};
 $('go').onclick=()=>stream?stop():start();
