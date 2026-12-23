@@ -24,6 +24,7 @@ video{object-fit:cover;transform:scaleX(-1);opacity:.28}
 <button id="cam">Start camera</button>
 <button id="mode">MODE: LANES</button><button id="teach" hidden>TEACH MY HAND</button><button id="snap"></button><button id="glide"></button><button id="scale"></button><button id="key"></button><button id="range"></button><button id="wave"></button>
 </header>
+<div id="credit" hidden style="padding:0 10px 4px;font-size:12px;opacity:.75">Inspired by Carolina Eyck's hand technique. Not made or endorsed by her.</div>
 <div id="msg" role="status">Drag a finger or mouse in the box to play. Or tap Start camera and use your hand.</div>
 <div id="stage"><video id="video" playsinline muted></video><canvas id="c"></canvas></div>
 <script>
@@ -171,6 +172,7 @@ $('teach').onclick=teach;
 $('mode').onclick=()=>{
   positions=!positions;if(teaching)stopTeaching('Teaching stopped.');end();
   $('mode').textContent=positions?'MODE: POSITIONS':'MODE: LANES';
+  $('credit').hidden=!positions;
   $('teach').hidden=!positions;$('teach').textContent=templates?'RE-TEACH':'TEACH MY HAND';
   for(const k of ['snap','range'])$(k).hidden=positions;
   // Positions are steps of a major or minor scale; the other mode gets its own scale back.
