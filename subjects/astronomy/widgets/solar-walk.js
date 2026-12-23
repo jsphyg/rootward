@@ -37,7 +37,7 @@ LW.widget("solar-walk", function(el, lw, args){
         S.p = Math.min(1, S.p + dt/2.6); const e = S.p*S.p*(3 - 2*S.p); S.x = S.from + (S.to - S.from)*e;
         if(S.p >= 1){ S.crossed = Math.round((S.to - S.from)/VIEW); S.to = null; }
       } else if(S.pace && dt){
-        const n = next(S.x - .45), was = S.x; S.x = Math.min(END, S.x + S.pace*dt);
+        const n = P.find(p => p.x > S.x), was = S.x; S.x = Math.min(END, S.x + S.pace*dt);
         if(n && was < n.x && S.x >= n.x){ S.x = n.x; api.set("pace", 0); }        // stop at each planet, or you would miss it
         if(S.x >= END) api.set("pace", 0);
       }
