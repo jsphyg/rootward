@@ -18,7 +18,8 @@ button.on{background:#26384a;color:#e8f0f4}
 label{display:flex;flex-direction:column;gap:4px}
 label span{display:flex;justify-content:space-between;color:#a9bccb;font-size:14px}
 label.row{flex-direction:row;align-items:center;gap:10px;font-size:14px}
-#propped{width:20px;height:20px;accent-color:#8fd3c8}
+#propped,#hum{width:20px;height:20px;accent-color:#8fd3c8}
+select{font:inherit;width:100%;padding:12px;border-radius:12px;border:0;background:#172433;color:#e8f0f4}
 label.alt{font-size:14px;color:#a9bccb;background:#172433;border-radius:12px;padding:12px;gap:8px}
 input[type=range]{width:100%;accent-color:#8fd3c8}
 p{color:#a9bccb;font-size:14px}
@@ -36,6 +37,12 @@ p{color:#a9bccb;font-size:14px}
 <button id="go">Start</button>
 <label class="alt">No camera? Record or choose a video instead<input id="file" type="file" accept="video/*"></label>
 <p id="why" hidden></p>
+<label><span><b>Instrument</b></span><select id="inst">
+<option value="color">Pick by color</option><option value="chime">Metal chimes</option><option value="bamboo">Bamboo</option><option value="glass">Glass bells</option><option value="harp">Harp</option><option value="drop">Water drops</option></select></label>
+<p id="key">By color: green is bamboo, blue is glass, red or yellow is harp, white is water drops, anything else is metal chimes.</p>
+<label><span><b>Mood</b></span><select id="mood">
+<option value="bright">Bright</option><option value="dreamy">Dreamy</option><option value="japan">Japanese</option><option value="night">Night</option></select></label>
+<label class="row"><input id="hum" type="checkbox">Soft background hum</label>
 <label><span><b>Sensitivity</b><i>gentle moves play</i></span><input id="sens" type="range" min="0" max="100" value="55"></label>
 <label><span><b>Busyness</b><i>calm to lively</i></span><input id="busy" type="range" min="0" max="100" value="40"></label>
 <label class="row"><input id="propped" type="checkbox">Phone is propped up (turns off the shake check)</label>
@@ -78,6 +85,7 @@ function analyze(cur,prev,sens,propped){
   const grain=sample[sample.length*0.3|0];
   const thr=Math.max(30-sens*0.22,Math.min(32,grain*7));   // dim rooms need a higher bar
   const hit=new Array(COLS*ROWS).fill(0),tot=new Array(COLS*ROWS).fill(0);
+  const change=hit.slice(),edge=hit.slice(),where=hit.map(()=>[]);
   for(let y=3;y<H-3;y++)for(let x=3;x<W-3;x++){
     const c=((y-3)*ROWS/(H-6)|0)*COLS+((x-3)*COLS/(W-6)|0);
     const p=(y+by)*W+x+bx;
@@ -85,9 +93,30 @@ function analyze(cur,prev,sens,propped){
     // after lining up, edges can be off by part of a pixel, so forgive them
     if(shaking)d-=0.6*(Math.abs(prev[p+1]-prev[p-1])+Math.abs(prev[p+W]-prev[p-W]));
     tot[c]++;
-    if(d>thr)hit[c]++;
+    if(d>thr){
+      hit[c]++;where[c].push(y*W+x);
+      // how far it moved: change over time compared with how sharp the edge is there
+      change[c]+=d;
+      edge[c]+=Math.hypot(cur[y*W+x+1]-cur[y*W+x-1],cur[(y+1)*W+x]-cur[(y-1)*W+x])/2;
+    }
   }
-  return{cells:hit.map((h,i)=>h/tot[i]),shaking:!!shaking};
+  const speed=hit.map((h,i)=>h?Math.max(0,Math.min(1,(change[i]/(edge[i]+h*4)-0.8)/2.4)):0);
+  return{cells:hit.map((h,i)=>h/tot[i]),speed,where,shaking:!!shaking};
+}
+
+/* which instrument the color of the moving thing calls for */
+function colorVoice(px,spots){
+  let r=0,g=0,b=0;
+  for(const i of spots){r+=px[i*4];g+=px[i*4+1];b+=px[i*4+2];}
+  const n=spots.length||1;r/=n;g/=n;b/=n;
+  const max=Math.max(r,g,b),min=Math.min(r,g,b),sat=max?(max-min)/max:0;
+  if(sat<0.18)return max>165?'drop':'chime';
+  let hue=max===r?((g-b)/(max-min)+6)%6:max===g?(b-r)/(max-min)+2:(r-g)/(max-min)+4;
+  hue*=60;
+  if(hue>=70&&hue<165)return 'bamboo';
+  if(hue>=165&&hue<265)return 'glass';
+  if(hue<70||hue>=330)return 'harp';
+  return 'chime';
 }
 
 /* ---------- which cells ring ---------- */
@@ -111,12 +140,29 @@ function pick(cells,now,busy,sens,rand=Math.random){
   return out;
 }
 
-/* ---------- chime sound ---------- */
-// C major pentatonic, so any mix of notes sounds in key
-const NOTES=[523.25,587.33,659.25,783.99,880,1046.5,1174.66,1318.51,1567.98,1760,2093,2349.32,2637.02,3135.96,3520];
+/* ---------- sound ---------- */
+// five notes per mood, chosen so any mix of them sounds good
+const MOODS={
+  bright:[523.25,587.33,659.25,783.99,880],   // C D E G A
+  dreamy:[523.25,659.25,739.99,783.99,987.77],// C E F# G B
+  japan:[587.33,622.25,783.99,880,932.33],    // D Eb G A Bb
+  night:[440,523.25,587.33,659.25,783.99],    // A C D E G
+};
+const moodNow=()=>MOODS[$('mood').value]?$('mood').value:'bright';
 // bottom row low, top row high, left to right going up
-const noteFor=cell=>NOTES[(ROWS-1-(cell/COLS|0))*COLS+cell%COLS];
-let ac,master,wet;
+function noteFor(cell){
+  const step=(ROWS-1-(cell/COLS|0))*COLS+cell%COLS;
+  return MOODS[moodNow()][step%5]*Math.pow(2,step/5|0);
+}
+// parts of each instrument: [pitch multiple, loudness, seconds to fade]
+const VOICES={
+  chime:{level:1,parts:[[1,1,3.2],[2.76,0.35,1.3],[5.4,0.14,0.55],[8.93,0.06,0.25]]},
+  bamboo:{level:1.3,low:0.5,parts:[[1,1,0.45],[2.92,0.4,0.16],[5.2,0.18,0.07]]},
+  glass:{level:0.8,parts:[[1,1,4],[2.01,0.3,2.6],[3.0,0.18,1.6],[4.2,0.1,0.9]]},
+  harp:{level:1.1,low:0.5,wave:'triangle',parts:[[1,1,2.2],[2,0.3,1.2],[3,0.12,0.7],[4,0.06,0.4]]},
+  drop:{level:1.2,bend:1.8,parts:[[1,1,0.35]]},
+};
+let ac,master,wet,hum=null;
 function audio(){
   if(ac){ac.resume();return;}
   ac=new(window.AudioContext||window.webkitAudioContext)();
@@ -126,22 +172,40 @@ function audio(){
   for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);}
   verb.buffer=ir;wet=ac.createGain();wet.gain.value=0.28;wet.connect(verb);verb.connect(master);
 }
-function chime(cell,strength,delay=0){
-  const t=ac.currentTime+delay+Math.random()*0.12,f=noteFor(cell)*(1+(Math.random()-.5)*0.004);
-  const bus=ac.createGain();bus.gain.value=0.05+strength*0.16;
+/* speed 0 (slow) is soft and long, speed 1 (fast) is bright and sharp */
+function chime(cell,strength,delay=0,speed=0.4,name='chime'){
+  const v=VOICES[name]||VOICES.chime;
+  const t=ac.currentTime+delay+Math.random()*0.12,f=noteFor(cell)*(v.low||1)*(1+(Math.random()-.5)*0.004);
+  const bus=ac.createGain();bus.gain.value=(0.05+strength*0.16)*v.level;
   let out=bus;
   if(ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=(cell%COLS)/(COLS-1)*1.4-0.7;bus.connect(p);out=p;}
   out.connect(master);out.connect(wet);
-  // a struck metal tube: a few overtones that fade at different speeds
-  [[1,1,3.2],[2.76,0.35,1.3],[5.4,0.14,0.55],[8.93,0.06,0.25]].forEach(([m,a,dur])=>{
+  const attack=0.09-speed*0.086,long=1.5-speed,bright=0.25+speed*2.25;
+  v.parts.forEach(([m,a,dur],i)=>{
     if(f*m>12000)return;
-    const o=ac.createOscillator(),g=ac.createGain();
-    o.frequency.value=f*m;
+    const o=ac.createOscillator(),g=ac.createGain(),end=t+attack+dur*long;
+    o.type=v.wave||'sine';
+    o.frequency.setValueAtTime(f*m,t);
+    if(v.bend)o.frequency.exponentialRampToValueAtTime(f*m*v.bend,t+0.05+0.1*(1-speed));
     g.gain.setValueAtTime(0.0001,t);
-    g.gain.exponentialRampToValueAtTime(a,t+0.006);
-    g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
-    o.connect(g);g.connect(bus);o.start(t);o.stop(t+dur+0.05);
-    if(m===1)o.onended=()=>{out.disconnect();bus.disconnect();};
+    g.gain.exponentialRampToValueAtTime(i?a*bright:a,t+attack);
+    g.gain.exponentialRampToValueAtTime(0.0001,end);
+    o.connect(g);g.connect(bus);o.start(t);o.stop(end+0.05);
+    if(i===0)o.onended=()=>{out.disconnect();bus.disconnect();};
+  });
+}
+/* two very quiet low notes that slowly swell, under everything else */
+function setHum(){
+  if(hum){hum.forEach(o=>o.stop());hum=null;}
+  if(!ac||!$('hum').checked||!stream)return;
+  const root=MOODS[moodNow()][0]/4;
+  hum=[root,root*1.5,root*2.003].map((f,i)=>{
+    const o=ac.createOscillator(),g=ac.createGain(),lfo=ac.createOscillator(),depth=ac.createGain();
+    o.frequency.value=f;g.gain.value=[0.05,0.03,0.015][i];
+    lfo.frequency.value=0.05+i*0.03;depth.gain.value=g.gain.value*0.5;
+    lfo.connect(depth);depth.connect(g.gain);o.connect(g);g.connect(master);
+    o.start();lfo.start();
+    return{stop(){o.stop();lfo.stop();g.disconnect();}};
   });
 }
 
@@ -164,7 +228,9 @@ function frame(){
     stats.frames++;if(r.shaking)stats.shaky++;
     say(r.shaking?'Picture is moving. Hold still, or prop it up and tick the box below.':'');
     for(const n of pick(r.cells,now,+$('busy').value,+$('sens').value)){
-      chime(n.cell,n.strength);stats.notes++;
+      const pickOne=$('inst').value;
+      chime(n.cell,n.strength,0,r.speed[n.cell],VOICES[pickOne]?pickOne:colorVoice(px,r.where[n.cell]));
+      stats.notes++;
       rings.push({cell:n.cell,s:n.strength,t:now});
     }
   }
@@ -187,6 +253,7 @@ function draw(now){
 async function keepAwake(){try{lock=await navigator.wakeLock.request('screen');}catch(e){}}
 function stop(){
   clearInterval(timer);
+  if(hum){hum.forEach(o=>o.stop());hum=null;}
   if(stream)stream.getTracks().forEach(t=>t.stop());
   stream=null;prev=null;video.srcObject=null;rings=[];
   if(fileUrl){video.pause();video.removeAttribute('src');video.load();URL.revokeObjectURL(fileUrl);fileUrl=null;}
@@ -212,6 +279,7 @@ async function start(){
     say('Getting ready...');
     $('go').textContent='Stop';$('go').className='on';
     timer=setInterval(frame,80);
+    setHum();
     keepAwake();
   }catch(e){
     if(mine!==turn)return;
@@ -239,6 +307,7 @@ async function playFile(file){
     say('');$('why').hidden=true;
     $('go').textContent='Stop';$('go').className='on';
     timer=setInterval(frame,80);
+    setHum();
     keepAwake();
   }catch(e){if(mine!==turn)return;stop();say('That video would not play. Try another one.');}
 }
@@ -248,6 +317,15 @@ $('go').onclick=()=>stream?stop():start();
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&stream&&!fileUrl)stop();});
 try{$('propped').checked=localStorage.getItem('chimes-propped')==='1';}catch(e){}
 $('propped').onchange=()=>{try{localStorage.setItem('chimes-propped',$('propped').checked?'1':'0');}catch(e){}};
+try{$('hum').checked=localStorage.getItem('chimes-hum')==='1';}catch(e){}
+for(const id of['inst','mood']){
+  try{const s=localStorage.getItem('chimes-'+id);if(s)$(id).value=s;}catch(e){}
+}
+const sample=()=>{if(!ac||!stream)return;const n=$('inst').value;chime(7,0.6,0,0.4,VOICES[n]?n:'chime');};
+$('inst').onchange=()=>{try{localStorage.setItem('chimes-inst',$('inst').value);}catch(e){}$('key').hidden=$('inst').value!=='color';sample();};
+$('mood').onchange=()=>{try{localStorage.setItem('chimes-mood',$('mood').value);}catch(e){}setHum();sample();};
+$('hum').onchange=()=>{try{localStorage.setItem('chimes-hum',$('hum').checked?'1':'0');}catch(e){}setHum();};
+$('key').hidden=!!VOICES[$('inst').value];
 for(const id of['sens','busy']){
   try{const s=localStorage.getItem('chimes-'+id);if(s!==null)$(id).value=s;}catch(e){}
   $(id).oninput=()=>{try{localStorage.setItem('chimes-'+id,$(id).value);}catch(e){}};
