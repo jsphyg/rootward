@@ -43,6 +43,10 @@ $$m_1 - m_2 = -2.5\log_{10}\frac{b_1}{b_2}$$
 
 The minus sign makes brighter stars have smaller magnitudes.
 
+:::widget magnitude
+caption: The two star pictures are squeezed, because no screen can show a real difference of 100 times. The counting grid is exact.
+:::
+
 ## Absolute magnitude
 
 Apparent magnitude mixes a star's true power with its distance, just like [[brightness-distance|apparent brightness]]. To compare stars fairly, astronomers imagine moving every star to the same distance, 10 parsecs. The magnitude it would have there is its **absolute magnitude**, M. It measures luminosity.

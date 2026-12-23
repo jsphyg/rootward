@@ -1,5 +1,5 @@
 // Shared shell for the Astronomy simulations: canvas, controls, readout and "Try this" goals.
-// Use: AstroSim(el, args, {title, height(w), controls, goals, animate, init(S), draw(d, S, dt) -> readout, tap(x, y, S, w, h)})
+// Use: AstroSim(el, args, {title, height(w), controls, goals, animate, init(S), draw(d, S, dt) -> readout, tap(x, y, S, w, h, api, isNewTouch)})
 const AstroSim = (function(){
   const C = {ink:"#f4e7b8", muted:"#bfae86", accent:"#86c9bd", good:"#b7d98c", warn:"#eda25e", bad:"#e8826f", sky:"#1a110c", line:"#4a3626", sun:"#ffd36b", blue:"#9cc4ff"};
   const TAU = Math.PI*2;
@@ -89,7 +89,7 @@ const AstroSim = (function(){
     if(play) play.onclick = () => { S.touched = true; setPlaying(!playing); if(cfg.onPlay) cfg.onPlay(S, api, playing); };
     if(cfg.tap){
       let down = false;
-      const at = e => { const r = canvas.getBoundingClientRect(); S.touched = true; cfg.tap(e.clientX - r.left, e.clientY - r.top, S, d.w, d.h, api); render(0); };
+      const at = e => { const r = canvas.getBoundingClientRect(); S.touched = true; cfg.tap(e.clientX - r.left, e.clientY - r.top, S, d.w, d.h, api, e.type === "pointerdown"); render(0); };
       canvas.classList.add("sim-tap");
       canvas.addEventListener("pointerdown", e => { down = true; at(e); });
       canvas.addEventListener("pointermove", e => { if(down) at(e); });
