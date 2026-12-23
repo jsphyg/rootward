@@ -56,6 +56,10 @@ If the push is bigger than $\mu_s N$, the object starts to slide, and kinetic fr
 
 **Why starting is harder.** When surfaces sit still, the bumps settle into each other and hold more tightly. Once sliding, they skip across the tops and catch less.
 
+:::widget friction
+caption: The lower graph climbs with your push, then falls to a flat line the moment the box breaks free.
+:::
+
 ## Friction is useful
 
 Friction is not only a nuisance. You walk because static friction stops your foot slipping backward; the ground's grip pushes you forward. Car tyres, brakes, knots and screws all rely on friction. On ice, where friction is tiny, walking and braking both become hard.

@@ -34,6 +34,11 @@ The key word is **net**. A car cruising at a steady 60 km/h on a straight road h
 
 So a constant velocity and being at rest are the same situation as far as forces go. Both have zero net force. Both are called **equilibrium**.
 
+:::widget cart
+puck
+caption: Without friction, the puck needs nothing to keep it going.
+:::
+
 ## Inertia
 
 The tendency to keep doing the same thing is called {{inertia|inertia}}. You feel it all the time:

@@ -48,6 +48,10 @@ This is the extra pressure at depth h, using the [[density|density]] ρ of the l
 | 10 m | 98,000 Pa, about one atmosphere |
 | 100 m | about 10 atmospheres |
 
+:::widget diver
+caption: The orange arrows are the liquid pressing on the gauge from all round.
+:::
+
 ## The air's pressure
 
 We live at the bottom of an ocean of air. Its weight presses on everything with about 101,000 Pa, one **atmosphere**. We do not feel it because it pushes equally on all sides, and the fluids inside our bodies push back out. Higher up, there is less air above, so the pressure is lower; that is why your ears pop in a plane or on a mountain road.

@@ -58,6 +58,11 @@ As electrons drift through a metal, they keep bumping into the vibrating atoms. 
 
 The material is described by its **resistivity** ρ: $R = \dfrac{\rho L}{A}$, for length L and cross-section area A.^[n_resistivity]
 
+:::widget wire
+ohm
+caption: The slope of the line shows how easily this wire lets current through.
+:::
+
 ## Not everything is ohmic
 
 A filament lamp's resistance rises as it gets hot, because the atoms jiggle more and the electrons bump into them more. Its current-voltage graph curves over. A diode lets current through one way only. These are **non-ohmic**. $R = \dfrac{V}{I}$ still gives the resistance at any moment; it just does not stay constant.

@@ -54,6 +54,10 @@ That is why power stations run their steam as hot as they can. Real engines do w
 
 **Entropy.** The second law is often stated with {{entropy|entropy}}, a measure of how spread out energy is. Left alone, energy spreads out, and entropy goes up. Hot coffee cools to room temperature; room-temperature coffee never heats itself up by taking heat from the room.^[n_entropy]
 
+:::widget engine
+caption: Follow 100 joules of heat. Yellow dots come in, and each one leaves as work or as waste.
+:::
+
 :::example
 title: An engine takes in 1000 J of heat from its hot side, and does 300 J of work. How much heat does it dump, and what is its efficiency? Its hot side is at 800 K and its cold side at 300 K. How does it compare with the best possible?
 

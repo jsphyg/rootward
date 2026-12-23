@@ -44,6 +44,10 @@ Faster or heavier particles make bigger circles; stronger fields make tighter on
 
 The Earth's magnetic field bends the charged particles streaming from the Sun, steering them toward the poles. There they hit the upper air and make it glow: the northern and southern lights.
 
+:::widget bend
+caption: Slowed down enormously: a real proton laps this circle millions of times a second.
+:::
+
 ## The force on a wire
 
 A current in a wire is lots of moving charges, so a wire carrying current across a field feels a force too. For a length L of wire carrying current I at right angles to B:

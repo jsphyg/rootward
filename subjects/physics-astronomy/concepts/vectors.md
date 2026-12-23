@@ -26,6 +26,11 @@ You walk 4 m, then another 4 m. How far are you from where you started?
 
 So "4 m" is not enough information. To know where you end up, you need "4 m **which way**".
 
+:::widget add-arrows
+walk
+caption: The same two walks can take you 8 metres, 4 metres or nowhere.
+:::
+
 ## Vectors and scalars
 
 A {{vector|vector}} is a quantity with a size and a direction. A {{scalar|scalar}} has only a size.

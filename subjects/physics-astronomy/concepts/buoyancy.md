@@ -42,6 +42,11 @@ A floating object settles so it displaces **its own weight** of fluid. The fract
 
 A steel ship floats because its hull is mostly air inside. The ship as a whole, steel plus air, is less dense than water.
 
+:::widget float
+sink
+caption: A half cubic metre block. Its bobbing is slowed down, and it always stays level.
+:::
+
 ## In air
 
 Air is a fluid too, so everything feels a tiny upthrust from it. A helium balloon rises because helium is less dense than air, so the upthrust on the balloon beats its weight.

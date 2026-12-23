@@ -52,6 +52,10 @@ Wind the wire into a coil and the fields of all the loops add up. The coil acts 
 
 In fact, all magnetism comes from moving charge. In a permanent magnet, it is the electrons in the atoms, spinning and orbiting, all lined up together.
 
+:::widget compasses
+caption: Faint needles sit where the field is weak.
+:::
+
 :::example
 title: A long straight wire carries 10 A. How strong is its magnetic field 5 cm away? Compare it with the Earth's field, about $5 \times 10^{-5}$ T.
 

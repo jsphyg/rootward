@@ -41,6 +41,10 @@ Draw a big square with sides of length $a + b$. Fit four copies of the triangle 
 
 Both ways use the same big square and the same four triangles. So the leftover area must be the same: $c^2 = a^2 + b^2$.
 
+:::widget squares
+caption: The triangles never change size, so the space they leave uncovered cannot change either.
+:::
+
 ## Finding the longest side
 
 Add the squares, then take the square root. Short sides 5 and 12:

@@ -56,6 +56,10 @@ at $\tan^{-1}\!\left(\frac{3}{4}\right) \approx 37°$ downstream from straight a
 
 The same idea explains why a plane's ground speed differs from its airspeed, and why rain seems to slant when you run through it.^[n_galilean]
 
+:::widget river
+caption: The boat always moves through the water the same way. Only the watcher changes.
+:::
+
 :::example
 title: A boat crosses a river 60 m wide, aiming straight across at 4 m/s through the water. The current flows at 3 m/s. How long does the crossing take, and how far downstream does the boat land?
 

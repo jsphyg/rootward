@@ -50,6 +50,10 @@ A power station must send a set amount of power through long cables, which have 
 
 The heat wasted in the cables is $I^2R$. Ten times less current means **a hundred times** less heat lost. So electricity is sent at hundreds of thousands of volts, then stepped down near homes (the induction page shows how).
 
+:::widget grid
+caption: A made-up line with 10 Ω of resistance, there and back.
+:::
+
 :::example
 title: A 2 kW heater runs for 3 hours a day for 30 days. Electricity costs 30 cents per kWh. How much does it cost? What current does it draw on 230 V?
 

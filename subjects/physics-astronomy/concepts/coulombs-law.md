@@ -41,6 +41,11 @@ It is the same [[proportional-reasoning|proportional reasoning]] as for gravity,
 
 To get the direction, use the signs. If the charges are alike, they repel; if opposite, they attract. A common way to work: put in the sizes of the charges to find the size of the force, then decide the direction from the signs.
 
+:::widget pair
+charge
+caption: The same shape of law as gravity, except that it can push as well as pull.
+:::
+
 ## So why is gravity what we feel?
 
 If electric forces are so strong, why does gravity run the solar system? Because ordinary matter is almost perfectly neutral. A planet has about equal numbers of protons and electrons, so the electric pushes and pulls cancel. Gravity only adds, so with huge masses it wins. But at the scale of atoms, electric forces rule: they hold atoms together, bind them into molecules, and make solids solid.^[n_neutral]

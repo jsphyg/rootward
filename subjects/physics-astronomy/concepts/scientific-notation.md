@@ -53,6 +53,10 @@ So $1.5 \times 10^8$ is fine, but $15 \times 10^7$ is not in the form, because 1
 
 Negative powers are "one over" a positive power, so $10^{-3} = \frac{1}{10^3} = \frac{1}{1000} = 0.001$.
 
+:::widget zoom
+caption: Each step on the slider is one jump of the decimal point. Sizes are rounded to the nearest power of ten.
+:::
+
 ## Big numbers into scientific notation
 
 Take 72,000,000.

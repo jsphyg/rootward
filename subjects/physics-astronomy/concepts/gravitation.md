@@ -51,6 +51,11 @@ This is an {{inverse-square|inverse-square law}}: the force goes as $\frac{1}{r^
 
 **Equal on both.** The Earth pulls you down with your [[weight|weight]], and you pull the Earth up with exactly the same force, a third-law pair. You accelerate a lot and the Earth hardly at all, because its mass is enormous.
 
+:::widget pair
+mass
+caption: Forces are compared with the starting pair: one Earth and one Earth, at distance 1.
+:::
+
 ## Where g comes from
 
 Your weight is the Earth's gravity on you: $mg = \dfrac{GMm}{R^2}$, with M the Earth's mass and R its radius. Your mass cancels:

@@ -50,6 +50,11 @@ A bathtub of warm water at 40°C holds far more thermal energy than a cup of tea
 
 **Heat** is energy moving from a hotter object to a colder one. Fast particles bump slower ones and speed them up. This continues until both are at the same temperature, called **thermal equilibrium**. That is how a thermometer works: it reaches the same temperature as whatever it touches.
 
+:::widget gas
+touch
+caption: A real box holds far more particles, so its temperature would not wobble.
+:::
+
 :::example
 title: A room is at 20°C. Convert it to kelvin. If the room warms to 25°C, by how many kelvin has it warmed?
 

@@ -47,6 +47,10 @@ $$P = \sigma A T^4, \quad \sigma = 5.67 \times 10^{-8} \text{ W/m}^2\text{K}^4$$
 
 The fourth power is dramatic: twice the temperature gives $2^4 = 16$ times the power.
 
+:::widget glow
+caption: The curve is redrawn to fill the graph each time. The power figure shows how much brighter it really gets.
+:::
+
 ## Why this led to photons
 
 In 1900, physicists could not explain the blackbody's shape: wave theory predicted endless amounts of ultraviolet. Max Planck fixed it by assuming energy is given out in packets of size $hf$. High-frequency packets are so large that a hot object rarely has enough energy to make many, so the curve falls off at short wavelengths. That was the birth of the idea of the [[photons|photon]] and of quantum physics.^[n_planck]

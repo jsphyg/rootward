@@ -24,6 +24,10 @@ The explanation: almost all of an atom's mass is packed into a tiny, positively 
 
 *Notice: the nucleus is about 100,000 times smaller than the atom. If an atom were a football stadium, the nucleus would be a pea on the centre spot.*
 
+:::widget foil
+caption: Red paths bounced back, orange paths bent. The nucleus is drawn thousands of times too big, so bounces are far too common here.
+:::
+
 ## What a nucleus is made of
 
 A nucleus contains two kinds of particle, together called **nucleons**:

@@ -65,6 +65,10 @@ The part under the square root, $b^2 - 4ac$, is called the {{discriminant|discri
 
 **Why.** When it is zero, $\pm 0$ adds and subtracts nothing, so both answers are the same. When it is negative, there is no ordinary number whose square is negative, so the root cannot be taken.^[n_complex]
 
+:::widget roots
+caption: A ball thrown up, with gravity rounded to 10 m/s². Every answer to the formula is a place where the curve meets the line.
+:::
+
 ## Where the formula comes from
 
 The formula comes from turning the left side into a perfect square, a trick called {{completing-square|completing the square}}. Start with $ax^2 + bx + c = 0$.

@@ -33,6 +33,11 @@ $$\text{total momentum before} = \text{total momentum after}$$
 
 as long as **no net outside force** acts on the group. Forces between the objects inside the group always cancel.
 
+:::widget skaters
+momentum
+caption: The two momentum arrows always cancel, whatever the masses.
+:::
+
 ## When it applies
 
 - **Explosions and pushes apart**: a gun and bullet, a cannon, skaters, a firework.

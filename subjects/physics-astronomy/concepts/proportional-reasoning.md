@@ -62,6 +62,10 @@ Double x and y drops to $\dfrac{1}{2^2} = \dfrac{1}{4}$. Gravity, electric force
 
 **Why light is inverse-square.** Light from a bulb spreads out in every direction, over the surface of a growing sphere. A sphere twice as wide has four times the surface area, because area grows with the square of the radius. The same light is spread over four times the area, so each patch gets a quarter.
 
+:::widget scaling
+caption: All four bars start the same length. The dashed line marks where they began.
+:::
+
 ## The scaling shortcut
 
 You do not need k to scale. If x is multiplied by some factor, y is multiplied by that factor raised to a power:

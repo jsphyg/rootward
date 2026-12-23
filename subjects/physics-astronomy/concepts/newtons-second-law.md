@@ -38,6 +38,11 @@ This is what the first law left open. The first law says no net force means no c
 
 **The acceleration points the way the net force points.** Push a moving cart backward and it slows down: the acceleration is backward, like the force.
 
+:::widget cart
+race
+caption: The teal cart never changes: 10 N on 2 kg. The carts have no friction.
+:::
+
 ## Where the newton comes from
 
 The newton is defined by this law. One newton is the net force that gives a 1 kg mass an acceleration of 1 m/s²:

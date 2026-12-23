@@ -55,6 +55,10 @@ If the real force cannot supply $\frac{mv^2}{r}$, the object cannot follow the c
 
 **The "outward force" you feel** in a turning car is your body's inertia trying to go straight while the car turns under you. There is no real force pushing you out; the door pushes you in.
 
+:::widget whirl
+caption: Guess the path before you let go. The dashed line is the usual wrong guess.
+:::
+
 ## Speed, radius and time for one lap
 
 One lap is a distance $2\pi r$ (the circumference). If a lap takes time T, called the {{period|period}}:

@@ -42,6 +42,10 @@ That sounds like a problem, but it is not. What matters is always a **change** i
 
 Carry a box up a gentle ramp, or lift it straight up a ladder to the same height. The ramp needs a smaller force but a longer distance. The ladder needs a bigger force over a shorter distance. Gravity's work, and so the PE gained, is $mgh$ both ways, because only the upward part of the movement is along gravity's line.^[n_conservative]
 
+:::widget climb
+caption: A smooth ramp, a 20 kg box, and always the same 2 metre climb.
+:::
+
 :::example
 title: A 60 kg hiker climbs a hill 500 m high by a winding 4 km trail. How much potential energy does the hiker gain?
 

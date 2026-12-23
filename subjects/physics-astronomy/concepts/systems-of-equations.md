@@ -29,6 +29,10 @@ Add a second fact, "and they differ by 2", and only one pair is left: 6 and 4. T
 
 The plan is always the same: **combine the two equations to get rid of one unknown.** Then you have one equation with one unknown, which you already know how to solve.
 
+:::widget two-lines
+caption: Each fact on its own allows a whole line of pairs. Both together allow only the crossing.
+:::
+
 ## Method 1: substitution
 
 Solve $y = x + 1$ and $2x + y = 10$.

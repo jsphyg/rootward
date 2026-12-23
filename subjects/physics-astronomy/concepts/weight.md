@@ -42,6 +42,10 @@ On Earth, $g \approx 9.8$, so each kilogram weighs 9.8 N.
 
 Here g is also called the {{field-strength|gravitational field strength}}: the pull on each kilogram, in newtons per kilogram. $9.8$ N/kg and $9.8$ m/s² are the same number, and the units are equal too, since $1\text{ N/kg} = 1\text{ m/s}^2$.
 
+:::widget worlds
+caption: The jump assumes you leave the ground at the same speed everywhere, 3 m/s.
+:::
+
 ## Why everything falls at the same rate
 
 A heavier object has a bigger weight, so gravity pulls it harder. But it also has more mass, so it is harder to accelerate. The two grow together:

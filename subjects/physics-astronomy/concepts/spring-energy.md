@@ -53,6 +53,10 @@ This "area under a force graph" idea works for any force that changes, and the p
 
 Because x is squared, doubling the stretch stores **four** times the energy. A bow drawn twice as far gives its arrow four times the energy.
 
+:::widget popper
+caption: A 20 gram ball on an 800 N/m spring. The grey dotted line is your last shot.
+:::
+
 :::example
 title: A toy spring gun has $k = 800$ N/m. Its spring is squashed 5 cm and fires a 0.02 kg ball. How fast does the ball leave, if all the spring's energy goes into it?
 

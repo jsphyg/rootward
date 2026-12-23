@@ -39,6 +39,11 @@ A 20 m/s velocity at 30°:
 
 $$A_x = 20\cos 30° \approx 17.3 \text{ m/s} \qquad A_y = 20\sin 30° = 10 \text{ m/s}$$
 
+:::widget arrow
+parts
+caption: The teal and orange arrows are the shadows the white arrow casts on the two axes.
+:::
+
 ## Signs tell the direction
 
 Measure θ from the positive x direction (to the right), turning counterclockwise. Then the formulas give the signs on their own:

@@ -53,6 +53,10 @@ labelat: topleft
 caption: Carbon-14 decay, with time in thousands of years (kyr). Every 5730 years, half of what is left decays: 50% after one half-life, 25% after two, 12.5% after three. The curve gets closer and closer to zero but never reaches it.
 :::
 
+:::widget decay
+caption: Each nucleus is a coin toss, over and over. The dashed line is what the half-life rule predicts.
+:::
+
 ## The decay equation
 
 Halving every T is an [[calculus:exponential-functions|exponential function]]:

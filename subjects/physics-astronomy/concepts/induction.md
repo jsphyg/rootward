@@ -44,6 +44,10 @@ N is the number of turns: each turn adds its own share. The flux can change beca
 
 A straight rod of length L moving at speed v across a field also has a voltage across it, $\varepsilon = BLv$, because it sweeps through field lines.
 
+:::widget induct
+caption: Only a changing field makes a voltage. Try to make the needle move without moving the magnet.
+:::
+
 ## Lenz's law
 
 Which way does the induced current flow? Always **so as to fight the change** that caused it. Push a north pole into a coil, and the coil's current makes a north pole facing it, pushing back. You have to do work to push the magnet in, and that work becomes electrical energy. If the current helped instead, you would get energy from nothing.^[n_lenz]

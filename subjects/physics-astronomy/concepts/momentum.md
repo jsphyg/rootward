@@ -52,6 +52,10 @@ The net force on an object equals how fast its momentum changes. This is how New
 
 A ball hits a wall. If it stops dead, its momentum drops to zero. If it bounces back at the same speed, its momentum goes from $+mv$ to $-mv$: a change of $2mv$, twice as much. So a bounce needs twice the force from the wall, over the same time.
 
+:::widget wall
+caption: Forward is positive. The orange arrow on the wall is the push the wall gives back.
+:::
+
 :::example
 title: A 0.2 kg ball hits a wall at 5 m/s and bounces straight back at 5 m/s. Find its change in momentum.
 

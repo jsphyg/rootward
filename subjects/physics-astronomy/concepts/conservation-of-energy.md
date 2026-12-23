@@ -52,6 +52,10 @@ $$v = \sqrt{2gh}$$
 
 **Why this is powerful.** The energy method ignores the shape of the path. A roller coaster can twist and loop, and you still find its speed at any point from its height alone. With forces, you would have to work out every bend.
 
+:::widget coaster
+caption: Blue is energy stored in height, yellow is energy of motion, red is heat.
+:::
+
 ## Where friction fits
 
 Friction does not destroy energy. It turns motion into heat. Rub your hands and they warm up. A sliding box stops, and the box and floor get very slightly warmer. The total is still the same, but the heat spreads out and cannot easily be turned back into motion.^[n_joule_heat]

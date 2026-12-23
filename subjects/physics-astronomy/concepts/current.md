@@ -45,6 +45,11 @@ Flip a switch and the light comes on instantly, but the electrons themselves dri
 
 The wire is already full of free electrons. When the switch closes, the push travels through all of them almost at the speed of light, like a long tube already full of marbles: push one in at one end, and one pops out at the other end at once.^[n_drift]
 
+:::widget wire
+drift
+caption: The drift is sped up many times so that you can see it.
+:::
+
 ## Which way?
 
 Long before electrons were discovered, scientists decided current flows from the positive terminal to the negative one. We now know that in wires, the electrons actually move the other way, from − to +. The old **conventional current** direction is still used on circuit diagrams. Either way, the physics works out the same.

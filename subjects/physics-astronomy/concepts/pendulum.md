@@ -37,6 +37,10 @@ $$T = 2\pi\sqrt{\frac{m}{mg/L}} = 2\pi\sqrt{\frac{L}{g}}$$
 
 **"Small" swings.** The formula is very accurate for swings of about 15° or less. Wider swings take a little longer.^[n_pendulum_wide]
 
+:::widget pendulum
+caption: Teal never changes. Everything you do happens to orange.
+:::
+
 ## Keeping time
 
 Because its period is so steady, the pendulum ran the world's clocks for nearly 300 years. A pendulum with a period of exactly 2 s, ticking once each way, is about 1 m long. A clock gains or loses time if its pendulum's length changes, for example when a metal rod expands in summer heat.

@@ -28,6 +28,10 @@ Take a car with position $x = t^2$ metres. Shrink the time interval after t = 3 
 
 That settling value is exactly the derivative of $x = t^2$ at t = 3, which is $2t = 6$.
 
+:::widget instant
+caption: The orange line joins two moments. As they close up, it becomes the slope of the curve at one moment.
+:::
+
 ## The chain of derivatives
 
 So in calculus language:

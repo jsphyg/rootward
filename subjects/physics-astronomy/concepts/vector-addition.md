@@ -34,6 +34,11 @@ This is exactly what happens on a walk. Walk 3 km east, then from **there** walk
 
 The order does not matter. Walking north first and then east lands you in the same place.
 
+:::widget add-arrows
+tip
+caption: The pale dashed route is the same two arrows in the other order.
+:::
+
 ## Adding with components
 
 Drawing is slow and rough. Components make it exact. Add the across parts together, and the up parts together:

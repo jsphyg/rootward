@@ -27,6 +27,11 @@ Waves spread out when they pass through a gap or round an edge. This is {{diffra
 
 Shine a laser through a very narrow slit, a fraction of a millimetre wide, and the light does spread out. That is diffraction of light, and more proof that light is a [[em-waves|wave]].
 
+:::widget ripples
+gap
+caption: Flat waves come down from the top and meet a wall. Seen from above.
+:::
+
 ## The diffraction grating
 
 A **diffraction grating** is a sheet with thousands of fine, evenly spaced slits (or grooves). Light diffracts through each slit and spreads out, and the waves from all the slits overlap and [[interference|interfere]].
@@ -40,6 +45,10 @@ d is the slit spacing and n = 0, 1, 2, ... is the **order**. The n = 0 line goes
 Because the angle depends on λ, each colour goes to a different angle. White light is spread into a spectrum, with much sharper colours than a prism gives. The shimmering colours on a CD or DVD come from its closely spaced tracks acting as a grating.
 
 Astronomers pass starlight through gratings to measure its wavelengths exactly. The spectra page shows what that reveals.
+
+:::widget grating
+caption: Seen from above. The numbers are the angles of the bright lines.
+:::
 
 ## Diffraction limits telescopes
 

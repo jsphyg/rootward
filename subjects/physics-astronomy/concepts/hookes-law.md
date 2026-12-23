@@ -42,6 +42,10 @@ For the spring in the table, 2 N gives 0.01 m, so $k = \dfrac{2}{0.01} = 200$ N/
 
 **Why it is linear.** A spring is a coiled wire. Stretching it twists the wire a little along its whole length. For small twists, the wire resists in proportion to how far it is twisted, the way most solid materials do when bent only slightly.
 
+:::widget hang
+caption: This made-up spring is ruined beyond 12 cm.
+:::
+
 ## The spring pulls back
 
 By the third law, the spring pulls back on whatever stretches it, with the same size of force. It always pulls **toward its natural length**:

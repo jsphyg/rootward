@@ -49,6 +49,10 @@ It works the other way too. An atom can **absorb** a photon, but only one whose 
 
 **Why it is like this.** Electrons behave as waves too. In an atom, the electron's wave must fit neatly around the nucleus, like a standing wave on a guitar string, and only certain patterns fit. Each pattern has its own energy.^[n_bohr]
 
+:::widget ladder
+caption: Tap a lower rung to drop. A photon is only absorbed if it fits a gap exactly.
+:::
+
 :::example
 title: A hydrogen electron drops from n = 3 to n = 2. What is the wavelength and colour of the light given out?
 

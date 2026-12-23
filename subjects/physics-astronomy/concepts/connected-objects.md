@@ -51,6 +51,10 @@ $$\text{heavy: } m_2 g - T = m_2 a \qquad \text{light: } T - m_1 g = m_1 a$$
 
 Adding gives $(m_2 - m_1)g = (m_1 + m_2)a$. Equal masses give $a = 0$: they balance.
 
+:::widget pulley
+caption: Shown at half speed, with a light rope and no friction.
+:::
+
 :::example
 title: A 3 kg mass and a 5 kg mass hang on either side of a pulley. Find the acceleration and the tension.
 

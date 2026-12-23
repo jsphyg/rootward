@@ -57,6 +57,11 @@ Two special cases are worth knowing by name:
 | temperature | $P_1V_1 = P_2V_2$ (Boyle's law) | squeeze to half the volume, double the pressure |
 | pressure | $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ (Charles's law) | double the kelvin temperature, double the volume |
 
+:::widget gas
+piston
+caption: The needle is worked out only from particles hitting the walls. It should wobble around the orange mark.
+:::
+
 :::example
 title: Show that one mole of gas at 0°C and 101,000 Pa takes up about 22.4 litres.
 

@@ -24,6 +24,10 @@ Two children sit on a seesaw. If one is heavier, the seesaw tips their way. To b
 
 That is the [[torque|torque]] rule at work. Each child's weight gives a torque, $mg \times d$. The g is the same on both sides, so it cancels, leaving $m_1d_1 = m_2d_2$.
 
+:::widget seesaw
+caption: A real seesaw also rubs at the pivot, so it settles sooner than this one.
+:::
+
 ## The two conditions
 
 An object in {{equilibrium|static equilibrium}} stays still. By the [[newtons-first-law|first law]], that needs no net force. It also needs no net torque, or it would start to turn.

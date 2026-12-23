@@ -53,6 +53,10 @@ Concave mirrors gather light. Large telescopes use them, because a big mirror ca
 
 A **convex** mirror bulges outward, like the back of a spoon. It spreads rays out and gives a small, wide view. Car wing mirrors and shop security mirrors use them.
 
+:::widget mirror
+caption: Orange light comes in, teal light goes out.
+:::
+
 :::example
 title: You stand 1.5 m in front of a plane mirror. Where is your image, and how far is it from you? You walk toward the mirror at 1 m/s. How fast does your image approach you?
 

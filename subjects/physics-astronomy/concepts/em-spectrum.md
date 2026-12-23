@@ -35,6 +35,10 @@ $$f = \frac{c}{\lambda}$$
 
 Within visible light, the colours run from red (longest, about 700 nm) through orange, yellow, green and blue to violet (shortest, about 400 nm). White light is all the colours mixed.
 
+:::widget spectrum
+caption: Each step to the left or right along the bar multiplies the wavelength, so 17 powers of ten fit on one line.
+:::
+
 ## Energy and danger
 
 Light comes in tiny packets of energy called photons, and each photon carries an energy that grows with its frequency (the photon page shows how). So:

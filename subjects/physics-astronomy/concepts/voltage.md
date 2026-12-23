@@ -49,6 +49,10 @@ Atomic energies are tiny in joules. Physicists use the **electron-volt**, eV: th
 
 $$1 \text{ eV} = 1.6 \times 10^{-19} \text{ C} \times 1 \text{ V} = 1.6 \times 10^{-19} \text{ J}$$
 
+:::widget gun
+caption: One electron-volt is the energy one electron gets from one volt, so the count is easy.
+:::
+
 :::example
 title: An electron starts at rest and is accelerated through 1000 V. How much energy does it gain, and how fast is it going? (Electron mass $9.11 \times 10^{-31}$ kg.)
 

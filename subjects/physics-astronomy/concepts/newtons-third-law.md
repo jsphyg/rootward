@@ -39,6 +39,11 @@ This is the part that trips people up. The two forces in a pair act on **differe
 
 That answers an old puzzle. If a horse pulls a cart and the cart pulls back on the horse equally, how does anything move? Look at the horse alone: the cart pulls it back, but the ground pushes its hooves forward harder. The net force on the horse is forward, so it accelerates. The cart's pull on the horse does not cancel the horse's pull on the cart, because they act on different things.
 
+:::widget skaters
+forces
+caption: The arrows are always the same length. What differs is how much mass each one has to move.
+:::
+
 ## Pairs in action
 
 | Action | Pair force that moves you |

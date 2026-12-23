@@ -53,6 +53,11 @@ When the forces cancel out exactly, the net force is zero. The forces are then c
 
 **Why the net force matters.** An object does not respond to each force separately. It responds to their total. The next pages show that the net force decides whether, and how, the object's motion changes.
 
+:::widget add-arrows
+ring
+caption: Two ropes already pull on the ring. Yours has to cancel both at once.
+:::
+
 :::example
 title: A sled is pulled by two ropes. One pulls with 30 N toward the east, the other with 40 N toward the north. Find the net force. Ignore friction and gravity.
 

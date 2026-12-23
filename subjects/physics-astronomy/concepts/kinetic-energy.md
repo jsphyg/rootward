@@ -47,6 +47,10 @@ Doubling the speed makes the kinetic energy **four** times bigger, because v is 
 | triple the speed | 9 times |
 | half the speed | a quarter |
 
+:::widget brake
+caption: Both cars have the same mass and brake equally hard, at 7 m/s².
+:::
+
 ## The work-energy theorem
 
 The same reasoning works when the object is already moving. The **net work** done on an object equals its change in kinetic energy:
