@@ -39,6 +39,10 @@ A {{light-year|light-year}} is a **distance**, not a time. It is how far light, 
 
 $$1 \text{ ly} = 3 \times 10^8 \times 3.156 \times 10^7 \approx 9.46 \times 10^{15} \text{ m}$$
 
+:::widget light-race
+caption: At one second per second, this is how slowly light really crosses these distances.
+:::
+
 ## Looking back in time
 
 Light takes time to reach us, so we always see things as they **were**. We see the Sun as it was 8 minutes ago, Proxima Centauri as it was over 4 years ago, and the Andromeda galaxy as it was 2.5 million years ago. The further we look, the further back in time we see. This lets astronomers watch the universe's history directly.

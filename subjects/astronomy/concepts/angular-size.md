@@ -44,6 +44,10 @@ This works well for anything under a few degrees, which covers nearly everything
 
 The Sun is about 400 times wider than the Moon, and also about 400 times further away. So they look almost exactly the same size in our sky, about half a degree. That is why the Moon can just cover the Sun in a total solar eclipse.
 
+:::widget cover-sun
+caption: The top picture uses true angles, so the Moon and Sun are the sizes you would see. Try the coin on the full Moon, never on the real Sun: looking at the Sun can blind you.
+:::
+
 :::example
 title: Jupiter is 143,000 km across. At its closest it is about 630 million km away. Find its angular size in arcseconds.
 

@@ -48,6 +48,10 @@ The next page explains why the two kinds formed where they did.
 
 Sizes are tiny compared with distances. Shrink the Sun to a 1 m ball: the Earth is a 9 mm marble 107 m away, Jupiter a 10 cm ball over half a kilometre away, and Neptune a 3.5 cm ball over 3 km away. Almost all of the solar system is empty space.
 
+:::widget solar-walk
+caption: The window is 4 metres wide, and the Sun, planets and distances are all shrunk by the same amount. Drag it sideways or press Walk. The smallest planets are drawn a touch bigger, so you can see a speck. The planets don't really sit in a straight line.
+:::
+
 :::example
 title: Using Kepler's third law, find Neptune's year. How long does sunlight take to reach it? (Light takes 499 s to cross 1 AU.)
 

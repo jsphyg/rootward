@@ -42,6 +42,10 @@ The smaller the clump, the less its gravity squeezes the core. Below about **0.0
 
 At the other end, stars much over about 100 solar masses are rare: they shine so fiercely that their light blows away gas before more can fall on.
 
+:::widget star-birth
+caption: Real clumps lose most of their gas along the way, so a one-Sun star starts from a heavier clump. Here all of it ends up in the star, and millions of years take 4 seconds.
+:::
+
 ## Born in crowds
 
 A single molecular cloud makes hundreds or thousands of stars at once, as a **star cluster**. Most clusters drift apart over hundreds of millions of years. The Sun was almost certainly born in one, its siblings now scattered around the galaxy.

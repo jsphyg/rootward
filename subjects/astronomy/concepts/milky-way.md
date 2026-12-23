@@ -17,6 +17,10 @@ On a dark night far from city lights, a pale, glowing band arches across the sky
 
 The band is our own galaxy seen from inside. The Milky Way is a flat disc of stars, and the Sun lies within it. Look along the disc and you see through vast numbers of stars, which merge into a glow. Look out of the disc and you see far fewer.
 
+:::widget look-around
+caption: A simplified galaxy: a smooth disc and bulge with no spiral arms and no dust. In the real sky, dark dust hides much of the crowded middle. The star counts come from this model.
+:::
+
 ## The shape of our galaxy
 
 | Part | What it is | Its stars |

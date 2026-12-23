@@ -47,6 +47,10 @@ Near the young Sun, the disc was hot. Only rock and metal could stay solid; wate
 
 Leftover planetesimals remain as asteroids (rocky, inside) and comets (icy, outside).
 
+:::widget solar-birth
+caption: A cartoon. Step 1 uses real gravity on a few hundred specks. In step 2 the amounts of rock and ice are round numbers, and planet sizes and times are not to scale.
+:::
+
 ## The age
 
 Some meteorites contain radioactive atoms that have been decaying since they formed. Measuring how much has decayed, using the half-life idea, gives about 4.6 billion years, the age of the solar system.
