@@ -1,0 +1,361 @@
+== 4.1
+WHERE|a|Friar Laurence's cell.
+WHO|Friar Laurence, Paris and Juliet.
+WANT|Paris wants a wedding date. Juliet wants a way out, or to die.
+BEFORE|It's Tuesday morning. Juliet's parents and her nurse have all turned against her.
+@ 0-5
+> Friar Laurence and Paris come in.
+> Friar Laurence: On Thursday, sir? That's very soon.
+> Paris: Her father wants it that way, and I'm not going to slow him down.
+> Friar Laurence: You say that you don't know how the lady feels. That's not a good way to do it. I don't like it.
+> Paris: She's crying terribly over Tybalt, so I haven't said much to her about love. You can't court someone in a house full of tears. Her father thinks it's dangerous for her to be so sad, so he's hurrying the wedding, to stop the flood. When she's alone she thinks about it too much, and company will help. So now you know the reason for the hurry.
+> Friar Laurence: (to himself) I wish I didn't know the reason why it should be slowed down. (aloud) Look, sir, here she comes.
+t|My father Capulet|His future father-in-law.
+w|I am nothing slow to slack his haste|"I'm not going to hold him back."
+w|Uneven is the course|"It's not a straight way to go about it."
+o|Immoderately|Too much.
+b|Venus|The goddess of love.
+t|sway|Power over her.
+o|inundation|Flood.
+t|minded|Thought about.
+@ 6-16
+> Juliet comes in.
+> Paris: I'm happy to meet you, my lady and my wife!
+> Juliet: Maybe, sir, when I may be a wife.
+> Paris: That "may be" must be, my love, on Thursday.
+> Juliet: What must be will be.
+> Friar Laurence: That's certainly true.
+> Paris: Have you come to confess to this father?
+> Juliet: If I answered that, I'd be confessing to you.
+> Paris: Don't tell him that you don't love me.
+> Juliet: I'll confess to you that I love him.
+> Paris: And I'm sure you'll confess that you love me.
+j|may be must be|She answers every line politely and gives him nothing at all. It's like a tennis match where one player doesn't know that there's a game.
+o|text|A wise saying, or a line from the Bible.
+j|that I love him|Paris thinks that "him" is the friar. Or God. She lets him think so.
+?|Is Paris a bad man?|No, and that's important. He's polite, he's patient, and he does seem to like her. But notice "my wife". He never asks her what she wants. Nobody has told him that anything's wrong.
+@ 17-25
+> Juliet: If I do, it'll be worth more if I say it behind your back than to your face.
+> Paris: Poor thing, your face is spoiled with crying.
+> Juliet: The tears haven't won much. It was bad enough before.
+> Paris: Saying that is worse to your face than the tears are.
+> Juliet: It's not an insult if it's true, sir. And I said it to my own face.
+> Paris: Your face is mine, and you've insulted it.
+> Juliet: Maybe so, because it isn't mine. (to the friar) Are you free now, father, or shall I come back for evening mass?
+> Friar Laurence: I'm free now, my sad daughter. My lord, we'd like to be alone.
+> Paris: God forbid that I should disturb anyone's prayers! Juliet, I'll wake you up early on Thursday. Until then, goodbye, and here's a holy kiss.
+t|price|Value.
+t|abused|Spoiled.
+j|not mine own|It belongs to Romeo. Paris thinks that she's agreeing with him.
+o|pensive|Sadly thoughtful.
+o|God shield|God forbid.
+t|rouse ye|Wake you up. The bridegroom came with music to wake the bride.
+@ 26-28:9
+> Juliet: Oh, shut the door! And then come and cry with me. There's no hope, no cure, no help!
+> Friar Laurence: Oh, Juliet, I already know what's wrong, and I'm at my wits' end. I hear that you have to marry this count on Thursday, and nothing can put it off.
+> Juliet: Don't tell me that you've heard about it, unless you can tell me how to stop it. If you're so wise and you can't help me, then just say that I'm right to do this, and I'll fix it right now with this knife. God joined my heart to Romeo's, and you joined our hands. Before this hand signs another marriage, or my true heart turns to another man, I'll stop them both.
+w|past the compass of my wits|"Further than my brain can reach."
+o|prorogue|Put off.
+t|presently|Right now.
+p|label to another deed|A "label" was the strip that held the seal on a legal paper, a "deed". Her hand has already signed one contract.
+o|treacherous revolt|Betrayal.
+@ 28:10-29:*
+> So use your long experience and give me some advice, now. If you can't, this knife will be the judge between me and my troubles. Don't take so long to speak. I want to die, if what you say isn't a cure.
+> Friar Laurence: Stop, my daughter. I can see a kind of hope. But it's as desperate as the thing that we want to stop. If you're strong enough to kill yourself so that you don't have to marry Paris, then maybe you'd do something that's like death to get out of this. If you dare, I'll give you the cure.
+o|'Twixt my extremes|Between my terrible troubles.
+o|umpire|Judge, referee. She means that the knife will decide.
+t|issue|Result.
+o|copest with|Deals with, meets.
+t|chide away|Drive away.
+?|Why doesn't he just tell the truth?|It's the question that everyone asks. He could go to her father and say "she's already married, I did it myself." It might have been awful, and it might have saved everyone. But he'd have to admit what he did. So he thinks up something clever instead.
+?|Is she only threatening?|No. She has a knife, and she's quite calm. Compare Romeo in 3.3, who waved his sword about and had to be stopped. She's thought it through, and the friar can see that she means it.
+@ 30
+> Juliet: Tell me to jump off that tower before you make me marry Paris! Tell me to walk where there are thieves, or hide where there are snakes. Chain me up with roaring bears. Shut me up every night in a room full of rattling dead men's bones and yellow skulls with no jaws. Tell me to get into a new grave and hide with a dead man. Just hearing about things like that used to make me shake. But I'll do it without any fear, if it lets me stay a faithful wife to my sweet love.
+o|battlements|The top of a castle wall.
+w|thievish ways|Roads where there are robbers.
+b|charnel-house|A building where they put old bones when they dug up graves to make space.
+o|reeky shanks|Stinking leg bones.
+o|chapless|Without a jaw.
+o|shroud|The cloth around a dead body.
+p|new-made grave|She's trying to think of the worst things in the world. She has no idea how close she is.
+@ 31:0-17
+> Friar Laurence: All right, then. Go home, be cheerful, and say that you'll marry Paris. Tomorrow is Wednesday. Tomorrow night, make sure that you sleep alone. Don't let your nurse sleep in your room. Take this little bottle with you, and when you're in bed, drink it all. Right away you'll feel cold and sleepy all through your veins. Your pulse will stop. There'll be no warmth and no breath to show that you're alive. The red will go out of your lips and cheeks, and your eyes will close, as if death had shut them. You'll be stiff and cold, like a dead body. You'll stay like that for forty-two hours, and then you'll wake up as if you'd had a nice sleep.
+b|lie with thee|Sleep in the same room. The nurse usually slept beside her.
+o|vial|A tiny bottle.
+o|distilled liquor|A strong liquid. He made it from his plants.
+t|humour|Liquid in the body.
+o|surcease|Stop.
+p|roses in thy lips|She'll be a flower that fades.
+t|eyes' windows|Eyelids. They were like shutters.
+o|supple government|The power to move.
+b|two and forty hours|Forty-two. Is there a drug like that? No. But it's in the old story, and you have to accept it.
+@ 31:18-34:*
+> So when the bridegroom comes to wake you in the morning, you'll seem dead. Then, as we do in this country, they'll carry you in your best clothes, with your face uncovered, to the old tomb where all the Capulets lie. Meanwhile I'll write and tell Romeo our plan, and he'll come here. He and I will watch until you wake up, and that same night he'll take you to Mantua. That'll save you, unless you change your mind or get scared.
+> Juliet: Give it to me, give it to me! Don't talk to me about fear!
+> Friar Laurence: Here you are. Now go, and be strong and lucky. I'll send a friar to Mantua quickly, with my letters to your husband.
+> Juliet: Love, give me strength, and strength will help me! Goodbye, dear father!
+o|vault|A tomb under the ground, like a stone room.
+o|against|By the time that.
+o|drift|Plan.
+o|inconstant toy|Silly change of mind.
+o|Abate|Weaken.
+j|Give me, give me!|She takes it as a child takes a toy.
+?|Can you see what might go wrong?|Try it. The plan needs the drug to work, nobody to notice, a letter to arrive in time, and everyone to be in the right place at the right hour. There's no plan B. He has a good heart and too much faith in his own cleverness.
+EXPLAIN|Juliet tells the friar that she'll kill herself before she'll marry Paris. So he gives her a drug that will make her look dead for almost two days. Her family will put her in the tomb, Romeo will get a letter telling him the plan, and he'll be there when she wakes up, to take her away.
+
+== 4.2
+WHERE|a|Hall in Capulet's house.
+WHO|Juliet's parents, the nurse, a servant, and then Juliet.
+WANT|Her father wants a perfect wedding.
+BEFORE|It's Tuesday, later on. Juliet has the little bottle hidden with her.
+@ 0-5
+> Capulet comes in with his wife, the nurse and two servants.
+> Capulet: Invite all the guests on this list. (One servant goes.) You, go and hire me twenty good cooks.
+> Servant: You won't get any bad ones, sir. I'll test whether they can lick their fingers.
+> Capulet: How does that test them?
+> Servant: Well, sir, it's a bad cook who won't lick his own fingers. So if he won't, he isn't coming.
+> Capulet: Go on, go. (The servant goes.) We won't be nearly ready in time. Has my daughter gone to Friar Laurence?
+j|twenty cunning cooks|"Cunning" means skillful. The day before, he'd said "a friend or two".
+j|lick his own fingers|If he won't eat his own cooking, don't hire him. It's an old saying.
+o|unfurnish'd|Not ready, without what we need.
+@ 6-11
+> Nurse: Yes, she has.
+> Capulet: Well, maybe he'll do her some good. She's a stubborn, silly girl.
+> Nurse: Look, here she comes from confession, and she looks cheerful.
+> Juliet comes in.
+> Capulet: Hello, my stubborn girl! Where have you been wandering?
+> Juliet: Somewhere that taught me to be sorry for disobeying you. Holy Laurence told me to kneel down here and ask you to forgive me. (She kneels.) Please forgive me! From now on I'll do everything you say.
+o|forsooth|Truly, yes.
+o|peevish|Childish, bad-tempered.
+t|harlotry|Silly girl. "Harlot" means "whore", but here he's only grumbling.
+o|gadding|Wandering about.
+o|behests|Orders.
+o|prostrate|Flat on the ground.
+j|I am ever ruled by you|It's a very good performance. She's become an actress in one day, and she has nobody left whom she can be honest with.
+?|What does her father see here?|A stubborn child who's come to her senses. He's happy, he's generous, and he hasn't noticed one thing about her. Nobody in this house has asked her what's wrong.
+@ 12-14
+> Capulet: Send for the count! Tell him about this. I'll have them married tomorrow morning!
+> Juliet: I met the young lord at Laurence's cell, and I was as loving to him as a modest girl should be.
+> Capulet: Oh, I'm glad! That's good. Stand up. That's how it should be. I want to see the count. Go on, I tell you, bring him here! I swear to God, our whole city owes a lot to this holy friar!
+w|knot knit up to-morrow morning|Tomorrow is Wednesday. He's just moved the wedding forward by a day, because he's so happy.
+o|becomed|Suitable.
+j|much bound to him|He owes the friar more than he knows.
+?|Why does one day matter?|Because the friar's whole plan was timed for Thursday. Now Juliet has to take the drug tonight, and everything starts a day too soon. And it's happened because she did her job too well.
+@ 15-19
+> Juliet: Nurse, will you come to my room and help me pick out the clothes and jewels that I'll need tomorrow?
+> Lady Capulet: No, not until Thursday. There's plenty of time.
+> Capulet: Go with her, nurse. We'll go to church tomorrow. (Juliet and the nurse go.)
+> Lady Capulet: We won't have enough food. It's nearly night already.
+> Capulet: Nonsense, I'll get busy, and everything will be fine, wife, I promise. You go and help Juliet dress up. I won't go to bed tonight. Leave it to me. I'll be the housewife for once. Hey! They've all gone out. Well, I'll walk over to Count Paris myself, and get him ready for tomorrow. My heart's so light, now that this difficult girl has come back to us!
+t|closet|A private room.
+o|needful|Necessary.
+o|provision|Supplies, food.
+j|play the housewife|He's bouncing around like a boy. He really does love her, when she says yes.
+o|wayward|Disobedient.
+o|reclaim'd|Brought back, tamed. It's a word for hawks, too.
+EXPLAIN|Juliet pretends to be sorry and says that she'll marry Paris. Her father is so happy that he moves the wedding forward to tomorrow. That's a disaster for the plan, because now she has to take the drug one night early.
+
+== 4.3
+WHERE|a|Juliet's chamber.
+WHO|Juliet.
+WANT|To be brave enough to drink it.
+BEFORE|It's Tuesday night, a day earlier than planned. The wedding is in the morning.
+@ 0-5
+> Juliet and the nurse come in.
+> Juliet: Yes, those clothes are the best. But please, nurse, leave me by myself tonight. I need to pray a lot, so that heaven will smile on me. You know that I'm in a bad way and full of sin.
+> Lady Capulet comes in.
+> Lady Capulet: Are you busy? Do you need my help?
+> Juliet: No, madam. We've picked out everything that I'll need tomorrow. So please leave me alone now, and let the nurse sit up with you tonight. I'm sure that you've got your hands full, it's all so sudden.
+> Lady Capulet: Good night. Go to bed and rest. You need it.
+o|attires|Clothes.
+o|orisons|Prayers.
+t|cross|Troubled, going wrong.
+o|cull'd|Picked out.
+o|behoveful|Needed.
+t|state|Ceremony.
+w|leave me to myself|She does what the friar told her to, and she sends the nurse away for the first time in her life.
+@ 6:0-9
+> Juliet: Goodbye! God knows when we'll meet again. I've got a cold, weak fear running through my veins, and it nearly freezes me. I'll call them back to comfort me. Nurse! No, what could she do here? I have to act this terrible scene alone. Come, little bottle. What if this mixture doesn't work at all? Will I be married tomorrow morning, then? No, no, this will stop it. Lie there. (She puts down her knife.)
+w|God knows when we shall meet again|She says "Farewell", and not "Good night". Her mother has already gone.
+t|thrills|Shivers.
+j|Nurse!|For one second she's a child again who wants her nurse.
+p|My dismal scene|An actor alone on the stage. She's right in every way.
+@ 6:10-15
+> What if it's a poison that the friar has given me to kill me, so that nobody finds out that he'd already married me to Romeo? I'm afraid that it is. But no, I don't think so, because he's always been shown to be a good man.
+o|Subtly|In a sly way.
+o|minister'd|Given, as medicine.
+t|still|Always.
+t|tried|Tested, proved.
+?|Is that a fair thing to suspect?|Yes. If she's dead, his secret's safe. It isn't true, but it shows how clever she is, and how alone. She has to decide in one minute whether to trust a man with her life.
+@ 6:16-30
+> What if I wake up in the tomb before Romeo comes to save me? That's a terrible thought! Won't I choke down there, where no fresh air gets in, and die before he comes? Or if I live, think how awful it'll be, in the dark, with death all around, in that old place where my family's bones have been piled up for hundreds of years. Tybalt's there, covered in blood, only just buried, rotting in his sheet. And they say that ghosts go there at night.
+o|redeem|Save.
+o|stifled|Choked, with no air.
+o|healthsome|Healthy, fresh.
+t|like|Likely.
+t|conceit|Imagination, thought.
+o|receptacle|Container.
+p|green in earth|Freshly buried.
+o|festering|Rotting.
+o|resort|Go, gather.
+@ 6:31-44
+> Oh no, isn't it likely that I'll wake up too early, with those horrible smells, and screams like mandrakes when they're pulled out of the ground, which drive people mad... Oh, if I wake up, won't I go crazy, with all those terrors around me? Will I play with my ancestors' bones, and pull Tybalt out of his sheet? Will I go so mad that I pick up some old relative's bone and beat my own brains out with it? Look! I think I see my cousin's ghost, looking for Romeo, who put his sword through him. Stop, Tybalt, stop! Romeo, I'm coming! I drink this to you. (She falls on her bed, behind the curtains.)
+b|mandrakes'|A plant with a root that looks like a little person. People said that it screamed when you pulled it up, and that anyone who heard it went mad.
+o|loathsome|Disgusting.
+o|distraught|Mad.
+o|Environed|Surrounded.
+o|rage|Madness.
+o|spit|Stab through, like meat on a roasting stick.
+w|this do I drink to thee|She lifts the bottle as if it were a glass of wine at a party.
+?|What makes her drink it?|Not calm courage. She frightens herself more and more until she sees Tybalt's ghost going after Romeo, and she drinks to get to Romeo first. In 4.1 she said "don't talk to me about fear". Here she's terrified, and she does it anyway. That's what brave really means.
+EXPLAIN|Alone in her room, Juliet thinks of everything that could go wrong. It might not work, it might be poison, or she might wake up alone in the dark among dead bodies and go mad. She's terrified. Then she thinks of Romeo, and drinks it.
+
+== 4.4
+WHERE|a|Hall in Capulet's house.
+WHO|Juliet's parents, the nurse and the servants.
+WANT|To get the wedding ready.
+BEFORE|It's three in the morning. Upstairs, behind the curtain, Juliet has just drunk it.
+@ 0-8
+> Lady Capulet and the nurse come in.
+> Lady Capulet: Here, take these keys and get more spices, nurse.
+> Nurse: They want dates and quinces in the pastry kitchen.
+> Capulet comes in.
+> Capulet: Come on, move, move, move! The rooster has crowed twice, the bell has rung, it's three o'clock. Look after the pies, good Angelica, and don't worry about the cost.
+> Nurse: Go away, you old housewife, go to bed. You'll be ill tomorrow if you stay up all night.
+> Capulet: Not a bit. I've stayed up all night for less than this, and I've never been ill.
+> Lady Capulet: Yes, you used to chase women in your time. But I'll make sure that you don't stay up like that now.
+> Capulet: What a jealous woman!
+o|quinces|A hard yellow fruit, good in pies.
+o|curfew-bell|A town bell. It usually rang in the evening, and again in the early morning.
+b|Angelica|Probably the nurse's name, or maybe a kitchen maid's.
+o|cot-quean|A man who does women's work.
+t|watching|Staying awake.
+j|mouse-hunt|A man who chases women at night.
+@ 9-16
+> Servants come in with roasting sticks, logs and baskets.
+> Capulet: Now, man, what have you got there?
+> First: Things for the cook, sir. I don't know what.
+> Capulet: Hurry, hurry! You, get some drier logs. Call Peter, he'll show you where they are.
+> Second: I've got a good enough head to find logs, sir. I don't need Peter.
+> Capulet: Ha, that's a good one! You funny devil, we'll call you blockhead. Goodness, it's day! The count will be here with his music any minute. He said he would. I can hear him! Nurse! Wife! Nurse, I say! (The nurse comes back.) Go and wake Juliet, and dress her up. I'll go and talk to Paris. Hurry, hurry, the bridegroom's here already. Hurry, I say!
+o|Mass|By the Mass. A mild oath.
+j|whoreson|"Son of a whore." He says it in a friendly way.
+j|logger-head|A blockhead, with a head made of log.
+t|straight|Right away.
+t|trim her up|Dress her nicely.
+?|Why do we need this scene?|Because it's cheerful. There are pies, logs, jokes, and an old man running around in his slippers. He says "make haste" again and again. And we're the only ones who know what's behind the curtain. Shakespeare makes you wait, and he makes you like them first.
+EXPLAIN|It's early on the wedding morning, and the whole house is busy and happy, cooking and joking. Paris arrives with music. Juliet's father sends the nurse to wake her up.
+
+== 4.5
+WHERE|a|Juliet's chamber.
+WHO|The nurse, then Juliet's parents, Paris and the friar, and then some musicians.
+WANT|They came for a wedding.
+BEFORE|Juliet is lying behind the curtains. She isn't dead. Nobody but the friar knows that.
+@ 0-1
+> The nurse comes in.
+> Nurse: Mistress! Juliet! Fast asleep, I bet. Hey, lamb! Hey, lady! Shame on you, sleepyhead! Love! Madam! Sweetheart! Bride! What, not a word? Get your money's worth now, and sleep for a week, because tonight Count Paris won't let you sleep much. God forgive me! How deeply she's sleeping! I'll have to wake her. Madam, madam, madam! If the count finds you in bed, he'll give you a shock! Won't you wake up? (She opens the curtains.) What, you got dressed and lay down again? I must wake you. Lady! Lady! Lady! Oh no, oh no! Help, help! My lady's dead! Oh, what a day, I wish I'd never been born! Bring some brandy! My lord! My lady!
+o|slug-a-bed|Someone who stays in bed too long.
+t|pennyworths|Your money's worth. Take all the sleep that you can get.
+t|set up his rest|Made up his mind. It's from a card game, where it meant "bet everything".
+j|God forgive me|She can't even wake a bride without a joke about the wedding night. Listen to how many cheerful names she tries before the last three "lady"s.
+@ 2-7
+> Lady Capulet comes in.
+> Lady Capulet: What's this noise?
+> Nurse: Oh, terrible day!
+> Lady Capulet: What's the matter?
+> Nurse: Look, look! Oh, sad day!
+> Lady Capulet: Oh no, oh no! My child, my only life, wake up, look at me, or I'll die with you! Help! Call for help!
+w|my only life|This is the woman who said "I have done with thee" two mornings ago.
+o|Revive|Come back to life.
+@ 8-15
+> Capulet comes in.
+> Capulet: Come on, bring Juliet out. Her husband's here.
+> Nurse: She's dead, she's passed away, she's dead, what a terrible day!
+> Lady Capulet: She's dead, she's dead, she's dead!
+> Capulet: What! Let me see her. Oh no, she's cold! Her blood has stopped, and she's stiff. She's been dead for a long time. Death's lying on her like an early frost on the sweetest flower in the whole field.
+> Nurse: Oh, terrible day!
+> Lady Capulet: Oh, sad time!
+> Capulet: Death has taken her and made me want to scream, but it's tied up my tongue, and I can't speak.
+t|settled|Stopped moving.
+p|untimely frost|A frost that comes when it shouldn't, and kills a flower. She was a bud in 2.2.
+j|will not let me speak|He says that he can't speak. Then he goes on speaking for the rest of the scene.
+@ 16-18
+> Friar Laurence and Paris come in with musicians.
+> Friar Laurence: Is the bride ready to go to church?
+> Capulet: Ready to go, but never to come back. Oh, son, on the night before your wedding Death slept with your wife. There she lies. She was a flower, and Death has taken her. Death's my son-in-law, Death's my heir. He's married my daughter. I'll die and leave him everything. Life and all that I own belong to Death.
+j|ready to go to church|He knows that she isn't dead. He has to play his part, and it can't be easy.
+p|Death lain with thy wife|She said this herself in 3.2: Death as her husband. "Deflowered" means that he's taken both her life and her place as a bride.
+o|living|Property, everything that I live on.
+@ 19-22
+> Paris: I've waited so long to see this morning, and does it show me this?
+> Lady Capulet: What a cursed, unhappy, miserable, hateful day! The worst hour that time has ever seen on its long journey! I had only one poor, loving child, only one thing to make me happy, and cruel death has snatched it away!
+> Nurse: Oh, sad! Oh, sad, sad, sad day! The saddest, the most terrible day that I've ever, ever seen! Oh, day! Oh, day! Oh, day! Oh, hateful day! There was never such a black day as this. Oh, sad day, oh, sad day!
+> Paris: Tricked, divorced, wronged, hurt, killed! Hateful death, you've tricked me and destroyed me! Oh, love! Oh, life! Not life, but love in death!
+o|solace|Comfort.
+o|Beguiled|Cheated.
+o|Accursed|Cursed.
+j|O woeful, woeful, woeful day!|It's hard not to smile, and maybe you're supposed to. She isn't dead, so Shakespeare lets them all wail a bit too much. He saves the real grief for later.
+@ 23-24:11
+> Capulet: Hated, miserable, tortured, killed! Why did you come now, cruel time, to murder our celebration? Oh, child! My soul, and not my child! You're dead! My child's dead, and all my joy is buried with her.
+> Friar Laurence: Quiet, for shame! Shouting like this won't cure anything. You and heaven shared this lovely girl. Now heaven has all of her, and that's better for her. You couldn't keep your part from dying, but heaven keeps its part alive forever. The most that you wanted was to see her go up in the world. And now you're crying because she's gone up above the clouds, as high as heaven itself? You love your child badly, if you go mad when you see that she's well.
+t|Uncomfortable|Without any comfort.
+t|solemnity|Celebration.
+t|confusion's|Disaster's. In the next line, "confusions" means noise and mess.
+t|promotion|Rising in the world. A rich marriage was a promotion.
+j|she is well|People said "she's well" about the dead, who are in heaven. She really is well, though. He's choosing his words very carefully, so that he doesn't quite lie.
+@ 24:12-26:*
+> The best wife isn't the one who's married for a long time, but the one who dies young. Dry your tears, put your rosemary on this beautiful body, and carry her to church in her best clothes, as we always do. It's natural to cry, but if you think about it, you should be glad.
+> Capulet: Everything that we got ready for a party will be used for a black funeral. Our music will be sad bells, our wedding food will be a burial meal, our happy songs will be slow and sad, and our wedding flowers will go on a grave. Everything has turned into its opposite.
+> Friar Laurence: Go in, sir, and you, madam, go with him. You too, Sir Paris. Everyone get ready to follow her to her grave. Heaven's frowning at you for something you did wrong. Don't make it angrier by going against it.
+b|rosemary|For remembering the dead. The nurse talked about rosemary and Romeo in 2.4.
+t|fond|Foolish.
+o|dirges|Songs for the dead.
+o|ordained|Planned.
+p|to the contrary|A wedding turns into a funeral in one minute, with the same flowers and the same food. You could say that about the whole play.
+o|lour|Frown.
+?|Is the friar being kind here?|He's in a hard place. He has to stop them from looking too closely, and he can't bear to see them suffer. But he does let two parents believe that their only child is dead, and he tells them that it's their own fault. It isn't his best moment.
+@ 27-34
+> First: Well, we may as well put our pipes away and go.
+> Nurse: Good friends, yes, put them away. You can see that it's a sad case.
+> First: Yes, and my case could do with repairing.
+> Peter comes in.
+> Peter: Musicians, musicians! Play "Heart's Ease"! If you want me to live, play "Heart's Ease"!
+> First: Why "Heart's Ease"?
+> Peter: Because my own heart's playing "My Heart Is Full of Woe". Play me some cheerful sad song to comfort me.
+> First: No sad songs. This isn't the time.
+j|the case may be amended|The nurse means "situation". He means the case of his instrument.
+b|Heart's ease|A popular happy song. "My heart is full of woe" was from another one.
+j|merry dump|A "dump" was a sad song. So it's a cheerful sad song.
+@ 35-43
+> Peter: So you won't?
+> First: No.
+> Peter: Then I'll give it to you properly.
+> First: What will you give us?
+> Peter: No money, that's for sure. An insult. I'll call you beggars with fiddles.
+> First: Then I'll call you a servant.
+> Peter: Then I'll put this servant's knife on your head. I won't put up with your notes. I'll re you and I'll fa you. Do you note that?
+> First: If you re us and fa us, you're noting us.
+> Second: Please put away your knife, and take out your wit.
+o|gleek|A joke or insult.
+b|minstrel|A wandering musician. It was nearly the same as calling someone a tramp.
+o|pate|Head.
+j|crotchets|Musical notes, and also silly ideas.
+j|I'll re you, I'll fa you|The notes "re" and "fa", as in do, re, mi.
+@ 44-52
+> Peter: Then watch out for my wit! I'll beat you with my iron wit, and put away my iron knife. Answer me like men. "When sadness hurts your heart, and gloomy thoughts fill your mind, then music with her silver sound"... Why "silver sound"? Why "music with her silver sound"? What do you say, Simon Catling?
+> First: Well, sir, because silver sounds sweet.
+> Peter: Good try! What do you say, Hugh Rebeck?
+> Second: I say "silver sound" because musicians play for silver.
+> Peter: Another good try! What do you say, James Soundpost?
+> Third: Well, I don't know what to say.
+> Peter: Oh, excuse me, you're the singer. I'll say it for you. It's "music with her silver sound" because musicians never get gold for playing. "Then music with her silver sound will quickly make things better."
+> First: What an annoying man!
+> Second: To hell with him! Come on, let's go in, wait for the mourners, and stay for lunch.
+o|doleful|Sad.
+j|Simon Catling|All three names are jokes. A "catling" is a string made of gut, a "rebeck" is an old kind of violin, and a "soundpost" is the little peg inside one.
+o|redress|Help, relief.
+o|pestilent|Annoying, like a disease.
+o|tarry|Wait.
+j|stay dinner|There's going to be a big meal, whatever happens.
+?|What's this silly bit doing here?|Many productions cut it. It gave the clown who played Peter something to do. But there's a point in it as well. A girl has just "died", and the hired men are thinking about their pay and their lunch. The world goes on.
+EXPLAIN|The nurse finds Juliet lying in bed and thinks that she's dead. Her parents and Paris are heartbroken, and the wedding turns into a funeral. The friar, who knows the truth, tells them to stop crying and get her to the church. Then the wedding musicians joke about whether they'll still get lunch.

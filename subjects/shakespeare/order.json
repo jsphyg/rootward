@@ -1,0 +1,68 @@
+[
+ {
+  "title": "Macbeth",
+  "href": "../macbeth/",
+  "kind": "Tragedy, short",
+  "about": "A soldier is told that he'll be king, and he kills to make it come true."
+ },
+ {
+  "slug": "romeo-and-juliet",
+  "title": "Romeo and Juliet",
+  "kind": "Tragedy, love story",
+  "about": "Two teenagers fall in love, and their families hate each other."
+ },
+ {
+  "slug": "a-midsummer-nights-dream",
+  "title": "A Midsummer Night's Dream",
+  "kind": "Comedy, short",
+  "about": "Four young lovers, a troop of fairies and a very bad play, all lost in one wood on one night."
+ },
+ {
+  "slug": "julius-caesar",
+  "title": "Julius Caesar",
+  "kind": "Tragedy, politics",
+  "about": "A good man joins a plot to kill his friend, because he's afraid of what that friend might become."
+ },
+ {
+  "slug": "much-ado-about-nothing",
+  "title": "Much Ado About Nothing",
+  "kind": "Comedy",
+  "about": "Two people who can't stop insulting each other get tricked into love, and a lie nearly ruins a wedding."
+ },
+ {
+  "slug": "twelfth-night",
+  "title": "Twelfth Night",
+  "kind": "Comedy",
+  "about": "A shipwrecked girl dresses as a boy, and everyone falls in love with the wrong person."
+ },
+ {
+  "slug": "the-merchant-of-venice",
+  "title": "The Merchant of Venice",
+  "kind": "Comedy, a dark one",
+  "about": "A man borrows money and promises a pound of his own flesh if he can't pay it back."
+ },
+ {
+  "slug": "othello",
+  "title": "Othello",
+  "kind": "Tragedy",
+  "about": "A great general trusts the one man who's trying to destroy him."
+ },
+ {
+  "slug": "the-tempest",
+  "title": "The Tempest",
+  "kind": "Late play, magic",
+  "about": "A magician on an island raises a storm, and it brings him every enemy he has."
+ },
+ {
+  "slug": "hamlet",
+  "title": "Hamlet",
+  "kind": "Tragedy, the longest",
+  "about": "A prince's dead father asks him for revenge, and he can't stop thinking."
+ },
+ {
+  "slug": "king-lear",
+  "title": "King Lear",
+  "kind": "Tragedy",
+  "about": "An old king gives everything to the daughters who flatter him, and nothing to the one who's honest."
+ }
+]

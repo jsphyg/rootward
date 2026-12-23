@@ -78,7 +78,7 @@ summary::marker{color:var(--word)}
 [data-mode=play] .n{text-decoration:none;cursor:text}[data-mode=play] .n:hover{background:none}
 /* note window */
 #pop{position:fixed;z-index:9;width:min(390px,calc(100vw - 24px));background:var(--pop);box-shadow:0 14px 44px rgba(0,0,0,.65);padding:14px 18px 8px;font-size:16.5px;line-height:1.52}
-#pop[hidden]{display:none}
+#pop[hidden]{display:none}#pop:focus{outline:none}
 #pop .kind{font-size:14px;font-weight:600;margin:0}
 #pop h3{font-size:19px;margin:0 0 4px}
 #pop p{margin:0 0 6px}

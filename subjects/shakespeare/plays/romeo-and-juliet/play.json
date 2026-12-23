@@ -1,0 +1,277 @@
+{
+ "title": "Romeo and Juliet",
+ "slug": "romeo-and-juliet",
+ "src": "romeo-and-juliet",
+ "fix": [
+  [
+   "2.P",
+   1,
+   5,
+   "betwitched",
+   "bewitched"
+  ],
+  [
+   "2.1",
+   4,
+   1,
+   "on my lie",
+   "on my life"
+  ]
+ ],
+ "sp": [
+  [
+   "1.P",
+   0,
+   "Chorus"
+  ],
+  [
+   "2.5",
+   3,
+   "Juliet"
+  ],
+  [
+   "2.6",
+   5,
+   "Friar Laurence"
+  ],
+  [
+   "3.1",
+   48,
+   "Romeo"
+  ],
+  [
+   "3.2",
+   3,
+   "Juliet"
+  ],
+  [
+   "4.4",
+   10,
+   "Capulet"
+  ],
+  [
+   "4.4",
+   16,
+   "Capulet"
+  ],
+  [
+   "5.1",
+   3,
+   "Romeo"
+  ]
+ ],
+ "names": [
+  "Citizen",
+  "Second Capulet",
+  "Capulet",
+  "Chorus"
+ ],
+ "titles": {
+  "1.P": "The story in fourteen lines",
+  "1.1": "A fight about nothing",
+  "1.2": "A guest list and a servant who can’t read",
+  "1.3": "Would you like to be married?",
+  "1.4": "Queen Mab",
+  "1.5": "The party",
+  "2.P": "What just happened, in fourteen more",
+  "2.1": "Mercutio calls for Romeo",
+  "2.2": "The balcony",
+  "2.3": "The friar’s garden",
+  "2.4": "Jokes in the street, and a message",
+  "2.5": "Waiting for news",
+  "2.6": "At the friar’s cell",
+  "3.1": "A hot afternoon",
+  "3.2": "Juliet waits for night",
+  "3.3": "Romeo and the friar",
+  "3.4": "A father makes a plan",
+  "3.5": "Morning",
+  "4.1": "The friar’s idea",
+  "4.2": "Juliet comes home",
+  "4.3": "Alone",
+  "4.4": "Three in the morning",
+  "4.5": "Wake up",
+  "5.1": "News in Mantua",
+  "5.2": "A letter",
+  "5.3": "The Capulet tomb"
+ },
+ "pitch": "Two teenagers fall in love, and their families hate each other. The play tells you how it ends in its first minute. The question is how something so good can go so wrong in five days.",
+ "ask": "Why does Mercutio fight?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“bewitched by the charm of looks” (Act 2, Prologue)",
+  "“on my life” (2.1)"
+ ],
+ "words": [
+  [
+   "wherefore",
+   "why (not “where”)"
+  ],
+  [
+   "anon, by and by, presently, straight",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "stay",
+   "wait"
+  ],
+  [
+   "soft!",
+   "wait! hush!"
+  ],
+  [
+   "fond",
+   "foolish"
+  ],
+  [
+   "happy",
+   "lucky"
+  ],
+  [
+   "light",
+   "not serious, easily won, or bright. He plays with it all through"
+  ],
+  [
+   "sad",
+   "serious, or unhappy"
+  ],
+  [
+   "counsel",
+   "advice, or a secret"
+  ],
+  [
+   "cousin, coz",
+   "any relative, or a friend"
+  ],
+  [
+   "marry",
+   "“well” or “why”, a mild oath by the Virgin Mary"
+  ],
+  [
+   "fain",
+   "gladly"
+  ],
+  [
+   "o’er",
+   "over"
+  ],
+  [
+   "shrift",
+   "confession to a priest"
+  ],
+  [
+   "ghostly",
+   "spiritual"
+  ],
+  [
+   "cell",
+   "a friar’s small room"
+  ],
+  [
+   "banished",
+   "sent away forever. Say it in three beats when the line needs it"
+  ],
+  [
+   "good den, god-den",
+   "good evening"
+  ],
+  [
+   "withal",
+   "with it, as well"
+  ]
+ ],
+ "who": [
+  [
+   "Romeo Montague",
+   "ROH-mee-oh, MON-tuh-gyoo",
+   "A young man who loves being in love."
+  ],
+  [
+   "Juliet Capulet",
+   "JOO-lee-et, KAP-yoo-let",
+   "Not quite fourteen. Clever, careful and honest."
+  ],
+  [
+   "Mercutio",
+   "mer-KYOO-shee-oh",
+   "Romeo’s best friend, and the Prince’s relative. The funniest man in the play."
+  ],
+  [
+   "Benvolio",
+   "ben-VOH-lee-oh",
+   "Romeo’s cousin. He tries to keep the peace."
+  ],
+  [
+   "Tybalt",
+   "TIB-ult",
+   "Juliet’s cousin. He’s always ready to fight."
+  ],
+  [
+   "The nurse",
+   "",
+   "She has looked after Juliet since she was a baby. She never stops talking."
+  ],
+  [
+   "Peter",
+   "",
+   "The nurse’s servant."
+  ],
+  [
+   "Friar Laurence",
+   "FRY-er LOR-ence",
+   "A kind old priest who grows plants and makes medicines."
+  ],
+  [
+   "Old Capulet and Lady Capulet",
+   "",
+   "Juliet’s parents."
+  ],
+  [
+   "Old Montague and Lady Montague",
+   "",
+   "Romeo’s parents. We hardly see them."
+  ],
+  [
+   "Paris",
+   "",
+   "A rich young count who wants to marry Juliet."
+  ],
+  [
+   "The Prince, Escalus",
+   "ESS-kuh-lus",
+   "He rules Verona, and he’s tired of the fighting."
+  ],
+  [
+   "Rosaline",
+   "ROZ-uh-line",
+   "The girl whom Romeo loves when the play starts. We never meet her."
+  ],
+  [
+   "Balthasar and Abraham",
+   "BAL-thuh-zar",
+   "Servants of the Montagues."
+  ],
+  [
+   "Sampson and Gregory",
+   "",
+   "Servants of the Capulets."
+  ],
+  [
+   "Friar John",
+   "",
+   "He carries a letter."
+  ],
+  [
+   "The Chorus",
+   "",
+   "One actor who talks straight to us, twice."
+  ]
+ ]
+}
