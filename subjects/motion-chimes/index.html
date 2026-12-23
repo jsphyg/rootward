@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion Chimes</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0e1620;color:#e8f0f4;font:16px/1.45 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:16px;gap:12px}
+main{width:100%;max-width:480px;display:flex;flex-direction:column;gap:12px}
+h1{font-size:22px;font-weight:600}
+#view{position:relative;width:100%;aspect-ratio:3/4;max-height:58vh;background:#172433;border-radius:16px;overflow:hidden}
+video,canvas#fx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#msg{position:absolute;left:0;right:0;bottom:0;padding:12px;text-align:center;background:rgba(8,14,22,.72)}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:14px;width:100%;background:#8fd3c8;color:#08211d}
+button.on{background:#26384a;color:#e8f0f4}
+label{display:flex;flex-direction:column;gap:4px}
+label span{display:flex;justify-content:space-between;color:#a9bccb;font-size:14px}
+label.row{flex-direction:row;align-items:center;gap:10px;font-size:14px}
+#propped{width:20px;height:20px;accent-color:#8fd3c8}
+label.alt{font-size:14px;color:#a9bccb;background:#172433;border-radius:12px;padding:12px;gap:8px}
+input[type=range]{width:100%;accent-color:#8fd3c8}
+p{color:#a9bccb;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<a href="../" style="color:#8fd3c8;font-size:14px">← Atlas</a>
+<h1>Motion Chimes</h1>
+<div id="view">
+  <video id="v" playsinline muted></video>
+  <canvas id="fx"></canvas>
+  <div id="msg" role="status">Tap Start, then allow the camera.</div>
+</div>
+<button id="go">Start</button>
+<label class="alt">No camera? Record or choose a video instead<input id="file" type="file" accept="video/*"></label>
+<p id="why" hidden></p>
+<label><span><b>Sensitivity</b><i>gentle moves play</i></span><input id="sens" type="range" min="0" max="100" value="55"></label>
+<label><span><b>Busyness</b><i>calm to lively</i></span><input id="busy" type="range" min="0" max="100" value="40"></label>
+<label class="row"><input id="propped" type="checkbox">Phone is propped up (turns off the shake check)</label>
+<p>Lean the phone on something so it stays still. Turn your media volume up. The camera picture stays on your phone and is not saved.</p>
+</main>
+<script>
+const W=64,H=48,COLS=5,ROWS=3;
+const $=id=>document.getElementById(id);
+
+/* ---------- motion detection ---------- */
+function meanAbs(a,b,dx,dy,x0=4,x1=W-4,y0=4,y1=H-4){
+  let s=0,n=0;
+  for(let y=y0;y<y1;y+=2)for(let x=x0;x<x1;x+=2){
+    s+=Math.abs(a[y*W+x]-b[(y+dy)*W+x+dx]);n++;
+  }
+  return s/n;
+}
+/* cur, prev: grayscale frames. Returns the share of each cell that moved. */
+function analyze(cur,prev,sens,propped){
+  // hand shake: if sliding the old frame explains most of the change, line it up first
+  const still=meanAbs(cur,prev,0,0);
+  let best=still,bx=0,by=0;
+  if(!propped&&still>2)for(let dy=-3;dy<=3;dy++)for(let dx=-3;dx<=3;dx++){
+    const e=meanAbs(cur,prev,dx,dy);
+    if(e<best){best=e;bx=dx;by=dy;}
+  }
+  // real shake moves every corner of the picture, not only the thing in the middle
+  const corners=[[4,20,4,16],[44,60,4,16],[4,20,32,44],[44,60,32,44]];
+  const shaking=(bx||by)&&best<still*0.6&&
+    corners.filter(c=>meanAbs(cur,prev,bx,by,...c)<meanAbs(cur,prev,0,0,...c)*0.8).length>=3;
+  if(!shaking){bx=0;by=0;}
+  // overall brightness change (auto exposure, flicker)
+  let mc=0,mp=0;
+  for(let i=0;i<W*H;i++){mc+=cur[i];mp+=prev[i];}
+  const light=(mc-mp)/(W*H);
+  // how grainy the camera is right now, judged from the quietest third of the picture
+  const sample=[];
+  for(let y=3;y<H-3;y+=2)for(let x=3;x<W-3;x+=2)sample.push(Math.abs(cur[y*W+x]-prev[(y+by)*W+x+bx]-light));
+  sample.sort((a,b)=>a-b);
+  const grain=sample[sample.length*0.3|0];
+  const thr=Math.max(30-sens*0.22,Math.min(32,grain*7));   // dim rooms need a higher bar
+  const hit=new Array(COLS*ROWS).fill(0),tot=new Array(COLS*ROWS).fill(0);
+  for(let y=3;y<H-3;y++)for(let x=3;x<W-3;x++){
+    const c=((y-3)*ROWS/(H-6)|0)*COLS+((x-3)*COLS/(W-6)|0);
+    const p=(y+by)*W+x+bx;
+    let d=Math.abs(cur[y*W+x]-prev[p]-light);
+    // after lining up, edges can be off by part of a pixel, so forgive them
+    if(shaking)d-=0.6*(Math.abs(prev[p+1]-prev[p-1])+Math.abs(prev[p+W]-prev[p-W]));
+    tot[c]++;
+    if(d>thr)hit[c]++;
+  }
+  return{cells:hit.map((h,i)=>h/tot[i]),shaking:!!shaking};
+}
+
+/* ---------- which cells ring ---------- */
+const nextOk=new Array(COLS*ROWS).fill(0);
+let tokens=1,lastT=0;
+function pick(cells,now,busy,sens,rand=Math.random){
+  const rate=0.8+busy*0.06;             // notes per second, at most
+  tokens=Math.min(2,tokens+Math.max(0,now-lastT)*rate);lastT=now;
+  const floor=0.05-sens*0.0004;         // ignore specks of camera noise
+  const live=cells.map((a,i)=>({i,a})).filter(c=>c.a>floor&&now>=nextOk[c.i]);
+  const out=[];
+  while(tokens>=1&&live.length){
+    let sum=live.reduce((s,c)=>s+c.a,0),r=rand()*sum,k=0;
+    while(k<live.length-1&&(r-=live[k].a)>0)k++;
+    const c=live.splice(k,1)[0];
+    if(rand()>Math.min(1,0.25+c.a*4))continue;
+    nextOk[c.i]=now+0.7+rand()*0.6;
+    tokens--;
+    out.push({cell:c.i,strength:Math.min(1,Math.sqrt(c.a*2.5))});
+  }
+  return out;
+}
+
+/* ---------- chime sound ---------- */
+// C major pentatonic, so any mix of notes sounds in key
+const NOTES=[523.25,587.33,659.25,783.99,880,1046.5,1174.66,1318.51,1567.98,1760,2093,2349.32,2637.02,3135.96,3520];
+// bottom row low, top row high, left to right going up
+const noteFor=cell=>NOTES[(ROWS-1-(cell/COLS|0))*COLS+cell%COLS];
+let ac,master,wet;
+function audio(){
+  if(ac){ac.resume();return;}
+  ac=new(window.AudioContext||window.webkitAudioContext)();
+  const comp=ac.createDynamicsCompressor();comp.connect(ac.destination);
+  master=ac.createGain();master.gain.value=0.6;master.connect(comp);
+  const verb=ac.createConvolver(),len=ac.sampleRate*3,ir=ac.createBuffer(2,len,ac.sampleRate);
+  for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);}
+  verb.buffer=ir;wet=ac.createGain();wet.gain.value=0.28;wet.connect(verb);verb.connect(master);
+}
+function chime(cell,strength,delay=0){
+  const t=ac.currentTime+delay+Math.random()*0.12,f=noteFor(cell)*(1+(Math.random()-.5)*0.004);
+  const bus=ac.createGain();bus.gain.value=0.05+strength*0.16;
+  let out=bus;
+  if(ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=(cell%COLS)/(COLS-1)*1.4-0.7;bus.connect(p);out=p;}
+  out.connect(master);out.connect(wet);
+  // a struck metal tube: a few overtones that fade at different speeds
+  [[1,1,3.2],[2.76,0.35,1.3],[5.4,0.14,0.55],[8.93,0.06,0.25]].forEach(([m,a,dur])=>{
+    if(f*m>12000)return;
+    const o=ac.createOscillator(),g=ac.createGain();
+    o.frequency.value=f*m;
+    g.gain.setValueAtTime(0.0001,t);
+    g.gain.exponentialRampToValueAtTime(a,t+0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    o.connect(g);g.connect(bus);o.start(t);o.stop(t+dur+0.05);
+    if(m===1)o.onended=()=>{out.disconnect();bus.disconnect();};
+  });
+}
+
+/* ---------- camera and drawing ---------- */
+const video=$('v'),fx=$('fx'),g=fx.getContext('2d');
+const small=document.createElement('canvas');small.width=W;small.height=H;
+const sg=small.getContext('2d',{willReadFrequently:true});
+let fileUrl=null,stream=null,prev=null,timer=0,rings=[],started=0,lock=null,busyStarting=false;
+window.stats={frames:0,notes:0,shaky:0};
+const say=t=>{$('msg').textContent=t;$('msg').hidden=!t;};
+
+function frame(){
+  if(!stream||video.readyState<2)return;
+  sg.drawImage(video,0,0,W,H);
+  const px=sg.getImageData(0,0,W,H).data,cur=new Float32Array(W*H);
+  for(let i=0;i<W*H;i++)cur[i]=0.299*px[i*4]+0.587*px[i*4+1]+0.114*px[i*4+2];
+  const now=performance.now()/1000;
+  if(prev&&now-started>1.5){            // let the camera settle first
+    const r=analyze(cur,prev,+$('sens').value,$('propped').checked);
+    stats.frames++;if(r.shaking)stats.shaky++;
+    say(r.shaking?'Picture is moving. Hold still, or prop it up and tick the box below.':'');
+    for(const n of pick(r.cells,now,+$('busy').value,+$('sens').value)){
+      chime(n.cell,n.strength);stats.notes++;
+      rings.push({cell:n.cell,s:n.strength,t:now});
+    }
+  }
+  prev=cur;
+  draw(now);
+}
+function draw(now){
+  const w=fx.width=fx.clientWidth,h=fx.height=fx.clientHeight;
+  // the video is cropped to fill the box, so place rings on the cropped picture
+  const k=Math.max(w/(video.videoWidth||w),h/(video.videoHeight||h));
+  const vw=(video.videoWidth||w)*k,vh=(video.videoHeight||h)*k;
+  rings=rings.filter(r=>now-r.t<1.4);
+  for(const r of rings){
+    const age=(now-r.t)/1.4;
+    const x=(w-vw)/2+(r.cell%COLS+.5)/COLS*vw,y=(h-vh)/2+((r.cell/COLS|0)+.5)/ROWS*vh;
+    g.strokeStyle=`rgba(190,245,235,${1-age})`;g.lineWidth=2+r.s*3;
+    g.beginPath();g.arc(Math.min(w-8,Math.max(8,x)),Math.min(h-8,Math.max(8,y)),8+age*46,0,7);g.stroke();
+  }
+}
+async function keepAwake(){try{lock=await navigator.wakeLock.request('screen');}catch(e){}}
+function stop(){
+  clearInterval(timer);
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  stream=null;prev=null;video.srcObject=null;rings=[];
+  if(fileUrl){video.pause();video.removeAttribute('src');video.load();URL.revokeObjectURL(fileUrl);fileUrl=null;}
+  g.clearRect(0,0,fx.width,fx.height);
+  if(lock){lock.release().catch(()=>{});lock=null;}
+  if(ac)ac.suspend();
+  $('go').textContent='Start';$('go').className='';
+  say('Stopped. Tap Start to listen again.');
+}
+async function start(){
+  if(busyStarting)return;busyStarting=true;
+  try{
+    audio();                            // must happen on the tap, before any waiting
+    chime(10,0.6);chime(12,0.5,0.25);   // hello notes, so you know sound works
+    $('why').hidden=true;
+    say('Asking for the camera...');
+    stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:640},height:{ideal:480}}});
+    video.srcObject=stream;await video.play();
+    started=performance.now()/1000;prev=null;
+    say('Getting ready...');
+    $('go').textContent='Stop';$('go').className='on';
+    timer=setInterval(frame,80);
+    keepAwake();
+  }catch(e){
+    if(stream)stop();
+    say(e.name==='NotFoundError'?'No camera was found on this device.':'The camera did not open. See below.');
+    explain(e);
+  }finally{busyStarting=false;}
+}
+// say what the phone answered, so the cause can be found
+async function explain(e){
+  let state='unknown';
+  try{state=(await navigator.permissions.query({name:'camera'})).state;}catch(x){}
+  $('why').textContent=(state==='denied'?'The camera is blocked for this site. Allow it in your browser\'s site settings, then tap Start. ':'Allow the camera for this browser, then tap Start again. ')+'Or use the video button above. (Code: '+((e&&e.name)||'error')+' / '+state+')';
+  $('why').hidden=false;
+}
+async function playFile(file){
+  if(stream)stop();
+  try{
+    audio();chime(10,0.6);
+    fileUrl=URL.createObjectURL(file);
+    video.muted=true;video.loop=true;video.src=fileUrl;await video.play();
+    stream={getTracks:()=>[]};started=performance.now()/1000-1;prev=null;
+    say('');$('why').hidden=true;
+    $('go').textContent='Stop';$('go').className='on';
+    timer=setInterval(frame,80);
+    keepAwake();
+  }catch(e){stop();say('That video would not play. Try another one.');}
+}
+$('file').onchange=()=>{const f=$('file').files[0];$('file').value='';if(f)playFile(f);};
+$('go').onclick=()=>stream?stop():start();
+// opening the phone's camera or gallery hides the page, so only a live camera is stopped
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&stream&&!fileUrl)stop();});
+try{$('propped').checked=localStorage.getItem('chimes-propped')==='1';}catch(e){}
+$('propped').onchange=()=>{try{localStorage.setItem('chimes-propped',$('propped').checked?'1':'0');}catch(e){}};
+for(const id of['sens','busy']){
+  try{const s=localStorage.getItem('chimes-'+id);if(s!==null)$(id).value=s;}catch(e){}
+  $(id).oninput=()=>{try{localStorage.setItem('chimes-'+id,$(id).value);}catch(e){}};
+}
+</script>
+</body>
+</html>

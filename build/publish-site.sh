@@ -40,6 +40,8 @@ mkdir -p docs/roam
 cp -R subjects/roam/. docs/roam/
 mkdir -p docs/focus-timer
 cp -R subjects/focus-timer/. docs/focus-timer/
+mkdir -p docs/motion-chimes
+cp -R subjects/motion-chimes/. docs/motion-chimes/
 cp build/site-index.html docs/index.html
 touch docs/.nojekyll
 echo "docs/ updated. Commit and push to publish."

@@ -27,6 +27,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/banjo/`: Banjo Practice Path, a standalone practice app copied to `docs/banjo/` during publication.
 - `subjects/roam/`: Roam interactive world atlas and geography quiz, copied to `docs/roam/` during publication. `build/roam-facts.py` rebuilds its `facts.json`.
 - `subjects/focus-timer/`: Focus Timer meditation app, copied to `docs/focus-timer/` during publication.
+- `subjects/motion-chimes/`: Motion Chimes, a page where movement seen by the camera plays wind chimes. Copied to `docs/motion-chimes/` during publication.
 - `docs/`: the built site that GitHub Pages serves. Do not edit by hand.
 
 ## Picking the project back up
