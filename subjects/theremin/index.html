@@ -224,7 +224,8 @@ function track(){
   lastTime=video.currentTime;
   const result=landmarker.detectForVideo(video,performance.now()), found=result.landmarks[0];
   found3d=result.worldLandmarks||[];
-  if(!found){if(++missed>3&&hand){hand=null;sx=null;pinched=fist=false;pinchN=fistN=0;end()}return}
+  if(!found){if(++missed>3)recent=[]; // never learn a shape from a hand that has left
+    if(missed>3&&hand){hand=null;sx=null;pinched=fist=false;pinchN=fistN=0;end()}return}
   missed=0;
   if(positions)return positionFrame(result.landmarks);
   hand=toBox(found);
