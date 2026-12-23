@@ -43,6 +43,10 @@ $$\tau = rF\sin\theta$$
 
 At 90°, $\sin\theta = 1$ and you get the full $rF$. At 0°, pulling straight along the handle, $\sin\theta = 0$ and there is no torque.
 
+:::widget spanner
+caption: The white mark on the bar is what this bolt needs.
+:::
+
 ## Which way it turns
 
 A torque turns things either clockwise or anticlockwise. When several forces act, give one direction a plus sign and the other a minus sign, then add. If they cancel, the object does not start turning.

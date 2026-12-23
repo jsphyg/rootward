@@ -44,6 +44,10 @@ People hear from about 20 Hz to 20,000 Hz, and the top limit drops with age. Hig
 
 Loudness is often given in **decibels** (dB). Every 10 dB more means 10 times the sound intensity: 80 dB is 100 times as intense as 60 dB.
 
+:::widget loudspeaker
+caption: Slowed down, with the shake drawn far too big. The note itself is real, so start with your volume low.
+:::
+
 ## Echoes
 
 Sound bounces off hard surfaces. An echo travels out and back, so for a reflecting surface at distance d:

@@ -38,6 +38,10 @@ Every atom has a tiny nucleus of positive protons (and neutral neutrons), surrou
 
 Rubbing can knock electrons off one material onto another. The balloon steals electrons from your hair, so the balloon ends up negative and your hair positive. Protons stay locked in the nuclei; it is always electrons that move.
 
+:::widget balloon
+caption: The plus charges belong to atoms that stay put. Only electrons move across.
+:::
+
 ## Charge comes in packets
 
 Charge is measured in {{coulomb|coulombs}}, C. Every proton carries exactly $+e$ and every electron exactly $-e$, where

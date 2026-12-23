@@ -30,6 +30,10 @@ Put the two together. A changing electric field makes a changing magnetic field,
 | transverse | the electric and magnetic fields point at right angles to the travel direction |
 | fields at right angles | the electric field and magnetic field are perpendicular to each other too |
 
+:::widget light-wave
+caption: The two fields are drawn at right angles to each other. The sizes are not to scale.
+:::
+
 ## The speed
 
 From the constants of electricity and magnetism, Maxwell worked out how fast such a wave must travel:

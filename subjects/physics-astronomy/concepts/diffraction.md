@@ -46,6 +46,10 @@ Because the angle depends on λ, each colour goes to a different angle. White li
 
 Astronomers pass starlight through gratings to measure its wavelengths exactly. The spectra page shows what that reveals.
 
+:::widget grating
+caption: Seen from above. The numbers are the angles of the bright lines.
+:::
+
 ## Diffraction limits telescopes
 
 Light entering a telescope is diffracted by the telescope's own opening. So even a perfect telescope blurs a point of light into a tiny disc. Two stars closer together than about

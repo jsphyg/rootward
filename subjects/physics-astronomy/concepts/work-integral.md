@@ -51,6 +51,10 @@ $$W = \int_0^x kx\,dx = \Big[\tfrac{1}{2}kx^2\Big]_0^x = \tfrac{1}{2}kx^2$$
 
 That is the [[spring-energy|spring energy]] formula, now found by calculus. Between two stretches $x_1$ and $x_2$, it is $\tfrac{1}{2}k(x_2^2 - x_1^2)$, **not** $\tfrac{1}{2}k(x_2 - x_1)^2$. The further stretch is harder, because the spring is already pulling hard.
 
+:::widget strips
+caption: Each strip is force × a small step, so its area is a little bit of work.
+:::
+
 :::example
 title: A spring with $k = 200$ N/m is already stretched 0.1 m. How much work does it take to stretch it further, to 0.3 m?
 

@@ -35,6 +35,10 @@ To stop a 70 kg person moving at 15 m/s, the momentum change is $70 \times 15 = 
 
 The same idea explains crumple zones in cars, padded gym mats, bike helmets, and why you bend your knees when you land from a jump.
 
+:::widget crumple
+caption: Real crash forces are lumpier than this smooth curve, but the area under them is the same.
+:::
+
 ## The other way round
 
 Sometimes you want a **big** momentum change, as when hitting a ball. Then you want a big force for as long as possible. That is why coaches say "follow through": keeping the bat or racket in contact a little longer gives a bigger impulse and a faster ball.

@@ -27,7 +27,7 @@ const PhysSim = (function(){
       if(b.xl) d.text(b.xl, b.x+b.w, b.y+b.h+(b.low ? 27 : 13), C.muted, "right", 11);
       if(b.yl) d.text(b.yl, b.x, b.y-6, C.muted, "left", 11);
       const clip = f => { ctx.save(); ctx.beginPath(); ctx.rect(b.x-2, b.y-2, b.w+4, b.h+4); ctx.clip(); f(); ctx.restore(); };
-      return {X, Y, clip, curve: (f, color, width, dash) => clip(() => { const pts = Array.isArray(f) ? f.map(p => [X(p[0]), Y(p[1])]) : Array.from({length:121}, (_,i) => { const v = b.xr[0] + (b.xr[1]-b.xr[0])*i/120; return [X(v), Y(f(v))]; }); if(pts.length > 1) d.path(pts, color, width||2, dash); })};
+      return {...b, X, Y, clip, curve: (f, color, width, dash) => clip(() => { const pts = Array.isArray(f) ? f.map(p => [X(p[0]), Y(p[1])]) : Array.from({length:121}, (_,i) => { const v = b.xr[0] + (b.xr[1]-b.xr[0])*i/120; return [X(v), Y(f(v))]; }); if(pts.length > 1) d.path(pts, color, width||2, dash); })};
     };
     // A horizontal bar with a label on the left and a value on the right.
     d.bar = (x,y,w,frac,color,label,value) => { d.rect(x,y,w,10,C.line); d.rect(x,y,w*Math.max(0,Math.min(1,frac)),10,color); if(label) d.text(label,x,y-4,C.muted,"left",11); if(value) d.text(value,x+w,y-4,C.ink,"right",11); };

@@ -26,6 +26,10 @@ And the reverse: in a rocket far from any planet, accelerating at 9.8 m/s², you
 
 *Notice: from inside, you cannot tell gravity from acceleration. This is the **equivalence principle**.*
 
+:::widget room
+caption: Slowed down. A 70 kg person stands on a scale.
+:::
+
 ## Curved spacetime
 
 Einstein spent eight years turning this idea into a theory, finished in 1915. Its picture: [[gravitation|gravity]] is not a force pulling across space. Instead, mass and energy **curve** space and time, together called **spacetime**. Objects with no forces on them follow the straightest possible paths through this curved spacetime. Those paths look to us like orbits and falls.

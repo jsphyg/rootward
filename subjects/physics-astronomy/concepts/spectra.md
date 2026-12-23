@@ -47,6 +47,10 @@ Before this, a famous philosopher had said we could never know what the stars ar
 
 If a star or galaxy moves away from us, all its lines shift to longer wavelengths, toward the red; if toward us, toward the blue. That is the [[doppler-effect|Doppler effect]] applied to light. Because the line patterns are known exactly, astronomers can measure tiny shifts and so the speed.
 
+:::widget barcode
+caption: Only the strongest lines are shown, and the shifts are far bigger than most stars have.
+:::
+
 :::example
 title: Hydrogen's red line (656 nm) passes through a grating with 600 lines per mm. At what first-order angle does it appear?
 

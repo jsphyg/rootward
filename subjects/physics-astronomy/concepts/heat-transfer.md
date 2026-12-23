@@ -52,6 +52,10 @@ Radiation needs no material, so it is the only way heat crosses empty space.
 
 That is why houses in hot countries are often painted white, and why emergency blankets are shiny.
 
+:::widget flask
+caption: Half a litre of tea at 90 °C in a 20 °C room. Each choice blocks one of the three routes.
+:::
+
 :::example
 title: A vacuum flask keeps drinks hot for hours. Explain how each of its features stops one way of losing heat.
 

@@ -28,6 +28,10 @@ You can find it by running the steps backwards:
 
 The number was 5. Check: $5 \times 3 = 15$, and $15 + 5 = 20$.
 
+:::widget balance
+caption: Each bag hides the same number of marbles. Whatever you do to one side, do to the other.
+:::
+
 ## Writing it as an equation
 
 Call the unknown number x. The puzzle becomes an {{equation|equation}}:

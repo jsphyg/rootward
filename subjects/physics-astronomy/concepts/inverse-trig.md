@@ -37,6 +37,11 @@ Sine and cosine have inverses too, $\sin^{-1}$ and $\cos^{-1}$. They are also ca
 
 **The $-1$ is not a power.** $\tan^{-1}(1)$ does **not** mean $\dfrac{1}{\tan 1}$. It means the angle whose tangent is 1. The notation is the same one used for any inverse function, like $f^{-1}$.
 
+:::widget arrow
+ramp
+caption: A ratio of two sides goes in, an angle comes out.
+:::
+
 ## Which one to use
 
 Pick the function that matches the two sides you know, just as you would going forwards:

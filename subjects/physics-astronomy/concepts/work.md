@@ -55,6 +55,10 @@ A force against the motion does **negative work**: it takes energy away. Frictio
 
 A force at right angles to the motion does **no work**. When you carry a bag across a flat room, your upward force is at 90° to the sideways motion. The string whirling a ball in a circle pulls toward the centre, always at 90° to the motion, so it does no work, and the ball's speed stays the same.
 
+:::widget drag
+caption: The teal arrow is the only part of your pull that does work.
+:::
+
 ## Work by several forces
 
 Each force does its own work. The **net work** is the total, which is the same as the work done by the net force. Push a box 3 m with 50 N against 20 N of friction: your push does $+150$ J, friction does $-60$ J, and the net work is $90$ J.

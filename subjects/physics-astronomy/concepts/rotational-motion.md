@@ -51,6 +51,10 @@ $$v = r\omega$$
 
 The centripetal acceleration from the [[circular-motion|circular motion]] page becomes $a = \dfrac{v^2}{r} = \omega^2 r$.
 
+:::widget riders
+caption: Each rider leaves a trail as long as the ground covered in the same moment.
+:::
+
 ## Speeding up a spin
 
 If the spin rate changes, the {{angular-acceleration|angular acceleration}} α (alpha) is the change in ω per second, in rad/s². For a steady α, the motion equations work with angles in place of distances:

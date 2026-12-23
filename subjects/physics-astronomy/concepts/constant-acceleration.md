@@ -50,6 +50,10 @@ The $ut$ part is the rectangle under the graph (what you would cover at the star
 
 $$v^2 = u^2 + 2as$$
 
+:::widget stopping
+caption: Teal is the distance you would cover at the starting speed. Orange is what the acceleration adds, or the braking takes away.
+:::
+
 ## Choosing the equation
 
 | You do not know and do not need | Use |
