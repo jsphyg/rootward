@@ -1,0 +1,473 @@
+== 3.1
+WHERE|a|Forres. The palace.
+WHO|Banquo, then King Macbeth with his queen and his lords. Later, two men whom Macbeth has sent for.
+WANT|Banquo wants to know if his own promise will come true. Macbeth wants to make sure that it doesn't.
+BEFORE|Some time has gone by. Macbeth has been crowned at Scone, and Lady Macbeth is queen. Tonight they're giving their first big dinner.
+@ 0-1
+> Banquo comes in, alone.
+> You have it all now, Macbeth. King, Cawdor, Glamis, everything that the witches promised, and I'm afraid that you cheated horribly to get it. But they also said that your children won't be kings after you, and that I'd be the father of a long line of them. If they tell the truth, and in your case they clearly do, then why shouldn't they be right about me as well, and give me something to hope for? But quiet now, that's enough.
+j|play'dst most foully|He says it like a cheated card player. Listen to "foully": there's the witches' word again. Foul play got him the fair crown.
+w|stand in thy posterity|"Stay in your family after you die."
+o|verities|Truths.
+o|oracles|People who tell you the future.
+?|So Banquo knows?|He suspects it strongly, and he hasn't told anyone. Why not? He may have no proof. He may be scared. Or he may be keeping quiet because the witches promised him something too. This is the least heroic thing we see him do, and Shakespeare lets us notice.
+@ 2-4
+> A trumpet call. Macbeth comes in as king and Lady Macbeth as queen, with lords, ladies and servants.
+> Macbeth: Here's our most important guest.
+> Lady Macbeth: If we'd forgotten him, it would have left a hole in our great feast. It would have been all wrong.
+o|Sennet|A trumpet call that announces somebody important.
+o|all-thing unbecoming|Completely improper.
+@ 5-6
+> Macbeth: We're giving a formal dinner tonight, sir, and I'd like you to be there.
+> Banquo: Your highness can order me to do anything. My duty is tied to you with a knot that can never come undone.
+t|solemn|Formal, a big occasion. It isn't a sad one.
+o|indissoluble|Impossible to undo. It's a very stiff sentence between old friends. Compare it with how they talked on the heath.
+@ 7-12
+> Macbeth: Are you going riding this afternoon?
+> Banquo: Yes, my lord.
+> Macbeth: Otherwise I'd have asked for your good advice at today's meeting. Your advice is always wise, and it always works. We'll do it tomorrow. Are you riding far?
+> Banquo: Far enough to fill the time until dinner. If my horse isn't quick, I'll have to borrow an hour or two of darkness.
+> Macbeth: Don't miss our feast.
+> Banquo: My lord, I won't.
+t|still|Always.
+p|borrower of the night|If he's late, he'll borrow an hour from the night. A dark hour, he says.
+o|twain|Two.
+j|Fail not our feast|Keep an ear on this polite little order, and on Banquo's promise.
+?|Why all the questions about his ride?|They sound like small talk. Are you riding? Is it far? Is your son going with you? The third one comes in a moment. Put them together and you have when, where and who.
+@ 13-15:2
+> Macbeth: I hear that my bloody cousins are in England and in Ireland. They won't admit that they cruelly killed their father, and they're telling people strange made-up stories. But we'll talk about that tomorrow, with the other business that we both have to deal with. Get to your horse. Goodbye until you come back tonight. Is Fleance going with you?
+> Banquo: Yes, my lord. We really should be on our way.
+> Macbeth: I hope that your horses are quick and don't stumble, and I leave you in their care. Goodbye.
+> Banquo leaves.
+o|bestow'd|Settled, staying.
+o|parricide|The murder of your own father.
+t|strange invention|Made-up stories. What the princes are saying is probably the truth.
+o|Hie you|Hurry.
+j|Goes Fleance with you?|There's the third question. He leaves it to the end, as if he'd only just thought of it.
+@ 15:3-8
+> Everyone can do as they like until seven tonight. I'll be alone until supper, so that I enjoy your company all the more. Until then, God be with you! (Everyone leaves except a servant.) You there, a word. Are those men waiting for me?
+t|while then|Until then.
+o|Sirrah|A way to speak to a servant or a child. It's "sir", turned down.
+@ 16-17:9
+> Servant: They are, my lord, outside the palace gate.
+> Macbeth: Bring them in. (The servant goes.) To be king is nothing, unless I'm safe as king. My fear of Banquo goes deep. He's kingly by nature, and that's what scares me. He dares a lot, and as well as courage he has the good sense to use it safely. He's the only man alive that I'm afraid of. Next to him my spirit shrinks, as they say Mark Antony's did next to Caesar. He told the witches off...
+t|without|Outside.
+w|To be thus is nothing|"To be king like this is nothing, if I'm not safely king."
+p|Stick deep|Like thorns.
+b|My Genius is rebuked|A "genius" was the spirit that looked after you through life. His is afraid of Banquo's.
+b|Mark Antony|A Roman general. A fortune teller told him that his spirit would always lose courage next to Octavius Caesar's. Shakespeare put that in another play, "Antony and Cleopatra", at about the same time.
+o|chid|Scolded.
+@ 17:10-16
+> ...when they first called me king, and he ordered them to speak to him. Then, like prophets, they greeted him as the father of a line of kings. They put a crown on my head that won't bear fruit, and a dead stick in my hand. Someone from another family will pull it away from me, and no son of mine will follow me. If that's true...
+p|fruitless crown|A crown with no children to leave it to. "Barren" means the same thing. Remember how Duncan talked about planting and growing? Nothing grows here.
+o|gripe|Grip.
+o|unlineal|Not from my family line.
+@ 17:17-24
+> ...then I've dirtied my mind for Banquo's children. I murdered good King Duncan for them. I've poisoned my own peace of mind only for them, and I've given my immortal soul to the devil, to make them kings. The children of Banquo, kings! No. Before that happens, let Fate come into the ring and fight me to the death! Who's there?
+t|issue|Children.
+t|filed|Made filthy. It's short for "defiled".
+p|rancours in the vessel|Bitter stuff dropped into a clean cup.
+p|eternal jewel|His soul. He believes that he has really sold it.
+b|common enemy of man|The devil.
+p|the list|The fenced ground where knights fought. He's challenging Fate to a fight.
+t|champion me|Fight against me, not for me.
+o|to the utterance|To the death. It's from French.
+?|What's the hole in his thinking?|He believes the witches and wants to beat them at the same time. If they really know the future, killing Banquo can't change it. If they don't, there's no need to kill him. He doesn't notice.
+@ 18-20
+> The servant comes back with two murderers.
+> Macbeth: (to the servant) Go and wait at the door until I call. Wasn't it yesterday that we talked?
+> First Murderer: It was, your highness.
+@ 21-22
+> Macbeth: Well then, have you thought about what I said? You know now that it was Banquo who kept you down all those years. You thought it was me, but I was innocent. I showed you that last time. I proved how you were tricked, how you were blocked, who was used to do it, and everything else that would make even a half-wit or a madman say, "Banquo did this".
+> First Murderer: You explained it to us.
+w|So under fortune|"Kept your luck so bad."
+o|pass'd in probation|Went through the proof.
+w|borne in hand|"Strung along with false promises."
+o|notion crazed|A broken mind.
+?|Is any of this true?|Almost certainly not. He's king now, so he can rewrite the past. These men have had hard lives, they used to blame him for it, and he has turned their anger onto Banquo. It's what liars in power do.
+@ 23-24
+> Macbeth: I did, and I went further, and that's why we're meeting again. Are you so patient that you can let this go? Are you such good Christians that you'll pray for this fine man and his children, when his heavy hand has pushed you to the edge of the grave and made your families beggars for good?
+> First Murderer: We're men, my lord.
+o|gospell'd|Full of the Gospel. The Bible says to pray for your enemies.
+w|We are men, my liege|"We're human. We get angry like anyone else."
+@ 25
+> Macbeth: Yes, on the list you count as men. In the same way hounds, greyhounds, mongrels, spaniels, mutts, shaggy dogs, water dogs and half-wolves are all called dogs. But a better list says which one is fast, which is slow, which is clever, which guards the house and which hunts, by the gift that nature gave each one. That's what gives a dog its own name, and it's the same with men. So if you have a place on that list, and it's not at the very bottom, say so. Then I'll trust you with a job that gets rid of your enemy and wins my love. While he lives I'm a sick man, and if he dies I'll be well.
+o|clept|Called.
+b|Shoughs|Shaggy lapdogs, said like "shocks". Water-rugs were rough-haired water dogs.
+p|the valued file|A price list, with the quality of each dog written beside it.
+o|Particular addition|A special title of its own.
+?|Where have we heard this before?|"Are you a man?" It's exactly how his wife got him to kill Duncan. It worked on him, so now he's using it on somebody else.
+@ 26-27
+> Second Murderer: My lord, the world has hit me so hard and so often that I'm too angry to care what I do to hurt it back.
+> First Murderer: And I'm so tired of disasters, so pulled about by bad luck, that I'd risk my life on anything to fix it or be rid of it.
+o|buffets|Blows, punches.
+t|set|Bet, gamble.
+?|Are they evil?|They're desperate. Shakespeare gives each of them a few lines, just enough for you to see that they're poor and beaten down, and that a clever man is using them.
+@ 28-30
+> Macbeth: You both know that Banquo was your enemy.
+> Both: True, my lord.
+> Macbeth: He's mine too, and so close and so deadly that every minute he's alive stabs at my heart. I could use my power openly to sweep him away, and say that it was simply what I wanted. But I mustn't, because he and I have friends in common. I can't lose them, so I'll have to weep for the man I've struck down myself. That's why I'm asking for your help, and hiding this from the public, for several serious reasons.
+t|distance|The space between two sword fighters. It's near enough to kill.
+o|avouch|Justify.
+w|Who I myself struck down|He has worked out his show of grief already, before the man is dead.
+@ 31-32
+> Second Murderer: We'll do what you order, my lord.
+> First Murderer: Even if our lives...
+j|Though our lives|He starts a noble speech, and Macbeth cuts him off. He doesn't want speeches.
+@ 33-34
+> Macbeth: I can see your courage. Within an hour I'll tell you where to hide and exactly when to do it. It has to be tonight, and some way from the palace. Remember that nobody must be able to connect me with it. And don't leave any rough edges. His son Fleance will be with him, and getting rid of him matters as much to me as getting rid of his father. He has to meet the same dark end. Decide between yourselves. I'll come to you soon.
+> Both: We've decided, my lord.
+w|the perfect spy o' the time|unsure Probably "the exact moment to look out for". It may also mean a person who'll tell them, and some editors think that a word has gone wrong. |
+o|rubs nor botches|Bumps or clumsy mistakes.
+t|material|Important.
+w|embrace the fate|He's a boy with a torch, and Macbeth can't quite say "kill him too". He uses the prettiest phrase he can find.
+@ 35
+> Macbeth: I'll call you in a moment. Wait inside. (They go.) It's settled. Banquo, if your soul is going to heaven, it'll have to find the way tonight.
+t|straight|Straight away.
+?|What has changed since Duncan?|Nearly everything. Before Duncan he agonized, listed reasons and saw a dagger. Now there's no doubt and no dagger. He plans it alone, he hires people, and he ends with a neat little rhyme.
+EXPLAIN|Banquo suspects that Macbeth cheated to become king, but he says nothing. Macbeth can't enjoy the crown, because the witches promised it to Banquo's family in the end. So he finds out where Banquo and his son will be riding, and talks two desperate men into killing them both before dinner.
+
+== 3.2
+WHERE|a|The palace.
+WHO|The king and queen, by themselves for once.
+WANT|She wants her husband back. He wants to be able to sleep.
+BEFORE|Macbeth has just sent the murderers out. He hasn't told his wife.
+@ 0-4
+> Lady Macbeth comes in with a servant.
+> Lady Macbeth: Has Banquo left the court?
+> Servant: Yes, madam, but he's coming back tonight.
+> Lady Macbeth: Tell the king that I'd like a few words, when he's free.
+> Servant: I will, madam.
+j|attend his leisure|She has to ask a servant for an appointment with her own husband.
+@ 5
+> We have nothing, and we've spent everything, if we get what we wanted and it doesn't make us happy. It's safer to be the person we killed than to kill him and live with this uneasy kind of joy.
+w|Nought's had, all's spent|"We've gained nothing and used up everything." It's four words for the whole play so far.
+?|Is this the same woman?|She only says it when she's alone. The second her husband walks in, she's brisk again and tells him to stop brooding. They're both miserable, for the same reason, and neither one tells the other.
+@ 6-7
+> Macbeth comes in.
+> Lady Macbeth: There you are, my lord! Why do you stay on your own, with only your gloomiest thoughts for company? Those thoughts should have died with the men you're thinking about. If a thing can't be fixed, don't dwell on it. What's done is done.
+t|sorriest fancies|Most miserable imaginings.
+w|what's done is done|It's a famous line, and we still say it. Notice that it's only half of what he said before the murder: "If it were done when 'tis done". He wanted it to be over. She's telling him that it is.
+@ 8:0-8
+> Macbeth: We've cut the snake but we haven't killed it. It'll heal, and then our feeble attack leaves us in reach of its teeth. I'd sooner see the whole universe fall apart than go on eating my meals in fear and having these terrible nightmares. It would be better to be with the dead, the ones we sent to peace so that we could have peace, than to lie here with my mind on the rack...
+t|scotch'd|Slashed. The first printing says "scorch'd", which could mean the same thing.
+o|disjoint|Fall to pieces.
+b|both the worlds|Heaven and earth.
+p|torture of the mind|The rack, a bed that prisoners were tied to and stretched on. His own bed has become one.
+j|sent to peace|"Peace" twice, with two meanings. We wanted peace of mind, so we sent him to rest in peace. He's the one who got it.
+@ 8:9-13
+> ...in this restless madness. Duncan is in his grave. After the fever of life, he sleeps well. Treason has done its worst to him. Now no sword, no poison, no trouble at home and no army from abroad can touch him.
+t|ecstasy|Madness, frenzy. It isn't joy.
+p|life's fitful fever|Life is an illness that comes and goes, and death is a good night's sleep.
+o|foreign levy|An army raised abroad.
+?|Is he jealous of the man he killed?|Yes. Duncan sleeps, and he can't. "Macbeth does murder sleep" was true. He killed for the best thing in the world, and now he thinks that the dead man got the better deal.
+@ 9-11
+> Lady Macbeth: Come on, my dear lord. Smooth that rough face. Be bright and cheerful with your guests tonight.
+> Macbeth: I will, love, and please do the same. Pay special attention to Banquo. Honor him with your looks and your words. We aren't safe yet, so we have to wash our good name in flattery and use our faces as masks to cover our hearts.
+> Lady Macbeth: You must stop this.
+t|sleek|Smooth down.
+o|vizards|Masks. It's what she taught him: look like the flower, be the serpent. Now she's the one telling him to stop.
+o|eminence|Special honor.
+j|apply to Banquo|He tells her to be extra nice to Banquo at dinner, and he knows that Banquo won't be there. So he's lying to her as well.
+@ 12-13
+> Macbeth: My mind is full of scorpions, dear wife! You know that Banquo and his Fleance are still alive.
+> Lady Macbeth: But they won't live forever.
+p|full of scorpions|One of the most famous pictures in the play. His thoughts sting him from the inside.
+w|nature's copy's not eterne|unsure "Their lease on life isn't eternal." A "copy" was a kind of lease on land. It could also mean that a man is a copy made by nature, and copies wear out. She may be comforting him, or hinting. |
+@ 14-15
+> Macbeth: That's some comfort. They can be attacked. So cheer up. Before the bat flies tonight, before the beetle hums its sleepy tune for black Hecate, something terrible will be done.
+> Lady Macbeth: What's going to be done?
+o|jocund|Cheerful.
+b|Hecate|The goddess of witches.
+o|shard-borne|Carried on hard, scaly wings. A few people read it as "born in dung".
+t|note|Something that people will notice and remember.
+j|What's to be done?|In Act 1 she had the plan and he asked the questions.
+@ 16:0-5
+> Macbeth: Don't know about it, dearest chick, until you can clap for it. Come, blinding night. Tie a scarf over the soft eyes of the day, which might feel pity. With your bloody, invisible hand, tear up the contract that makes me so pale with fear. The light is getting thick, and the crow...
+t|chuck|Chick. It's a pet name, like "honey". It's a sweet word to use just before what comes next.
+p|seeling night|From hunting with birds. To tame a young falcon, people "seeled" it, which means that they sewed its eyelids shut.
+p|great bond|unsure A legal contract. Probably Banquo's hold on life, or the witches' promise to him. |
+p|Light thickens|The dusk gets as thick as soup. It sounds as if he's watching it from the window.
+@ 16:6-11
+> ...is flying home to the dark wood. The good things of the day are nodding off, and the black creatures of the night are waking up to hunt. You're wondering what I mean, but hold still. Something that starts badly gets stronger by doing more bad. So please, come with me.
+o|rooky|Full of rooks, which are black birds like crows.
+w|make strong themselves by ill|"If you begin with a crime, you need more crimes to hold it up."
+?|What has happened to their marriage?|He used to write to her as "my dearest partner of greatness" and hide nothing. Now he calls her "dearest chuck" and tells her not to ask. He says that it's to keep her innocent. But look at his speech. He's calling on the night to hide a murder, almost word for word as she did in Act 1. He has learned it all from her, and he doesn't need her anymore.
+EXPLAIN|The queen admits, when she's alone, that being queen hasn't made them happy. The king says that his mind is full of scorpions and that he envies the dead man. He hints that something will happen to Banquo tonight, but he won't tell her what. They still love each other, and they've stopped telling each other the truth.
+
+== 3.3
+WHERE|a|A park near the palace.
+WHO|Three murderers. Then Banquo and Fleance on their way to the dinner.
+WANT|The three men want to kill both of them. Banquo only wants to get in out of the dark.
+BEFORE|Macbeth hired two men. There are three here.
+@ 0-4
+> Three murderers come in.
+> First: But who told you to join us?
+> Third: Macbeth.
+> Second: We don't need to doubt him. He knows our orders and tells us exactly what we're meant to do.
+> First: Then stay with us. There are still a few streaks of light in the west. Late travelers are riding hard to reach an inn in time. The man we're waiting for must be close.
+o|offices|Jobs, duties.
+o|lated|Late, caught out by the dark.
+t|timely|Reached in good time.
+?|Who is the third murderer?|unsure Nobody knows, and the play never says. He may simply be a spy whom Macbeth sent, because he doesn't trust the other two. People have also guessed that he's Ross, or a servant, or even Macbeth himself. The simplest answer fits best: this king trusts nobody.
+@ 5-10
+> Third: Listen! I can hear horses.
+> Banquo: (offstage) Bring us a light here!
+> Second: That's him. Everybody else who's expected is at the court already.
+> First: His horses are going the long way round.
+> Third: Nearly a mile. But he usually does what everyone does, and walks from here to the palace gate.
+> Second: A light! A light!
+w|within the note of expectation|"On the list of guests who are expected."
+b|His horses go about|This is also practical. You can't bring horses on stage, so Shakespeare sends them round the back.
+@ 11-16
+> Banquo comes in with Fleance, who carries a torch.
+> Third: That's him.
+> First: Get ready.
+> Banquo: It's going to rain tonight.
+> First: Let it come down!
+> They attack Banquo.
+> Banquo: Treachery! Run, Fleance, run, run, run! You can take revenge for me one day. You villain!
+> He dies. Fleance gets away.
+j|Let it come down|Banquo makes small talk about the weather. The murderer answers him with a joke, and what comes down is knives.
+t|slave|A low, worthless man. He's shouting at his killer.
+?|What does he do with his last breath?|He doesn't pray or curse the king. He tells his son to run. Set that beside Macbeth, who has no son, and who has just had a father killed because of one.
+@ 17-21
+> Third: Who put out the light?
+> First: Wasn't that the right thing to do?
+> Third: Only one is down. The son has got away.
+> Second: Then we've lost the better half of the job.
+> First: Well, let's go and tell him how much we've done.
+w|Was't not the way?|"Wasn't that the plan?" It was a stupid mistake. They needed the light to see the boy.
+j|Best half|They're right. The witches never said that Banquo would be king. They said that his children would.
+EXPLAIN|Three men ambush Banquo near the palace, as he walks to the king's dinner with his son. Banquo is killed, but he shouts to Fleance to run, and in the dark the boy escapes. So Macbeth has killed his friend and missed the person who mattered.
+
+== 3.4
+WHERE|a|The same. Hall in the palace.
+WHO|The king, the queen and all the great lords of Scotland, at dinner. One guest is missing.
+WANT|Macbeth wants to look like a good, calm king. His wife wants to get through the evening.
+BEFORE|Banquo is dead, and Fleance is alive. Macbeth is about to hear about it, in the middle of his own party.
+@ 0-4
+> A big dinner is laid out. The king and queen come in with their lords.
+> Macbeth: You know your own ranks, so sit down. A hearty welcome to every one of you.
+> Lords: Thank you, your majesty.
+> Macbeth: I'll mix with the guests and be a humble host. My wife will stay on her throne, but in a while I'll ask her to welcome you.
+> Lady Macbeth: Do it for me, sir. My heart says that they're all welcome.
+b|your own degrees|Your ranks. At a formal dinner you sat in order of importance. Keep an eye on this neat order.
+t|keeps her state|Stays in her chair of state, the throne.
+t|require|Ask for politely.
+@ 5-7
+> The first murderer appears at the door.
+> Macbeth: (to his wife) Look, they're thanking you with all their hearts. (to the guests) Both sides of the table are even. I'll sit here in the middle. Have fun, and soon we'll all drink a toast round the table. (going to the door) There's blood on your face.
+> Murderer: Then it's Banquo's.
+t|large in mirth|Free with your laughter.
+j|There's blood on thy face|One second he's a jolly host, and the next he's whispering to a killer in the doorway. The whole scene is built on that switch.
+@ 8-11
+> Macbeth: It looks better on the outside of you than on the inside of him. Is he dealt with?
+> Murderer: My lord, his throat is cut. I did that for him.
+> Macbeth: You're the best of the cut-throats. But whoever did the same to Fleance is good too. If that was you as well, there's nobody like you.
+> Murderer: Your majesty... Fleance got away.
+w|thee without than he within|"Better on the outside of you than inside of him." It's a horrible little joke.
+o|dispatch'd|Finished off, killed.
+o|nonpareil|Someone without an equal.
+j|Most royal sir|He gets very polite just before the bad news.
+@ 12-14
+> Macbeth: Then my sickness is back. Otherwise I'd have been perfect: as solid as marble, as firm as a rock, as free as the air around us. Now I'm shut in a box, trapped with rude doubts and fears. But Banquo is safe?
+> Murderer: Yes, my lord. Safe in a ditch, with twenty deep cuts in his head, and the smallest would have killed him.
+> Macbeth: Thank you for that. So the big snake is dead. The little one that got away will have poison one day, but it has no teeth yet. Go now. We'll talk again tomorrow.
+w|cabin'd, cribb'd, confined|Three words for the same thing, all beginning with a hard "c". You can hear the walls closing in. A crib was a small hut or stall.
+j|Banquo's safe|"Safe" is a joke between them. He's dead, so he's safe from Macbeth's point of view.
+o|bides|Stays.
+o|trenched|Cut deep, like trenches.
+t|the worm|A young snake. He means Fleance.
+@ 15-16
+> Lady Macbeth: My lord, you aren't looking after your guests. If you don't keep telling people that they're welcome, they might as well be paying for the meal. If you only want to eat, eating at home is best. When you're out, it's the welcome that adds the flavor, and a party is bare without it.
+> Macbeth: Thank you for reminding me, my sweet! Now, may you all have a good appetite and good digestion, and good health with both!
+t|vouch'd|Promised, declared.
+w|sauce to meat is ceremony|"Good manners are the sauce on the food." "Meat" meant any food.
+o|remembrancer|Someone whose job is to remind you.
+@ 17-18
+> Lennox: Would your highness like to sit down? (Banquo's ghost comes in and sits in Macbeth's chair.)
+> Macbeth: We'd have all the best people in the country under one roof, if only our good Banquo were here. I hope that I can blame him for being rude, and don't have to be sorry that something has happened to him.
+b|The Ghost of Banquo enters|Nobody notices at first, not even Macbeth. The actor may slip in through the crowd of servants.
+j|Were the graced person|He says how much he wishes Banquo were here. He's already here, and he's in Macbeth's seat. That's the witches' promise acted out: Banquo's family will sit in Macbeth's place.
+@ 19-25
+> Ross: He promised to come, sir, so it's his fault. Will your highness sit with us?
+> Macbeth: The table is full.
+> Lennox: Here's a place we saved for you, sir.
+> Macbeth: Where?
+> Lennox: Here, my lord. What's upsetting your highness?
+> Macbeth: Which of you did this?
+> Lords: Did what, my lord?
+w|The table's full|He looks for his chair and somebody is in it. He hasn't seen who yet.
+j|Which of you have done this?|"Done" may mean "killed him". It may also mean "put him there". For a second he thinks that somebody is playing a trick.
+@ 26-28
+> Macbeth: You can't say that I did it. Don't shake your bloody hair at me!
+> Ross: Gentlemen, get up. His highness isn't well.
+> Lady Macbeth: Sit down, my friends. My husband is often like this. He has been since he was young. Please stay in your seats. It's only a moment, and he'll be fine again. If you stare at him, you'll upset him and make it last longer. Eat, and don't look at him. (to Macbeth) Are you a man?
+j|Thou canst not say I did it|This is a terrible thing to shout in front of all your lords. It's technically true, because he paid someone else.
+o|gory locks|Hair with blood in it.
+t|upon a thought|As quick as a thought.
+t|passion|Fit, outburst.
+?|Can anybody else see the ghost?|No. Only Macbeth sees it, and we do. The first printing says that a ghost comes on, so the actor playing Banquo was probably really there, covered in blood. Some modern productions leave the chair empty, so that you see what the guests see: a king shouting at the furniture. Is the ghost real, or is it guilt? The play lets you choose.
+@ 29-30
+> Macbeth: Yes, and a brave one, if I dare to look at something that would scare the devil.
+> Lady Macbeth: What nonsense! This is just your fear painting pictures. It's like the dagger in the air that you said led you to Duncan. These fits and jumps aren't even real fear. They'd suit an old wives' tale by the fire in winter, told by somebody's granny. Shame on you! Why are you making those faces? When it's all over, you're only looking at a stool.
+t|proper stuff|"Fine nonsense." She's being sarcastic.
+o|air-drawn|Drawn in the air, or pulled through the air. So he has told her about the dagger.
+o|flaws|Sudden bursts, like gusts of wind.
+t|become|Suit.
+o|grandam|Grandmother.
+@ 31-34
+> Macbeth: Please, look there! Look! See! What do you say now? (to the ghost) Why should I care? If you can nod, then talk as well. If graves are going to send back the people we bury, we should leave the bodies out for the birds instead. (The ghost disappears.)
+> Lady Macbeth: Has this foolishness taken all the man out of you?
+> Macbeth: As sure as I'm standing here, I saw him.
+> Lady Macbeth: You should be ashamed!
+o|charnel-houses|Buildings where old bones were kept.
+p|maws of kites|Kites are birds that eat dead things, and a maw is a stomach. If graves don't work, we may as well be buried inside birds.
+@ 35
+> Macbeth: People have shed blood before now, in the old days, before there were laws to make us gentle. And since then, too, there have been murders too terrible to hear about. It used to be that when a man's brains were out he'd die, and that was the end of it. But now they get up again with twenty deadly wounds in their heads, and push us off our chairs. That's stranger than the murder.
+p|purged the gentle weal|Cleaned up society and made it gentle. "Weal" is the community.
+j|the man would die|It's funny and awful at the same time. He's complaining that dead people don't have the good manners to stay dead.
+t|crowns|Heads. The word is no accident.
+j|push us from our stools|A stool is a seat, and a throne is a seat. Banquo's ghost has done to him what Banquo's children are supposed to do.
+@ 36-38
+> Lady Macbeth: My lord, your noble friends are missing you.
+> Macbeth: I forgot. Don't be surprised at me, good friends. I have a strange illness, and it's nothing to people who know me. Come, love and health to everyone! Now I'll sit down. Give me some wine, right to the top. I drink to the happiness of the whole table, and to our dear friend Banquo, whom we miss. I wish he were here! I drink to him and to all of you.
+> Lords: And we drink to you.
+t|muse|Wonder.
+j|Would he were here!|Never invite a ghost. He has just got himself back under control, and he can't stop himself from saying the name. Look at the next line.
+@ 39-41
+> The ghost comes back.
+> Macbeth: Go away! Get out of my sight! Get back in the ground! There's no marrow in your bones, and your blood is cold. Those eyes that you're glaring at me with can't see.
+> Lady Macbeth: Good lords, think of it as something that he often does. That's all it is. It's just a pity that it spoils the evening.
+o|Avaunt|Get away from me.
+t|speculation|The power to see.
+o|peers|Lords.
+@ 42
+> Macbeth: I dare to do anything that a man dares. Come at me as a shaggy Russian bear, a rhinoceros or a tiger. Take any shape but that one, and I won't shake. Or come back to life and fight me with swords in some empty place. If I tremble then, call me a little girl's doll. Go away, you horrible shadow, you fake! (The ghost disappears.) There. Now that it's gone, I'm a man again. Please, stay in your seats.
+b|Hyrcan tiger|Hyrcania was a wild place near the Caspian Sea, famous for its tigers.
+t|nerves|Muscles, sinews.
+w|If trembling I inhabit then|unsure Nobody is sure how this works. It's something like "if I shake then", or "if I stay at home shaking". |
+o|protest me|Call me, declare that I am.
+t|baby of a girl|A girl's doll, or a baby girl.
+j|I am a man again|There's that word again. "I dare do all that may become a man", he told his wife before the first murder. He still thinks that being a man means not being afraid.
+@ 43-44
+> Lady Macbeth: You've killed the fun and broken up the party with this astonishing mess.
+> Macbeth: Can things like that happen, and pass over us like a cloud in summer, without surprising us? You make me feel that I don't know myself, when I think that you can look at a thing like that and keep the color in your cheeks, while mine are white with fear.
+t|admired|Amazing. She doesn't mean it as praise.
+t|overcome|Pass over.
+w|the disposition that I owe|"My own nature." He thought that he was a brave man. "Owe" means "own".
+?|What has he missed?|He thinks that his wife and the guests can all see the ghost and are just braver than he is. He hasn't understood that he's the only one who sees it.
+@ 45-48
+> Ross: What thing, my lord?
+> Lady Macbeth: Please don't talk to him. He's getting worse and worse, and questions make him angry. Good night, everyone, now. Don't worry about leaving in the right order. Just go.
+> Lennox: Good night. I hope that the king feels better soon.
+> Lady Macbeth: A kind good night to all of you!
+j|What sights, my lord?|A quiet, dangerous question. "Such sights" was already one word too many.
+w|Stand not upon the order|"Don't wait to go out by rank." The scene began with "you know your own degrees, sit down". It ends with everyone running for the door. That's Scotland under Macbeth, in one dinner.
+@ 49-50
+> Macbeth: It wants blood. They say that blood brings more blood. Stones have been known to move and trees to talk. Fortune tellers have used magpies and crows to uncover the best-hidden murderer. How late is it?
+> Lady Macbeth: So late that night and morning are arguing over which one it is.
+w|blood will have blood|"One murder leads to another." It's an old saying. A murder will be found out and paid for.
+b|Augurs|People who told the future by watching birds.
+o|understood relations|Hidden links between things, if you know how to read them.
+o|magot-pies|Magpies. A chough is a kind of crow, said "chuff".
+@ 51-53:4
+> Macbeth: What do you think about Macduff refusing to come when I ordered him to?
+> Lady Macbeth: Did you send for him, sir?
+> Macbeth: I heard it by chance, but I will send. I pay a servant in every one of their houses to spy for me. Tomorrow, early, I'm going to the three witches. They'll tell me more. I have to know the worst now...
+w|How say'st thou, that|"What do you say about the fact that..."
+b|Macduff denies his person|First he missed the coronation, and now he has missed the dinner. He's the next problem.
+o|fee'd|Paid. He has a spy in every house.
+o|betimes|Early.
+@ 53:5-10
+> ...and I'll use the worst ways to find it. My own good comes before everything else. I've walked so far into this river of blood that going back would be as hard as going on. I have strange things in my head that I want in my hands, and I have to do them before I think about them.
+p|I am in blood|He's standing in the middle of a river of blood. It's as far to go back as to go on, so he may as well go on.
+t|tedious|Tiring.
+o|scann'd|Looked at carefully.
+?|Is he right that it's too late to go back?|He says that it would be just as much trouble. It's not a moral reason. It's a tired one. He could stop. He's decided not to, and he's telling himself that it makes no difference.
+@ 54-55
+> Lady Macbeth: You need what keeps every living thing fresh. You need sleep.
+> Macbeth: Yes, let's go to bed. My strange visions are only a beginner's fear, and practice will cure it. We're still new at this.
+p|season of all natures|Salt. "Season" is what stops food from going bad, and sleep does that for people.
+t|self-abuse|Fooling himself. He means the ghost.
+o|initiate|Belonging to a beginner.
+j|young in deed|It's one of the most chilling lines in the play. He's telling his wife that they just need more practice at murder.
+?|Look at her last lines. What do you notice?|They're short. She asks a small question, calls him "sir", and tells him to sleep. All her energy went into saving the party. When the guests have gone, she has almost nothing left to say.
+EXPLAIN|At a big dinner, Macbeth hears that Banquo is dead but his son got away. Then he sees Banquo's ghost sitting in his chair and screams at it, and nobody else can see it. His wife makes excuses, fails, and sends everyone home. He decides to visit the witches again and says that he's gone too far to turn back.
+
+== 3.5
+WHERE|a|A Heath.
+WHO|The three witches and their boss, Hecate.
+WANT|Hecate is angry that she was left out. She wants to finish Macbeth off herself.
+BEFORE|Macbeth has just said that he'll go to the witches in the morning.
+@ 0-2:9
+> Thunder. The three witches meet Hecate.
+> First Witch: What's the matter, Hecate? You look angry.
+> Hecate: Don't I have a reason, you rude old hags? How dare you do business with Macbeth in riddles and death, and never ask me? I'm the mistress of your spells and the secret planner of every harm. You never let me play my part or show what our art can do. And what's worse, you did it all for a spoiled, selfish man...
+o|beldams|Ugly old women, hags.
+t|close|Secret.
+?|Did Shakespeare write this scene?|unsure Most scholars think not. It sounds different: it's neat and bouncy, and Hecate talks like a cross manager. The song at the end is also in a play by Thomas Middleton called "The Witch", so many think that he or someone else added this later. Plenty of productions cut it. If it seems weaker than the rest, that's a fair thing to think.
+@ 2:10-17
+> ...who's full of spite and anger, and who only cares about himself, as they all do, not about you. But make up for it now. Go, and meet me in the morning at the pit of Acheron. He's coming there to learn his future. Bring your pots, your spells, your charms and everything else.
+w|Loves for his own ends|"He's only nice to you to get what he wants."
+b|Acheron|A river in the Greek underworld. She means a gloomy cave or pit that leads to hell.
+@ 2:18-29
+> I'm going up into the air. I'll spend tonight preparing something deadly. A big job has to be done before noon. A heavy drop of mist hangs on the corner of the moon. I'll catch it before it falls, and with magic it will make false spirits so convincing that they'll lead him to ruin. He'll laugh at fate and death, and he'll put his hopes above wisdom, goodness and fear.
+t|profound|Deep, heavy, with hidden powers.
+o|sleights|Tricks.
+t|artificial|Made by art, by magic.
+t|confusion|Ruin, destruction.
+@ 2:30-33
+> And as you all know, feeling safe is the worst enemy that people have. (Music and a song offstage.) Listen, they're calling me. My little spirit is sitting in a misty cloud and waiting for me.
+t|security|Feeling too safe, being overconfident. This is the most useful line in the scene. It isn't danger that will ruin him. It's thinking that there isn't any.
+@ 3
+> First Witch: Come on, let's hurry. She'll be back soon.
+EXPLAIN|Hecate, the goddess of witches, tells the three witches off for dealing with Macbeth without her. She'll join in now, and her plan is to show him things that make him feel safe, because feeling safe is what destroys people. Most scholars think that somebody else wrote this scene.
+
+== 3.6
+WHERE|a|Forres. The palace.
+WHO|Lennox and another lord, who isn't named.
+WANT|Lennox wants to find out if he can trust this man. In a country full of spies, he has to be careful.
+BEFORE|Everyone saw what happened at the dinner. Nobody dares to talk about it openly.
+@ 0-1:6
+> Lennox and a lord come in.
+> Lennox: What I said before only matches what you're thinking, and you can work out the rest. I'll just say that things have been handled strangely. Macbeth felt sorry for good King Duncan. Well, of course he did, because Duncan was dead. And brave Banquo went out walking too late. You could say that Fleance killed him, if you like, because Fleance ran away. People shouldn't walk around so late.
+w|hit your thoughts|"What I've said fits what you were already thinking."
+t|borne|Managed, carried on.
+j|marry, he was dead|"Marry" means "well" or "indeed". Macbeth was so sorry for him, once he was dead.
+j|men must not walk too late|This whole speech is sarcasm. He repeats the official story with a straight face, and it sounds so stupid that you can hear what he really thinks. Read it in a flat, innocent voice.
+@ 1:7-14
+> Who can help thinking how terrible it was for Malcolm and Donalbain to kill their kind father? A dreadful crime! How sad it made Macbeth! Didn't he kill those two guards at once, in a holy rage, while they were still drunk and asleep? Wasn't that noble of him? Yes, and smart, too, because it would have made anyone angry to hear those men...
+w|cannot want the thought|"Who can help thinking?" "Want" means "lack". Strictly it comes out backward, but this is what he means.
+t|fact|Crime, evil deed.
+o|thralls|Slaves.
+j|Ay, and wisely too|This is the sharpest line. Dead guards can't deny anything. So everyone did notice.
+@ 1:15-23
+> ...say that they didn't do it. So I tell you, he's handled everything well. And I think that if he had Duncan's sons locked up, which he won't, please God, they'd find out what it means to kill a father. So would Fleance. But let's be quiet. I hear that Macduff is in trouble, because he spoke too openly and didn't come to the tyrant's dinner. Can you tell me where he is, sir?
+w|an't please heaven, he shall not|"If heaven wants it, he won't." For half a line he drops the mask.
+t|broad words|Speaking plainly.
+b|the tyrant's|It's the first time that anyone calls Macbeth this. It slips out, and the other man doesn't object. Now they can talk.
+o|bestows himself|Stays, lives.
+@ 2:0-7
+> Lord: Duncan's son, whose birthright this tyrant is keeping from him, lives at the English court. Good King Edward treats him so well that his bad luck hasn't cost him any respect. Macduff has gone there too, to ask that holy king to help him wake up Northumberland and the fighter Siward...
+w|holds the due of birth|"Keeps back what's his by birth", the crown.
+b|the most pious Edward|Edward the Confessor, a real English king. He was later made a saint. So one country has a saint for a king, and the other has Macbeth.
+b|Northumberland|The part of England next to Scotland. Siward was its lord and a famous soldier.
+@ 2:8-15
+> ...so that with their help, and God's, we can eat again, sleep at night, have dinners without bloody knives, serve our king honestly and be honored as free men. We're longing for all of that. The news has made the king so angry that he's getting ready for war.
+o|ratify|Approve.
+w|Free from our feasts|"Take the bloody knives away from our dinners." Food, sleep and safety: those are the things that a good king gives you, and they're what Macbeth has killed.
+b|the king|unsure This is confusing. It seems to mean Macbeth. But the play isn't consistent about when he finds out where Macduff has gone, so don't worry if it puzzles you. |
+@ 3-4
+> Lennox: Did he send for Macduff?
+> Lord: He did. And when Macduff answered with a flat "Not me, sir", the messenger turned his back with a dark face and hummed, as if to say, "You'll be sorry that you gave me this answer to take home."
+t|absolute|Flat, final.
+o|cloudy|Gloomy, frowning.
+t|clogs|Weighs down. Nobody wants to bring this king bad news.
+@ 5-6
+> Lennox: That should teach him to be careful and stay as far away as he can. I hope some holy angel flies to England ahead of him with his message, so that a blessing can come back quickly to our country, which is suffering under a cursed hand!
+> Lord: I'll send my prayers with him.
+
+?|Why does this scene matter?|It shows you what it's like to live there. Two decent men can only tell the truth by saying the opposite of it. It also tells you where the hope is: in England, with Malcolm.
+EXPLAIN|Lennox pretends to believe the king's lies, and he's so sarcastic that we know he doesn't. The other lord feels the same. They call Macbeth a tyrant, and they share the news that Macduff has gone to England to ask Malcolm and the English king for help.

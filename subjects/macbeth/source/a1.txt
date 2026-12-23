@@ -1,0 +1,692 @@
+== 1.1
+WHERE|a|A desert place.|t|desert|Not sand. A desert was any deserted place, with nobody living there. Think of bare, wild moorland.
+WHO|Three witches.
+WANT|To meet a man called Macbeth. They don't say why.
+BEFORE|Nothing yet. A battle is going on somewhere nearby, and it isn't over.
+@ 0
+> Thunder and lightning. Three witches come on.
+b|Thunder and lightning|In Shakespeare's theater, storm noise was made backstage, for example by rolling a heavy ball or beating drums. It told a noisy crowd that something evil was starting.
+@ 1-3
+> First: When should the three of us meet again? In thunder, lightning or rain?
+> Second: When the commotion is over, and one side has lost the battle and the other has won.
+> Third: That will be before sunset.
+o|hurlyburly|Noisy confusion. Here it means the battle.
+p|lost and won|Every battle is both at once. One side's win is the other side's loss. At the end of the next scene, watch the king use the same two words.
+o|ere|Before. You say it like "air".
+?|Why open with the witches and not with Macbeth?|They get to say his name before he ever appears. So before we know one thing about him, we know that something evil is already waiting for him. The scene is only about a dozen lines long, but it hangs over the whole play.
+@ 4-6
+> First: Where?
+> Second: On the heath.
+> Third: That's where we'll meet Macbeth.
+o|heath|Open wild land with scrubby plants and no farms.
+@ 7-9
+> First: I'm coming, Graymalkin!
+> Second: Paddock is calling.
+> Third: Coming right away.
+b|Graymalkin|A name for a gray cat. A witch was believed to keep a "familiar", an evil spirit in the shape of an animal that helped her. Hers is calling her, and she answers.
+t|Paddock|Not a field for horses. It's an old word for a toad. This is the second witch's familiar.
+o|Anon|Right away. People shouted it the way we shout "Coming!"
+@ 10
+> All: Fair things are foul, and foul things are fair. Let's fly off through the fog and dirty air.
+p|Fair is foul, and foul is fair|"Fair" means beautiful or good. "Foul" means ugly or evil. Neither word is about playing by the rules. This is the key to the play. Whenever something looks good, or looks bad, look twice.
+o|Exeunt|Latin for "they go out". It means everyone leaves the stage. For one person, the word is "exit".
+?|Why do they talk in that bouncy way?|Most of the play has a steady, spoken beat: da-DUM da-DUM da-DUM. The witches chant in short rhyming lines instead, like a nursery rhyme or a spell. Say "FAIR is FOUL and FOUL is FAIR" out loud and you'll hear it. Shakespeare makes them sound as if they come from somewhere else.
+EXPLAIN|Three witches agree to meet Macbeth once a battle ends. Then they give a warning: don't trust how things look.
+
+== 1.2
+WHERE|a|A camp near Forres.|b|Forres|A town in the north of Scotland. You say it "FOR-iss".
+WHO|King Duncan, his sons Malcolm and Donalbain, a nobleman called Lennox, and a sergeant who is badly hurt.
+WANT|News. The king isn't fighting. He is waiting to hear if he still has a kingdom.
+BEFORE|Scotland is being hit twice at once. A rebel called Macdonwald is attacking with hired soldiers. Then the king of Norway invades, secretly helped by a Scottish lord, the Thane of Cawdor.
+@ 0
+> Battle trumpets sound offstage. The king comes on with his sons, Lennox and servants. They meet a sergeant who is bleeding.
+o|Alarum within|"Alarum" is a trumpet call to battle, and the source of our word "alarm". "Within" means the sound comes from backstage.
+@ 1
+> Who is that man covered in blood? From the state he's in, he can probably tell us the latest on the rebellion.
+w|of the revolt|Shakespeare flips the order here. Straightened out, it says: "He can report the newest state of the revolt."
+@ 2
+> This is the sergeant who fought hard, like a good soldier, to keep me from being captured. Hello, brave friend! Tell the king how the fight was going when you left it.
+o|Hail|A greeting. Keep an ear on this word. The witches are about to use it a lot.
+@ 3:0-2
+> It could have gone either way. The two armies were like two worn-out swimmers who grab hold of each other, so that neither one can swim. The merciless Macdonwald...
+t|Doubtful|Undecided. Nobody could tell who was winning.
+t|art|Skill. Here it's the skill of swimming. "Choke" makes you feel the water too.
+?|Why does he talk in such a tangled way?|Partly because he is bleeding and out of breath, and partly because he is telling a big heroic story. When a sentence gets lost like this, jump over the part between the two dashes. "The merciless Macdonwald is supplied with soldiers from the western isles" is the whole sentence. The rest is him being furious.
+@ 3:3-8
+> ...who was made to be a traitor, since every kind of wickedness swarms all over him, has been sent soldiers from the western islands, both light and heavy. Luck smiled on his rotten cause for a while, like a rebel's whore. But none of it was enough.
+w|for to that|"To that end." He has so many evil qualities that he seems built for being a rebel.
+b|western isles|The islands off Scotland's west coast, the Hebrides. Here it probably takes in Ireland too.
+o|kerns and gallowglasses|Two kinds of soldier for hire, both linked with Ireland. Kerns were quick and lightly armed. Gallowglasses were heavily armed and carried axes. You say it "GAL-oh-glass-iz".
+t|quarrel|His cause, the thing he is fighting for. The first printing has "quarry" here. Most editors think that was a printer's slip.
+p|rebel's whore|Luck, or Fortune, was often pictured as a woman who can't be trusted. She smiled at the rebel and seemed to be his, but she was only with him for the moment, and then she dropped him. It's a coarse soldier's insult, aimed at both of them.
+@ 3:9-13
+> Because brave Macbeth, and he has earned that word, didn't care what luck wanted. He swung his sword, which was steaming with hot blood, and as if Courage itself loved him best, he cut a path through the enemy until he stood face to face with that villain.
+p|Disdaining fortune|Luck was on the other side, and Macbeth treated her as if she didn't matter. Remember this picture of him.
+t|smoked|Steamed. Fresh blood is hot, and on a cold day it gives off steam.
+t|minion|A favorite, a darling. Today a minion is a flunky, but here it's high praise. Courage loves Macbeth more than anyone.
+@ 3:14-16
+> He didn't shake hands or say goodbye until he had ripped him open from the belly button to the jaw and stuck his head up on our castle wall.
+j|ne'er shook hands|Grim soldier's humor. He describes a killing as if it were bad manners: no handshake, no goodbye.
+p|unseam'd|As if a man were a piece of sewing and Macbeth pulled the stitches open.
+t|nave|The navel, the belly button. It isn't the nave of a church.
+t|chaps|Jaws.
+b|fix'd his head|Traitors' heads really were put up on walls and bridges, as a warning. Remember this picture.
+?|Is this meant to make us like Macbeth?|It's meant to make us see him the way his own side does: a hero. But look at what they are praising. The first thing we ever learn about Macbeth is how well he kills. Right now it's for the king, so everybody cheers.
+@ 4
+> What a brave cousin! What a fine man!
+t|cousin|A real relative here. In the story Shakespeare used, Macbeth and Duncan are first cousins. In other places "cousin" can be a friendly word between nobles.
+@ 5:0-3
+> But storms that wreck ships can come from the same place as the sunrise. In the same way, from the spot where help seemed to be coming, new trouble came pouring out. Listen, king of Scotland, listen.
+o|'gins|Begins. The apostrophe stands in for the missing letters.
+o|his reflection|Its shining. In older English, "his" often means "its". |unsure Some readers think it means the sun turning back north in spring, which is also a stormy season.
+b|break|This word isn't in the first printing, which leaves the sentence without a verb. Later editors added it.
+j|from that spring|A double meaning. A spring is a source, where water comes up. It is also the season. Comfort should have flowed from it, but trouble did.
+t|Mark|Pay attention.
+@ 5:4-8
+> Justice, with courage on its side, had only just made these jumpy foot soldiers run for it, when the king of Norway saw his chance. He had clean weapons and fresh men, and he attacked us all over again.
+j|trust their heels|He says they put their trust in their feet. It's a polite way to say that they ran away.
+@ 6-7:1
+> Duncan: Didn't that scare our captains, Macbeth and Banquo?
+> Sergeant: Sure. The way sparrows scare eagles, or a hare scares a lion.
+j|Yes;|The joke is in this one word. The king asks if they were frightened, and he says yes. Then he finishes the sentence, and it means the opposite. It's dry sarcasm from a man who can barely stand up.
+w|As sparrows eagles|A verb is missing. "As sparrows dismay eagles, or the hare dismays the lion." In other words, not at all.
+@ 7:2-8
+> To tell the truth, they were like cannons loaded with double gunpowder. They hit the enemy twice as hard, and then twice as hard again. Maybe they wanted to take a bath in steaming wounds, or make this place as famous for death as Golgotha. I can't say. But I'm going to faint. My cuts are crying out for help.
+o|cracks|Charges of gunpowder. The word comes from the noise. Cannons are out of place, by the way: the real Macbeth lived almost 300 years before they reached Britain.
+j|Doubly redoubled|He piles up doubles: double cracks, doubly, redoubled. Listen for doubles in this play. They keep turning up.
+t|Except|Unless. "Unless they meant to bathe in blood, I can't tell what they were doing."
+t|reeking|Steaming. The bad smell came into the word later.
+t|memorize|Make unforgettable. It has nothing to do with learning by heart.
+b|Golgotha|The hill where Jesus was crucified. The name means "the place of the skull". It's a shocking thing to compare a victory with, even as praise.
+@ 8
+> Your words suit you as well as your wounds do. Both show honor. Go and get him a doctor. (The sergeant is helped off.) Who's this?
+t|become|Suit, look good on. We still say "that color becomes you".
+@ 9-13
+> Ross comes on.
+> Malcolm: It's the good Thane of Ross.
+> Lennox: He looks like he's in a hurry! That's how a man looks when he has strange news to tell.
+> Ross: God save the king!
+> Duncan: Where have you come from, good thane?
+b|thane|A Scottish lord who held land from the king and fought for him in return. You say it like "thayn". It's close to an English earl.
+o|Whence|From where. "Where", "whence" and "whither" are a set: where, from where, to where.
+@ 14:0-5
+> From Fife, great king, where Norway's flags insult our sky and fan our people until they're cold with fear. The king of Norway came himself, with a terrifying number of men. He was helped by that lying traitor, the Thane of Cawdor, and he started a deadly fight...
+b|Fife|A region on Scotland's east coast, across the water from Edinburgh.
+p|fan our people cold|A joke that isn't funny to them. Flags flap like fans, but these fans chill people with fear.
+t|Norway himself|The king of Norway. Kings were called by the name of their country, so "Norway" is a man here and "England" can be one too.
+t|terrible|Terrifying, not bad.
+?|Who is the Thane of Cawdor, and why does he matter?|He's a Scottish lord the king trusted, and he turns out to have been helping the enemy. We never meet him. But keep his title in mind. You say it "KAW-der".
+@ 14:6-10
+> ...until Macbeth, looking like the war goddess's own husband and wrapped in strong armor, met him as an equal, sword against sword and arm against arm, and broke his wild spirit. In the end, we won.
+b|Bellona's bridegroom|Bellona was the Roman goddess of war. To call Macbeth her new husband is to say that war itself would marry him.
+t|proof|Armor that has been tested and holds. We still say "bulletproof".
+w|Confronted him|unsure Who is "him"? It could be Cawdor, or it could be the king of Norway. Editors disagree. It matters, because in the next scene Macbeth talks as if he has no idea that Cawdor is a traitor. That is odd if he just fought him. |
+p|self-comparisons|He matched him move for move, like a mirror. It's an odd way to praise him, because in a mirror the hero and the traitor look alike.
+t|lavish|Wild, out of control. It isn't about spending money.
+@ 15-16
+> Duncan: What wonderful news!
+> Ross: So now Sweno, the king of Norway, is begging for a peace deal. We wouldn't even let him bury his dead until he had paid us ten thousand dollars on Saint Colme's island.
+t|happiness|Good luck. "Happy" mostly means "lucky" in Shakespeare. This will matter in the next scene.
+o|craves composition|Begs for terms of peace. A "composition" was a settlement.
+b|Saint Colme's inch|A small island near Edinburgh, now called Inchcolm. "Inch" is a Scottish word for a small island. It isn't a measurement.
+b|dollars|Really. "Dollar" was the English way to say "thaler", a silver coin from central Europe. But those coins were first made in the 1500s, and the real Macbeth lived in the 1000s. Shakespeare didn't worry about that kind of thing.
+@ 17-19
+> Duncan: That Thane of Cawdor won't ever betray my trust again. Go and announce that he is to be put to death right away, and greet Macbeth with his old title.
+> Ross: I'll see to it.
+> Duncan: What he has lost, noble Macbeth has won.
+t|present|Immediate. "Present death" means death right now.
+j|former title|A dark irony that nobody on stage can hear. The king takes a title off a man he trusted completely, and hands it to another man he trusts completely.
+p|lost noble Macbeth hath won|The witches said "lost and won" in the first scene. Now the king says the same words without knowing it. It feels as if they are already inside his mouth.
+?|So what do we know that Macbeth doesn't?|That he is now Thane of Cawdor. The king has said it, but nobody has told Macbeth yet. Hold on to that as you read the next scene.
+EXPLAIN|A wounded soldier and a nobleman bring the king good news: Macbeth has beaten a rebel and an invasion on the same day. The king sentences the traitor Cawdor to death and gives his title to Macbeth, who doesn't know it yet.
+
+== 1.3
+WHERE|a|A heath near Forres.
+WHO|The three witches, then Macbeth and his friend Banquo. Later, two noblemen, Ross and Angus.
+WANT|The witches want to catch Macbeth. Macbeth and Banquo just want to get to the king.
+BEFORE|The battle is won. The king has made Macbeth the new Thane of Cawdor, and has sent Ross to tell him. Macbeth doesn't know yet.
+@ 0-3
+> Thunder. The three witches come on.
+> First: Where have you been, sister?
+> Second: Killing pigs.
+> Third: And where have you been, sister?
+b|Killing swine|When farm animals died for no clear reason, people often blamed a witch. A family's pig could be its food for the winter, so this isn't a small thing.
+@ 4
+> A sailor's wife was sitting with chestnuts in her lap, munching and munching and munching. "Give me some," I said. "Get lost, witch!" says the fat, scabby thing. Her husband has gone to Aleppo. He's captain of a ship called the Tiger. But I'll sail there after him in a sieve, and like a rat with no tail I'll get him. I'll get him. I'll get him.
+o|Aroint thee|Go away! Nobody knows for certain where this word comes from.
+o|rump-fed|unsure Fed on the best cuts of meat, or fed on scraps, or simply fat-bottomed. Editors have argued for all three. It's an insult every time. |
+o|ronyon|A mangy, scabby woman. You say it "RUN-yun".
+b|Aleppo|A trading city in Syria, months away by sea and land. For a London crowd, it was the far side of the world.
+b|the Tiger|A real ship's name. In 1583 a London ship called the Tiger carried merchants on their way to Aleppo, and one of them wrote about it.
+b|in a sieve|A sieve is full of holes, so only magic could make it float. Witches were said to sail in them. A pamphlet about real witch trials in Scotland says so, and those witches were accused of attacking King James's own ship.
+b|without a tail|People said a witch could turn into an animal, but never a perfect one. Something would always be missing.
+j|I'll do|She doesn't say what she'll do, and that is the threat. "Do" was also slang for sex, so some readers hear a second meaning: she plans to wear out the husband in bed.
+?|All this over some chestnuts?|Yes, and that's the point. A woman was rude to her, so she'll torture the woman's husband for a year and a half. That tells us what these three are like: petty, patient and cruel. Now watch who walks in next.
+@ 5-8:3
+> Second: I'll give you a wind.
+> First: That's kind.
+> Third: And I'll give you another.
+> First: I have all the rest myself. I know which ports they blow to, and every direction marked on a sailor's compass.
+b|give thee a wind|Witches were believed to control the weather, and to sell winds to sailors. So this is one professional helping out another.
+t|card|The face of a compass, with the directions drawn on it. Some readers think it means a sea chart.
+@ 8:4-12
+> I'll drain him until he's as dry as hay. He won't sleep, night or day. He'll live like a man under a curse. For eighty-one long weeks he'll shrink and waste away. I can't sink his ship, but I can throw storms at it. Look what I've got.
+p|dry as hay|He'll lose all his strength, like grass when the water goes out of it.
+t|pent-house lid|His eyelid. A penthouse was a sloping roof built against a wall, and an eyelid slopes over the eye the same way. Sleep won't come and sit there.
+t|forbid|Cursed.
+o|sennights|Weeks. It's short for "seven nights", just as "fortnight" is short for "fourteen nights". Nine times nine is 81 weeks, about a year and a half.
+o|peak and pine|Grow thin and waste away.
+t|bark|A ship.
+?|Why are we hearing about some sailor?|Because she's telling us the rules. She can't sink the ship. She can only send storms and take away the man's sleep. So the witches can make somebody's life miserable, but there are things that they can't do. Keep those limits in mind now that Macbeth is coming.
+@ 9-11
+> Second: Show me, show me.
+> First: It's the thumb of a ship's pilot who was wrecked on his way home.
+> (A drum sounds offstage.)
+> Third: A drum, a drum! Macbeth is coming.
+t|pilot|The man who steers a ship into harbor.
+b|thumb|Pieces of dead bodies were believed to have power in spells. This one came from a man who was nearly home.
+o|doth|Does. "Macbeth doth come" is just "Macbeth comes".
+@ 12
+> We're the sisters of fate. Hand in hand, we travel fast over sea and land, going around and around like this. Three times for you, three times for me, and three times more to make nine. Quiet! The spell is ready.
+t|weird sisters|Not "strange". "Weird" was an old word for fate, so this means the sisters who know, or decide, what will happen. The creepy meaning came later, and it came largely from this play.
+t|Posters|Fast travelers. To "post" was to ride at top speed, the way the mail was carried.
+b|Thrice to thine|They are probably dancing in a ring, three steps one way and three the other. Three and nine were thought to be magic numbers.
+o|Peace!|Be quiet!
+p|wound up|Set and ready to go, like a spring.
+@ 13-14
+> Macbeth and Banquo come on.
+> Macbeth: I've never seen a day so foul and so fair.
+p|foul and fair|Foul weather, and a fair result: they won. That's all he means.
+?|Haven't we heard those words before?|Yes. "Fair is foul, and foul is fair" was the witches' chant. These are Macbeth's very first words in the play, and he's using their words without having met them. Nobody explains it. Either it's a coincidence, or they already have a hold on him.
+@ 15
+> Banquo: How far do they say it is to Forres? What are these things? They're so shriveled and so wildly dressed. They don't look like anyone who lives on earth, and yet here they are. Are you alive? Can a person talk to you? You seem to understand me, because each of you just put a chapped finger to her skinny lips. You look like women, but your beards won't let me believe it.
+t|question|Talk to. He's asking whether they are the kind of thing you can have a conversation with.
+t|choppy|Chapped, cracked and rough.
+b|laying|Finger to the lips means "hush". They won't speak to Banquo. They're waiting for Macbeth to ask.
+t|should be|Must be. "By the look of you, you must be women."
+j|your beards|A beard on a woman was taken as a sign of a witch. There's a stage joke here too: women didn't act on the public stage in England then, so males played every female part.
+@ 16-19
+> Macbeth: Speak, if you can. What are you?
+> First: Hail, Macbeth, Thane of Glamis!
+> Second: Hail, Macbeth, Thane of Cawdor!
+> Third: Hail, Macbeth, who will be king one day!
+b|Glamis|The title Macbeth already has. In Scotland it's said "Glahmz", with one beat.
+b|thane of Cawdor|We know this is true. The king decided it in the last scene. Macbeth doesn't know, so to him it sounds impossible.
+?|What are the three greetings doing?|They climb like a staircase. The first is something he already is. The second is something he has just become without knowing it. The third is the future. Once the first two turn out to be true, the third is very hard to laugh off. That's how the trap works.
+@ 20:0-6
+> Banquo: Why did you jump, sir? Why do you look afraid of something that sounds so good? (To the witches) Tell me the truth: are you imaginary, or are you really what you look like? You greet my friend with the title he has, with more to come, and with the hope of being king, and now he's lost in thought. But you say nothing to me.
+t|start|Flinch, jump in surprise.
+o|fantastical|Imaginary. Banquo is asking if he's seeing things. Macbeth will use this same word later in the scene.
+o|rapt withal|Carried away by it. His mind has gone somewhere else.
+?|Why does Macbeth jump?|Shakespeare doesn't say, and people have argued about it ever since. A man who had never thought of being king might laugh, or be puzzled. Macbeth looks frightened, as if somebody had said his secret out loud. Banquo sees it right away.
+@ 20:7-10
+> If you can look at time the way a farmer looks at seeds, and tell which ones will grow, then talk to me. I'm not begging for your kindness and I'm not afraid of your hate.
+p|seeds of time|The future is a field of seeds. Some will come up and some won't, and he's asking them which.
+w|neither beg nor fear|He folds two sentences into one. "I don't beg for your favors, and I don't fear your hate." The first verb goes with the first noun, and the second with the second.
+@ 21-27
+> All three: Hail!
+> First: You're less than Macbeth, and greater.
+> Second: Not as lucky, but much luckier.
+> Third: Your children will be kings, but you won't be. So hail, Macbeth and Banquo!
+> First: Banquo and Macbeth, hail!
+p|Lesser than Macbeth, and greater|A riddle. He is lower in rank, but he's a better man. The "fair and foul" trick again: two opposites, both true.
+t|happy|Lucky. So Banquo is less lucky than Macbeth, and also much luckier. She doesn't explain how that can be.
+t|get|Be the father of. We still say "beget".
+?|Why do the witches care about Banquo's children?|In the story, it puts something between two friends: one is promised the crown, and the other is promised it for his family. Outside the story, it flattered the real king. James I was on the throne when the play was written, and he believed that Banquo was his ancestor. Historians now think Banquo was made up. The Banquo in Shakespeare's history book is a shadier man. Shakespeare cleaned him up.
+@ 28
+> Macbeth: Wait, you haven't told me everything. Say more. My father Sinel died, so I know I'm Thane of Glamis. But how can I be Thane of Cawdor? He's alive, and doing very well. As for being king, that's as hard to believe as being Cawdor. Where did you get this strange news? And why stop us on this dead piece of ground to tell us the future? Speak. That's an order. (The witches vanish.)
+t|Stay|Wait, don't go.
+t|imperfect|Unfinished. They've left things out. He isn't calling them faulty.
+t|owe|Own, have. "Where did you get it?"
+t|intelligence|News, information. The word still means that in "military intelligence".
+t|blasted|Withered, with nothing growing, as if struck by lightning. He isn't swearing at it.
+?|What does Macbeth ask about, and what does he skip?|He asks how and where from. He never says "That's ridiculous" or "I don't want that". And notice his first word: stay. Banquo talks as if he could take or leave these creatures. Macbeth wants more.
+@ 29-31
+> Banquo: The earth must have bubbles, just as water does, and that's what they were. Where did they go?
+> Macbeth: Into the air. They looked solid, but they melted like breath in the wind. I wish they'd stayed!
+> Banquo: Were they really here? Or have we eaten some root that drives people mad?
+p|hath bubbles|A bubble looks solid, then it's gone. So were these women, and so, maybe, is what they promised.
+o|Whither|To where.
+o|corporal|Made of flesh. It has nothing to do with an army rank.
+w|Would they had stay'd|I wish they had stayed.
+b|insane root|A root that makes you insane. Several poisonous plants were thought to do that, such as henbane and hemlock. We don't know which one he had in mind.
+@ 32-36
+> Macbeth: Your children will be kings.
+> Banquo: You'll be king.
+> Macbeth: And Thane of Cawdor too. Isn't that what they said?
+> Banquo: Those very words, to that very tune. Who's this?
+> Ross and Angus come on.
+?|Are they joking around?|On the surface, yes. Two soldiers are teasing each other about something creepy, the way people do when they're shaken. But each of them is also checking what the other one heard, and how he took it. From here on, they start being careful with each other.
+@ 37:0-4
+> Ross: The king was glad to hear of your success, Macbeth. When he thinks of the risks you took against the rebels, he can't decide whether to praise you or just stand there amazed, so he ends up saying nothing.
+t|reads|Takes in, considers.
+w|thine or his|Praise would go out to Macbeth, so that would be "thine". Amazement stays inside the king, so that is "his". The two fight it out, and he's left without words.
+@ 37:5-11
+> And looking over the rest of that same day, he finds you deep among the tough Norwegian soldiers, not at all afraid of the dead bodies you were making. Messengers came as thick as hail, and every one of them carried praise for how you defended his kingdom, and poured it out in front of him.
+t|stout|Brave and strong. It isn't about weight.
+w|Nothing afeard|Not at all afraid. "Nothing" here means "not in any way".
+p|Strange images of death|Corpses. Macbeth makes pictures of death and isn't bothered by them. Remember how calm he is about it.
+b|thick as hail|The first printing says "As thick as tale", which could mean "as fast as you can count". Most editors think the printer misread "hail".
+t|post with post|One messenger after another. A "post" was a rider with news.
+@ 38-39
+> Angus: We've been sent to give you the king's thanks and to bring you to him. This isn't your reward.
+> Ross: And as a promise of something bigger, he told me to call you Thane of Cawdor. So hail, good thane, with your new title. It's yours.
+t|earnest|A down payment. You give a little money now to show that you'll pay the rest. It isn't about being sincere.
+t|addition|A title added to a person's name.
+?|Did Ross just make things worse?|Much worse, and he has no idea. He says the title is only a down payment on "a greater honour". Macbeth has just heard three titles in a row, and Cawdor was the second. What's the greater one? He'll be thinking of only one thing.
+@ 40-41
+> Banquo: What? Can the devil tell the truth?
+> Macbeth: The Thane of Cawdor is alive. Why are you dressing me in somebody else's clothes?
+p|the devil speak true|Banquo goes straight to the danger. He thinks of the witches as evil, even when they're right. Keep his question in mind.
+p|borrow'd robes|A title is like a robe you put on. Shakespeare comes back to this picture again and again. Keep an eye out for clothes, and for whether they fit.
+@ 42
+> Angus: The man who used to be thane is still alive, but he's been sentenced to death, and he deserves it. I don't know if he joined the Norwegians, or secretly helped the rebel, or did both to ruin his own country. But he has confessed to treason, it has been proved, and he's finished.
+w|Who was the thane|The man who was the thane.
+o|heavy judgment|A sentence of death.
+t|combined|In league with, on the same side as.
+p|line the rebel|Back him up in secret, the way a lining is hidden on the inside of a coat. More clothes.
+b|treasons capital|Crimes against the king that are punished with death. "Capital" comes from the Latin word for head, and that is what you lost.
+@ 43
+> Macbeth: (To himself) Glamis, and now Thane of Cawdor! The biggest one is still to come. (To Ross and Angus) Thank you for your trouble. (To Banquo) Don't you hope your children will be kings? The ones who made me Thane of Cawdor promised them that much.
+b|Aside|He's speaking his thoughts to us. By stage custom, the other people can't hear him.
+t|behind|Still to come. We picture the future in front of us, but here it's behind, like the next person in a line.
+t|pains|Trouble, effort.
+?|Why is he talking to three sets of people?|Watch him switch. One line is secret, one is polite, and one is a quiet test of Banquo. He's been Thane of Cawdor for less than a minute and he's already hiding things. It's the first time we see Macbeth put on a face.
+@ 44
+> Banquo: If you believe that completely, it might get you hoping for the crown as well. It's strange, though. To lead us into harm, the forces of darkness often tell us the truth. They win us over with small honest things, and then betray us when it really counts. (To Ross and Angus) Friends, a word with you, please.
+o|trusted home|Trusted all the way. We still say "drive a nail home".
+p|enkindle|Light a fire in you.
+b|instruments of darkness|The devil's helpers. King James wrote a whole book about witches, and many people in the first audience believed in them.
+j|honest trifles|Small truths. Real ones too, and that's the clever part. The bait is genuine.
+o|betray's|Betray us.
+o|deepest consequence|The things that matter most.
+t|Cousins|Friends, fellow nobles. They aren't related.
+?|Is Banquo warning him?|Yes, and he explains exactly how the trap works: a liar who tells you two true things can get you to believe a third. He couldn't be clearer. But look at what comes next. Macbeth starts talking to himself, and there's no sign that he heard a word.
+@ 45:0-2
+> Macbeth: (To himself) Two of them have come true. They're like the promising opening before the big show, and the show is me as king. (To the others) Thank you, gentlemen.
+p|happy prologues|Theater words. A prologue is the short speech that opens a play, the "swelling act" is the grand part that builds, and the theme is a crown. He is casting himself as the star.
+@ 45:3-10
+> (To himself) This push from the spirit world can't be bad, and it can't be good. If it's bad, why has it started with something true, like a deposit on my success? I am Thane of Cawdor. If it's good, why do I keep giving in to an idea so horrible that it makes my hair stand up and my heart bang against my ribs, which isn't like me at all? Real dangers...
+t|soliciting|Tempting, urging someone on. The word already sounds shady.
+w|cannot be good|"Fair is foul" again. He can't sort good from bad anymore.
+t|suggestion|Temptation, usually from the devil. It was a stronger word than it is now.
+t|horrid|It comes from the Latin for "bristling". So a horrid image is one that makes your hair stand up, and that is exactly what it does in this line.
+p|unfix my hair|Make it stand on end.
+t|use|Habit, what is normal. "Against the use of nature" means it isn't natural for him.
+t|Present fears|Dangers that are right in front of you. This is the man who wasn't afraid of a whole army.
+@ 45:11-15
+> ...aren't as bad as the ones I imagine. The murder is only in my head, and still the thought of it shakes me so hard that I can't act. I can only wonder. Nothing feels real except the thing that hasn't happened.
+o|single state of man|unsure Himself as one whole person, who is now coming apart. "Single" could also mean "weak". Editors disagree. |
+o|function|The power to act.
+p|nothing is|What isn't real, the murder and the crown, has become the only thing that seems real. What is real, his friends and the heath, has faded out.
+?|Wait, who said anything about murder?|Nobody. Go back and look. The witches said that he would be king. They never said how. Ross never said it, and neither did Banquo. Macbeth got from "king" to "murder" all by himself, in about two minutes. That's the most important thing to notice in this scene. The witches opened a door, but he's the one who walked through it.
+@ 46-47
+> Banquo: Look at our friend. He's miles away.
+> Macbeth: (To himself) If fate wants me to be king, then fate can make me king, without me doing anything.
+t|stir|Doing anything. We still say "don't stir".
+?|So he has decided not to do it?|For now. It's a relief to him: if it's going to happen anyway, he can keep his hands clean. See how long it lasts.
+@ 48-49
+> Banquo: His new honors are like new clothes. They don't sit right until you've worn them in.
+> Macbeth: (To himself) Whatever happens, happens. Even the roughest day comes to an end.
+t|strange|New, not worn before.
+p|cleave not to their mould|Don't fit the shape of the body. "Cleave" here means cling. It's the clothes picture again. Banquo is covering for his friend: he's only getting used to the title.
+o|aid of use|Help of habit. You have to wear them in.
+o|Time and the hour|unsure Most likely: time keeps moving, so even the worst day will end. Some readers think it means that the right moment will come. |
+@ 50-53
+> Banquo: Macbeth, we're ready when you are.
+> Macbeth: Forgive me. My slow brain was busy with something I'd forgotten. Gentlemen, I've written down what you did for me in a book that I'll read every day. Let's go to the king. (To Banquo) Think about what happened. When we've had time to weigh it up, let's talk about it openly.
+> Banquo: I'd be glad to.
+> Macbeth: Until then, that's enough. Come on, friends.
+t|stay upon your leisure|Wait until you're ready.
+t|favour|Pardon. "Give me your favour" is "excuse me".
+t|wrought|Worked up, troubled.
+p|every day I turn|The book is his memory. He'll turn to that page every day and read about their kindness. It's a very smooth thing to say.
+?|Is he lying?|Yes. He says that he was thinking about something forgotten, when he was thinking about killing the king. Then he promises Banquo an open, honest talk. Remember that promise.
+EXPLAIN|Three witches greet Macbeth as Thane of Glamis, Thane of Cawdor and future king. Minutes later a messenger proves that the second one is true, so he starts to believe the third. His friend Banquo warns him that evil can use small truths as bait. But Macbeth's mind has already jumped to murder, a word that the witches never said.
+
+== 1.4
+WHERE|a|Forres. The palace.
+WHO|King Duncan and his sons Malcolm and Donalbain. Then Macbeth and Banquo arrive with the lords.
+WANT|The king wants to say thank you. Macbeth wants to know how close he is to the crown.
+BEFORE|Macbeth has found out that the witches were right about Cawdor. The thought of murder came to him, and he pushed it away: if fate wants him to be king, fate can do the work.
+@ 0-1
+> Trumpets. The king comes on with his sons, Lennox and servants.
+> Duncan: Has Cawdor been put to death? Aren't the men I put in charge of it back yet?
+o|Flourish|A blast of trumpets. It means that someone important is coming in.
+t|in commission|Given the job. The king sent a group of men to see that Cawdor was executed.
+@ 2:0-4
+> Malcolm: They aren't back yet, sir. But I've talked to someone who saw him die. He says that Cawdor openly admitted his treason, begged you to forgive him...
+o|liege|The lord you owe loyalty to. Here, the king.
+t|frankly|Freely, holding nothing back.
+@ 2:5-9
+> ...and was truly sorry. The best thing he did in his whole life was the way he left it. He died like someone who had practiced dying. He threw away the most precious thing he owned as if it were nothing.
+p|Became him|Suited him. Leaving life looked better on him than anything he did while living it.
+p|studied in his death|Like an actor who has learned his part. Cawdor fooled people all his life, and then he played his last scene perfectly.
+t|careless|Not worth caring about. It doesn't mean clumsy.
+@ 3
+> There's no way to tell what someone is thinking from his face. I trusted that man completely.
+p|mind's construction|How a mind is put together. He wishes that a face could be read like a page, but it can't.
+?|What happens right after he says this?|Macbeth walks in. It's one of the neatest jokes in the play, and it's a cruel one. The king has just said that you can't see a traitor in a man's face. Then he turns to a man who was thinking about killing him one scene ago, and calls him the best of men. He has learned nothing, and he has just told us why.
+@ 4-5:3
+> Macbeth, Banquo, Ross and Angus come in.
+> Duncan: My best cousin! Just now I was feeling guilty that I haven't thanked you enough. You're so far ahead of me that even the fastest reward can't catch up with you.
+p|swiftest wing of recompense|A reward is a bird here, flying as fast as it can and still falling behind. Recompense means payment for what someone has done.
+@ 5:4-7
+> I almost wish you had done less, so that I could have thanked you and paid you properly. All I can say is that you're owed more than everything I have.
+w|the proportion|"So that the right amount of thanks and payment could have come from me." He wishes he could have come out even.
+j|More is thy due|He gets tangled up in his own compliment: more is owed than more than all. It's sweet, and a little silly.
+@ 6
+> Serving you is its own reward. Your part is just to accept what we do for you. Our duties are like children and servants to your throne. They only do what they should when they do everything to keep you loved, honored and safe.
+p|children and servants|He says that duty belongs to the king the way a child or a servant belongs to a household.
+w|Safe toward|With your safety in mind. Notice the word he picks. He's the one man here who has had a murder on his mind.
+?|Does Macbeth mean a word of this?|Compare him with Banquo, who answers in one short, warm line. Macbeth gives a stiff little speech about duty, and there isn't one feeling in it. Some readers think that he half means it, because the king's kindness has shaken him. Others think he's hiding. Either way, it's the speech of a man who is watching himself.
+@ 7-8
+> Duncan: Welcome. I've started to plant you, and I'll work to make you grow. Banquo, you've earned just as much, and people should know it. Let me hug you and hold you to my heart.
+> Banquo: If I grow there, the harvest belongs to you.
+p|begun to plant thee|The king is a gardener, and his men are what he grows. Remember that Banquo asked the witches about "the seeds of time". Now the king is planting too.
+o|enfold|Wrap in his arms.
+p|The harvest is your own|Banquo picks up the king's picture and hands it back as thanks. It's quick and kind, and it sounds real.
+@ 9:0-2
+> Duncan: I'm so full of joy that it's trying to hide itself in tears. Sons, family, lords...
+t|Wanton|Running wild, out of control. In other places it can mean sexually loose, but not here.
+p|drops of sorrow|Tears. He's crying because he's happy.
+@ 9:3-10
+> ...and all of you closest to me: I'm making my oldest son, Malcolm, the next king. From today he's called the Prince of Cumberland. He won't be the only one honored, though. Titles will shine like stars on everyone who has earned them. Now, on to Inverness, so that I can owe you even more.
+w|We|Kings say "we" and "our" when they mean "I" and "my". It's called the royal "we".
+t|estate|The throne, and who gets it next. It isn't a big house.
+b|Prince of Cumberland|The title for the next king of Scotland, like Prince of Wales in England.
+o|invest|Dress in a title. It comes from a Latin word for clothes, so it's the clothes picture again.
+b|Inverness|The town where Macbeth has his castle. The king is inviting himself to stay the night, which was a great honor for the host.
+?|Why is this terrible news for Macbeth?|In old Scotland the crown didn't go to the oldest son automatically. A grown-up cousin like Macbeth had a real chance. The history book that Shakespeare used says that this very announcement made Macbeth angry enough to plan taking the throne. He had just decided to sit back and let chance make him king. Now the king has given the job to somebody else, and in the next breath has asked to sleep at his house.
+@ 10-11
+> Macbeth: Any time that isn't spent serving you feels like hard work. I'll ride ahead myself and make my wife happy with the news that you're coming. And so, goodbye.
+> Duncan: My good Cawdor!
+o|harbinger|Someone who rides ahead of a king to get his rooms ready. Today a harbinger is a sign of something coming, often something bad. Both meanings fit here.
+j|My worthy Cawdor|The king calls him by a traitor's name, fondly. He has no idea how well it fits.
+@ 12
+> Macbeth: (To himself) The Prince of Cumberland! That's a step that I'll either trip over or jump over, because it's right in my way. Stars, put out your light. Don't let anyone see what I want, deep down. Let my eye not look at what my hand is doing. But let it be done, even if my eye is afraid to see it afterward.
+p|a step|A stair in his way. Malcolm is the stair. Remember the jumping.
+p|Stars, hide your fires|The king has just said that honors will "shine like stars". Macbeth asks for the stars to go out. He wants to be where nothing shines.
+t|wink|Shut. The eye should close so that it doesn't see the hand at work. There's nothing playful about it.
+?|What has changed since the last scene?|Everything. In the last scene the thought of murder scared him, and he left it to chance. Now he's asking for darkness so that he can do it. But he still can't say the word. He says "that", as in "let that be". He wants it to have happened, and he doesn't want to watch himself do it.
+@ 13
+> Duncan: You're right, Banquo. He's as brave as you say. Hearing him praised is like food to me. It's a feast. Let's follow him. He's gone ahead to make us welcome. There's nobody like him in the family.
+p|I am fed|The king feasts on praise of Macbeth. Remember this picture too.
+o|peerless|Without an equal.
+j|gone before to bid us welcome|We have just heard what kind of welcome Macbeth is thinking about. The king is the only one who hasn't.
+EXPLAIN|The king thanks Macbeth warmly, then names his own son Malcolm as the next king and decides to spend the night at Macbeth's castle. Macbeth sees that he can't just wait for the crown anymore. He asks the stars to go dark so that nobody can see what he wants.
+
+== 1.5
+WHERE|a|Inverness. Macbeth's castle.
+WHO|Lady Macbeth, alone with a letter from her husband. Then a messenger, and then Macbeth himself.
+WANT|She wants him to be king, and she doesn't want to wait. He isn't so sure.
+BEFORE|Macbeth wrote to her about the witches while he was still on the road. He is now riding home as fast as he can, just ahead of the king.
+@ 0
+> Lady Macbeth comes on, reading a letter.
+b|reading a letter|She reads out the end of a letter that she has already started. It's in plain prose, not verse. In Shakespeare, letters usually are.
+@ 1~“They met me
+> "They met me on the day we won. I've since checked, and they really do know more than human beings can. I was burning to ask them more, but they turned into air and disappeared.
+t|success|The victory. The day he won the battle.
+t|perfectest report|The most reliable information. So he has been asking around about the witches.
+o|mortal knowledge|What human beings can know.
+@ 1~Whiles I stood
+> "While I stood there amazed, messengers came from the king and greeted me as Thane of Cawdor. That's what these sisters of fate had called me earlier. And they pointed me to the future with ‘Hail, king that will be!’
+o|missives|Messengers. Today a missive is the letter itself.
+o|saluted|Greeted.
+@ 1~This have I thought good
+> "I thought I should tell you this, my dearest partner in greatness, so that you don't miss your share of the joy by not knowing what you've been promised. Keep it close to your heart. Goodbye."
+t|deliver thee|Tell you.
+p|partner of greatness|An unusual thing for a husband to write in those days. They're a team, and he treats her as his equal.
+o|dues of rejoicing|Your rightful share of the happiness.
+?|What does he leave out of the letter?|Two things. He doesn't say that he thought of murder. And he doesn't say that the witches promised the crown to Banquo's children. He does tell her what greatness was promised "thee". Either he's being careful about what he puts on paper, or he's already letting her finish the thought.
+@ 1:1-4
+> You're Glamis, and you're Cawdor, and you'll be what they promised. But I worry about what you're like. You have too much of the milk of human kindness in you to take the shortest way.
+p|milk of human kindness|Kindness is milk, something you're fed as a baby. We still use this phrase, and we mean it as a compliment. She means it as a complaint.
+o|the nearest way|The shortcut. She means murder, but she doesn't say it either.
+@ 1:5-11
+> You want to be great. You have ambition, but not the wickedness that ought to go with it. You want the big prize, but you want to get it like a saint. You won't cheat, and yet you'd like to win what isn't yours. You want the thing that's calling out, "Do this if you want me." And you're more afraid to do it than you are sorry to see it done. Hurry home...
+t|illness|Wickedness. It has nothing to do with being sick.
+w|what thou wouldst highly|"What you want greatly, you want to get in a holy way." Here "wouldst" means "want".
+o|Hie thee|Hurry.
+?|Is she right about him?|Mostly, yes. She says that he wants the crown but not the dirty hands, and we've just heard him ask his eye not to look at his hand. She has never met the witches, and she reads him better than he reads himself. But notice that she thinks kindness is what's wrong with him. The man we heard about in Scene 2 cut someone open from belly to jaw.
+@ 1:12-16
+> ...so that I can pour my courage into your ear, and use my brave tongue to beat down everything that keeps you from the gold crown. Fate and the spirit world seem to want it on your head already.
+p|pour my spirits in thine ear|Her courage is something liquid, and she'll tip it into him. It sounds a little like poison, too. In Hamlet, a king is killed by poison poured into his ear.
+o|chastise|Scold, or beat.
+p|golden round|The crown.
+t|metaphysical|Supernatural. It means the witches.
+@ 2-7:1
+> A messenger comes in.
+> Lady Macbeth: What's the news?
+> Messenger: The king is coming here tonight.
+> Lady Macbeth: You're crazy! Isn't your master with him? If it were true, he'd have told us to get ready.
+> Messenger: It is true, I promise. Our lord is on his way. One of us outran him, and he was so out of breath that he could hardly give his message.
+> Lady Macbeth: Look after him. He brings great news. (The messenger leaves.)
+o|had the speed of him|Got here faster than he did.
+?|Why does she snap at the messenger?|Because she's been caught. She was standing there wishing for the king's death, and a man walks in and tells her that the king will be in her house tonight. For a second she can't believe her luck, and "Thou'rt mad" jumps out. Then she covers it up with a sensible excuse about getting ready.
+@ 7:2-7
+> Even the raven is hoarse from croaking that Duncan is coming in under my walls to die. Come, you spirits who look after deadly thoughts. Take my womanhood away. Fill me from head to toe with the worst cruelty there is. Make my blood thick.
+b|The raven|A bird of bad luck, because ravens feed on the dead. People thought that its croak meant someone was going to die. She says that this one has croaked itself hoarse.
+t|fatal|Deadly. Fated, too. Both meanings work.
+t|mortal|Deadly. Some readers think it means "human" here. Shakespeare may well have wanted both.
+p|unsex me|Take away whatever makes me a woman. She has been taught that women are gentle, and tonight gentleness is in her way. Shakespeare seems to have made this word up.
+b|make thick my blood|People believed that feelings traveled through the body in the blood. If hers is too thick to flow, then pity can't reach her heart.
+@ 7:8-11
+> Block every road that pity could take to reach me. Don't let any natural feeling of guilt come knocking and shake my cruel plan, or get in between the plan and the act. Come to my breasts...
+t|remorse|Pity. Here it's the pity that would stop her beforehand, not the guilt that comes afterward.
+o|compunctious|To do with guilt. Your conscience stings you.
+t|fell|Cruel, savage. It isn't the past tense of "fall".
+w|The effect and it|"It" is her purpose, and "the effect" is the murder. She doesn't want anything to come between the two and make peace.
+@ 7:12-14
+> ...and trade my milk for bitter poison, you spirits of murder, wherever you are, invisible, helping along the evil in the world. Come, thick night...
+p|take my milk for gall|unsure "Gall" is bile, a bitter fluid in the body that stood for cruelty. Most likely she means: take away my milk and put gall in its place. Some readers hear something stranger, that the spirits should come and nurse from her, as if her milk were gall already. Think back to "the milk of human kindness". She wants hers gone. |
+t|ministers|Servants or helpers. They have nothing to do with a church or a government.
+t|sightless|Invisible. They can see, but they can't be seen.
+@ 7:15-18
+> ...and wrap yourself in the darkest smoke of hell, so that my sharp knife can't see the wound it makes, and heaven can't peek through the blanket of the dark and shout "Stop! Stop!"
+o|pall|Cover, as with a cloak. A pall is also the cloth that goes over a coffin.
+o|dunnest|Darkest.
+p|my keen knife see not|She doesn't want even the knife to look. Macbeth said nearly the same thing about his eye and his hand. They haven't spoken yet, and they already think alike.
+p|blanket of the dark|A cozy, everyday thing to compare the night sky with. She makes the dark into something that you can hide under.
+?|Is she a monster?|Look at what she has to ask for. A monster wouldn't need to beg spirits to take away her pity. She knows that it's in there, she's afraid that it will stop her, and she wants it cut out. Keep that question open as you read on.
+@ 8-9
+> Macbeth comes in.
+> Lady Macbeth: Great Glamis! Good Cawdor! And greater than both, by what's been promised! Your letter has carried me out of the present, where nobody knows anything. I can feel the future right now.
+p|all-hail hereafter|She greets him the way the witches did, in the same order: Glamis, Cawdor, and then the future. She wasn't there. She only read about it.
+t|ignorant present|The present moment, which doesn't know what's coming. "Ignorant" isn't an insult here.
+o|in the instant|In this moment.
+@ 10-13:1
+> Macbeth: My love, Duncan is coming here tonight.
+> Lady Macbeth: And when does he leave?
+> Macbeth: Tomorrow. That's his plan.
+> Lady Macbeth: The sun will never see that tomorrow!
+j|as he purposes|"As he plans." It's the smallest of hints. He could have just said "tomorrow". By adding this, he leaves a door open, and she walks straight through it.
+?|Who brings up the murder first?|Watch how careful they both are. He doesn't suggest it. He just tells her that the king is coming, and that he plans to leave tomorrow. She doesn't say "murder". She says that tomorrow won't come. It takes them about four lines to agree on killing a man, and neither of them has named it.
+@ 13:2-6
+> Your face is like a book, my lord. People can read strange things in it. If you want to fool everybody, look like everybody else. Put a welcome in your eyes, your hands and your words. Look like the harmless flower, but be the snake that's under it.
+p|as a book|The king said that you can't read a man's mind in his face. She can. She's worried that other people will too.
+t|beguile the time|Fool everyone around you. "The time" means the people of the moment. It isn't about passing the hours.
+p|the serpent under't|One of the most famous lines in the play. It's also "fair is foul" in a new form: pretty on top, deadly underneath.
+@ 13:7-10
+> The man who's coming has to be taken care of. Leave tonight's great business to me. It will give us, and nobody else, power over all our nights and days to come.
+j|provided for|A nasty double meaning. A good hostess provides for a guest with food and a bed. She also means that he'll be dealt with.
+t|dispatch|Management. It can also mean a quick killing, and she knows it.
+o|sovereign sway|The power of a king.
+@ 14-15
+> Macbeth: We'll talk more about this.
+> Lady Macbeth: Just look calm. If your face changes, it shows that you're afraid. Leave everything else to me.
+o|look up clear|Look calm and untroubled, like a clear sky.
+t|favour|Your face, the look on it. In Scene 3 the same word meant "pardon".
+?|Who is in charge here?|She is. Count the lines: he has hardly said anything since he came in, and his last word on the subject is "later". That isn't a yes, but it isn't a no. She hears what she wants to hear, and she finishes the scene by giving him orders about his own face.
+EXPLAIN|Lady Macbeth reads her husband's letter about the witches and decides at once that they must kill the king. She worries that he's too kind to do it, so she asks evil spirits to take away her own pity. When he comes home, she takes over the planning and tells him to look innocent.
+
+== 1.6
+WHERE|a|Before Macbeth's castle.
+WHO|King Duncan, his sons, Banquo and the lords, arriving at the gate. Lady Macbeth comes out to meet them.
+WANT|The king wants a pleasant evening with friends. Lady Macbeth wants him inside.
+BEFORE|A few minutes ago, on the other side of this wall, she asked hell to help her kill him.
+@ 0-1
+> Music and torches. The king arrives with his sons and lords.
+> Duncan: This castle is in a lovely spot. The air is so fresh and sweet that it calms you.
+o|Hautboys|Early oboes. You say it "OH-boyz". Musicians played them for a great person's arrival.
+t|seat|The place where it stands. It isn't a chair.
+@ 2
+> Banquo: Here's the proof. The martin is a summer bird that likes to nest on churches, and he's built his home all over this place, so the air must be sweet as heaven. There isn't a ledge, a beam or a handy corner where he hasn't hung his little nest. I've noticed that where these birds breed, the air is good.
+b|martlet|A martin, a small bird like a swallow, which builds mud nests high up on walls. "Temple-haunting" means that it was often seen around churches.
+t|approve|Prove. The bird is his evidence.
+o|jutty, frieze|Parts of a building that stick out or run along the wall.
+o|coign of vantage|A corner in a good position. "Coign" sounds just like "coin".
+p|pendent bed and procreant cradle|"Hanging bed and baby-making cradle." It's a picture of birds raising families. Put it next to the last scene, where she wished her milk away.
+?|Why are they chatting about birds?|Because they're wrong, and we know it. The last bird that anybody mentioned here was a raven, croaking about the king's death. These two look at the same castle and see sweet air, summer and holy little birds. It's "fair is foul" with a building. This is the calmest moment in the whole play, and it's awful to watch.
+@ 3-4
+> Lady Macbeth comes out.
+> Duncan: Look, here's our hostess! Sometimes the people who love me are a bother, but I thank them for it, because it's love. So I'm teaching you to ask God to reward me for the trouble I'm giving you, and to thank me for it.
+w|Herein I teach you|He's making a polite joke. "I'm here because I love you, so you should thank me for putting you to all this trouble." It's clumsy and kind, like most of what he says.
+o|God 'ild us|"God yield us", which means "God reward me". It was a common way to say thank you.
+@ 5
+> Lady Macbeth: Everything we do for you, even if it were done twice and then doubled, would be poor and small next to the honors that you've piled on this house. For the old ones and the new ones, we'll always pray for you.
+j|twice done and then done double|She's flattering him with numbers. It's another of the play's doubles. It also sounds a little like someone who's trying too hard.
+t|single|Weak, small. It's the opposite of "double".
+p|We rest your hermits|"We remain your hermits." A hermit was a holy man who prayed for the people who supported him. So she's promising to pray for him.
+?|Is any of this true?|Not a word, and it's perfect. In the last scene she was talking about knives and the smoke of hell. Now every sentence is balanced and gracious. She told Macbeth to look like the flower and be the snake. This is her showing him how it's done.
+@ 6
+> Duncan: Where's the Thane of Cawdor? We were right behind him. I'd hoped to get here first and have things ready for him. But he rides well, and his love, as sharp as his spur, got him home before us. Beautiful, noble lady, I'm your guest tonight.
+o|coursed him at the heels|Chased him closely, the way dogs chase a hare.
+j|purveyor|An officer who rode ahead to buy a king's food. So he's joking: the king wanted to be Macbeth's servant.
+p|sharp as his spur|The king thinks that love made Macbeth hurry. Remember the word "spur".
+o|holp|Helped.
+?|Where is Macbeth?|The king notices at once that his host isn't there. It was rude for a host not to greet a king, and she doesn't explain it. She just talks smoothly past the question. We can guess: he doesn't trust his face.
+@ 7
+> Lady Macbeth: We're your servants. Everything we have is really yours. We're only looking after it, and we're ready to give it back whenever you want it.
+p|in compt|On account, like money in a ledger. "Audit" keeps the picture going. All that they have is on loan from the king, and he can check the books.
+t|Still|Always. This is one of the most common traps in Shakespeare.
+j|to return your own|She says that they'll give back everything he has given them. What they plan to do is take the one thing that he hasn't.
+@ 8
+> Duncan: Give me your hand, and take me to my host. I love him dearly, and I'll go on showing it. After you.
+t|graces|Favors, signs of approval.
+b|By your leave|"With your permission." He probably takes her hand and lets her lead him in. And now he's inside.
+EXPLAIN|The king arrives at Macbeth's castle in a wonderful mood and thinks it's a sweet, peaceful place. Lady Macbeth welcomes him with perfect manners. Every kind word makes it worse, because we know what she's planning, and he takes her hand and walks in.
+
+== 1.7
+WHERE|a|Macbeth's castle.
+WHO|Macbeth, alone. Then Lady Macbeth comes to find him.
+WANT|He wants a way out. She wants him to keep his promise.
+BEFORE|The king is at dinner in the next room. Macbeth has walked out of the meal, which a host should never do.
+@ 0
+> Music and torches. A butler and servants cross the stage with dishes of food. Then Macbeth comes on alone.
+t|Sewer|The servant in charge of the meal. You say it "SOO-er". It's not a drain.
+o|divers|Several. It's our word "diverse".
+@ 1:0-6
+> If it were really over once it was done, then it would be best to do it fast. If the murder could catch all its own results in a net, so that this one blow was the end of it, here in this life, then I'd take my chances with the next life.
+j|done when 'tis done|He says "done" three times and means two things: "carried out" and "over with". His fear is that it can be the first without ever being the second.
+b|assassination|He still doesn't say "murder". People often claim that Shakespeare invented this word, but it was in use for decades before him.
+p|trammel up|Catch in a net. He wants to net all the consequences before any of them can swim away.
+o|surcease|Ending. When the king's life stops, or the consequences stop, success will come with it. He slides "surcease" into "success".
+o|the be-all and the end-all|Everything, and the finish. This phrase comes from here.
+p|bank and shoal of time|A sandbank in a river. This life is a small, shallow place, with eternity running past on both sides. The first printing says "schoole". Most editors take that as "shoal". A few think it really means a school, which fits the "teach" that comes next.
+t|jump|Risk. He'd gamble with what happens to his soul after death.
+@ 1:7-11
+> But we get punished here, too. Teach people to kill, and the lesson comes back and hits the teacher. Justice is fair: it hands us our own cup of poison to drink. The king is here, and he has two reasons to trust me.
+p|Bloody instructions|Lessons in killing. If Macbeth shows everyone that you can kill a king and take his place, someone else can do it to him.
+o|even-handed|Fair to both sides, like a pair of level scales.
+t|Commends|Offers, holds out.
+p|poison'd chalice|A cup of poison that you mixed for somebody else. A chalice is also the cup used in church. We still call a job that will ruin you a "poisoned chalice".
+@ 1:12-15
+> First, I'm his relative and he's my king. Both are strong reasons not to do it. Second, I'm his host. I should be locking the door against his murderer, not holding the knife myself.
+b|as his host|This was a sacred duty. A guest under your roof was under your protection. To kill one was among the worst things that you could do.
+@ 1:16-19
+> And Duncan has used his power so gently, and has been so honest as king, that his goodness will speak up for him like angels with voices like trumpets, crying out against this damnable murder.
+t|faculties|His powers as king.
+t|clear|Blameless.
+o|taking-off|Killing. Yet another way of not saying "murder".
+@ 1:20-24
+> And pity will be like a naked newborn baby riding the storm, or like angels on the invisible horses of the wind. It will blow this horrible act into everyone's eyes, until their tears drown the wind. As for me...
+p|naked new-born babe|unsure This is one of the most argued-over pictures in Shakespeare. A newborn is the weakest thing there is, and here it's riding a hurricane. The usual reading is that pity looks weak but nothing can stop it. |
+o|cherubim|Angels.
+t|sightless couriers|Invisible messengers, which are the winds. Lady Macbeth used "sightless" for her murdering spirits. In his mind the invisible things are on the king's side.
+p|drown the wind|So many tears that they're like rain. People said that heavy rain makes the wind drop.
+@ 1:25-27
+> ...I have nothing to spur me on except ambition, which jumps too hard, goes right over, and falls down on the other side.
+p|prick the sides of my intent|His plan is a horse, and he has no spurs to make it go. That means he has no good reason to do this. In the last scene the king thought that love was his spur.
+p|Vaulting ambition|unsure Probably a rider who leaps for the saddle, jumps too far and lands on the ground on the other side. It could also be someone clearing a fence. Either way, he can already see himself fall. |
+?|What are his reasons, in simple terms?|He gives four, and they get better as he goes. He'd be punished. The king is his family, his ruler and his guest. The king is a good man. And everyone would weep for him. Against all of that he has one thing: he wants it. He has just argued himself out of the murder, and he has done it well. Nobody could make a better case against it than he does. So he can't ever say that he didn't know.
+@ 2-6
+> Lady Macbeth comes in.
+> Macbeth: What is it? Any news?
+> Lady Macbeth: He's nearly finished eating. Why did you leave the room?
+> Macbeth: Has he asked for me?
+> Lady Macbeth: Don't you know that he has?
+o|supp'd|Finished his supper.
+t|chamber|Room. Here, the dining room.
+@ 7
+> Macbeth: We're not going any further with this. He's just honored me, and all kinds of people think well of me. I should enjoy that while it's new, not throw it away so soon.
+t|bought|Earned.
+p|worn now in their newest gloss|Good opinions are like shiny new clothes, and he'd like to wear them for a while. The clothes picture is back.
+?|Is that the reason he gave us?|No. A minute ago it was angels, a baby in a storm, and damnation. Now he tells his wife that people like him at the moment and he'd like to enjoy it. He hides his real reasons from the one person who needed to hear them. It's a weak excuse, and she goes straight for it.
+@ 8:0-3
+> Lady Macbeth: Were you drunk when you were so full of hope? Has your hope been asleep since then, and now it's waking up sick and pale at what it was so happy to do?
+p|Was the hope drunk|His hope is like a man who boasted when he was drunk and woke up with a hangover. She also turns his clothes picture against him with "dress'd yourself".
+t|green|Sickly, like someone who's about to throw up.
+@ 8:4-10
+> From now on, that's what I'll think your love is worth. Are you afraid to be as brave in what you do as in what you wish for? Do you want the best thing in life, and yet live as a coward in your own eyes? You'd be letting "I don't dare" follow right behind "I want to", like the cat in the saying.
+w|Such I account thy love|"That is how I'll rate your love." If he backs out of this, she'll take it to mean that he doesn't love her.
+o|ornament of life|unsure Either the crown, or the good name that he just said he was so proud of. Editors disagree. |
+t|wait upon|Follow along behind, like a servant.
+j|the poor cat|An old saying: the cat wanted to eat fish but didn't want to get her feet wet. She's calling the greatest soldier in Scotland a fussy cat.
+o|adage|A saying.
+@ 9
+> Macbeth: Please, be quiet. I dare to do everything that a man should do. Anyone who dares to do more isn't a man at all.
+o|Prithee|Please. It's short for "I pray thee".
+w|Who dares do more is none|It's the best answer he gives. There's a line, and if you cross it you aren't extra manly. You've stopped being human. She'll now twist it.
+@ 10:0-6
+> Lady Macbeth: Then what kind of animal made you tell me about this plan? When you dared to do it, that's when you were a man. If you became more than you were, you'd be even more of a man. The time and the place weren't right then, but you were ready to make them right. Now they've come together by themselves, and it has undone you.
+j|What beast|He said that a person who does this isn't a man. "So what was it," she asks, "that promised me? An animal?" She's quick.
+t|break|Bring up, tell. "Break the news" is still like that.
+o|durst|Dared.
+o|adhere|Fit together.
+w|that their fitness|"The very fact that they fit so well."
+?|Wait, was it his idea?|She says so, and he doesn't deny it. But when did he say it? We've seen every moment that they've had together on stage, and he never swore to do it. Some readers think that he told her before the play began, which would explain why he jumped when the witches spoke. Some think that it happened between the scenes. Some think that she's stretching the truth to win. Shakespeare leaves it open.
+@ 10:7-12
+> I've nursed a baby, and I know how sweet it is to love the child at your breast. But while it was smiling up at me, I would have pulled my nipple out of its mouth and smashed its brains out, if I'd sworn to do it the way you swore to do this.
+o|given suck|Breastfed a baby.
+p|boneless gums|No teeth yet. The picture is horrible because it's so exact. She really does know what this feels like.
+w|had I so sworn|"If I had sworn like that." So she's telling him how much a promise ought to weigh. She isn't saying that she did it, or that she wants to.
+?|Did the Macbeths have a child?|She says that she has nursed one, but nobody has mentioned a child so far. Many actors play it as a baby who died, and that turns this from a threat into something much sadder. The real Lady Macbeth had a son from an earlier marriage. The play doesn't tell us, so be careful with anyone who says they know.
+@ 11-12:1
+> Macbeth: What if we fail?
+> Lady Macbeth: Fail? Us? Just tighten your courage until it locks...
+w|We fail!|unsure Three small sounds, and actors have played them at least three ways. "We? Fail?" is scornful. "We fail!" is impossible, don't be silly. "We fail." is a shrug: then we fail, and that's that. The first printing has a question mark, but printers then often used one where we'd use an exclamation mark. |
+p|sticking-place|The notch that holds the string of a crossbow when it's wound tight and ready to fire. Wind your courage up until it clicks. |
+?|Did you notice that he has stopped arguing?|He isn't asking whether it's right anymore. He's asking whether it will work. A minute ago he had angels and damnation on his side. She never answers any of that, because he never says it to her. She calls him a coward, tells him he doesn't love her, and shocks him with the baby. That's enough.
+@ 12:2-8
+> ...and we won't fail. Duncan has had a hard day's ride, so he'll sleep deeply. I'll get his two servants so drunk that their memory turns to smoke, and their brains are just pots full of steam.
+o|the rather|All the sooner.
+o|chamberlains|Servants who sleep in the king's bedroom and guard him.
+o|wassail|Drinking and partying. It was once a toast: "be healthy".
+t|convince|Overpower. She'll beat them with wine, not with an argument.
+p|warder of the brain|Memory is a guard at the door of the mind. She'll get the guard drunk too.
+t|receipt|A container, a place that receives something.
+o|limbeck|The part of a still where the fumes collect when you make strong drink. Their heads will be full of nothing but alcohol vapor.
+@ 12:9-13
+> When they're sleeping like pigs, as good as dead, what can't the two of us do to Duncan with nobody guarding him? And what can't we blame on his soaked servants? They'll take the blame for our great killing.
+t|drenched|Drowned in drink.
+t|put upon|Blame on.
+p|spongy|They soak up drink like sponges.
+o|quell|Killing. It's one more word for it, and still not "murder".
+@ 13
+> Macbeth: You should only have sons! You're so fearless that you couldn't make anything but males. If we smear blood on those two sleeping servants, and use their own daggers, won't people believe that they did it?
+j|men-children only|It's praise, but listen to it. She asked the spirits to "unsex" her, and here is her husband telling her that it worked.
+j|mettle|Spirit, courage. It sounds just like "metal", and that's the other meaning: men made of metal, in armor. You can hear "mail" in "males" too, as in chain mail.
+t|received|Believed.
+@ 14
+> Lady Macbeth: Who would dare to think anything else, when they hear us crying and roaring over his death?
+w|receive it other|Believe it to be any other way.
+@ 15
+> Macbeth: I've decided. I'm pulling every part of my body tight for this terrible thing. Let's go back, and fool everyone with a cheerful show. A false face has to hide what a false heart knows.
+p|bend up|Pull tight, like a bow before you shoot. He takes his picture from hers, the crossbow. She has won, and he's even using her words.
+t|corporal agent|Every part and power of his body.
+t|mock|Fool, deceive.
+p|False face|The act ends where the king began it. "There's no art to find the mind's construction in the face", he said. Now Macbeth is counting on that. |
+?|Why does he give in?|Not because she proves that it's right. He knew it was wrong before she came in, and he knows it now: he calls it "this terrible feat". She makes him feel that saying no would be small, and then she hands him a plan that sounds easy. Most readers think that he wanted to be talked into it. What do you think?
+EXPLAIN|Macbeth lists every reason not to kill the king and decides not to. His wife calls him a coward, reminds him of his promise and lays out a plan: get the guards drunk, use their daggers and blame them. He gives in and puts on a cheerful face, knowing exactly how wrong it is.
+
