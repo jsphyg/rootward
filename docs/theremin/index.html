@@ -22,7 +22,7 @@ video{object-fit:cover;transform:scaleX(-1);opacity:.28}
 <header>
 <a href="../" style="color:#8fd3c8;font-size:14px">← Atlas</a>
 <button id="cam">Start camera</button>
-<button id="snap"></button><button id="glide"></button><button id="scale"></button><button id="key"></button><button id="range"></button><button id="wave"></button>
+<button id="mode">MODE: LANES</button><button id="teach" hidden>TEACH MY HAND</button><button id="snap"></button><button id="glide"></button><button id="scale"></button><button id="key"></button><button id="range"></button><button id="wave"></button>
 </header>
 <div id="msg" role="status">Drag a finger or mouse in the box to play. Or tap Start camera and use your hand.</div>
 <div id="stage"><video id="video" playsinline muted></video><canvas id="c"></canvas></div>
@@ -40,7 +40,7 @@ const state={snap:2,glide:1,scale:0,key:0,range:0,wave:0};
 const LISTS={snap:SNAPS,glide:GLIDES,scale:SCALES,key:NAMES.map(n=>[n]),range:RANGES,wave:WAVES};
 const PREFIX={snap:'SNAP ',glide:'GLIDE ',scale:'',key:'KEY ',range:'',wave:''};
 function label(k){$(k).textContent=PREFIX[k]+LISTS[k][state[k]][0]}
-for(const k in LISTS){label(k);$(k).onclick=()=>{state[k]=(state[k]+1)%LISTS[k].length;label(k);if(k==='wave'&&audio)audio.osc.type=WAVES[state.wave][1]}}
+for(const k in LISTS){label(k);$(k).onclick=()=>{state[k]=(state[k]+1)%LISTS[k].length;if(k==='scale'&&positions&&state.scale!==2&&state.scale!==3)state.scale=2;label(k);if(k==='wave'&&audio)audio.osc.type=WAVES[state.wave][1]}}
 
 // Sound: one oscillator with light vibrato and reverb, like the app's theremin.
 let audio=null;
@@ -84,12 +84,119 @@ function move(x,y,pinched,fist){
 }
 function end(){player=null;held=null;quiet()}
 const at=e=>{const r=canvas.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
-canvas.onpointerdown=e=>{sound();touching=true;canvas.setPointerCapture(e.pointerId);move(...at(e))};
-canvas.onpointermove=e=>{if(touching)move(...at(e))};
+const touch=(x,y)=>positions?touchPositions(x,y):move(x,y);
+canvas.onpointerdown=e=>{if(teaching)return;sound();touching=true;canvas.setPointerCapture(e.pointerId);touch(...at(e))};
+canvas.onpointermove=e=>{if(touching)touch(...at(e))};
 canvas.onpointerup=canvas.onpointercancel=()=>{touching=false;end()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){touching=false;end()}});
 
+// Hand positions mode, inspired by Carolina Eyck's eight finger positions: the fingers pick the
+// note inside one octave, the arm picks the octave, and a second hand can set the volume.
+// The finger shapes and the camera mapping here are this page's own approximation.
+let positions=false, laneScale=0, pos=1, octave=1, cand=1, candN=0, teaching=null, recent=[], templates=null;
+try{const t=JSON.parse(localStorage.getItem('theremin-hand'));if(Array.isArray(t)&&t.length===8&&t.every(v=>v.length===5))templates=t}catch(e){}
+const VOL_W=.28; // left part of the box, for the volume hand
+const degrees=()=>SCALES[state.scale][0]==='MINOR'?[0,2,3,5,7,8,10,12]:[0,2,4,5,7,9,11,12];
+const noteAt=(p,o)=>48+12*o+state.key+degrees()[p-1];
+// Five numbers that describe a hand shape: how far each finger reaches, and the thumb-index gap.
+function shape(h){
+  const d=(a,b)=>Math.hypot(h[a].x-h[b].x,h[a].y-h[b].y,(h[a].z||0)-(h[b].z||0));
+  const size=Math.max(d(0,9),1e-6);
+  return[d(0,8)/size,d(0,12)/size,d(0,16)/size,d(0,20)/size,d(4,8)/size];
+}
+const dist=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]));
+// Before teaching: how open the middle, ring and little fingers are, from closed (1) to open (8).
+const openness=f=>Math.min(1,Math.max(0,((f[1]+f[2]+f[3])/3-.95)/.85));
+function classify(f){
+  if(!templates)return 1+openness(f)*7;
+  let best=0;for(let i=1;i<8;i++)if(dist(f,templates[i])<dist(f,templates[best]))best=i;
+  // Stay on the current position unless the new one is clearly closer.
+  return dist(f,templates[best])<dist(f,templates[pos-1])*.85?best+1:pos;
+}
+function choose(raw){
+  const n=templates?raw:(Math.abs(raw-pos)>.65?Math.round(raw):pos);
+  if(n===cand)candN++;else{cand=n;candN=1}
+  if(candN>=2)pos=n;
+}
+function octaveFor(x){
+  const u=Math.min(.999,Math.max(0,(x/W-VOL_W)/(1-VOL_W)))*3;
+  if(u<octave-.12||u>octave+1.12)octave=Math.floor(u);
+}
+const volumeAt=y=>Math.pow(Math.min(1,Math.max(0,1-y/H)),1.4);
+function sing(x,y,volume){
+  const midi=noteAt(pos,octave);
+  player={x,y,midi,volume,position:pos};play(midi,volume);
+}
+// Finger or mouse, for trying the mode without a camera: height picks the position.
+function touchPositions(x,y){pos=Math.min(8,Math.max(1,1+Math.floor((1-y/H)*8)));octaveFor(x);sing(x,y,.6)}
+
+function positionFrame(hands){
+  const pts=hands.map(toBox);
+  const anchor=h=>[(h[5][0]+h[9][0])/2,(h[5][1]+h[9][1])/2];
+  let pitch=-1,volHand=-1;
+  pts.forEach((h,i)=>{const x=anchor(h)[0];if(x<W*VOL_W)volHand=i;else if(pitch<0||x>anchor(pts[pitch])[0])pitch=i});
+  hand=pts.flat();
+  if(teaching){
+    const i=pitch<0?volHand:pitch;
+    if(i>=0){recent.push(shape(found3d[i]||hands[i]));if(recent.length>15)recent.shift()}else recent=[];
+    end();return;
+  }
+  if(pitch<0){end();return}
+  const f=shape(found3d[pitch]||hands[pitch]), raw=classify(f);
+  choose(raw);
+  const [x,y]=anchor(pts[pitch]);octaveFor(x);
+  sing(x,y,volHand<0?volumeAt(y):volumeAt(anchor(pts[volHand])[1]));
+}
+function stopTeaching(msg){clearInterval(teaching);teaching=null;$('teach').textContent=templates?'RE-TEACH':'TEACH MY HAND';say(msg)}
+function teach(){
+  if(teaching)return stopTeaching('Teaching stopped.');
+  if(!landmarker)return say('Tap Start camera first, then TEACH MY HAND.');
+  const taken=[];let left=5;end();recent=[];
+  $('teach').textContent='STOP';
+  const tell=()=>say('Teaching '+(taken.length+1)+' of 8: make position '+(taken.length+1)+(taken.length===0?' (most closed)':taken.length===7?' (fully open)':'')+' and hold it… '+left);
+  tell();
+  teaching=setInterval(()=>{
+    if(--left>0)return tell();
+    if(recent.length<8){left=4;return say('I can’t see your hand. Hold it up for position '+(taken.length+1)+'.')}
+    taken.push(recent[0].map((_,i)=>recent.reduce((a,f)=>a+f[i],0)/recent.length));
+    recent=[];left=5;
+    if(taken.length<8)return tell();
+    templates=taken;
+    try{localStorage.setItem('theremin-hand',JSON.stringify(taken))}catch(e){}
+    let near=null,gap=1e9;for(let i=0;i<7;i++){const d=dist(taken[i],taken[i+1]);if(d<gap){gap=d;near=i+1}}
+    stopTeaching(gap<.12?'Learned. Positions '+near+' and '+(near+1)+' look almost the same to the camera, so they may mix up. Tap RE-TEACH to try again.':'Learned your hand. Play!');
+  },1000);
+}
+$('teach').onclick=teach;
+$('mode').onclick=()=>{
+  positions=!positions;if(teaching)stopTeaching('Teaching stopped.');end();
+  $('mode').textContent=positions?'MODE: POSITIONS':'MODE: LANES';
+  $('teach').hidden=!positions;$('teach').textContent=templates?'RE-TEACH':'TEACH MY HAND';
+  for(const k of ['snap','range'])$(k).hidden=positions;
+  // Positions are steps of a major or minor scale; the other mode gets its own scale back.
+  if(positions){laneScale=state.scale;state.scale=2}else state.scale=laneScale;
+  label('scale');
+  if(landmarker)landmarker.setOptions({numHands:positions?2:1});
+  say(positions?(landmarker?'Right hand: open your fingers to climb the octave, move sideways to change octave. Left hand up = louder.':'Hand positions, inspired by Carolina Eyck. Without the camera: drag up and down for positions 1 to 8, sideways for octaves.'):(landmarker?'Raise one hand. Left and right = note. Up = louder. Pinch holds the note. Fist is silent.':'Drag a finger or mouse in the box to play. Or tap Start camera and use your hand.'));
+};
+function drawPositions(){
+  const left=W*VOL_W, colW=(W-left)/3, rowH=H/8, d=degrees();
+  g.textAlign='center';
+  g.fillStyle='rgba(77,141,255,.08)';g.fillRect(0,0,left,H);
+  g.fillStyle='#d6fcff';g.font='11px system-ui';g.fillText('VOLUME HAND',left/2,H/2);g.fillText('UP = LOUD',left/2,H/2+15);
+  for(let o=0;o<3;o++)for(let p=1;p<=8;p++){
+    const m=noteAt(p,o), x=left+colW*o, y=H-rowH*p, on=player&&octave===o&&pos===p;
+    if(on){g.fillStyle=color(m,.3);g.fillRect(x+2,y+2,colW-4,rowH-4)}
+    g.fillStyle=color(m,on?1:.65);g.font=(on?'bold 15px':'12px')+' system-ui';
+    g.fillText(p+' · '+NAMES[m%12]+(Math.floor(m/12)-1),x+colW/2,y+rowH/2+4);
+  }
+  g.strokeStyle='rgba(184,255,234,.2)';g.lineWidth=1;
+  for(let o=0;o<3;o++){g.beginPath();g.moveTo(left+colW*o,0);g.lineTo(left+colW*o,H);g.stroke()}
+  if(hand){g.fillStyle='rgba(184,255,234,.7)';for(const [x,y] of hand){g.beginPath();g.arc(x,y,2.5,0,7);g.fill()}}
+}
+
 // Camera hand tracking.
+let found3d=[];
 let landmarker=null, hand=null, lastTime=-1, pinched=false, fist=false, pinchN=0, fistN=0, sx=null, sy=null, missed=0;
 const say=t=>$('msg').textContent=t;
 $('cam').onclick=async()=>{
@@ -101,19 +208,24 @@ $('cam').onclick=async()=>{
     video.srcObject=stream;await video.play();say('Loading hand tracking (first time takes a moment)…');
     const v=await import(VISION+'/vision_bundle.mjs');
     const files=await v.FilesetResolver.forVisionTasks(VISION+'/wasm');
-    const make=delegate=>v.HandLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:MODEL,delegate},runningMode:'VIDEO',numHands:1});
+    const make=delegate=>v.HandLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:MODEL,delegate},runningMode:'VIDEO',numHands:positions?2:1});
     landmarker=await make('GPU').catch(()=>make('CPU'));
-    $('cam').textContent='Camera on';say('Raise one hand. Left and right = note. Up = louder. Pinch holds the note. Fist is silent.');
+    $('cam').textContent='Camera on';say(positions?'Right hand: open your fingers to climb the octave, move sideways to change octave. Left hand up = louder.':'Raise one hand. Left and right = note. Up = louder. Pinch holds the note. Fist is silent.');
   }catch(e){stream.getTracks().forEach(t=>t.stop());video.srcObject=null;$('cam').disabled=false;say('Hand tracking could not load. Check your connection and try again.')}
 };
+function toBox(found){
+  const s=Math.max(W/video.videoWidth,H/video.videoHeight),ox=(W-video.videoWidth*s)/2,oy=(H-video.videoHeight*s)/2;
+  return found.map(p=>[W-(ox+p.x*video.videoWidth*s),oy+p.y*video.videoHeight*s]);
+}
 function track(){
   if(!landmarker||video.readyState<2||video.currentTime===lastTime||touching)return;
   lastTime=video.currentTime;
-  const found=landmarker.detectForVideo(video,performance.now()).landmarks[0];
+  const result=landmarker.detectForVideo(video,performance.now()), found=result.landmarks[0];
+  found3d=result.worldLandmarks||[];
   if(!found){if(++missed>3&&hand){hand=null;sx=null;pinched=fist=false;pinchN=fistN=0;end()}return}
   missed=0;
-  const s=Math.max(W/video.videoWidth,H/video.videoHeight),ox=(W-video.videoWidth*s)/2,oy=(H-video.videoHeight*s)/2;
-  hand=found.map(p=>[W-(ox+p.x*video.videoWidth*s),oy+p.y*video.videoHeight*s]);
+  if(positions)return positionFrame(result.landmarks);
+  hand=toBox(found);
   const d=(a,b)=>Math.hypot(hand[a][0]-hand[b][0],hand[a][1]-hand[b][1]);
   const palm=Math.max(d(0,9)+d(5,17),1), ratio=d(4,8)/palm;
   const curled=[[8,5],[12,9],[16,13],[20,17]].filter(([t,m])=>d(0,t)<d(0,m)*1.05).length;
@@ -128,6 +240,7 @@ function track(){
 function draw(){
   requestAnimationFrame(draw);track();
   g.clearRect(0,0,W,H);
+  if(positions)return drawPositions();
   const lo=low(), span=RANGES[state.range][1], lane=W/span;
   g.textAlign='center';
   for(let m=lo;m<=lo+span;m++){
