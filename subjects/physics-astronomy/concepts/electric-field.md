@@ -49,6 +49,10 @@ Field lines are a picture of the field:
 
 Around a single positive charge, the lines spread straight out like the spokes of a wheel. Between two flat plates, one positive and one negative, they run straight across, evenly spaced: a **uniform** field, the same strength everywhere between the plates.
 
+:::widget field
+caption: The picture is 2 metres wide. The arrow is stretched so that you can see weak forces.
+:::
+
 :::example
 title: Find the electric field 0.5 m from a +3 µC charge. What force would a −2 µC charge feel there?
 

@@ -43,6 +43,11 @@ $$m = \rho V \qquad V = \frac{m}{\rho}$$
 
 **Density belongs to the material.** A gold ring and a gold bar have the same density. Saw a block in half: half the mass, half the volume, same density.
 
+:::widget float
+lump
+caption: The dots stand for how tightly the mass is packed, not for real atoms.
+:::
+
 ## Measuring density
 
 Weigh the object for its mass. For a box shape, multiply length × width × height for the volume. For an odd shape, lower it into water and see how much the water level rises: the rise is the object's volume.^[n_archimedes_crown]

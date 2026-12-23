@@ -51,6 +51,10 @@ $$\sin\theta_c = \frac{n_2}{n_1}$$
 
 Beyond the critical angle, no light gets out at all: it all reflects back inside. This is {{total-internal-reflection|total internal reflection}}. It is better than any mirror, losing almost no light. **Optical fibres** use it to carry light, and internet data, for kilometres, bouncing along inside thin strands of glass. It also makes diamonds sparkle: their critical angle is small, so light bounces around inside many times before getting out.
 
+:::widget snell
+caption: The dashed line is where the light would go without bending.
+:::
+
 ## Rainbows
 
 The refractive index is slightly different for each colour: higher for violet than for red. So violet bends a little more. A glass prism spreads white light into its colours. Raindrops do the same, with a reflection inside each drop, to make a rainbow. This spreading is called **dispersion**.

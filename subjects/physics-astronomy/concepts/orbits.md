@@ -25,6 +25,10 @@ Imagine a cannon on a very tall mountain, above the air, firing sideways.
 
 *Notice: an orbit is not floating. It is falling while moving sideways so fast that the Earth's surface curves away beneath you.*
 
+:::widget cannon
+caption: Newton drew this himself in the 1680s. Grey lines are your earlier shots.
+:::
+
 ## The orbit speed
 
 In a circular {{orbit|orbit}}, the only force on the satellite is gravity, pointing toward the planet's centre. That is exactly the centripetal force a circle needs, from the [[circular-motion|circular motion]] page:

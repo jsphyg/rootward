@@ -45,6 +45,10 @@ $$KE_{\max} = hf - \varphi$$
 
 Einstein won the Nobel Prize for this.
 
+:::widget photo
+caption: In real life only a few packets in a thousand free an electron. Here about half do, so there is something to see.
+:::
+
 ## Wave or particle?
 
 Both. Light spreads, diffracts and interferes like a wave. But it gives up its energy in packets, like particles. This **wave-particle duality** is a deep feature of nature: electrons, it turns out, behave the same way.

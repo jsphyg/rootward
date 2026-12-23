@@ -34,6 +34,11 @@ It is the same for a feather, a hammer and an elephant. In everyday life a feath
 
 **Why the weight does not matter.** A heavier object is pulled harder by gravity. But it is also harder to speed up, by exactly the same amount. The two effects cancel, so everything speeds up at the same rate. The pages on forces explain this properly.
 
+:::widget drop
+feather
+caption: On the Moon there is no air at all, which is why the 1971 test worked so well.
+:::
+
 ## Using the equations
 
 Free fall is constant acceleration, so the [[constant-acceleration|constant-acceleration equations]] work. Choose a direction to be positive and stick to it.
@@ -58,6 +63,11 @@ Throw a ball straight up at speed u. With up positive, $a = -9.8$ m/s².
 The trip down takes as long as the trip up. The motion is symmetric.
 
 The acceleration is −9.8 m/s² the whole time: going up, at the top and coming down. Only the velocity changes.
+
+:::widget drop
+throw
+caption: The orange arrow never changes, not even at the top.
+:::
 
 :::example
 title: A ball is thrown straight up at 14.7 m/s. How long does it take to reach the top, how high does it go, and when does it come back to the hand?

@@ -29,6 +29,11 @@ The sideways motion does not slow the fall, and the fall does not slow the sidew
 
 This is the key to every {{projectile|projectile}} problem: **treat sideways and up-down as two separate problems that share the same clock.**
 
+:::widget launch
+table
+caption: Lines join the two balls every tenth of a second. Are they ever at different heights?
+:::
+
 ## The two motions
 
 | | Sideways (x) | Up-down (y) |
@@ -68,6 +73,11 @@ For a launch and landing at the same height:
 - **Range** (sideways distance): $u_x$ times the time in the air.
 
 **Why 45° goes farthest.** A steep launch gives lots of time in the air but little sideways speed. A shallow launch gives lots of sideways speed but little time. 45° is the best balance, ignoring air. Angles the same amount either side of 45°, like 30° and 60°, give the same range.^[n_air_resistance]
+
+:::widget launch
+angle
+caption: Grey arcs are your earlier shots.
+:::
 
 :::example
 title: A football is kicked at 20 m/s at 30° above level ground. Find the time in the air, the range and the greatest height.

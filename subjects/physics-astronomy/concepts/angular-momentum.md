@@ -50,6 +50,10 @@ in kg·m²/s. A net torque changes L, just as a net force changes momentum.
 
 $$I_1\omega_1 = I_2\omega_2$$
 
+:::widget spin
+caption: Made-up skater: 4 kg in each hand, with a body chosen to match the table at the top.
+:::
+
 ## Where you see it
 
 - **Skaters and divers** pull in to spin fast, and spread out to slow down before landing.

@@ -53,6 +53,11 @@ Distance is the total length of the path. It is a scalar, so it has no direction
 
 The size of a displacement can never be more than the distance. The straight line from start to end is the shortest possible path.
 
+:::widget motion
+place
+caption: Orange adds up every step you take. The teal arrow only compares where you are with where you began.
+:::
+
 ## Displacement in two directions
 
 On a flat field, use two numbers, x (east) and y (north). The displacement is a vector with two parts, and its size comes from the Pythagorean theorem.

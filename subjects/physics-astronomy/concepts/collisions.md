@@ -45,6 +45,10 @@ $$v_1 = \frac{m_1 - m_2}{m_1 + m_2}\,u \qquad v_2 = \frac{2m_1}{m_1 + m_2}\,u$$
 | heavy hits light | heavy barely slows; light shoots off at nearly twice the speed |
 | light hits heavy | light bounces back; heavy barely moves |
 
+:::widget collide
+caption: The white arrow, total momentum, comes through every crash unchanged. The kinetic energy bar does not.
+:::
+
 :::example
 title: A 1 kg ball at 6 m/s hits a 2 kg ball at rest, head-on and elastically. Find both velocities afterwards, and check the answer.
 

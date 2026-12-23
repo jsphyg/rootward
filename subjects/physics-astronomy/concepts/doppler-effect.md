@@ -41,6 +41,10 @@ $$\text{approaching: } f' = f\frac{v}{v - v_s} \qquad \text{moving away: } f' = 
 
 If instead **you** move toward a still source at speed $v_o$, you run into the crests more often: $f' = f\dfrac{v + v_o}{v}$. Moving away, use $v - v_o$.
 
+:::widget siren
+caption: Count the crests ahead and behind. The passing sound jumps at once here; a real one slides, because the siren goes by at a distance.
+:::
+
 ## Light and the expanding universe
 
 Light shows the same effect. A star or galaxy moving away has its light stretched to longer wavelengths, toward the red end of the spectrum: a **redshift**. One moving toward us shows a **blueshift**. For speeds well below the speed of light c:

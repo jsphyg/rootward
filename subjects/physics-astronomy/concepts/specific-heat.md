@@ -57,6 +57,10 @@ where L is the {{latent-heat|latent heat}} ("hidden heat"):
 
 Sweating cools you because evaporating water takes energy from your skin.
 
+:::widget heat
+caption: The two flat steps are the hidden heat. The particles are a sketch, not a count.
+:::
+
 ## Mixing
 
 Pour hot water into cold. With no energy lost to the surroundings, the energy given out by the hot water equals the energy taken in by the cold. That lets you find the final temperature.

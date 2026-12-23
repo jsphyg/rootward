@@ -64,6 +64,10 @@ $$\tan\theta = \mu_s$$
 
 So a box on a slope with $\mu_s = 0.5$ starts to slip at $\tan^{-1}(0.5) \approx 26.6°$, whatever its mass.
 
+:::widget ramp
+caption: The numbers beside each surface are its static and sliding friction coefficients. The box and slope are not to scale.
+:::
+
 :::example
 title: A box slides down a 30° slope. The coefficient of kinetic friction is 0.2. Find its acceleration.
 

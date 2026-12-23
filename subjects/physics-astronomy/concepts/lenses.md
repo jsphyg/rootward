@@ -52,6 +52,10 @@ A **real** image forms where light actually meets. You can catch it on a screen,
 
 A **virtual** image is where the light only seems to come from, as with a magnifying glass or a mirror. You cannot catch it on a screen. In the equation, $d_i$ comes out negative.
 
+:::widget lens
+caption: Three rays from the tip of the candle. Where they meet, there is an image. Heights are stretched a little.
+:::
+
 ## Magnification
 
 $$m = -\frac{d_i}{d_o}$$

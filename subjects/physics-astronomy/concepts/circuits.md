@@ -45,6 +45,10 @@ $$\frac{1}{R_{\text{parallel}}} = \frac{1}{R_1} + \frac{1}{R_2} + \dots$$
 
 **Why.** Each branch gets the full V, so the currents are $\dfrac{V}{R_1}$ and $\dfrac{V}{R_2}$, and the total is $I = V\left(\dfrac{1}{R_1} + \dfrac{1}{R_2}\right)$. Comparing with $I = \dfrac{V}{R}$ gives the rule. For two resistors, a handy shortcut is $R = \dfrac{R_1R_2}{R_1 + R_2}$, "product over sum".
 
+:::widget circuit
+caption: The dots show conventional current, from + to −. More amps, faster dots.
+:::
+
 ## Kirchhoff's two rules
 
 Any circuit, however tangled, obeys two rules:

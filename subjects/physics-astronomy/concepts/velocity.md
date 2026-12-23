@@ -75,6 +75,11 @@ That gives a quick way to read motion from a graph:
 | flat line | standing still (velocity 0) |
 | line going down | moving in the negative direction |
 
+:::widget motion
+velocity
+caption: The faster you run, the steeper the line you draw. Running backwards makes it fall.
+:::
+
 ## Using the formula
 
 Rearranged, $v = \dfrac{\Delta x}{\Delta t}$ gives the other two forms:

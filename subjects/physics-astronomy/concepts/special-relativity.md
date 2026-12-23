@@ -44,6 +44,10 @@ and a time $t_0$ on the moving clock is seen as $t = \gamma t_0$. This is {{time
 
 *Notice: γ is almost exactly 1 until you get near the speed of light. That is why we never notice it.*
 
+:::widget light-clock
+caption: Each bounce is half a tick. The light moves equally fast in both clocks.
+:::
+
 ## Moving lengths shrink
 
 A moving object is shorter along its direction of motion, by the same factor:

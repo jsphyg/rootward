@@ -63,6 +63,11 @@ The sign of the acceleration alone does **not** tell you whether something speed
 
 **Why.** Speeding up means the size of the velocity grows. If the velocity is −10 m/s and the acceleration is −5 m/s², after 2 s it is −20 m/s. That is faster, just in the negative direction.
 
+:::widget motion
+accel
+caption: Ignore the words "speeding up" for a moment and just compare the two arrows.
+:::
+
 ## Turning is acceleration too
 
 Velocity is a vector, so it changes when its direction changes, even at a steady speed. A car going around a bend at a steady 20 km/h is accelerating, because the direction of its velocity keeps changing. This matters a lot for circular motion and orbits.

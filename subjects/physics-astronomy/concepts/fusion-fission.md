@@ -32,6 +32,10 @@ $$^{235}\text{U} + \text{n} \rightarrow\ ^{141}\text{Ba} +\ ^{92}\text{Kr} + 3\t
 
 Fission's drawbacks: the products are radioactive waste, some lasting thousands of years, and accidents can release radiation.
 
+:::widget chain
+caption: A cartoon of a reactor: the numbers are chosen so the balance point sits at half in.
+:::
+
 ## Fusion
 
 Join two light nuclei and they release energy. The Sun turns hydrogen into helium; overall, four protons become one helium-4 nucleus, releasing about **26.7 MeV**.

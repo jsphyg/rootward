@@ -75,6 +75,11 @@ The units check out: the height is in m/s and the width in s, so the area is in 
 
 Velocity below the time axis is negative, so the object moves backwards. Area below the axis counts as **negative** displacement. To find the total displacement, add the areas above and subtract the areas below. To find the distance, add them all as positive.
 
+:::widget motion
+graphs
+caption: Teal area counts forward, orange area counts backward. The lower graph is the running total.
+:::
+
 ## Reading the shapes
 
 | Velocity–time graph | Motion |

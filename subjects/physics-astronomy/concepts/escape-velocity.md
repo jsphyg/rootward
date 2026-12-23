@@ -58,6 +58,10 @@ This is the {{escape-velocity|escape velocity}}. Compare it with the circular [[
 
 Real rockets do not need to reach 11.2 km/s all at once. They keep firing as they climb. The escape speed is what a single launch with no further push would need.
 
+:::widget escape
+caption: The curve is a well in energy, not a hole in the ground. The gap between the ball and its line is its motion energy.
+:::
+
 :::example
 title: Find the escape velocity from the Earth's surface. Use $GM = 3.98 \times 10^{14}$ m³/s² and $R = 6.37 \times 10^6$ m.
 

@@ -46,6 +46,11 @@ That is the pattern on the pond: lines of tall waves where the path difference i
 
 Energy is not destroyed in the quiet spots. It is moved to the loud ones.
 
+:::widget ripples
+two
+caption: Seen from above. Switch to "Loud and quiet" to see where sound always cancels.
+:::
+
 ## Where you meet it
 
 - **Noise-cancelling headphones** listen to outside noise and play the same wave upside down, so it cancels in your ear.

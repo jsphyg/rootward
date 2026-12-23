@@ -58,6 +58,10 @@ A bathroom scale measures the normal force on your feet, not your weight directl
 
 **Why.** With up as positive, the second law says $N - mg = ma$, so $N = mg + ma$. An upward acceleration adds to the normal force; a downward one takes away.
 
+:::widget lift
+caption: The scale only ever measures the green arrow.
+:::
+
 :::example
 title: A 60 kg person stands on a scale in a lift that speeds up going upward at 2 m/s². What does the scale read?
 
