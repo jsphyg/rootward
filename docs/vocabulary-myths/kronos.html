@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One Night’s Work · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Kronos and the fall of Sky. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A curved gray sickle lying on a hilltop, under a night sky that is pulling away from the earth"><rect width="1000" height="430" fill="#241a3a"/><path d="M0 0H1000V150Q760 236 500 226T0 150Z" fill="#141029"/><g fill="#f4e7b8"><circle cx="485" cy="85" r="1.3"/><circle cx="864" cy="19" r="1.7000000000000002"/><circle cx="243" cy="59" r="2.1"/><circle cx="622" cy="15" r="2.5"/><circle cx="1" cy="77" r="1.3"/><circle cx="380" cy="55" r="1.7000000000000002"/><circle cx="759" cy="139" r="2.1"/><circle cx="138" cy="139" r="2.5"/><circle cx="517" cy="55" r="1.3"/><circle cx="896" cy="77" r="1.7000000000000002"/><circle cx="275" cy="15" r="2.1"/><circle cx="654" cy="59" r="2.5"/><circle cx="33" cy="19" r="1.3"/><circle cx="412" cy="85" r="1.7000000000000002"/><circle cx="791" cy="67" r="2.1"/><circle cx="170" cy="155" r="2.5"/><circle cx="549" cy="159" r="1.3"/><circle cx="928" cy="79" r="1.7000000000000002"/><circle cx="307" cy="105" r="2.1"/><circle cx="686" cy="47" r="2.5"/><circle cx="65" cy="95" r="1.3"/><circle cx="444" cy="59" r="1.7000000000000002"/><circle cx="823" cy="129" r="2.1"/><circle cx="202" cy="115" r="2.5"/><circle cx="581" cy="17" r="1.3"/><circle cx="960" cy="25" r="1.7000000000000002"/><circle cx="339" cy="139" r="2.1"/><circle cx="718" cy="169" r="2.5"/><circle cx="97" cy="115" r="1.3"/><circle cx="476" cy="167" r="1.7000000000000002"/><circle cx="855" cy="135" r="2.1"/><circle cx="234" cy="19" r="2.5"/><circle cx="613" cy="9" r="1.3"/><circle cx="992" cy="105" r="1.7000000000000002"/><circle cx="371" cy="117" r="2.1"/><circle cx="750" cy="45" r="2.5"/><circle cx="129" cy="79" r="1.3"/><circle cx="508" cy="29" r="1.7000000000000002"/><circle cx="887" cy="85" r="2.1"/><circle cx="266" cy="57" r="2.5"/><circle cx="645" cy="135" r="1.3"/><circle cx="24" cy="129" r="1.7000000000000002"/><circle cx="403" cy="39" r="2.1"/><circle cx="782" cy="55" r="2.5"/><circle cx="161" cy="177" r="1.3"/><circle cx="540" cy="25" r="1.7000000000000002"/><circle cx="919" cy="169" r="2.1"/><circle cx="298" cy="39" r="2.5"/><circle cx="677" cy="15" r="1.3"/><circle cx="56" cy="97" r="1.7000000000000002"/><circle cx="435" cy="95" r="2.1"/><circle cx="814" cy="9" r="2.5"/><circle cx="193" cy="29" r="1.3"/><circle cx="572" cy="155" r="1.7000000000000002"/><circle cx="951" cy="7" r="2.1"/><circle cx="330" cy="155" r="2.5"/><circle cx="709" cy="29" r="1.3"/><circle cx="88" cy="9" r="1.7000000000000002"/><circle cx="467" cy="95" r="2.1"/><circle cx="846" cy="97" r="2.5"/><circle cx="225" cy="15" r="1.3"/><circle cx="604" cy="39" r="1.7000000000000002"/><circle cx="983" cy="169" r="2.1"/><circle cx="362" cy="25" r="2.5"/><circle cx="741" cy="177" r="1.3"/><circle cx="120" cy="55" r="1.7000000000000002"/><circle cx="499" cy="39" r="2.1"/><circle cx="878" cy="129" r="2.5"/><circle cx="257" cy="135" r="1.3"/><circle cx="636" cy="57" r="1.7000000000000002"/><circle cx="15" cy="85" r="2.1"/><circle cx="394" cy="29" r="2.5"/><circle cx="773" cy="79" r="1.3"/><circle cx="152" cy="45" r="1.7000000000000002"/><circle cx="531" cy="117" r="2.1"/><circle cx="910" cy="105" r="2.5"/><circle cx="289" cy="9" r="1.3"/><circle cx="668" cy="19" r="1.7000000000000002"/><circle cx="47" cy="135" r="2.1"/><circle cx="426" cy="167" r="2.5"/><circle cx="805" cy="115" r="1.3"/><circle cx="184" cy="169" r="1.7000000000000002"/><circle cx="563" cy="139" r="2.1"/><circle cx="942" cy="25" r="2.5"/><circle cx="321" cy="17" r="1.3"/><circle cx="700" cy="115" r="1.7000000000000002"/><circle cx="79" cy="129" r="2.1"/><circle cx="458" cy="59" r="2.5"/><circle cx="837" cy="95" r="1.3"/><circle cx="216" cy="47" r="1.7000000000000002"/><circle cx="595" cy="105" r="2.1"/><circle cx="974" cy="79" r="2.5"/><circle cx="353" cy="159" r="1.3"/><circle cx="732" cy="155" r="1.7000000000000002"/><circle cx="111" cy="67" r="2.1"/><circle cx="490" cy="85" r="2.5"/><circle cx="869" cy="19" r="1.3"/><circle cx="248" cy="59" r="1.7000000000000002"/><circle cx="627" cy="15" r="2.1"/><circle cx="6" cy="77" r="2.5"/><circle cx="385" cy="55" r="1.3"/><circle cx="764" cy="139" r="1.7000000000000002"/><circle cx="143" cy="139" r="2.1"/><circle cx="522" cy="55" r="2.5"/><circle cx="901" cy="77" r="1.3"/><circle cx="280" cy="15" r="1.7000000000000002"/><circle cx="659" cy="59" r="2.1"/><circle cx="38" cy="19" r="2.5"/><circle cx="417" cy="85" r="1.3"/><circle cx="796" cy="67" r="1.7000000000000002"/><circle cx="175" cy="155" r="2.1"/><circle cx="554" cy="159" r="2.5"/><circle cx="933" cy="79" r="1.3"/><circle cx="312" cy="105" r="1.7000000000000002"/><circle cx="691" cy="47" r="2.1"/><circle cx="70" cy="95" r="2.5"/><circle cx="449" cy="59" r="1.3"/><circle cx="828" cy="129" r="1.7000000000000002"/><circle cx="207" cy="115" r="2.1"/><circle cx="586" cy="17" r="2.5"/></g><path d="M0 150Q240 236 500 226T1000 150" stroke="#c8471f" stroke-width="5" fill="none" opacity=".75"/><path d="M0 162Q240 248 500 238T1000 162V330H0Z" fill="#6f4a5e"/><path d="M0 240Q260 280 500 276T1000 240V400H0Z" fill="#c98a5e"/>
+ <path d="M0 372C120 330 240 360 380 330S640 300 760 330 920 350 1000 334V430H0Z" fill="#3a2014"/><path d="M0 410C200 380 420 390 600 372S880 380 1000 372V430H0Z" fill="#2b1710"/>
+ <g transform="translate(560 346) rotate(-8)"><path d="M-10 10C60 26 150 0 170-70 178-100 168-124 158-136 164-70 120-20-4-16Z" fill="#cfcabd"/><path d="M-10 10C60 26 150 0 170-70" stroke="#8d887c" stroke-width="5" fill="none"/><path d="M170-70l12 4-10 10 10 6-14 8 8 8-16 6 4 10-18 4 0 10-20 0-4 10-20-4-8 8-18-6" stroke="#cfcabd" stroke-width="5" fill="none"/><path d="M-6-3h-84" stroke="#8a4b20" stroke-width="20" stroke-linecap="round"/></g></svg>
+<figcaption>The first night with room in it. Notice what is lying on the hill.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 23 of 41, the Greek myth of Kronos and the fall of Sky</p>
+<h1>One Night’s Work</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="chaos.html">Story 22: Before There Was a Here</a><a href="birth-zeus.html">Story 24: If the Baby Cries, Make a Louder Noise</a></nav>
+<article id="story">
+<p>They met inside their mother, because it was the only place he couldn’t see.</p>
+<p>Sky saw everything else. He lay over the whole world, from one edge to the other, and he never slept with more than half of his stars shut. But he couldn’t see down through rock. So the Titans came one at a time, by different caves, without lamps.</p>
+<p>It was the first <button class="term" data-w="clandestine">clandestine</button> meeting in history. They weren’t very good at it yet. Hyperion kept glowing.</p>
+<p>“Is everyone here?” said Earth. When she spoke, the walls spoke.</p>
+<p>“Everyone who can be,” said Rhea.</p>
+<p>That was the trouble. Six of her brothers couldn’t be.</p>
+<h2>What Sky had done</h2>
+<p>They were the youngest: the three Cyclopes, and the three with a hundred hands each. On the day each one was born, Sky took one look at him, and hated what he saw, and pushed him back. He pushed them down into the dark places inside their mother and shut them in. They were still there. Late at night you could feel them moving.</p>
+<p>“You can <button class="term" data-w="repress">repress</button> a thing like that,” said Earth. “You can push it down and sit on it. That’s what he’s been doing. But he doesn’t have to carry it. I do.” The floor shook, and she stopped until it was over. “I’m in pain all the time. I want it to end. I want one of you to end it.”</p>
+<p>Nobody looked at anybody.</p>
+<p>“He’s our father,” said Oceanus at last. He was the eldest, and he had a great deal of water to lose. “There ought to be some <button class="term" data-w="deference">deference</button>.”</p>
+<p>“He’s our king,” said Iapetus. “It’s not the same thing.”</p>
+<p>“You mean to <button class="term" data-w="incite">incite</button> a war, Mother,” said Themis. She said it carefully, as if somebody might be writing it down.</p>
+<p>“I don’t want a war. I want one night’s work.” Earth opened a crack in the wall. Inside it lay something long and curved and gray. She had made it herself, out of the hardest stone she had, and she had put teeth along the edge. “It’s a sickle,” she said. “It’s for cutting something down.”</p>
+<p>You could hear the sea, a long way off.</p>
+<p>“I’ll do it,” said Kronos.</p>
+<h2>The youngest</h2>
+<p>They had forgotten about him, which was a thing that tended to happen. He was the last of the twelve. He had stood at the back through the whole meeting, a little <button class="term" data-w="aloof">aloof</button>, with his arms folded, and he had been counting. He’d counted who was afraid. He’d counted who would talk.</p>
+<p>“I’m not ashamed to do it,” he said. “He started this. I’m only going to finish it.”</p>
+<p>Rhea looked at him. She’d thought that she knew all of her brothers. There was no anger in his voice, though she listened for it. His <button class="term" data-w="resentment">resentment</button> had been in there so long that it had gone smooth.</p>
+<p>“And afterward?” she said. “When there isn’t a king?”</p>
+<p>“There’ll be a king,” said Kronos.</p>
+<p>So the plan was made. Four brothers would stand at the four corners of the world and hold on. Kronos would hide. When Earth asked who was willing to hold, it took a long time, and Oceanus went home.</p>
+<h2>One night’s work</h2>
+<p>Evening came. Sky came down as he always did, bringing the night with him, and spread himself over the Earth from edge to edge. He was in a good mood. He didn’t notice that the hills were holding their breath.</p>
+<p>At the north corner, Koios took hold. At the south, Krios. Hyperion had the east, with his light turned down as low as it would go, and Iapetus had the west.</p>
+<p>Kronos came out of the dark with the sickle in his hand.</p>
+<p>It took one stroke. It was a terrible wound, and nobody has ever told it without looking away for a moment. Sky screamed. He tore himself loose from all four corners, and he went up, and up, farther than he had ever been, and he has never come down since. That is why there is room to stand. Where his blood fell on the Earth, things began to grow, and some of them were the Furies, who come after people who hurt their parents.</p>
+<p>He called down to them, just once, from that enormous height.</p>
+<p>“You think that this is how you <button class="term" data-w="oust">oust</button> a king,” he said. “It is. Now they’ve all seen how it’s done. <em>Your</em> children will have seen, too.”</p>
+<p>Then it was quiet. For the first time in the history of the world there was a wind.</p>
+<h2>The new king</h2>
+<p>They found Kronos on a hilltop, washing the sickle. His hands were quite steady. He had more <button class="term" data-w="composure">composure</button> than any of them.</p>
+<p>“We’ll do better than he did,” he told them. “No more fear. My <button class="term" data-w="predecessor">predecessor</button> made that mistake. He thought that he could <button class="term" data-w="repress">repress</button> whatever he didn’t like the look of.”</p>
+<p>They cheered. They went on cheering for days. It was a good time to be young, and there was a great deal of sky.</p>
+<p>Earth waited a week, to be polite.</p>
+<p>“Your brothers,” she said. “The six. You can let them out now.”</p>
+<p>Kronos did go and look. He took a torch, and he climbed all the way down. In the dark he held the light up, and three hundred hands moved toward it. They were only reaching for the light. He could see that. But he stood there and he counted, and he thought about who had been able to <button class="term" data-w="oust">oust</button> his father, and how few hands it had taken.</p>
+<p>He came back up alone. He had them moved somewhere deeper, with a better lock.</p>
+<p>“You promised me,” said Earth.</p>
+<p>“I’ll see to it,” said Kronos. “When things are settled.”</p>
+<p>She didn’t shout. Rhea, who had become his queen by then, felt it through the soles of her feet: a kind of long, slow leaning, as if the ground had made up its mind. It was the same <button class="term" data-w="resentment">resentment</button> as before. It only had a different name on it.</p>
+<p>And Earth was the one who could see ahead. She and Sky agreed on very little, but they agreed on this, and they both told Kronos. He would be beaten one day by his own child, as he had beaten his own father.</p>
+<p>He took it calmly. He thanked them for the information.</p>
+<p>After that there were guards on the stairs. There were lists. Any small <button class="term" data-w="clandestine">clandestine</button> talk in a corner was reported to him by evening, and anyone who might <button class="term" data-w="incite">incite</button> trouble was sent to live near the edge. He no longer slept with more than half of his mind shut. He said that his <button class="term" data-w="predecessor">predecessor</button> had been careless.</p>
+<p>Then, in the spring, Rhea had a daughter.</p>
+<p>They named her Hestia. She was small and warm, and she smelled of bread. Rhea held her out so that he could see.</p>
+<p>Kronos bent down and looked at his daughter for a long time. She got hold of his finger. She was surprisingly <button class="term" data-w="tenacious">tenacious</button>.</p>
+<p>“Give her to me,” he said.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li aria-current="page">One Night’s Work<small>you are here</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Hesiod’s <em>Theogony</em>: the buried brothers, Earth’s sickle, the silence, Kronos saying that he would do it, the ambush, the Furies, and the warning about his own child. Hesiod says exactly how Kronos wounded his father. This version doesn’t.</p>
+<p class="note">From other places: the later writer Apollodorus says that Oceanus took no part, and that Kronos locked the brothers up again. The four brothers holding the four corners is a modern retelling.</p>
+<p class="note">Made up here: the meeting as a scene, most of the talk, Sky’s last words, the trip with the torch and the guards on the stairs.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "clandestine": [ "klan-DES-tin", "adjective", "Done in secret, usually because it isn’t allowed.", [ "The meeting is secret.", "Secret talk is now a crime." ], "From a Latin word for secretly. Think of a meeting behind the wall."
+ ],
+ "repress": [ "rih-PRES", "verb", "To hold something down by force, such as a feeling or a group of people.", [ "Sky pushes the thing down by force.", "Sky tried to hold down what he hated." ], "You <em>press</em> it back down."
+ ],
+ "incite": [ "in-SYT", "verb", "To stir people up so that they do something, often something violent.", [ "Themis thinks that Earth wants to stir up a war.", "Kronos is afraid of anyone who stirs people up." ], "Not <em>insight</em>, which sounds the same and means understanding."
+ ],
+ "resentment": [ "rih-ZENT-munt", "noun", "Anger that lasts, because you feel you were treated unfairly.", [ "Kronos has been angry for years.", "Earth has been wronged again." ], "From French for feeling something again. You keep on feeling it."
+ ],
+ "oust": [ "OWST", "verb", "To push someone out of a position of power.", [ "They pushed the king off his throne.", "He is thinking about how a king was removed." ], "It has <em>out</em> hiding in it, and that is a fair way to remember it."
+ ],
+ "predecessor": [ "PRED-uh-ses-ur", "noun", "The person who had the job or the place before you.", [ "Kronos means Sky, who was king before him.", "He thinks that Sky was careless." ], "<em>Pre</em> means before. The one who comes after is a <em>successor</em>."
+ ],
+ "deference": [ "DEF-ur-uns", "noun", "Polite respect for someone’s wishes or position.", [ "He thinks that a father should be respected." ], "From <em>defer</em>, to give way to someone."
+ ],
+ "aloof": [ "uh-LOOF", "adjective", "Cool and distant, not joining in with other people.", [ "He kept to himself at the back." ], "An old sailing word for keeping your ship away from the shore."
+ ],
+ "composure": [ "kum-POH-zhur", "noun", "Calm control of your face and feelings.", [ "He is very calm, considering." ], "To <em>compose</em> yourself is to put yourself back in order."
+ ],
+ "tenacious": [ "tuh-NAY-shus", "adjective", "Holding on and refusing to give up.", [ "She has a strong grip for a baby." ], "From Latin <em>tenere</em>, to hold. Don’t mix it up with <em>tenuous</em>, which is a weak hold."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"deference":"The Case Against Arachne","aloof":"The Girl Who Answered","composure":"The Bride Wore Boots","tenacious":"The Queen Who Checked"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "clandestine",
+  "t": "It was the first <u>clandestine</u> meeting in history.",
+  "s": "As used in the text, what does the word “clandestine” most nearly mean?",
+  "o": [
+   "Crowded",
+   "Boring",
+   "Secret",
+   "Peaceful"
+  ],
+  "a": 2,
+  "y": "They came one at a time, by different caves, without lamps."
+ },
+ {
+  "w": "repress",
+  "t": "For years the government tried to ______ the protests by closing newspapers and arresting speakers. The marches only grew larger.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "repress",
+   "foster",
+   "incite",
+   "applaud"
+  ],
+  "a": 0,
+  "y": "Closing papers and arresting people is holding something down by force."
+ },
+ {
+  "w": "oust",
+  "t": "“You think that this is how you <u>oust</u> a king,” he said.",
+  "s": "As used in the text, what does the word “oust” most nearly mean?",
+  "o": [
+   "Teach a lesson to",
+   "Ask for help from",
+   "Make peace with",
+   "Remove from power"
+  ],
+  "a": 3,
+  "y": "Sky has just lost his throne."
+ },
+ {
+  "w": "resentment",
+  "t": "His brother had been given the bigger room, the newer bicycle and the last word, and at forty he still felt some ______ about it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "deference",
+   "resentment",
+   "moderation",
+   "gratitude"
+  ],
+  "a": 1,
+  "y": "It is old anger about unfair treatment."
+ },
+ {
+  "w": "predecessor",
+  "t": "“My <u>predecessor</u> made that mistake.”",
+  "s": "As used in the text, what does the word “predecessor” most nearly mean?",
+  "o": [
+   "The one who had the job before",
+   "The one who will come next",
+   "The one who gives advice",
+   "The one who is most feared"
+  ],
+  "a": 0,
+  "y": "Kronos is talking about Sky, the king before him."
+ },
+ {
+  "w": "incite",
+  "t": "The speaker was careful with his words. He wanted the crowd to vote, he said, and he had no wish to ______ a riot.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "predict",
+   "thwart",
+   "incite",
+   "repress"
+  ],
+  "a": 2,
+  "y": "He doesn’t want to stir people up to violence."
+ },
+ {
+  "w": "composure",
+  "t": "He had more <u>composure</u> than any of them.",
+  "s": "As used in the text, what does the word “composure” most nearly mean?",
+  "o": [
+   "Physical strength",
+   "Calm self-control",
+   "Regret",
+   "Good luck"
+  ],
+  "a": 1,
+  "y": "His hands are steady while he washes the sickle. This word came from the story of Thor’s wedding dress."
+ },
+ {
+  "w": "aloof",
+  "t": "He had stood at the back through the whole meeting, a little <u>aloof</u>, with his arms folded.",
+  "s": "As used in the text, what does the word “aloof” most nearly mean?",
+  "o": [
+   "Sleepy",
+   "Confused",
+   "Eager",
+   "Distant"
+  ],
+  "a": 3,
+  "y": "He keeps apart from the rest. This word came from the story of Echo and Narcissus."
+ }
+];
+const KEY='vocab-kronos-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','kronos')}catch(e){}</script>
+</body>
+</html>

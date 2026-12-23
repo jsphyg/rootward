@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How Long For · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Odin and his brothers. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A small bearded dwarf holding up one corner of the curved sky, with sparks of light above and hills behind"><rect width="1000" height="430" fill="#1a2140"/><path d="M0 0H1000V120Q900 210 760 250C560 180 300 120 0 118Z" fill="#e6dcc0"/><path d="M0 0H1000V84Q880 170 750 206C560 140 300 84 0 80Z" fill="#cdbf9c"/><path d="M120 0l30 40-16 26 34 34M420 0l-10 50 26 24-8 46M640 0l18 60-20 30 26 50" stroke="#a8976f" stroke-width="5" fill="none"/><circle cx="10" cy="150" r="2" fill="#f08a24"/><circle cx="183" cy="181" r="2.9" fill="#f4e7b8"/><circle cx="356" cy="274" r="3.8" fill="#f4e7b8"/><circle cx="529" cy="169" r="2" fill="#f4e7b8"/><circle cx="702" cy="256" r="2.9" fill="#f4e7b8"/><circle cx="155" cy="275" r="3.8" fill="#f4e7b8"/><circle cx="328" cy="226" r="2" fill="#f08a24"/><circle cx="501" cy="239" r="2.9" fill="#f4e7b8"/><circle cx="674" cy="184" r="3.8" fill="#f4e7b8"/><circle cx="127" cy="191" r="2" fill="#f4e7b8"/><circle cx="300" cy="260" r="2.9" fill="#f4e7b8"/><circle cx="473" cy="261" r="3.8" fill="#f4e7b8"/><circle cx="646" cy="194" r="2" fill="#f08a24"/><circle cx="99" cy="189" r="2.9" fill="#f4e7b8"/><circle cx="272" cy="246" r="3.8" fill="#f4e7b8"/><circle cx="445" cy="235" r="2" fill="#f4e7b8"/><circle cx="618" cy="156" r="2.9" fill="#f4e7b8"/><circle cx="71" cy="269" r="3.8" fill="#f4e7b8"/><circle cx="244" cy="184" r="2" fill="#f08a24"/><circle cx="417" cy="161" r="2.9" fill="#f4e7b8"/><circle cx="590" cy="200" r="3.8" fill="#f4e7b8"/><circle cx="43" cy="171" r="2" fill="#f4e7b8"/><circle cx="216" cy="204" r="2.9" fill="#f4e7b8"/><circle cx="389" cy="169" r="3.8" fill="#f4e7b8"/><circle cx="562" cy="196" r="2" fill="#f08a24"/><circle cx="15" cy="155" r="2.9" fill="#f4e7b8"/><circle cx="188" cy="176" r="3.8" fill="#f4e7b8"/><circle cx="361" cy="259" r="2" fill="#f4e7b8"/><circle cx="534" cy="274" r="2.9" fill="#f4e7b8"/><circle cx="707" cy="221" r="3.8" fill="#f4e7b8"/><circle cx="160" cy="230" r="2" fill="#f08a24"/><circle cx="333" cy="171" r="2.9" fill="#f4e7b8"/><circle cx="506" cy="174" r="3.8" fill="#f4e7b8"/><circle cx="679" cy="239" r="2" fill="#f4e7b8"/><circle cx="132" cy="236" r="2.9" fill="#f4e7b8"/><circle cx="305" cy="165" r="3.8" fill="#f4e7b8"/><circle cx="478" cy="156" r="2" fill="#f08a24"/><circle cx="651" cy="209" r="2.9" fill="#f4e7b8"/><circle cx="104" cy="194" r="3.8" fill="#f4e7b8"/><circle cx="277" cy="241" r="2" fill="#f4e7b8"/><circle cx="450" cy="220" r="2.9" fill="#f4e7b8"/><circle cx="623" cy="261" r="3.8" fill="#f4e7b8"/><circle cx="76" cy="234" r="2" fill="#f08a24"/><circle cx="249" cy="269" r="2.9" fill="#f4e7b8"/><circle cx="422" cy="236" r="3.8" fill="#f4e7b8"/><circle cx="595" cy="265" r="2" fill="#f4e7b8"/>
+ <path d="M0 330C90 290 150 262 210 268S300 312 380 300 470 262 540 282 640 330 1000 340V430H0Z" fill="#3f5a45"/><path d="M0 366C120 336 220 340 340 344S600 372 1000 364V430H0Z" fill="#2c4032"/><g fill="#6e8f5c"><path d="M60 330l14-46 14 46zM92 322l12-42 13 42zM300 330l12-40 12 40zM330 334l14-46 14 46zM478 316l12-42 13 42z"/></g><path d="M150 292q60-26 116 6" stroke="#cdbf9c" stroke-width="6" fill="none"/>
+ <path d="M560 430Q590 372 680 366H860Q960 374 1000 420V430Z" fill="#5b4a48"/>
+ <g transform="translate(740 366)"><path d="M-34-58L-66-128M34-58L30-138" stroke="#c98a5e" stroke-width="17" stroke-linecap="round"/><path d="M-78-136q12-14 26 0l-6 12h-16zM18-146q12-12 26 0l-6 14h-16z" fill="#c98a5e"/><path d="M-40-66q40-16 80 0l8 50h-96z" fill="#c8642d"/><path d="M-46-24h92v12h-92z" fill="#2b1710"/><rect x="-10" y="-27" width="20" height="18" fill="#f6c667"/><path d="M-26-14v12M26-14v12" stroke="#4a2a1c" stroke-width="24"/><path d="M-44 6q0-14 20-14t18 14zM6 6q0-14 20-14t18 14z" fill="#2b1710"/><circle cx="0" cy="-88" r="27" fill="#c98a5e"/><path d="M-28-84c2 50 16 62 28 66 12-4 26-16 28-66-10 12-18 6-28 6s-18 6-28-6z" fill="#d97a3f"/><path d="M-30-94q30-46 60 0z" fill="#86c9bd"/><ellipse cx="0" cy="-86" rx="7" ry="6" fill="#b46f48"/><circle cx="-11" cy="-93" r="3" fill="#140c08"/><circle cx="11" cy="-93" r="3" fill="#140c08"/><path d="M-18-101l12 4M18-101l-12 4" stroke="#8a4b20" stroke-width="4"/><path d="M-6-72q6-4 12 0" stroke="#5b2c17" stroke-width="3" fill="none"/></g></svg>
+<figcaption>“You stand under it and hold it up.”</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 39 of 41, the Norse myth of Odin and his brothers</p>
+<h1>How Long For</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="ymir.html">Story 38: A Cow, for Some Reason</a><a href="ask.html">Story 40: Ten Minutes Old</a></nav>
+<article id="story">
+<p><em>Odin created the group “The World.”</em><br>
+<em>Odin added Vili and Ve.</em><br>
+<em>Vili changed the group name to “What do we do about the body.”</em></p>
+<p><b>Odin:</b> We have a great deal of material here.<br>
+<b>Vili:</b> Is that what we’re calling him<br>
+<b>Ve:</b> he’s lying across the entire universe, vili. we have to call him something</p>
+<p><b>Odin:</b> We <button class="term" data-w="dismantle">dismantle</button> him, and we use every part. Nothing is wasted. It’s respectful.<br>
+<b>Vili:</b> Is it<br>
+<b>Ve:</b> it’s not NOT respectful</p>
+<h3>The sea</h3>
+<p><b>Vili:</b> The blood is still rising. It’s nearly up to my ledge<br>
+<b>Odin:</b> Good. That’s the sea.<br>
+<b>Vili:</b> That’s the what<br>
+<b>Odin:</b> It should go all the way around the outside. It will <button class="term" data-w="encompass">encompass</button> the land like a ring, and it’ll be too wide for anybody to cross.<br>
+<b>Ve:</b> there isn’t any land<br>
+<b>Odin:</b> Turn him over.</p>
+<h3>The land</h3>
+<p><b>Ve:</b> ok flesh is down. it’s actually really good soil??<br>
+<b>Ve:</b> the hair has started growing. i’m calling it trees<br>
+<b>Vili:</b> I’ve done the bones. They make very good hills. What do I do with the teeth<br>
+<b>Odin:</b> What do they look like?<br>
+<b>Vili:</b> Teeth<br>
+<b>Vili:</b> Gravel, if you stand back a bit<br>
+<b>Odin:</b> Gravel, then.<br>
+<b>Ve:</b> this is so <button class="term" data-w="resourceful">resourceful</button> i feel sick</p>
+<p><b>Vili:</b> There are things in the soil. Small ones. They’re moving about<br>
+<b>Ve:</b> maggots<br>
+<b>Vili:</b> They’ve got beards<br>
+<b>Vili:</b> One of them wants to know who’s in charge<br>
+<b>Odin:</b> What did you say?<br>
+<b>Vili:</b> I said it was under discussion</p>
+<h3>The sky</h3>
+<p><b>Odin:</b> Now the skull goes on top, hollow side down.<br>
+<b>Vili:</b> Is that <button class="term" data-w="feasible">feasible</button><br>
+<b>Odin:</b> We take a corner each and lift.<br>
+<b>Ve:</b> there’s three of us and four corners<br>
+<b>Vili:</b> It’s a skull. It hasn’t got corners<br>
+<b>Ve:</b> it has now. i dropped it</p>
+<p><em>Odin added Nordri, Sudri, Austri and Vestri.</em></p>
+<p><b>Odin:</b> Welcome. You four look strong.<br>
+<b>Nordri:</b> We’re three feet tall<br>
+<b>Sudri:</b> I’m an <button class="term" data-w="artisan">artisan</button>. I make rings<br>
+<b>Odin:</b> This is like a ring. You stand under it and hold it up.<br>
+<b>Austri:</b> How long for<br>
+<b>Odin:</b> One in each corner, please. North, south, east, west.<br>
+<b>Austri:</b> How long for<br>
+<b>Vili:</b> I think we should tell them<br>
+<b>Odin:</b> That’s perfect. Don’t move.</p>
+<p><b>Nordri:</b> My cousin says you made us out of maggots<br>
+<b>Odin:</b> We were being <button class="term" data-w="resourceful">resourceful</button>.</p>
+<h3>The lights</h3>
+<p><b>Ve:</b> so we put a lid on the world and now it’s dark. who could have known<br>
+<b>Odin:</b> There are still sparks coming up out of the south. Catch some and throw them at the ceiling.<br>
+<b>Ve:</b> that’s the plan?? THROW them<br>
+<b>Odin:</b> <button class="term" data-w="improvise">Improvise</button>.</p>
+<p><b>Ve:</b> oh<br>
+<b>Ve:</b> you have to come outside<br>
+<b>Vili:</b> I’m in the middle of the gravel<br>
+<b>Ve:</b> vili come outside<br>
+<b>Vili:</b> Oh<br>
+<b>Vili:</b> Oh, that’s good<br>
+<b>Nordri:</b> It’s all right, from here</p>
+<p><b>Vili:</b> They’re drifting around, though. You can’t tell what time of year it is<br>
+<b>Odin:</b> What’s a year?<br>
+<b>Vili:</b> I’ve made a list. We need to <button class="term" data-w="calibrate">calibrate</button> them. Every light gets its own road and its own speed, so it’s back where it should be exactly when it should be. Then people can count by them<br>
+<b>Odin:</b> What people?<br>
+<b>Vili:</b> I just thought there might be people</p>
+<p><b>Ve:</b> what am i doing with the brain<br>
+<b>Vili:</b> Don’t say it like that<br>
+<b>Ve:</b> it’s sort of gray and fluffy. i threw it up there with the rest and it floats<br>
+<b>Vili:</b> It’s raining on me<br>
+<b>Ve:</b> yeah it does that</p>
+<h3>The boat</h3>
+<p><b>Vili:</b> There’s a boat<br>
+<b>Vili:</b> Out on the edge of the sea. More of a box. There’s two giants in it, an old man and an old woman<br>
+<b>Ve:</b> i thought they all<br>
+<b>Vili:</b> So did I</p>
+<p><b>Vili:</b> They’re just going along the coast, looking at it. They’re looking at the hills<br>
+<b>Vili:</b> Odin, she’s pointing at the sky<br>
+<b>Vili:</b> She knows who that is</p>
+<p><em>Ve left the group.</em></p>
+<p><b>Odin:</b> Give them the outside. They can have the whole shore, and they can live there. Then we <button class="term" data-w="demarcate">demarcate</button> a piece in the middle for these people of yours, and we <button class="term" data-w="fortify">fortify</button> it.<br>
+<b>Vili:</b> Isn’t that a bit <button class="term" data-w="arbitrary">arbitrary</button>. Who’s in and who’s out<br>
+<b>Odin:</b> Yes. Build it high.<br>
+<b>Vili:</b> What with? There’s nothing left of him<br>
+<b>Odin:</b> Eyelashes.<br>
+<b>Vili:</b> You want me to build a wall to keep his family out, and make it from his eyelashes<br>
+<b>Odin:</b> It’s what we have.</p>
+<p><em>Vili added Ve.</em></p>
+<p><b>Vili:</b> Are you all right<br>
+<b>Ve:</b> went for a walk<br>
+<b>Ve:</b> it’s really beautiful. that’s the thing. i keep forgetting and then i look at a hill</p>
+<h3>The last day</h3>
+<p><b>Vili:</b> Going through the list. Sea’s done. It does <button class="term" data-w="encompass">encompass</button> everything, I walked all the way around it<br>
+<b>Vili:</b> Land’s done. Sky’s done, but Sudri says that his end is heavy<br>
+<b>Sudri:</b> It is heavy<br>
+<b>Vili:</b> The sun’s running a little fast. I’ll <button class="term" data-w="calibrate">calibrate</button> it again in the morning<br>
+<b>Vili:</b> The border’s <button class="term" data-w="demarcate">demarcated</button>. I used white stones, so nobody can say that they didn’t see it<br>
+<b>Vili:</b> Wall’s up. I <button class="term" data-w="fortify">fortified</button> the east side twice. I kept thinking about her pointing<br>
+<b>Odin:</b> It’s good work, Vili.</p>
+<p><b>Ve:</b> can i ask a thing<br>
+<b>Odin:</b> Yes.<br>
+<b>Ve:</b> if somebody wanted to <button class="term" data-w="dismantle">dismantle</button> it. all of it. would it come apart the same way it went together<br>
+<b>Odin:</b> Yes.<br>
+<b>Ve:</b> is that a guess or do you know<br>
+<b>Odin:</b> I know.<br>
+<b>Vili:</b> When</p>
+<p><em>Odin is typing.</em></p>
+<p><em>Odin has stopped typing.</em></p>
+<p><b>Austri:</b> How long for</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li aria-current="page">How Long For<small>you are here</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">Nearly all of this is in the <em>Prose Edda</em>, written in Iceland by Snorri Sturluson in about 1220. Blood is the sea, flesh is the land, bones are hills, teeth are gravel, the skull is the sky and the brain is the clouds. The dwarfs did start as maggots, and four of them hold up the corners. An old poem called <em>Grimnir’s Sayings</em> adds that his hair became the trees. The wall around the people’s land is made of his brows, or his eyelashes.</p>
+<p class="note">Made up here: the group chat, everybody’s feelings about it, and the giants watching from the boat. In other Norse poems, Odin does learn how the world will end.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "dismantle": [ "dis-MAN-tul", "verb", "To take something apart, piece by piece.", [ "They’re going to take him to pieces.", "He wants to know if the world could be taken apart." ], "From Old French for pulling off a cloak, a <em>mantle</em>."
+ ],
+ "encompass": [ "en-KUM-pus", "verb", "To surround something, or to include all of it.", [ "The sea goes right around the land.", "It has everything inside it." ], "Think of a compass drawing a circle around it."
+ ],
+ "resourceful": [ "rih-SORSS-ful", "adjective", "Good at solving problems with whatever you have.", [ "They’re making good use of what they’ve got.", "It’s a nice way to say that they used maggots." ], "Full of <em>resources</em>, even when the cupboard is empty."
+ ],
+ "calibrate": [ "KAL-uh-brayt", "verb", "To adjust something carefully until it is exactly right.", [ "Each light has to be set exactly right.", "He’ll adjust the sun’s speed again." ], "You calibrate a scale so that nothing on it reads zero."
+ ],
+ "demarcate": [ "dih-MAR-kayt", "verb", "To mark where one thing ends and another begins.", [ "They’ll mark off a piece for people.", "He’s marked the line with white stones." ], "It has <em>mark</em> in the middle, and that is what you do."
+ ],
+ "fortify": [ "FOR-tih-fy", "verb", "To make something stronger, especially against attack.", [ "Make it strong, so nobody can get in.", "He made one side extra strong." ], "From Latin <em>fortis</em>, strong. A <em>fort</em> is a strong place."
+ ],
+ "feasible": [ "FEE-zuh-bul", "adjective", "Possible to do.", [ "He’s asking if it can be done." ], "From French <em>faire</em>, to do. It is do-able."
+ ],
+ "artisan": [ "AR-tih-zun", "noun", "A skilled worker who makes things by hand.", [ "He’s skilled at making things by hand." ], "It has <em>art</em> in it. An artisan makes useful things beautifully."
+ ],
+ "improvise": [ "IM-pruh-vyz", "verb", "To make something up as you go, without planning.", [ "Make it up as you go along." ], "From Latin for not seen ahead of time."
+ ],
+ "arbitrary": [ "AR-bih-trer-ee", "adjective", "Decided by chance or whim, without a real reason.", [ "There’s no good reason for who gets what side." ], "A cousin of <em>arbiter</em>, a judge. It depends on who is judging."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"feasible":"This Is the Wall","artisan":"A Chair for My Mother","improvise":"Fifty Cows","arbitrary":"Minutes of a Family Meeting"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "dismantle",
+  "t": "When the fair was over, it took the crew two days to ______ the Ferris wheel and load the pieces onto trucks.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "dismantle",
+   "encompass",
+   "fortify",
+   "bestow"
+  ],
+  "a": 0,
+  "y": "They took it apart, piece by piece."
+ },
+ {
+  "w": "encompass",
+  "t": "“It will <u>encompass</u> the land like a ring.”",
+  "s": "As used in the text, what does the word “encompass” most nearly mean?",
+  "o": [
+   "Wash away",
+   "Cut in half",
+   "Go all the way around",
+   "Feed"
+  ],
+  "a": 2,
+  "y": "A ring goes all the way around your finger."
+ },
+ {
+  "w": "calibrate",
+  "t": "A pharmacy has to ______ its scale regularly, because an error of even a tenth of a gram could hurt someone.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "unleash",
+   "calibrate",
+   "ridicule",
+   "squander"
+  ],
+  "a": 1,
+  "y": "They adjust it until it’s exact."
+ },
+ {
+  "w": "resourceful",
+  "t": "With nothing but a paper clip, some string and a broken umbrella, the ______ girl got the kitchen window to shut.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "aloof",
+   "inert",
+   "gullible",
+   "resourceful"
+  ],
+  "a": 3,
+  "y": "She solved it with what she had."
+ },
+ {
+  "w": "demarcate",
+  "t": "“The border’s <u>demarcated</u>. I used white stones, so nobody can say that they didn’t see it.”",
+  "s": "As used in the text, what does the word “demarcated” most nearly mean?",
+  "o": [
+   "Guarded day and night",
+   "Marked out clearly",
+   "Knocked down",
+   "Kept secret"
+  ],
+  "a": 1,
+  "y": "The white stones show where the line is."
+ },
+ {
+  "w": "fortify",
+  "t": "Fearing an attack in the spring, the townspeople spent the winter working to ______ the old walls with stone and timber.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "recant",
+   "elude",
+   "dismantle",
+   "fortify"
+  ],
+  "a": 3,
+  "y": "They made the walls stronger."
+ },
+ {
+  "w": "arbitrary",
+  "t": "“Isn’t that a bit <u>arbitrary</u>. Who’s in and who’s out”",
+  "s": "As used in the text, what does the word “arbitrary” most nearly mean?",
+  "o": [
+   "Not based on a real reason",
+   "Very slow",
+   "Too expensive",
+   "Old-fashioned"
+  ],
+  "a": 0,
+  "y": "There’s no good reason why some should be inside and some outside. This word came from an earlier story."
+ },
+ {
+  "w": "feasible",
+  "t": "“Is that <u>feasible</u>”",
+  "s": "As used in the text, what does the word “feasible” most nearly mean?",
+  "o": [
+   "Good to eat",
+   "Meant as a joke",
+   "Possible to do",
+   "Against the rules"
+  ],
+  "a": 2,
+  "y": "Odin wants to lift a giant’s skull, and Vili is wondering how. This word came from an earlier story."
+ }
+];
+const KEY='vocab-making-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','making')}catch(e){}</script>
+</body>
+</html>

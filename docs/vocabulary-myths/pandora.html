@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Do Not Open · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Pandora. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A tall clay jar in a dark room with its lid lifted a crack, and small winged shapes pouring out past a hand"><rect width="1000" height="430" fill="#2b1a24"/><path d="M0 340H1000V430H0Z" fill="#4a2a1c"/><path d="M0 340H1000V350H0Z" fill="#6b3f28"/><path d="M700 60h150v170H700z" fill="#1c2440"/><path d="M700 60h150v170H700zM775 60v170" stroke="#6b3f28" stroke-width="10" fill="none"/><circle cx="812" cy="106" r="16" fill="#f4e7b8"/><ellipse cx="500" cy="196" rx="190" ry="70" fill="#f6c667" opacity=".13"/><ellipse cx="500" cy="190" rx="110" ry="40" fill="#f6c667" opacity=".2"/>
+ <ellipse cx="500" cy="396" rx="130" ry="14" fill="#1b110c" opacity=".6"/><path d="M446 204h108l-6 22C620 250 630 330 556 396H444C370 330 380 250 452 226Z" fill="#c8642d"/><path d="M446 204h30C450 260 440 330 476 396H444C370 330 380 250 452 226Z" fill="#a5481f"/><path d="M398 288q102 24 204 0M402 304q98 24 196 0" stroke="#2b1710" stroke-width="5" fill="none"/><path d="M400 296l13 10 13-7 13 11 13-8 13 11 13-8 13 10 13-9 13 9 13-10 13 8 13-11 13 8 13-11 13 7 13-10" stroke="#2b1710" stroke-width="3" fill="none"/><ellipse cx="500" cy="204" rx="54" ry="10" fill="#fff1b8"/>
+ <g transform="rotate(-13 552 196)"><ellipse cx="500" cy="184" rx="64" ry="13" fill="#d97a3f"/><path d="M446 180q54-34 108 0z" fill="#c8642d"/><circle cx="500" cy="156" r="10" fill="#a5481f"/></g><g transform="translate(470 226) rotate(0) scale(0.60)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(498 215) rotate(53) scale(0.63)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(515 190) rotate(106) scale(0.65)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(513 157) rotate(159) scale(0.68)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(490 126) rotate(212) scale(0.71)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(451 105) rotate(265) scale(0.74)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(406 101) rotate(318) scale(0.76)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(365 112) rotate(11) scale(0.79)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(340 137) rotate(64) scale(0.82)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(336 165) rotate(117) scale(0.85)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(353 188) rotate(170) scale(0.87)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(385 199) rotate(223) scale(0.90)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(422 192) rotate(276) scale(0.93)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(451 170) rotate(329) scale(0.95)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(464 139) rotate(22) scale(0.98)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(457 106) rotate(75) scale(1.01)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(434 82) rotate(128) scale(1.04)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(401 73) rotate(181) scale(1.06)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(371 81) rotate(234) scale(1.09)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(354 102) rotate(287) scale(1.12)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(358 130) rotate(340) scale(1.15)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(385 156) rotate(33) scale(1.17)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(429 170) rotate(86) scale(1.20)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(480 168) rotate(139) scale(1.23)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(527 150) rotate(192) scale(1.25)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(560 120) rotate(245) scale(1.28)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(574 87) rotate(298) scale(1.31)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(568 60) rotate(351) scale(1.34)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(551 46) rotate(44) scale(1.36)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g><g transform="translate(532 50) rotate(97) scale(1.39)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#cfcabd" opacity=".9"/></g><g transform="translate(524 68) rotate(150) scale(1.42)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#c8471f" opacity=".9"/></g><g transform="translate(534 95) rotate(203) scale(1.45)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#86c9bd" opacity=".9"/></g><g transform="translate(566 122) rotate(256) scale(1.47)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#f6c667" opacity=".9"/></g><g transform="translate(616 140) rotate(309) scale(1.50)"><ellipse rx="4" ry="9" fill="#140c08"/><path d="M-3-3C-18-16-24-4-4 3zM3-3C18-16 24-4 4 3z" fill="#b7d98c" opacity=".9"/></g>
+ <path d="M1000 300C880 270 760 230 640 190L628 210C740 262 860 330 1000 372Z" fill="#86c9bd"/><path d="M650 184c-30-14-60-14-86-4-8 4-4 12 6 10l26-4-34 8c-10 4-6 12 4 10l34-8-28 12c-8 6-2 12 8 8 26-8 44-6 66 2z" fill="#e0ae82"/></svg>
+<figcaption>You only lift it by the width of a finger.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 36 of 41, the Greek myth of Pandora</p>
+<h1>Do Not Open</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="prometheus.html">Story 35: Nothing Personal</a><a href="flood.html">Story 37: The Last Two People, Arguing</a></nav>
+<article id="story">
+<p>This is the kind of story where you choose. Follow the numbers, or just read straight down. You are Pandora.</p>
+<h3>1</h3>
+<p>You are made of clay, and it’s your first morning.</p>
+<p>Hephaestus shaped you. Athena has dressed you in silver and taught you to weave. Aphrodite has given you a way of walking into a room. Hermes goes last. He gives you a voice, and then he leans in close to put something behind your eyes.</p>
+<p>“I’ve made you <button class="term" data-w="inquisitive">inquisitive</button>,” he says. “You’ll want to know things. It isn’t your fault. Remember that I said so.”</p>
+<p>Then they give you a wedding present. It’s a clay jar, as high as your waist, with a heavy lid.</p>
+<p><em>If you ask what’s in it, go to 2. If you say thank you, go to 3.</em></p>
+<h3>2</h3>
+<p>“It’s more of an ornament,” says Zeus.</p>
+<p>You ask if it’s empty. He says that it would be better not to open it. You ask him why he’d give somebody a jar that couldn’t be opened. He says what lovely weather it is for a wedding.</p>
+<p>You have been alive for an hour, and even you can tell when a person is being <button class="term" data-w="evasive">evasive</button>. Hermes is looking at his sandals.</p>
+<p><em>Go to 3.</em></p>
+<h3>3</h3>
+<p>Your husband is called Epimetheus, which means Afterthought. His brother Prometheus once told him never to accept a present from Zeus. Epimetheus remembers this just after he has accepted you.</p>
+<p>But he’s kind. He shows you the goats and tells you all their names. Nobody is ever sick here. Nobody anywhere is sick. People don’t have a word for tired. He puts the jar in the corner, where it’ll be out of the way.</p>
+<p><em>If you forget about the jar, go to 4. If you don’t, go to 5.</em></p>
+<h3>4</h3>
+<p>You do try. You weave a whole blanket. You sit with your back to the corner.</p>
+<p>By the third day you know that it’s nine steps from the door to the jar, that the clay is thinner on the left side, and that it is never completely quiet.</p>
+<p><em>Go to 5.</em></p>
+<h3>5</h3>
+<p>You put your ear against it. Something in there is humming. It isn’t one thing. It’s a great many.</p>
+<p>You ask Epimetheus if he can hear it. He listens. He says that it’s probably bees.</p>
+<p>“In a wedding present?”</p>
+<p>“My brother would know,” he says. “My brother said I should never take anything from Zeus.”</p>
+<p>“But you took me.”</p>
+<p>“Yes,” he says, as if he’d only just noticed. He doesn’t look sorry about it at all. You’re three weeks old, and it’s the nicest thing that anyone has ever said to you.</p>
+<p><em>If you ask him to bury the jar, go to 6. If you lift the lid, go to 7.</em></p>
+<h3>6</h3>
+<p>He digs a good deep hole behind the goat shed. You both feel much better.</p>
+<p>That night you lie awake. You don’t want whatever is in there. It isn’t greed. But a god made you <button class="term" data-w="inquisitive">inquisitive</button>, on purpose, and then other gods handed you the one thing in the world that you mustn’t ask about. The more you think about it, the more <button class="term" data-w="contrived">contrived</button> it looks. Somebody has set this up as carefully as a mousetrap. You’re the mouse. You have a feeling that you are also the cheese.</p>
+<p><em>If you go out with the shovel, go to 7. If you stay in bed, go back to the start of 6.</em></p>
+<h3>7</h3>
+<p>You only lift it by the width of a finger.</p>
+<p>It’s enough. They’re no bigger than flies. The first few go past your face quite politely, one at a time, and then they all come together, and the lid jumps in your hands. You feel each <button class="term" data-w="affliction">affliction</button> go by. Fever is hot. Grief is heavy for its size. Old Age takes its time. Worry stops in the air and looks at you, as though the two of you were going to be close.</p>
+<p>The loud ones aren’t the worst. You can hear a plague coming. It’s the <button class="term" data-w="pernicious">pernicious</button> ones that frighten you afterward, the quiet ones that take years over it. Envy is one. So is the small lie that needs another lie to look after it.</p>
+<p>You get the lid down. It takes all your weight.</p>
+<p><em>If you want to say you’re sorry, go to 8. If you want to know whose fault it was, go to 9.</em></p>
+<h3>8</h3>
+<p>Epimetheus comes running with a lamp, and he’s making a noise. It’s a sort of bark. He puts his hand on his chest and looks at it. Nobody has ever coughed before.</p>
+<p>You tell him what you did. You see him think about shouting, and that’s new as well. Then he sits down next to you in the dirt.</p>
+<p>“My brother did say,” he says.</p>
+<p>“Did he say why?”</p>
+<p>“I didn’t ask.”</p>
+<p>He holds your hand. It’s not much <button class="term" data-w="solace">solace</button>, but it’s all there is, and neither of you lets go.</p>
+<p><em>Go to 9.</em></p>
+<h3>9</h3>
+<p>This is what they’ll say about you. They’ll say that you <button class="term" data-w="unleash">unleashed</button> every evil in the world. They’ll say it for three thousand years. They will <button class="term" data-w="scrutinize">scrutinize</button> your hand on the lid, and they won’t have one question about the hands that passed you the jar. Then some of them will look sideways at their wives.</p>
+<p>So go back to 1, and look at it again. Who filled the jar? Who made you, and what did they put behind your eyes? Try it another way. Say thank you and ask no questions. Weave your blanket. Bury it as deep as you like.</p>
+<p>Every road in this story goes to 7. It was <button class="term" data-w="inevitable">inevitable</button>. They built the story first, and then they built you to walk through it.</p>
+<p><em>Go to 10.</em></p>
+<h3>10</h3>
+<p>There’s one thing still in the jar.</p>
+<p>You can hear it. It doesn’t hum like the rest of them. It knocks.</p>
+<p>“That’ll be Hope,” says Epimetheus. “My brother told me about her. She’d be a <button class="term" data-w="solace">solace</button> to people, with all this about. You should let her out.”</p>
+<p>He also told you that it was bees.</p>
+<p>You think about it. If she’s good, what was she doing in there, packed in with every other <button class="term" data-w="affliction">affliction</button>? What if she’s the most <button class="term" data-w="pernicious">pernicious</button> of the lot? She would be the one that says it will be better tomorrow, and says it again tomorrow. Or what if she’s just what she sounds like, somebody small, in the dark, who got in with the wrong crowd? You didn’t mean to <button class="term" data-w="unleash">unleash</button> the others. This time you’d be doing it with your eyes open.</p>
+<p><em>If you leave the lid on, go to 11. If you take it off, go to 11.</em></p>
+<h3>11</h3>
+<p>People still argue about which one you did.</p>
+<p>The oldest book says that Hope stayed under the lid. Some say this means that we’ve kept her safe. Others say it means that she’s locked away where nobody can get at her. They’ve read the same line, and they can’t both be right.</p>
+<p>But they weren’t there. You’re there now. It’s dark. Your husband is coughing. Your hand is on the lid, and she’s still knocking.</p>
+<p>Nobody is telling you what to do. It’s the first time in your life.</p>
+<p><em>Choose.</em></p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li aria-current="page">Do Not Open<small>you are here</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">Pandora is in two poems by Hesiod, from about 700 BC. In <em>Works and Days</em> the gods each give her something, Hermes gives her a voice and a crafty mind, and Epimetheus forgets his brother’s warning. She takes the lid off a jar. The box is a much later mistake. Hope stays inside under the lid, and Hesiod doesn’t say if that’s good or bad.</p>
+<p class="note">Hesiod blames her, and says some very hard things about women. He doesn’t say whether she knew what was in the jar. Made up here: the choices, the humming, the bees, burying the jar, and the kind marriage.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "inquisitive": [ "in-KWIZ-ih-tiv", "adjective", "Curious, and always asking questions.", [ "He’s made her so that she has to ask questions.", "It’s the reason she can’t leave it alone." ], "A cousin of <em>inquire</em> and <em>question</em>."
+ ],
+ "affliction": [ "uh-FLIK-shun", "noun", "Something that causes suffering, such as a disease.", [ "Each one is a different kind of suffering.", "Hope was packed in with all the bad things." ], "From Latin for striking somebody down. <em>Inflict</em> shares the root."
+ ],
+ "pernicious": [ "per-NISH-us", "adjective", "Very harmful, often in a slow or hidden way.", [ "They do their harm quietly, over years.", "She wonders if Hope does the most harm of all." ], "From a Latin word for ruin."
+ ],
+ "solace": [ "SOL-us", "noun", "Comfort when you are sad or in trouble.", [ "It’s a little comfort, though not much.", "He thinks Hope would comfort people." ], "From the Latin for comfort. <em>Console</em> comes from the same place."
+ ],
+ "unleash": [ "un-LEESH", "verb", "To let something powerful loose.", [ "They’ll say she let every evil loose.", "She didn’t mean to let the others out." ], "To take a dog off its leash, only bigger."
+ ],
+ "evasive": [ "ih-VAY-siv", "adjective", "Avoiding a straight answer, or avoiding being caught.", [ "Zeus won’t give her a straight answer." ], "From <em>evade</em>. An evasive person looks at the ceiling."
+ ],
+ "contrived": [ "kun-TRYVD", "adjective", "Forced and unnatural, obviously made up on purpose.", [ "It’s all too neat. Somebody planned it." ], "To <em>contrive</em> is to scheme. The effort shows."
+ ],
+ "scrutinize": [ "SKROO-tuh-nyz", "verb", "To look at something very closely and carefully.", [ "They’ll look very hard at her hand." ], "From Latin for searching through rags for something useful."
+ ],
+ "inevitable": [ "in-EV-ih-tuh-bul", "adjective", "Certain to happen, impossible to avoid.", [ "It was always going to happen." ], "<em>In</em>, not, and Latin <em>evitare</em>, to avoid."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"evasive":"Previously, on Olympus","contrived":"Previously, on Olympus","scrutinize":"Previously, on Olympus","inevitable":"If the Baby Cries, Make a Louder Noise"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "inquisitive",
+  "t": "“I’ve made you <u>inquisitive</u>,” he says. “You’ll want to know things.”",
+  "s": "As used in the text, what does the word “inquisitive” most nearly mean?",
+  "o": [
+   "Hard to please",
+   "Full of questions",
+   "Beautiful to look at",
+   "Easy to frighten"
+  ],
+  "a": 1,
+  "y": "He explains it himself. She’ll want to know things."
+ },
+ {
+  "w": "pernicious",
+  "t": "The rumor was never shouted. It was passed on quietly over lunch, and it did more harm that way. By spring this ______ little story had cost two people their jobs.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "pernicious",
+   "benevolent",
+   "literal",
+   "trivial"
+  ],
+  "a": 0,
+  "y": "It did serious harm in a quiet way."
+ },
+ {
+  "w": "affliction",
+  "t": "You feel each <u>affliction</u> go by. Fever is hot. Grief is heavy for its size.",
+  "s": "As used in the text, what does the word “affliction” most nearly mean?",
+  "o": [
+   "Insect",
+   "Piece of good news",
+   "Thing that causes suffering",
+   "Breath of cold air"
+  ],
+  "a": 2,
+  "y": "Fever and grief are the examples."
+ },
+ {
+  "w": "solace",
+  "t": "After her dog died, she found some ______ in walking their old route by the river every evening.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "sustenance",
+   "resentment",
+   "surveillance",
+   "solace"
+  ],
+  "a": 3,
+  "y": "The walk gave her a bit of comfort."
+ },
+ {
+  "w": "unleash",
+  "t": "They’ll say that you <u>unleashed</u> every evil in the world.",
+  "s": "As used in the text, what does the word “unleashed” most nearly mean?",
+  "o": [
+   "Let loose",
+   "Invented",
+   "Locked up",
+   "Gave names to"
+  ],
+  "a": 0,
+  "y": "She lifted the lid, and out they came."
+ },
+ {
+  "w": "unleash",
+  "t": "Engineers warned that if the dam failed, it would ______ enough water to cover the whole valley.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "demarcate",
+   "withhold",
+   "salvage",
+   "unleash"
+  ],
+  "a": 3,
+  "y": "The water would be let loose, all at once."
+ },
+ {
+  "w": "contrived",
+  "t": "The more you think about it, the more <u>contrived</u> it looks. Somebody has set this up as carefully as a mousetrap.",
+  "s": "As used in the text, what does the word “contrived” most nearly mean?",
+  "o": [
+   "Generous",
+   "Planned and not natural",
+   "Beautifully decorated",
+   "Old and worn out"
+  ],
+  "a": 1,
+  "y": "The mousetrap is the clue. This word came from an earlier story."
+ },
+ {
+  "w": "evasive",
+  "t": "Even you can tell when a person is being <u>evasive</u>.",
+  "s": "As used in the text, what does the word “evasive” most nearly mean?",
+  "o": [
+   "Kind to a stranger",
+   "Rude on purpose",
+   "Avoiding a straight answer",
+   "Nervous about a party"
+  ],
+  "a": 2,
+  "y": "You ask about the jar, and he talks about the weather. This word came from an earlier story."
+ }
+];
+const KEY='vocab-pandora-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','pandora')}catch(e){}</script>
+</body>
+</html>

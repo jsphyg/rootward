@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Don’t Stop the Bellows · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Loki, Brokk and the hammer. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A glowing forge with a hammer lying in the coals, and one small fly above it"><rect width="1000" height="430" fill="#1b110c"/><path d="M190 430V170Q190 40 500 40Q810 40 810 170V430Z" fill="#3a2014"/><path d="M250 430V196Q250 92 500 92Q750 92 750 196V430Z" fill="#5b2412"/><ellipse cx="500" cy="380" rx="240" ry="150" fill="#c8642d" opacity=".35"/><ellipse cx="500" cy="390" rx="190" ry="100" fill="#eda25e" opacity=".35"/>
+ <g transform="translate(500 292) rotate(-8)"><rect x="-13" y="-86" width="26" height="70" rx="6" fill="#7c3f1e"/><path d="M-13-72h26M-13-56h26M-13-40h26" stroke="#eda25e" stroke-width="4"/><path d="M-104-16H104L118 8V50L104 72H-104L-118 50V8Z" fill="#9aa0a3"/><path d="M-104-16H104L118 8H-118Z" fill="#c3c8c8"/><path d="M-40 28l20-18 20 18 20-18 20 18" fill="none" stroke="#5f6669" stroke-width="5"/></g><circle cx="300" cy="338" r="15" fill="#eda25e"/><circle cx="361" cy="375" r="22" fill="#c8642d"/><circle cx="422" cy="360" r="18" fill="#7c3516"/><circle cx="483" cy="345" r="25" fill="#f6c667"/><circle cx="544" cy="382" r="21" fill="#eda25e"/><circle cx="605" cy="367" r="17" fill="#c8642d"/><circle cx="666" cy="352" r="24" fill="#7c3516"/><circle cx="327" cy="389" r="20" fill="#f6c667"/><circle cx="388" cy="374" r="16" fill="#eda25e"/><circle cx="449" cy="359" r="23" fill="#c8642d"/><circle cx="510" cy="344" r="19" fill="#7c3516"/><circle cx="571" cy="381" r="15" fill="#f6c667"/><circle cx="632" cy="366" r="22" fill="#eda25e"/><circle cx="693" cy="351" r="18" fill="#c8642d"/><circle cx="354" cy="388" r="25" fill="#7c3516"/><circle cx="415" cy="373" r="21" fill="#f6c667"/><circle cx="476" cy="358" r="17" fill="#eda25e"/><circle cx="537" cy="343" r="24" fill="#c8642d"/><circle cx="598" cy="380" r="20" fill="#7c3516"/><circle cx="659" cy="365" r="16" fill="#f6c667"/><circle cx="320" cy="350" r="23" fill="#eda25e"/><circle cx="381" cy="387" r="19" fill="#c8642d"/><circle cx="442" cy="372" r="15" fill="#7c3516"/><circle cx="503" cy="357" r="22" fill="#f6c667"/><circle cx="564" cy="342" r="18" fill="#eda25e"/><circle cx="625" cy="379" r="25" fill="#c8642d"/><circle cx="686" cy="364" r="21" fill="#7c3516"/><circle cx="347" cy="349" r="17" fill="#f6c667"/><circle cx="408" cy="386" r="24" fill="#eda25e"/><circle cx="469" cy="371" r="20" fill="#c8642d"/><circle cx="530" cy="356" r="16" fill="#7c3516"/><circle cx="591" cy="341" r="23" fill="#f6c667"/><circle cx="652" cy="378" r="19" fill="#eda25e"/><circle cx="313" cy="363" r="15" fill="#c8642d"/>
+ <g transform="translate(652 128) rotate(18)"><path d="M0-4C-10-30-34-34-38-22C-36-10-18-2 0 0ZM4-4C14-32 38-34 42-22C38-8 20 0 4 0Z" fill="#f4e7b8" opacity=".75"/><ellipse cy="8" cx="2" rx="9" ry="16" fill="#120a07" stroke="#f4e7b8" stroke-width="2"/><circle cx="2" cy="-10" r="7" fill="#c8471f"/></g></svg>
+<figcaption>The handle is a little short. Notice who else is in the room.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 13 of 41, the Norse myth of Loki, Brokk and the hammer</p>
+<h1>Don’t Stop the Bellows</h1>
+<p class="lead">Four new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="bride.html">Story 12: The Bride Wore Boots</a><a href="wall.html">Story 14: This Is the Wall</a></nav>
+<article id="story">
+<p>Pump. That’s it. Down and up. Don’t look at me, look at the fire.</p>
+<p>You want to know about the eye. Everybody does. I’ll tell you while you work, and if you stop pumping, I’ll stop talking.</p>
+<p>There’s a woman in Asgard called Sif. She’s married to Thor. She had yellow hair, down to the belt. One night Loki cut it off while she was asleep. All of it. I’ve never heard a <button class="term" data-w="plausible">plausible</button> reason.</p>
+<p>Keep it steady.</p>
+<p>Thor took him by the throat and gave him a choice. It was <button class="term" data-w="restitution">restitution</button>, or it was every bone he had, one at a time. So Loki came running down here under the hill, to the sons of Ivaldi, and he begged.</p>
+<p>They’re good smiths. I’ll say that. They spun him a head of hair out of gold, so fine that it moved when you breathed on it. You talk about <button class="term" data-w="verisimilitude">verisimilitude</button>. They laid it on her head and it took root, and it grew. And since the fire was hot, they made him a ship that folds up small enough for your pocket, and a spear that never misses.</p>
+<p>That should have been the end. He’d paid what he owed. But he was pleased with himself. He was walking about with that spear on his shoulder, showing it to people, and he showed it to me.</p>
+<p>“There’s nobody living who could match this,” he said.</p>
+<p>“My brother could,” I said.</p>
+<p>“I’ll bet you my head he couldn’t.”</p>
+<p>Remember that he said head.</p>
+<h2>The boar</h2>
+<p>My brother is called Eitri. He doesn’t talk. He put a pigskin in the fire, and he gave me the bellows. “Don’t stop,” he said, and he went out.</p>
+<p>I pumped. A fly came in. It sat down on my hand, here, and it bit.</p>
+<p>I’ve thought a good deal about that fly. You’d expect something more <button class="term" data-w="sophisticated">sophisticated</button> from a god. But I have seen clever traps, and you can take a clever trap apart. What do you do about a fly, with both your hands full?</p>
+<p>I didn’t stop. Eitri came back and took out a boar with bristles of gold. It shines so hard that it can run all night and never lose the road.</p>
+<h2>The ring</h2>
+<p>He put in gold. “Don’t stop,” he said. Out he went.</p>
+<p>The fly came back and bit me on the neck. It bit twice as hard.</p>
+<p>I didn’t stop. Eitri took out an arm ring. Every ninth night, eight more drip off it, and each is as heavy as the first.</p>
+<p>You’re slowing. Down and up.</p>
+<h2>The hammer</h2>
+<p>He put in iron. He stood and looked at it for a while. “If you stop this time,” he said, “it’s spoiled.” Out he went.</p>
+<p>This time it was the eyelid. It bit down and it held on, and the blood ran in, and I couldn’t see the fire. I couldn’t see my hands. So I took one off the bellows. One. I wiped it across my face, like that, and I put it back.</p>
+<p>It took about a breath. That’s how <button class="term" data-w="tenuous">tenuous</button> good work is, while it’s still in the fire.</p>
+<p>Eitri looked at it for a long time before he took it out. It was a hammer. It won’t ever break. You can throw it at anything, and it’ll hit, and come home to your hand. And the handle’s too short.</p>
+<p>He didn’t say a word about it. He never has.</p>
+<p>I’ve heard it called <button class="term" data-w="sabotage">sabotage</button>, and so it was. But he was only a fly. The hand was mine.</p>
+<h2>The judges</h2>
+<p>There were three of them, Odin and Thor and Frey. I wouldn’t call them <button class="term" data-w="impartial">impartial</button>. They were all getting presents. But they were getting presents from both sides, so I suppose it came out even.</p>
+<p>I gave Odin the ring, and Frey the boar, and I gave Thor the hammer. I told him about the handle. I don’t hide bad work. “It’s short,” I said, “and that’s my doing and not my brother’s.”</p>
+<p>He picked it up. He swung it, once, not hard. He had the look of a man who has been lonely and has just met somebody.</p>
+<p>They said there was nothing in the house worth half as much. With that hammer, they said, the giants would never get in. They said I’d won.</p>
+<p>So I asked for the head.</p>
+<p>He offered me gold. I said no. He said, “Catch me, then,” and he was gone. He has shoes that run on air. But Thor went and fetched him back for me, and was glad to do it.</p>
+<p>I had the knife out. And Loki smiled.</p>
+<p>“The head’s yours,” he said. “I <button class="term" data-w="stipulate">stipulated</button> that, and I won’t deny it. But nobody said one word about the neck. You can’t touch the neck.”</p>
+<p>The judges looked at each other. They nodded. It was a <button class="term" data-w="loophole">loophole</button>, and he’d walked through it with his hands in his pockets.</p>
+<p>I have turned that over on a good many nights. A bargain’s a thing you make, the same as a hammer. He’d left the gap in it on the day we shook hands, and I didn’t check the work. That’s all a <button class="term" data-w="loophole">loophole</button> is. It’s bad work that somebody did on purpose.</p>
+<p>Well. If the head was mine, then so was the mouth. I took my brother’s awl and a strip of leather, and I sewed his lips shut.</p>
+<p>People laugh at that part. You can stop smiling. He didn’t make a sound. He looked at me over the thread the whole time, and I knew what he was thinking of, because I was thinking of it too. It was my hand, coming off the bellows.</p>
+<p>He tore the stitches out after. They tell me he has scars.</p>
+<p>There are <button class="term" data-w="sophisticated">sophisticated</button> people in Asgard who’ll say it’s nothing, an inch of handle. They aren’t the ones who’ll be holding it. The giants are still out there. One day it’s going to come down to that inch, and there’s no <button class="term" data-w="restitution">restitution</button> I can make for it. Who would I pay?</p>
+<p>I’ll say this for <button class="term" data-w="sabotage">sabotage</button>. It only ever works on somebody who’s nearly finished.</p>
+<p>So that’s the eye. It healed. I see well enough.</p>
+<p>I can see you, for a start.</p>
+<p>You’ve stopped.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The four new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li aria-current="page">Don’t Stop the Bellows<small>you are here</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>, in the part called <em>Skaldskaparmal</em>. From it: Sif’s hair, the sons of Ivaldi, the bet, the three bites, the short handle, the three judges, the neck, and the awl. The brother is called Sindri in some copies.</p>
+<p class="note">Made up here: the apprentice, Brokk’s way of talking, and his guilt. Snorri only says that a fly did it. That it was Loki is what nearly everyone has understood ever since.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "restitution": [ "res-tih-TOO-shun", "noun", "Giving back what was taken, or paying for the damage.", [ "Loki has to pay for the damage.", "Nothing he does can make up for it." ], "Compare <em>retribution</em>, which is punishment. This one puts things right."
+ ],
+ "sophisticated": [ "suh-FIS-tih-kay-tid", "adjective", "Clever and complicated. Of a person, it means worldly and refined.", [ "You’d expect a cleverer trick.", "He means refined people who don’t do heavy work." ], "From Greek <em>sophos</em>, wise."
+ ],
+ "sabotage": [ "SAB-uh-tahzh", "noun or verb", "Secret damage done on purpose, to make something fail.", [ "The fly was there to ruin the work.", "Ruining something works best at the last moment." ], "From French <em>sabot</em>, a wooden shoe. The word first meant clumsy work."
+ ],
+ "loophole": [ "LOOP-hohl", "noun", "A gap in a rule or an agreement that lets someone get around it.", [ "The bet forgot to mention the neck.", "It’s a gap left in a bargain." ], "A loophole was once a narrow slit in a castle wall."
+ ],
+ "plausible": [ "PLAW-zuh-bul", "adjective", "Easy to believe. It could be true, but it isn’t proven.", [ "Nobody has given him a reason he can believe." ], "From the same Latin word as <em>applaud</em>. It once meant worth clapping for."
+ ],
+ "verisimilitude": [ "ver-ih-sih-MIL-ih-tood", "noun", "The quality of seeming real or true.", [ "The gold hair seems completely real." ], "Latin <em>verus</em>, true, and <em>similis</em>, like."
+ ],
+ "tenuous": [ "TEN-yoo-us", "adjective", "Very weak or thin, and likely to give way.", [ "Work in the fire can be lost in a moment." ], "From Latin <em>tenuis</em>, thin."
+ ],
+ "impartial": [ "im-PAR-shul", "adjective", "Fair, and not on anyone’s side.", [ "Judges who get presents aren’t neutral." ], "<em>Im</em> means not, and being <em>partial</em> means favoring one side."
+ ],
+ "stipulate": [ "STIP-yoo-layt", "verb", "To state exactly what must be done as part of an agreement.", [ "Loki agrees that his head was part of the deal." ], "From a Latin word for making a firm deal."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"plausible":"The Queen Who Checked","verisimilitude":"The Perfect Woman Has Some Notes","tenuous":"The Boy Who Wanted Proof","impartial":"The King Who Got His Wish","stipulate":"Live from the Footrace"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "restitution",
+  "t": "After her dog dug up the neighbor’s roses, Maya bought new bushes and planted them herself. She felt that ______ mattered more than an apology.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "silence",
+   "restitution",
+   "sympathy",
+   "revenge"
+  ],
+  "a": 1,
+  "y": "She replaced what was ruined."
+ },
+ {
+  "w": "loophole",
+  "t": "It was a <u>loophole</u>, and he’d walked through it with his hands in his pockets.",
+  "s": "As used in the text, what does the word “loophole” most nearly mean?",
+  "o": [
+   "Hole in a fence",
+   "Kind of joke",
+   "Trap for thieves",
+   "Gap in an agreement"
+  ],
+  "a": 3,
+  "y": "The bet said head and never said neck."
+ },
+ {
+  "w": "sabotage",
+  "t": "The engines had been checked at noon. By two o’clock someone had poured sand into both of them. This was no accident, the captain said. It was ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "sabotage",
+   "maintenance",
+   "bad luck",
+   "carelessness"
+  ],
+  "a": 0,
+  "y": "Sand doesn’t get into two engines by itself. It was done on purpose."
+ },
+ {
+  "w": "sophisticated",
+  "t": "You’d expect something more <u>sophisticated</u> from a god. But I have seen clever traps, and you can take a clever trap apart.",
+  "s": "As used in the text, what does the word “sophisticated” most nearly mean?",
+  "o": [
+   "Honest",
+   "Beautiful",
+   "Complicated",
+   "Powerful"
+  ],
+  "a": 2,
+  "y": "He sets the simple fly against clever traps."
+ },
+ {
+  "w": "tenuous",
+  "t": "It took about a breath. That’s how <u>tenuous</u> good work is, while it’s still in the fire.",
+  "s": "As used in the text, what does the word “tenuous” most nearly mean?",
+  "o": [
+   "Fragile",
+   "Hot",
+   "Quick",
+   "Secret"
+  ],
+  "a": 0,
+  "y": "One breath was enough to spoil it. This word came from the story of Phaethon."
+ },
+ {
+  "w": "sabotage",
+  "t": "I’ve heard it called <u>sabotage</u>, and so it was. But he was only a fly. The hand was mine.",
+  "s": "As used in the text, what does the word “sabotage” most nearly mean?",
+  "o": [
+   "A clever joke",
+   "An honest mistake",
+   "A fair contest",
+   "Deliberate damage"
+  ],
+  "a": 3,
+  "y": "Loki became a fly in order to ruin the work."
+ },
+ {
+  "w": "impartial",
+  "t": "I wouldn’t call them <u>impartial</u>. They were all getting presents.",
+  "s": "As used in the text, what does the word “impartial” most nearly mean?",
+  "o": [
+   "Patient",
+   "Wealthy",
+   "Neutral",
+   "Intelligent"
+  ],
+  "a": 2,
+  "y": "A judge who is getting a present has a reason to pick a side. This word came from the story of Midas."
+ },
+ {
+  "w": "loophole",
+  "t": "The museum’s rule said that visitors must not touch the statues with their hands. One boy found a ______ in it and used his elbow.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "reason",
+   "loophole",
+   "reward",
+   "warning"
+  ],
+  "a": 1,
+  "y": "The rule only said hands, so there was a gap."
+ }
+];
+const KEY='vocab-treasures-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','treasures')}catch(e){}</script>
+</body>
+</html>

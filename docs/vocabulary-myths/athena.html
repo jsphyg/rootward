@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>By One Vote · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Athena, Poseidon and the naming of Athens. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A clay jar on a rock with black and white pebbles beside it, a young olive tree and a crack with sea water rising in it"><rect width="1000" height="430" fill="#e0a56a"/><circle cx="840" cy="90" r="50" fill="#fff1b8"/><path d="M0 250C140 226 260 246 400 236S760 220 1000 244V430H0Z" fill="#c8784a"/><g fill="#f4e7b8"><path d="M40 210h60v40H40zM116 196h54v52h-54zM190 214h70v32h-70zM276 200h46v44h-46z"/></g><g fill="#a5481f"><path d="M34 212l36-22 36 22zM110 198l33-24 33 24zM184 216l41-22 41 22zM270 202l29-22 29 22z"/></g><path d="M860 236q70-14 140 0v14H860z" fill="#4a9ab0"/>
+ <path d="M0 340C180 312 420 330 600 322S880 326 1000 316V430H0Z" fill="#8d7b66"/><path d="M0 340C180 312 420 330 600 322S880 326 1000 316" stroke="#cbb899" stroke-width="8" fill="none"/>
+ <path d="M130 326l30 34-24 24 44 46h70l-40-50 22-22-34-38z" fill="#2c665f"/><path d="M150 350q30-14 56 2l-8 18q-26-10-44 2z" fill="#86c9bd"/><path d="M170 330q-6-40 8-62M190 330q4-46 26-64" stroke="#86c9bd" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M400 330q10-50-4-96 4-20 0-36M398 260q-26-16-40-44M396 240q26-20 34-48" stroke="#6e4a30" stroke-width="9" fill="none" stroke-linecap="round"/><g fill="#8fa678"><ellipse cx="350" cy="206" rx="20" ry="8" transform="rotate(0 350 206)"/><ellipse cx="338" cy="190" rx="20" ry="8" transform="rotate(47 338 190)"/><ellipse cx="364" cy="182" rx="20" ry="8" transform="rotate(94 364 182)"/><ellipse cx="388" cy="160" rx="20" ry="8" transform="rotate(141 388 160)"/><ellipse cx="408" cy="150" rx="20" ry="8" transform="rotate(8 408 150)"/><ellipse cx="428" cy="168" rx="20" ry="8" transform="rotate(55 428 168)"/><ellipse cx="446" cy="180" rx="20" ry="8" transform="rotate(102 446 180)"/><ellipse cx="430" cy="200" rx="20" ry="8" transform="rotate(149 430 200)"/><ellipse cx="372" cy="212" rx="20" ry="8" transform="rotate(16 372 212)"/><ellipse cx="404" cy="184" rx="20" ry="8" transform="rotate(63 404 184)"/><ellipse cx="384" cy="190" rx="20" ry="8" transform="rotate(110 384 190)"/><ellipse cx="420" cy="140" rx="20" ry="8" transform="rotate(157 420 140)"/><ellipse cx="356" cy="226" rx="20" ry="8" transform="rotate(24 356 226)"/><ellipse cx="442" cy="206" rx="20" ry="8" transform="rotate(71 442 206)"/><ellipse cx="390" cy="136" rx="20" ry="8" transform="rotate(118 390 136)"/></g><g fill="#3f4a35"><circle cx="372" cy="200" r="5"/><circle cx="420" cy="188" r="5"/><circle cx="398" cy="170" r="5"/></g>
+ <path d="M520 396C470 360 476 300 512 280L510 256h52l-2 24c36 20 42 80-8 116Z" fill="#a5481f"/><path d="M504 250h64v14h-64z" fill="#7c2f12"/><path d="M484 326h106M486 340h102" stroke="#2b1710" stroke-width="5"/><path d="M490 333l10-7 10 7 10-7 10 7 10-7 10 7 10-7 10 7 10-7 6 7" stroke="#2b1710" stroke-width="3" fill="none"/><ellipse cx="606" cy="378" rx="14" ry="9" fill="#f4ecd6"/><ellipse cx="640" cy="390" rx="14" ry="9" fill="#1b110c"/><ellipse cx="672" cy="376" rx="14" ry="9" fill="#f4ecd6"/><ellipse cx="704" cy="392" rx="14" ry="9" fill="#1b110c"/><ellipse cx="590" cy="398" rx="14" ry="9" fill="#1b110c"/><ellipse cx="654" cy="404" rx="14" ry="9" fill="#f4ecd6"/><ellipse cx="736" cy="380" rx="14" ry="9" fill="#f4ecd6"/><ellipse cx="624" cy="408" rx="14" ry="9" fill="#1b110c"/><ellipse cx="770" cy="396" rx="14" ry="9" fill="#f4ecd6"/></svg>
+<figcaption>One jar, two gifts. Count the pebbles if you like.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 28 of 41, the Greek myth of Athena, Poseidon and the naming of Athens</p>
+<h1>By One Vote</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="shares.html">Story 27: Minutes of a Family Meeting</a><a href="twins.html">Story 29: None of Us Let Her In</a></nav>
+<article id="story">
+<p>Ianthe’s job was to carry the jar.</p>
+<p>It was a plain clay jar with a narrow neck. Every grown person in the city was going to walk past it and drop in a pebble: a black one for Poseidon, a white one for Athena. She was twelve, too young to vote, so King Cecrops had decided that she could be trusted with it.</p>
+<p>“Don’t shake it,” he told her. He was a kind king. He was a man down to the belt and a snake after that, and you stopped noticing in about a week.</p>
+<p>The city didn’t have a name yet. That was the point of the whole thing. Two gods wanted to be its <button class="term" data-w="patron">patron</button>, and look after it, and have it named after them, and the people were to choose.</p>
+<h2>Two gifts</h2>
+<p>They all climbed up the big rock in the middle of town to see the gods make their offers.</p>
+<p>Poseidon went first. He lifted his trident in both hands and brought it down, and the rock cracked like a plate. Up through the crack came water, bright and roaring. Everyone screamed, and then everyone cheered. In a dry town, on the hottest day of the year, there was a spring!</p>
+<p>Ianthe’s father got there first. He filled both hands and drank, and his face changed.</p>
+<p>“It’s salt,” he said.</p>
+<p>“It’s the <em>sea</em>,” said Poseidon. “I’m giving you the sea. You’ll have ships. You’ll have harbors from here to Egypt. Nobody will ever dare to attack you.”</p>
+<p>Then Athena knelt down. She made a hole in the ground with the end of her spear, about as deep as a hand, and put something in it, and filled it up again. She waited. A gray little tree came up. It wasn’t much taller than Ianthe.</p>
+<p>“What does it do?” somebody called out.</p>
+<p>“Give it a few years,” said Athena.</p>
+<h2>The argument</h2>
+<p>It went on for three days, and it went on everywhere, over walls and down wells.</p>
+<p>The sailors were for Poseidon. So were the young men, and anyone who had enjoyed the noise. Their loudest <button class="term" data-w="proponent">proponent</button> was a captain named Lykos. He had a scar and an enormous voice, and he stood on a cart. “Do you want to be <em>farmers</em>?” he shouted. “That’s a stick! He split a mountain, and she gave us a <em>stick</em>!”</p>
+<p>Ianthe’s grandmother was sitting on her doorstep, shelling beans. She was the best <button class="term" data-w="advocate">advocate</button> that Athena had, though she never raised her voice, and people had to come over and stand quite near her in order to disagree.</p>
+<p>“It’s an olive,” she said. “I had one when I was a girl. You can eat the fruit. You can press it, and you’ve got oil, and that’s your cooking and your lamps and your soap. When it’s old you can burn it, and it’ll grow again from the root. You can sell what you don’t need. It wants hardly any water.” She split a pod with her thumb. “I’m only being <button class="term" data-w="pragmatic">pragmatic</button>. What does the other one do? You can’t drink it.”</p>
+<p>“You can sail on it,” said Lykos.</p>
+<p>“It was already there,” said Ianthe’s grandmother. “It’s a mile and a half down that road. I’ve seen it.”</p>
+<p>Some people laughed, and he went red. But he got down off his cart, and he sat on the step, and Ianthe saw that he was not a stupid man at all.</p>
+<p>“You <button class="term" data-w="underestimate">underestimate</button> him,” he said, lower. “It’s not about the water. He’s the <em>sea</em>, Mother. I’ve been out on it. If we say no to him, what do you think he’ll do?”</p>
+<p>She went on with her beans for a while.</p>
+<p>“I think that you’re right to be afraid,” she said. “I’m afraid too. But if you choose somebody to look after your house because you’re frightened of him, you’ll be frightened in your own house forever.”</p>
+<p>Ianthe had stopped pretending that she was only passing.</p>
+<h2>The vote</h2>
+<p>The king had hoped for a <button class="term" data-w="consensus">consensus</button>. He had thought that if they talked for long enough, they would all come round to one opinion, and there’d be no need to count. On the third evening he listened to the shouting for a minute or two, and he sent for the pebbles.</p>
+<p>In that city, in those days, everybody voted. Men did, and women did. They lined up in the square at dawn, and Ianthe held the jar.</p>
+<p>She wasn’t supposed to look. But you can’t help hearing. After the first hundred or so, she noticed something. Whenever a man came by, there was a hard little click, and it was a black one. When a woman came by, it was white. It went on like that all morning, husbands and wives, brothers and sisters, click, click. There wasn’t any <button class="term" data-w="consensus">consensus</button> in it at all. It was as if a line had been ruled down the middle of the town.</p>
+<p>Her father dropped in a black one. Her mother dropped in a white one. They held hands going home.</p>
+<p>The king tipped the pebbles out onto a cloth and put them into two rows, side by side, a black and a white, a black and a white. It took until noon. He got to the end, and there was one left over.</p>
+<p>It was white.</p>
+<p>So the city was called Athens, and it had won its <button class="term" data-w="patron">patron</button> by one vote.</p>
+<h2>The water</h2>
+<p>Lykos had been right too.</p>
+<p>The sea came up that night. It came over the harbor wall, over the road and across the low fields to the west, and it didn’t stop at the first row of houses. It was a <button class="term" data-w="cataclysm">cataclysm</button> such as nobody living had seen. They carried the children up on the rock and sat there in the dark, listening to it. Ianthe still had hold of the jar. In the middle of the night, the captain came wading out of the black water with her grandmother on his back.</p>
+<p>“She made me go back for the beans,” he said.</p>
+<p>In the morning the men met by themselves. The plain was under water, and Poseidon was still angry, and somebody was going to have to pay for it. They argued for a while about what would be <button class="term" data-w="equitable">equitable</button>. In the end they decided that it was the women’s fault, as there had been one more of them. From now on, they said, no woman in Athens would vote. Poseidon would like that. The water would go down.</p>
+<p>And it did go down.</p>
+<p>Ianthe’s father came home and told them. He didn’t look at her mother when he said it.</p>
+<p>“So we chose right,” said her mother slowly, “and we won, and that’s what it cost.”</p>
+<p>“It was the <button class="term" data-w="pragmatic">pragmatic</button> thing,” said her father. “They had to give him something.”</p>
+<p>“They did,” said her grandmother. “I notice that they didn’t give him anything of theirs.”</p>
+<h2>The tree</h2>
+<p>It took a week for the ground to dry. The salt had killed most things. When they climbed up on the rock, though, the gray little tree was standing there in the sun, with a crab at the foot of it, perfectly well.</p>
+<p>People had started to take cuttings. There’s a trick to it. You have to <button class="term" data-w="cultivate">cultivate</button> an olive for years before you get anything back, watering it and pruning it and keeping the goats off, and most of the people who do it are doing it for somebody else. Lykos, of all people, turned out to have the hands for it. He became quite a <button class="term" data-w="proponent">proponent</button> of olives. He could go on about them all evening.</p>
+<p>Ianthe’s grandmother picked out a cutting, looked it over, and handed it to her.</p>
+<p>“How long till there’s olives?” said Ianthe.</p>
+<p>“About the time you’re grown.”</p>
+<p>They dug the hole together. The jar was standing in the kitchen, where nobody had come to collect it. Ianthe had kept it, and she’d kept the pebble too, the last one, the one left over. She had it in her pocket.</p>
+<p>“I’ll still be here,” said Ianthe, pressing the earth down around the stem. “I’ll remember what we did. Somebody ought to be an <button class="term" data-w="advocate">advocate</button> for it.”</p>
+<p>“Write it on something,” said her grandmother. “And <button class="term" data-w="cultivate">cultivate</button> a loud voice. I never did, and I’ve been sorry.”</p>
+<p>It has taken root very well, that tree. In the spring Ianthe brought the jar out of the kitchen and used it for the watering.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li aria-current="page">By One Vote<small>you are here</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The contest, the trident, the salt spring and the olive tree are in several old writers. In most of them the twelve gods or King Cecrops decide. The vote, with every man on one side and every woman on the other, is in the Roman writer Varro, as Saint Augustine reports it. So are the one extra woman, the flood, and women losing the vote afterward as a way to calm the god.</p>
+<p class="note">Women in the real Athens could not vote. This was one of the stories told to explain it.</p>
+<p class="note">Made up here: Ianthe, her family, Lykos, the jar and the pebbles.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "patron": [ "PAY-trun", "noun", "A person or a god who protects and supports someone or something.", [ "The city wants a god to look after it.", "Athena is its protector now." ], "From Latin <em>pater</em>, father. Regular customers are called patrons too."
+ ],
+ "proponent": [ "pruh-POH-nunt", "noun", "A person who argues in favor of something.", [ "He argues for Poseidon.", "He argues for olives now." ], "It shares <em>pro</em>, for, with <em>pros and cons</em>. An <em>opponent</em> is against."
+ ],
+ "advocate": [ "AD-vuh-kut", "noun or verb", "Someone who speaks up for a person or an idea. To advocate is to speak up for it.", [ "She speaks up for Athena.", "Ianthe will speak up for what they did." ], "From Latin <em>vocare</em>, to call, like <em>vocal</em>."
+ ],
+ "pragmatic": [ "prag-MAT-ik", "adjective", "Practical, more interested in what works than in ideas.", [ "She only asks what works.", "Her father says that it was practical." ], "From Greek <em>pragma</em>, a thing done."
+ ],
+ "consensus": [ "kun-SEN-sus", "noun", "Agreement among everyone, or nearly everyone.", [ "The king wanted everyone to agree.", "The town was split in two." ], "From Latin for feeling together. Compare <em>dissent</em>, feeling apart."
+ ],
+ "cultivate": [ "KUL-tih-vayt", "verb", "To grow plants with care, or to develop something slowly, such as a skill.", [ "Olives need years of care.", "Her grandmother wants her to work on her voice." ], "It shares a root with <em>agriculture</em>."
+ ],
+ "underestimate": [ "un-dur-ES-tih-mayt", "verb", "To think that someone or something is smaller, weaker or easier than it really is.", [ "He thinks that she isn’t afraid enough." ], "Your <em>estimate</em> came in <em>under</em>."
+ ],
+ "cataclysm": [ "KAT-uh-kliz-um", "noun", "A sudden, enormous disaster.", [ "The flood was a huge disaster." ], "From Greek for a flood that washes everything away."
+ ],
+ "equitable": [ "EK-wih-tuh-bul", "adjective", "Fair to everyone involved.", [ "They argue about what would be fair." ], "It shares <em>equi</em> with <em>equal</em>. An equitable share suits each person."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"underestimate":"Now That You Are Outside","cataclysm":"The Goat Who Played for the Dragon","equitable":"Minutes of a Family Meeting"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "patron",
+  "t": "Two gods wanted to be its <u>patron</u>, and look after it, and have it named after them.",
+  "s": "As used in the text, what does the word “patron” most nearly mean?",
+  "o": [
+   "Builder",
+   "Prisoner",
+   "Protector",
+   "Judge"
+  ],
+  "a": 2,
+  "y": "The next words explain it: look after it."
+ },
+ {
+  "w": "consensus",
+  "t": "After six hours the jury still had not reached a ______. Ten members were sure, one was not, and one was asleep.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "consensus",
+   "patron",
+   "grievance",
+   "loophole"
+  ],
+  "a": 0,
+  "y": "They don’t all agree yet."
+ },
+ {
+  "w": "pragmatic",
+  "t": "“I’m only being <u>pragmatic</u>. What does the other one do?”",
+  "s": "As used in the text, what does the word “pragmatic” most nearly mean?",
+  "o": [
+   "Stubborn",
+   "Polite",
+   "Funny",
+   "Practical"
+  ],
+  "a": 3,
+  "y": "She is asking which gift is more use."
+ },
+ {
+  "w": "advocate",
+  "t": "Dr. Reyes has spent thirty years as an ______ for the blind. She has written to every mayor in the state about the noise that crosswalks should make.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "intermediary",
+   "advocate",
+   "artisan",
+   "opponent"
+  ],
+  "a": 1,
+  "y": "She speaks up for them."
+ },
+ {
+  "w": "proponent",
+  "t": "Their loudest <u>proponent</u> was a captain named Lykos.",
+  "s": "As used in the text, what does the word “proponent” most nearly mean?",
+  "o": [
+   "Supporter",
+   "Victim",
+   "Teacher",
+   "Enemy"
+  ],
+  "a": 0,
+  "y": "He stands on a cart and argues for Poseidon."
+ },
+ {
+  "w": "cultivate",
+  "t": "You have to <u>cultivate</u> an olive for years before you get anything back.",
+  "s": "As used in the text, what does the word “cultivate” most nearly mean?",
+  "o": [
+   "Wait beside",
+   "Hide from the sun",
+   "Tend with care",
+   "Pay for"
+  ],
+  "a": 2,
+  "y": "It means watering it, pruning it and keeping the goats off."
+ },
+ {
+  "w": "underestimate",
+  "t": "“You <u>underestimate</u> him,” he said, lower.",
+  "s": "As used in the text, what does the word “underestimate” most nearly mean?",
+  "o": [
+   "Speak too loudly to",
+   "Think too little of",
+   "Expect too much of",
+   "Remind me of"
+  ],
+  "a": 1,
+  "y": "He thinks that she doesn’t see how dangerous Poseidon is. This word came from the story of Utgard-Loki."
+ },
+ {
+  "w": "cataclysm",
+  "t": "It was a <u>cataclysm</u> such as nobody living had seen.",
+  "s": "As used in the text, what does the word “cataclysm” most nearly mean?",
+  "o": [
+   "Happy accident",
+   "Fair result",
+   "Heavy rain",
+   "Terrible disaster"
+  ],
+  "a": 3,
+  "y": "The sea came over the walls at night. This word came from the story of Typhon."
+ }
+];
+const KEY='vocab-athena-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','athena')}catch(e){}</script>
+</body>
+</html>

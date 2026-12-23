@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Word for It · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Idunn and the stolen apples. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A golden apple in an open wooden box, with swallows flying away above a dark roof"><rect width="1000" height="430" fill="#8f4a22"/><circle cx="700" cy="110" r="170" fill="#eda25e" opacity=".22"/><path transform="translate(640 60) scale(1)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(700 96) scale(0.8)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(748 60) scale(0.7)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(600 110) scale(0.75)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(790 110) scale(0.55)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(690 36) scale(0.6)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path transform="translate(830 76) scale(0.45)" d="M0 6C-16-14-38-16-52-6C-34-6-20 4-12 14L-22 34L0 20L20 36L10 14C22 4 38-4 54-2C42-16 16-14 0 6Z" fill="#1b110c"/><path d="M0 260L250 150L470 260V430H0Z" fill="#3a2014"/><path d="M-10 268L250 148L486 268" fill="none" stroke="#241811" stroke-width="16"/><rect y="330" width="1000" height="100" fill="#241811"/>
+ <g transform="translate(500 300)"><path d="M-110-8L-86-92H106L110-8Z" fill="#6e4327"/><path d="M-96-14L-76-82H94L97-14Z" fill="#4a2818"/><path d="M-118 0H118V74Q118 84 108 84H-108Q-118 84-118 74Z" fill="#a5683d"/><path d="M-118 0H118V14H-118Z" fill="#c08250"/><path d="M-60 48q20-20 40 0t40 0 40 0" stroke="#6e4327" stroke-width="5" fill="none"/>
+ <circle cy="-22" r="62" fill="#f6c667" opacity=".16"/><path d="M0-52C-26-64-46-46-44-20C-42 0-30 8-16 2C-6-2 6-2 16 2C30 8 42 0 44-20C46-46 26-64 0-52Z" fill="#f6c667"/><path d="M-28-38q-10 12-6 26" stroke="#fff3cf" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M0-52q0-16 8-24" stroke="#5b2c17" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M6-66q22-14 34 0q-16 12-34 0" fill="#86c9bd"/><path d="M-118 0H118V14H-118Z" fill="#c08250"/></g></svg>
+<figcaption>Autumn. Notice which way the birds are going.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 15 of 41, the Norse myth of Idunn and the stolen apples</p>
+<h1>The Word for It</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Six older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="wall.html">Story 14: This Is the Wall</a><a href="skadi.html">Story 16: Nine Nights and Nine Nights</a></nav>
+<article id="story">
+<p>My name is Bragi. I am the god of poets. I used to know all the words there are, and some of them have gone.</p>
+<p>I’ve been told to write this down while I can. The words go the way that swallows go. You never see it happen. You look up one morning, and the roof is bare. The simplest things <button class="term" data-w="stymie">stymie</button> me. Today it was a button.</p>
+<p>My wife is called Idunn. I haven’t lost that one.</p>
+<h2>What she kept in the box</h2>
+<p>She keeps the apples. They’re in a box made of ash wood. When one of us begins to feel his years, he goes to her, and she lifts the lid. They <button class="term" data-w="rejuvenate">rejuvenate</button> us. That is all that anyone ever says about them.</p>
+<p>I have made a great many verses about her hands. I never made one about the apples. We took them the way you take bread. There’s a word for a thing that you can’t do without. It’s a long one. I had it this morning.</p>
+<h2>The day she went out</h2>
+<p>One day in the autumn she went for a walk with Loki, and she didn’t come back.</p>
+<p>Heimdall saw them go through the gate, and two others were able to <button class="term" data-w="corroborate">corroborate</button> it. She had the box under her arm. Loki was talking. He had told her that there was a tree in the forest with better apples than hers, and that she ought to bring hers along, to compare. She would have liked that. She would have wanted to see.</p>
+<p>At first it was only <button class="term" data-w="inexplicable">inexplicable</button>. That was what we said to each other. It was <button class="term" data-w="inexplicable">inexplicable</button>, and she’d be home for supper.</p>
+<h2>What happened to us</h2>
+<p>It started with the knees. Thor sat down on the stairs, halfway up, as if he had meant to. Freyja asked us not to light the lamps. Odin came to dinner with his cloak on inside out, and we all saw it, and nobody knew whether to say.</p>
+<p>I had always supposed that being young was what we <em>were</em>. It was only something that we were given, out of a box, by somebody we forgot to thank. We were as <button class="term" data-w="transient">transient</button> as anyone. We just hadn’t had to notice.</p>
+<p>I would walk into a room and stand there. I would look at her chair.</p>
+<p>One night I tried to make a <button class="term" data-w="lament">lament</button> for her. I got as far as her name. I sat with the harp on my knees, waiting for the next word, until it was light outside.</p>
+<h2>The meeting</h2>
+<p>They called a meeting. It took a long time, because we had to keep stopping.</p>
+<p>Somebody asked who had seen her last, and somebody said. Then all of the old heads turned around, one after another, and there was the <button class="term" data-w="culprit">culprit</button>, sitting next to the door. I had wanted a <button class="term" data-w="culprit">culprit</button> for weeks. I had thought of the things that I would say to him. His hair was as white as mine.</p>
+<p>He told us about an eagle. It had caught him out on the moors and dragged him over the rocks until he thought that his arms would come off. The eagle was a giant, and the giant was Thjazi. <em>Swear that you’ll bring me Idunn,</em> it said, <em>or I’ll never put you down.</em></p>
+<p>“So you can’t blame me,” said Loki. “I was <button class="term" data-w="coerce">coerced</button>.”</p>
+<p>“Up there you were <button class="term" data-w="coerce">coerced</button>,” said Odin. “Then you came home. You sat at this table every night, and you watched us get old, and you passed the salt.”</p>
+<p>He had no answer to that. I remember it, because it was the first time.</p>
+<p>They gave him Freyja’s falcon coat and told him to go and get her.</p>
+<h2>The top of the wall</h2>
+<p>I wasn’t much use by then. They had me sit on top of the wall, because I could sit. They had piled up wood shavings along the bottom, all the way down. They gave me a stick with fire on the end. It was my job to drop it when somebody shouted.</p>
+<p>So I saw them come.</p>
+<p>There was a speck over the sea, and it was a falcon. It flew badly. It had something shut in its claws, no bigger than a nut, and it was coming straight at us. It didn’t <button class="term" data-w="deviate">deviate</button> by the width of a feather. And there was something behind it. It was so large that I took it for weather.</p>
+<p>I could hear the wings.</p>
+<p>I had lost nearly everything by then. I had lost <em>falcon</em>. I had lost <em>wall</em>. But I knew that the small thing was Idunn. I knew that she was too far away, and that it was too close to her, and I stood up. I hadn’t stood up in a week.</p>
+<p>The falcon came in so low that it took off my hat.</p>
+<p>Somebody shouted. I let go.</p>
+<p>It went up all at once, the whole length of the wall. The eagle was right behind her. It had too much <button class="term" data-w="momentum">momentum</button> to turn. It came through the fire, and when it came out its wings were burning. I won’t write down the rest. The others were waiting for him, inside the gate. He had a daughter at home, we learned, later on.</p>
+<h2>Afterward</h2>
+<p>There was a nut lying in the grass. Loki bent down and said something over it, and he stepped away, and there she was, with leaves in her hair and the box under her arm.</p>
+<p>She looked around at us. I hadn’t thought about that. None of us had thought about what she was going to see. She looked at one old man, and at another old man. She walked by Thor. She walked by Odin. She came all the way along the wall, to me.</p>
+<p>“Bragi,” she said. “Where’s your hat?”</p>
+<p>She had to cut the apple up for me, because my hands shook.</p>
+<p>People ask me what it’s like to <button class="term" data-w="rejuvenate">rejuvenate</button>. They’re thinking of the knees. The knees are very nice. But what I noticed was the words. I stood there with the taste in my mouth, and they came home. They came down out of the sky, one at a time, and then all together, and they settled along the roof. <em>Torch. Swallow. Falcon. Autumn.</em></p>
+<p>“<button class="term" data-w="indispensable">Indispensable</button>,” I said, out loud.</p>
+<p>That was the one. That was the one I had been looking for. It means that you can’t do without it.</p>
+<p>“What’s <button class="term" data-w="indispensable">indispensable</button>?” said Idunn. “The apples?”</p>
+<p>I said no.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li aria-current="page">The Word for It<small>you are here</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>, in <em>Skaldskaparmal</em>. From it: the eagle, Loki’s promise, the lie about better apples, the gods going gray, Freyja’s falcon coat, the nut, and the fire of wood shavings. Bragi, the god of poetry, is Idunn’s husband in the old texts too.</p>
+<p class="note">Made up here: Bragi as the teller, the lost words, the stick and the hat. Snorri doesn’t say who lit the fire.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "rejuvenate": [ "rih-JOO-vuh-nayt", "verb", "To make someone young or fresh again.", [ "The apples make the gods young again.", "He is young again." ], "<em>Re</em>, again, and Latin <em>juvenis</em>, young, as in <em>juvenile</em>."
+ ],
+ "inexplicable": [ "in-ik-SPLIK-uh-bul", "adjective", "Impossible to explain.", [ "Nobody can explain it.", "They still have no explanation." ], "<em>In</em> means not. It shares a root with <em>explicit</em>: unfolded, laid open."
+ ],
+ "culprit": [ "KUL-prit", "noun", "The person who did the wrong thing, or the cause of a problem.", [ "Loki is the one who did it.", "He had wanted somebody to blame." ], "From old courtroom shorthand. <em>Culpa</em> is Latin for fault."
+ ],
+ "coerce": [ "koh-URSS", "verb", "To make someone do something by force or threats.", [ "Loki says that he was forced.", "Odin agrees that he was forced, up there." ], "From Latin for shutting someone in."
+ ],
+ "indispensable": [ "in-dih-SPEN-suh-bul", "adjective", "So necessary that you can’t do without it.", [ "It’s the word he has been looking for.", "She asks what he can’t do without." ], "If you can <em>dispense</em> with something, you can let it go. This you can’t."
+ ],
+ "stymie": [ "STY-mee", "verb", "To block someone so they don’t know what to do next.", [ "Even a button leaves him stuck." ], "It comes from golf. One ball sat in the way of another."
+ ],
+ "corroborate": [ "kuh-ROB-uh-rayt", "verb", "To back up a claim with more evidence.", [ "Two others back up what Heimdall saw." ], "From Latin <em>robur</em>, strength. You make a claim stronger."
+ ],
+ "transient": [ "TRAN-shunt", "adjective", "Lasting only a short time.", [ "Even the gods don’t last without the apples." ], "From Latin for going across. It is just passing through."
+ ],
+ "lament": [ "luh-MENT", "noun or verb", "Deep sadness put into words, tears or song. To lament is to express it.", [ "He tries to write a sad song for her." ], "From a Latin word for wailing."
+ ],
+ "deviate": [ "DEE-vee-ayt", "verb", "To turn away from a set path, plan or rule.", [ "It flies in a perfectly straight line." ], "From Latin <em>de via</em>, off the road."
+ ],
+ "momentum": [ "moh-MEN-tum", "noun", "The force that keeps a moving thing going.", [ "It is moving too fast to turn." ], "From Latin for movement."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"stymie":"How to Cheat Death in Nine Easy Steps","corroborate":"The Boy Who Wanted Proof","transient":"The Girl Who Answered","lament":"Don’t Look Back","deviate":"The Boy Who Wanted Proof","momentum":"Live from the Footrace"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "indispensable",
+  "t": "The village has one doctor, one bridge and one road. In winter, when the snow closes the road, the bridge becomes ______. There is no other way in or out.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "indispensable",
+   "ornamental",
+   "dangerous",
+   "familiar"
+  ],
+  "a": 0,
+  "y": "There is no other way, so they can’t do without it."
+ },
+ {
+  "w": "culprit",
+  "t": "Then all of the old heads turned around, one after another, and there was the <u>culprit</u>, sitting next to the door.",
+  "s": "As used in the text, what does the word “culprit” most nearly mean?",
+  "o": [
+   "Judge",
+   "Witness",
+   "Guilty one",
+   "Stranger"
+  ],
+  "a": 2,
+  "y": "They have just heard who was last seen with her."
+ },
+ {
+  "w": "inexplicable",
+  "t": "The lights in the empty house came on every night at nine. An electrician checked the wiring twice and found nothing wrong. He called it ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "harmless",
+   "expensive",
+   "predictable",
+   "inexplicable"
+  ],
+  "a": 3,
+  "y": "He looked and still has no explanation."
+ },
+ {
+  "w": "coerce",
+  "t": "So you can’t blame me,” said Loki. “I was <u>coerced</u>.",
+  "s": "As used in the text, what does the word “coerced” most nearly mean?",
+  "o": [
+   "Confused",
+   "Forced",
+   "Paid",
+   "Lied to"
+  ],
+  "a": 1,
+  "y": "The eagle dragged him over the rocks until he promised."
+ },
+ {
+  "w": "rejuvenate",
+  "t": "After years of neglect, the old park looked tired. New trees, fresh paint and a working fountain helped to ______ it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "conceal",
+   "divide",
+   "rejuvenate",
+   "abandon"
+  ],
+  "a": 2,
+  "y": "The park is made fresh and new again. The word works for places too."
+ },
+ {
+  "w": "transient",
+  "t": "We were as <u>transient</u> as anyone. We just hadn’t had to notice.",
+  "s": "As used in the text, what does the word “transient” most nearly mean?",
+  "o": [
+   "Short-lived",
+   "Selfish",
+   "Important",
+   "Forgetful"
+  ],
+  "a": 0,
+  "y": "Without the apples, the gods grow old too. This word came from the story of Echo."
+ },
+ {
+  "w": "momentum",
+  "t": "It had too much <u>momentum</u> to turn.",
+  "s": "As used in the text, what does the word “momentum” most nearly mean?",
+  "o": [
+   "Anger",
+   "Weight on its back",
+   "Fear of fire",
+   "Speed carrying it forward"
+  ],
+  "a": 3,
+  "y": "It is going too fast to change direction. This word came from the story of Atalanta."
+ },
+ {
+  "w": "corroborate",
+  "t": "Heimdall saw them go through the gate, and two others were able to <u>corroborate</u> it.",
+  "s": "As used in the text, what does the word “corroborate” most nearly mean?",
+  "o": [
+   "Prevent",
+   "Confirm",
+   "Forget",
+   "Excuse"
+  ],
+  "a": 1,
+  "y": "They saw the same thing. This word came from the story of Phaethon."
+ }
+];
+const KEY='vocab-idunn-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','idunn')}catch(e){}</script>
+</body>
+</html>

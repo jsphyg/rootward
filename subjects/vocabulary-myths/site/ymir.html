@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Cow, for Some Reason · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Ymir and Audhumla. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A sleeping giant like a range of hills between a wall of ice and a wall of fire, with a cow licking a block of ice"><rect width="1000" height="430" fill="#2a2236"/><path d="M0 0H1000V430H0Z" fill="#1c1626"/><g fill="#f4e7b8"><circle cx="582" cy="66" r="1"/><circle cx="961" cy="70" r="1.4"/><circle cx="340" cy="60" r="1.8"/><circle cx="719" cy="36" r="2.2"/><circle cx="98" cy="118" r="1"/><circle cx="477" cy="66" r="1.4"/><circle cx="856" cy="0" r="1.8"/><circle cx="235" cy="40" r="2.2"/><circle cx="614" cy="66" r="1"/><circle cx="993" cy="78" r="1.4"/><circle cx="372" cy="76" r="1.8"/><circle cx="751" cy="60" r="2.2"/><circle cx="130" cy="30" r="1"/><circle cx="509" cy="106" r="1.4"/><circle cx="888" cy="48" r="1.8"/><circle cx="267" cy="96" r="2.2"/><circle cx="646" cy="10" r="1"/><circle cx="25" cy="30" r="1.4"/><circle cx="404" cy="36" r="1.8"/><circle cx="783" cy="28" r="2.2"/><circle cx="162" cy="6" r="1"/><circle cx="541" cy="90" r="1.4"/><circle cx="920" cy="40" r="1.8"/><circle cx="299" cy="96" r="2.2"/><circle cx="678" cy="18" r="1"/><circle cx="57" cy="46" r="1.4"/><circle cx="436" cy="60" r="1.8"/><circle cx="815" cy="60" r="2.2"/><circle cx="194" cy="46" r="1"/><circle cx="573" cy="18" r="1.4"/><circle cx="952" cy="96" r="1.8"/><circle cx="331" cy="40" r="2.2"/><circle cx="710" cy="90" r="1"/><circle cx="89" cy="6" r="1.4"/><circle cx="468" cy="28" r="1.8"/><circle cx="847" cy="36" r="2.2"/><circle cx="226" cy="30" r="1"/><circle cx="605" cy="10" r="1.4"/><circle cx="984" cy="96" r="1.8"/><circle cx="363" cy="48" r="2.2"/></g><path d="M0 0H220L196 70 236 120 200 190 250 250 214 330 240 430H0Z" fill="#a9cfd8"/><path d="M0 0H130L112 90 150 170 110 260 140 430H0Z" fill="#d5ecef"/><path d="M196 70l-40 30 36 40M250 250l-60 10 40 50" stroke="#7fb0bd" stroke-width="5" fill="none"/><g fill="#d5ecef"><path d="M200 190l22 40 10-24zM232 120l12 40 10-34z"/></g>
+ <path d="M1000 0H820C850 60 790 90 812 150S770 230 800 290 770 370 790 430H1000Z" fill="#c8471f"/><path d="M1000 0H890C910 70 860 110 880 180S840 280 870 330 850 390 860 430H1000Z" fill="#f08a24"/><path d="M1000 40C950 110 990 170 940 220S960 340 930 430H1000Z" fill="#f6c667"/><g fill="#f6c667"><circle cx="760" cy="180" r="4"/><circle cx="720" cy="130" r="3"/><circle cx="746" cy="90" r="3"/><circle cx="690" cy="170" r="3"/><circle cx="640" cy="110" r="2.6"/></g>
+ <path d="M190 430V390Q500 366 820 392V430Z" fill="#4a3f56"/>
+ <path d="M360 400C380 340 420 330 460 336 470 270 540 250 590 292 640 276 690 300 700 336 730 330 744 316 748 296 764 274 800 282 806 306 818 334 800 366 780 384L770 402Z" fill="#7b8f86"/><path d="M460 336C470 270 540 250 590 292 560 290 500 300 480 350Z" fill="#93a89c"/><path d="M590 292C640 276 690 300 700 336 670 316 630 306 600 320Z" fill="#93a89c"/><path d="M766 318q9 7 18 0M800 326q6 5 10 2M776 346q14 8 24 0" stroke="#2b332f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M748 296c-10 18-8 50 6 70M750 300q10-26 34-24" stroke="#4c5b54" stroke-width="7" fill="none"/><path d="M700 336q-60 8-110 44" stroke="#5f7269" stroke-width="7" fill="none"/>
+ <g><path d="M262 392V330l20-30 34-4 22 22 6 74z" fill="#bfe0e6"/><path d="M282 300l12 92M316 296l-6 96" stroke="#8fbcc8" stroke-width="4"/><path d="M284 302c-2-18 8-26 18-26s20 8 18 24c-10 8-26 8-36 2z" fill="#d9a94f"/><path d="M288 300v10M298 302v12M308 302v11" stroke="#d9a94f" stroke-width="4"/></g>
+ <g transform="translate(448 352)"><path d="M-60-60C-20-74 60-72 84-58 96-46 94-16 86-6L82 40H68L64 4C30 12-10 12-30 4L-34 40H-48L-52 0C-66-16-70-44-60-60Z" fill="#f4ecd6"/><path d="M-20-66c20 0 30 18 16 32s-40 6-36-10 8-22 20-22zM44-66c18-4 40 4 42 18 0 18-24 20-36 10s-16-22-6-28z" fill="#8a4b20"/><path d="M84-54q18 20 8 56" stroke="#f4ecd6" stroke-width="6" fill="none"/><path d="M92 0l-4 14 10 0z" fill="#8a4b20"/><path d="M24 6q14 18 30 0z" fill="#e6a08e"/><path d="M-54-56C-72-74-104-66-116-46L-126-30C-124-16-106-14-96-20L-60-22Z" fill="#f4ecd6"/><path d="M-126-32q-2 18 16 16l8-10-10-12z" fill="#e6a08e"/><path d="M-122-20q-12 2-14 10 10 6 20-6z" fill="#d9626a"/><circle cx="-94" cy="-46" r="4" fill="#140c08"/><path d="M-86-64q-6-20-22-22M-72-66q6-18-4-30" stroke="#d8c9a4" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-70-58q18-12 26 0-10 12-26 0z" fill="#8a4b20"/></g></svg>
+<figcaption>Ice, fire, a giant and a cow. That was all there was.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 38 of 41, the Norse myth of Ymir and Audhumla</p>
+<h1>A Cow, for Some Reason</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="flood.html">Story 37: The Last Two People, Arguing</a><a href="making.html">Story 39: How Long For</a></nav>
+<article id="story">
+<p><em>(The narrator speaks in a whisper throughout.)</em></p>
+<p>We have waited a very long time to bring you these pictures. There isn’t any time yet, so I can’t tell you how long.</p>
+<p>Ahead of us is the gap. To the north of it everything is ice. To the south, everything is on fire. But here in the middle, where the two of them <button class="term" data-w="converge">converge</button>, the air is as mild as an evening in May. It’s the only place in the universe where you could sit out without a coat, and nobody has ever sat here before.</p>
+<p>Our camera operator would like to know what we’re standing on. It’s a good question.</p>
+<p>If we keep very still, we may see something drip.</p>
+<p>There.</p>
+<h3>The giant</h3>
+<p>The ice has come down from the north in eleven rivers. There’s poison in it. The poison <button class="term" data-w="permeate">permeates</button> every inch of the ice, so I have asked the crew not to put any in their drinks.</p>
+<p>Now watch the edge. A spark drifts up from the south and lands on the frost. The frost melts. The drop gets fatter. And here, very slowly, comes a remarkable <button class="term" data-w="metamorphosis">metamorphosis</button>. The drop has a chin.</p>
+<p>What a privilege this is. We’re looking at Ymir. He’s a giant, and he’s the first living thing there has ever been, and he’s asleep.</p>
+<p>For a long while he is completely <button class="term" data-w="inert">inert</button>. You could take him for a range of hills. He has no enemies and no friends. He has, as far as we can tell, no plans.</p>
+<p>But look under his left arm. It’s warm there, and he’s begun to sweat, and in the sweat there’s a man growing. And a woman. They’re climbing out now. One does one’s best to find the words.</p>
+<p>In a moment, one of his feet is going to have a son with the other foot.</p>
+<p>We’ll give them some privacy.</p>
+<h3>The cow</h3>
+<p>An animal this size needs <button class="term" data-w="sustenance">sustenance</button>. There’s nothing here to eat, and you might well fear for him. But the frost has gone on dripping, and it has produced an <button class="term" data-w="anomaly">anomaly</button>.</p>
+<p>It’s a cow.</p>
+<p>We have checked. There’s no grass. There isn’t a bull, or a barn, or a gate that somebody left open. In the whole of creation there is some ice, some fire, a giant with a family coming out of his armpit, and a cow. Scholars have never been able to account for her. Her name is Audhumla, and she doesn’t seem to feel that there’s anything to explain.</p>
+<p>The milk is <button class="term" data-w="abundant">abundant</button>. It runs out of her in four rivers, and Ymir drinks it without waking up.</p>
+<p>And what does <em>she</em> live on? This is the lovely part. The ice is salty. She licks it.</p>
+<p>Our sound recordist would like you to hear this.</p>
+<p><em>Scrape. Scrape.</em></p>
+<p>At this point, that is the only noise in the universe.</p>
+<h3>The block of ice</h3>
+<p><b>Day one.</b> She has been working on the same block since we sat down. Toward evening, something shows at the top of it. We’ve brought the camera in as close as we dare.</p>
+<p>It’s hair.</p>
+<p>It’s somebody’s hair.</p>
+<p>The cow looks at it. The cow looks at us. She goes back to licking.</p>
+<p><b>Day two.</b> There’s a head now. It’s a handsome one, and the eyes are open. It must be an <button class="term" data-w="abrupt">abrupt</button> way to begin, to be woken up by a tongue. Nobody says anything. He watches her. She does his left ear.</p>
+<p><b>Day three.</b> This is a <button class="term" data-w="precarious">precarious</button> moment. He’s clear as far as the knees, but the ice above him is leaning, and one bad lick could bring the lot down on both of them. She stops. She thinks. She goes round to the other side.</p>
+<p>And there he is, a whole man, tall and dripping. His name is Buri. He’ll be the grandfather of Odin. Every one of the gods, with all their halls and spears and ravens, will be here because a cow wanted some salt.</p>
+<p>He looks round for somebody to thank. She’s already started on another block.</p>
+<h3>The brothers</h3>
+<p>We leave them for a while, and when we come back there are more of them.</p>
+<p>Buri has had a son. The son has married a giant’s daughter. They have three boys now, Odin, Vili and Ve. Over on the other side, the armpit and the feet have been busy too, and there are hundreds of giants, all of them family, all living along the edges of their father.</p>
+<p>It was never meant for so many. It’s one mild ledge between the ice and the fire, and everything on it is <button class="term" data-w="precarious">precarious</button>. And most of the ledge is him.</p>
+<p>You’ll notice the three brothers. They’ve begun to go for a walk around Ymir in the evenings. They walk slowly, with their hands behind their backs, the way people walk around an old house when they are thinking of pulling it down.</p>
+<p>I’ve been making these films for many years, and there’s a rule. We don’t interfere. We watch the deer, and we watch the lion, and we don’t call out.</p>
+<p>It’s dark. The brothers <button class="term" data-w="converge">converge</button> on him from three sides. He’s asleep. He’s been asleep all his life. I don’t believe he ever found out that he was anyone.</p>
+<p>I’m going to ask the crew to stop filming.</p>
+<h3>Afterward</h3>
+<p>I can tell you what happened, since we have no pictures.</p>
+<p>There was more blood than you would think. It filled the gap. It took his children and their children, all those hundreds, before they could get up. One old giant and his wife climbed into a wooden box and floated away. Every giant who ever comes against the gods, from now on, will be descended from those two, and will have heard about this night.</p>
+<p>I can’t tell you what became of the cow. The old books never mention her again. She was the only <button class="term" data-w="sustenance">sustenance</button> that anybody here had, and she licked the gods out of the ice with her own tongue. You’d call that <button class="term" data-w="indispensable">indispensable</button>. But nobody went to look for her, and nobody wrote down that they hadn’t. She’s an <button class="term" data-w="anomaly">anomaly</button> to the end. She came with no explanation, and she left with none.</p>
+<p>The smell of it has <button class="term" data-w="permeate">permeated</button> everything we brought. I don’t think that it will wash out.</p>
+<p>It’s getting light now. Ymir is lying right across the gap from one side to the other. He’s quite <button class="term" data-w="inert">inert</button> again. If you didn’t know, you could take him for a range of hills.</p>
+<p>Odin is standing on the edge, looking at him, with his head on one side. And I have the feeling that he’s just had the same thought.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li aria-current="page">A Cow, for Some Reason<small>you are here</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The story is in the <em>Prose Edda</em>, written in Iceland by Snorri Sturluson in about 1220: the ice and the fire, the poison, the sweating armpit, the feet, the cow, the three days of licking and the flood of blood. The old giant who got away is called Bergelmir. Nobody is sure what he floated away in.</p>
+<p class="note">Made up here: the film crew. The cow really does drop out of the story without a word, and it really is never explained.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "converge": [ "kun-VERJ", "verb", "To come together at one point from different directions.", [ "The ice and the fire meet here.", "They come at him from three sides." ], "<em>Con</em> means together. The opposite is <em>diverge</em>."
+ ],
+ "permeate": [ "PER-mee-ayt", "verb", "To spread all the way through something.", [ "The poison has gone all through the ice.", "The smell has got into everything." ], "Latin <em>per</em>, through. If something is <em>permeable</em>, things can get through it."
+ ],
+ "inert": [ "in-ERT", "adjective", "Not moving, or not able to move or react.", [ "He doesn’t move at all.", "He isn’t moving, and this time he won’t." ], "<em>Inertia</em> is from the same Latin word."
+ ],
+ "sustenance": [ "SUS-tuh-nunss", "noun", "Food and drink, or whatever keeps something alive.", [ "He needs something to live on.", "Her milk was the only food there was." ], "It is what <em>sustains</em> you."
+ ],
+ "anomaly": [ "uh-NOM-uh-lee", "noun", "Something that doesn’t fit the pattern.", [ "Nothing else there explains a cow.", "She never did fit in with the rest." ], "From Greek for uneven."
+ ],
+ "precarious": [ "prih-KAIR-ee-us", "adjective", "Not safe or steady, and likely to fall or go wrong.", [ "The ice could fall on them at any moment.", "It’s crowded, and it can’t last." ], "From a Latin word about begging. You only have it as long as somebody lets you."
+ ],
+ "metamorphosis": [ "met-uh-MOR-fuh-sis", "noun", "A complete change from one form into another.", [ "A drop of water turns into a giant." ], "Greek <em>meta</em>, change, and <em>morphe</em>, shape. Caterpillars do it."
+ ],
+ "abundant": [ "uh-BUN-dunt", "adjective", "More than enough, plentiful.", [ "There’s more milk than he can drink." ], "From Latin for overflowing, from <em>unda</em>, a wave."
+ ],
+ "abrupt": [ "uh-BRUPT", "adjective", "Sudden and unexpected.", [ "It’s a sudden way to wake up." ], "Latin <em>rumpere</em>, to break, as in <em>interrupt</em>."
+ ],
+ "indispensable": [ "in-dih-SPEN-suh-bul", "adjective", "So necessary that you can’t do without it.", [ "Nobody could have managed without her." ], "If you can <em>dispense</em> with something, you can let it go. This you can’t."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"metamorphosis":"Previously, on Olympus","abundant":"The First Winter","abrupt":"Melas Comes Up Laughing","indispensable":"The Word for It"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "anomaly",
+  "t": "It has produced an <u>anomaly</u>. It’s a cow.",
+  "s": "As used in the text, what does the word “anomaly” most nearly mean?",
+  "o": [
+   "A bad smell",
+   "A kind of giant",
+   "Something that doesn’t fit",
+   "Something to eat"
+  ],
+  "a": 2,
+  "y": "There’s no grass, no bull and no barn. She makes no sense there."
+ },
+ {
+  "w": "anomaly",
+  "t": "Every reading that month was between 60 and 65 degrees, except for one of 118. The scientists treated it as an ______ and checked the thermometer.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "anomaly",
+   "ultimatum",
+   "affliction",
+   "eclipse"
+  ],
+  "a": 0,
+  "y": "One reading didn’t fit the pattern."
+ },
+ {
+  "w": "converge",
+  "t": "Three highways ______ just outside the city, and the traffic there is terrible.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "recant",
+   "permeate",
+   "evade",
+   "converge"
+  ],
+  "a": 3,
+  "y": "They all come together at one place."
+ },
+ {
+  "w": "permeate",
+  "t": "The poison <u>permeates</u> every inch of the ice.",
+  "s": "As used in the text, what does the word “permeates” most nearly mean?",
+  "o": [
+   "Sits on top of",
+   "Spreads all through",
+   "Runs away from",
+   "Melts quickly"
+  ],
+  "a": 1,
+  "y": "It’s in every inch, so there’s none that’s safe."
+ },
+ {
+  "w": "precarious",
+  "t": "The climbers had set up their tent in a ______ spot, on a narrow shelf of snow with a long drop on both sides.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "precarious",
+   "spacious",
+   "homogeneous",
+   "tranquil"
+  ],
+  "a": 0,
+  "y": "It could go wrong at any moment."
+ },
+ {
+  "w": "sustenance",
+  "t": "An animal this size needs <u>sustenance</u>. There’s nothing here to eat.",
+  "s": "As used in the text, what does the word “sustenance” most nearly mean?",
+  "o": [
+   "Plenty of room",
+   "Company",
+   "Food to keep it alive",
+   "Protection from the cold"
+  ],
+  "a": 2,
+  "y": "The next sentence is about having nothing to eat."
+ },
+ {
+  "w": "inert",
+  "t": "For a long while he is completely <u>inert</u>. You could take him for a range of hills.",
+  "s": "As used in the text, what does the word “inert” most nearly mean?",
+  "o": [
+   "Easily angered",
+   "Not moving",
+   "Covered in ice",
+   "Very ugly"
+  ],
+  "a": 1,
+  "y": "Hills don’t move either."
+ },
+ {
+  "w": "indispensable",
+  "t": "She licked the gods out of the ice with her own tongue. You’d call that <u>indispensable</u>.",
+  "s": "As used in the text, what does the word “indispensable” most nearly mean?",
+  "o": [
+   "Not worth mentioning",
+   "Hard to believe",
+   "A little disgusting",
+   "Impossible to do without"
+  ],
+  "a": 3,
+  "y": "Without her there would be no gods at all. This word came from an earlier story."
+ }
+];
+const KEY='vocab-ymir-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','ymir')}catch(e){}</script>
+</body>
+</html>

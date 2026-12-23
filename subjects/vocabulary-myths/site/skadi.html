@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nine Nights and Nine Nights · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Skadi and Njord. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dark mountain on one side and the sea on the other, with a small letter carried between them on the wind"><rect width="1000" height="430" fill="#241d24"/><g fill="#f4e7b8"><circle cx="388" cy="74" r="1.3"/><circle cx="767" cy="48" r="1.7000000000000002"/><circle cx="146" cy="128" r="2.1"/><circle cx="525" cy="14" r="2.5"/><circle cx="904" cy="6" r="1.3"/><circle cx="283" cy="104" r="1.7000000000000002"/><circle cx="662" cy="8" r="2.1"/><circle cx="41" cy="18" r="2.5"/><circle cx="420" cy="134" r="1.3"/><circle cx="799" cy="56" r="1.7000000000000002"/><circle cx="178" cy="84" r="2.1"/><circle cx="557" cy="68" r="2.5"/><circle cx="936" cy="8" r="1.3"/><circle cx="315" cy="54" r="1.7000000000000002"/><circle cx="694" cy="56" r="2.1"/><circle cx="73" cy="14" r="2.5"/></g><circle cx="392" cy="52" r="6" fill="#fff8e4"/><circle cx="424" cy="60" r="6" fill="#fff8e4"/><circle cx="392" cy="52" r="15" fill="#fff8e4" opacity=".18"/><circle cx="424" cy="60" r="15" fill="#fff8e4" opacity=".18"/><path d="M0 230L120 130L210 210L330 96L470 280L560 430H0Z" fill="#4a4650"/><path d="M330 96L286 138L310 150L330 134L352 158L378 152ZM120 130L88 158L112 166L128 156L146 164Z" fill="#f4ecd6"/><path d="M0 330L160 250L330 340L470 300L600 430H0Z" fill="#2f2b34"/><rect x="520" y="296" width="480" height="134" fill="#1d4a4b"/><path d="M440 290Q520 300 600 430H380Z" fill="#2f2b34"/><path d="M560 318q28-16 56 0t56 0 56 0 56 0 56 0 56 0 56 0 56 0" stroke="#86c9bd" stroke-width="3" stroke-opacity="0.6" fill="none"/><path d="M560 346q28-16 56 0t56 0 56 0 56 0 56 0 56 0 56 0 56 0" stroke="#86c9bd" stroke-width="3" stroke-opacity="0.5" fill="none"/><path d="M560 374q28-16 56 0t56 0 56 0 56 0 56 0 56 0 56 0 56 0" stroke="#86c9bd" stroke-width="3" stroke-opacity="0.39999999999999997" fill="none"/><path d="M560 402q28-16 56 0t56 0 56 0 56 0 56 0 56 0 56 0 56 0" stroke="#86c9bd" stroke-width="3" stroke-opacity="0.29999999999999993" fill="none"/>
+ <g fill="none" stroke="#f4e7b8" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"><path d="M850 214C760 236 700 180 610 196"/><path d="M800 246C730 256 690 224 640 228"/><path d="M430 190C400 186 380 196 366 184"/></g><g transform="translate(520 186) rotate(-10)"><rect x="-56" y="-36" width="112" height="72" rx="5" fill="#f4ecd6"/><path d="M-56-32L0 10L56-32" fill="none" stroke="#a5572a" stroke-width="4"/><circle cy="8" r="11" fill="#c8471f"/></g><g transform="translate(640 330)"><path d="M-26 0H26L18 14H-18Z" fill="#a5572a"/><path d="M0-2V-42L24-8Z" fill="#f4ecd6"/></g></svg>
+<figcaption>His side and her side. Notice which way the wind is blowing.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 16 of 41, the Norse myth of Skadi and Njord</p>
+<h1>Nine Nights and Nine Nights</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="idunn.html">Story 15: The Word for It</a><a href="road.html">Story 17: The Bone</a></nav>
+<article id="story">
+<p><b>To the gods of Asgard, from Skadi, daughter of Thjazi</b></p>
+<p>You killed my father. I hear that you are pleased about it. I have a <button class="term" data-w="grievance">grievance</button>. I also have a helmet, a shirt of mail and a spear. I will be at your gate in the morning.</p>
+<p><b>To Skadi, from the gods</b></p>
+<p>Dear Skadi, we would so much rather not fight. Could we <button class="term" data-w="compensate">compensate</button> you? Would gold do?</p>
+<p><b>To the gods, from Skadi</b></p>
+<p>My father had more gold than he could count. You can’t <button class="term" data-w="compensate">compensate</button> a person for a father. What else is there?</p>
+<p><b>To Skadi, from the gods</b></p>
+<p>A husband? You may have any one of us. There is just one condition. You’ll have to choose him by his feet.</p>
+<p><b>To the gods, from Skadi</b></p>
+<p>Why?</p>
+<p><b>To Skadi, from the gods</b></p>
+<p>We talked about it for a long time, and now nobody remembers.</p>
+<p><b>To the gods, from Skadi</b></p>
+<p>Very well. And one of you must make me laugh. I don’t believe that you can. If you do both, I will call it <button class="term" data-w="redress">redress</button>, and I’ll put down the spear.</p>
+<h2>After the wedding</h2>
+<p><b>To my father</b></p>
+<p>They have put your eyes in the sky. Odin threw them up there himself, and they are stars now. I think he meant it kindly. I can see them from this window, so I am writing to you, since you’re up.</p>
+<p>I am married. They stood in a row behind a curtain, with their shoes off. I wanted Baldr, who is said to have no faults, so I looked for the best pair, and there was no question about it. They were clean and white. You never saw such feet. Then they took the curtain down, and it was Njord.</p>
+<p>He is the god of the sea. He isn’t young. His feet are clean because he walks in the surf.</p>
+<p>I kept my <button class="term" data-w="composure">composure</button>. I said good morning to him.</p>
+<p>As for the laugh, Loki tied himself to a goat. There was a rope, and I won’t tell you where he tied it. The goat pulled and Loki pulled, and they both screamed, and the rope broke, and he landed in my lap. I had not laughed since you died. I didn’t mean to. It got out.</p>
+<p>I’m sorry. I think you would have laughed too.</p>
+<h2>Nine nights and nine nights</h2>
+<p><b>To Skadi, from Njord</b></p>
+<p>My dear Skadi, you asked me to put down my thoughts about your mountains, now that I’ve spent nine nights in them, and I promised that I would be fair, and so I will. They are very tall. The air is excellent. I found a crab in my boot on the second morning, which must have come up with me from home, and we looked at each other, and I must say that I never saw anything so <button class="term" data-w="incongruous">incongruous</button> in my life, or felt so much for a crab. I had always understood that mountains were quiet. Nobody had mentioned the wolves. You did say I would stop hearing them. I’m sure that you are right, and that it only takes longer than nine nights, but I’m used to swans, you see, and I lay there and thought about swans. You were asleep. You looked very comfortable. I didn’t like to wake you. Yours, Njord</p>
+<p><b>To Njord, from Skadi</b></p>
+<p>I have now had nine nights by the sea. It comes in. Then it goes out. I waited for it to be finished, and it is never finished. A gull wakes me at four. It is the same gull every day. I know its face. When I took my bow out, it was not to <button class="term" data-w="provoke">provoke</button> you. I didn’t know that it had a name. Skadi</p>
+<p><b>To Skadi, from Njord</b></p>
+<p>She’s called Bera. She has been coming for years. You weren’t to know. N.</p>
+<p><b>To my father</b></p>
+<p>I can’t <button class="term" data-w="reconcile">reconcile</button> it. He is kind. He warms my boots. He has never once asked me to be different. And I can’t sleep in his house, and he can’t sleep in mine, and in the mornings we sit there and pass each other the bread like two people who have been in a shipwreck.</p>
+<p>You would have told me to have more <button class="term" data-w="resolve">resolve</button>. I have plenty. I could stay awake here for forty years.</p>
+<p><b>To Skadi, from Njord</b></p>
+<p>My dear, I have been walking up and down all evening with a word, and I think that I had better just say it, and the word is <button class="term" data-w="incompatible">incompatible</button>. I don’t care for it. It sounds as if somebody must have done something wrong. But I’ve been thinking of the swans and the wolves. Nobody would say that it was the fault of the swan. We did try to <button class="term" data-w="reconcile">reconcile</button> the two, nine nights and nine nights, and you were tired for half of it and I was tired for the other half, and I would do it again. I only hope that you won’t have to add me to your father, as another <button class="term" data-w="grievance">grievance</button>. Yours, always, Njord</p>
+<p><b>To Njord, from Skadi</b></p>
+<p>No.</p>
+<p>I looked for a kinder word than <button class="term" data-w="incompatible">incompatible</button>, and I think it is the kind one. You are not a grievance. I came for <button class="term" data-w="redress">redress</button>, and I was angry, and they gave me the wrong man by accident, and he warmed my boots.</p>
+<p>I’m going home in the morning. I have left the bow. You might want it for the wolves, if you visit. S.</p>
+<h2>Winter</h2>
+<p><b>To my father</b></p>
+<p>I have the old house open again. I ski in the mornings. I made a new bow. It’s a <button class="term" data-w="solitary">solitary</button> sort of life, and it fits me. Last night there were wolves all along the ridge, and I slept until nine.</p>
+<p>You were very bright.</p>
+<p><b>To Njord, from Skadi</b></p>
+<p>It snowed here all day yesterday. The wind was wrong for snow. The wind was from the sea.</p>
+<p>You’re in charge of the wind, aren’t you?</p>
+<p><b>To Skadi, from Njord</b></p>
+<p>My dear Skadi, I am, yes. I do hope it was the right kind. I had to guess.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li aria-current="page">Nine Nights and Nine Nights<small>you are here</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>. From it: Skadi’s armor, the husband chosen by his feet, her hope for Baldr, Loki and the goat, her father’s eyes becoming stars, and the wolves and the gulls. It also says that Njord rules the wind.</p>
+<p class="note">Made up here: the letters themselves, the crab, the gull’s name, the boots, and the snow. One copy of the <em>Edda</em> gives nine nights in each place, or nine winters. Others give nine nights in the mountains and only three by the sea.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "grievance": [ "GREE-vuns", "noun", "A complaint about being treated unfairly, or the wrong itself.", [ "They have wronged her, and she has come about it.", "He doesn’t want to be another wrong done to her." ], "A cousin of <em>grief</em> and <em>grave</em>. Something weighs on you."
+ ],
+ "compensate": [ "KOM-pun-sayt", "verb", "To give someone something to make up for a loss.", [ "They want to make up for her loss.", "Nothing can make up for it." ], "From Latin for weighing two things against each other on a scale."
+ ],
+ "redress": [ "rih-DRES", "noun or verb", "A way of setting a wrong right. To redress a wrong is to fix it.", [ "It’s her price for setting things right.", "She came to have a wrong put right." ], "It is not about clothes. It comes from French for making something straight again."
+ ],
+ "reconcile": [ "REK-un-syl", "verb", "To make two things fit together, or to make two people friends again.", [ "She can’t make the two facts fit together.", "They tried to make two lives fit." ], "From Latin for bringing back together."
+ ],
+ "incompatible": [ "in-kum-PAT-uh-bul", "adjective", "Not able to live or work well together.", [ "They can’t live well together.", "It’s nobody’s fault that they don’t fit." ], "The wrong charger is incompatible with your phone. Nobody is to blame."
+ ],
+ "composure": [ "kum-POH-zhur", "noun", "Calm control of your face and feelings.", [ "She didn’t let her surprise show." ], "To <em>compose</em> yourself is to put yourself back in order."
+ ],
+ "incongruous": [ "in-KONG-groo-us", "adjective", "Out of place, not fitting with what is around it.", [ "A crab doesn’t belong on a mountain." ], "Think of <em>congruent</em> shapes, which match. This doesn’t match."
+ ],
+ "provoke": [ "pruh-VOHK", "verb", "To make someone angry on purpose, or to cause a reaction.", [ "She wasn’t trying to make him angry." ], "From Latin <em>vocare</em>, to call. You call the anger out."
+ ],
+ "resolve": [ "rih-ZOLV", "noun or verb", "Firm determination. To resolve is to decide firmly.", [ "Her father would tell her to be more determined." ], "Think of a New Year’s <em>resolution</em>."
+ ],
+ "solitary": [ "SOL-ih-ter-ee", "adjective", "Alone, or done alone.", [ "She lives alone, and she likes it." ], "From Latin <em>solus</em>, alone, as in <em>solo</em>."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"composure":"The Bride Wore Boots","incongruous":"The Bride Wore Boots","provoke":"The Case Against Arachne","resolve":"Don’t Look Back","solitary":"The Perfect Woman Has Some Notes"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "reconcile",
+  "t": "The two witnesses agreed about the color of the car and about nothing else. Hard as she tried, the detective could not ______ their stories.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "remember",
+   "publish",
+   "reconcile",
+   "enjoy"
+  ],
+  "a": 2,
+  "y": "She couldn’t make the two stories fit together."
+ },
+ {
+  "w": "grievance",
+  "t": "I have a <u>grievance</u>. I also have a helmet, a shirt of mail and a spear.",
+  "s": "As used in the text, what does the word “grievance” most nearly mean?",
+  "o": [
+   "Request for a gift",
+   "Broken bone",
+   "Secret plan",
+   "Serious complaint"
+  ],
+  "a": 3,
+  "y": "They killed her father. She has been wronged."
+ },
+ {
+  "w": "incompatible",
+  "t": "Nora works best in silence, and her brother can’t think without loud music. As people to share a desk they are completely ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "incompatible",
+   "identical",
+   "ambitious",
+   "dishonest"
+  ],
+  "a": 0,
+  "y": "Neither is wrong. They just can’t share."
+ },
+ {
+  "w": "compensate",
+  "t": "Dear Skadi, we would so much rather not fight. Could we <u>compensate</u> you? Would gold do?",
+  "s": "As used in the text, what does the word “compensate” most nearly mean?",
+  "o": [
+   "Join",
+   "Repay",
+   "Fool",
+   "Marry"
+  ],
+  "a": 1,
+  "y": "They are offering gold to make up for her loss."
+ },
+ {
+  "w": "redress",
+  "t": "For ten years the factory had poisoned the river. The fishing families went to court to seek ______ for what they had lost.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "advice",
+   "fame",
+   "permission",
+   "redress"
+  ],
+  "a": 3,
+  "y": "They want the wrong put right."
+ },
+ {
+  "w": "incompatible",
+  "t": "I looked for a kinder word than <u>incompatible</u>, and I think it is the kind one.",
+  "s": "As used in the text, what does the word “incompatible” most nearly mean?",
+  "o": [
+   "Badly matched",
+   "Unforgivable",
+   "Unhappy",
+   "Far away"
+  ],
+  "a": 0,
+  "y": "It says that they don’t fit, and it blames nobody."
+ },
+ {
+  "w": "composure",
+  "t": "I kept my <u>composure</u>. I said good morning to him.",
+  "s": "As used in the text, what does the word “composure” most nearly mean?",
+  "o": [
+   "Shoes on",
+   "Calm",
+   "Promise",
+   "Distance"
+  ],
+  "a": 1,
+  "y": "It was the wrong man, and she didn’t let it show. This word came from the play about Thor."
+ },
+ {
+  "w": "resolve",
+  "t": "You would have told me to have more <u>resolve</u>. I have plenty. I could stay awake here for forty years.",
+  "s": "As used in the text, what does the word “resolve” most nearly mean?",
+  "o": [
+   "Friends",
+   "Fun",
+   "Determination",
+   "Sleep"
+  ],
+  "a": 2,
+  "y": "She is strong enough to go on. That isn’t the problem. This word came from the story of Orpheus."
+ }
+];
+const KEY='vocab-skadi-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','skadi')}catch(e){}</script>
+</body>
+</html>

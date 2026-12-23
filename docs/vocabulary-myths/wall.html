@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>This Is the Wall · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of the wall and the eight-legged horse. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A high stone wall under a low sun, with a gap where the gate should be and a horse standing in it"><rect width="1000" height="430" fill="#c8642d"/><circle cx="500" cy="300" r="150" fill="#eda25e" opacity=".5"/><circle cx="500" cy="300" r="78" fill="#f6c667"/><path d="M380 330Q500 300 620 330V430H380Z" fill="#5b2c17"/><rect y="70" width="414" height="326" fill="#4a2818"/><rect x="586" y="70" width="414" height="326" fill="#4a2818"/><rect x="-66" y="70" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="0" y="70" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="66" y="70" width="62" height="32" rx="3" fill="#6e4327"/><rect x="132" y="70" width="62" height="32" rx="3" fill="#96653f"/><rect x="198" y="70" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="264" y="70" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="330" y="70" width="62" height="32" rx="3" fill="#6e4327"/><rect x="594" y="70" width="62" height="32" rx="3" fill="#6e4327"/><rect x="660" y="70" width="62" height="32" rx="3" fill="#96653f"/><rect x="726" y="70" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="792" y="70" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="858" y="70" width="62" height="32" rx="3" fill="#6e4327"/><rect x="924" y="70" width="62" height="32" rx="3" fill="#96653f"/><rect x="990" y="70" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="1056" y="70" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="-33" y="106" width="62" height="32" rx="3" fill="#96653f"/><rect x="33" y="106" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="99" y="106" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="165" y="106" width="62" height="32" rx="3" fill="#6e4327"/><rect x="231" y="106" width="62" height="32" rx="3" fill="#96653f"/><rect x="297" y="106" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="627" y="106" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="693" y="106" width="62" height="32" rx="3" fill="#6e4327"/><rect x="759" y="106" width="62" height="32" rx="3" fill="#96653f"/><rect x="825" y="106" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="891" y="106" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="957" y="106" width="62" height="32" rx="3" fill="#6e4327"/><rect x="1023" y="106" width="62" height="32" rx="3" fill="#96653f"/><rect x="1089" y="106" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="-66" y="142" width="62" height="32" rx="3" fill="#6e4327"/><rect x="0" y="142" width="62" height="32" rx="3" fill="#96653f"/><rect x="66" y="142" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="132" y="142" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="198" y="142" width="62" height="32" rx="3" fill="#6e4327"/><rect x="264" y="142" width="62" height="32" rx="3" fill="#96653f"/><rect x="330" y="142" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="594" y="142" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="660" y="142" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="726" y="142" width="62" height="32" rx="3" fill="#6e4327"/><rect x="792" y="142" width="62" height="32" rx="3" fill="#96653f"/><rect x="858" y="142" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="924" y="142" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="990" y="142" width="62" height="32" rx="3" fill="#6e4327"/><rect x="1056" y="142" width="62" height="32" rx="3" fill="#96653f"/><rect x="-33" y="178" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="33" y="178" width="62" height="32" rx="3" fill="#6e4327"/><rect x="99" y="178" width="62" height="32" rx="3" fill="#96653f"/><rect x="165" y="178" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="231" y="178" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="297" y="178" width="62" height="32" rx="3" fill="#6e4327"/><rect x="627" y="178" width="62" height="32" rx="3" fill="#96653f"/><rect x="693" y="178" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="759" y="178" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="825" y="178" width="62" height="32" rx="3" fill="#6e4327"/><rect x="891" y="178" width="62" height="32" rx="3" fill="#96653f"/><rect x="957" y="178" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="1023" y="178" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="1089" y="178" width="62" height="32" rx="3" fill="#6e4327"/><rect x="-66" y="214" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="0" y="214" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="66" y="214" width="62" height="32" rx="3" fill="#6e4327"/><rect x="132" y="214" width="62" height="32" rx="3" fill="#96653f"/><rect x="198" y="214" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="264" y="214" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="330" y="214" width="62" height="32" rx="3" fill="#6e4327"/><rect x="594" y="214" width="62" height="32" rx="3" fill="#6e4327"/><rect x="660" y="214" width="62" height="32" rx="3" fill="#96653f"/><rect x="726" y="214" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="792" y="214" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="858" y="214" width="62" height="32" rx="3" fill="#6e4327"/><rect x="924" y="214" width="62" height="32" rx="3" fill="#96653f"/><rect x="990" y="214" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="1056" y="214" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="-33" y="250" width="62" height="32" rx="3" fill="#96653f"/><rect x="33" y="250" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="99" y="250" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="165" y="250" width="62" height="32" rx="3" fill="#6e4327"/><rect x="231" y="250" width="62" height="32" rx="3" fill="#96653f"/><rect x="297" y="250" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="627" y="250" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="693" y="250" width="62" height="32" rx="3" fill="#6e4327"/><rect x="759" y="250" width="62" height="32" rx="3" fill="#96653f"/><rect x="825" y="250" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="891" y="250" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="957" y="250" width="62" height="32" rx="3" fill="#6e4327"/><rect x="1023" y="250" width="62" height="32" rx="3" fill="#96653f"/><rect x="1089" y="250" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="-66" y="286" width="62" height="32" rx="3" fill="#6e4327"/><rect x="0" y="286" width="62" height="32" rx="3" fill="#96653f"/><rect x="66" y="286" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="132" y="286" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="198" y="286" width="62" height="32" rx="3" fill="#6e4327"/><rect x="264" y="286" width="62" height="32" rx="3" fill="#96653f"/><rect x="330" y="286" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="594" y="286" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="660" y="286" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="726" y="286" width="62" height="32" rx="3" fill="#6e4327"/><rect x="792" y="286" width="62" height="32" rx="3" fill="#96653f"/><rect x="858" y="286" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="924" y="286" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="990" y="286" width="62" height="32" rx="3" fill="#6e4327"/><rect x="1056" y="286" width="62" height="32" rx="3" fill="#96653f"/><rect x="-33" y="322" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="33" y="322" width="62" height="32" rx="3" fill="#6e4327"/><rect x="99" y="322" width="62" height="32" rx="3" fill="#96653f"/><rect x="165" y="322" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="231" y="322" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="297" y="322" width="62" height="32" rx="3" fill="#6e4327"/><rect x="627" y="322" width="62" height="32" rx="3" fill="#96653f"/><rect x="693" y="322" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="759" y="322" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="825" y="322" width="62" height="32" rx="3" fill="#6e4327"/><rect x="891" y="322" width="62" height="32" rx="3" fill="#96653f"/><rect x="957" y="322" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="1023" y="322" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="1089" y="322" width="62" height="32" rx="3" fill="#6e4327"/><rect x="-66" y="358" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="0" y="358" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="66" y="358" width="62" height="32" rx="3" fill="#6e4327"/><rect x="132" y="358" width="62" height="32" rx="3" fill="#96653f"/><rect x="198" y="358" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="264" y="358" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="330" y="358" width="62" height="32" rx="3" fill="#6e4327"/><rect x="594" y="358" width="62" height="32" rx="3" fill="#6e4327"/><rect x="660" y="358" width="62" height="32" rx="3" fill="#96653f"/><rect x="726" y="358" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="792" y="358" width="62" height="32" rx="3" fill="#8a5a38"/><rect x="858" y="358" width="62" height="32" rx="3" fill="#6e4327"/><rect x="924" y="358" width="62" height="32" rx="3" fill="#96653f"/><rect x="990" y="358" width="62" height="32" rx="3" fill="#7c4d2e"/><rect x="1056" y="358" width="62" height="32" rx="3" fill="#8a5a38"/><rect y="392" width="1000" height="38" fill="#241811"/>
+ <g fill="#1b110c" transform="translate(-24 0)"><path d="M446 332C446 312 462 306 486 309C506 312 520 308 530 298L548 256C552 246 560 240 566 240L567 228L575 239C582 244 588 256 600 270C604 276 602 284 594 285C586 286 578 280 570 278C566 292 562 314 554 328C550 336 548 340 548 348L552 398H543L536 350L528 344L530 398H521L514 346C500 350 484 350 472 346L468 364L472 398H463L456 366L452 398H443L446 360C448 350 446 342 446 332Z"/><path d="M450 316C432 316 428 342 434 372C440 356 444 344 454 334Z"/><path d="M566 240C550 246 540 270 528 298L540 300C548 276 556 258 570 250Z" fill="#3a2014"/></g></svg>
+<figcaption>It’s nearly finished. Notice how low the sun is.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 14 of 41, the Norse myth of the wall and the eight-legged horse</p>
+<h1>This Is the Wall</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="treasures.html">Story 13: Don’t Stop the Bellows</a><a href="idunn.html">Story 15: The Word for It</a></nav>
+<article id="story">
+<p><b>This is the wall that the stranger built.</b></p>
+<p>It goes all the way around the home of the gods. It’s so high that clouds sit down on it to rest. No giant has ever climbed it. There is one gap, as wide as a gate, where the last few stones are missing. I’ll tell you why they’re missing, and when I have, you may not like the wall so much.</p>
+<p><b>This is the man who built the wall.</b></p>
+<p>He came out of the north on foot, leading a horse. It was early in the world. The gods had houses by then, <button class="term" data-w="opulent">opulent</button> ones, with gold on the roofs, but there was nothing around them except grass. He had big hands and quiet manners.</p>
+<p>“I’ll build you a wall,” he said. “The giants will never get over it.”</p>
+<p>“What do you want for it?” said the gods.</p>
+<p>“I want Freyja for my wife,” he said. “And I want the sun. And I want the moon.”</p>
+<p><b>This is the price that he asked for the wall.</b></p>
+<p>It was <button class="term" data-w="exorbitant">exorbitant</button>. It was so <button class="term" data-w="exorbitant">exorbitant</button> that at first nobody was even angry. They would have laughed, if he had been laughing. It was the most <button class="term" data-w="audacious">audacious</button> thing that anyone had ever said in that hall. Freyja went out, and they heard the door.</p>
+<p><b>This is the god who had an idea.</b></p>
+<p>“Say yes,” said Loki. “But say one winter. One man, one winter, and nobody to help him. If a single stone is missing on the first day of summer, he gets nothing at all. It isn’t <button class="term" data-w="feasible">feasible</button>. He’ll build us half a wall, and then he’ll have to go home, and we’ll have half a wall for free.”</p>
+<p>That is one way to <button class="term" data-w="exploit">exploit</button> a man, and they knew it. They looked at the floor. Then they said yes.</p>
+<p>The stranger thought it over. “I’d want to use my horse,” he said.</p>
+<p>“What harm is there in a horse?” said Loki.</p>
+<p>“Shouldn’t we wait for Thor?” said somebody. Thor was away in the east.</p>
+<p>“That would take weeks,” said Loki. “Let’s <button class="term" data-w="expedite">expedite</button> this.”</p>
+<p>So they swore. They swore the heaviest oaths there are, in front of witnesses, that the bargain would be kept and that the man would not be harmed. Everything was <button class="term" data-w="contingent">contingent</button> on one day. They shook his hand.</p>
+<p><b>This is the horse that hauled the stone.</b></p>
+<p>His name was Svadilfari. He worked at night. They could hear the sledge out there in the dark, going away, and coming back, and going away. In the morning there would be a hill where there hadn’t been a hill, and it would be made of cut stone. The horse hauled by night and the man built by day, and neither of them seemed to sleep. Nobody ever saw him <button class="term" data-w="squander">squander</button> an hour. Sometimes he put his hand on the horse’s neck.</p>
+<p>And the wall went up.</p>
+<p><b>This is the winter that should have been long.</b></p>
+<p>In the beginning the gods used to come out and look. They brought their friends. They said that it was good work. By midwinter they had stopped bringing their friends. They had been so sure that it wasn’t <button class="term" data-w="feasible">feasible</button>. They thought that the snow would stop him, but the snow only seemed to <button class="term" data-w="expedite">expedite</button> things, because the sledge ran better on ice. One of them counted the days, and one of them counted the stones, and they didn’t like to tell each other what they got.</p>
+<p>And the wall went up.</p>
+<p><b>This is the evening three days before summer.</b></p>
+<p>There was only the gate left to do. Freyja sat with her back to them all. The sun was shining in through the door, and they looked at it the way you look at somebody who has started to pack.</p>
+<p>“Who told us to let him have the horse?” said Odin.</p>
+<p>Nobody answered. They all turned their heads the same way.</p>
+<p>They took hold of Loki. They told him that if the stranger got his wages, Loki would die, and it would be slow. And Loki, who had broken every promise he ever made, made this one and meant it. He would <button class="term" data-w="thwart">thwart</button> the man, he said. He didn’t care what it cost.</p>
+<p><b>This is the mare who came out of the trees.</b></p>
+<p>That night the stranger led his horse out for the last loads. A little mare stepped out of the wood. She had been sent there to <button class="term" data-w="entice">entice</button> the horse away, though the stranger didn’t know it yet. She tossed her head, and she called, once.</p>
+<p>Svadilfari had not put a foot wrong all winter. He screamed. He broke his harness, and he went after her into the dark.</p>
+<p>The man ran after the horse. He called him by his name. They could hear him all that night, calling and calling, farther off each time.</p>
+<p>In the morning he came back alone. There was no stone. He stood in front of the gap with nothing in his hands, and he worked it out.</p>
+<p>And the wall did not go up.</p>
+<p><b>This is the man who was not a man.</b></p>
+<p>He began to grow. He was so angry that he couldn’t keep hold of the small shape any longer. He was a mountain giant, and he had been one all along. And how glad they were to see it! They had promised to do no harm to a man. Nobody, they said, had promised anything to a giant.</p>
+<p>They called for Thor, and Thor came. He hadn’t been there for the oaths, and nobody stopped to tell him. He paid the stranger’s wages with his hammer. It took one blow.</p>
+<p><b>This is the word for what they did.</b></p>
+<p>You can say that they <button class="term" data-w="thwart">thwarted</button> a thief. He would have taken the sun out of the sky. You can say that he lied to them, and he did. But he had been <button class="term" data-w="audacious">audacious</button> to their faces, in daylight, and what they did to him they did with their eyes on the floor. They had asked for a wall. He had built it. And they had sworn.</p>
+<p>To <button class="term" data-w="renege">renege</button> is to go back on your word. The old songs remember that it was done here. They remember because it got easier afterward. They say that is how the world will end, when it does. It won’t be the giants who bring it down. It will be people who <button class="term" data-w="renege">renege</button>.</p>
+<p><b>This is the colt that Loki brought home.</b></p>
+<p>He was away for most of a year. When he came back he was leading a gray colt with eight legs. It was his own. You’ll have guessed about the mare. Nobody made a joke, not one of them, and Odin took the colt, and there has never been a better horse.</p>
+<p><b>And this is the wall.</b></p>
+<p>Go up and put your hand on it. Feel along there. You can’t find the place where one stone stops and the next one begins. He only needed three more days.</p>
+<p>They hung a gate in the gap, and it’s a good gate, and the gods go in and out by it every day. You can always tell which of them were there for the oaths. They walk a little faster, just at that spot.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li aria-current="page">This Is the Wall<small>you are here</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>, in the part called <em>Gylfaginning</em>. From it: the price, the one winter, the horse Svadilfari, the oaths, the three days left, the mare, and the broken promise. The <em>Poetic Edda</em> also says that oaths were broken here.</p>
+<p class="note">Made up here: the stranger calling his horse, the missing stones, and the gate. The old texts don’t say who finished the wall.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "exorbitant": [ "ig-ZOR-bih-tunt", "adjective", "Of a price or demand, far too high.", [ "He is asking for far too much.", "It is more than anyone could pay." ], "Latin <em>ex</em>, out of, and <em>orbita</em>, a track. The price has left its orbit."
+ ],
+ "audacious": [ "aw-DAY-shus", "adjective", "Shockingly bold.", [ "It took nerve to ask for the sun.", "He was bold to their faces." ], "From Latin <em>audere</em>, to dare. It can be praise or blame."
+ ],
+ "feasible": [ "FEE-zuh-bul", "adjective", "Possible to do.", [ "Loki thinks it can’t be done.", "They were sure that he couldn’t finish." ], "From French <em>faire</em>, to do. It is do-able."
+ ],
+ "expedite": [ "EK-spih-dyt", "verb", "To make something happen faster.", [ "Loki wants to hurry it along.", "The ice speeds up the work." ], "From Latin for freeing the feet. It is the opposite of <em>impede</em>, which catches them."
+ ],
+ "thwart": [ "THWORT", "verb", "To stop someone from doing what they planned.", [ "Loki promises to stop him.", "They stopped the plan." ], "From an Old Norse word for across. You put something across their path."
+ ],
+ "renege": [ "rih-NEG", "verb", "To go back on a promise or a deal.", [ "They broke their word.", "People who break their promises will end the world." ], "From Latin <em>negare</em>, to deny. It is usually followed by <em>on</em>."
+ ],
+ "opulent": [ "OP-yuh-lunt", "adjective", "Rich and luxurious, in a way that shows off money.", [ "Their houses are rich and showy." ], "From Latin <em>ops</em>, wealth."
+ ],
+ "exploit": [ "ik-SPLOYT", "verb", "To use a person or a situation for your own gain, often unfairly.", [ "They would get his work for nothing." ], "It can be neutral too: a plant can exploit a patch of sun. As a noun, an <em>exploit</em> is a daring deed."
+ ],
+ "contingent": [ "kun-TIN-junt", "adjective", "Depending on something else that may or may not happen.", [ "The whole deal hangs on one day." ], "You will usually see it with <em>on</em>: contingent on the weather."
+ ],
+ "squander": [ "SKWAHN-dur", "verb", "To waste something valuable, such as money, time or a chance.", [ "He never wastes any time." ], "Nobody is sure where it comes from. An early meaning was to scatter."
+ ],
+ "entice": [ "en-TYSS", "verb", "To tempt someone by offering something they want.", [ "The mare is there to tempt the horse." ], "Think of an ad that promises a prize."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"opulent":"The King Who Got His Wish","exploit":"The Queen Who Checked","contingent":"Don’t Look Back","squander":"The Queen Who Checked","entice":"Live from the Footrace"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "feasible",
+  "t": "Engineers studied the plan for a bridge across the bay. It would be expensive and slow, they reported, but it was ______. Nothing about it was beyond what builders already knew how to do.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "popular",
+   "harmful",
+   "ordinary",
+   "feasible"
+  ],
+  "a": 3,
+  "y": "Builders already know how, so it can be done."
+ },
+ {
+  "w": "exorbitant",
+  "t": "It was so <u>exorbitant</u> that at first nobody was even angry.",
+  "s": "As used in the text, what does the word “exorbitant” most nearly mean?",
+  "o": [
+   "Secret",
+   "Outrageously high",
+   "Badly explained",
+   "Carefully chosen"
+  ],
+  "a": 1,
+  "y": "It describes a price: Freyja, the sun and the moon."
+ },
+ {
+  "w": "renege",
+  "t": "The company promised its workers a bonus in June. In July the money still had not come, and the workers feared that their managers meant to ______ on the deal.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "improve",
+   "insist",
+   "renege",
+   "report"
+  ],
+  "a": 2,
+  "y": "They are afraid that the promise will be broken."
+ },
+ {
+  "w": "expedite",
+  "t": "“That would take weeks,” said Loki. “Let’s <u>expedite</u> this.”",
+  "s": "As used in the text, what does the word “expedite” most nearly mean?",
+  "o": [
+   "Speed up",
+   "Write down",
+   "Call off",
+   "Think over"
+  ],
+  "a": 0,
+  "y": "He doesn’t want to wait for weeks."
+ },
+ {
+  "w": "audacious",
+  "t": "In 1911 a thief hid in a closet overnight, took a famous painting off the wall, and walked out with it under his coat. It was one of the most ______ crimes in the history of art.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "tentative",
+   "audacious",
+   "charitable",
+   "forgettable"
+  ],
+  "a": 1,
+  "y": "Walking out with it under your coat takes shocking nerve."
+ },
+ {
+  "w": "thwart",
+  "t": "He would <u>thwart</u> the man, he said. He didn’t care what it cost.",
+  "s": "As used in the text, what does the word “thwart” most nearly mean?",
+  "o": [
+   "Pay",
+   "Warn",
+   "Stop",
+   "Follow"
+  ],
+  "a": 2,
+  "y": "Loki has to keep the wall from being finished."
+ },
+ {
+  "w": "contingent",
+  "t": "Everything was <u>contingent</u> on one day.",
+  "s": "As used in the text, what does the word “contingent” most nearly mean?",
+  "o": [
+   "Dependent",
+   "Written",
+   "Wasted",
+   "Celebrated"
+  ],
+  "a": 0,
+  "y": "If one stone is missing on that day, he gets nothing. This word came from the story of Orpheus."
+ },
+ {
+  "w": "squander",
+  "t": "Nobody ever saw him <u>squander</u> an hour.",
+  "s": "As used in the text, what does the word “squander” most nearly mean?",
+  "o": [
+   "Count",
+   "Enjoy",
+   "Lose track of",
+   "Waste"
+  ],
+  "a": 3,
+  "y": "He works all day and all night. This word came from the story of Penelope."
+ }
+];
+const KEY='vocab-wall-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','wall')}catch(e){}</script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Previously, on Olympus · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Io, who was turned into a cow. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A small white cow beside a river, with the letters I and O scratched in the mud in front of her"><rect width="1000" height="430" fill="#8fb9b0"/><path d="M700 60c-30-34-90-20-94 14-40-6-60 40-26 58h250c44-8 36-62-6-62-6-36-64-46-84-14-12-10-30-8-40 4z" fill="#3a3a48"/><circle cx="150" cy="80" r="36" fill="#fff1b8"/><path d="M0 210C160 176 320 200 480 188S800 176 1000 200V300H0Z" fill="#7a9a5a"/><path d="M0 250C240 228 460 262 640 236S900 240 1000 232V430H0Z" fill="#4a9ab0"/><path d="M60 262q40-8 80 0M300 268q50-8 100 0M700 256q50-8 100 0" stroke="#86c9bd" stroke-width="6" fill="none"/><path d="M0 330C200 296 420 306 620 296S880 306 1000 290V430H0Z" fill="#8a5a34"/><path d="M0 330C200 296 420 306 620 296S880 306 1000 290" stroke="#6b8a48" stroke-width="12" fill="none"/>
+ <g stroke="#5f7d3e" stroke-width="6" stroke-linecap="round"><path d="M70 330q-6-60 6-110M92 326q2-50 20-92M50 334q-14-40-20-80M900 304q-4-60 10-104M924 300q6-46 24-80M946 300q14-30 30-54"/></g><g fill="#7c3f1e"><rect x="70" y="196" width="10" height="32" rx="5"/><rect x="904" y="176" width="10" height="32" rx="5"/></g>
+ <g fill="#f8f1e0"><path d="M716 290h20l-4 60h-14zM816 290h20l2 56h-16z" fill="#ddd2ba"/><path d="M716 346h18M822 342h18" stroke="#4a2a1a" stroke-width="10"/><path d="M640 312C620 250 640 206 700 200L840 196C880 200 890 250 876 300L872 352H852L848 296 760 298 700 296 696 356H676L672 300Z"/><path d="M700 214C660 190 640 190 612 210L566 236C552 250 556 266 572 268L616 262 660 268 706 250Z"/><path d="M866 220q26 30 14 78" stroke="#f8f1e0" stroke-width="7" fill="none"/></g><path d="M640 200q-10-30-34-34M624 204q-24-14-44-2" stroke="#b98a4a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M656 206l28-14-10 26z" fill="#e8d9bd"/><circle cx="608" cy="230" r="6" fill="#1b110c"/><path d="M600 240q-2 12-4 20" stroke="#4a9ab0" stroke-width="4" stroke-linecap="round"/><path d="M566 262q8 6 16 4" stroke="#b98a7a" stroke-width="4" fill="none"/><path d="M676 354h20M852 350h20" stroke="#5b3420" stroke-width="10"/>
+ <g stroke="#3a2014" stroke-width="13" fill="none" stroke-linecap="round"><path d="M402 338L394 398"/><ellipse cx="484" cy="366" rx="40" ry="29"/></g><path d="M676 366q-70 34-140 24" stroke="#5b3420" stroke-width="5" fill="none" stroke-dasharray="3 14" stroke-linecap="round"/></svg>
+<figcaption>It’s lucky that it was a short name.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 32 of 41, the Greek myth of Io, who was turned into a cow</p>
+<h1>Previously, on Olympus</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="hephaestus.html">Story 31: A Chair for My Mother</a><a href="dionysus.html">Story 33: Melas Comes Up Laughing</a></nav>
+<article id="story">
+<h3>Episode 1: The Cloud</h3>
+<p><em>In this week’s Olympus: Zeus has a secret. The weather has a problem.</em></p>
+<p>It’s a bright morning beside the river Inachus. Io, the river god’s daughter, is walking home along the bank. She has been having strange dreams. Zeus sees her from above, and because he is Zeus, he doesn’t ask himself whether he should.</p>
+<p>She says no. She runs. He throws a thick black cloud over the whole valley, so that nobody will see what he does next.</p>
+<p>On Olympus, Hera looks down. She has been married to him for a long time. It’s noon, there isn’t a breath of wind, and there is exactly one cloud.</p>
+<p>“That,” says Hera, “is either the oddest weather I have ever seen, or it’s my husband.”</p>
+<p>She parts the cloud with one hand.</p>
+<p><b>Next time:</b> <em>“What cow?”</em></p>
+<h3>Episode 2: The Cow</h3>
+<p><em>Previously: the cloud. The hand.</em></p>
+<p>He has about a second. When the light comes in, Zeus is standing in a field with his arm around a small white cow.</p>
+<p>It’s a <button class="term" data-w="metamorphosis">metamorphosis</button> so quick that Io herself hasn’t understood it yet. She looks down, and her hands are hooves.</p>
+<p>“What a pretty cow,” says Hera. “Whose is she?”</p>
+<p>“No one’s,” says Zeus. “She just came up. Out of the ground.”</p>
+<p>It’s a <button class="term" data-w="contrived">contrived</button> sort of answer, and you can see him wishing that he’d had longer to work on it. Hera walks all the way round the cow. She stops to <button class="term" data-w="scrutinize">scrutinize</button> the eyes. They’re a girl’s eyes, and they are terrified.</p>
+<p>“And how old would you say she is?”</p>
+<p>“It’s hard to tell, with cows.”</p>
+<p>“And does she have a name?”</p>
+<p>“I expect so,” says Zeus. He has never been so <button class="term" data-w="evasive">evasive</button> in his life. He’s looking at a tree.</p>
+<p>Then Hera smiles, and it’s the most <button class="term" data-w="ominous">ominous</button> thing in the episode.</p>
+<p>“Give her to me,” she says. “As a present.”</p>
+<p>What can he do? If he says no, then it isn’t a cow. If he says yes, he has handed Io over to the one person who hates her most. The camera stays on his face. It’s a handsome face, and there’s nothing behind it at all.</p>
+<p>“Of course, my love,” says Zeus.</p>
+<p><b>Next time:</b> <em>A hundred eyes. One rope.</em></p>
+<h3>Episode 3: The Watchman</h3>
+<p><em>Previously: “As a present.”</em></p>
+<p>Hera isn’t <button class="term" data-w="gullible">gullible</button>, and she knows a stolen glance when she sees one. She wants the cow under <button class="term" data-w="surveillance">surveillance</button>, day and night. She calls in Argus.</p>
+<p>Fans have been asking for more Argus, and here he is. He’s a giant with a hundred eyes, all over his head, front and back. They sleep in turns, two at a time, and the other ninety-eight stay open. He isn’t a cruel man. He was told to watch, so he watches. He ties her to an olive tree. If she turns her back on him, he can still see her. If he turns his back on <em>her</em>, he can still see her.</p>
+<p>She eats leaves, and she sleeps on the bare ground. When she’s thirsty there is a muddy ditch. She tries to hold out her arms to him and ask him to let her go, but she hasn’t got any arms. She opens her mouth to say please, and it comes out as a moo.</p>
+<p>It frightens her so much that she doesn’t try it again.</p>
+<p><b>Next time:</b> <em>Io goes home.</em></p>
+<h3>Episode 4: The Letter</h3>
+<p><em>There’s no recap this week. The makers of the program asked for this one to be shown without music.</em></p>
+<p>Argus lets her graze along the riverbank, and she finds that she knows where she is. This is the place where she used to play.</p>
+<p>Her sisters are there. They pat her. They say what a lovely cow. Her father is there, too, old Inachus, with reeds in his hair. He has been looking for his daughter for a month. He has looked everywhere in the world, and he’s begun to look under things. He pulls up some grass and holds it out.</p>
+<p>She licks his hand. She’s crying, and he thinks that cows’ eyes must do that.</p>
+<p>She can’t tell him. There isn’t any way to tell him. Then she looks down at the ground, which is soft there beside the water, and she puts one hoof forward, and she drags it.</p>
+<p>It takes her a long time. First she makes a straight line. Then, next to it, going carefully all the way round, she makes a circle.</p>
+<p><em>IO.</em></p>
+<p>It’s lucky that it was a short name.</p>
+<p>Her father looks at it. He looks at the hoof. And he puts both arms around the cow’s neck and holds on to her horns, and says, “It’s you. I’ve been looking for you everywhere, and it’s you.” He says that it was easier when he hadn’t found her. He says that he had been going to choose her a husband. He says a lot of things, and she can’t answer any of them. She leans on him.</p>
+<p>Then Argus comes, with all his eyes, and leads her away to another field. He is as gentle about it as you can be. He climbs up on a hill where he can see in every direction.</p>
+<p>Her father stays where he is until the river comes up and washes the letters out.</p>
+<p><b>Next time:</b> <em>We don’t know. We’ll see you next week.</em></p>
+<h3>Episode 5: The Bedtime Story</h3>
+<p><em>Previously: two letters.</em></p>
+<p>Zeus has been watching the show too, it seems, and he can’t stand it. He doesn’t go himself. He sends Hermes.</p>
+<p>Hermes comes strolling over the hill, dressed as a shepherd, playing a set of pipes. Argus is glad of the company. When you’re on <button class="term" data-w="surveillance">surveillance</button> duty, no one ever stops to talk.</p>
+<p>“Sit down,” says Argus. “There’s some shade over here.”</p>
+<p>So Hermes sits, and he plays, and he talks. It’s dull on purpose. One by one the eyes begin to close. Ten go, and then thirty. But they’re <button class="term" data-w="resilient">resilient</button>, those eyes, and whenever fifty shut, some other fifty wake up to see what they’re missing.</p>
+<p>“How do they make those pipes?” asks Argus, yawning.</p>
+<p>“Now, there’s a long story,” says Hermes happily, and he tells him about a nymph called Syrinx, and who chased her, and how she turned into reeds. Around the part with the reeds he looks up. All hundred are shut.</p>
+<p>What he does next is quick, and it happens off screen.</p>
+<p>Hera comes for the eyes herself. She gathers them up, every one, and she sets them in the tail of her favorite bird, where they’ll never have to stay awake again. That’s why the peacock looks at you like that. She stays with it for some time. She had liked Argus.</p>
+<p><b>Next time:</b> <em>She’s free. That’s the bad news.</em></p>
+<h3>Episode 6: The Fly</h3>
+<p><em>Previously: a hundred, ninety, fifty, none.</em></p>
+<p>Io is free for about a minute and a half.</p>
+<p>Then Hera sends a fly. It’s only a gadfly, no bigger than a bean, but it’s <button class="term" data-w="relentless">relentless</button>. It doesn’t eat, and it doesn’t sleep, and it doesn’t listen to reason. It stings her, and she runs, and whenever she slows down it stings her again.</p>
+<p>She runs the whole length of Greece. She runs along the sea on the western side, and they call it the Ionian Sea now, after her. She swims from Europe over to Asia at the narrow place, which they call the Bosporus. It means the cow’s crossing. She runs through countries that don’t have names, and past people who point.</p>
+<p>This episode was filmed on location, and it goes on for longer than you’d think that anyone could bear to watch. That’s the point of it. The <button class="term" data-w="metamorphosis">metamorphosis</button> in Episode 2 took one second, and it was somebody else’s bad idea. This is what it’s like to be the one who has to live in it.</p>
+<p><b>Next time:</b> <em>Egypt.</em></p>
+<h3>Episode 7: The River</h3>
+<p><em>Series finale.</em></p>
+<p>She comes to the Nile, and she can’t go any farther. She gets down on her knees in the mud at the edge of the water. She can’t lift her arms, so she lifts her head. She looks up at the sky, and she makes a sound, and it isn’t a moo and it isn’t a word. It’s quite clear what it means. It means, <em>Enough.</em></p>
+<p>And Zeus, at long last, does what he ought to have done in Episode 1. He stops being <button class="term" data-w="evasive">evasive</button>, and he tells his wife the truth.</p>
+<p>There’s no <button class="term" data-w="contrived">contrived</button> excuse this time. He says that it was his fault and none of hers. He says that she never wanted any of it. He swears on the river Styx that Hera will never have cause to be hurt by her again, and he asks her to let the girl go.</p>
+<p>The two of them have a <button class="term" data-w="volatile">volatile</button> sort of marriage, and there’s a long pause here. We cut to the peacock. Hera turns to <button class="term" data-w="scrutinize">scrutinize</button> her husband’s face, the way she did with the cow’s. She seems to find what she was looking for.</p>
+<p>She calls off the fly.</p>
+<p>It begins with the ears. Then the horns shrink, and the big dark eyes grow smaller, and the hooves split and soften, and there are five of something, and five of something else. There’s nothing left of the cow but the whiteness. A young woman stands up on two feet beside the river. She sways. She looks at her hands, on both sides.</p>
+<p>She doesn’t say anything. She’s afraid that she’ll moo.</p>
+<p>She practices, all on her own, down among the reeds. The camera keeps back. We see her lips move. She tries something small, and stops, and puts her hand up to her throat, and tries it again.</p>
+<p>It’s her name. It’s only two letters. It comes out a little hoarse, and it’s hers.</p>
+<p><em>The fly was played by itself. After seven episodes of the most <button class="term" data-w="relentless">relentless</button> bad luck in the history of television, Io became a queen in Egypt, and people there loved her so much that they said she was a goddess. She wrote to her father on the first day. It was a long letter. She used every word she could think of.</em></p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li aria-current="page">Previously, on Olympus<small>you are here</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid’s <em>Metamorphoses</em>, book 1: the cloud on a clear day, the white cow, Juno asking for her as a present, Argus, the letters in the dust, her father’s speech, Syrinx, the peacock, the Nile, and Io being afraid to speak in case she mooed. The gadfly and the long run past the Ionian Sea and the Bosporus are from Greek writers such as Aeschylus.</p>
+<p class="note">Zeus forces himself on Io in the old story. This version doesn’t show it, but it doesn’t pretend that she was willing.</p>
+<p class="note">Made up here: the television show, Hera’s liking for Argus, Io practicing her name, and the letter home.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "metamorphosis": [ "met-uh-MOR-fuh-sis", "noun", "A complete change from one form into another.", [ "She has been turned into a cow.", "It means the change in Episode 2." ], "Greek <em>meta</em>, change, and <em>morphe</em>, shape. Caterpillars do it."
+ ],
+ "contrived": [ "kun-TRYVD", "adjective", "Forced and unnatural, obviously made up on purpose.", [ "His excuse sounds made up.", "He isn’t making anything up now." ], "To <em>contrive</em> is to scheme. The effort shows."
+ ],
+ "scrutinize": [ "SKROO-tuh-nyz", "verb", "To look at something very closely and carefully.", [ "She looks very closely at the eyes.", "She studies his face for a lie." ], "From Latin for searching through rags for something useful."
+ ],
+ "evasive": [ "ih-VAY-siv", "adjective", "Avoiding a straight answer, or avoiding being caught.", [ "He won’t give a straight answer.", "He finally stops dodging." ], "From <em>evade</em>. An evasive person looks at the ceiling."
+ ],
+ "surveillance": [ "sur-VAY-luns", "noun", "Close and constant watching, usually of someone under suspicion.", [ "She wants the cow watched all the time.", "He’s on guard duty." ], "French <em>sur</em>, over, and <em>veiller</em>, to watch. It is a cousin of <em>vigilant</em>."
+ ],
+ "relentless": [ "rih-LENT-lis", "adjective", "Never stopping and never easing up.", [ "The fly never stops.", "The bad luck never let up." ], "To <em>relent</em> is to soften. This never does."
+ ],
+ "ominous": [ "OM-ih-nus", "adjective", "Giving the feeling that something bad is coming.", [ "The smile means trouble." ], "From <em>omen</em>, a sign of the future."
+ ],
+ "gullible": [ "GUL-uh-bul", "adjective", "Too ready to believe things, so easily tricked.", [ "She isn’t easily fooled." ], "To <em>gull</em> somebody is an old word for fooling them."
+ ],
+ "resilient": [ "rih-ZIL-yunt", "adjective", "Able to recover quickly after something hard.", [ "The eyes keep recovering." ], "From Latin for jumping back, as a spring does."
+ ],
+ "volatile": [ "VOL-uh-tul", "adjective", "Likely to change or explode without warning.", [ "Their marriage could blow up at any time." ], "From Latin <em>volare</em>, to fly."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"ominous":"What Hymir Saw","gullible":"If the Baby Cries, Make a Louder Noise","resilient":"None of Us Let Her In","volatile":"The Goat Who Played for the Dragon"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "contrived",
+  "t": "It’s a <u>contrived</u> sort of answer, and you can see him wishing that he’d had longer to work on it.",
+  "s": "As used in the text, what does the word “contrived” most nearly mean?",
+  "o": [
+   "Kind and gentle",
+   "Obviously made up",
+   "Completely honest",
+   "Very short"
+  ],
+  "a": 1,
+  "y": "A cow does not come up out of the ground."
+ },
+ {
+  "w": "scrutinize",
+  "t": "The jeweler took out her glass and began to ______ the stone. After a long minute she put it down. “It’s a very nice piece of bottle,” she said.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "allocate",
+   "conceal",
+   "admire",
+   "scrutinize"
+  ],
+  "a": 3,
+  "y": "She examines it closely."
+ },
+ {
+  "w": "evasive",
+  "t": "He has never been so <u>evasive</u> in his life. He’s looking at a tree.",
+  "s": "As used in the text, what does the word “evasive” most nearly mean?",
+  "o": [
+   "Unwilling to answer directly",
+   "Full of energy",
+   "Sorry for himself",
+   "Easy to understand"
+  ],
+  "a": 0,
+  "y": "He says that it’s hard to tell and that he expects so."
+ },
+ {
+  "w": "surveillance",
+  "t": "She wants the cow under <u>surveillance</u>, day and night.",
+  "s": "As used in the text, what does the word “surveillance” most nearly mean?",
+  "o": [
+   "A doctor’s care",
+   "A heavy blanket",
+   "Close watch",
+   "A strong roof"
+  ],
+  "a": 2,
+  "y": "She has hired a man with a hundred eyes."
+ },
+ {
+  "w": "metamorphosis",
+  "t": "In six weeks the shy boy at the back had become the star of the school play. His teachers had never seen such a ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "coincidence",
+   "stalemate",
+   "surveillance",
+   "metamorphosis"
+  ],
+  "a": 3,
+  "y": "He has changed completely."
+ },
+ {
+  "w": "relentless",
+  "t": "It’s only a gadfly, no bigger than a bean, but it’s <u>relentless</u>.",
+  "s": "As used in the text, what does the word “relentless” most nearly mean?",
+  "o": [
+   "Never stopping",
+   "Hard to see",
+   "Very rare",
+   "Easily scared"
+  ],
+  "a": 0,
+  "y": "It doesn’t eat or sleep, and it stings her every time she slows down."
+ },
+ {
+  "w": "volatile",
+  "t": "The two of them have a <u>volatile</u> sort of marriage.",
+  "s": "As used in the text, what does the word “volatile” most nearly mean?",
+  "o": [
+   "Secret",
+   "Easily forgotten",
+   "Likely to explode",
+   "Long and happy"
+  ],
+  "a": 2,
+  "y": "There could be a storm at any second. This word came from the story of Typhon."
+ },
+ {
+  "w": "resilient",
+  "t": "But they’re <u>resilient</u>, those eyes, and whenever fifty shut, some other fifty wake up.",
+  "s": "As used in the text, what does the word “resilient” most nearly mean?",
+  "o": [
+   "Dishonest",
+   "Quick to recover",
+   "Slow to notice",
+   "Pretty"
+  ],
+  "a": 1,
+  "y": "They keep coming back. This word came from the story of Leto."
+ }
+];
+const KEY='vocab-zeus-hera-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','zeus-hera')}catch(e){}</script>
+</body>
+</html>

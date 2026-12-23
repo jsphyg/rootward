@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ten Minutes Old · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Ask and Embla. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Two pale driftwood logs on a gray beach, one of them with the shape of a shoulder and a face beginning to show"><rect width="1000" height="430" fill="#b9c3c1"/><path d="M0 0H1000V120Q700 160 400 130T0 140Z" fill="#cdd5d1"/><circle cx="730" cy="96" r="34" fill="#f4ecd6"/><path d="M0 190H1000V290H0Z" fill="#5f8a92"/><path d="M0 214q60-10 120 0t120 0 120 0 120 0 120 0 120 0 120 0 160 0M0 244q80-12 160 0t160 0 160 0 160 0 160 0 200 0" stroke="#93b4b8" stroke-width="5" fill="none"/><path d="M0 276Q150 262 300 280T640 278 1000 268V430H0Z" fill="#e9eee9"/><path d="M0 290Q150 276 300 294T640 292 1000 282V430H0Z" fill="#c9b38c"/><path d="M0 350Q300 330 600 356T1000 346V430H0Z" fill="#b79c72"/>
+ <g><path d="M700 330C740 306 860 300 950 312l26 14-20 20C880 356 760 360 704 350Z" fill="#8f7a5f"/><path d="M724 330q110-20 220-6M740 344q90-6 180-4" stroke="#6d5a43" stroke-width="4" fill="none"/><path d="M850 306l20-34M870 272l14-8" stroke="#8f7a5f" stroke-width="12" stroke-linecap="round"/></g>
+ <g><ellipse cx="470" cy="392" rx="280" ry="14" fill="#8f7750" opacity=".6"/><path d="M196 372L170 356 200 346C260 330 320 334 380 336 430 326 470 316 520 326 552 300 604 292 640 318 664 338 660 376 632 390 596 404 556 396 536 382 440 398 280 398 196 372Z" fill="#a98f6d"/><path d="M200 358C300 346 360 352 440 356M214 374C320 384 420 378 500 368" stroke="#7d674c" stroke-width="4" fill="none"/><path d="M380 336C430 326 470 316 520 326 510 350 470 360 430 356Z" fill="#c4a27d"/><path d="M430 334q50 4 60 40l40 16" stroke="#c4a27d" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M524 384l26 2M526 390l22 8M522 394l14 12" stroke="#c4a27d" stroke-width="6" stroke-linecap="round"/>
+ <path d="M552 318C580 292 634 294 648 332 656 364 632 392 598 388 566 386 544 350 552 318Z" fill="#dcb58e"/><path d="M552 318C530 330 532 368 544 384 556 396 580 398 598 388 572 376 560 346 566 312Z" fill="#8a6a48"/><path d="M586 334q10 8 20-2M618 326q8 6 16-4" stroke="#5b3f28" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M612 334q10 10 2 16l-8 0" stroke="#a8794f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M598 366q14 8 26-2" stroke="#9c4f3a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M640 312l26-22M654 300l18 0" stroke="#a98f6d" stroke-width="7" stroke-linecap="round"/></g>
+ <g fill="none" stroke="#f7f4ea" stroke-width="7" stroke-linecap="round"><path d="M392 92q26-24 44 2 20-24 46-2"/><path d="M560 62q14-13 24 1 11-13 25-1" stroke-width="5"/></g><path d="M640 404q30-10 60 0M120 408q40-10 80 0" stroke="#a5895f" stroke-width="5" fill="none"/></svg>
+<figcaption>“This looks like somebody,” said the youngest.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 40 of 41, the Norse myth of Ask and Embla</p>
+<h1>Ten Minutes Old</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="making.html">Story 39: How Long For</a><a href="sunmoon.html">Story 41: Closer</a></nav>
+<article id="story">
+<p>There was a tree lying on the beach. There were two of them, in fact, but neither one knew about the other. They didn’t know about the beach.</p>
+<p>They had come down a river and out to sea and in again with the tide, and the salt had stripped them bare. They were <button class="term" data-w="inanimate">inanimate</button>. A wave could roll one over, and it would lie the new way up until the next wave. That isn’t sad. There was nobody in there for it to be sad for.</p>
+<p>Three brothers came along the sand. They looked as though they’d been working hard at something for days. The youngest sat down on one of the trees.</p>
+<p>“Well, it’s finished,” said the eldest. He meant the world. “Look at it.”</p>
+<p>“Who’s going to?” said the middle one.</p>
+<p>Nobody had an answer to that. The sea came in and went out.</p>
+<p>“This looks like somebody,” said the youngest. He had stood up, and he was looking at the thing that he’d been sitting on. “There. That’s a shoulder.”</p>
+<h3>Breath</h3>
+<p>The eldest knelt down, and put his mouth to the wood, and blew.</p>
+<p>In.</p>
+<p>Out.</p>
+<p>That was all there was. It went in and it went out. There was a space after the out, and something waited in the space to find out if there would be another one.</p>
+<p>There was another one.</p>
+<p>It wasn’t anybody yet. It was alive, but only the way that grass is, and grass doesn’t mind.</p>
+<h3>Mind</h3>
+<p>The second brother laid his hand where a forehead might be.</p>
+<p>Then there was a <em>this</em>.</p>
+<p>This was going in and out. It had been doing it for a while, so there was a <em>before</em>. This was lying on something, so there was a <em>something</em>. She had been <button class="term" data-w="sentient">sentient</button> for about as long as it takes to read this line, and already the world had come apart into two halves, and she was the smaller one.</p>
+<p><em>I</em>, she thought. Nobody had taught it to her. It was <button class="term" data-w="innate">innate</button>, the way that swimming is for a duck.</p>
+<p>Next came wanting. Until now each breath had simply arrived. Now she lay in the dark and wanted it, and was afraid that it wouldn’t come, and it came.</p>
+<p>So that was the first thing she ever felt. She was afraid, and then she was glad. She was never able to get them completely apart again.</p>
+<h3>A face</h3>
+<p>The youngest took the longest. He was <button class="term" data-w="meticulous">meticulous</button>. He said that these two would have to look at each other for years, so each face ought to be <button class="term" data-w="distinctive">distinctive</button>, and he wouldn’t be hurried.</p>
+<p>He did the ears first, and the whole sea came in.</p>
+<p>It was enormous. It was coming at her from every side, and she had no way to shut it. Then he did the skin, and there was cold, and wet sand, and every grain was a separate piece of news. Then he did the mouth. He left her eyes until the end, and he pushed up the lids with his thumbs.</p>
+<p>“There,” he said.</p>
+<p>She shut them again at once. Everybody does.</p>
+<p>The second time, she saw three faces, with a great deal of bright gray behind them. All three were watching her, and all three wanted something. She could see that straight away.</p>
+<p>“Well?” said the eldest. “What do you think of it?”</p>
+<p>She looked. It was a cold beach on an ordinary morning. A gull went over. She was the first person who had ever seen one.</p>
+<p>She tried out the mouth. It was stiff.</p>
+<p>“Is it always this loud?” she said.</p>
+<p>The youngest laughed so much that he had to sit down again, and this time he sat on the sand.</p>
+<h3>What it costs</h3>
+<p>“We have <button class="term" data-w="bestow">bestowed</button> three gifts on you,” said the eldest. He had a way of talking as if someone were carving it on a rock. “Breath, and thought, and a face. Your name is Embla.”</p>
+<p>“What do you want for them?” said Embla.</p>
+<p>He seemed surprised. “Nothing. They’re yours. It’s only that you can’t give them back.”</p>
+<p>She would think about that, on and off, for the rest of her life.</p>
+<p>Then they turned around to <button class="term" data-w="animate">animate</button> the other one, and she watched them do it. It’s a strange thing to watch. It was wood. It was wood, and it was wood, and then its side moved.</p>
+<p><em>That was me</em>, she thought. She looked down at her own hand, and opened it and closed it.</p>
+<p>From the knees down he was still <button class="term" data-w="inanimate">inanimate</button>. From the knees up he was a man with his eyes shut, and his whole face was tight, and she knew just what he was doing. He was wanting the next one, and he was afraid that it wouldn’t come.</p>
+<p>The brothers were talking about his nose. They hadn’t noticed. They had made this, but nobody had ever done it to them.</p>
+<p>It took her two tries to stand. She took one <button class="term" data-w="tentative">tentative</button> step, and then a worse one, and then she was down on the sand beside him, with her mouth next to his new ear.</p>
+<p>“There’s another one coming,” she said. “You don’t have to do anything. There’s another one after that.”</p>
+<p>He breathed. She felt it on her neck.</p>
+<p>After a time he opened his eyes and shut them again, and she waited, and he opened them.</p>
+<p>“It’s loud,” he said.</p>
+<p>“I know,” said Embla.</p>
+<h3>Afterward</h3>
+<p>The gods didn’t stay. The eldest pointed out a wall in the distance, and some green land inside it, and said that it was for them. That was all the instructions they got.</p>
+<p>The man’s name was Ask, which means ash tree. He had a <button class="term" data-w="distinctive">distinctive</button> nose, a little to the left, where there had once been a branch. They stood on the sand, the only two <button class="term" data-w="sentient">sentient</button> things for miles, unless you counted the gull. He was holding her hand. She didn’t think that he knew he was. Perhaps that was <button class="term" data-w="innate">innate</button> as well.</p>
+<p>“He said that they <button class="term" data-w="bestow">bestowed</button> it on us,” said Ask. “As if it was something special. What are we supposed to do with it?”</p>
+<p>She was listening to it go in and out. She’d begun to count, just to see if she could. She had got as far as thirty when she saw what counting meant. If you could count them, then there was a number.</p>
+<p>She looked at him. He had been alive for ten minutes. He was watching the gull with his mouth open.</p>
+<p>She’d have to tell him sometime. It didn’t have to be today.</p>
+<p>“Come on,” she said. “Let’s go and see what else is loud.”</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li aria-current="page">Ten Minutes Old<small>you are here</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">This is a few lines in the <em>Prose Edda</em> and two verses in an older poem, <em>The Seeress’s Prophecy</em>. Three gods find two trees on the shore and give them breath, mind, and a face with speech, hearing and sight. The man is Ask, which means ash tree. Nobody is certain what Embla means. The poem gives different names for two of the three gods.</p>
+<p class="note">Made up here: everything that happens inside Embla’s head, the gull, the nose, and the counting.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "inanimate": [ "in-AN-uh-mut", "adjective", "Not alive.", [ "There’s nobody in there yet. They’re only wood.", "His legs were still wood." ], "<em>In</em>, not, and Latin <em>anima</em>, breath or life. To <em>animate</em> is to give life."
+ ],
+ "sentient": [ "SEN-shunt", "adjective", "Able to feel and to notice things.", [ "She has just begun to notice things.", "They’re the only two who can feel anything." ], "From Latin <em>sentire</em>, to feel. <em>Sense</em> and <em>sentiment</em> are cousins."
+ ],
+ "innate": [ "ih-NAYT", "adjective", "There from birth, not learned.", [ "Nobody taught her to think “I.”", "Holding hands may have come built in." ], "From Latin <em>natus</em>, born. <em>Native</em> is a relative."
+ ],
+ "distinctive": [ "dih-STINGK-tiv", "adjective", "Different from others in a way that makes something easy to recognize.", [ "He wants nobody to mix them up.", "You’d know that nose anywhere." ], "It helps you <em>distinguish</em> one from another."
+ ],
+ "bestow": [ "bih-STOH", "verb", "To give something as a gift or an honor.", [ "He’s giving them the gifts formally.", "Ask is repeating the god’s grand word." ], "You bestow it <em>on</em> somebody."
+ ],
+ "meticulous": [ "muh-TIK-yuh-lus", "adjective", "Very careful about every small detail.", [ "He’s careful over every detail." ], "From Latin <em>metus</em>, fear. Think of someone afraid to miss a thing."
+ ],
+ "animate": [ "AN-ih-mayt", "verb", "To bring something to life, or make it lively.", [ "They’re bringing the second tree to life." ], "From Latin <em>anima</em>, breath or life. Cartoons are animated drawings."
+ ],
+ "tentative": [ "TEN-tuh-tiv", "adjective", "Careful and unsure, as if testing something out.", [ "She isn’t sure that her legs will work." ], "From Latin for trying. A tentative plan may still change."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"meticulous":"The Queen Who Checked","animate":"The Perfect Woman Has Some Notes","tentative":"The Perfect Woman Has Some Notes"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "inanimate",
+  "t": "A toddler will happily talk to a spoon, a sock or some other ______ object, as if it might answer.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "sentient",
+   "defiant",
+   "precarious",
+   "inanimate"
+  ],
+  "a": 3,
+  "y": "Spoons and socks aren’t alive."
+ },
+ {
+  "w": "sentient",
+  "t": "They stood on the sand, the only two <u>sentient</u> things for miles.",
+  "s": "As used in the text, what does the word “sentient” most nearly mean?",
+  "o": [
+   "Very cold",
+   "Able to feel and notice",
+   "Taller than the grass",
+   "Made of wood"
+  ],
+  "a": 1,
+  "y": "Everything else there is sand and water, unless you count the gull."
+ },
+ {
+  "w": "innate",
+  "t": "Baby sea turtles head for the water the moment they hatch. Nobody shows them the way, so the behavior must be ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "tentative",
+   "figurative",
+   "innate",
+   "contrived"
+  ],
+  "a": 2,
+  "y": "They are born with it."
+ },
+ {
+  "w": "distinctive",
+  "t": "He had a <u>distinctive</u> nose, a little to the left, where there had once been a branch.",
+  "s": "As used in the text, what does the word “distinctive” most nearly mean?",
+  "o": [
+   "Easy to recognize",
+   "Badly broken",
+   "Very large",
+   "Good at smelling"
+  ],
+  "a": 0,
+  "y": "You wouldn’t confuse it with another nose."
+ },
+ {
+  "w": "bestow",
+  "t": "“We have <u>bestowed</u> three gifts on you,” said the eldest.",
+  "s": "As used in the text, what does the word “bestowed” most nearly mean?",
+  "o": [
+   "Sold cheaply",
+   "Hidden",
+   "Given as an honor",
+   "Lent for a while"
+  ],
+  "a": 2,
+  "y": "He makes it sound very grand. They’re gifts, and they can’t be given back."
+ },
+ {
+  "w": "bestow",
+  "t": "Each spring the university will ______ its highest award on one teacher.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "eradicate",
+   "bestow",
+   "salvage",
+   "recant"
+  ],
+  "a": 1,
+  "y": "It gives the award as an honor."
+ },
+ {
+  "w": "meticulous",
+  "t": "The youngest took the longest. He was <u>meticulous</u>.",
+  "s": "As used in the text, what does the word “meticulous” most nearly mean?",
+  "o": [
+   "Not very bright",
+   "Bored with the job",
+   "Proud of himself",
+   "Careful about every detail"
+  ],
+  "a": 3,
+  "y": "He won’t be hurried. This word came from an earlier story."
+ },
+ {
+  "w": "tentative",
+  "t": "She took one <u>tentative</u> step, and then a worse one.",
+  "s": "As used in the text, what does the word “tentative” most nearly mean?",
+  "o": [
+   "Unsure",
+   "Angry",
+   "Very long",
+   "Graceful"
+  ],
+  "a": 0,
+  "y": "She has never walked before. This word came from an earlier story."
+ }
+];
+const KEY='vocab-ask-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','ask')}catch(e){}</script>
+</body>
+</html>

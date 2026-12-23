@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What Hymir Saw · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Thor’s fishing trip. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A small boat on flat dark water, with an enormous coil passing underneath it"><rect width="1000" height="430" fill="#c9b38a"/><circle cx="690" cy="86" r="34" fill="#f4ecd6"/><path d="M250 84q16-16 30 0q14-16 30 0q-18-6-30 10q-12-16-30-10" fill="#3a2014"/><rect y="196" width="1000" height="234" fill="#12302f"/><path d="M0 196H1000V206H0Z" fill="#86c9bd" opacity=".35"/><path d="M-60 430Q500 60 1060 430" transform="translate(0 6)" fill="none" stroke="#1f5552" stroke-width="86"/><g transform="translate(0 4)"><path d="M-27 352.23113564082325q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M-27 380.23113564082325q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M27 328.9831954216142q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M27 356.9831954216142q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M81 306.59748514523653q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M81 334.59748514523653q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M135 285.62521529260766q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M135 313.62521529260766q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M189 266.58279275047244q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M189 294.58279275047244q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M243 249.93910515999534q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M243 277.93910515999534q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M297 236.10397534688616q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M297 264.10397534688616q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M351 225.418070123307q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M351 253.418070123307q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M405 218.1445119403485q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M405 246.1445119403485q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M459 214.4623999400308q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M459 242.4623999400308q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M513 214.4623999400308q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M513 242.4623999400308q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M567 218.1445119403485q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M567 246.1445119403485q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M621 225.418070123307q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M621 253.418070123307q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M675 236.10397534688616q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M675 264.10397534688616q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M729 249.93910515999534q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M729 277.93910515999534q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M783 266.58279275047244q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M783 294.58279275047244q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M837 285.62521529260766q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M837 313.62521529260766q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M891 306.59748514523653q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M891 334.59748514523653q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M945 328.98319542161414q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M945 356.98319542161414q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/><path d="M999 352.23113564082325q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".5" stroke-width="3" fill="none"/><path d="M999 380.23113564082325q14 -18 28 0" stroke="#86c9bd" stroke-opacity=".3" stroke-width="3" fill="none"/></g><path d="M-60 392Q500 24 1060 392" fill="none" stroke="#2d706b" stroke-width="6"/>
+ <path d="M404 170H596C584 202 562 212 500 212C438 212 416 202 404 170Z" fill="#5b2c17"/><path d="M398 166H602V176H398Z" fill="#7c3f1e"/><g fill="#1b110c"><circle cx="450" cy="118" r="13"/><path d="M432 168q0-36 18-36t20 36z"/><circle cx="552" cy="126" r="11"/><path d="M536 168q0-30 16-30t18 30z"/></g><path d="M562 118q8 10-2 18" stroke="#c8471f" stroke-width="0"/><circle cx="552" cy="121" r="11" fill="#c8471f"/><path d="M470 150L418 208M536 150L590 208" stroke="#3a2014" stroke-width="5"/></svg>
+<figcaption>A quiet morning. Notice what the boat is resting on.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 19 of 41, the Norse myth of Thor’s fishing trip</p>
+<h1>What Hymir Saw</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Five older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="utgard.html">Story 18: Now That You Are Outside</a><a href="hrungnir.html">Story 20: The Giant They Made in the Morning</a></nav>
+<article id="story">
+<p>They say I <button class="term" data-w="exaggerate">exaggerate</button>. I’ve heard them. They do the arms. “<em>This</em> big, was it, Hymir?”</p>
+<p>So I’ll tell it once, and I’ll tell it small. Then you can buy me a drink or not.</p>
+<p>A lad came to the door at dusk. Fifteen, maybe. Red hair. Wanted a bed for the night, so he had one. In the morning I was getting the boat down, and he said he was coming. Told him no. Told him he was small, and I stay out long, and he’d freeze.</p>
+<p>He went red to the ears. Asked me what I use for bait. I said, find your own.</p>
+<p>He walked up to my field, and he came back with a head. It was off my black ox, the big one. Best animal I ever had. My wife was <button class="term" data-w="inconsolable">inconsolable</button>. There was no knife on him. He’d <em>pulled</em> it.</p>
+<p>He dropped it in the bottom of the boat, and sat down in the stern, and took two oars.</p>
+<p>I should have got out then.</p>
+<h2>The water</h2>
+<p>I’ll say this for the morning. It was <button class="term" data-w="tranquil">tranquil</button>. Not a mark on the water. You could see the sky in it, and a bird going across. Forty years I’ve been at sea, and I never trusted a day like that.</p>
+<p>He rowed. I row, too, and I’m not a weak man. I was a passenger. We came to my place, where the flatfish are. I said, this’ll do. He said, farther. So we went farther. I looked back, and the land was a line. I looked back again, and I had to take it on trust. It’s a <button class="term" data-w="desolate">desolate</button> thing, watching land go.</p>
+<p>I said, “We shouldn’t be out here.”</p>
+<p>“Why not?”</p>
+<p>“You know why not.”</p>
+<p>Everybody knows. You don’t say its name over deep water. It lies down there, all the way around the world, with its tail in its teeth. My father told me it was <button class="term" data-w="dormant">dormant</button>. Asleep, he said, until the end of everything. Leave it be, and it’ll leave you be.</p>
+<p>The lad said, “How deep is it here?”</p>
+<p>Then I saw that he hadn’t come for fish.</p>
+<p>There was one gull. It had been with us since the beach, the way they do, looking for scraps. It went once around the boat. Then it turned and flew home. I’ve seen storms come up, and I’ve seen ice come down. I never saw a thing as <button class="term" data-w="ominous">ominous</button> as the back of that gull.</p>
+<h2>The line</h2>
+<p>He had a hook as long as my arm. He put the ox’s head on it. He let it over the side, and the line ran out, and ran, and ran.</p>
+<p>It stopped.</p>
+<p>Nothing, for a good while.</p>
+<p>Then the boat went sideways.</p>
+<p>Not up. Not down. Sideways, and the sea went with it. His fists came down on the rail and the rail split. He got up. He’d been a lad when he sat down, and he wasn’t one now. He set his feet, and he pulled, and both his feet went through the bottom of my boat. He stood on the floor of the sea and went on pulling.</p>
+<p>I’m telling it small.</p>
+<p>It got so <button class="term" data-w="turbulent">turbulent</button> that I couldn’t have told you which way the sky was. Water coming over the side and water coming up through the holes. I was bailing with my hat. She shouldn’t have been <button class="term" data-w="buoyant">buoyant</button>, not with two holes in her. I didn’t know what was holding us up. Then I did know.</p>
+<p>I shouted at him to let go. He wouldn’t <button class="term" data-w="relinquish">relinquish</button> it. The line had cut his hands to the bone, and his teeth were showing. I’ve seen men <button class="term" data-w="grapple">grapple</button> with a net. I’ve seen them <button class="term" data-w="grapple">grapple</button> with each other. I never saw a man do it with the bottom of the world.</p>
+<p>And it came up.</p>
+<p>I won’t do the arms. I’ll tell you about the eye. It came up on my side. It drew level with the rail, and it went by, and it went on going by, and then it stopped.</p>
+<p>I thought it would hate us. I could have stood that. It wasn’t looking at me at all. It was looking at him, and he was looking at it, and neither one was surprised. They knew each other. It was like watching two men who have a meeting arranged, a long way off, and have run into each other early in the street. And I thought, when that day comes, the rest of us are going to be underneath.</p>
+<p>He put his hand behind him for a hammer.</p>
+<h2>The knife</h2>
+<p>It was only a bait knife. I’ve still got it. It’s up there, over the door.</p>
+<p>Some call me a coward. Some say I saved the world that day, and they’re generally drunk. You want to know what I was thinking about? Cows. I wanted to go home. I wanted there to be a home, with cows in it, and my wife being angry about the ox.</p>
+<p>I cut the line.</p>
+<p>It went down. It took a long time going. He threw the hammer in after it, and there are people who’ll tell you that took its head off, and they weren’t there. Then he hit me on the ear, and I went over the side with my boots in the air.</p>
+<p>When I came up, he was walking. He was walking home along the bottom, with his shoulders out of the water. He never looked around.</p>
+<p>And the sea went flat. That’s the part I can’t get anybody to hear. It was <button class="term" data-w="tranquil">tranquil</button> again in about the time it takes to say so. A bird went across. You’d have thought there was nothing under it at all.</p>
+<p>I don’t go out past the flatfish now. I don’t mind it when it’s <button class="term" data-w="turbulent">turbulent</button>. I sleep fine. It’s the quiet mornings. I go down there and stand on the stones. My wife says there’s nothing <button class="term" data-w="ominous">ominous</button> about a nice day. I look for the gulls. If they’re sitting on the water, I go in and have my breakfast.</p>
+<p>So, no. I don’t <button class="term" data-w="exaggerate">exaggerate</button>.</p>
+<p>I leave most of it out.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li aria-current="page">What Hymir Saw<small>you are here</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Snorri Sturluson’s <em>Prose Edda</em>, in <em>Gylfaginning</em>. From it: the boy at the door, the ox’s head, rowing past the usual place, the feet through the boat, the stare, the bait knife, the hammer, and the blow on the ear. Snorri says that he thinks the serpent is still alive.</p>
+<p class="note">Made up here: the gull, the wife, the hat, and everything that Hymir feels about quiet mornings.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "exaggerate": [ "ig-ZAJ-uh-rayt", "verb", "To make something sound bigger, better or worse than it is.", [ "They say that he makes it bigger than it was.", "He says that he makes it smaller." ], "From Latin for heaping up. The pile gets taller."
+ ],
+ "tranquil": [ "TRANG-kwil", "adjective", "Calm and peaceful.", [ "The sea was perfectly calm.", "It was calm again at once." ], "A <em>tranquilizer</em> calms you down."
+ ],
+ "ominous": [ "OM-ih-nus", "adjective", "Giving the feeling that something bad is coming.", [ "The gull leaving was a bad sign.", "His wife sees nothing threatening in it." ], "From <em>omen</em>, a sign of the future."
+ ],
+ "turbulent": [ "TUR-byuh-lunt", "adjective", "Wild and stormy, full of rough movement.", [ "The water was wild.", "Rough water doesn’t frighten him now." ], "<em>Turbulence</em> is what shakes a plane."
+ ],
+ "grapple": [ "GRAP-ul", "verb", "To wrestle with someone, or to struggle with something hard.", [ "He has seen men wrestle with nets.", "He has seen men wrestle with each other." ], "From an old word for a hook, like a <em>grappling</em> hook."
+ ],
+ "inconsolable": [ "in-kun-SOH-luh-bul", "adjective", "So sad that nothing can comfort you.", [ "Nothing could comfort his wife about the ox." ], "To <em>console</em> is to comfort. This is someone who can’t be."
+ ],
+ "desolate": [ "DES-uh-lut", "adjective", "Empty and lonely, or feeling that way.", [ "It’s a lonely feeling, losing sight of land." ], "It hides the same Latin word as <em>solitary</em>: <em>solus</em>, alone."
+ ],
+ "dormant": [ "DOR-munt", "adjective", "Asleep or inactive for now, but able to wake up.", [ "It was supposed to be asleep." ], "From Latin <em>dormire</em>, to sleep, as in <em>dormitory</em>."
+ ],
+ "buoyant": [ "BOY-unt", "adjective", "Able to float. It also means cheerful and hopeful.", [ "A boat with two holes shouldn’t float." ], "Think of a <em>buoy</em>, which always bobs back up."
+ ],
+ "relinquish": [ "rih-LING-kwish", "verb", "To let go of something or give it up.", [ "Thor wouldn’t let go of the line." ], "From Latin <em>relinquere</em>, to leave behind."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"inconsolable":"Fourteen","desolate":"Fourteen","dormant":"The Bone","buoyant":"Flight Notes","relinquish":"The Boy Who Wanted Proof"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "ominous",
+  "t": "There was no wind, but every dog in the town had begun to howl. The old sailors looked at one another. They found the sound ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "ominous",
+   "tranquil",
+   "familiar",
+   "amusing"
+  ],
+  "a": 0,
+  "y": "It feels like a sign of something bad."
+ },
+ {
+  "w": "exaggerate",
+  "t": "They say I <u>exaggerate</u>. I’ve heard them. They do the arms.",
+  "s": "As used in the text, what does the word “exaggerate” most nearly mean?",
+  "o": [
+   "Forget the details",
+   "Talk too quietly",
+   "Steal other people’s stories",
+   "Make things sound bigger"
+  ],
+  "a": 3,
+  "y": "“This big” with the arms is how people make fun of a fishing story."
+ },
+ {
+  "w": "turbulent",
+  "t": "The kayakers waited above the rapids, where the water was smooth. Below them it turned white and ______, and it could flip a boat in seconds.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "shallow",
+   "clear",
+   "turbulent",
+   "frozen"
+  ],
+  "a": 2,
+  "y": "White water that flips boats is rough and wild."
+ },
+ {
+  "w": "tranquil",
+  "t": "It was <u>tranquil</u>. Not a mark on the water. You could see the sky in it, and a bird going across.",
+  "s": "As used in the text, what does the word “tranquil” most nearly mean?",
+  "o": [
+   "Cold",
+   "Calm",
+   "Deep",
+   "Empty of fish"
+  ],
+  "a": 1,
+  "y": "You can only see the sky in still water."
+ },
+ {
+  "w": "grapple",
+  "t": "The two wrestlers circled. Then they closed, and began to ______, each one trying to get a grip on the other.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "grapple",
+   "hesitate",
+   "negotiate",
+   "retreat"
+  ],
+  "a": 0,
+  "y": "They are holding on and struggling."
+ },
+ {
+  "w": "relinquish",
+  "t": "I shouted at him to let go. He wouldn’t <u>relinquish</u> it.",
+  "s": "As used in the text, what does the word “relinquish” most nearly mean?",
+  "o": [
+   "Repair",
+   "Share",
+   "Give up",
+   "Look at"
+  ],
+  "a": 2,
+  "y": "“Let go” says it in plain words. This word came from the story of Phaethon."
+ },
+ {
+  "w": "buoyant",
+  "t": "She shouldn’t have been <u>buoyant</u>, not with two holes in her.",
+  "s": "As used in the text, what does the word “buoyant” most nearly mean?",
+  "o": [
+   "Quiet",
+   "Afloat",
+   "Expensive",
+   "Cheerful"
+  ],
+  "a": 1,
+  "y": "“She” is the boat. In the story of Icarus this word also meant happy. Here it means able to float."
+ },
+ {
+  "w": "ominous",
+  "t": "I never saw a thing as <u>ominous</u> as the back of that gull.",
+  "s": "As used in the text, what does the word “ominous” most nearly mean?",
+  "o": [
+   "Beautiful",
+   "Ordinary",
+   "Fast",
+   "Threatening"
+  ],
+  "a": 3,
+  "y": "A gull that gives up on scraps knows something."
+ }
+];
+const KEY='vocab-fishing-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','fishing')}catch(e){}</script>
+</body>
+</html>

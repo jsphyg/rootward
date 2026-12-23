@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fourteen · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Niobe. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A gray mountain with a rock near the top shaped like a woman with her head bent, and a thin line of water"><rect width="1000" height="430" fill="#23262a"/><path d="M0 300 150 210 260 262 420 120 500 70 590 128 720 236 850 186 1000 280V430H0Z" fill="#3d4247"/><path d="M500 70 590 128 720 236 760 430H470L520 250Z" fill="#33383c"/><path d="M0 370 200 318 420 372 640 330 860 380 1000 344V430H0Z" fill="#241811"/><g fill="#8d9396"><path d="M438 262C440 214 456 176 478 156C470 140 474 116 492 110C512 104 530 116 530 134C530 146 524 154 514 158C534 176 552 218 556 262Z"/><path d="M492 110C470 112 462 134 466 158C470 178 462 190 456 200C450 170 452 118 492 110Z" fill="#767c80"/></g><path d="M520 146C524 170 520 196 512 224S514 280 500 318S506 380 492 430" fill="none" stroke="#a9d8d0" stroke-width="5" stroke-linecap="round"/></svg>
+<figcaption>A rock on a mountain. Notice where the water starts.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 9 of 41, the Greek myth of Niobe</p>
+<h1>Fourteen</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="aphrodite.html">Story 8: The Perfect Woman Has Some Notes</a><a href="orpheus.html">Story 10: Don’t Look Back</a></nav>
+<article id="story">
+<h2>Fourteen</h2>
+<p>Niobe was the queen of Thebes. She had seven sons and seven daughters.</p>
+<p>She counted them often. She did it out loud.</p>
+<p>She had other things to count. Her father had eaten at the table of the gods. One of her grandfathers held up the sky. The other one was Zeus. She was rich, and she was beautiful, and she was <button class="term" data-w="formidable">formidable</button>. When she crossed a courtyard, people moved before they had decided to.</p>
+<p>She might have been called the luckiest mother alive. She said it first.</p>
+<h2>Two</h2>
+<p>One morning the women of Thebes put leaves in their hair and went to burn incense for Leto.</p>
+<p>Leto was a goddess. She had two children.</p>
+<p>Niobe came out, in a dress with gold in it.</p>
+<p>“Why her?” she said. “You have never seen her. You can see me.”</p>
+<p>No one answered.</p>
+<p>“When her time came, no land would have her. She had to beg an island to let her lie down. And she had two. <em>Two.</em> I have seven times that. You could take some of mine away, and I would still have more than she does. Take those leaves out of your hair.”</p>
+<p>People will <button class="term" data-w="disparage">disparage</button> a neighbor over less, and nothing comes of it. Leto was not a neighbor.</p>
+<p>The women took out the leaves and went home. They did it in <button class="term" data-w="deference">deference</button> to the queen. They finished the prayer under their breath.</p>
+<p>On a mountain a long way off, Leto told her children what had been said. She was shaking. She had not got to the end of it when her son stopped her.</p>
+<p>“Talking makes it later,” said Apollo.</p>
+<p>His sister Artemis had already picked up her bow.</p>
+<p>The word for what Niobe had been is <button class="term" data-w="presumptuous">presumptuous</button>. It means taking what nobody has given you. The word for what came next is <button class="term" data-w="retribution">retribution</button>.</p>
+<h2>Seven</h2>
+<p>There was a flat field outside the walls where the young men rode. Her sons were there. It was a bright day.</p>
+<p>The eldest was turning his horse. He made a small sound and let go of the reins.</p>
+<p>It did not take long. One heard it coming, and rode hard, and it made no difference. Two were wrestling, and fell together. The youngest put up his hands and said, “Please, all of you,” because he did not know which god to ask. Apollo was sorry by then. The arrow had gone.</p>
+<p>They were carried in and laid in a row. Niobe kissed each one. Then she lifted her face to the sky.</p>
+<p>Anyone else would have stopped there.</p>
+<p>“Enjoy your <button class="term" data-w="retribution">retribution</button>,” she said. “I still have more than you. Even now. I have seven.”</p>
+<p>The people near her stepped back. You do not <button class="term" data-w="provoke">provoke</button> a thing that has just shown you what it is.</p>
+<p>They heard the bowstring.</p>
+<h2>One</h2>
+<p>There were seven, and then there were six. They had been standing beside their brothers.</p>
+<p>At the end there was one, and it was the smallest. Niobe had put her whole body over her, and all of her dress.</p>
+<p>“Leave me one,” she said. “The littlest. Out of all of them, I’m asking for one.”</p>
+<p>All her life she had thought that fourteen was a large number. She had never thought of one as a number at all.</p>
+<p>While she was asking, it stopped being true.</p>
+<h2>None</h2>
+<p>By evening the palace was <button class="term" data-w="desolate">desolate</button>. There were fourteen beds in it.</p>
+<p>She sat down on the ground, among them. People came, and said the things that people say. She was <button class="term" data-w="inconsolable">inconsolable</button>, and then after a while they saw that it was something else. The wind was blowing, and her hair did not move. Her eyes were open. Someone took her hand, and quickly put it down again.</p>
+<p>She had turned to stone.</p>
+<p>A wind came and lifted her, and took her over the sea to the country where she was born, and set her high on a mountain. It is a <button class="term" data-w="desolate">desolate</button> place. There is a rock there in the shape of a woman with her head bent. You can go and see it.</p>
+<p>Some people say it would be <button class="term" data-w="presumptuous">presumptuous</button> to pity her. Some say it would be worse not to. In Thebes nobody was ever heard to <button class="term" data-w="disparage">disparage</button> Leto again.</p>
+<p>Stone is not, as a rule, <button class="term" data-w="inconsolable">inconsolable</button>. Water runs down the face of this one, in summer and in winter.</p>
+<p>If you stand there long enough, you will find that you have started to count the drops.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li aria-current="page">Fourteen<small>you are here</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows Ovid, <em>Metamorphoses</em>, book 6. From him: the boast, the seven sons and seven daughters, the women finishing their prayer quietly, the youngest son asking all the gods at once, Niobe boasting again, the last daughter, and the stone that weeps. Homer tells it too, and he counts twelve children.</p>
+<p class="note">Made up here: the counting out loud, the empty beds, and the last line. Left out: what became of her husband. People still point out a weeping rock on Mount Sipylus, in Turkey.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "disparage": [ "dih-SPAR-ij", "verb", "To talk about someone as if they are worth very little.", [ "People often say unkind things about a neighbor.", "No one dares to insult Leto now." ], "It is not the same as <em>disparate</em>, which means very different."
+ ],
+ "presumptuous": [ "prih-ZUMP-choo-us", "adjective", "Too bold, doing or claiming something you have no right to.", [ "She claimed honors that weren’t hers.", "Maybe we have no right to feel sorry for her." ], "From <em>presume</em>, which comes from Latin for taking ahead of time."
+ ],
+ "retribution": [ "ret-ruh-BYOO-shun", "noun", "Punishment that pays someone back for a wrong.", [ "The gods are about to pay her back.", "She says that Leto has had her revenge." ], "From Latin for paying back."
+ ],
+ "desolate": [ "DES-uh-lut", "adjective", "Empty and lonely, or feeling that way.", [ "The palace is empty.", "Hardly anything lives up there." ], "It hides the same Latin word as <em>solitary</em>: <em>solus</em>, alone."
+ ],
+ "inconsolable": [ "in-kun-SOH-luh-bul", "adjective", "So sad that nothing can comfort you.", [ "No one can comfort her.", "Even as a stone she goes on crying." ], "To <em>console</em> is to comfort. This is someone who can’t be."
+ ],
+ "formidable": [ "FOR-mih-duh-bul", "adjective", "So strong or impressive that it is a little frightening.", [ "People are a little afraid of her." ], "From Latin <em>formido</em>, fear."
+ ],
+ "deference": [ "DEF-ur-uns", "noun", "Polite respect for someone’s wishes or position.", [ "They obey because she is the queen." ], "From <em>defer</em>, to give way to someone."
+ ],
+ "provoke": [ "pruh-VOHK", "verb", "To make someone angry on purpose, or to cause a reaction.", [ "It is a mistake to anger the gods again." ], "From Latin <em>vocare</em>, to call. You call the anger out."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"formidable":"Live from the Footrace","deference":"The Case Against Arachne","provoke":"The Case Against Arachne"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "disparage",
+  "t": "People will <u>disparage</u> a neighbor over less, and nothing comes of it.",
+  "s": "As used in the text, what does the word “disparage” most nearly mean?",
+  "o": [
+   "Visit",
+   "Forgive",
+   "Insult",
+   "Envy"
+  ],
+  "a": 2,
+  "y": "Niobe has just called Leto homeless and nearly childless. That is the “less” it points back to."
+ },
+ {
+  "w": "retribution",
+  "t": "The old law did not aim to reform a thief. It aimed at ______: whatever he had taken, he was to lose twice as much.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "retribution",
+   "education",
+   "forgiveness",
+   "prevention"
+  ],
+  "a": 0,
+  "y": "The law pays the thief back for what he did."
+ },
+ {
+  "w": "inconsolable",
+  "t": "People came, and said the things that people say. She was <u>inconsolable</u>, and then after a while they saw that it was something else.",
+  "s": "As used in the text, what does the word “inconsolable” most nearly mean?",
+  "o": [
+   "Impossible to find",
+   "Impossible to comfort",
+   "Impossible to understand",
+   "Impossible to forgive"
+  ],
+  "a": 1,
+  "y": "“The things that people say” are words of comfort, and they don’t work."
+ },
+ {
+  "w": "desolate",
+  "t": "The mine closed in 1951. Today the town is ______. Wind blows through the empty school, and the last shop has been boarded up for decades.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "crowded",
+   "peaceful",
+   "ancient",
+   "desolate"
+  ],
+  "a": 3,
+  "y": "Empty, windy and boarded up is lonely, not peaceful."
+ },
+ {
+  "w": "presumptuous",
+  "t": "The word for what Niobe had been is <u>presumptuous</u>. It means taking what nobody has given you.",
+  "s": "As used in the text, what does the word “presumptuous” most nearly mean?",
+  "o": [
+   "Overly bold",
+   "Badly dressed",
+   "Easily fooled",
+   "Deeply sad"
+  ],
+  "a": 0,
+  "y": "She claimed a goddess’s honors for herself."
+ },
+ {
+  "w": "deference",
+  "t": "Although she disagreed, the young lawyer let the judge finish without interrupting. She did so out of ______ to his position.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "indifference",
+   "opposition",
+   "deference",
+   "fear"
+  ],
+  "a": 2,
+  "y": "She is showing respect for his position. Nothing suggests that she is afraid of him."
+ }
+];
+const KEY='vocab-hubris-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','hubris')}catch(e){}</script>
+</body>
+</html>

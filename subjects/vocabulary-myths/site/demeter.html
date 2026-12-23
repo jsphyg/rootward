@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The First Winter · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Demeter and Persephone. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A woman running across a snowy field with her arms out, with a circle of green grass and flowers opening around her feet"><rect width="1000" height="430" fill="#b9c4cc"/><path d="M0 0H1000V170H0Z" fill="#a4b2bd"/><path d="M0 240C140 190 260 210 380 190S640 160 760 196 900 210 1000 184V430H0Z" fill="#dfe5e6"/><path d="M0 300C240 268 480 290 700 270S900 280 1000 268V430H0Z" fill="#f3f1ea"/><g stroke="#4a3a34" stroke-width="7" fill="none" stroke-linecap="round"><path d="M110 296V180M110 230L76 196M110 214L146 176M76 196l-16-6M146 176l2-22M110 190l-16-26"/><path d="M890 280V170M890 214L922 180M890 200L858 168M922 180l18-4M858 168l-4-20"/></g><g fill="#f3f1ea"><circle cx="76" cy="192" r="6"/><circle cx="146" cy="172" r="6"/><circle cx="922" cy="176" r="6"/><circle cx="858" cy="164" r="6"/></g>
+ <ellipse cx="430" cy="376" rx="270" ry="58" fill="#8a5a34"/><ellipse cx="430" cy="378" rx="244" ry="48" fill="#6b9a4a"/><path d="M478 376l-5-14M478 376l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M419 393l-5-14M419 393l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M316 370l-5-14M316 370l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M488 347l-5-14M488 347l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M593 395l-5-14M593 395l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M296 413l-5-14M296 413l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M247 339l-5-14M247 339l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M489 366l-5-14M489 366l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M486 396l-5-14M486 396l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M297 388l-5-14M297 388l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M380 340l-5-14M380 340l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M642 369l-5-14M642 369l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M435 428l-5-14M435 428l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M362 374l-5-14M362 374l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M454 355l-5-14M454 355l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M559 386l-5-14M559 386l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M348 408l-5-14M348 408l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M262 351l-5-14M262 351l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M596 339l-5-14M596 339l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M469 386l-5-14M469 386l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M349 387l-5-14M349 387l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M376 351l-5-14M376 351l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M588 366l-5-14M588 366l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M464 417l-5-14M464 417l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M195 378l-5-14M195 378l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M435 365l-5-14M435 365l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M517 380l-5-14M517 380l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M388 400l-5-14M388 400l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M289 361l-5-14M289 361l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M540 343l-5-14M540 343l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M599 408l-5-14M599 408l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M230 412l-5-14M230 412l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M385 362l-5-14M385 362l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M535 365l-5-14M535 365l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M477 406l-5-14M477 406l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M247 383l-5-14M247 383l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M417 330l-5-14M417 330l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M685 380l-5-14M685 380l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M415 391l-5-14M415 391l4-16" stroke="#7fae5a" stroke-width="3"/><path d="M327 369l-5-14M327 369l4-16" stroke="#7fae5a" stroke-width="3"/><g transform="translate(505 372)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(341 390)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(445 336)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(560 409)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(174 362)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(530 358)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(387 406)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(333 332)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(672 391)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(323 382)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(499 340)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(492 415)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(209 344)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(541 367)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(338 400)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(404 328)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(623 407)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(319 373)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(542 348)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(420 416)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(270 331)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(538 375)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g><g transform="translate(303 391)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#b98ad0"/></g><g transform="translate(474 330)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f4ecd6"/></g><g transform="translate(553 418)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#eea58a"/></g><g transform="translate(329 365)"><path d="M0 0v-14" stroke="#5f7d3e" stroke-width="3"/><circle cy="-18" r="6" fill="#f6c667"/></g>
+ <g transform="translate(410 366)"><path d="M-34 0C-46-40-30-92-6-104L20-100C34-70 26-30 44-4Z" fill="#3a2a3e"/><path d="M-34 0C-46-40-30-92-6-104" stroke="#5a4460" stroke-width="6" fill="none"/><path d="M6-94L66-118M4-88L70-86" stroke="#c98a5e" stroke-width="11" stroke-linecap="round"/><circle cx="14" cy="-122" r="19" fill="#c98a5e"/><path d="M-4-122Q-6-146 14-146 34-144 32-126 20-136 8-132 0-120-26-112-48-108-60-120-30-116-4-122Z" fill="#d9a94f"/><path d="M-20 0l-16 6M30-2l16 6" stroke="#c98a5e" stroke-width="9" stroke-linecap="round"/></g>
+ <g transform="translate(640 330)"><path d="M-24 0C-30-34-20-74-2-84L16-82C28-54 22-24 30-2Z" fill="#c8471f"/><path d="M-2-76L-52-94M0-70L-54-66" stroke="#e0ae82" stroke-width="9" stroke-linecap="round"/><circle cx="-2" cy="-98" r="15" fill="#e0ae82"/><path d="M-16-100Q-14-118 2-116 16-114 16-98 34-90 46-100 34-80 12-84 8-100-16-100Z" fill="#7c3f1e"/></g><path d="M700 268Q820 330 1000 340V372Q800 350 672 284Z" fill="#c9cfd0"/><g fill="#2b1f1a"><path d="M862 306h60l10 28h-72z"/><path d="M930 310q28-22 52-4l12-14 10 8-10 34h-56z"/></g><circle cx="882" cy="338" r="13" fill="none" stroke="#2b1f1a" stroke-width="5"/></svg>
+<figcaption>Look at the ground.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 34 of 41, the Greek myth of Demeter and Persephone</p>
+<h1>The First Winter</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="dionysus.html">Story 33: Melas Comes Up Laughing</a><a href="prometheus.html">Story 35: Nothing Personal</a></nav>
+<article id="story">
+<p>The last warm day was a day in autumn, and Persephone was picking flowers.</p>
+<p>There were roses in that field, and crocuses, and violets, and she had her friends with her, and she had filled her skirt. Then she saw one that she’d never seen before. It was a narcissus with a hundred heads on one root, and the smell of it was so sweet that the sky seemed to lean down to it. She put out both of her hands.</p>
+<p>The ground opened. There were black horses, and a chariot of gold. She screamed for her father.</p>
+<p>Her father was Zeus. He was sitting a long way off, in one of his temples, and he had already agreed to it.</p>
+<p>Her mother heard only the end of the scream, going away under the hills.</p>
+<h2>Cold</h2>
+<p>Demeter looked for nine days. She carried a torch in each hand, and she didn’t eat or drink or wash. She was the goddess of everything that grows, of wheat and barley and apples and grass, and the whole world was in her care, and she walked straight past it calling a name.</p>
+<p>On the tenth day she got the truth out of the Sun, who sees everything. He told her that Hades had taken her daughter down to be his queen. He told her who had said that he could.</p>
+<p>“It isn’t a bad match,” the Sun added. “He does rule a third of the world.”</p>
+<p>Demeter put out her torches, one and then the other, in the dirt.</p>
+<p>She didn’t go home. She went down among the people, in the shape of an old woman in black, and she sat beside a well. In the town of Eleusis they were kind to her. They gave her a chair with a sheepskin on it and a baby to hold, and an old servant called Iambe told her such a terrible joke that she laughed, once, without meaning to. She was grateful to them for that all her life. But at night the house would grow quiet, and she’d hear it again, that voice going away under the hills.</p>
+<p>So she had them build her a temple, and she went inside it, and shut the door, and sat down.</p>
+<p>And nothing grew.</p>
+<p>She didn’t have to do anything. She only had to <button class="term" data-w="withhold">withhold</button> what she had always given. The oxen pulled the plows up and down, up and down, and the seed went into the ground and stayed there. The white barley fell on the earth like gravel. The <button class="term" data-w="abundant">abundant</button> fields of the last summer had left some grain in the barns, and the people were careful with it, and they watched it <button class="term" data-w="diminish">diminish</button>, week by week, until you could see the floor.</p>
+<p>It was the first winter. They hadn’t got a word for it. Snow came down, and children ran out to look at it, and were called back in.</p>
+<h2>The visitors</h2>
+<p>When the smoke stopped rising from the altars, Zeus noticed.</p>
+<p>He sent Iris, who has golden wings, to say that Demeter was wanted at home. Demeter didn’t open the door.</p>
+<p>He sent the others, one after another. They stood out there in the snow in their thin bright clothes, holding gifts. They offered her a new palace. They offered her any honor she cared to name. Hermes offered to tell her a story. Each of them had come prepared to <button class="term" data-w="negotiate">negotiate</button>, and it was hard, because she didn’t seem to want anything that they had brought.</p>
+<p>At last it was old Styx who came, who doesn’t go out much. She didn’t have a gift. She stood by the door with her shawl over her head.</p>
+<p>“They think that you’re bargaining,” she said.</p>
+<p>“I’m not,” said Demeter, through the wood.</p>
+<p>“No. I told them so.” She waited. “What shall I say?”</p>
+<p>Demeter opened the door then. She was gray, and there was frost in her hair. Behind her the temple was quite bare.</p>
+<p>“Say this,” she said. “I won’t set foot on Olympus. I won’t let one seed come up, not one blade, in any field in the world, until I see my daughter with my own eyes. If they want to call that an <button class="term" data-w="ultimatum">ultimatum</button>, they can. I call it telling them where I’ll be.”</p>
+<p>Styx nodded. She knew something about promises that can’t be got out of.</p>
+<p>“It’s the first <button class="term" data-w="ultimatum">ultimatum</button> that he’s ever been given,” she said. “I think that it may do him good.”</p>
+<h2>Below</h2>
+<p>It was Hermes who went down.</p>
+<p>He found them sitting side by side in the dark. Hades was on his throne, and Persephone was next to him on another, and she was looking at the wall. There was food on the table. She hadn’t touched it. She had been told as a small child, as all of us are, that you mustn’t eat in the house of the dead.</p>
+<p>“Her mother is going to starve the world,” said Hermes. “There won’t be anyone left. Zeus says that she’s to come home.”</p>
+<p>Hades wasn’t a monster, though he’d done a monstrous thing. He was quiet for a time. Then he turned to her.</p>
+<p>“Go, then,” he said. “Go to your mother. But don’t think of me too badly down here. You’d have been queen of all of this. You could have made it kinder. They come to me by the thousand, and they are all so frightened, and I’ve never known what to say to them.”</p>
+<p>She had jumped up. She was already looking for her shoes.</p>
+<p>“You’ve eaten nothing,” he said. “It’s a long way.” He held out his hand, and there was half a pomegranate in it. It was the first thing with any color in it that she had seen for months. The seeds were as red as lamps.</p>
+<p>Some people say that he tricked her. Some say that she knew. When her mother asked her, she said that he’d made her do it, and later on, when she was older, she would say that it was a long time ago, and that she had been very hungry. It was a few seeds. They were sweet, and she could feel the cold go out of her hands.</p>
+<h2>Warm</h2>
+<p>Demeter was at the door of the temple. She had been standing there since the morning, because of something in the air.</p>
+<p>There was a chariot on the road, small and black against the snow. She began to run. She ran like a girl, with her arms out, and her daughter had leaped down before the horses stopped, and they met in the middle of an empty field, and neither of them could say anything that made sense.</p>
+<p>Where they stood, the snow was going. There was a ring of wet brown earth around their feet, and it was getting wider.</p>
+<p>“Let me look at you,” said Demeter. “You’re thin. Did he hurt you? Are you cold? You’re cold.” And then she held her off by the shoulders, and her face changed. “Tell me that you didn’t eat anything.”</p>
+<p>Persephone looked at the ground. There was a crocus next to her foot.</p>
+<p>“Oh, love,” said her mother.</p>
+<h2>The terms</h2>
+<p>It was Rhea who worked it out. She was Demeter’s mother, and she was mother to Zeus and Hades too, and she had known them all when they were small. She came down over the fields by herself, in sensible boots.</p>
+<p>“She ate in his house,” said Rhea. “She’ll have to go back. I can’t change that, and nor can Zeus. But nobody says that it has to be for always. A third of the year with him. The rest of it with you.”</p>
+<p>“A third,” said Demeter.</p>
+<p>“I lost five of mine,” said Rhea, “all at once, and I got them back. I’m not telling you that it’s fair. It isn’t <button class="term" data-w="restitution">restitution</button>, it doesn’t give you back what was taken. I’m telling you that two thirds is a great deal, when you’ve had none.”</p>
+<p>Demeter looked over at her daughter. She was standing a little way off, with her face turned up and her eyes shut, in the sun. She was the same, and she wasn’t. There was something steady in her that hadn’t been there in the autumn.</p>
+<p>“They <em>are</em> frightened, Mama,” she said, without opening her eyes. “The ones who come down. There’s a little boy who asks everybody the time. I told him that I’d find out.”</p>
+<p>It was that, in the end, more than anything Rhea had said.</p>
+<p>You couldn’t say that Demeter was ever quite able to <button class="term" data-w="reconcile">reconcile</button> herself to it. But she could <button class="term" data-w="negotiate">negotiate</button> with it, year by year. She said yes. She wouldn’t <button class="term" data-w="withhold">withhold</button> the harvest from people who’d done her no harm, not for the two thirds. For the other third they would have to manage. She’d show them how, she said. She would teach them to save.</p>
+<p>And she lifted one hand, and it all came up at once. It came up through the snow in a <button class="term" data-w="profusion">profusion</button> of green that ran away over the hills on every side, with a noise like rain, and people came out of their houses and stood there in their doorways with their mouths open, and somebody’s old dog lay down in it and rolled.</p>
+<h2>Every year</h2>
+<p>So it has been <button class="term" data-w="cyclical">cyclical</button> ever since. It goes round, like a wheel, and comes back to where it was. In the autumn Persephone packs. She takes a warm coat, and some seeds in a twist of paper, and the right time for a small boy. Her mother walks with her as far as she can. Then Demeter goes home and draws the curtains, and the leaves come down.</p>
+<p>It’s hard every time. She has told the farmers that they’re not to mind it. The ground isn’t dead, she says, it’s only waiting for someone.</p>
+<p>And there’s a morning, late in the winter, when it’s still so cold that the buckets have ice on them. Nothing looks any different. But if you happen to be up, and you go down to the end of the lane, where the snowdrops are, you may see a woman standing at the gate with a basket on her arm, and a coat over it to keep it warm. She’s come much too early. She always does. She has brought bread, and honey, and the first <button class="term" data-w="abundant">abundant</button> armful of anything that she could coax out of the ground, and she’s looking down the road.</p>
+<p>She isn’t anxious. She knows by now that a thing which is <button class="term" data-w="cyclical">cyclical</button> can be trusted. It’s only that she wants to be there first, and to see her come round the bend.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li aria-current="page">The First Winter<small>you are here</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 233 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The plot follows the Homeric <em>Hymn to Demeter</em>: the narcissus with a hundred heads, Zeus’s consent, the nine days, the Sun’s answer, the well at Eleusis, Iambe’s joke, the famine, the gods sent one after another, Hades’s speech, the pomegranate, Rhea, and a third of the year. The hymn says that he gave her one seed in secret. Other versions say several.</p>
+<p class="note">In the hymn, Demeter makes people a gift of her sacred rites at the end. That part is left out here.</p>
+<p class="note">Made up here: Styx at the door, the little boy who asks the time, and Demeter coming early to the gate.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "withhold": [ "with-HOHLD", "verb", "To keep something back and refuse to give it.", [ "She holds back what she always gave.", "She won’t keep the harvest from them." ], "You <em>hold</em> it back. The <em>with</em> is an old word for against."
+ ],
+ "abundant": [ "uh-BUN-dunt", "adjective", "More than enough, plentiful.", [ "Last summer’s harvest was plentiful.", "She has brought a lot of it." ], "From Latin for overflowing, from <em>unda</em>, a wave."
+ ],
+ "negotiate": [ "nih-GOH-shee-ayt", "verb", "To talk with someone in order to reach an agreement. You can also negotiate a hard road.", [ "They came ready to make a deal.", "She works out a way to live with it." ], "From Latin for doing business. It means, word for word, no leisure."
+ ],
+ "ultimatum": [ "ul-tuh-MAY-tum", "noun", "A final demand: do this, or else.", [ "It’s her final demand.", "No one has ever given Zeus a final demand." ], "From Latin <em>ultimus</em>, last. There won’t be another offer."
+ ],
+ "cyclical": [ "SIK-lih-kul", "adjective", "Happening again and again in the same order.", [ "The year goes round and round.", "It always comes back again." ], "It goes round, like the wheels on a <em>bicycle</em>."
+ ],
+ "diminish": [ "dih-MIN-ish", "verb", "To make something smaller or less, or to become less.", [ "The grain is running out." ], "From Latin <em>minus</em>, less."
+ ],
+ "restitution": [ "res-tih-TOO-shun", "noun", "Giving back what was taken, or paying for the damage.", [ "It doesn’t give back what was taken." ], "Compare <em>retribution</em>, which is punishment. This one puts things right."
+ ],
+ "reconcile": [ "REK-un-syl", "verb", "To make two things fit together, or to make two people friends again.", [ "She never quite accepts it." ], "From Latin for bringing back together."
+ ],
+ "profusion": [ "pruh-FYOO-zhun", "noun", "A very large amount of something.", [ "Green comes up everywhere." ], "From Latin for pouring out. It pours."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"diminish":"Now That You Are Outside","restitution":"Don’t Stop the Bellows","reconcile":"Nine Nights and Nine Nights","profusion":"Melas Comes Up Laughing"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "withhold",
+  "t": "She only had to <u>withhold</u> what she had always given.",
+  "s": "As used in the text, what does the word “withhold” most nearly mean?",
+  "o": [
+   "Keep back",
+   "Ask for",
+   "Count out",
+   "Remember"
+  ],
+  "a": 0,
+  "y": "She stops giving, and nothing grows."
+ },
+ {
+  "w": "abundant",
+  "t": "The <u>abundant</u> fields of the last summer had left some grain in the barns.",
+  "s": "As used in the text, what does the word “abundant” most nearly mean?",
+  "o": [
+   "Distant",
+   "Small",
+   "Plentiful",
+   "Muddy"
+  ],
+  "a": 2,
+  "y": "There was enough to leave some over."
+ },
+ {
+  "w": "negotiate",
+  "t": "The two sides sat down to ______ on Monday. By Thursday they had agreed on everything except the name.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "retreat",
+   "negotiate",
+   "ridicule",
+   "withhold"
+  ],
+  "a": 1,
+  "y": "They talked until they reached an agreement."
+ },
+ {
+  "w": "ultimatum",
+  "t": "“If they want to call that an <u>ultimatum</u>, they can.”",
+  "s": "As used in the text, what does the word “ultimatum” most nearly mean?",
+  "o": [
+   "Kind offer",
+   "Bad joke",
+   "Long story",
+   "Final demand"
+  ],
+  "a": 3,
+  "y": "Nothing will grow until she sees her daughter."
+ },
+ {
+  "w": "cyclical",
+  "t": "Sales of ice cream are ______. They rise every summer and fall every winter, and nobody at the company worries about it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "imaginary",
+   "cyclical",
+   "protracted",
+   "arbitrary"
+  ],
+  "a": 1,
+  "y": "The same pattern comes round every year."
+ },
+ {
+  "w": "ultimatum",
+  "t": "“Fix the elevator by the first of the month,” the tenants wrote, “or we stop paying rent.” The landlord had never been given an ______ before.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "estimate",
+   "apology",
+   "intermediary",
+   "ultimatum"
+  ],
+  "a": 3,
+  "y": "Do this, or else."
+ },
+ {
+  "w": "diminish",
+  "t": "They watched it <u>diminish</u>, week by week, until you could see the floor.",
+  "s": "As used in the text, what does the word “diminish” most nearly mean?",
+  "o": [
+   "Get smaller",
+   "Turn green",
+   "Change hands",
+   "Go bad"
+  ],
+  "a": 0,
+  "y": "The grain is being used up. This word came from the story of Utgard-Loki."
+ },
+ {
+  "w": "reconcile",
+  "t": "You couldn’t say that Demeter was ever quite able to <u>reconcile</u> herself to it.",
+  "s": "As used in the text, what does the word “reconcile” most nearly mean?",
+  "o": [
+   "Compare",
+   "Introduce",
+   "Bring to accept",
+   "Hide away"
+  ],
+  "a": 2,
+  "y": "She agrees to it, but she doesn’t like it. This word came from the letters of Skadi and Njord."
+ }
+];
+const KEY='vocab-demeter-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','demeter')}catch(e){}</script>
+</body>
+</html>
