@@ -18,7 +18,7 @@ Physics and astronomy deal with numbers far bigger and far smaller than everyday
 
 | Thing | Ordinary number | Scientific notation |
 |---|---|---|
-| Mass of the Earth | 5,970,000,000,000,000,000,000,000 kg | $5.97 \times 10^{24}$ kg |
+| Mass of the Earth | 5,970,​000,​000,​000,​000,​000,​000,​000 kg | $5.97 \times 10^{24}$ kg |
 | Distance from the Earth to the Sun | 150,000,000 km | $1.5 \times 10^{8}$ km |
 | Width of a hydrogen atom | about 0.0000000001 m | about $1 \times 10^{-10}$ m |
 
