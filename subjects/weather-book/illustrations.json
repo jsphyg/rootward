@@ -859,5 +859,67 @@
       "alt": "Eight-card diagnostic chart pairing strange home weather station anomalies—high afternoon temps, high night temps, calm-day temp jumps, no rain in a storm, rain on a dry day, wind stuck at zero, wind locked in one direction, and sudden pressure jumps—with their likely instrument or siting causes and fixes.",
       "caption": "Ask first: could the weather really do this? Then ask: what is the instrument near?"
     }
+  },
+  "chapter-19": {
+    "Illustration 1: The four questions": {
+      "image": "chapter-19-01-four-questions.webp",
+      "alt": "Circular four-quadrant field-guide diagram showing the four sky-reading questions in order: 1. Shape (heap, sheet, wisp), 2. Height (arm's-length hand test against high, middle, and low bands), 3. Trend (a cumulus cloud growing taller across 2:00, 2:10, and 2:20), and 4. The whole sky (turning 360 degrees to spot an approaching cloud line).",
+      "caption": "Ask all four, in this order, every time."
+    },
+    "Visual Spread 19.2: The Ten-Cloud Key": {
+      "image": "chapter-19-02-ten-cloud-key.webp",
+      "alt": "Three-by-three cloud identification grid organized by height (High, Middle, Low) and form (Wispy/Veil, Layered Sheet, Small Heaps) covering cirrus, cirrostratus, cirrocumulus, altostratus, altocumulus, nimbostratus, stratus, and stratocumulus alongside the arm's-length hand test, plus a tall vertical panel on the right for cumulus and cumulonimbus.",
+      "caption": "Can't decide between two? Pick the one the trend supports, and look again in ten minutes."
+    },
+    "Visual Spread 19.3: Up High, Side by Side": {
+      "image": "chapter-19-03-up-high-side-by-side.webp",
+      "alt": "Four side-by-side sky look-alike comparisons: Contrail vs. Cirrus, 22° Halo vs. Corona, Sundog vs. Rainbow, and Cirrostratus vs. Altostratus, with a bottom reminder never to look straight at the Sun.",
+      "caption": "Never look straight at the Sun—block it with your hand, a pole, or a building."
+    },
+    "Visual Spread 19.4: The Cumulus Ladder": {
+      "image": "chapter-19-04-cumulus-ladder.webp",
+      "alt": "Five clouds progressing left to right across a summer afternoon (11:00 to 2:30): cumulus humilis, cumulus mediocris, towering cumulus (congestus), a fast-rising tower with a smooth pileus cap, and a full cumulonimbus anvil with lightning, plus an upper-left inset of morning altocumulus castellanus turrets.",
+      "caption": "Rule of thumb: if the towers are climbing by lunch, watch the sky all afternoon."
+    },
+    "Visual Spread 19.5: A Thunderstorm From the Side": {
+      "image": "chapter-19-05-thunderstorm-from-side.webp",
+      "alt": "Wide side view of a mature thunderstorm seen from about 30 km (19 mi) away, labeling its overshooting top, downwind-streaming anvil, mammatus pouches, rain/hail shaft, virga evaporating in midair, and a framed inset of wave-like asperitas cloud undersides.",
+      "caption": "Lightning can strike far from the rain shaft, even under the anvil—if you hear thunder, go inside."
+    },
+    "Visual Spread 19.6: Shelf Cloud vs. Wall Cloud": {
+      "image": "chapter-19-06-shelf-vs-wall-cloud.webp",
+      "alt": "Side-by-side comparison of a wide horizontal shelf cloud leading a gust front ahead of rain (with a detached roll cloud inset) versus a compact lowered wall cloud rotating beneath a rain-free updraft base.",
+      "caption": "Can't tell? Treat it as the dangerous one and get to shelter."
+    },
+    "Visual Spread 19.7: Look-Alikes Under the Storm": {
+      "image": "chapter-19-07-look-alikes-under-storm.webp",
+      "alt": "Four-panel storm look-alike guide comparing Funnel Cloud vs. Scud, Tornado vs. Rain/Hail Shaft, swirling Debris Cloud vs. straight-line Gust-Front Dust, and a fourth panel explaining that a green sky indicates a deep watery core rather than proving a tornado.",
+      "caption": "If a warning is out, don't wait to see the tornado—it may be hidden in rain or darkness."
+    },
+    "Visual Spread 19.8: Five Storm Types": {
+      "image": "chapter-19-08-five-storm-types.webp",
+      "alt": "Five convective storm types—Single-cell, Multicell cluster, Squall line, Bow echo, and Supercell—each paired with its distant ground view and circular radar reflectivity signature, above a bottom strip comparing low-precipitation (LP) and high-precipitation (HP) supercells.",
+      "caption": "Every storm type has both a shape in the sky and a signature on radar."
+    },
+    "Visual Spread 19.9: What a Boundary Looks Like": {
+      "image": "chapter-19-09-what-boundary-looks-like.webp",
+      "alt": "Six-panel field guide to atmospheric boundaries showing Cold front, Warm front, Dryline, Sea-breeze front, Outflow boundary, and northern Australia's Morning Glory roll cloud with a glider surfing ahead of it.",
+      "caption": "A boundary shows up first on your instruments: a wind shift, a temperature change, a jump in the dew point."
+    },
+    "Visual Spread 19.10: The Precipitation Key": {
+      "image": "chapter-19-10-precipitation-key.webp",
+      "alt": "Eight-card precipitation identification key pairing real-world scenes and magnified particle close-ups for Rain, Drizzle, Snow, Graupel, Sleet (ice pellets), Freezing rain, Hail, and Mixed precipitation.",
+      "caption": "Sleet bounces and rattles. Graupel squashes. Freezing rain sticks."
+    },
+    "Visual Spread 19.11: The Visibility Key": {
+      "image": "chapter-19-11-visibility-key.webp",
+      "alt": "Six views of the same country road and distant hills under different visibility hazards: Fog (< 1 km), Mist (> 1 km), Haze, Smoke, Blowing dust, and Blowing snow.",
+      "caption": "Is the air damp or dry? Is it moving? Is there a smell? Those three questions sort most cases."
+    },
+    "Visual Spread 19.12: The One-Minute Sky Check": {
+      "image": "chapter-19-12-one-minute-sky-check.webp",
+      "alt": "Sixty-second clock dial divided into four 15-second outdoor observing steps: 0–15 sec The Ground, 15–30 sec Low & Overhead, 30–45 sec High & Far, and 45–60 sec The Trend.",
+      "caption": "Write one line in your log. Tomorrow, look again."
+    }
   }
 }
