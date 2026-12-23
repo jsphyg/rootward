@@ -95,7 +95,6 @@ summary::marker{color:var(--word)}
  .box dl{grid-template-columns:minmax(0,1fr);gap:2px}.box dd{margin-bottom:10px}
  #pop{left:0!important;right:0;top:auto!important;bottom:0;width:100%;max-height:52vh;overflow:auto;padding-bottom:max(8px,env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.6)}
 }
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 /* site pages */
 a{color:var(--word);text-underline-offset:4px}
