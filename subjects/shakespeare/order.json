@@ -64,5 +64,65 @@
   "title": "King Lear",
   "kind": "Tragedy",
   "about": "An old king gives everything to the daughters who flatter him, and nothing to the one who's honest."
+ },
+ {
+  "slug": "as-you-like-it",
+  "title": "As You Like It",
+  "kind": "Comedy, love story",
+  "about": "A girl hides in a forest dressed as a boy, and teaches the man who loves her how to love her."
+ },
+ {
+  "slug": "the-taming-of-the-shrew",
+  "title": "The Taming of the Shrew",
+  "kind": "Comedy, a troubling one",
+  "about": "A man marries an angry woman for her money and sets out to break her temper. People still argue about whether it's funny."
+ },
+ {
+  "slug": "richard-iii",
+  "title": "Richard III",
+  "kind": "History, crime story",
+  "about": "A man who's funny, clever and completely wicked kills his way to the throne, and tells you all about it as he goes."
+ },
+ {
+  "slug": "the-comedy-of-errors",
+  "title": "The Comedy of Errors",
+  "kind": "Comedy, the shortest play",
+  "about": "Two pairs of identical twins are in the same town on the same day, and nobody knows."
+ },
+ {
+  "slug": "richard-ii",
+  "title": "Richard II",
+  "kind": "History, tragedy",
+  "about": "A king who thinks that God chose him loses his crown to a man who's better at the job."
+ },
+ {
+  "slug": "henry-iv-part-i",
+  "title": "Henry IV, Part 1",
+  "kind": "History, comedy",
+  "about": "A prince wastes his time with thieves and a fat old knight, while a rebel army gets ready to fight his father."
+ },
+ {
+  "slug": "henry-v",
+  "title": "Henry V",
+  "kind": "History, war",
+  "about": "A young king takes a small, tired army into France, and has to talk them into believing that they can win."
+ },
+ {
+  "slug": "the-winters-tale",
+  "title": "The Winter's Tale",
+  "kind": "Late play, part tragedy and part comedy",
+  "about": "A king decides, out of nowhere, that his wife's been cheating. It takes sixteen years and a kind of miracle to mend it."
+ },
+ {
+  "slug": "antony-and-cleopatra",
+  "title": "Antony and Cleopatra",
+  "kind": "Tragedy, love story",
+  "about": "One of the three men who rule the world can't stay away from the queen of Egypt, and it costs him everything."
+ },
+ {
+  "slug": "measure-for-measure",
+  "title": "Measure for Measure",
+  "kind": "Comedy, a dark one",
+  "about": "A strict judge tells a young nun that he'll spare her brother's life if she'll sleep with him."
  }
 ]

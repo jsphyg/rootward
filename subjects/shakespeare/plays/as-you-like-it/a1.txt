@@ -1,0 +1,610 @@
+== 1.1
+WHERE|d|Orchard of Oliver’s house.
+WHO|Orlando, a young man whose father was a knight, and Adam, an old servant. Then Oliver, Orlando's oldest brother, and Charles, a wrestler.
+WANT|Orlando wants the schooling and the money that his father left him. Oliver wants to be rid of Orlando.
+BEFORE|Their father, Sir Rowland de Boys, has died. As the oldest son, Oliver got the house, the land, and the job of raising his brothers.
+@ 0
+> Orlando and Adam come in.
+@ 1~As I remember
+> Orlando: This is how I remember it, Adam. My father left me only a thousand crowns in his will. And, as you say, he told my brother that if he wanted his blessing, he had to bring me up well. That's where my troubles start. He keeps my brother Jaques at school, and people say that he's doing wonderfully there. But me, he keeps at home like a farm boy. Or really, he just keeps me stuck at home and doesn't look after me at all. Do you call that looking after a man of my birth, when it's no different from keeping an ox in a stall?
+w|it was upon this fashion|"This is how it was."
+o|bequeathed|Left in a will.
+t|poor a thousand crowns|Only a thousand crowns. A crown was a gold or silver coin worth five shillings.
+t|breed|Bring up.
+t|sadness|Sorrow, and a serious mood.
+b|Jaques|This is the middle brother. There's another Jaques in this play, and he's nothing to do with this one.
+w|keeps at school|"Pays for at university."
+w|speaks goldenly of his profit|"Says wonderful things about how well he's doing."
+o|rustically|Like a country person.
+t|unkept|Not looked after.
+o|stalling|Keeping in a stall.
+@ 1~His horses are bred better
+> His horses get a better upbringing. They're fed well, and they're trained too, by riding masters who cost a lot of money. But I'm his brother, and all I get from him is that I grow bigger. The animals on his dung heaps owe him as much as I do. He gives me plenty of nothing. And he even seems to be taking away the something that nature gave me. He makes me eat with his farm workers. He won't give me a brother's place. And he does everything that he can to wear away my good birth by keeping me ignorant. That's what hurts me, Adam. I think that I've got my father's spirit in me, and it's starting to rebel against being a slave. I won't put up with it any more, though I don't know any smart way to get out of it yet.
+o|besides that|Besides the fact that.
+o|manage|The steps and paces that a good horse was taught.
+t|dearly|For a lot of money.
+j|gain nothing under him but growth|Growing is the only thing that he gets for free.
+o|dunghills|Heaps of manure.
+t|bound|Grateful, owing something.
+j|this nothing that he so plentifully gives me|You can't give somebody a lot of nothing. Orlando's angry, but he's funny about it.
+t|countenance|The way that he treats me.
+t|hinds|Farm workers. It's got nothing to do with deer here.
+o|bars me|Shuts me out of.
+p|mines my gentility|Digs away under my good birth, the way that soldiers dug under a wall to bring it down.
+w|with my education|"By the way that he's bringing me up." He means the education that he isn't getting.
+o|servitude|Being a slave.
+?|What did Oliver do wrong?|In England then, the oldest son got nearly everything. So Oliver getting the house and the land was normal. But he was told to bring his brother up like a gentleman, and he hasn't. In those days that wasn't a small thing. If you couldn't ride, fence or talk like a gentleman, you'd never live like one.
+@ 2-3
+> Adam: Here comes my master, your brother.
+> Orlando: Go and stand over there, Adam, and you'll hear how he shouts at me.
+o|Yonder|Over there.
+o|shake me up|Shout at me, treat me roughly.
+@ 4-8
+> Oliver comes in.
+> Oliver: Well, sir! What are you doing here?
+> Orlando: Nothing. Nobody's taught me how to make anything.
+> Oliver: Then what are you spoiling, sir?
+> Orlando: Well, sir, I'm helping you to spoil something that God made. It's a poor, worthless brother of yours, and I'm spoiling him by doing nothing.
+t|what make you here|"What are you doing here?"
+j|I am not taught to make any thing|Oliver means "do". Orlando takes it as "make", and gets in a complaint about his schooling.
+o|mar|Spoil.
+o|Marry|"Well," or "indeed". It started as a way of saying "by Mary".
+o|idleness|Doing nothing.
+@ 9-12
+> Oliver: Then find something better to do, sir, and get lost.
+> Orlando: Should I look after your pigs and eat scraps with them? What fortune have I wasted, that I should end up this poor?
+> Oliver: Do you know where you are, sir?
+> Orlando: Oh yes, sir, very well. In your orchard.
+w|be naught awhile|"Get lost."
+b|eat husks with them|In the Bible, a son asks for his share early and wastes it all. He ends up feeding pigs, and he's so hungry that he wants to eat their food. Orlando's point is that he's never had a share to waste.
+o|prodigal|Wasteful.
+o|penury|Being very poor.
+j|here in your orchard|Oliver means "remember who you're talking to". Orlando acts like it's a real question.
+@ 13-14
+> Oliver: Do you know who you're talking to, sir?
+> Orlando: Yes, better than he knows me. I know that you're my oldest brother. And since we've got the same good blood, you should know me as a brother too. The custom of the world says that you rank above me, because you were born first. But the same custom doesn't take away my blood, even if there were twenty brothers between us. There's as much of our father in me as there is in you. I admit that you came first, though, so you're nearer to the respect that he got.
+t|him I am before|The man that I'm standing in front of.
+w|in the gentle condition of blood|"Because we've got the same good family."
+o|courtesy of nations|The custom that everybody follows.
+o|betwixt|Between.
+o|albeit|Although.
+w|nearer to his reverence|"Closer to the respect that he was given."
+@ 15-20
+> Oliver: What did you say, boy? (He hits him.)
+> Orlando: (He grabs him.) Come on, older brother. You're too young for this.
+> Oliver: Are you laying hands on me, you villain?
+> Orlando: I'm no villain. I'm the youngest son of Sir Rowland de Boys. He was my father, and anybody who says that a father like that had villains for sons is three times a villain. If you weren't my brother, I wouldn't take this hand off your throat until the other one had pulled out your tongue for saying that. You've insulted yourself.
+> Adam: Dear masters, calm down. Make peace, for your father's memory.
+> Oliver: Let go of me, I tell you.
+b|boy|You called a servant "boy". The old text doesn't say so, but this is where Oliver usually hits him.
+j|you are too young in this|He's the older brother, but he's a beginner at fighting.
+t|villain|Oliver means a bad man. It also used to mean a low-born farm worker, and that's how Orlando takes it. If he's one, then so was their father.
+o|begot|Was the father of.
+o|Wert thou not|If you weren't.
+o|railed on|Shouted insults at.
+o|be at accord|Make peace.
+?|What just happened?|A fight, and it's over in a second. The big brother, who's been talking down to him, hits him. The little brother grabs him by the throat and holds him there. All the power's supposed to be with Oliver. It turns out that he only has the money.
+@ 21-23
+> Orlando: Not until I'm ready. You're going to listen to me. In his will, my father told you to give me a good education. You've brought me up like a peasant. You've hidden everything from me that a gentleman should know. My father's spirit is growing strong in me, and I won't put up with it any more. So either let me learn the things that a gentleman learns, or give me the small share that my father left me in his will. I'll go and try my luck with that.
+> Oliver: And what will you do when that's all spent? Beg? Well, sir, go inside. I won't be bothered with you much longer. You'll get some of what you want. Now please leave me alone.
+> Orlando: I won't trouble you any more than I have to for my own good.
+o|charged|Ordered.
+w|gentleman-like qualities|The skills that a gentleman needs, like riding, sword fighting, dancing and languages.
+o|exercises|Training.
+o|allottery|Share.
+o|testament|Will.
+t|will|His father's will, and also "what you want".
+o|becomes me|Is right for me.
+@ 24-26
+> Oliver: Go with him, you old dog.
+> Adam: Is "old dog" my reward? It's true enough. I've lost my teeth working for you. God rest my old master! He would never have said such a thing. (Orlando and Adam leave.)
+> Oliver: So that's how it is? You're getting too big for me? I'll cure you of that, and I won't give you a thousand crowns either. Hey, Dennis!
+j|Is “old dog” my reward|Adam's been called a dog, so he talks like one. He's lost his teeth.
+w|begin you to grow upon me|"Are you getting too big for me?"
+p|physic your rankness|"Cure you of growing so wild." Rank plants are ones that have grown too much, and physic is medicine.
+?|What does Oliver's answer to Adam tell us?|That he's cruel for no reason. Adam's only tried to make peace, and he's given his whole life to this family. Oliver calls him a dog. In a few words we find out how the good old days in this house ended.
+@ 27-31
+> Dennis comes in.
+> Dennis: Did you call, sir?
+> Oliver: Wasn't Charles, the duke's wrestler, here to talk to me?
+> Dennis: Yes, sir. He's here at the door, and he's begging to see you.
+> Oliver: Call him in. (Dennis leaves.) That'll be a good way to do it. And the wrestling's tomorrow.
+o|So please you|If you please.
+o|importunes|Begs again and again.
+@ 32-35
+> Charles comes in.
+> Charles: Good morning to you, sir.
+> Oliver: Good Monsieur Charles, what's the latest news at the new court?
+> Charles: There's no news at the court, sir, except the old news. The old duke's been thrown out by his younger brother, the new duke. Three or four lords who love the old duke have chosen to go away with him. The new duke gets rich on their lands and their money, so he's happy to let them wander.
+o|Good morrow|Good morning.
+j|There’s no news|Somebody has to tell us how things are, so Shakespeare has a wrestler say that there's nothing to tell. Then he tells it.
+b|the old duke is banished by his younger brother|So there are two bad brothers. Oliver, the older one, has robbed the younger. Frederick, the younger one, has robbed the older.
+o|revenues|Money coming in.
+o|good leave|Full permission.
+@ 36-37
+> Oliver: Do you know if Rosalind, the old duke's daughter, has been sent away with her father?
+> Charles: Oh no. Her cousin, the new duke's daughter, loves her too much. They've been brought up together since they were in their cradles. She would have followed her, or died if she had to stay behind. Rosalind's at the court, and her uncle loves her as much as his own daughter. No two ladies ever loved each other the way that they do.
+o|ever from their cradles|Ever since they were babies.
+t|to stay|If she stayed.
+@ 38-39
+> Oliver: Where's the old duke going to live?
+> Charles: They say that he's already in the forest of Arden, with a lot of cheerful men. They live there like old Robin Hood of England. They say that many young gentlemen go to join him every day. They pass the time without a care, like people did when the world was perfect.
+o|the forest of Arden|There was a real Forest of Arden near Shakespeare's home town, and Arden was his mother's family name. There's also an area called the Ardennes, in France and Belgium. The play's supposed to be in France, but it feels like both.
+b|Robin Hood|The outlaw in the old stories, who lived in the woods with his Merry Men and robbed the rich.
+t|fleet|Pass quickly.
+t|carelessly|Without any worries.
+b|the golden world|The Greeks and Romans told stories about a first age, when nobody worked, nobody fought, and it was always spring.
+?|What do we expect from this forest?|A holiday. Charles makes it sound like a summer camp, with no work and no worries. Keep that in your head, because people in this play keep telling each other what the forest is like, and they don't agree.
+@ 40-41
+> Oliver: So, you're wrestling in front of the new duke tomorrow?
+> Charles: Yes I am, sir, and I came to tell you something. I've been told in secret that your younger brother Orlando is planning to come in disguise and fight me. Tomorrow, sir, I'm fighting for my reputation. Anybody who gets away from me without a broken arm or leg will be doing well. Your brother's young and soft. I like you, so I'd hate to beat him, but I'll have to for my own honor if he comes. So I came to tell you, as a friend. Then you can either stop him, or put up with the shame that he's going to get. It's his own idea, and I don't want it at all.
+o|acquaint you with|Tell you about.
+o|disposition|Plan.
+t|a fall|A round of wrestling. You won it by throwing the other man down.
+t|credit|Reputation.
+o|shall acquit him well|Will be doing well.
+t|foil|Beat.
+o|withal|With it.
+t|stay him from his intendment|Stop him from doing what he plans.
+t|brook|Put up with.
+?|Is Charles a bad man?|No. He's a professional who's going to hurt people for money tomorrow, and he's come here to try not to hurt one of them. He's worried about Orlando. That's what makes the next speech so ugly, because Oliver takes a decent man and fills him with lies.
+@ 42~Charles, I thank thee
+> Oliver: Charles, thank you for being such a friend to me. You'll find that I'll pay you back very kindly. I'd heard about my brother's plan myself, and I've quietly tried to talk him out of it. But he's made up his mind. I'll tell you, Charles, he's the most stubborn young man in France. He's full of ambition. He's jealous of everybody's good qualities. He plots against me, his own brother, in secret and nasty ways. So do what you think best. I'd as soon you broke his neck as his finger.
+o|requite|Pay back.
+t|underhand means|Quiet, secret ways. It could mean that without sounding bad, but with Oliver it's hard not to hear both.
+o|laboured|Tried hard.
+o|resolute|Determined.
+b|of France|So the story's set in France, though it won't feel like it for long.
+t|envious emulator|Jealous rival.
+t|parts|Qualities.
+t|natural brother|Brother by blood.
+o|I had as lief|"I'd be just as happy if."
+@ 42~And thou wert best look
+> And you'd better be careful. If you shame him even a little, or if he doesn't win a lot of glory from beating you, he'll plot against you with poison. He'll trap you with some sneaky trick, and he'll never leave you alone until he's killed you in some hidden way or other. I promise you, and I'm nearly crying as I say it, there's nobody alive who's so young and so wicked. And I'm only talking about him kindly, as a brother. If I showed you what he's really like, I'd have to blush and cry, and you'd go pale with shock.
+w|thou wert best look to’t|"You'd better watch out."
+o|disgrace|Shame.
+o|mightily grace himself on thee|Win a lot of glory from beating you.
+t|practise|Plot.
+o|entrap|Catch in a trap.
+o|ta’en|Taken.
+p|anatomize|Cut open and show the parts, like a doctor with a dead body.
+o|wonder|Be amazed.
+?|How does Oliver trick him?|He does it by pretending to be sorry. He says that he's nearly crying, and that he's being kind because it's his brother. And he takes everything that's true about himself, the plotting, the jealousy, the secret tricks, and says that it's Orlando. He never says "please kill him". He only makes it feel safer to.
+@ 43
+> Charles: I'm really glad that I came to see you. If he comes tomorrow, I'll give him what he deserves. If he ever walks again without help, I'll never wrestle for a prize again. God keep you, sir!
+w|give him his payment|"Give him what he's got coming."
+w|go alone|"Walk without help."
+@ 44
+> Oliver: Goodbye, good Charles. (Charles leaves.) Now I'll stir up this sporty young man. I hope that I'll see the end of him. I don't know why, but there's nothing that my soul hates more than him. And yet he's a real gentleman. He's never been to school, but he's educated. He's full of noble ideas. All kinds of people love him, as if he'd put a spell on them. Everybody loves him so much, and most of all my own people, who know him best, that nobody thinks anything of me. But that won't last long. This wrestler will fix everything. All that I have to do is get the boy excited about going there, and I'll go and do that now.
+o|gamester|Sporty young man. It isn't a nice word here.
+t|an end of him|His death.
+w|I know not why|He's honest when he's alone. He hates his brother and he can't say what for.
+t|gentle|Like a gentleman.
+o|device|Ideas, plans.
+w|of all sorts enchantingly beloved|"Loved by all kinds of people, as if he'd used magic."
+t|misprised|Not valued, looked down on.
+o|clear all|Settle everything.
+p|kindle|Set on fire. He means get him excited enough to go.
+?|Why does Oliver hate him?|He says that he doesn't know, and then he tells us. Everybody loves Orlando, without his even trying, and next to him Oliver looks like nothing. That's envy. It's a very honest moment for a liar.
+EXPLAIN|There are two brothers. The older one got everything when their father died, and he keeps the younger one, Orlando, like a farm animal. They fight, and Orlando wins. So the older brother finds a wrestler who's going to fight Orlando tomorrow, and he tells him lies, so that the wrestler will break his neck. We also hear that the country's got a new duke, who threw out his own brother. The old duke's living in the forest like Robin Hood.
+== 1.2
+WHERE|d|Lawn before the Duke’s palace.
+WHO|Two cousins, Celia and Rosalind. Then Touchstone, the court fool, Le Beau, a gentleman, Duke Frederick, Charles, and Orlando.
+WANT|Celia wants to cheer Rosalind up. Orlando wants to win, or not to care what happens.
+BEFORE|Rosalind's father was the duke. His brother Frederick, Celia's father, threw him out and took his place. Rosalind's been allowed to stay because Celia loves her.
+@ 0-3
+> Celia and Rosalind come in.
+> Celia: Please, Rosalind, my sweet cousin, be cheerful.
+> Rosalind: Dear Celia, I'm already showing more happiness than I've got. And you want me to be happier still? If you can't teach me to forget a father who's been sent away, you mustn't try to teach me how to enjoy myself.
+> Celia: Now I see that you don't love me as much as I love you. Imagine if your father, my uncle, had sent away my father, the duke. As long as I still had you, I could have taught myself to love your father like my own. You'd do the same if your love for me was as well made as mine is for you.
+o|coz|Cousin. She says it lovingly.
+w|show more mirth than I am mistress of|"Look happier than I am."
+t|learn|Teach.
+o|Herein|In this.
+o|so thou hadst been still|As long as you'd always been.
+o|righteously tempered|Properly mixed, like good metal.
+@ 4-5
+> Rosalind: Well, I'll forget how I'm doing, and be happy about how you're doing.
+> Celia: You know that I'm my father's only child, and he's not likely to have any more. And I promise you that when he dies, you'll be his heir. What he took from your father by force, I'll give back to you out of love. On my honor, I will. If I ever break that promise, let me turn into a monster. So, my sweet Rose, my dear Rose, be happy.
+t|condition of my estate|The state that I'm in.
+w|nor none is like to have|"And he isn't likely to have any."
+o|perforce|By force.
+o|render|Give back.
+?|Why is Celia so sure?|She knows that her father did something wrong, and she can't undo it. So she promises to put it right the first day that she can, by giving it all back. It's easy to miss that she's offering to give up a country. She's the most loyal person in the play.
+@ 6-8
+> Rosalind: From now on I will, cousin, and I'll think up some games. Let me see. How about falling in love?
+> Celia: Yes, please do, as a game. But don't love any man seriously. And even as a game, don't go so far that you can't get out of it again with your honor safe and nothing worse than a blush.
+> Rosalind: So what will our game be?
+t|sports|Games, fun.
+j|what think you of falling in love|She's been cheerful for four seconds and she's already on to love. It's a joke, but it's not for long.
+o|in good earnest|Seriously.
+w|with safety of a pure blush|"With nothing worse than a blush."
+t|come off|Get away.
+@ 9-12
+> Celia: Let's sit down and make fun of that housewife, Lady Luck, until she leaves her wheel. Then maybe her gifts will be shared out fairly from now on.
+> Rosalind: I wish that we could. Her gifts go to all the wrong people. That generous blind woman makes her worst mistakes with the gifts that she gives women.
+> Celia: That's true. The ones that she makes beautiful she hardly ever makes good, and the ones that she makes good she makes very ugly.
+> Rosalind: No, now you've gone from Luck's job to Nature's. Luck's in charge of what you get in the world. She isn't in charge of the face that Nature gave you.
+p|the good housewife Fortune from her wheel|Lady Luck was drawn with a big wheel that lifts people up and throws them down. Celia makes it a spinning wheel, and turns her into a housewife at her work.
+o|bestowed|Given out.
+p|the bountiful blind woman|Luck was drawn with a blindfold, because she doesn't look at who gets what.
+t|fair|Beautiful.
+t|honest|Here it means "not sleeping around". In this play it nearly always means that about women.
+o|ill-favouredly|Ugly.
+o|office|Job.
+o|lineaments|The shapes of a face.
+@ 13-16
+> Touchstone comes in.
+> Celia: Oh, no? When Nature's made somebody beautiful, can't Luck make her fall in the fire? Nature gave us brains to make fun of Luck, but hasn't Luck sent this fool in to end our talk?
+> Rosalind: Yes, Luck's too strong for Nature there. She's used one of Nature's own fools to cut off Nature's clever talk.
+> Celia: Maybe it isn't Luck's doing either, but Nature's. She sees that our natural brains are too dull to talk about goddesses like these, so she's sent this fool for us to sharpen them on. A fool's dullness is always what clever people sharpen themselves on. Hello, clever! Where are you wandering to?
+o|flout|Make fun of.
+j|cut off the argument|The professional fool walks in just as they're saying how clever they are.
+t|Nature’s natural|"Natural" was a word for a person who was born simple. Touchstone's nothing like that. He's paid to be funny, and he's very sharp.
+o|Peradventure|Perhaps.
+b|whetstone|A stone that you sharpen knives on. His name works the same way. A touchstone was a stone that people rubbed gold on, to see if it was real.
+j|whither wander you|"Where are your wits going?" was a thing to say to somebody who talked too much.
+@ 17-21
+> Touchstone: Madam, you have to come to your father.
+> Celia: Did they make you the messenger?
+> Touchstone: No, on my honor, but I was told to come and get you.
+> Rosalind: Where did you learn to swear like that, fool?
+> Touchstone: From a knight. He swore on his honor that the pancakes were good, and he swore on his honor that the mustard was no good. Now I'll tell you that the pancakes were no good and the mustard was good. And yet the knight didn't swear falsely.
+o|bid|Told.
+t|naught|No good.
+w|I’ll stand to it|"I'll swear to it."
+o|forsworn|Guilty of swearing to something false.
+@ 22-26
+> Celia: How do you prove that, with your great heap of knowledge?
+> Rosalind: Yes, come on, take the muzzle off your wisdom.
+> Touchstone: Both of you step forward. Stroke your chins, and swear by your beards that I'm a rascal.
+> Celia: By our beards, if we had any, you are.
+> Touchstone: And by my wickedness, if I had any, I would be. But if you swear by something that isn't there, you haven't sworn falsely. And neither did this knight when he swore by his honor, because he never had any. Or if he did, he'd sworn it all away long before he ever saw those pancakes or that mustard.
+o|unmuzzle|Let out, like a dog.
+j|swear by your beards|They haven't got any. On Shakespeare's stage the joke was better still, because boys played the girls, and they hadn't got any either.
+o|knave|Rascal.
+j|for he never had any|That's the joke that all this was for. If you swear on your honor and you've got none, then you've sworn on nothing.
+?|What's the point of the pancakes?|It's a silly story with a sharp end. A man swore on his honor about breakfast. Touchstone proves that he didn't lie, because he had no honor to swear on. And then he says that this man's a favorite of the duke's. So the joke is about who gets to the top at this court.
+@ 27-31
+> Celia: Who is it that you mean, please?
+> Touchstone: Somebody that old Frederick, your father, loves.
+> Celia: If my father loves him, that's honor enough for him. That's enough! Don't talk about him any more. You'll be whipped for your rude remarks one of these days.
+> Touchstone: It's a pity that fools can't say wisely what wise men do foolishly.
+> Celia: You're right about that. Ever since they shut up the little bit of wit that fools have, the little bit of foolishness that wise men have looks enormous. Here comes Monsieur Le Beau.
+t|old Frederick, your father|He's telling the duke's daughter that her father's friend has no honor.
+o|taxation|Criticizing people.
+w|fools may not speak wisely what wise men do foolishly|"Fools aren't allowed to say something smart about the stupid things that smart people do."
+o|By my troth|Honestly.
+b|the little wit that fools have was silenced|unsure Some people think that this is about something real, when the authorities had some rude books burned in 1599. Nobody can prove it.
+?|What's a court fool for?|He's paid to make jokes, and he's the only person who's allowed to tell the truth to powerful people, as long as it's funny. But there's a limit. Celia warns him that he could be whipped. That tells you what sort of court this is.
+@ 32-37
+> Rosalind: With his mouth full of news.
+> Celia: He'll stuff it into us, the way that pigeons feed their babies.
+> Rosalind: Then we'll be crammed full of news.
+> Celia: All the better. We'll sell for more. (Le Beau comes in.) Bonjour, Monsieur Le Beau. What's the news?
+p|as pigeons feed their young|Pigeons push food from their own throats down into their babies' mouths.
+o|marketable|Easy to sell. A bird that's been stuffed with food weighs more.
+b|Bon jour|French for "good day". It's a joke on people who like to sound fancy.
+@ 38-45
+> Le Beau: Beautiful princess, you've missed some very good sport.
+> Celia: Sport? What color?
+> Le Beau: What color, madam? How should I answer that?
+> Rosalind: However your brains and luck will let you.
+> Touchstone: Or however Fate decides.
+> Celia: Well said! You laid that on with a trowel.
+> Touchstone: Well, if I don't keep up my rank...
+> Rosalind: Then you lose your old smell.
+t|colour|Kind. Le Beau hears it as a real color, and he's lost.
+p|the Destinies|The three sisters who decide everybody's life, in the old stories.
+w|laid on with a trowel|"Spread on thick." A trowel's what you use for plaster. People still say this.
+j|Thou losest thy old smell|Touchstone means his place as a joker. Rosalind takes "rank" to mean "stinking".
+@ 46-53
+> Le Beau: You confuse me, ladies. I was going to tell you about some good wrestling that you've missed.
+> Rosalind: Then tell us what it was like.
+> Le Beau: I'll tell you the beginning, and if you like, you can see the end. The best part hasn't happened yet, and they're coming here, where you are, to do it.
+> Celia: Well then, the beginning, which is dead and buried.
+> Le Beau: Along comes an old man with his three sons...
+> Celia: I know an old story that starts like that.
+> Le Beau: Three handsome young men, tall and fine-looking.
+> Rosalind: With signs around their necks saying, "Let everybody know by this notice."
+t|amaze|Confuse.
+o|yet to do|Still to come.
+j|that is dead and buried|He's offered the beginning, and it's already over.
+t|proper|Handsome.
+j|bills on their necks|He said "presence". She turns it into "these presents", which is how legal notices began, and she hangs a notice around their necks.
+@ 54-59
+> Le Beau: The oldest of the three wrestled with Charles, the duke's wrestler. In a moment Charles threw him and broke three of his ribs, and there's little hope that he'll live. He did the same to the second one, and the same to the third. They're lying over there. Their poor old father's crying over them so sadly that everybody who's watching is crying with him.
+> Rosalind: Oh no!
+> Touchstone: But what's the sport, sir, that the ladies have missed?
+> Le Beau: Why, the one that I'm telling you about.
+> Touchstone: So people can get wiser every day. That's the first time that I ever heard that breaking ribs was sport for ladies.
+> Celia: Me too, I promise you.
+o|which Charles|This Charles.
+o|dole|Crying.
+o|beholders|People watching.
+w|take his part with weeping|"Cry along with him."
+j|breaking of ribs was sport for ladies|He says it like a joke, but he means it. Three boys are dying, and Le Beau calls it fun.
+?|Why's the joke so important here?|Everybody at this court talks well, and somebody's sons are dying on the lawn. Le Beau tells it like a treat that the ladies missed. It's only the fool who says out loud how strange that is.
+@ 60-63
+> Rosalind: But is there anybody else who wants to hear that kind of broken music in his own ribs? Is there somebody else who loves having his ribs broken? Should we watch this wrestling, cousin?
+> Le Beau: You'll have to, if you stay here. This is the place that they've picked for it, and they're ready to start.
+> Celia: They must be the people coming now. Let's stay and see it.
+> Trumpets. Duke Frederick, lords, Orlando, Charles and servants come in.
+p|broken music|"Broken music" was music for different kinds of instrument. She turns it into the sound of ribs cracking.
+o|dotes upon|Loves.
+@ 64-70
+> Duke Frederick: Come on. The young man won't listen, so if he gets hurt, it's because he was too bold.
+> Rosalind: Is that the man over there?
+> Le Beau: That's him, madam.
+> Celia: Oh no, he's too young! But he looks like he might win.
+> Duke Frederick: Hello, daughter and niece. Have you crept in here to see the wrestling?
+> Rosalind: Yes, my lord, if you'll please let us.
+> Duke Frederick: You won't enjoy it much, I can tell you. The other man's so much stronger. I feel sorry for the young one, and I'd like to talk him out of it, but he won't listen. Talk to him, ladies. See if you can change his mind.
+o|entreated|Persuaded.
+w|his own peril on his forwardness|"If he gets hurt, it's his own fault for being too bold."
+t|successfully|Like he's going to win.
+t|cousin|Niece. "Cousin" was used for all kinds of relatives.
+t|such odds in the man|Such a big difference. He means that Charles is far stronger.
+o|fain|Gladly.
+@ 71-76
+> Celia: Call him over here, good Monsieur Le Beau.
+> Duke Frederick: Do that. I'll stay out of it.
+> Le Beau: Mr. Challenger, the princesses want to see you.
+> Orlando: I'm at their service, with all my respect.
+> Rosalind: Young man, have you challenged Charles the wrestler?
+> Orlando: No, beautiful princess. He challenges everybody. I've only come like the others, to test my young strength against him.
+w|I’ll not be by|"I'll keep away."
+o|attend them|Am at their service.
+b|general challenger|He takes on anybody who wants to try, like a fighter at a fair.
+?|Why does the duke try to stop the fight?|He's got one decent moment here. He can see that the boy's going to be hurt, and he asks the ladies to talk him out of it. People in this play are rarely all bad. But watch how fast it goes.
+@ 77-79
+> Celia: Young sir, you're too brave for your age. You've seen terrible proof of how strong this man is. If you took a good look at yourself, or judged yourself honestly, you'd be scared enough to try something that's more of a fair fight. Please, for your own sake, think of your safety and give this up.
+> Rosalind: Do, young sir. Nobody will think any less of you. We'll ask the duke ourselves to stop the wrestling.
+> Orlando: Please don't punish me by thinking badly of me. I know that I'm very wrong to say no to such beautiful and excellent ladies. But let your beautiful eyes and your kind wishes go with me into this fight. If I lose, only one man's shamed, and he never had any luck. If I'm killed, only one man's dead, and he's willing to be. I won't hurt my friends, because I haven't got any to cry for me. I won't hurt the world, because I've got nothing in it. I'm only filling up a space, and it might be filled better when I've left it empty.
+w|If you saw yourself with your eyes|"If you took an honest look at yourself."
+o|give over|Give up.
+o|misprised|Looked down on.
+o|suit|Request.
+o|wherein|In which.
+t|gracious|Favored, lucky.
+o|lament|Cry for.
+w|which may be better supplied|"Which somebody better could fill."
+?|Is he just being sorry for himself?|A bit, yes. But look at what he's been told all his life. He's been raised to think that he's worth less than a horse. So he isn't being brave here. He honestly thinks that it wouldn't matter if he died. And that's what goes to Rosalind's heart, because she's lost everything too.
+@ 80-83
+> Rosalind: I wish that you had the little strength that I've got.
+> Celia: And mine too, to add to hers.
+> Rosalind: Good luck. I pray to heaven that I'm wrong about you!
+> Celia: I hope that you get what your heart wants!
+o|eke out|Add to.
+t|deceived in you|Wrong about you. She hopes that he's stronger than he looks.
+@ 84-90
+> Charles: Come on, where's this brave young man who's so keen to lie down with his mother earth?
+> Orlando: I'm ready, sir. But what he wants is more modest than that.
+> Duke Frederick: You'll only fight one round.
+> Charles: Yes, and I promise you, your grace, you won't have to talk him into a second one, after you've tried so hard to talk him out of the first.
+> Orlando: If you're planning to laugh at me afterward, you shouldn't have laughed at me before. But come on.
+> Rosalind: Hercules help you, young man!
+> Celia: I wish that I was invisible, so I could grab the strong one by the leg. (They wrestle.)
+j|lie with his mother earth|Charles means "be thrown on the ground". But "lie with" also meant "go to bed with".
+j|a more modest working|Orlando picks up the rude meaning, and says that he's got better manners than that.
+o|warrant|Promise.
+o|An|If.
+w|come your ways|"Come on."
+b|Hercules|The strongest man in the Greek stories. He once beat a giant at wrestling.
+w|be thy speed|"Help you win."
+@ 91-98
+> Rosalind: Oh, excellent young man!
+> Celia: If I had a thunderbolt in my eye, I know who'd go down. (A shout. Charles is thrown.)
+> Duke Frederick: No more, no more.
+> Orlando: Please, your grace, let us go on. I'm not even warmed up yet.
+> Duke Frederick: How are you, Charles?
+> Le Beau: He can't speak, my lord.
+> Duke Frederick: Carry him away. What's your name, young man?
+> Orlando: Orlando, my lord. I'm the youngest son of Sir Rowland de Boys.
+p|If I had a thunderbolt in mine eye|She wishes that she could strike Charles down just by looking.
+t|down|Go down.
+w|not yet well breathed|"Not even warmed up."
+o|liege|Lord.
+@ 99
+> Duke Frederick: I wish that you'd been some other man's son. The world thought that your father was an honorable man, but he was always my enemy. I'd have liked what you did a lot more if you'd come from another family. But goodbye. You're a brave young man. I wish that you'd told me you had a different father. (Duke Frederick, his people and Le Beau leave.)
+o|esteem’d|Thought.
+t|still|Always.
+t|house|Family.
+o|gallant|Brave.
+?|Why's the duke angry when Orlando won fairly?|He finds out whose son he is. Sir Rowland was loyal to the old duke, the one that Frederick threw out. So a prize turns into an insult in one second. That's how a man behaves who took his place by force. He's always looking for enemies.
+@ 100-102
+> Celia: If I was my father, cousin, would I act like that?
+> Orlando: I'm prouder to be Sir Rowland's son, his youngest son. I wouldn't give up that name to be made Frederick's heir.
+> Rosalind: My father loved Sir Rowland like his own soul, and the whole world agreed with my father. If I'd known before that this young man was his son, I'd have begged him with tears in my eyes not to take a risk like that.
+t|calling|Name.
+w|was of my father’s mind|"Agreed with my father."
+w|given him tears unto entreaties|"Added tears to my begging."
+o|Ere|Before.
+o|ventured|Risked it.
+@ 103-105
+> Celia: Dear cousin, let's go and thank him, and say something kind. My father's rough, spiteful temper hurts my heart. (To Orlando.) Sir, you did very well. If you keep your promises in love as well as you've beaten everything that you promised here, your girlfriend's going to be happy.
+> Rosalind: Sir, (she gives him a chain from her neck) wear this for me. I'm somebody who's out of favor with luck. I'd give you more, but I don't have it to give. Should we go, cousin?
+> Celia: Yes. Goodbye, good sir.
+t|envious|Spiteful.
+w|Sticks me at heart|"Stabs me in the heart."
+w|But justly, as you have exceeded all promise|"As well as you've done more than anybody expected."
+t|mistress|The woman that he loves.
+j|out of suits with fortune|"Out of favor with luck." A servant wore a suit in his master's colors, so it's as if Luck has fired her.
+w|her hand lacks means|"She hasn't got anything to give."
+@ 106-109
+> Orlando: Can't I even say thank you? The best parts of me have all been knocked down. What's still standing here is just a wooden dummy, a lump without any life in it.
+> Rosalind: He's calling us back. My pride went when my luck did. I'll ask him what he wants. Did you call, sir? Sir, you wrestled well, and you've beaten more than just your enemies.
+> Celia: Are you coming, cousin?
+> Rosalind: I'm coming. Goodbye. (Rosalind and Celia leave.)
+t|better parts|My best qualities. He means his manners and his voice.
+p|a quintain|A wooden post dressed up like a man, for riders to practice hitting.
+o|mere|Complete.
+j|He calls us back|He hasn't said a word. She wants to go back, so she's decided that he called.
+j|More than your enemies|She means herself. It's about as plain as she can make it.
+w|Have with you|"I'm coming."
+?|Who falls in love first?|They both do, at the same time, and they show it in opposite ways. Rosalind can't stop herself from talking, and Orlando can't talk at all. He was fearless with a man who breaks ribs, and he's knocked flat by a girl with a necklace.
+@ 110
+> Orlando: What feeling's hanging these weights on my tongue? I can't talk to her, though she was asking me to. Oh, poor Orlando, you've been thrown! It's either Charles or something weaker that's beaten you.
+o|passion|Strong feeling.
+w|she urged conference|"She was asking me to talk."
+t|Or|Either.
+@ 111-112
+> Le Beau comes back in.
+> Le Beau: Good sir, I'm telling you as a friend to leave this place. You've earned a lot of praise, real applause and love. But the duke's in such a mood now that he takes everything that you've done the wrong way. The duke's moody. It's better for you to guess what he's really like than for me to say it.
+o|commendation|Praise.
+t|condition|Mood.
+o|misconstrues|Takes the wrong way.
+t|humorous|Moody, not funny.
+w|More suits you to conceive than I to speak of|"It's better for you to guess than for me to say." You had to be careful what you said about a duke.
+@ 113-114
+> Orlando: Thank you, sir. And please tell me this. Which of the two ladies at the wrestling was the duke's daughter?
+> Le Beau: Neither of them, if you judge by their manners. But really, the smaller one's his daughter. The other one's the daughter of the duke who was sent away. Her uncle, who stole his place, keeps her here as company for his daughter. They love each other more than sisters do. But I can tell you that lately this duke's turned against his sweet niece. His only reason is that people praise her for being good, and feel sorry for her because of her good father. And I'd bet my life that his anger against the lady will suddenly break out. Goodbye, sir. Some day, in a better world than this one, I'd like to be your friend and know you better.
+t|the lesser|The smaller one. The first printed text says "the taller", which must be a mistake, because Rosalind's meant to be the tall one. Editors change it.
+o|usurping|Taking a throne that isn't yours.
+t|argument|Reason.
+o|malice|Hate.
+?|Why does Le Beau warn him?|He looked like a silly man with a mouth full of gossip. Now nobody's listening, and he turns out to be kind and brave. He's taking a risk by saying this. In a place like this, decent people have to hide it. "In a better world than this" is a sad thing for him to say.
+@ 115
+> Orlando: I'm very grateful to you. Goodbye. (Le Beau leaves.) So I have to go from the smoke into the thick smoke, from a cruel duke to a cruel brother. But oh, heavenly Rosalind!
+o|bounden|Grateful.
+p|from the smoke into the smother|From smoke into thicker smoke. We'd say "out of the frying pan, into the fire".
+EXPLAIN|Two cousins, Rosalind and Celia, go to a wrestling match. Rosalind's father was the duke until Celia's father threw him out, but the girls love each other like sisters. The wrestler's nearly killed three young men. Then Orlando comes on, and he wins. Rosalind gives him her necklace, and the two of them fall in love on the spot. He's so stunned that he can't even say thank you. But the duke's angry when he hears who his father was, and somebody quietly tells Orlando to run.
+== 1.3
+WHERE|b|A room in the palace.
+WHO|Celia and Rosalind. Then Duke Frederick, with some lords.
+WANT|Rosalind wants to talk about Orlando. The duke wants her gone.
+BEFORE|Rosalind gave Orlando her necklace after the wrestling. She hasn't stopped thinking about him.
+@ 0-6
+> Celia and Rosalind come in.
+> Celia: Well, cousin! Well, Rosalind! Cupid have mercy, haven't you got one word to say?
+> Rosalind: Not even one to throw at a dog.
+> Celia: No, your words are too valuable to throw at dogs. Throw some of them at me. Come on, hit me with your reasons until I can't walk.
+> Rosalind: Then there'd be two cousins sick in bed. One would be hurt by reasons, and the other would be crazy without any.
+> Celia: But is this all about your father?
+> Rosalind: No, some of it's about my child's father. Oh, this ordinary world's so full of thorns!
+p|Cupid|The Roman god of love.
+j|Not one to throw at a dog|A saying. It means "I've got nothing to say", and it's a rude way to put it.
+o|curs|Dogs that belong to nobody.
+p|lame me|Hurt me so that I can't walk.
+o|laid up|Sick in bed.
+t|mad|Crazy.
+j|my child’s father|She means the man that she wants to have children with. She's known him for five minutes. Many old editions thought that this was too bold for a lady, and they changed it to "my father's child".
+o|briers|Thorn bushes.
+o|working-day|Ordinary, not a holiday.
+@ 7-12
+> Celia: They're only sticky burs, cousin, that somebody's thrown at you for fun on a holiday. If we don't walk on the path, even our skirts will pick them up.
+> Rosalind: I could shake them off my coat. These burs are in my heart.
+> Celia: Cough them up.
+> Rosalind: I'd try, if I could cough "hem" and get him.
+> Celia: Come on, wrestle with your feelings.
+> Rosalind: Oh, my feelings are on the side of a better wrestler than me!
+o|burs|Prickly seeds that stick to your clothes.
+o|foolery|Fun.
+o|petticoats|Skirts.
+j|Hem them away|"Hem" is what you say when you clear your throat, and it's also the edge of a dress. Rosalind makes another one, because "hem" sounds like "him".
+o|affections|Feelings.
+j|a better wrestler|Orlando, of course.
+@ 13-19
+> Celia: Oh, good luck to you! You'll try it one day, even if you get thrown. But let's stop joking and talk seriously. Can you really have fallen so hard, so suddenly, for old Sir Rowland's youngest son?
+> Rosalind: My father the duke loved his father dearly.
+> Celia: Does that mean that you have to love his son dearly? By that kind of thinking I should hate him, because my father hated his father dearly. But I don't hate Orlando.
+> Rosalind: No, please don't hate him, for my sake.
+> Celia: Why shouldn't I? Doesn't he deserve it?
+> Rosalind: Let me love him for that, and you love him because I do. Look, here comes the duke.
+> Celia: And his eyes are full of anger.
+j|you will try in time, in despite of a fall|Celia keeps the wrestling joke going. She means that Rosalind will end up in bed with him one day.
+w|turning these jests out of service|"Sending these jokes away, like servants."
+o|ensue|Follow.
+j|hated his father dearly|"Dearly" can go with love, and it can go with hate too.
+t|deserve well|Rosalind says "don't hate him". Celia says "he deserves it". Rosalind chooses to hear "he deserves to be loved".
+?|Isn't it silly to fall in love that fast?|Celia thinks so. She teases her with it all through this talk. Rosalind knows that it's silly too, and she can't help it. That's what makes her good company. She can laugh at herself and mean every word.
+@ 20-24
+> Duke Frederick comes in with some lords.
+> Duke Frederick: Miss, get yourself out of our court as fast as you safely can.
+> Rosalind: Me, uncle?
+> Duke Frederick: You, niece. If you're found within twenty miles of our court ten days from now, you'll die for it.
+> Rosalind: Please, your grace, let me at least take with me the knowledge of what I did wrong. If I know my own mind, or know my own wishes, and if I'm not dreaming or crazy, and I'm sure I'm not, then, dear uncle, I never did anything against your highness, not even in a thought that I hadn't had yet.
+o|dispatch you|Hurry.
+w|with your safest haste|"The faster the safer."
+o|be’st|Are.
+w|hold intelligence|"Am in touch."
+o|frantic|Crazy.
+p|a thought unborn|A thought that I haven't even had yet.
+@ 25-28
+> Duke Frederick: All traitors say that. If words could clear them, they'd all be as innocent as heaven. All that you need to know is that I don't trust you.
+> Rosalind: But your not trusting me can't make me a traitor. Tell me what makes it likely.
+> Duke Frederick: You're your father's daughter. That's enough.
+> Rosalind: I was his daughter when your highness took his dukedom. I was his daughter when your highness sent him away. You can't inherit treason, my lord. And even if we did get it from our families, what's that got to do with me? My father wasn't a traitor. So please, my good lord, don't be so wrong about me that you think I'm dangerous because I'm poor.
+o|purgation|Proving that you're innocent.
+o|suffice|Be enough for.
+o|whereon the likelihood depends|What makes it likely.
+t|friends|Family.
+o|mistake me not|Don't get me wrong.
+?|What did she do wrong?|Nothing, and he nearly says so. "You're your father's daughter. That's enough." The people like her and feel sorry for her, and it reminds them of what he did. She answers him like a lawyer, point by point, and it doesn't matter, because he isn't interested in reasons.
+@ 29-31
+> Celia: Dear lord, listen to me.
+> Duke Frederick: Yes, Celia. We kept her here for your sake. Otherwise she'd have been wandering around with her father.
+> Celia: I didn't beg you to keep her then. You wanted to, and you felt sorry for her. I was too young to know what she was worth. But I know her now. If she's a traitor, then so am I. We've always slept in the same room, got up at the same moment, and learned, played and eaten together. And wherever we went, we went as a pair, like Juno's swans, and nobody could separate us.
+o|stay’d|Kept.
+o|ranged|Wandered.
+o|remorse|Pity.
+t|we still have|We've always.
+b|like Juno’s swans|Juno was the queen of the Roman gods. In most books the swans belong to Venus, so Shakespeare may have mixed them up. Two swans pulled the carriage together.
+@ 32-34
+> Duke Frederick: She's too clever for you. Her smooth manners, and even her silence and her patience, speak to the people, and they feel sorry for her. You're a fool. She's stealing the attention that should be yours. You'll look brighter and better when she's gone. So don't say a word. I've passed sentence on her, and it's final. She's banished.
+> Celia: Then pass that sentence on me too, my lord. I can't live without her.
+> Duke Frederick: You're a fool. You, niece, get your things ready. If you stay too long, I swear on my honor, and on my power as duke, you'll die. (Duke Frederick and the lords leave.)
+t|subtle|Sly.
+w|she robs thee of thy name|"She takes the praise that should be yours."
+o|virtuous|Good.
+o|irrevocable|It can't be taken back.
+t|doom|Sentence.
+o|provide yourself|Get ready.
+?|What's he trying to do to his own daughter?|He's trying to make her jealous. He tells her that Rosalind's making her look bad. It would work on him, so he expects it to work on her. She doesn't even answer it. She only says "then banish me too".
+@ 35-41
+> Celia: Oh, my poor Rosalind, where will you go? Do you want to trade fathers? I'll give you mine. Please, don't you be any sadder than I am.
+> Rosalind: I've got more reason to be.
+> Celia: No you haven't, cousin. Please cheer up. Don't you know that the duke's banished me, his own daughter?
+> Rosalind: No, he hasn't.
+> Celia: Oh, he hasn't? Then you don't have the kind of love that should teach you that you and I are one person. Are they going to separate us? Are we going to say goodbye, sweet girl? No. Let my father find another heir. So help me work out how we can run away, where to go, and what to take with us. And don't try to carry this change by yourself, and keep your troubles to yourself, and leave me out. I swear by the sky up there, which is pale from being sad for us, that whatever you say, I'm coming with you.
+> Rosalind: But where will we go?
+> Celia: To find my uncle, in the forest of Arden.
+o|charge|Order.
+o|sunder’d|Split apart.
+o|devise|Work out.
+o|Whither|Where to.
+o|bear with us|Take with us.
+t|your change|The change in your luck.
+w|now at our sorrows pale|"The sky's gone pale because it's so sad for us."
+@ 42-44
+> Rosalind: But how dangerous it'll be for us, two girls, to travel so far! Thieves go after beauty even sooner than gold.
+> Celia: I'll dress in poor, shabby clothes, and rub some brown dirt on my face. You do the same. Then we can go along and nobody will want to attack us.
+> Rosalind: I'm taller than most women. Wouldn't it be better if I dressed up completely as a man? I'd have a fine short sword at my side, and a boar spear in my hand. And whatever woman's fear is hiding in my heart, we'll put on a tough, soldierly look. That's what plenty of cowardly men do. They bluff their way through just by looking brave.
+j|mean attire|Shabby clothes. For two girls who've always been rich, it's part danger and part dressing up.
+o|umber|Brown earth, used as paint. Rich ladies stayed pale, and people who worked outside got brown.
+o|smirch|Make dirty.
+w|never stir assailants|"Not get anybody to attack us."
+w|Because that|"Because."
+w|suit me all points like a man|"Dress completely as a man."
+o|curtle-axe|A short, curved sword.
+b|a boar-spear|A heavy spear for hunting wild pigs.
+o|swashing|Swaggering.
+o|martial|Like a soldier.
+j|mannish cowards|There are plenty of men, she says, who are scared inside and look brave outside. If they can do it, so can she.
+o|outface it|Bluff it out.
+o|semblances|How they look.
+?|Why dress up as a man?|It wasn't safe for two girls to travel alone, and there wasn't much that a woman could do by herself. In men's clothes she can walk where she likes, buy things, and talk to anybody. And the first audiences got an extra joke, since Rosalind was played by a boy.
+@ 45-49
+> Celia: What should I call you when you're a man?
+> Rosalind: I won't have a name any worse than Jove's own servant boy. So make sure you call me Ganymede. But what will you be called?
+> Celia: Something that says how things are for me. I'm not Celia any more. I'm Aliena.
+> Rosalind: But cousin, how about trying to steal your father's clown away from the court? Wouldn't he cheer us up on the way?
+> Celia: He'd go all over the wide world with me. Leave it to me to talk him into it. Let's go and get our jewels and our money together, and work out the best time and the safest way to hide from the people who'll come after me when I've run away. Now we're going happily, to freedom and not to exile.
+b|Jove’s own page|In the stories, Ganymede was a boy who was so beautiful that Jove, the king of the gods, carried him off to serve his wine. The name was also slang for a boy who was loved by a man.
+b|Aliena|It's Latin for "a stranger".
+o|assay’d|Tried.
+t|clownish fool|The joker. A clown could also mean a country person.
+o|woo|Win him over.
+j|now go we in content|They've been thrown out, or that's how it should feel. Celia turns it around. It's the court that was the prison.
+?|How big a thing is Celia doing?|She's giving up everything. She'd have been the next duke's wife or the ruler herself. Nobody's sending her away. She walks out in one speech because she won't let her cousin go alone. And she's the one with the plan.
+EXPLAIN|Celia's teasing Rosalind about being in love when the duke marches in and throws Rosalind out of the country. He's got no reason except that people like her. Celia says that if Rosalind goes, she's going too. So they make a plan to run away to the forest and find Rosalind's father. Rosalind's tall, so she'll dress up as a man and call herself Ganymede. They'll take the court fool with them to keep them laughing.

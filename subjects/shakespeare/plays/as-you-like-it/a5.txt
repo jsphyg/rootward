@@ -1,0 +1,478 @@
+== 5.1
+WHERE|d|The forest.
+WHO|Touchstone and Audrey. Then William, a country boy.
+WANT|Touchstone wants William gone. William only wants to say hello.
+BEFORE|Jaques stopped their wedding under the tree. They still haven't found a proper priest.
+@ 0-5
+> Touchstone and Audrey come in.
+> Touchstone: We'll find a time, Audrey. Be patient, sweet Audrey.
+> Audrey: Honestly, that priest was good enough, whatever the old gentleman said.
+> Touchstone: Sir Oliver's a really wicked man, Audrey. Martext's horrible. But Audrey, there's a young man here in the forest who says that you belong to him.
+> Audrey: Yes, I know who it is. He's got no claim on me at all. Here comes the man that you mean.
+> Touchstone: Meeting a country clown is food and drink to me. Honestly, we people with good wits have a lot to answer for. We've got to make fun of people. We can't help it.
+j|the old gentleman|She means Jaques. He'd hate that.
+t|vile|Horrible.
+w|lays claim to you|"Says that you're his."
+w|hath no interest in me|"Has no right to me."
+p|It is meat and drink to me|"It's food and drink to me." He lives on making fun of people.
+t|clown|A country man. It's funny coming from him, because he's a clown by trade.
+o|by my troth|Honestly.
+o|flouting|Mocking.
+w|we cannot hold|"We can't stop ourselves."
+?|Has Audrey been fair to William?|She says that he's got no claim on her at all. But he knows her name, he's come to find her, and he says straight out that he loves her. She's picked the man from the court, with the long words. You might think that she's made a mistake.
+@ 6-13
+> William comes in.
+> William: Good evening, Audrey.
+> Audrey: God give you a good evening, William.
+> William: And good evening to you, sir.
+> Touchstone: Good evening, kind friend. Put your hat on, put your hat on. No, please, cover your head. How old are you, friend?
+> William: Twenty-five, sir.
+> Touchstone: A ripe age. Is your name William?
+> William: William, sir.
+o|God ye good even|God give you a good evening.
+b|Cover thy head|William's taken his hat off, because he thinks that he's talking to a gentleman.
+b|William|It's Shakespeare's own first name, and he was born near a forest called Arden. unsure People like to think that he's laughing at himself here.
+@ 14-19
+> Touchstone: A nice name. Were you born here in the forest?
+> William: Yes, sir, thank God.
+> Touchstone: "Thank God." A good answer. Are you rich?
+> William: Well, sir, so-so.
+> Touchstone: "So-so" is good, very good, very excellently good. And yet it isn't. It's only so-so. Are you wise?
+> William: Yes, sir, I'm pretty smart.
+j|“So so” is good, very good|He pretends to be judging the poor boy's answers, like a teacher.
+t|wit|Mind, brains.
+@ 20-25
+> Touchstone: Well, that's well said. Now I remember a saying. "The fool thinks that he's wise, but the wise man knows that he's a fool." When the old philosopher wanted to eat a grape, he'd open his lips as he put it in his mouth. What he meant was that grapes were made to be eaten and lips were made to open. Do you love this girl?
+> William: I do, sir.
+> Touchstone: Give me your hand. Have you been to school?
+> William: No, sir.
+> Touchstone: Then learn this from me. To have is to have. In the art of speaking, it's a known thing that if you pour a drink out of a cup into a glass, filling the one empties the other. All the writers agree that "ipse" means "he". Now, you're not ipse, because I'm he.
+> William: Which he, sir?
+b|The fool doth think he is wise|The Greek thinker Socrates was famous for saying that he only knew one thing, and that was that he knew nothing.
+o|heathen|Not Christian. He means a Greek or Roman.
+j|open his lips when he put it into his mouth|It's nonsense that's dressed up to sound deep. William's mouth is probably hanging open.
+o|learned|Educated.
+o|figure in rhetoric|A trick in the art of speaking well.
+p|by filling the one doth empty the other|If Touchstone gets Audrey, then William doesn't.
+b|ipse|Latin for "he himself".
+o|consent|Agree.
+j|Which he, sir|It's a very good question.
+@ 26-31
+> Touchstone: The he, sir, who's going to marry this woman. So, you clown, abandon, which in plain words is leave, the society, which in country words is the company, of this female, which in ordinary words is woman. All together that's "abandon the society of this female". If you don't, clown, you perish, or so that you'll understand it better, you die. That is, I'll kill you, get rid of you, turn your life into death and your freedom into chains. I'll use poison on you, or a stick, or a sword. I'll get a gang to fight you. I'll run over you with my tricks. I'll kill you in a hundred and fifty ways. So shake with fear, and go.
+> Audrey: Do, good William.
+> William: God keep you happy, sir. (He leaves. Corin comes in.)
+> Corin: Our master and mistress are looking for you. Come on, quick, quick!
+> Touchstone: Skip along, Audrey! Skip along, Audrey! I'm coming, I'm coming.
+j|in the vulgar leave|He says each thing twice, once in long words and once in short ones, to show how clever he is. "Vulgar" means ordinary people's language.
+o|boorish|Country people's talk.
+o|perishest|Die.
+o|to wit|That is to say.
+o|translate|Change.
+o|bondage|Being a slave.
+o|bastinado|Beating with a stick.
+o|bandy with thee in faction|Fight you with a gang.
+o|o’errun thee with policy|Beat you with cunning.
+j|a hundred and fifty ways|He's never killed anybody in his life.
+j|God rest you merry, sir|He's just been threatened with death a hundred and fifty times, and he says "have a nice day".
+o|Trip|Skip, move quickly.
+o|attend|Am coming.
+?|Who's the bigger fool?|Touchstone uses every trick that he's got on a boy who's never been to school and hasn't done anything. William's polite from the first line to the last. He walks away with his manners, and Touchstone gets the girl. The saying about the fool who thinks that he's wise fits one of them, and it isn't William.
+EXPLAIN|A nice country boy called William comes to say hello to Audrey, because he'd hoped to marry her. The fool uses a lot of long words on him, and then says that he'll kill him in a hundred and fifty ways. William says "have a good day, sir", and goes home.
+== 5.2
+WHERE|d|The forest.
+WHO|Orlando and Oliver. Then Rosalind as Ganymede, and then Silvius and Phebe.
+WANT|Everybody wants to be married, and only one of them knows how it can be done.
+BEFORE|It's the next day or so. Orlando's arm is in a sling. His brother went to the cottage with a message and met Celia.
+@ 0-3
+> Orlando and Oliver come in.
+> Orlando: Is it possible that you like her, when you hardly know her? That you just saw her and loved her? That you loved her and asked her, and you asked her and she said yes? And are you really going to go on and have her?
+> Oliver: Don't worry about how crazy it is, or how poor she is, or how little we know each other, or how suddenly I asked, or how suddenly she agreed. Just say with me that I love Aliena. Say with her that she loves me. Agree with both of us that we can have each other. It'll be good for you. I'll give you my father's house, and all the money that was old Sir Rowland's, and I'll live and die here as a shepherd.
+> Orlando: You've got my blessing. Have your wedding tomorrow. I'll invite the duke and all his happy friends. Go and get Aliena ready. Because look, here comes my Rosalind.
+w|on so little acquaintance|"When you hardly know her."
+o|grant|Say yes.
+o|persever|Go on with it.
+t|enjoy|Have.
+o|giddiness|How sudden and silly it is.
+w|the poverty of her|He thinks that she's a poor shepherdess. Really, she's a duke's daughter.
+o|revenue|Money that comes in from the land.
+t|estate upon you|Sign over to you.
+j|here live and die a shepherd|The man who wanted everything, and couldn't bear to give his brother a thousand crowns, is giving him the whole lot.
+?|Do we believe that Oliver and Celia fell in love that fast?|Nobody in the play believes it either. Orlando says "is it possible?", and Rosalind makes a long joke of it. She fell just as fast herself. Shakespeare had more lovers than he had time for. But it's nice that Celia, who's spent the whole play being sensible, goes down harder than anybody.
+@ 4-12
+> Rosalind comes in.
+> Rosalind: God keep you, brother.
+> Oliver: And you, beautiful sister. (He leaves.)
+> Rosalind: Oh, my dear Orlando, it makes me so sad to see you wearing your heart in a sling!
+> Orlando: It's my arm.
+> Rosalind: I thought that your heart had been hurt by a lion's claws.
+> Orlando: It has been hurt, but by a lady's eyes.
+> Rosalind: Did your brother tell you how I pretended to faint when he showed me your handkerchief?
+> Orlando: Yes, and he told me bigger surprises than that.
+j|And you, fair sister|Ganymede's supposed to be a boy. unsure Maybe he's playing along with his brother's game. Or maybe Celia's told him the secret.
+p|wear thy heart in a scarf|His arm's in a sling. She makes it sound like his heart is.
+w|the eyes of a lady|He's getting quicker. He's learned that from her.
+t|greater wonders than that|He could just mean the love affair. But he could mean that he knows who she is. unsure Some actors look her right in the eye on this line.
+@ 13-16
+> Rosalind: Oh, I know what you mean. No, it's true. Nothing was ever so sudden, except two rams fighting, or Caesar showing off with "I came, I saw, I conquered". Your brother and my sister had no sooner met than they looked. They no sooner looked than they loved. They no sooner loved than they sighed. They no sooner sighed than they asked each other why, and they no sooner knew why than they looked for the cure. That's how they've made themselves a staircase up to marriage. They'll climb it right away, or else they won't wait for the wedding. They're in a fury of love, and they'll be together. You couldn't separate them with clubs.
+> Orlando: They'll be married tomorrow, and I'll invite the duke to the wedding. But oh, how bitter it is to look at happiness through another man's eyes! The happier I think my brother is tomorrow because he's got what he wants, the heavier my own heart's going to be.
+> Rosalind: So tomorrow I can't be your Rosalind for you?
+> Orlando: I can't live on imagining any longer.
+j|the fight of two rams|They run straight at each other.
+b|thrasonical|Boasting. Thraso was a soldier who showed off in an old Roman play.
+b|I came, saw, and overcame|It's what Julius Caesar wrote home after he'd won a battle very fast.
+j|no sooner met but they looked|She builds it like stairs, and each sentence stands on the one before. Then she tells you that's what she's doing.
+o|degrees|Steps.
+j|incontinent|Right away. The second time that she says it, it means "not able to control themselves".
+o|wrath|Fury.
+j|clubs cannot part them|When there was a fight in the street, people shouted for men with clubs to break it up.
+t|bid|Invite.
+o|nuptial|Wedding.
+p|look into happiness through another man’s eyes|He can see how happy his brother is, and he can only watch.
+j|I can live no longer by thinking|It's the most important line in the scene. The game was fun, and it's not enough for him any more. She's been waiting to hear it, and it means that she's got to stop.
+?|What makes Rosalind end the game?|She's kept it going because it was safe. She could hear him say that he loved her, and she didn't have to risk anything. Now he says that pretending hurts. If she really loves him, she can't go on. She drops the jokes and talks to him straight, or as straight as she can.
+@ 17-19
+> Rosalind: Then I won't tire you out any longer with empty talk. Listen to me now, because I'm serious. I know that you're a smart gentleman. I'm not saying that to make you think well of me for knowing it. And I don't want any more respect from you than will get you to believe me a little, for your own good and not for my glory. So believe, if you like, that I can do strange things. Since I was three years old, I've known a magician. He's very deep in his art, but there's nothing wicked about it. If you love Rosalind as much in your heart as you look like you do, then when your brother marries Aliena, you'll marry her. I know what trouble she's in. And if you don't mind, it's not impossible for me to put her in front of your eyes tomorrow, the real person, and with no danger.
+> Orlando: Are you serious?
+> Rosalind: I swear on my life, I am. And I love my life, even though I say that I'm a magician. So put on your best clothes, and invite your friends. If you want to be married tomorrow, you will be, and to Rosalind, if you want.
+o|idle|Empty.
+o|to some purpose|Seriously.
+o|conceit|Understanding.
+o|insomuch|Because.
+o|esteem|Respect.
+w|to grace me|"To make me look good."
+o|conversed|Spent time with.
+b|a magician|Magic was against the law, and you could be put to death for it. So she says that he's a good one.
+o|profound|Deep.
+o|damnable|Wicked enough to go to hell for.
+w|as your gesture cries it out|"As you look like you do."
+o|straits of fortune|Difficulties.
+j|human as she is|She means that it won't be a ghost or a trick. It'll be the real girl.
+t|sober meanings|Serious.
+o|tender dearly|Value very much.
+j|though I say I am a magician|"And I could be killed for saying so."
+o|array|Clothes.
+@ 20-24
+> Silvius and Phebe come in.
+> Rosalind: Look, here comes somebody who loves me, and somebody who loves her.
+> Phebe: Young man, it was very unkind of you to show people the letter that I wrote to you.
+> Rosalind: I don't care if it was. I'm trying hard to be nasty and unkind to you. You've got a loyal shepherd following you. Look at him, love him. He worships you.
+> Phebe: Good shepherd, tell this young man what it is to be in love.
+o|ungentleness|Unkindness.
+t|study|Aim.
+o|despiteful|Nasty.
+?|Why's this lie so gentle?|Rosalind could tell them the truth now, and Phebe would have to give up. She doesn't. She lets everybody say what they want out loud one last time, and then she says "meet me tomorrow". She likes a good ending, and she wants to run it herself.
+@ 25-32
+> Silvius: It's being made of nothing but sighs and tears. And that's what I am for Phebe.
+> Phebe: And what I am for Ganymede.
+> Orlando: And what I am for Rosalind.
+> Rosalind: And what I am for no woman.
+> Silvius: It's being made of nothing but faith and service. And that's what I am for Phebe.
+> Phebe: And what I am for Ganymede.
+> Orlando: And what I am for Rosalind.
+> Rosalind: And what I am for no woman.
+p|all made of sighs and tears|Silvius has been laughed at for the whole play. But when somebody asks what love is, he's the one that they ask, and he's the one who knows.
+j|And I for no woman|Every word's true.
+@ 33-41
+> Silvius: It's being made of nothing but dreams, nothing but feeling and nothing but wishes. It's all worship, duty and respect. It's all being humble, being patient and being impatient. It's all pureness, all hardship, all obeying. And that's what I am for Phebe.
+> Phebe: And what I am for Ganymede.
+> Orlando: And what I am for Rosalind.
+> Rosalind: And what I am for no woman.
+> Phebe: (To Rosalind.) If that's how it is, why do you blame me for loving you?
+> Silvius: (To Phebe.) If that's how it is, why do you blame me for loving you?
+> Orlando: If that's how it is, why do you blame me for loving you?
+> Rosalind: Who are you saying that to, "Why do you blame me for loving you?"
+> Orlando: To the girl who isn't here, and can't hear me.
+o|fantasy|Imagination, dreams.
+o|observance|Respect.
+o|trial|Being tested.
+o|to love you|For loving you.
+j|To her that is not here, nor doth not hear|She's standing next to him, and she's heard every word.
+?|Why do they all say the same thing?|It's like music, four voices coming in one after another. Each of them's stuck, and each of them says the same words about somebody different. It's silly, and it's sad, and it's beautiful to hear. Rosalind joins in every time, and hers is the only one that's a riddle. She's the only one who knows that it can all be fixed.
+@ 42-45
+> Rosalind: Please, no more of this. It's like Irish wolves howling at the moon. (To Silvius.) I'll help you, if I can. (To Phebe.) I'd love you, if I could. Tomorrow, all of you meet me together. (To Phebe.) I'll marry you, if I ever marry a woman, and I'll be married tomorrow. (To Orlando.) I'll give you what you want, if I ever gave a man what he wanted, and you'll be married tomorrow. (To Silvius.) I'll make you happy, if getting what you like makes you happy, and you'll be married tomorrow. (To Orlando.) If you love Rosalind, be there. (To Silvius.) If you love Phebe, be there. And as I love no woman, I'll be there. So goodbye. You've got your orders.
+> Silvius: I'll be there, if I'm alive.
+> Phebe: Me too.
+> Orlando: Me too.
+p|the howling of Irish wolves|All of them are crying for something that they can't reach. There were still wolves in Ireland then.
+j|if ever I marry woman|Listen to all the "ifs". She's promising each of them something, and none of it's a lie.
+o|content|Make happy.
+o|fail|Miss it.
+?|How is she going to do it?|She's made four promises. Orlando gets Rosalind. Phebe gets Ganymede, if Ganymede ever marries a woman. Silvius gets what he wants. And she's getting married herself. It sounds impossible, but you know the one thing that they don't.
+EXPLAIN|Oliver and Celia have fallen in love in about a minute, and they're getting married tomorrow. It makes Orlando sad, because he's tired of pretending. So Ganymede says "I know some magic. If you want to marry Rosalind tomorrow, you can". Then Silvius and Phebe turn up, and everybody says who they love, and it goes around in a circle. Rosalind promises every one of them a wedding, and tells them all to be there in the morning.
+== 5.3
+WHERE|d|The forest.
+WHO|Touchstone, Audrey, and two of the duke's page boys.
+WANT|They want a song.
+BEFORE|Touchstone's found a way to get married properly. He'll do it tomorrow with everybody else.
+@ 0-8
+> Touchstone and Audrey come in.
+> Touchstone: Tomorrow's the happy day, Audrey. Tomorrow we'll be married.
+> Audrey: I want it with all my heart, and I hope that it isn't a bad thing to want to be a married woman. Here come two of the old duke's page boys.
+> Two page boys come in.
+> First Page: It's good to see you, honest sir.
+> Touchstone: Really, it's good to see you too. Come and sit down, sit down, and let's have a song.
+> Second Page: We're ready. You sit in the middle.
+> First Page: Should we go straight into it, without clearing our throats, or spitting, or saying that our voices are hoarse? That's just how bad singers always start.
+> Second Page: Yes, yes, and both of us on the same tune, like two gypsies on one horse.
+t|dishonest|Not proper for a good girl.
+j|a woman of the world|She means a married woman.
+o|banished|Sent away.
+b|pages|Boys who worked for a lord. The theater company must have had some good singers that year.
+w|clap into’t roundly|"Go straight into it."
+o|hawking|Clearing your throat noisily.
+o|hoarse|Rough in the throat.
+o|prologues|Openings.
+p|like two gipsies on a horse|One behind the other, moving together. "Gypsy" was a loose word then for Roma people and for other travelers, and some people find it insulting now.
+?|Why does Audrey ask if it's wrong?|She wants to be married, and she's worried that it isn't nice to want it so much. It's a small, honest line in a play that's full of clever people. She's the only one in the forest who's never pretended to be anything.
+@ 9-10:11
+> The two pages sing.
+> Both Pages: There was a boy and there was his girl, with a hey, and a ho, and a hey nonino. They walked over the green cornfield in the springtime, the only pretty time for rings, when birds sing, hey ding a ding, ding. Sweet lovers love the spring. These pretty country people would lie down between the rows of rye, in the springtime...
+b|It was a lover and his lass|We've still got the music for this one. It was printed in 1600 by Thomas Morley, who lived near Shakespeare in London.
+j|hey nonino|It means nothing, but songs used it where something rude might have gone.
+t|corn-field|A field of wheat or rye. It isn't American corn.
+b|the only pretty ring time|The best time for wedding rings.
+p|Between the acres of the rye|On the strips of grass between the fields, where nobody could see you.
+@ 10:12-23
+> They started singing this song right then, about how a life's only a flower, in the springtime... So make the most of now, because love's at its best in the spring, the only pretty time for rings, when birds sing, hey ding a ding, ding. Sweet lovers love the spring.
+o|carol|Song.
+p|a life was but a flower|Life's short, and flowers don't last, so enjoy it now.
+o|crowned with the prime|At its best in spring.
+?|What's the song for?|It says what the play's been saying. You're young, it's spring, and it won't last, so love somebody. Jaques told us that life's seven acts, and that it ends with nothing. This song's got the same news. It just makes something different out of it.
+@ 11-13
+> Touchstone: Honestly, young gentlemen, there wasn't much in the words, and even so, the tune was really out of tune.
+> First Page: You're wrong, sir. We kept time. We didn't lose our time.
+> Touchstone: Yes you did. I call it lost time to listen to such a silly song. Goodbye, and may God mend your voices! Come on, Audrey.
+o|ditty|Words of the song.
+t|note|Tune.
+o|untuneable|Out of tune, or not pleasant to hear.
+o|deceived|Wrong.
+j|I count it but time lost|The boy says that they didn't lose the beat. Touchstone says that he lost the time that it took to listen.
+j|God mend your voices|He asked for the song.
+EXPLAIN|It's the night before the wedding, and Touchstone and Audrey run into two boys who sing for them. It's a famous song about young people in the spring, and how you ought to enjoy life while you've got it. Touchstone tells them that they can't sing.
+== 5.4
+WHERE|d|The forest.
+WHO|Everybody.
+WANT|They want to see if Ganymede can do what he promised.
+BEFORE|It's the wedding morning. "Ganymede" has promised a bride to every man, and nobody can see how.
+@ 0-7
+> Duke Senior, Amiens, Jaques, Orlando, Oliver and Celia come in.
+> Duke Senior: Orlando, do you believe that the boy can do everything that he's promised?
+> Orlando: Sometimes I believe it, and sometimes I don't. I'm like people who are afraid that they're only hoping, and who know that they're afraid.
+> Rosalind, Silvius and Phebe come in.
+> Rosalind: Be patient once more, while we go over our deal. (To the duke.) You say that if I bring your Rosalind here, you'll give her to Orlando?
+> Duke Senior: I would, even if I had whole kingdoms to give with her.
+> Rosalind: (To Orlando.) And you say that you'll take her, when I bring her?
+> Orlando: I would, even if I was king of every kingdom.
+w|As those that fear they hope, and know they fear|"I'm afraid that it's only hope, and I know that I'm afraid."
+o|compact|Agreement.
+o|urged|Gone over, repeated.
+o|bestow|Give.
+@ 8-14
+> Rosalind: (To Phebe.) You say that you'll marry me, if I'm willing?
+> Phebe: I will, even if I die an hour later.
+> Rosalind: But if you decide not to marry me, you'll give yourself to this very loyal shepherd?
+> Phebe: That's the deal.
+> Rosalind: (To Silvius.) You say that you'll take Phebe, if she wants you?
+> Silvius: Even if having her and dying were the same thing.
+> Rosalind: I've promised to straighten all this out. Duke, keep your promise to give your daughter. Orlando, keep yours to take his daughter. Phebe, keep your promise to marry me, or if you say no to me, to marry this shepherd. Silvius, keep your promise that you'll marry her if she says no to me. And now I'm going, to clear up all these doubts. (Rosalind and Celia leave.)
+j|Though to have her and death were both one thing|He'd say yes even if it killed him.
+o|make all this matter even|Sort all of this out.
+o|refusing|Saying no to.
+?|Why does she make them all promise again?|She's closing every door. Phebe can only get out of marrying Ganymede by marrying Silvius, and she's said so in front of a duke. Rosalind's about to give everybody what they asked for, and she wants to be sure that nobody can say "that's not what I meant".
+@ 15-18
+> Duke Senior: There's something in this shepherd boy that really reminds me of my daughter's face.
+> Orlando: My lord, the first time that I ever saw him, I thought that he was your daughter's brother. But, my good lord, this boy was born in the forest. His uncle's taught him the basics of a lot of dangerous arts. He says that his uncle's a great magician, who's hiding somewhere in this forest.
+> Touchstone and Audrey come in.
+> Jaques: There must be another flood on its way, and these couples are coming to the ark. Here comes a pair of very strange animals. In every language they're called fools.
+t|lively touches|Features that look alive.
+t|favour|Face.
+o|Methought|I thought.
+j|a brother to your daughter|They're so close! They've both nearly got it, and they talk themselves out of it.
+o|rudiments|Basics.
+t|desperate|Dangerous.
+o|Obscured|Hidden.
+o|circle|Boundary. A magician also stood in a circle to be safe from the spirits.
+t|toward|On its way.
+b|coming to the ark|In the Bible, Noah saved the animals from a flood by taking them onto his ship, two by two.
+@ 19-25
+> Touchstone: Hello and greetings to you all!
+> Jaques: My good lord, make him welcome. This is the gentleman with the fool's mind that I've met so often in the forest. He swears that he used to be at court.
+> Touchstone: If anybody doubts it, let him test me. I've danced slow dances. I've flattered a lady. I've been sly with my friend, and smooth with my enemy. I've ruined three tailors. I've had four quarrels, and nearly fought over one.
+> Jaques: And how did that get settled?
+> Touchstone: Well, we met, and found that the quarrel was about the seventh cause.
+> Jaques: What's the seventh cause? (To the duke.) My good lord, you've got to like this fellow.
+> Duke Senior: I like him very much.
+o|motley-minded|With a mind like a fool's coat.
+o|put me to my purgation|Make me prove it.
+o|trod a measure|Danced a slow, grand dance.
+o|politic|Sly.
+j|undone three tailors|He's ruined them by not paying his bills. That's how you can tell that he's a real gentleman.
+o|ta’en up|Settled.
+@ 26-29
+> Touchstone: God reward you, sir. I wish you the same. I've pushed in here, sir, with the rest of the country couples, to swear and to break what I swear, because marriage ties people up and passion breaks them loose. She's a poor virgin, sir, an ugly thing, sir, but she's mine. It's a poor whim of mine, sir, to take what no other man wants. Real goodness lives like a miser, sir, in a poor house, like your pearl in your dirty oyster.
+> Duke Senior: Honestly, he's very quick and full of wise sayings.
+> Touchstone: That's fools for you, sir. We shoot fast, and we've got sweet diseases like that.
+> Jaques: But about the seventh cause. How did you find that the quarrel was about the seventh cause?
+o|God ’ild|God reward.
+o|press in|Push in.
+j|the country copulatives|The couples who are here to be joined. It's a grammar word, and it sounds like the rude one.
+o|forswear|Break an oath.
+t|blood|Passion.
+o|ill-favoured|Ugly.
+j|but mine own|He's rude about her even now. But "she's mine" is about the nicest thing that he's said.
+t|humour|Whim, funny idea.
+t|honesty|Being faithful.
+o|miser|Somebody who hides his money away and lives like he's poor.
+p|your pearl in your foul oyster|She's good inside, even if she isn't pretty outside.
+o|sententious|Full of wise sayings.
+b|the fool’s bolt|A saying. "A fool's arrow is soon shot."
+j|dulcet diseases|"Sweet illnesses." Nobody's quite sure what he means, and he may not be either.
+@ 30-32
+> Touchstone: It was about a lie that was seven steps away. (Stand up straight, Audrey.) It went like this, sir. I didn't like the way that a certain gentleman's beard was cut. He sent me a message. If I said that his beard wasn't cut well, then he thought that it was. This is called the Polite Reply. If I sent him a message again that it wasn't well cut, he'd say that he cut it to please himself. This is called the Modest Joke. If I said again that it wasn't well cut, he'd say that I was no judge. This is called the Rude Answer. If I said again that it wasn't well cut, he'd answer that I wasn't telling the truth. This is called the Brave Telling-off. If I said again that it wasn't well cut, he'd say that I was lying. This is called the Fighting Answer. And so on, to the Lie with an If, and the Lie Direct.
+> Jaques: And how many times did you say that his beard wasn't cut well?
+> Touchstone: I didn't dare go any further than the Lie with an If, and he didn't dare give me the Lie Direct. So we measured our swords, and went home.
+j|bear your body more seeming, Audrey|"Stand up straight, Audrey." He stops in the middle of his big speech to tell her off.
+b|Upon a lie seven times removed|There really were books about how to have a quarrel. Calling a man a liar meant that he had to fight you. So gentlemen worked out careful ways to nearly say it.
+t|dislike|Say that I didn't like.
+o|Retort Courteous|Polite reply.
+o|Quip|Joke.
+t|disabled|Said that it was no good.
+o|Churlish|Rude.
+o|Reproof|Telling-off.
+o|Counter-cheque|Answer back.
+o|Circumstantial|Roundabout, with conditions.
+o|durst|Dared.
+j|measured swords and parted|You measured the swords to make sure that a duel was fair. They got that far, and they went home.
+@ 33-36
+> Jaques: Can you name all the steps of the lie in order now?
+> Touchstone: Oh sir, we fight by the book, a printed one, like the books that you've got for good manners. I'll name them for you. One, the Polite Reply. Two, the Modest Joke. Three, the Rude Answer. Four, the Brave Telling-off. Five, the Fighting Answer. Six, the Lie with an If. Seven, the Lie Direct. You can get out of all of these except the Lie Direct, and you can get out of that too, with an "if". I once knew a quarrel that seven judges couldn't settle. But when the two men met, one of them just thought of an "if". "If you said that, then I said this." And they shook hands and swore to be brothers. "If" is the only peacemaker. There's a lot of good in "if".
+> Jaques: Isn't he a wonderful fellow, my lord? He's this good at everything, and he's still a fool.
+> Duke Senior: He uses his foolishness like a hunter's fake horse. He hides behind it, and shoots his wit from there.
+o|nominate|Name.
+j|we quarrel in print, by the book|He's laughing at men who need a book to tell them when to be angry.
+j|much virtue in If|It's the smartest thing that he says. If you say "if", nobody has to be a liar, and nobody has to die.
+o|take up|Settle.
+o|justices|Judges.
+o|rare|Wonderful.
+p|a stalking-horse|A real or painted horse that a hunter hid behind, to get close to birds.
+o|presentation|Cover, show.
+?|Why does he get so long to talk?|Partly because Rosalind's changing her clothes, and it takes a while. But listen to what he ends on. "If" makes peace. The whole game in the forest ran on that word. "If you'd call me Rosalind." "If I ever marry a woman." It let people say true things, and stay safe.
+?|What's Jaques so happy about?|He's found his favorite thing. He pushes Touchstone to do his act for the duke, like a friend who says "tell them the one about the beard". It's the friendliest that we ever see him. In a few minutes he'll walk away from the party, so enjoy it.
+@ 37-39
+> Hymen comes in with Rosalind and Celia. Soft music plays.
+> Hymen: Heaven's happy when things on earth are put right and fit together. Good duke, take your daughter. Hymen's brought her from heaven, yes, brought her here, so that you can join her hand with the hand of the man whose heart is in her own.
+b|Hymen|The Greek god of marriage. unsure It could be a real god, or it could be one of the duke's men dressed up. Rosalind did say that she had a magic uncle.
+o|mirth|Happiness.
+t|Atone|Come together, "at one".
+@ 40-44
+> Rosalind: (To Duke Senior.) I give myself to you, because I'm yours. (To Orlando.) I give myself to you, because I'm yours.
+> Duke Senior: If I can believe my eyes, you're my daughter.
+> Orlando: If I can believe my eyes, you're my Rosalind.
+> Phebe: If I can believe my eyes, and that shape, well then, goodbye, my love!
+> Rosalind: (To the duke.) I won't have a father, if you're not him. (To Orlando.) I won't have a husband, if you're not him. (To Phebe.) And I'll never marry a woman, if you're not her.
+j|To you I give myself|She says exactly the same words to her father and to her husband. Then she's free of being Ganymede.
+o|If there be truth in sight|If I can believe my eyes.
+j|my love adieu|Phebe's face must be a picture.
+?|How do they take it?|Each one says "if". "If there's truth in sight, you're my daughter." "If there's truth in sight, you're my Rosalind." They can't quite believe it. Then she says it back to them. It's the word that Touchstone said would make peace, and it does.
+@ 45
+> Hymen: Quiet, everybody! No more confusion. It's my job to finish off these very strange events. There are eight people here who've got to join hands in marriage, if what's true makes you happy. (To Orlando and Rosalind.) No trouble will ever separate you two. (To Oliver and Celia.) You two are heart in heart. (To Phebe.) You've got to accept his love, or have a woman for your husband. (To Touchstone and Audrey.) You two go together like winter and bad weather. While we sing a wedding song, ask each other all the questions that you like. The answers will make it less surprising how we met, and how all this ends.
+w|I bar confusion|"No more confusion."
+b|eight that must take hands|There are four couples.
+o|bands|Ties.
+w|If truth holds true contents|"If the truth makes you happy."
+o|no cross shall part|No trouble will separate.
+t|accord|Agree.
+j|have a woman to your lord|"Or you can marry a woman, if you want."
+w|sure together|"Firmly joined."
+j|As the winter to foul weather|That's for Touchstone and Audrey. Even the god of marriage doesn't expect much.
+w|Feed yourselves with questioning|"Ask each other everything that you like."
+o|Whiles a wedlock-hymn|While a wedding song.
+@ 46-49
+> Everybody sings.
+> Everyone: A wedding is great Juno's crown. Oh, the happy bond of sharing a table and a bed! It's Hymen who fills every town with people, so let's honor marriage. Honor, high honor and fame to Hymen, the god of every town!
+> Duke Senior: (To Celia.) Oh, my dear niece, you're so welcome! As welcome as a daughter, and no less.
+> Phebe: (To Silvius.) I won't break my promise. You're mine now. You've been so faithful that my love's joined to you.
+b|great Juno|The queen of the Roman gods. She looked after marriage.
+w|bond of board and bed|"Being joined by a table and a bed." Eating together and sleeping together.
+o|peoples|Fills with people.
+o|High wedlock|Holy marriage.
+o|renown|Fame.
+w|Even daughter|"As welcome as a daughter."
+j|I will not eat my word|She made a promise, and she sticks to it.
+w|my fancy to thee doth combine|"Joins my love to you."
+@ 50-51
+> Jaques de Boys comes in.
+> Jaques de Boys: Let me say a word or two. I'm the second son of old Sir Rowland, and I've got news for all of you. Duke Frederick heard that important men were coming to this forest every day. So he got a big army together, and he was leading it himself, to catch his brother here and kill him. He came to the edge of this wild wood. There he met an old holy man, and after they'd talked for a while, he was changed. He gave up his plan, and he gave up the world. He's left his crown to the brother that he threw out, and he's given back all their lands to the men who went away with him. I'll swear on my life that this is true.
+b|I am the second son of old Sir Rowland|He's the middle brother, the one who was away at school. We heard about him in the very first speech, and now he turns up with the ending.
+o|tidings|News.
+w|men of great worth resorted|"Important men were coming."
+o|Address’d a mighty power|Got a big army ready.
+o|In his own conduct|Led by himself.
+t|skirts|Edges.
+w|After some question|"After they'd talked for a while."
+o|enterprise|Plan.
+o|converted|Changed.
+o|bequeathing|Leaving, giving.
+o|engage|Swear on.
+?|Isn't that ending a bit easy?|It's very easy. The bad duke's got an army, he's at the edge of the wood, and he meets an old monk and gives up. Shakespeare could have written a battle. He didn't want one. This is a story where bad brothers get better, and he's telling you so with a smile. If you want to know how it would go in real life, he wrote other plays about that.
+@ 52
+> Duke Senior: Welcome, young man. You've brought a beautiful present to your brothers' wedding. One of them gets back his land that was taken, and the other gets a whole country, a mighty dukedom. First, let's finish here in this forest what's been so well started and so well made. After that, every one of this happy crowd who's lived through hard days and nights with us will share in our good luck, each of them according to his place. But for now, forget about our new greatness, and join in our country fun. Play, music! And you brides and grooms, all of you, fill yourselves up with happiness, and dance.
+w|offer’st fairly|"Bring a beautiful present."
+o|potent dukedom|Mighty country.
+o|begot|Made.
+t|every of|Every one of.
+t|shrewd|Hard, sharp.
+o|states|Positions, ranks.
+o|dignity|High position.
+o|rustic revelry|Country party.
+j|With measure heap’d in joy, to the measures fall|The first "measure" is an amount. The second is a dance.
+?|What does the duke say about going home?|He told them that the forest was better than the court. He wouldn't change it. And the minute that he can go back, he's going, and nobody even stops to think about it. Maybe the forest was always a place to visit. You go there, you find out who you are, and then you've got to go home.
+@ 53-55:1
+> Jaques: Sir, excuse me. (To Jaques de Boys.) If I heard you right, the duke's started a religious life, and he's thrown away the showy court?
+> Jaques de Boys: He has.
+> Jaques: I'm going to him. There's a lot to hear and learn from people who've changed like that.
+o|pompous|Grand and showy.
+o|convertites|People who've changed their lives.
+@ 55:2-9
+> (To Duke Senior.) I leave you to the honor that you had before. You've earned it, by being patient and good. (To Orlando.) You, to a love that your faithfulness has earned. (To Oliver.) You, to your land, your love, and your important family. (To Silvius.) You, to a long marriage that you've really earned. (To Touchstone.) And you, to fighting, because your love boat's only got enough food for two months. So, have your fun. I'm not made for dancing.
+o|bequeath|Leave, as if he's making his will.
+t|allies|Family by marriage.
+o|merit|Deserve.
+j|And you to wrangling|He gives everybody a good wish until he gets to Touchstone.
+p|two months victuall’d|The marriage is a ship, and it's only got two months of food on it.
+j|I am for other than for dancing measures|Everybody else has got somebody to hold. He hasn't, and he doesn't want one.
+@ 56-58
+> Duke Senior: Stay, Jaques, stay.
+> Jaques: Not to watch a party. If you want anything from me, I'll be waiting to hear it in the cave that you're leaving. (He leaves.)
+> Duke Senior: Go on, go on. We'll start this celebration, and we trust that it'll end in real happiness. (Everybody dances.)
+o|pastime|Fun.
+w|I’ll stay to know at your abandon’d cave|"I'll be waiting in the cave that you're leaving."
+o|rites|Ceremonies.
+?|Why won't Jaques stay?|Somebody has to not dance. He's laughed at all of them, and he doesn't fit in the circle at the end. But look at how he goes. He gives each of them a good word first, and he means it. The duke asks him to stay, because he'll miss him. It keeps the ending from being too sweet.
+EXPLAIN|It's the wedding day. Ganymede makes everybody promise again, and then goes off. While they're waiting, Touchstone gives a funny speech about how gentlemen quarrel without ever fighting. Then the god of marriage comes in with Rosalind in a dress, and everybody sees who she's been the whole time. Four couples get married. And a man runs in with news. The bad duke was coming with an army to kill them, but he met a holy man and turned good, so everybody can go home. Jaques is the only one who won't dance.
+== 5.E
+WHERE|b|
+WHO|Rosalind, alone. Or the boy who's been playing her.
+WANT|Some clapping.
+BEFORE|The story's finished, and the dance is over. One actor stays behind.
+@ 0
+> Rosalind: It's not normal to see the lady give the last speech, but it's no worse than seeing the lord give the first one. If it's true that good wine doesn't need a sign outside, then it's true that a good play doesn't need a last speech. But people do use good signs for good wine, and good plays do seem better with a good last speech. So look at the trouble that I'm in! I'm not a good last speech, and I can't get you to like a good play. I'm not dressed like a beggar, so begging won't suit me. What I'll do is cast a spell on you, and I'll start with the women. Women, I order you, for the love that you have for men, to like as much of this play as you please. And men, I order you, for the love that you have for women, and I can see from your silly smiles that none of you hate them, that you and the women should enjoy this play together. If I was a woman, I'd kiss every one of you who had a beard that I liked, a face that I liked, and breath that I didn't mind. And I'm sure that everybody with a good beard, or a good face, or sweet breath will clap for my kind offer, when I curtsy, and say goodbye to me.
+b|the lady the epilogue|An epilogue's a short speech at the end, asking people to clap. It was usually a man who gave it.
+o|unhandsome|Ugly, not proper.
+b|good wine needs no bush|Wine shops hung up a branch of ivy as a sign. If the wine's good, people will find it anyway.
+t|What a case am I in|"What a mess I'm in!"
+o|insinuate with you|Get on your good side.
+o|in the behalf of|For.
+o|furnished|Dressed.
+o|become me|Suit me.
+t|conjure|Beg, and also put a spell on. She said that she was a magician.
+o|charge|Order.
+o|simpering|Silly smiling.
+t|as please you|She's playing with the title. "Like as much of it as you like."
+j|If I were a woman|Here the boy actor steps out from behind Rosalind. He's a boy who played a girl who played a boy who played a girl, and he's just told you so.
+t|liked me|I liked.
+w|breaths that I defied not|"Breath that didn't put me off."
+o|curtsy|A lady's bow.
+w|bid me farewell|"Clap, and let me go."
+?|Why does she get the last word?|She's had more to say than anybody, and she's been in charge since Act 3. It was very unusual to give a woman the last speech, and she says so. Then, just as you've got used to her being a woman again, the actor tells you that he isn't. For the whole play you've been asked what makes somebody a man or a woman. It leaves you laughing, and still not sure.
+EXPLAIN|Rosalind comes out by herself and asks everybody to clap. She says that she'll put a spell on them. And then she says "if I was a woman", and you remember that in Shakespeare's day she was played by a boy.

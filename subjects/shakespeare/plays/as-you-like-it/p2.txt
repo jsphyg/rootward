@@ -1,0 +1,215 @@
+== 2.1
+WHERE|d|The Forest of Arden.
+WHO|Duke Senior, who's Rosalind's father, with Amiens and some other lords. They're dressed like foresters.
+WANT|The duke wants everybody to see that they're better off here. They'd like some dinner too.
+BEFORE|His brother took his place and threw him out. He's living in the woods with the few friends who came with him.
+@ 0-1
+> Duke Senior, Amiens and two or three lords come in, dressed like foresters.
+> Duke Senior: Well, my friends and brothers in exile, now that we're used to this life, isn't it sweeter than all that painted show? Aren't these woods safer than the court, where everybody's jealous? All that we feel here is Adam's punishment, the changing seasons. When the icy teeth of the winter wind bite me, and it blows and scolds until I'm shrinking with cold, I smile and say, "This isn't flattery. These advisers make me feel what I really am." Hard times can do sweet things for you. They're like the toad, which is ugly and poisonous, but has a precious jewel in its head. Our life here, away from the crowds, finds voices in the trees, books in the running streams, sermons in the stones, and something good in everything. I wouldn't change it.
+@ 2-3
+> Amiens: You're a lucky man, your grace, if you can turn such hard luck into something so peaceful and so sweet.
+> Duke Senior: Come on, should we go and kill some deer for dinner? But it bothers me that the poor spotted fools, who were born citizens of this empty city, should have their round backsides stabbed with arrows in their own home.
+@ 4
+> First Lord: Yes, my lord. The gloomy Jaques is sad about that. He swears that you're stealing their place even more than your brother stole yours. Today Lord Amiens and I crept up behind him. He was lying under an oak tree, where the old roots stick out over the noisy stream that runs through this wood. A poor deer had come there to suffer, all alone, after a hunter's arrow hit it. And really, my lord, the miserable animal groaned so hard that its leather coat stretched until it nearly burst. Big round tears chased each other sadly down its innocent nose. And so the hairy fool stood on the very edge of the fast stream, making it bigger with its tears, while gloomy Jaques watched it closely.
+@ 5-6
+> Duke Senior: But what did Jaques say? Didn't he make some lesson out of it?
+> First Lord: Oh yes, a thousand of them. First, about the deer crying into a stream that didn't need any more water. "Poor deer," he said, "you're making your will like people do. You're giving more to somebody who already had too much." Then, about the deer being alone, with all its velvet friends gone. "That's right," he said. "That's how misery loses its crowd." Soon a careless herd, full of grass, came jumping past, and none of them stopped to say hello. "Yes," said Jaques, "run along, you fat, greasy citizens. That's how it's done. Why would you look at that poor, broken bankrupt over there?" And so he attacked the whole lot of us, the country, the city, the court, and even this life of ours. He swore that we're nothing but thieves and tyrants, and worse, because we frighten the animals and kill them in the home that nature gave them.
+@ 7-10
+> Duke Senior: And did you leave him thinking like that?
+> Second Lord: We did, my lord. He was crying, and making remarks about the sobbing deer.
+> Duke Senior: Show me the place. I love to run into him when he's in one of these gloomy moods, because he's full of things to say.
+> First Lord: I'll take you straight to him.
+== 2.2
+WHERE|b|A room in the palace.
+WHO|Duke Frederick, with some lords.
+WANT|He wants the girls back, and somebody to blame.
+BEFORE|It's the morning after. Celia, Rosalind and the fool have gone.
+@ 0-2
+> Duke Frederick comes in with some lords.
+> Duke Frederick: Can it be possible that nobody saw them? It can't be. Some crooks in my court knew about this and let it happen.
+> First Lord: I can't find anybody who saw her go. The ladies who look after her bedroom saw her go to bed, and early in the morning they found the bed empty. Their treasure was gone.
+@ 3-4
+> Second Lord: My lord, the scruffy clown that you used to laugh at so much is missing too. Hisperia, the princess's maid, admits that she secretly listened to your daughter and her cousin. They were praising the good looks and the skills of the wrestler who beat strong Charles the other day. She thinks that wherever they've gone, that young man's with them.
+> Duke Frederick: Send somebody to his brother's house. Bring that brave young man here. If he's not there, bring his brother to me, and I'll make him find him. Do it right away, and don't stop searching and asking questions until these silly runaways are brought back.
+== 2.3
+WHERE|c|Before Oliver’s house.
+WHO|Orlando, coming home from the wrestling, and Adam.
+WANT|Adam wants to get Orlando away from here alive.
+BEFORE|Orlando won. That should be good news. Everybody's talking about it, and the news got home before he did.
+@ 0-2
+> Orlando and Adam come in from different sides and meet.
+> Orlando: Who's there?
+> Adam: What, is it my young master? Oh, my kind master! My sweet master! You're the image of old Sir Rowland! What are you doing here? Why are you so good? Why do people love you? Why are you so well-behaved, strong and brave? Why were you so foolish as to beat the moody duke's strong prizefighter? Your fame got home too fast, ahead of you. Master, don't you know that for some people their good qualities are only enemies? It's the same with yours. Your virtues, kind master, are holy traitors to you. Oh, what a world this is, where being beautiful poisons the person who is!
+@ 3-4
+> Orlando: Why, what's the matter?
+> Adam: Oh, unlucky young man! Don't come through these doors. The enemy of everything that's good in you lives under this roof. Your brother, no, he's no brother, but he's the son... no, he's not the son either. I won't call him the son of the man that I nearly called his father. He's heard people praising you, and tonight he's planning to burn down the place where you sleep, with you inside it. If that doesn't work, he'll find some other way to kill you. I overheard him and his plots. This is no home for you. This house is a slaughterhouse. Hate it, be afraid of it, and don't go in.
+@ 5-7
+> Orlando: But where do you want me to go, Adam?
+> Adam: It doesn't matter where, as long as you don't come in here.
+> Orlando: What, do you want me to go and beg for my food? Or live like a thief on the public road, making people pay me with some rough, dirty sword? That's what I'd have to do, or I don't know what else. But I won't do that, whatever I can do. I'd rather face the hate of a brother whose blood has turned against mine.
+@ 8
+> Adam: But don't do that. I've got five hundred crowns. I saved it out of my wages when I worked for your father. I put it by to look after me when my old legs couldn't work any more, and I'd be old and forgotten and thrown in a corner. Take it. God feeds the ravens and looks after the sparrow, and he can be the comfort of my old age! Here's the gold. I'm giving you all of it. Let me be your servant. I look old, but I'm strong and healthy. When I was young I never put strong drink in my blood, and I never shamelessly chased the things that make you weak and sick. So my old age is like a healthy winter. It's frosty, but it's kind. Let me go with you. I'll do everything that a younger man would do, whatever you need.
+@ 9
+> Orlando: Oh, good old man, you show so well what loyal service was like in the old days, when people worked hard because it was right, and not for a reward! You don't fit how things are now. Now nobody works hard except to get ahead, and as soon as they've got ahead, they stop. You're not like that. But, poor old man, you're looking after a rotten tree. It can't give you even one blossom for all your trouble and your care. But come along. We'll go together, and before we've spent the wages that you saved when you were young, we'll find some quiet, simple life where we can be happy.
+@ 10
+> Adam: Master, go ahead, and I'll follow you until my last breath, loyal and true. I've lived here from when I was seventeen until now, when I'm nearly eighty, but I don't live here any more. Lots of people go looking for their luck at seventeen. At eighty it's far too late. But luck can't pay me any better than this. Let me die well, and not in debt to my master.
+== 2.4
+WHERE|d|The Forest of Arden.
+WHO|Rosalind, dressed as a young man called Ganymede, Celia, dressed as a country girl called Aliena, and Touchstone. Then two shepherds, old Corin and young Silvius.
+WANT|They want to sit down and eat something.
+BEFORE|They've got to the forest at last. They've walked the whole way.
+@ 0-5
+> Rosalind comes in as Ganymede, Celia as Aliena, and Touchstone.
+> Rosalind: Oh Jupiter, how tired my spirits are!
+> Touchstone: I wouldn't care about my spirits, if my legs weren't tired.
+> Rosalind: I feel like shaming my man's clothes and crying like a woman. But I've got to comfort the weaker one. A jacket and trousers ought to be brave in front of a skirt. So cheer up, good Aliena!
+> Celia: Please be patient with me. I can't go any further.
+> Touchstone: Well, I'd rather bear with you than bear you on my back. But if I did carry you, I wouldn't be carrying anything valuable, because I don't think that you've got any money in your purse.
+@ 6-10
+> Rosalind: Well, this is the forest of Arden.
+> Touchstone: Yes, now I'm in Arden, and I'm a bigger fool than before. When I was at home, I was in a better place. But travelers have to put up with things.
+> Rosalind: Yes, do that, good Touchstone. (Corin and Silvius come in.) Look, who's this coming? A young man and an old one, having a serious talk.
+@ 11-15
+> Corin: That's how to make her go on looking down on you.
+> Silvius: Oh Corin, if you only knew how much I love her!
+> Corin: I can guess some of it, because I've been in love before.
+> Silvius: No, Corin, you're old, so you can't guess, even if you were as true a lover when you were young as anybody who ever sighed on his pillow at midnight. But if your love was ever like mine, and I'm sure that no man ever loved like this, how many ridiculous things did your love make you do?
+> Corin: A thousand, and I've forgotten them.
+@ 16
+> Silvius: Oh, then you never loved so deeply! If you don't remember the smallest silly thing that love ever made you do, you haven't loved. Or if you haven't sat the way that I'm sitting now, and worn out the person listening by praising your girl, you haven't loved. Or if you haven't suddenly run away from your friends, the way that my feelings are making me do now, you haven't loved. Oh Phebe, Phebe, Phebe! (He leaves.)
+@ 17-18
+> Rosalind: Oh, poor shepherd! While you were looking at your wound, I had the bad luck to find my own.
+> Touchstone: And I found mine. I remember when I was in love, I broke my sword on a stone, and told it that was what it got for visiting Jane Smile at night. I remember kissing the paddle that she washed clothes with, and the cow's udder that her pretty, chapped hands had milked. And I remember making love to a pea plant instead of her. I took two pea pods off it, gave them back, and said with tears in my eyes, "Wear these for my sake." We true lovers do some strange things. But everything in nature dies, and everybody in nature who's in love is deadly silly.
+@ 19-23
+> Rosalind: You're wiser than you know.
+> Touchstone: No, I'll never know about my own wit until I trip over it and hurt my shins.
+> Rosalind: Jove, Jove! This shepherd's feelings are a lot like mine.
+> Touchstone: Mine too, but mine are getting a bit stale.
+> Celia: Please, one of you ask that man over there if he'll sell us some food for gold. I'm so faint that I'm nearly dying.
+@ 24-30
+> Touchstone: Hey, you clown!
+> Rosalind: Quiet, fool. He's not one of your family.
+> Corin: Who's calling?
+> Touchstone: Your betters, sir.
+> Corin: If they weren't, they'd be in a very bad way.
+> Rosalind: Quiet, I said. Good evening to you, friend.
+> Corin: And to you, kind sir, and to all of you.
+@ 31-32
+> Rosalind: Please, shepherd, if love or gold can buy us a welcome in this empty place, take us somewhere that we can rest and eat. This young girl's worn out from traveling, and she's fainting because she needs help.
+> Corin: Kind sir, I feel sorry for her. I wish, more for her sake than for mine, that I was rich enough to help her. But I'm a shepherd who works for another man, and I don't get to shear the sheep that I look after. My master's a mean man, and he doesn't care much about getting to heaven by being good to strangers. Besides, his cottage, his flocks and his grazing land are all up for sale. And because he's away, there's nothing at our sheep farm that you'd want to eat. But come and see what there is. As far as I'm concerned, you'll be very welcome.
+@ 33-37
+> Rosalind: Who's going to buy his flock and his fields?
+> Corin: That young man that you saw here just now. But he doesn't care much about buying anything.
+> Rosalind: Please, if it's fair and honest, you buy the cottage, the fields and the flock, and we'll give you the money to pay for it.
+> Celia: And we'll raise your wages. I like this place, and I'd be happy to spend my time here.
+> Corin: It's certainly for sale. Come with me. If you like what you hear about the soil, the profit and this kind of life, I'll be your loyal shepherd, and I'll buy it with your gold right away.
+== 2.5
+WHERE|d|The Forest.
+WHO|Amiens, a lord who sings, Jaques, a lord who likes being gloomy, and some others.
+WANT|Jaques wants more music, and he doesn't want to see the duke.
+BEFORE|The duke's been looking for Jaques all day. His men are getting dinner ready under a tree.
+@ 0-2
+> Amiens, Jaques and others come in. Amiens sings.
+> Amiens: If you'd like to lie with me under the green tree, and match your happy tune to the sweet bird's song, come here, come here, come here. You won't see any enemy here, except winter and bad weather.
+@ 3-8
+> Jaques: More, more, please, more.
+> Amiens: It'll make you gloomy, Monsieur Jaques.
+> Jaques: Thank goodness for that. More, please, more. I can suck gloom out of a song like a weasel sucks eggs. More, please, more.
+> Amiens: My voice is rough. I know that I can't please you.
+> Jaques: I'm not asking you to please me. I'm asking you to sing. Come on, more, another stanzo. Is that what you call them, stanzos?
+> Amiens: Whatever you like, Monsieur Jaques.
+@ 9-13
+> Jaques: Oh, I don't care about their names. They don't owe me anything. Will you sing?
+> Amiens: Because you ask, and not to please myself.
+> Jaques: Well then, if I ever thank anybody, I'll thank you. But what people call good manners is like two baboons meeting. When a man thanks me warmly, I feel as if I've given him a penny and he's thanking me like a beggar. Come on, sing. And if you're not going to sing, be quiet.
+> Amiens: Well, I'll finish the song. Friends, set the table while I do. The duke's going to have a drink under this tree. (To Jaques.) He's been looking for you all day.
+> Jaques: And I've been keeping away from him all day. He argues too much for me. I think about as many things as he does, but I thank heaven and don't show off about it. Come on, sing, come on.
+@ 14-15
+> Everybody sings.
+> Amiens: If you don't want to get ahead, and you love to live in the sun, looking for the food that you eat, and happy with what you get, come here, come here, come here. You won't see any enemy here, except winter and bad weather.
+@ 16-18
+> Jaques: I'll give you a verse for this tune. I made it up yesterday, though I've got no imagination.
+> Amiens: And I'll sing it.
+> Jaques: It goes like this. If any man happens to turn into a donkey, and leaves his money and his comfort to please his own stubborn will, ducdame, ducdame, ducdame. He'll see fools here as big as he is, if he'll come to me.
+@ 19-21
+> Amiens: What's that "ducdame"?
+> Jaques: It's a Greek spell to call fools into a circle. I'll go and sleep, if I can. If I can't, I'll complain about all the first-born children of Egypt.
+> Amiens: And I'll go and find the duke. His meal's ready. (They leave in different directions.)
+== 2.6
+WHERE|d|The forest.
+WHO|Orlando and Adam.
+WANT|They need food, or Adam's going to die.
+BEFORE|They've run away to the same forest. They've been walking for days, and they've got nothing left to eat.
+@ 0-2
+> Orlando and Adam come in.
+> Adam: Dear master, I can't go any further. Oh, I'm dying for food! I'll lie down here and measure out my grave. Goodbye, kind master.
+> Orlando: Hey, what's this, Adam? Haven't you got more courage than that? Live a little longer, take a little comfort, cheer up a little. If there's anything wild in this strange forest, either it'll eat me or I'll bring it back for you to eat. You're nearer to death in your mind than in your body. For my sake, cheer up. Hold death off for a while. I'll be right back, and if I don't bring you something to eat, I'll let you die. But if you die before I come, you'll be making fun of all my work. That's it! You look happier. I'll be back with you soon. But you're lying out in the cold air. Come on, I'll carry you to some shelter. You won't die because you didn't get your dinner, if there's anything alive in this empty place. Cheer up, good Adam!
+== 2.7
+WHERE|d|The forest.
+WHO|Duke Senior and his lords, Jaques, and then Orlando, with a sword in his hand.
+WANT|The duke wants dinner and good talk. Orlando wants food, and he's ready to kill for it.
+BEFORE|Jaques has been out in the woods, and he's just met Touchstone. Orlando's left Adam lying under a tree.
+@ 0-3
+> A table's been set. Duke Senior, Amiens and some lords come in, dressed like outlaws.
+> Duke Senior: He must have turned into an animal, because I can't find anything that looks like him as a man.
+> First Lord: My lord, he only left here just now. He was cheerful. He was listening to a song.
+> Duke Senior: If he's getting musical, a man who's all clashing notes, then soon the stars will be out of tune. Go and look for him. Tell him that I want to talk to him.
+@ 4-6
+> Jaques comes in.
+> First Lord: He's saved me the trouble by coming here himself.
+> Duke Senior: Well, hello, sir! What kind of life is this, when your poor friends have to beg for your company? What, you look cheerful!
+@ 7:0-7
+> Jaques: A fool, a fool! I met a fool in the forest, a real one in a fool's coat. What a miserable world! As sure as I live by eating, I met a fool. He was lying down, sunning himself, and he was cursing Lady Luck in good, proper words. And yet he was a fool in a fool's coat. "Good morning, fool," I said. "No, sir," he said. "Don't call me a fool until heaven's sent me some luck."
+@ 7:8-22
+> And then he took a sundial out of his bag, looked at it with a dull eye, and said very wisely, "It's ten o'clock. That's how we can see how the world goes. Only an hour ago it was nine, and in another hour it'll be eleven. And so, from hour to hour, we get riper and riper, and then, from hour to hour, we rot and rot. And there's a story in that." When I heard the fool in his fool's coat making a lesson out of the time like that, my lungs started to crow like a rooster, because fools can think so deeply. I laughed without stopping for an hour by his dial. Oh, noble fool! What a fine fool! A fool's coat is the only thing to wear.
+@ 8-10
+> Duke Senior: What fool is this?
+> Jaques: Oh, what a fine fool! He used to be at court. He says that if ladies are young and beautiful, they have a gift for knowing it. His brain's as dry as the biscuit that's left at the end of a sea trip, but there are strange corners in it, all crammed with things that he's noticed. And he lets them out in little broken pieces. Oh, I wish that I was a fool! I'd love to have a fool's coat.
+> Duke Senior: You'll have one.
+@ 11
+> Jaques: It's the only suit that I want. But first you have to weed out of your good heads any idea that's growing there that I'm wise. I've got to have freedom too, as much as the wind has, to blow on anybody that I like. Fools have that. And the people who are stung the most by my jokes have to laugh the most. And why do they have to, sir? The reason's as plain as the road to the village church. If a fool hits you with a clever joke, you'd be very foolish not to pretend that it didn't hurt, even if it did. If you don't, then your foolishness is laid open by the fool's stray shots. Put me in my fool's coat. Let me say what I think, and I'll clean out the dirty body of this sick world, through and through, if it'll patiently take my medicine.
+@ 12-14
+> Duke Senior: Shame on you! I can tell you what you'd do.
+> Jaques: What would I do but good? I'll bet you a penny.
+> Duke Senior: You'd do a wicked, ugly sin by scolding other people for sin. You've lived a wild life yourself. You were as hungry for pleasure as an animal. And all the swollen sores and boils that you caught while you were running around free, you'd throw up on the whole world.
+@ 15
+> Jaques: But if somebody shouts about pride, how does that accuse any one person? Isn't pride as big as the sea, and doesn't it keep on flowing until the money runs dry? If I say that some city woman's wearing a prince's fortune on her unworthy shoulders, which city woman am I naming? Who can come in and say that I mean her, when the woman next door's just the same? Or what man with the lowest kind of job can say that I didn't pay for his fancy clothes, because he thinks that I mean him? Then he's shown that my words fit him. So there! What then? Show me how my tongue's done him wrong. If what I said is true about him, then he's wronged himself. If he's innocent, then what I said flies off like a wild goose, and nobody owns it. But who's this coming?
+@ 16-20
+> Orlando comes in with his sword out.
+> Orlando: Stop, and don't eat any more.
+> Jaques: Why, I haven't eaten any yet.
+> Orlando: And you won't, until people who need it have been fed.
+> Jaques: What kind of rooster did this one come from?
+@ 21-26
+> Duke Senior: Are you this bold because you're in trouble, man? Or do you just look down on good manners, and that's why you're so rude?
+> Orlando: You were right the first time. It's the sharp thorn of real need that's taken away my good manners. But I was brought up in a decent place, and I know how to behave. But stop, I say. Anybody who touches this fruit dies, until I've got what I need.
+> Jaques: If you won't be answered with reason, I'll have to die.
+> Duke Senior: What do you want? Being gentle will do more to make us gentle than force will.
+> Orlando: I'm nearly dying for food. Let me have it.
+> Duke Senior: Sit down and eat, and welcome to our table.
+@ 27
+> Orlando: You talk so gently? Please forgive me. I thought that everything was wild here, so I put on a hard, bossy face. But whoever you are, in this lonely place that nobody can get to, sitting in the shade of these sad branches, letting the slow hours go by, if you've ever seen better days, if you've ever lived where bells rang you to church, if you've ever sat at a good man's table, if you've ever wiped a tear off your eyelid, and you know what it is to feel pity and to be pitied, then let gentleness be the only force that I use. And hoping for that, I blush, and I put my sword away.
+@ 28-31
+> Duke Senior: It's true that we've seen better days. We've been rung to church by holy bells, and we've sat at good men's tables, and we've wiped our eyes when holy pity made them wet. So sit down in peace, and take whatever help we've got for what you need.
+> Orlando: Then just don't eat for a little while. I'm going to find my fawn and feed it, like a mother deer. There's a poor old man who's limped after me for many tired steps, only because he loves me. He's weighed down by two troubles that make him weak, old age and hunger. I won't touch a bite until he's had enough.
+> Duke Senior: Go and find him, and we won't eat anything until you're back.
+> Orlando: Thank you, and God bless you for your kindness! (He leaves.)
+@ 32
+> Duke Senior: You see, we're not the only ones who are unhappy. On this big stage that everybody's on, there are sadder shows than the scene that we're playing in.
+@ 33:0-9
+> Jaques: The whole world's a stage, and all the men and women are only actors. They come on and they go off, and one man plays many parts in his life. His acts are seven ages. First there's the baby, crying and throwing up in the nurse's arms. Then there's the whining schoolboy, with his bag and his shiny morning face, creeping like a snail to school because he doesn't want to go. And then the lover, sighing like a furnace, with a sad song that he's made up about his girlfriend's eyebrow.
+@ 33:10-17
+> Then there's a soldier, full of strange swear words, with a beard like a leopard. He's touchy about his honor, and quick to start a fight. He's looking for fame, which is only a bubble, even in the mouth of a cannon. And then the judge, with his nice round belly full of good chicken. His eyes are stern and his beard's neatly trimmed, and he's full of wise sayings and everyday examples. That's how he plays his part.
+@ 33:18-27
+> The sixth age changes into the thin old man in slippers. He's got glasses on his nose and a purse at his side. The trousers that he wore when he was young, which he's kept carefully, are a world too wide for his shrunken legs. His big, manly voice is turning back into a child's high one, and it squeaks and whistles. The last scene of all, which ends this strange, busy story, is being a child a second time, and forgetting everything. No teeth, no eyes, no taste, no anything.
+@ 34-38
+> Orlando comes back in with Adam.
+> Duke Senior: Welcome. Put down the old man that you're carrying, and let him eat.
+> Orlando: Thank you, most of all for him.
+> Adam: You'd better. I can hardly speak to thank you for myself.
+> Duke Senior: Welcome. Start eating. I won't bother you yet with questions about what's happened to you. Give us some music. And you, good cousin, sing.
+@ 39-40
+> Amiens sings.
+> Amiens: Blow, blow, winter wind. You're not as cruel as people who aren't grateful. Your teeth aren't as sharp, because nobody sees you, even if your breath's rough. Heigh-ho, sing heigh-ho to the green holly! Most friendship's fake, and most love's just foolishness. So heigh-ho, the holly! This life's very jolly. Freeze, freeze, bitter sky. You don't bite as deep as kind acts that people forget. You turn the water to ice, but your sting's not as sharp as a friend who doesn't remember you. Heigh-ho, sing...
+@ 41
+> Duke Senior: You've whispered to me that you're good Sir Rowland's son. My own eyes can see it too, because your face is a living picture of him. If that's true, then you're really welcome here. I'm the duke who loved your father. Come to my cave and tell me the rest of your story. Good old man, you're just as welcome as your master is. Hold him up by the arm. (To Orlando.) Give me your hand, and let me hear everything that's happened to you.
