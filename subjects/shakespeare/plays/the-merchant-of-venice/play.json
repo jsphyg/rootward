@@ -1,0 +1,265 @@
+{
+ "title": "The Merchant of Venice",
+ "slug": "the-merchant-of-venice",
+ "src": "the-merchant-of-venice",
+ "sp": [
+  [
+   "1.2",
+   29,
+   "Portia"
+  ],
+  [
+   "2.4",
+   7,
+   "Lorenzo"
+  ],
+  [
+   "2.6",
+   22,
+   "Lorenzo"
+  ],
+  [
+   "3.1",
+   9,
+   "Salanio"
+  ],
+  [
+   "3.2",
+   12,
+   "The song"
+  ],
+  [
+   "4.1",
+   41,
+   "Duke"
+  ],
+  [
+   "5.1",
+   27,
+   "Lorenzo"
+  ]
+ ],
+ "fix": [
+  [
+   "4.1",
+   18,
+   0,
+   "What judgment shall I dread, doing",
+   "If every ducat in six thousand ducats"
+  ],
+  [
+   "4.1",
+   25,
+   2,
+   "and so let me",
+   "and so let me:"
+  ],
+  [
+   "4.2",
+   3,
+   0,
+   "well o’erta’en",
+   "well o’erta’en."
+  ]
+ ],
+ "names": [
+  "Old Gobbo",
+  "Song"
+ ],
+ "titles": {
+  "1.1": "A sad merchant and a broke friend",
+  "1.2": "The three boxes",
+  "1.3": "A pound of flesh",
+  "2.1": "A prince takes the test",
+  "2.2": "Should I run away?",
+  "2.3": "A daughter’s secret",
+  "2.4": "The letter",
+  "2.5": "Lock up my doors",
+  "2.6": "The girl in the window",
+  "2.7": "The gold box",
+  "2.8": "News on the street",
+  "2.9": "The silver box",
+  "3.1": "If you prick us, do we not bleed?",
+  "3.2": "The third box",
+  "3.3": "No mercy",
+  "3.4": "A plan in disguise",
+  "3.5": "Jokes before dinner",
+  "4.1": "The trial",
+  "4.2": "Two rings",
+  "5.1": "Moonlight and trouble"
+ },
+ "pitch": "Antonio borrows money so that his friend can marry a rich girl. The lender’s a man he’s spat on, and the contract says that if he’s late, he pays with a pound of his own flesh.",
+ "ask": "Who deserves mercy?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“If every ducat in six thousand ducats” (4.1)",
+  "two missing punctuation marks (4.1, 4.2)"
+ ],
+ "words": [
+  [
+   "bond",
+   "a signed contract"
+  ],
+  [
+   "ducat",
+   "a gold coin; three thousand was a fortune"
+  ],
+  [
+   "forfeit, forfeiture",
+   "what you lose if you break the contract"
+  ],
+  [
+   "casket",
+   "a small, fancy box"
+  ],
+  [
+   "usance, usury",
+   "lending money for interest"
+  ],
+  [
+   "Jew",
+   "the name of his people, but the Christians here keep using it as an insult"
+  ],
+  [
+   "gentle, Gentile",
+   "kind, or not Jewish; people keep joking on the two"
+  ],
+  [
+   "hazard",
+   "risk"
+  ],
+  [
+   "fortune",
+   "luck, or money"
+  ],
+  [
+   "suitor",
+   "a man who wants to marry somebody"
+  ],
+  [
+   "choose",
+   "pick, but also marry"
+  ],
+  [
+   "argosy",
+   "a big trading ship"
+  ],
+  [
+   "credit",
+   "people’s trust that you’ll pay"
+  ],
+  [
+   "want",
+   "lack"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "presently",
+   "right away"
+  ],
+  [
+   "methinks",
+   "it seems to me"
+  ],
+  [
+   "prithee, pray",
+   "please"
+  ],
+  [
+   "hither, thither, hence",
+   "here, there, away from here"
+  ],
+  [
+   "doublet and hose",
+   "a man’s jacket and tights"
+  ],
+  [
+   "Marry!",
+   "“well!”, a mild swear word"
+  ],
+  [
+   "merry",
+   "happy, joking"
+  ]
+ ],
+ "who": [
+  [
+   "Antonio",
+   "",
+   "The merchant of the title. He’s rich, generous and sad."
+  ],
+  [
+   "Bassanio",
+   "buh-SAH-nee-oh",
+   "His best friend. He’s charming, and he’s always out of money."
+  ],
+  [
+   "Shylock",
+   "",
+   "A Jewish moneylender. Antonio’s insulted him for years."
+  ],
+  [
+   "Portia",
+   "POR-shuh",
+   "A rich young woman. She’s cleverer than anybody else in the play."
+  ],
+  [
+   "Nerissa",
+   "nuh-RISS-uh",
+   "Portia’s lady-in-waiting and friend."
+  ],
+  [
+   "Jessica",
+   "",
+   "Shylock’s daughter."
+  ],
+  [
+   "Lorenzo",
+   "",
+   "A young Christian who’s in love with her."
+  ],
+  [
+   "Gratiano",
+   "grah-shee-AH-noh",
+   "Bassanio’s friend. He never stops talking."
+  ],
+  [
+   "Launcelot Gobbo",
+   "LAHN-suh-lot GOB-oh",
+   "Shylock’s servant, a joker who gets his long words wrong."
+  ],
+  [
+   "Old Gobbo",
+   "",
+   "Launcelot’s father. He’s nearly blind."
+  ],
+  [
+   "Salarino, Salanio and Salerio",
+   "",
+   "Friends of Antonio’s. They bring the news."
+  ],
+  [
+   "The Prince of Morocco",
+   "",
+   "He wants to marry Portia."
+  ],
+  [
+   "The Prince of Arragon",
+   "AR-uh-gon",
+   "So does he."
+  ],
+  [
+   "The Duke of Venice",
+   "",
+   "The ruler of the city, and its judge."
+  ],
+  [
+   "Tubal",
+   "TOO-bul",
+   "A Jewish friend of Shylock’s."
+  ]
+ ]
+}
