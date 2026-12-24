@@ -1,0 +1,580 @@
+== 1.1
+WHERE|a|Rome. A street.
+WHO|Flavius and Marullus, two tribunes, and a crowd of working men. A tribune was an official who was supposed to look after ordinary people.
+WANT|The crowd wants a day off to cheer for Caesar. The tribunes want them to go home.
+BEFORE|Caesar and Pompey used to be partners, and then they fought a war against each other. Pompey lost, and he was murdered. Now Caesar has come home from beating Pompey's sons, and he has no rival left.
+@ 0-1
+> Flavius, Marullus and some ordinary working men come in.
+> Flavius: Go away! Go home, you lazy things, get home! Is this a holiday? Don't you know that workers aren't supposed to walk around on a working day without the clothes and tools of their job? Speak up. What do you do?
+o|Hence|Away from here.
+t|creatures|He's talking to people. It's rude.
+o|mechanical|Workers who use their hands.
+w|you ought not walk|"You shouldn't be walking around."
+t|the sign|The clothes and tools that show what your job is.
+?|Why are the tribunes angry?|A celebration for beating a foreign enemy was normal. But Caesar has beaten other Romans, and he's having a party about it. The tribunes think that he's getting too big, and that the crowd's helping him.
+@ 2-3
+> First Commoner: Well, sir, I'm a carpenter.
+> Marullus: Where are your leather apron and your ruler? Why are you wearing your best clothes? You, sir, what do you do?
+o|apparel|Clothes.
+t|rule|Ruler, for measuring.
+@ 4-10
+> Second Commoner: Well, sir, compared with a really good workman, I'm only what you'd call a cobbler.
+> Marullus: But what's your job? Give me a straight answer.
+> Second Commoner: It's a job, sir, that I hope I can do with a clean conscience. I'm a mender of bad soles.
+> Marullus: What job, you rascal? You worthless rascal, what job?
+> Second Commoner: No, please, sir, don't be out of temper with me. But if you are out, sir, I can mend you.
+> Marullus: What do you mean by that? Mend me, you cheeky man!
+> Second Commoner: Well, sir, cobble you.
+j|a cobbler|Two meanings: a man who mends shoes, and anybody who does a job badly. So Marullus still doesn't know.
+w|in respect of|"Compared with."
+j|bad soles|"Soles" sounds just like "souls". So is he a shoemaker or a priest?
+o|knave|Rascal.
+t|naughty|Wicked, worthless. It was much stronger then.
+j|be not out with me|"Out" is angry. "If you be out" is "if your shoe's got a hole in it".
+t|saucy|Rude, cheeky.
+j|cobble you|Mend your shoes. It could also mean "hit you with stones".
+?|Who's winning this conversation?|The cobbler, easily. He answers every question politely, he says "sir" each time, and he makes the important man look like a fool. The crowd in the theater would have been on his side.
+@ 11-14
+> Flavius: You're a cobbler, are you?
+> Second Commoner: Truly, sir, I live by my awl, and that's all. I don't meddle with other men's business, or with women's business, but with awl. Really, sir, I'm a surgeon for old shoes. When they're in great danger, I save them. Men as fine as any who ever walked on leather have walked on my work.
+> Flavius: But why aren't you in your shop today? Why are you leading these men around the streets?
+> Second Commoner: Truly, sir, to wear out their shoes, so that I'll get more work. But really, sir, we're taking a holiday, to see Caesar and to enjoy his triumph.
+j|all that I live by is with the awl|An "awl" is the pointed tool that makes holes in leather. It sounds like "all", and he does it three times.
+j|women's matters|A rude joke. Leave it at that.
+j|I recover them|Two meanings: he makes them better, like a doctor, and he puts a new cover on them.
+t|proper|Fine, handsome.
+o|neat's leather|Cow leather.
+o|trod|Walked.
+o|wherefore|Why.
+o|triumph|A huge parade through Rome for a general who'd won. It had prisoners, treasure, soldiers and music.
+w|to get myself into more work|He's joking again, and then he stops joking.
+@ 15:0-15
+> Marullus: Why enjoy it? What has he conquered? What prisoners are following him to Rome, chained to the wheels of his chariot? You blocks, you stones, you're worse than things that can't feel! Oh, you hard hearts, you cruel men of Rome, didn't you know Pompey? So many times you've climbed up on walls and towers and windows, yes, even on chimneys, with your babies in your arms. You sat there the whole day, waiting patiently, to see great Pompey ride through the streets of Rome. And when you only caught sight of his chariot, didn't you all give a shout so loud that the river Tiber shook under its banks from the echo?
+o|tributaries|Kings and leaders who've been beaten and have to pay Rome.
+o|captive bonds|Prisoners' chains.
+t|senseless|Without any feeling.
+b|Pompey|A great general, and once the most popular man in Rome. He was Caesar's partner and son-in-law, and then his enemy.
+w|many a time and oft|"Again and again."
+o|battlements|The tops of castle walls.
+j|to chimney-tops|Ancient Rome didn't have chimneys like that. London did. Shakespeare's Romans have a lot of London in them.
+o|infants|Babies.
+o|chariot|An open cart pulled by horses.
+w|an universal shout|"A shout from everybody."
+o|replication|Echo.
+o|concave shores|Hollowed-out banks.
+b|Tiber|The river that runs through Rome.
+@ 15:16-23
+> And do you now put on your best clothes? And do you now pick today for a holiday? And do you now throw flowers in front of the man who comes home in triumph over Pompey's own family? Go away! Run home, fall on your knees, and pray to the gods to hold back the plague that has to fall on people as ungrateful as this.
+o|attire|Clothes.
+o|cull out|Pick out.
+o|strew|Scatter.
+p|Pompey's blood|Two meanings: his sons, whom Caesar has just beaten, and the blood that was spilled.
+o|intermit|Hold back.
+t|light on|Land on.
+o|ingratitude|Not being thankful.
+?|Is he right about the crowd?|Yes. They loved Pompey, and now they love the man who destroyed him. Keep this in mind all through the play. The people of Rome will cheer for whoever's in front of them, and everybody who wants power has to deal with that.
+@ 16:0-4
+> Flavius: Go, go, good fellow citizens, and to make up for this, get all the poor men like you together. Take them down to the Tiber and cry into the river, until the lowest water comes right up to the highest bank. (All the ordinary people go.)
+w|of your sort|"Of your kind."
+o|exalted|High.
+p|weep your tears|"Cry so much that the river floods."
+@ 16:5-17:*
+> See how even the dullest of them are touched. They're slipping away without a word, because they feel guilty. You go down that way toward the Capitol, and I'll go this way. Pull the decorations off the statues, if you find any of them dressed up.
+> Marullus: Are we allowed to? You know it's the feast of Lupercal.
+p|basest metal|The cheapest metal, like lead. It also sounds like "mettle", which means spirit.
+o|tongue-tied|Unable to speak.
+b|Capitol|The hill in the middle of Rome with the great temple on it. Shakespeare thinks that the Senate met there.
+t|images|Statues.
+o|disrobe|Undress.
+o|deck'd with ceremonies|Decorated for the celebration.
+b|the feast of Lupercal|An old Roman festival on February 15, to do with health and having children. Young men ran through the streets, and hit people with strips of goatskin for luck.
+@ 18
+> Flavius: It doesn't matter. Don't let any statue have Caesar's decorations hung on it. I'll go around and chase the common people off the streets. You do that too, wherever you see a crowd. If we pull these new feathers out of Caesar's wing, he'll fly at an ordinary height. Otherwise he'll soar so high that nobody can see him, and keep us all in fear like slaves.
+o|trophies|Decorations in honor of a victory.
+t|the vulgar|The common people.
+t|thick|In a crowd.
+p|growing feathers|Caesar's a hawk, and the crowd's love is his feathers. Pull some out, and he can't fly so high.
+o|pitch|The height that a hawk flies to.
+o|servile|Like slaves.
+?|What's everyone so afraid of?|A king. Rome had thrown out its kings nearly five hundred years before, and it was proud of that. Since then it had been a republic, run by the rich men of the Senate and by elections. To a Roman, "king" was the worst word there was.
+EXPLAIN|Some working people are out in the street to cheer for Julius Caesar, and one of them, a shoemaker, makes jokes. Two officials are furious with them. "You used to cheer for Pompey just like this," they say, "and Caesar destroyed him." They send the crowd home, and start pulling the decorations off Caesar's statues, because they're afraid that he's getting too powerful.
+== 1.2
+WHERE|b|A public place.
+WHO|Everyone important in Rome. Watch Cassius and Brutus, who stay behind when the others go.
+WANT|Cassius wants Brutus to join him against Caesar. He has to be careful how he says it.
+BEFORE|It's the festival, and there's going to be a race. Antony's one of the runners.
+@ 0-6
+> Trumpets sound. Caesar comes in with Antony, who's dressed for the race, and Calpurnia, Portia, Decius, Cicero, Brutus, Cassius and Casca. A big crowd follows them, with a fortune-teller in it.
+> Caesar: Calpurnia!
+> Casca: Quiet, everyone! Caesar's speaking.
+> Caesar: Calpurnia!
+> Calpurnia: Here, my lord.
+> Caesar: Stand right in Antony's way when he runs his race. Antony!
+> Antony: Caesar, my lord?
+o|Peace, ho|"Quiet!"
+b|Calpurnia|Caesar's wife. She's his third, and they've no children.
+@ 7-9
+> Caesar: When you're running, Antony, don't forget to touch Calpurnia. The old people say that if a woman who can't have children is touched in this holy race, it breaks the curse.
+> Antony: I'll remember. When Caesar says "do this", it's done.
+> Caesar: Go ahead, and don't leave out any part of the ceremony. (Trumpets sound.)
+t|elders|The old, wise people.
+o|barren|A woman who can't have children.
+t|chase|Race.
+o|sterile|Unable to have children.
+w|it is perform'd|"It gets done."
+?|What do we learn about Caesar in one minute?|A lot. When he opens his mouth, somebody shouts for silence. He tells his wife in front of the whole city that it's her fault they've got no children. And he wants a son. You only need an heir if you've got something to leave him.
+@ 10-14
+> Soothsayer: Caesar!
+> Caesar: Hey! Who's calling?
+> Casca: Quiet, all of you! Quiet again!
+> Caesar: Who's calling me from the crowd? I hear a voice, higher than all the music, shouting "Caesar!" Speak. Caesar's ready to listen.
+> Soothsayer: Watch out for the fifteenth of March.
+w|Bid every noise be still|"Tell everyone to be quiet."
+t|the press|The crowd.
+o|shriller|Higher and sharper.
+j|Caesar is turn'd to hear|He talks about himself by name, as if he were a statue of himself. He does it all through the play.
+b|the ides of March|March 15. The "ides" was the middle of the month. One of the most famous lines in the world, and he can't be bothered with it.
+@ 15-21
+> Caesar: Who's that man?
+> Brutus: A fortune-teller is telling you to watch out for the fifteenth of March.
+> Caesar: Bring him here. Let me see his face.
+> Cassius: You, come out of the crowd. Look at Caesar.
+> Caesar: What have you got to say to me now? Say it again.
+> Soothsayer: Watch out for the fifteenth of March.
+> Caesar: He's a dreamer. Let's leave him. Move on. (Trumpets. Everyone goes except Brutus and Cassius.)
+w|bids you beware|"Tells you to be careful of."
+o|throng|Crowd.
+b|Sennet|A tune on trumpets, for a great person going in or out.
+?|Who repeats the warning?|Brutus. Caesar can't quite hear, so somebody has to pass it on, and Shakespeare gives the line to Brutus. It's worth remembering who said it to him.
+@ 22-25
+> Cassius: Are you going to watch the race?
+> Brutus: No, not me.
+> Cassius: Please do.
+> Brutus: I'm not in the mood for games. I don't have Antony's lively spirit. But don't let me stop you, Cassius. I'll leave you to it.
+w|the order of the course|"How the race goes."
+o|gamesome|Fond of games and fun.
+t|quick|Lively.
+o|hinder|Get in the way of.
+@ 26-27
+> Cassius: Brutus, I've been watching you lately. I'm not getting the kind looks from you that I used to get. You're being stiff and cold with your friend, who loves you.
+> Brutus: Cassius, don't get it wrong. If I've looked withdrawn, it's only because I'm unhappy with myself. Lately I've been troubled by mixed-up feelings and thoughts that are nobody's business but mine. Perhaps they've made me behave badly. But don't let my good friends be hurt by it, and I count you as one of them, Cassius. Don't read any more into it than this: poor Brutus is at war with himself, and he forgets to be nice to other people.
+w|of late|"Recently."
+o|as I was wont|As I used to.
+p|bear too stubborn|A picture from riding. "You're pulling too hard on the reins."
+t|strange|Cold, like a stranger.
+o|veil'd|Covered, hidden.
+o|countenance|Face.
+o|Merely|Only.
+o|Vexed|Troubled. Say it with two beats.
+t|passions of some difference|Feelings that fight each other.
+o|Conceptions|Thoughts.
+t|proper|Belonging only.
+t|soil|Stain, spoil.
+o|construe|Explain, understand.
+?|What's Brutus fighting himself about?|He doesn't say. But he's been awake at night, and he's avoiding a friend who hates Caesar. We can guess, and so can Cassius. That's why Cassius starts here. He's found a crack.
+@ 28-30
+> Cassius: Then, Brutus, I've got your mood quite wrong. And because of that I've kept some important thoughts to myself. Tell me, good Brutus, can you see your own face?
+> Brutus: No, Cassius. The eye can't see itself, unless it's reflected in something else.
+> Cassius: That's right. And it's a great pity, Brutus, that you don't have a mirror that would show you your own hidden worth. I've heard many of the most respected people in Rome (except for Caesar, who's a god, of course) talk about Brutus, as they groan under the weight of these times, and wish that he could see what they see.
+o|cogitations|Thoughts.
+w|By means whereof|"Because of that."
+t|just|True, exactly.
+w|it is very much lamented|"People are very sorry about it."
+t|shadow|Reflection.
+w|of the best respect|"Most respected."
+j|immortal Caesar|"Immortal" means "who'll live for ever". He says it with a sneer.
+p|yoke|The heavy wooden bar on the neck of an ox. He's saying that Romans are being used like animals.
+w|had his eyes|"Could use his own eyes."
+@ 31-32
+> Brutus: What dangers are you trying to lead me into, Cassius? You want me to look inside myself for something that isn't there.
+> Cassius: Then listen, good Brutus. You know that you can't see yourself except in a reflection. So I'll be your mirror, and without exaggerating I'll show you what you don't yet know about yourself. And don't be suspicious of me, dear Brutus. If I were the sort of man who laughs with everyone, or gave my friendship cheaply to every new person who came along, or if I flattered people and hugged them hard and then said nasty things behind their backs, or if I made friends with the whole crowd at every party, then you could think I was dangerous.
+o|glass|Mirror.
+t|discover|Show.
+t|jealous|Suspicious.
+w|a common laugher|"Somebody who jokes with everyone."
+o|To stale|To make something cheap and worn-out.
+t|protester|Somebody who swears that he's your friend.
+o|fawn on|Flatter, like a dog jumping up.
+o|scandal|Say bad things about.
+o|rout|The crowd, just anybody.
+?|Would you trust this man?|He says "I'll be your mirror". But a mirror can't choose what it shows, and Cassius is choosing very carefully. Then he gives you a list of all the things that a dangerous friend would do. It's odd to bring that up yourself.
+@ 33-35
+> Brutus: What's that shouting? I'm afraid that the people are choosing Caesar as their king.
+> Cassius: Oh, are you afraid of it? Then I have to think you don't want it to happen.
+> Brutus: I don't, Cassius. And yet I love him. But why are you keeping me here so long? What do you want to tell me? If it's something for the good of everyone, then put honor in front of one of my eyes and death in front of the other, and I'll look at them both calmly. I ask the gods to help me only as much as I love honor more than I'm afraid of death.
+j|do you fear it|Watch how fast he jumps on it. It's the word that he's been waiting for.
+o|impart|Tell.
+o|aught|Anything.
+t|indifferently|Without being afraid of either.
+w|so speed me|"Help me."
+t|the general good|What's good for everybody. It's the key to Brutus.
+?|What does Brutus give away here?|Two things in one line: he doesn't want Caesar to be king, and he loves him. The whole play comes out of that line. A man who only hated Caesar would have no problem.
+@ 36:0-9
+> Cassius: I know that you have that goodness in you, Brutus, as well as I know your face. Well, honor's what my story's about. I don't know what you and other men think about this life. As for me, I'd rather not live at all than live in fear of something no better than myself. I was born as free as Caesar, and so were you. We've both eaten as well as he has, and we can both stand the winter cold as well as he can.
+t|outward favour|Face, appearance.
+w|I had as lief not be|"I'd just as soon not exist."
+t|in awe of|Afraid of.
+w|such a thing as I myself|"Another human being, no better than me."
+@ 36:10-28
+> Once, on a cold, windy day, when the Tiber was beating angrily against its banks, Caesar said to me: "Cassius, do you dare to jump into this wild river with me, and swim to that point over there?" The moment he said it, I jumped in with all my clothes on, and told him to follow. And he did. The water roared, and we fought it with strong arms, and pushed it aside, and faced it as if it were a contest. But before we could get there, Caesar shouted, "Help me, Cassius, or I'll sink!" Like Aeneas, our great ancestor, who carried old Anchises on his back out of the fires of Troy, I carried the tired Caesar out of the Tiber. And now this man has become a god, and Cassius is a miserable creature who has to bow if Caesar gives him a careless nod.
+o|chafing|Beating, rubbing.
+p|angry flood|The river's in a temper.
+w|Accoutred as I was|"Dressed just as I was", with his armor on.
+o|bade|Told.
+o|torrent|Rushing water.
+o|buffet|Hit.
+o|sinews|Muscles.
+t|lusty|Strong.
+o|stemming|Pushing against.
+w|hearts of controversy|"Hearts that love a fight."
+b|Aeneas|In the old stories he escaped when Troy burned, carrying his father on his back. His family went on to start Rome.
+j|the tired Caesar|He leaves this to the end of the sentence, and drops it.
+o|bend his body|Bow.
+?|What's he really angry about?|Listen to what the story proves. Caesar can't swim very well. That doesn't tell you whether he'd be a bad ruler. Cassius says that this is about honor and freedom. It sounds a lot like "why him, and not me?"
+@ 36:29-41
+> He had a fever when he was in Spain, and I noticed how he shook when it came over him. It's true, this god shook! His coward lips went white. The eye that frightens the whole world with one look lost its shine. I heard him groan. Yes, and that tongue of his, that told the Romans to listen to him and write his speeches in their books, cried, "Give me something to drink, Titinius", like a sick girl. You gods, I can't believe that a man with such a weak body should get ahead of the whole great world, and win the prize alone. (Shouts and trumpets.)
+t|the fit|The attack of fever.
+t|mark|Notice.
+p|from their colour fly|His lips went pale. He makes it sound like soldiers running away from their flag.
+t|bend|Look.
+o|lustre|Shine.
+j|this god did shake|He really enjoys this.
+w|Mark him|"Pay attention to him."
+t|feeble temper|Weak body.
+w|get the start of|"Get ahead of."
+p|bear the palm|Win. The winner was given a palm branch.
+@ 37:0-38:6
+> Brutus: Another big shout! I think they're cheering for some new honors that are being piled on Caesar.
+> Cassius: Why, man, he stands over this narrow world like a giant statue. We little men walk around under his huge legs, and peep about to find ourselves shameful graves. There are times when men are in charge of their own fate. It isn't the fault of our stars, dear Brutus. It's our own fault that we're nobodies.
+o|applauses|Cheers.
+o|bestride|Stand with a leg on each side of.
+b|a Colossus|A giant bronze statue at the harbor of Rhodes. People said that ships sailed between its legs.
+t|petty|Small, unimportant.
+b|not in our stars|People believed that the stars at your birth decided your life. He says that it's just an excuse.
+o|underlings|People of low rank.
+?|Why's that line so famous?|"The fault, dear Brutus, is not in our stars, but in ourselves." It says: stop blaming luck. You could put it on a poster, and people do. Here it's being used to talk a good man into something, and that's worth noticing too.
+@ 38:7-26
+> "Brutus" and "Caesar". What's so special about that word "Caesar"? Why should that name be heard more than yours? Write them next to each other, and yours looks just as good. Say them, and it sounds just as good. Weigh them, and it's just as heavy. Do magic with them, and "Brutus" will call up a ghost as quickly as "Caesar". Now, by all the gods together, what's this Caesar of ours been eating, to grow so big? These times ought to be ashamed! Rome, you've lost the art of breeding noble men! Has there ever been an age, since the great flood, that was famous for only one man? Who could ever say, until now, that Rome's wide walls had only one man inside them? Now it really is Rome, and there's plenty of room, when there's only one man in it. Oh, you and I have heard our fathers say that there was once a Brutus who would have let the devil himself rule in Rome sooner than a king.
+w|sounded|"Spoken aloud."
+o|conjure|Do magic, call up spirits.
+o|start a spirit|Make a ghost appear.
+t|meat|Food of any kind.
+b|the great flood|In the Roman story, the gods drowned the whole world except for two people.
+w|But it was famed with more|"Without being famous for more than one man."
+o|encompass'd|Held, surrounded.
+j|Rome indeed and room enough|The two words sounded almost the same then.
+b|There was a Brutus once|Lucius Junius Brutus, who drove out the last king about five hundred years before. Our Brutus believed that he was his ancestor.
+o|brook'd|Put up with.
+w|keep his state|"Sit on his throne."
+?|How does Cassius do it?|He's flattered him, made him laugh at Caesar, told him that he's just as good, and saved the best till last. "Your own family threw out a king." He knows that Brutus doesn't care about money or power. He cares about living up to his name.
+@ 39-40
+> Brutus: I don't doubt that you love me. I've got some idea what you want me to do. What I've thought about this, and about these times, I'll tell you later. For now, as a friend, I'd ask you not to push me any further. I'll think over what you've said. I'll listen patiently to what you still have to say, and find a good time for us to talk about things as big as this. Until then, my noble friend, chew on this: I'd rather live in a village than call myself a Roman under the hard conditions that these times are likely to put on us.
+> Cassius: I'm glad that my weak words have struck even this much fire out of Brutus.
+w|I am nothing jealous|"I don't doubt it at all."
+t|work me to|Persuade me to do.
+o|aim|Guess.
+o|recount|Tell.
+o|entreat|Beg.
+t|moved|Pushed, urged.
+t|meet|Right, suitable.
+p|chew upon this|Think it over slowly, like a cow with grass.
+o|repute|Call, consider.
+p|show of fire|Sparks from a stone. Brutus is slow to light.
+@ 41-44
+> Brutus: The games are over, and Caesar's coming back.
+> Cassius: When they go by, pull Casca by the sleeve. He'll tell you, in his sour way, whether anything worth noticing has happened today.
+> Caesar and his followers come back.
+> Brutus: I will. But look, Cassius, there's an angry red mark on Caesar's forehead, and the rest of them look like servants who've been scolded. Calpurnia's cheeks are pale, and Cicero has the red, burning eyes that we've seen on him in the Capitol, when some senator argues with him.
+w|hath proceeded worthy note|"Has happened that's worth noticing."
+o|chidden|Scolded.
+t|train|Followers.
+p|ferret|A ferret has small red eyes.
+b|Cicero|The greatest speaker in Rome, and an old senator.
+w|cross'd in conference|"Contradicted in a debate."
+@ 45-50
+> Cassius: Casca will tell us what's going on.
+> Caesar: Antony!
+> Antony: Caesar?
+> Caesar: I want men around me who are fat, with smooth hair, who sleep at night. Cassius over there has a thin and hungry look. He thinks too much. Men like that are dangerous.
+> Antony: Don't be afraid of him, Caesar. He isn't dangerous. He's a noble Roman, and he means well.
+> Caesar: I wish he were fatter! But I'm not afraid of him. And yet, if somebody with my name could be afraid, I don't know anyone I'd avoid as quickly as that skinny Cassius. He reads a lot. He's a great watcher, and he sees right through what people do. He doesn't love plays, as you do, Antony. He doesn't listen to music. He hardly ever smiles, and when he does, it's as if he were laughing at himself for being able to smile at anything. Men like him are never comfortable while they see somebody greater than themselves, and so they're very dangerous. I'm telling you what people ought to be afraid of, not what I'm afraid of, because I'm always Caesar. Come around to my right, because this ear's deaf, and tell me truly what you think of him. (Trumpets. Caesar goes with everyone except Casca.)
+o|Sleek-headed|With smooth, well-combed hair.
+o|Yond|Over there.
+w|well given|"Well meaning."
+w|if my name were liable to fear|"If Caesar were able to be afraid."
+t|spare|Thin.
+w|in such a sort|"In such a way."
+w|be never at heart's ease|"Are never at peace."
+j|for always I am Caesar|Then, in the next breath: "come to this side, I'm deaf in that ear". The great name, and the old man inside it.
+?|Is Caesar right about Cassius?|Completely. In ten lines he sees more than Brutus has seen in years. And then he does nothing about it, because Caesar can't be seen to be afraid. That's the trap that he's built for himself.
+@ 51-54
+> Casca: You pulled me by the cloak. Did you want to talk to me?
+> Brutus: Yes, Casca. Tell us what's happened today, to make Caesar look so serious.
+> Casca: Why, you were with him, weren't you?
+> Brutus: If I had been, I wouldn't be asking Casca what happened.
+t|chanced|Happened.
+t|sad|Serious.
+@ 55-61
+> Casca: Well, somebody offered him a crown. And when they offered it, he pushed it away with the back of his hand, like this. And then the people started shouting.
+> Brutus: What was the second noise for?
+> Casca: For that too.
+> Cassius: They shouted three times. What was the last one for?
+> Casca: For that too.
+> Brutus: They offered him the crown three times?
+> Casca: Yes, they certainly did, and he pushed it away three times, each time more gently than the last. And every time that he pushed it away, my honest neighbors shouted.
+w|put it by|"Pushed it aside."
+o|a-shouting|Shouting.
+o|Ay, marry|"Yes, indeed." "Marry" is a mild oath by the Virgin Mary, a long time before she was born.
+j|every time gentler than other|He noticed. Caesar wanted it more each time.
+j|mine honest neighbours|He's sneering. He means the crowd.
+?|So why were they cheering?|Brutus was afraid that they were cheering because Caesar had taken the crown. They were cheering because he'd turned it down. The people don't want a king either. Caesar had to find that out in public.
+@ 62-65
+> Cassius: Who offered him the crown?
+> Casca: Why, Antony did.
+> Brutus: Tell us how it happened, good Casca.
+> Casca: You could hang me, and I still couldn't tell you how it happened. It was just silliness, and I didn't pay attention. I saw Mark Antony offer him a crown. It wasn't really a crown, it was one of those little ones. As I told you, he pushed it away once, but if you ask me, he'd have loved to have it. Then Antony offered it again, and he pushed it away again, but if you ask me, he hated to take his fingers off it. Then he offered it a third time, and he pushed it away a third time. And each time that he refused it, the mob hooted and clapped their rough hands and threw up their sweaty nightcaps, and let out so much stinking breath because Caesar had refused the crown that it nearly choked him. He fainted and fell down. And I didn't dare laugh myself, in case I opened my mouth and breathed in the bad air.
+w|the manner of it|"How it was done."
+o|foolery|Silliness.
+o|coronets|Small crowns.
+o|fain|Gladly.
+o|loath|Unwilling.
+t|still|Every time.
+o|rabblement|Mob.
+o|chopped|Rough and cracked, from work.
+o|swounded|Fainted.
+o|durst|Dared.
+j|receiving the bad air|He thinks that ordinary people stink. All the big men in this play talk about "the people", and most of them can't stand them.
+?|Do you believe Casca's story?|He says that he wasn't paying attention, and then he gives you every finger. He's grumpy, he's a snob, and he's very funny. Antony was giving Caesar a chance to see how the crowd would take it. It didn't go well.
+@ 66-70
+> Cassius: Wait a moment, please. Did Caesar faint?
+> Casca: He fell down in the marketplace, and foamed at the mouth, and couldn't speak.
+> Brutus: That's likely. He has the falling sickness.
+> Cassius: No, Caesar doesn't have it. You and I and honest Casca, we're the ones with the falling sickness.
+> Casca: I don't know what you mean by that. But I'm sure that Caesar fell down. The ragged crowd clapped and hissed him, depending on whether he pleased them or not, the way they do with actors in the theater. If they didn't, I'm a liar.
+t|soft|"Hang on, wait."
+b|the failing sickness|Epilepsy, an illness that causes sudden fits. People called it "the falling sickness".
+j|we have the falling sickness|He means that they keep falling down in front of Caesar.
+o|tag-rag|Dressed in rags.
+w|as they use to do|"As they usually do."
+j|the players in the theatre|You're in a theater, watching a player play Caesar. The audience could hiss right now.
+@ 71-72
+> Brutus: What did he say when he woke up?
+> Casca: Well, before he fell down, when he saw that the common herd was glad he'd refused the crown, he pulled open his jacket and offered them his throat to cut. If I'd been one of those working men, and I hadn't taken him at his word, I'd deserve to go to hell with the villains. And so he fell. When he came round again, he said that if he'd done or said anything wrong, he hoped that they'd remember he was ill. Three or four girls near me cried "Oh, poor soul!" and forgave him with all their hearts. But you can't pay any attention to them. If Caesar had stabbed their mothers, they'd have done the same.
+w|when he perceived|"When he saw."
+p|common herd|He talks about people as if they were cows.
+b|plucked me ope his doublet|"Pulled open his jacket." A doublet is what a man in Shakespeare's London wore. The "me" doesn't mean anything.
+w|a man of any occupation|"A working man."
+w|taken him at a word|"Done what he said."
+o|amiss|Wrong.
+w|desired their worships to think|"Asked the good people to believe."
+o|infirmity|Illness.
+o|wenches|Girls.
+o|heed|Attention.
+?|Why did Caesar offer them his throat?|He was angry. He'd just found out that they didn't want him to be king, so he did something dramatic: "Go on, then, kill me!" It was all for show, and it got the crowd back on his side. He knows how to handle them.
+@ 73-78
+> Brutus: And after that he came away looking so serious?
+> Casca: Yes.
+> Cassius: Did Cicero say anything?
+> Casca: Yes. He spoke Greek.
+> Cassius: What about?
+> Casca: If I could tell you that, I'd never look you in the face again. The ones who understood him smiled at each other and shook their heads. But as for me, it was Greek to me. I can tell you some more news. Marullus and Flavius have been silenced, for pulling scarves off Caesar's statues. Goodbye. There was more silliness, if only I could remember it.
+b|he spoke Greek|Educated Romans learned Greek. It was a way of saying something that the crowd wouldn't follow.
+w|To what effect|"What was the point of it?"
+w|an I tell you that|"If I tell you that."
+j|it was Greek to me|We still say it when we don't understand a thing. It's from here. Casca really did mean Greek.
+t|put to silence|This could mean that they've lost their jobs, or something worse. He says it as if it were nothing.
+?|Did you catch the bad news?|Those two tribunes from the first scene, who took down the decorations, are gone. Casca drops it at the end, between two jokes. That's what happens now to people who get in Caesar's way.
+@ 79-84
+> Cassius: Will you have supper with me tonight, Casca?
+> Casca: No, I'm going out.
+> Cassius: Will you have dinner with me tomorrow?
+> Casca: Yes, if I'm alive, and you haven't changed your mind, and your dinner's worth eating.
+> Cassius: Good. I'll expect you.
+> Casca: Do that. Goodbye, both of you. (He goes.)
+o|sup|Eat supper.
+w|I am promised forth|"I've promised to go out."
+@ 85-87
+> Brutus: What a rude man he's turned into! He was bright and quick when he went to school.
+> Cassius: And he still is, when there's something brave or great to be done, even if he puts on this slow act. His rudeness is like a sauce on his good sense. It makes people hungrier to swallow what he says.
+> Brutus: I suppose so. I'll leave you now. Tomorrow, if you'd like to talk to me, I'll come to your house. Or, if you like, come to mine, and I'll wait for you.
+t|blunt|Rude, or slow.
+o|mettle|Spirit.
+w|in execution|"When it comes to doing."
+t|tardy form|Slow way of behaving.
+p|a sauce to his good wit|His manners are the hot sauce, and his ideas are the meat.
+o|stomach|Appetite.
+@ 88
+> Cassius: I will. Until then, think about the world. (Brutus goes.) Well, Brutus, you're noble. But I can see that your honorable metal can be bent out of its natural shape. So noble minds ought to stay with others like themselves. Who's so strong that he can't be led astray? Caesar can't stand me, but he loves Brutus. If I were Brutus, and he were Cassius, he wouldn't talk me round. Tonight I'll throw some letters in at his windows, in different handwriting, as if they came from different citizens. They'll all say how highly Rome thinks of his name, and hint at Caesar's ambition. And after that, Caesar had better sit tight. We'll shake him, or live through worse days than these. (He goes.)
+p|honourable metal may be wrought|"Honorable metal can be hammered into a new shape."
+w|From that it is disposed|"Away from its natural shape."
+w|bear me hard|"Has something against me."
+t|humour me|Win me over.
+w|In several hands|"In different handwriting."
+t|several citizens|Different citizens.
+o|obscurely|In a hidden way.
+t|glanced at|Hinted at.
+w|seat him sure|"Hold on tight to his seat."
+?|What does he really think of Brutus?|He admires him, and he's going to lie to him. He even says that good men shouldn't spend time with people like Cassius. The letters are forged. Remember that when Brutus reads one, and believes that Rome's calling him.
+EXPLAIN|Caesar's at a festival, and a fortune-teller warns him about March 15. He ignores it. Cassius pulls Brutus aside and tells him that Caesar's only a man, and that he, Brutus, is just as great. Meanwhile, offstage, Antony offers Caesar a crown three times, and he refuses it because the crowd doesn't like it. Brutus says that he'll think about it. Cassius decides to help him along with some fake letters.
+== 1.3
+WHERE|b|The same. A street.
+WHO|Casca, Cicero, and Cassius. Later on, another man in the plot, called Cinna.
+WANT|Cassius is collecting people for his plan. Tonight he wants Casca.
+BEFORE|A month has gone by. It's the night before March 15. There's a terrible storm, and strange things have been seen in the city.
+@ 0-2
+> Thunder and lightning. Casca comes in with his sword out, and meets Cicero.
+> Cicero: Good evening, Casca. Did you take Caesar home? Why are you out of breath? Why are you staring like that?
+> Casca: Doesn't it bother you, when the whole steady earth shakes like something loose? Oh, Cicero, I've seen storms where the angry winds split knotty oak trees, and I've seen the proud ocean swell up and rage and foam, as if it wanted to reach the black clouds. But never until tonight, never until now, have I walked through a storm that dropped fire. Either there's a civil war in heaven, or the world's been too rude to the gods, and they want to destroy it.
+t|brought you|Did you go with.
+t|moved|Upset.
+o|sway|Order, steady movement.
+o|unfirm|Not steady.
+p|scolding winds|The wind's like somebody shouting at you.
+o|rived|Split.
+p|ambitious ocean|Even the sea wants to be higher than it should. "Ambitious" is the big word in this play.
+o|exalted with|Raised as high as.
+o|civil strife|A war between people of one country.
+t|saucy|Rude, disrespectful.
+o|Incenses|Makes angry.
+?|Is this the same Casca?|Last time he was bored and rude about everything. Now he's got his sword out, and he's nearly in tears. He's showing you what sort of night it is. If it frightens Casca, it's bad.
+@ 3-4
+> Cicero: Why, did you see anything else strange?
+> Casca: A common slave (you'd know him if you saw him) held up his left hand, and it flamed and burned like twenty torches together. And yet his hand couldn't feel the fire, and it wasn't burned. And I haven't put my sword away since this: near the Capitol I met a lion. He glared at me and walked past in a bad temper, without hurting me. And there was a crowd of a hundred pale women huddled together, changed by fear, who swore that they'd seen men covered in fire walking up and down the streets. And yesterday the owl sat in the marketplace at noon, hooting and screeching. When strange signs like these come all together, nobody should say, "There's a reason for it, it's only natural." I believe that they're warnings for the country where they appear.
+t|wonderful|Strange, amazing.
+t|Not sensible of|Not able to feel.
+t|annoying|Harming.
+o|Against|Near, in front of.
+t|ghastly|White as ghosts.
+b|the bird of night|The owl. It brought bad luck, above all in daylight.
+o|prodigies|Unnatural events that warn you of something.
+o|conjointly|All together.
+o|portentous|Warning of something terrible.
+t|climate|Country, region.
+@ 5-8
+> Cicero: It's certainly a strange time. But people can explain things in their own way, and get them completely wrong. Is Caesar coming to the Capitol tomorrow?
+> Casca: He is. He told Antony to let you know that he'd be there tomorrow.
+> Cicero: Good night, then, Casca. This isn't weather to walk around in.
+> Casca: Goodbye, Cicero. (Cicero goes.)
+o|strange-disposed|Strange in its nature.
+w|construe things after their fashion|"Explain things in their own way."
+w|Clean from the purpose|"Quite different from what it really means."
+?|Why's Cicero in the play at all?|He only speaks here, and he says the wisest thing in the act: people see a sign and make it mean what they want it to mean. Then he goes home. Everyone else in this play is going to read the signs wrong. Cassius starts doing it about ten seconds later.
+@ 9-16
+> Cassius comes in.
+> Cassius: Who's there?
+> Casca: A Roman.
+> Cassius: Casca, by your voice.
+> Casca: You've got good ears. Cassius, what a night this is!
+> Cassius: A very nice night for honest men.
+> Casca: Who ever knew the skies to be as threatening as this?
+> Cassius: People who've known the earth to be as full of wrong as this. As for me, I've been walking around the streets, giving myself up to this dangerous night. With my jacket open like this, Casca, as you see, I've bared my chest to the thunderbolts. And when the blue forked lightning seemed to open up the sky, I put myself right where it was aimed, in the very flash.
+o|menace|Threaten.
+o|unbraced|With his jacket undone.
+o|bosom|Chest.
+b|thunder-stone|People thought that lightning threw stones down to earth.
+t|cross|Forked, zigzag.
+j|A very pleasing night to honest men|He means it. The storm suits what he's got in mind.
+@ 17:0-18:14
+> Casca: But why did you test the skies like that? People ought to be afraid and tremble when the great gods send such terrible messengers to stun us.
+> Cassius: You're being slow, Casca. You don't have the sparks of life that a Roman ought to have, or you aren't using them. You look pale, and stare, and act afraid, and wonder at the strange anger of the heavens. But think about the real reason for all these fires, and all these gliding ghosts. Why are birds and animals acting against their nature? Why do old men act like fools, and why do children tell the future? Why have all these things changed from what they were made to be, into something unnatural? You'll find that heaven has put these spirits into them, to make them warn us about something unnatural in our country.
+t|tempt|Test, challenge.
+w|It is the part of men|"It's what people should do."
+o|tokens|Signs.
+o|heralds|Messengers.
+t|astonish|Stun, terrify.
+t|dull|Slow, stupid.
+t|want|Lack, don't have.
+w|from quality and kind|"Against their nature."
+t|calculate|Tell the future.
+o|ordinance|What they were made for.
+o|preformed faculties|The nature that they were born with.
+o|infused|Filled.
+t|monstrous state|Two meanings: an unnatural situation, and an unnatural country.
+@ 18:15-19:*
+> Now I could name a man for you, Casca, who's very like this terrible night. He thunders and flashes and opens graves, and roars like the lion in the Capitol. He's no stronger than you or me as a man, but he's grown into something huge and frightening, like these strange explosions.
+> Casca: You mean Caesar, don't you, Cassius?
+t|lightens|Flashes like lightning.
+o|prodigious|Monstrous, like a bad sign.
+t|fearful|Frightening.
+o|eruptions|Explosions.
+?|What do you notice about the storm?|Everybody sees something different in it. Casca sees angry gods. Cicero sees weather. Cassius sees a picture of Caesar, and he uses it to frighten Casca into the plot. He doesn't believe in signs at all. He's just picked up the nearest tool.
+@ 20-21
+> Cassius: Whoever it is, Romans today still have muscles and arms and legs like their ancestors. But, I'm sorry to say it, our fathers' minds are dead, and we're ruled by our mothers' spirits. The way that we put up with this shows that we're like women.
+> Casca: Yes, they say that the senators mean to make Caesar king tomorrow. He'll wear his crown on sea and land, everywhere except here in Italy.
+o|thews|Muscles.
+o|woe the while|"What a pity, these days!"
+o|sufferance|Putting up with things.
+o|womanish|Like women. To a Roman man that was an insult. Brutus's wife will have something to say about it in the next act.
+o|save|Except.
+@ 22-23
+> Cassius: Then I know where I'll wear this dagger. Cassius will set Cassius free from slavery. That's how you gods make the weak strong, and that's how you beat tyrants. No stone tower, no wall of brass, no dungeon without air, no strong iron chains can hold in a strong spirit. When a man's tired of the bars of this world, he always has the power to let himself out. I know that, and I want the whole world to know it too: my share of this tyranny is something that I can shake off whenever I like. (More thunder.)
+> Casca: So can I. Every slave carries in his own hand the power to end his slavery.
+w|where I will wear this dagger|"I'll put it in my own heart."
+o|bondage|Slavery.
+o|Therein|In that way.
+o|tyrants|Cruel rulers.
+o|retentive to|Able to hold in.
+p|worldly bars|Life's like a prison, and he can always leave.
+t|dismiss|Let go, set free.
+o|bondman|Slave.
+o|cancel|End, like a contract.
+?|Is he talking about killing himself?|Yes. Romans like Cassius believed that it was more honorable to die by your own hand than to live as somebody's slave. That's their belief in the play, and it isn't good advice. If you ever feel that way yourself, please talk to somebody.
+@ 24
+> Cassius: Then why should Caesar be a tyrant? Poor man! I know he wouldn't be a wolf if he didn't see that the Romans are only sheep. He wouldn't be a lion if the Romans weren't deer. People who want to make a big fire in a hurry start with weak straws. What trash is Rome, what rubbish, what garbage, when it's used as fuel to light up something as worthless as Caesar! But, oh, sadness, where have you led me? Perhaps I'm saying this to a man who's happy to be a slave. Then I know I'll have to answer for it. But I'm armed, and I don't care about danger.
+w|But that he sees|"Except that he sees."
+o|hinds|Female deer. The word also means servants.
+o|offal|Garbage, waste.
+o|base|Cheap, low.
+o|illuminate|Light up.
+j|I perhaps speak this|He pretends that he's said too much. He's done nothing by accident. He's asking: "Well, are you with me, or are you going to tell on me?"
+w|My answer must be made|"I'll have to pay for it."
+t|indifferent|Not important.
+@ 25-26
+> Casca: You're talking to Casca, and I'm not a sneering tell-tale. Here, take my hand. Get a group together to put these wrongs right, and I'll go as far as anyone.
+> Cassius: It's a deal. Now let me tell you, Casca, I've already talked some of the noblest men in Rome into joining me in something that's honorable, dangerous and important. I know that by now they're waiting for me at Pompey's porch. On a frightening night like this, nobody's out in the streets. And the sky looks just like the work that we've got to do: bloody, fiery and terrible.
+o|fleering|Sneering.
+o|factious|Active in getting a group together.
+o|redress|Putting right.
+t|griefs|Complaints, wrongs.
+o|undergo|Take on.
+t|by this|By this time.
+b|Pompey's porch|The great entrance of the theater that Pompey built.
+p|the complexion of the element|"The look of the sky." Complexion is the color of your face.
+w|In favour's like|"Looks like."
+@ 27-33
+> Casca: Stay hidden for a minute. Somebody's coming in a hurry.
+> Cassius: It's Cinna. I know him by his walk. He's a friend.
+> Cinna comes in.
+> Cassius: Cinna, where are you going so fast?
+> Cinna: To find you. Who's that? Metellus Cimber?
+> Cassius: No, it's Casca. He's part of our plan. Aren't they waiting for me, Cinna?
+> Cinna: I'm glad to hear it. What a terrible night this is! Two or three of us have seen strange things.
+t|close|Hidden.
+o|gait|Way of walking.
+o|haste|Hurry.
+o|incorporate|Joined, made part of.
+t|stay'd for|Waited for.
+@ 34-37
+> Cassius: Aren't they waiting for me? Tell me.
+> Cinna: Yes, they are. Oh, Cassius, if you could only bring the noble Brutus over to our side...
+> Cassius: Don't worry. Good Cinna, take this paper, and make sure that you put it in the judge's chair, where only Brutus will find it. Throw this one in at his window. Stick this one with wax on the statue of old Brutus. When you've done all that, come to Pompey's porch, where you'll find us. Are Decius Brutus and Trebonius there?
+> Cinna: Everyone except Metellus Cimber, and he's gone to look for you at your house. Well, I'll hurry, and put these papers where you told me.
+w|Be you content|"Don't you worry."
+b|the praetor's chair|A praetor was a chief judge. Brutus has the job.
+w|Where Brutus may but find it|"Where only Brutus can find it."
+b|old Brutus' statue|The ancestor who drove out the last king. A nice touch.
+o|Repair|Go.
+o|hie|Hurry.
+o|bestow|Put, place.
+@ 38-40
+> Cassius: When that's done, come to Pompey's theater. (Cinna goes.) Come, Casca. You and I will go and see Brutus at his house before morning. Three quarters of him is ours already, and the next time we meet him we'll have the whole man.
+> Casca: Oh, he's high up in everybody's hearts. Things that would look like a crime if we did them will look good and noble if he's with us, the way that a magician can turn cheap metal into gold.
+> Cassius: You've understood him, and what he's worth, and how badly we need him. Let's go. It's after midnight, and before daylight we'll wake him up and be sure of him. (They go.)
+o|ere day|Before daylight.
+w|three parts of him|"Three quarters of him."
+w|yields him ours|"Will give himself to us."
+o|countenance|Support, and also "face".
+b|alchemy|The old "science" that tried to turn cheap metals into gold. So Brutus is the magic that makes a murder look noble.
+t|conceited|Understood, imagined.
+?|Why do they need Brutus so much?|They don't need another sword. They need his reputation. Nobody in Rome thinks that Brutus would do anything for himself. If he's in it, people will believe that it was done for Rome. They know very well how it would look without him.
+EXPLAIN|It's the night before March 15, in a terrible storm, with ghosts and fires and a lion in the street. Casca's frightened. Cassius says that the storm's a warning about Caesar, who's going to be made king tomorrow, and Casca joins the plot. Cassius sends off his fake letters to Brutus. They're all going to his house before dawn, because they need a man whom everybody trusts.

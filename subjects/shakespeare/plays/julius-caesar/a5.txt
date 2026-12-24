@@ -1,0 +1,405 @@
+== 5.1
+WHERE|a|The plains of Philippi.
+WHO|Both armies. Octavius and Antony on one side, Brutus and Cassius on the other.
+WANT|Everyone wants the last word before the fighting starts.
+BEFORE|Brutus and Cassius have marched to Philippi, as Brutus wanted.
+@ 0-2
+> Octavius, Antony and their army come in.
+> Octavius: Now, Antony, we've got what we hoped for. You said that the enemy wouldn't come down, that they'd stay on the hills and the high ground. It isn't so. Their armies are nearby. They mean to challenge us here at Philippi, and answer us before we've even asked.
+> Antony: Oh, I can read their hearts, and I know why they're doing it. They'd be happy to be somewhere else. They're coming down here in a frightened show of bravery. They think that it'll make us believe they've got courage. But they haven't.
+t|battles|Armies.
+t|warn|Challenge.
+w|in their bosoms|"I know their secret thoughts."
+o|Wherefore|Why.
+t|content|Happy.
+t|fearful bravery|Two words that don't fit together: "a brave show, by frightened people".
+t|face|Show, appearance.
+?|Who was right about coming down?|Cassius said to stay up there and let them come. Octavius can hardly believe his luck. The enemy's first line in the battle tells you that Brutus has made a mistake.
+@ 3-8
+> A messenger comes in.
+> Messenger: Get ready, generals! The enemy's coming, and it's a fine sight. They've hung out the red flag for battle, and something has to be done right away.
+> Antony: Octavius, take your army forward slowly, on the left side of the flat ground.
+> Octavius: I'll take the right. You stay on the left.
+> Antony: Why are you going against me at a time like this?
+> Octavius: I'm not going against you. But that's what I'm going to do. (They march.)
+b|bloody sign of battle|The Romans hung a red coat over the general's tent to say that they were going to fight.
+o|gallant|Fine, splendid.
+t|softly|Slowly.
+t|even|Flat, level.
+t|cross|Go against.
+o|exigent|Emergency.
+j|I do not cross you; but I will do so|"I'm not arguing with you. I'm just doing it my way." He's about twenty, and Antony's a famous general. History remembers Octavius as Augustus, the first emperor of Rome.
+@ 9-14
+> A drum. Brutus, Cassius and their army come in, with Lucilius, Titinius, Messala and others.
+> Brutus: They've stopped. They want to talk.
+> Cassius: Stay here, Titinius. We have to go out and talk.
+> Octavius: Mark Antony, shall we give the signal for battle?
+> Antony: No, Caesar, we'll fight when they attack. Go forward. The generals want to have a few words.
+> Octavius: Don't move until the signal.
+o|parley|A talk between enemies.
+t|Stand fast|Stay where you are.
+j|No, Caesar|Octavius calls himself Caesar now. He took the name with everything else. So Caesar's on the battlefield after all.
+w|answer on their charge|"Fight when they attack us."
+@ 15-21
+> Brutus: Words before blows. Is that it, fellow Romans?
+> Octavius: Not because we like words better, as you do.
+> Brutus: Good words are better than bad blows, Octavius.
+> Antony: With your bad blows, Brutus, you give good words. Look at the hole that you made in Caesar's heart while you were shouting, "Long live Caesar!"
+> Cassius: Antony, we don't know yet what your blows are like. But your words rob the bees of Hybla, and leave them without any honey.
+> Antony: But not without stings.
+> Brutus: Oh, yes, and without any sound too. You've stolen their buzzing, Antony, and very wisely you make a threatening noise before you sting.
+o|strokes|Blows with a sword.
+o|Witness|"Just look at."
+t|posture|Quality, how he fights.
+b|Hybla bees|Hybla was a town in Sicily, famous for sweet honey. "You talk very sweetly."
+o|threat|Threaten.
+j|soundless too|They're trading insults like boys in a schoolyard, and thousands of men are standing there waiting to die.
+@ 22-23
+> Antony: Villains! You didn't do that when your filthy daggers cut into each other in Caesar's sides. You grinned like apes, and crawled like dogs, and bowed like slaves, kissing Caesar's feet, while damned Casca, like a stray dog, stabbed Caesar in the neck from behind. Oh, you flatterers!
+> Cassius: Flatterers! Now, Brutus, you can thank yourself. This tongue wouldn't be insulting us today, if you'd listened to Cassius.
+p|fawn'd like hounds|Jumped up and licked him, like dogs.
+o|bondmen|Slaves.
+o|cur|A worthless dog.
+w|If Cassius might have ruled|"If I'd got my way." He wanted to kill Antony.
+j|thank yourself|They're in front of the enemy, and he still can't help it: "I told you so."
+@ 24-26
+> Octavius: Come on, to the point. If arguing makes us sweat, proving it will bring out redder drops. Look, I'm drawing my sword against traitors. When do you think it'll go back in? Never, until Caesar's thirty-three wounds have been revenged, or until another Caesar has been killed by traitors' swords.
+> Brutus: Caesar, you can't be killed by traitors, unless you've brought them with you.
+> Octavius: I hope so. I wasn't born to die on Brutus's sword.
+t|the cause|The matter in hand.
+p|redder drops|Blood in place of sweat.
+b|three and thirty wounds|The old historians say twenty-three. Shakespeare got it wrong, or made it bigger.
+j|another Caesar|He means himself.
+j|Unless thou bring'st them with thee|"The only traitors here are on your side."
+@ 27-31
+> Brutus: Oh, if you were the noblest of your family, young man, you couldn't die a more honorable death.
+> Cassius: A bad-tempered schoolboy who doesn't deserve an honor like that, and his friend, who spends his life at parties!
+> Antony: The same old Cassius!
+> Octavius: Come on, Antony, let's go! Traitors, we throw our challenge in your teeth. If you dare to fight today, come to the field. If not, come when you've got the stomach for it. (Octavius and Antony go, with their army.)
+> Cassius: Well, now, let the wind blow, let the waves rise, and let the ship sail! The storm's here, and everything's at risk.
+o|strain|Family.
+o|peevish|Bad-tempered, childish.
+o|a masker and a reveller|A man who goes to parties. He means Antony.
+o|Defiance|A challenge.
+t|stomachs|Courage, appetite for a fight.
+o|billow|Wave.
+o|bark|Ship.
+w|on the hazard|"At risk."
+@ 32:0-36:8
+> Brutus: Lucilius, a word with you.
+> Lucilius: My lord? (They talk to one side.)
+> Cassius: Messala!
+> Messala: Yes, my general?
+> Cassius: Messala, today's my birthday. Cassius was born on this very day. Give me your hand, Messala. I want you to be my witness that I'm being forced, against my will, like Pompey, to risk all our freedom on one battle. You know that I used to believe strongly in Epicurus and his ideas. Now I've changed my mind, and I partly believe in signs that tell the future.
+o|compell'd|Forced.
+b|As Pompey was|Pompey's friends pushed him into a battle against his better judgment, and he lost everything.
+w|I held Epicurus strong|"I believed in Epicurus."
+o|credit|Believe.
+o|presage|Tell the future.
+?|What's happened to Cassius?|This is the man who bared his chest to the lightning and laughed at signs. Now he's afraid of birds. He's also telling somebody, quietly, that this battle wasn't his idea. He doesn't say it to Brutus.
+@ 36:9-39:*
+> When we were coming from Sardis, two great eagles dropped down onto our front flag, and sat there, eating greedily out of our soldiers' hands. They came with us all the way to Philippi. This morning they've flown away. In their place, ravens, crows and hawks are flying over our heads, and looking down on us as if we were dying animals. Their shadows are like a deadly roof, and our army's lying under it, ready to give up its soul.
+> Messala: Don't believe it.
+> Cassius: I only partly believe it. I feel fresh, and I've made up my mind to meet every danger without flinching.
+> Brutus: That's right, Lucilius.
+t|former|Front, first.
+o|ensign|Flag.
+b|Two mighty eagles|The eagle was the badge of the Roman army, so it was the best possible sign.
+o|Gorging|Eating greedily.
+o|consorted|Went along with.
+w|in their steads|"In their place."
+b|ravens, crows and kites|Birds that eat dead bodies. They turn up before a battle, because they've learned what comes after.
+o|canopy|Roof, covering.
+t|fatal|Deadly.
+p|give up the ghost|Die.
+o|constantly|Bravely, without changing.
+@ 40-41
+> Cassius: Now, most noble Brutus, may the gods be friendly today, so that we can live on to old age as friends, in peace! But nothing's certain in people's lives, so let's think about the worst that could happen. If we lose this battle, this is the very last time that we'll talk to each other. What will you do then?
+> Brutus: I'll go by the philosophy that made me blame Cato for killing himself. I don't know why, but I think it's cowardly and shameful to cut your life short, because you're afraid of what might happen. I'll arm myself with patience, and wait for whatever the high powers who rule us down here have planned.
+t|Lovers in peace|Friends in peacetime.
+o|incertain|Uncertain.
+t|reason with|Talk about.
+o|befall|Happen.
+b|Cato|Portia's father. He killed himself so that Caesar couldn't take him prisoner.
+o|providence|Plan, fate.
+t|stay|Wait for.
+@ 42:0-43:4
+> Cassius: Then, if we lose this battle, you're happy to be led through the streets of Rome as a prisoner?
+> Brutus: No, Cassius, no. Don't think, noble Roman, that Brutus will ever go to Rome in chains. His mind's too great for that. But today has to finish the work that the fifteenth of March began. I don't know whether we'll meet again.
+b|led in triumph|Beaten leaders were chained and made to walk in the winner's parade, while the crowd laughed. The whole play began with one of those.
+w|go bound to Rome|"Go to Rome tied up."
+w|He bears too great a mind|"He's too proud."
+?|Has he changed his mind in one breath?|It looks like it. First he says that killing yourself is cowardly. Then he says that he'll never be taken alive. You can only do both by winning. His philosophy says one thing, and his pride says the other, and he's just found that out.
+@ 43:5-45:*
+> So take my farewell, the one that's for ever. For ever and for ever, goodbye, Cassius! If we do meet again, well, we'll smile about it. If not, then it was good that we said goodbye like this.
+> Cassius: For ever and for ever, goodbye, Brutus! If we do meet again, we really will smile. If not, it's true, it was good that we said goodbye like this.
+> Brutus: Well, then, lead on. Oh, if only you could know how a day would end before it came! But it's enough that the day will end, and then we'll know how. Come on, let's go! (They go.)
+o|everlasting|Lasting for ever.
+o|ere|Before.
+o|sufficeth|Is enough.
+j|we'll smile indeed|He gives him back the same words, almost exactly. After everything, they sound like one person.
+?|Why's this so moving?|It's so simple. Nearly every word's short. They aren't making speeches any more, and there's no crowd. Two men who've been through a murder and a terrible quarrel say goodbye properly, in case they don't get another chance.
+EXPLAIN|The two sides meet before the battle and insult each other. Cassius is worried. It's his birthday, the eagles that followed the army have flown off, and crows have come in their place. He and Brutus agree that they won't be taken alive, and say goodbye, just in case.
+== 5.2
+WHERE|b|The same. The field of battle.
+WHO|Brutus and Messala.
+WANT|Brutus thinks he sees a chance, and he wants to grab it.
+BEFORE|The battle has begun.
+@ 0-1
+> Trumpets for battle. Brutus and Messala come in.
+> Brutus: Ride, ride, Messala, ride, and give these orders to the soldiers on the other side. (Loud trumpets.) Tell them to attack right now. I can see that Octavius's side hasn't got much fight in it, and a sudden push will finish them. Ride, ride, Messala! Tell them all to come down. (They go.)
+o|bills|Written orders.
+o|Alarum|Trumpets and noise, to show that there's a battle.
+b|the other side|Cassius's part of the army.
+w|cold demeanour|"No fighting spirit."
+t|wing|One side of an army.
+o|the overthrow|A defeat.
+?|Why's this scene only six lines?|On a stage you can't show two armies, so Shakespeare gives you a man shouting "ride, ride" with trumpets behind him. And there's one thing in it to remember: he's telling everyone to attack now. Is it too soon?
+EXPLAIN|Brutus sees that Octavius's soldiers look weak, and he orders everyone to attack at once.
+== 5.3
+WHERE|c|Another part of the field.
+WHO|Cassius, his friend Titinius, and his slave Pindarus.
+WANT|Cassius wants to know whether the soldiers over there are friends or enemies.
+BEFORE|Brutus's side is winning. Cassius's side isn't.
+@ 0-6
+> Trumpets for battle. Cassius and Titinius come in.
+> Cassius: Oh, look, Titinius, look, those villains are running away! I've had to become an enemy to my own men. My flag carrier was running, so I killed the coward and took the flag from him.
+> Titinius: Oh, Cassius, Brutus gave the order too early. He was getting the better of Octavius, and he was too eager about it. His soldiers started stealing things, while Antony has got us surrounded.
+> Pindarus comes in.
+> Pindarus: Run further off, my lord, run further off! Mark Antony's in your tents, my lord. Run, noble Cassius, run far away!
+> Cassius: This hill's far enough. Look, look, Titinius. Are those my tents that are on fire?
+> Titinius: They are, my lord.
+j|the villains fly|He means his own soldiers.
+t|ensign|The man who carries the flag. A moment later it means the flag itself.
+w|gave the word too early|"Gave the order too soon."
+o|spoil|Stealing from the beaten enemy.
+o|enclosed|Surrounded.
+o|perceive|See.
+@ 7-9
+> Cassius: Titinius, if you love me, get on my horse, and kick him as hard as you can until he's carried you to those soldiers over there and back again, so that I can be sure whether they're friends or enemies.
+> Titinius: I'll be back as quick as a thought. (He goes.)
+> Cassius: Go, Pindarus, climb higher up that hill. I've never been able to see well. Watch Titinius, and tell me what you see on the field. (Pindarus climbs the hill.) I took my first breath on this day. Time's come around, and I'll end where I began. My life's come full circle. (Calling up) You there, what news?
+p|hide thy spurs in him|"Kick him so hard that your spurs disappear."
+o|yond|Those over there.
+w|even with a thought|"As fast as you can think."
+w|My sight was ever thick|"I've always had bad eyes."
+t|regard|Watch.
+o|notest|Notice.
+p|run his compass|Gone all the way around the circle.
+?|Why does it matter that he can't see?|He's always been the one who sees through people. Caesar said so: "he looks quite through the deeds of men". Now he can't see what's happening in a field in front of him, and he has to trust somebody else's eyes.
+@ 10-13
+> Pindarus: (from above) Oh, my lord!
+> Cassius: What news?
+> Pindarus: (from above) There are horsemen all around Titinius, and they're riding hard at him. But he's still going. Now they've nearly got him. Now, Titinius! Now some of them are getting off. Oh, he's getting off too. He's been taken. (Shouts.) And listen! They're shouting for joy.
+> Cassius: Come down, don't look any more. Oh, what a coward I am, to live long enough to see my best friend taken in front of my face!
+w|make to him on the spur|"Are riding toward him at top speed."
+t|light|Get off their horses.
+o|ta'en|Taken, captured.
+o|behold|Look.
+?|What did Pindarus actually see?|Horsemen all around Titinius. Titinius getting off his horse. A shout of joy. Everything that he says is true. "He's ta'en" is only his guess. Hold on to that.
+@ 14-16
+> Pindarus comes down.
+> Cassius: Come here. I took you prisoner in Parthia, and when I saved your life, I made you swear that you'd try to do whatever I told you. Come on, keep your promise now, and be a free man. Take this good sword, that ran through Caesar's body, and put it into my chest. Don't stop to answer. Here, take the handle, and when I've covered my face, as I'm doing now, guide the sword. (Pindarus stabs him.) Caesar, you've got your revenge, and with the same sword that killed you. (He dies.)
+> Pindarus: So I'm free. But I wouldn't have wanted it like this, if I'd dared to do what I wanted. Oh, Cassius, Pindarus will run far away from this country, where no Roman will ever notice him again. (He goes.)
+b|Parthia|An old enemy of Rome, in what's now Iran.
+o|bowels|Insides.
+t|search|Go into, probe.
+o|hilts|Handle.
+w|yet would not so have been|"But I didn't want it to be this way."
+o|Durst|Dared.
+?|What does Pindarus feel?|He's free, and he's been made to kill his master to get it. He says that he didn't want to. Then he runs right out of the story. He's the only person in this act who gets away.
+@ 17-24
+> Titinius comes back with Messala.
+> Messala: It's only an exchange, Titinius. Noble Brutus's army has beaten Octavius, just as Antony's beaten Cassius's men.
+> Titinius: This news will cheer Cassius up.
+> Messala: Where did you leave him?
+> Titinius: Completely miserable, with Pindarus, his slave, on this hill.
+> Messala: Isn't that him, lying on the ground?
+> Titinius: He isn't lying like a living man. Oh, my heart!
+> Messala: Isn't that him?
+t|change|An exchange, one for one.
+o|disconsolate|Without hope.
+j|These tidings will well comfort Cassius|You know what they're going to find. For five lines you have to listen to them being happy.
+?|So what really happened?|The horsemen were friends. They were Brutus's men, and they'd won. They shouted for joy because they'd found Titinius. Cassius died because of a mistake.
+@ 25-26
+> Titinius: No, this was him, Messala. Cassius is gone. Oh, setting sun, you go down tonight in red light, and Cassius's day has gone down in his red blood. The sun of Rome has set! Our day's over. Let the clouds and damp and dangers come. We've done all that we'll ever do. He didn't believe that I'd succeeded, and that did this.
+> Messala: He didn't believe that we'd succeeded, and that did this. Oh, hateful mistake, you child of sadness, why do you show people's ready minds things that aren't there? Oh, mistake, you're quickly made, but you never have a happy birth. You kill the mother who gave you life!
+p|setting sun|The sun going down, the blood, and the end of the old Rome, all in one picture.
+o|Mistrust|Doubt.
+t|success|Result.
+w|melancholy's child|"Depression gives birth to mistakes."
+t|apt|Ready, easily led.
+o|conceived|Two meanings: thought of, and made inside a mother.
+o|engender'd|Gave life to.
+p|kill'st the mother|A mistake is like a baby that kills its mother when it's born. The mother here is Cassius's sad mind.
+?|Who's to blame?|Nobody. That's the awful thing. Not Antony, and not even Brutus. A tired man with bad eyes, who's been expecting the worst all day, hears a shout and is sure that he knows what it means. In 1.3 Cicero said that people see things and explain them all wrong.
+@ 27-29
+> Titinius: Pindarus! Where are you, Pindarus?
+> Messala: Look for him, Titinius, while I go to meet the noble Brutus and stab his ears with this news. I say "stab", because sharp steel and poisoned arrows would be as welcome in his ears as the news of this sight.
+> Titinius: Hurry, Messala, and I'll look for Pindarus in the meantime. (Messala goes.) Why did you send me out, brave Cassius? Didn't I meet your friends? Didn't they put this wreath of victory on my head, and tell me to give it to you? Didn't you hear them shouting? Oh, you got everything wrong! But wait, take this wreath on your head. Your Brutus told me to give it to you, and I'll do what he says. Brutus, come quickly, and see how I honored Caius Cassius. Forgive me, gods. This is what a Roman does. Come, Cassius's sword, and find Titinius's heart. (He kills himself.)
+o|darts|Arrows, small spears.
+o|envenomed|Poisoned.
+o|misconstrued|Misunderstood. "Thou hast misconstrued everything" could be the motto of the whole play.
+o|garland|Wreath, a ring of leaves for the winner.
+o|apace|Quickly.
+t|regarded|Honored.
+w|By your leave, gods|"Excuse me, gods." It isn't his time yet.
+t|part|Duty, what's expected.
+?|Must he do this?|He thinks so. It's what these men believe: a real Roman follows his friend. The play lets you feel how noble it seems to them. It also lets you see the bodies piling up on a hill, because of one wrong guess.
+@ 30-36
+> Trumpets for battle. Messala comes back with Brutus, young Cato, Strato, Volumnius and Lucilius.
+> Brutus: Where is he, Messala? Where's his body?
+> Messala: Over there, look, with Titinius mourning over it.
+> Brutus: Titinius's face is turned up.
+> Cato: He's dead.
+> Brutus: Oh, Julius Caesar, you're still mighty! Your ghost walks around, and turns our own swords into our own insides. (Quiet trumpets.)
+> Cato: Brave Titinius! Look how he's put a crown on dead Cassius!
+o|Lo|Look.
+w|Titinius' face is upward|If he were crying over the body, he'd be face down. Brutus understands before anyone says it.
+t|abroad|Around, outside.
+w|our own proper entrails|"Our very own guts."
+?|Is it really Caesar's ghost?|In 2.1 Brutus wished that he could kill Caesar's spirit and not hurt his body. He did it the other way around. The body's been dead for two and a half years, and the spirit's winning the war.
+@ 37
+> Brutus: Are there two other Romans alive like these? Goodbye, last of all the Romans! Rome will never be able to produce anyone equal to you. Friends, I owe this dead man more tears than you'll see me pay. I'll find time, Cassius, I'll find time. Come, then, and send his body to Thasos. We won't have the funeral in our camp, in case it makes the men lose heart. Come, Lucilius. Come, young Cato. Let's go to the field. Labeo and Flavius, move our armies forward. It's three o'clock. And, Romans, before night, we'll try our luck in a second fight. (They go.)
+w|breed thy fellow|"Produce anyone like you."
+j|I shall find time, Cassius|He says it twice. He can't cry now, because everybody's watching. We know that he won't find time.
+b|Thasos|An island near Philippi.
+o|discomfort|Discourage.
+t|battles|Armies.
+o|yet ere night|Before it's dark.
+?|How does he take it?|The same way that he took Portia's death: no tears, straight back to work. But this time it nearly gets out. "I shall find time, I shall find time" is a man holding a door shut.
+EXPLAIN|Cassius's men are losing. He sends his friend Titinius to see who some soldiers are, and he can't see well himself, so his slave watches and tells him that Titinius has been captured. Cassius is so miserable that he makes the slave kill him. But it was a mistake: those soldiers were friends, and they were cheering. Titinius comes back, finds him, and kills himself too.
+== 5.4
+WHERE|c|Another part of the field.
+WHO|Brutus's friends, still fighting. Lucilius does something clever.
+WANT|The enemy wants Brutus, dead or alive.
+BEFORE|It's the second fight, and it's going badly.
+@ 0-4
+> Trumpets for battle. Soldiers from both armies come in fighting, then Brutus, young Cato, Lucilius and others.
+> Brutus: Keep your heads up, fellow Romans! Oh, keep them up!
+> Cato: Who's so low that he wouldn't? Who'll come with me? I'll shout my name all over the field. I'm the son of Marcus Cato! An enemy to tyrants, and my country's friend. I'm the son of Marcus Cato!
+> Brutus: And I'm Brutus, Marcus Brutus, I am! Brutus, my country's friend. Know me for Brutus! (He goes. Young Cato is killed.)
+> Lucilius: Oh, young, noble Cato, are you down? Well, now you're dying as bravely as Titinius, and people can honor you as Cato's son.
+o|proclaim|Announce.
+b|son of Marcus Cato|He's Portia's brother. Her whole family has died fighting Caesar, or because of it.
+o|foe|Enemy.
+t|bastard|Somebody who isn't a true son of Rome.
+b|I am Brutus, Marcus Brutus|unsure In the first printing nobody's name is on this speech, and many editors give it to Lucilius, who's pretending to be Brutus. That makes the next part easier to follow.
+@ 5-9
+> First Soldier: Give up, or you'll die.
+> Lucilius: I only give up so that I can die. Here's enough money to make you kill me straight away. (He offers him money.) Kill Brutus, and be famous for it.
+> First Soldier: We mustn't. He's a noble prisoner!
+> Second Soldier: Make room! Tell Antony that Brutus has been taken.
+> First Soldier: I'll tell him. Here comes the general.
+t|Yield|Give up.
+t|straight|Right away.
+j|Kill Brutus|He isn't Brutus. He's pretending to be, so that they'll stop looking for the real one.
+@ 10-14
+> Antony comes in.
+> First Soldier: Brutus has been taken, Brutus has been taken, my lord.
+> Antony: Where is he?
+> Lucilius: He's safe, Antony. Brutus is quite safe. I can promise you that no enemy will ever take the noble Brutus alive. May the gods protect him from such a disgrace! When you do find him, alive or dead, you'll find him being like Brutus, like himself.
+> Antony: This isn't Brutus, friend. But I promise you, he's a prize that's worth just as much. Keep this man safe, and be very kind to him. I'd rather have men like this as my friends than as my enemies. Go on, and see whether Brutus is alive or dead, and bring us word in Octavius's tent about how everything has turned out. (They go.)
+w|or alive or dead|"Either alive or dead."
+w|like himself|"True to himself."
+t|chanced|Happened, turned out.
+?|What do you think of Antony now?|He's been a mourner, a trickster and a killer. Here he's been fooled, in front of his men, and he isn't even angry. He recognizes loyalty when he sees it. Shakespeare won't let you put him in one box.
+EXPLAIN|Brutus's side is losing. His friend Lucilius lets himself be captured, and says that he's Brutus, so that the real one can get away. Antony sees through it at once, and he's so impressed that he tells his men to look after him.
+== 5.5
+WHERE|c|Another part of the field.
+WHO|Brutus and the last few friends that he's got left.
+WANT|Brutus wants one of them to do him a terrible favor.
+BEFORE|The battle's lost.
+@ 0-7
+> Brutus comes in with Dardanius, Clitus, Strato and Volumnius.
+> Brutus: Come on, all that's left of my poor friends, rest on this rock.
+> Clitus: Statilius showed us the torch, but he hasn't come back, my lord. He's either been taken or killed.
+> Brutus: Sit down, Clitus. "Killed" is the word. It's in fashion. Listen, Clitus. (He whispers.)
+> Clitus: What, me, my lord? No, not for the whole world.
+> Brutus: Quiet, then. Not a word.
+> Clitus: I'd rather kill myself.
+> Brutus: Listen, Dardanius. (He whispers.)
+w|poor remains of friends|"The few friends who are left."
+b|show'd the torch-light|He'd gone to see whether their camp was safe, and signaled with a torch that it was.
+j|a deed in fashion|A dry little joke, from a man who's worn out. Everyone's doing it.
+?|What's he whispering?|You can't hear. You only see their faces. It's a very good piece of theater: you work it out from "not for all the world".
+@ 8-13
+> Dardanius: Should I do a thing like that?
+> Clitus: Oh, Dardanius!
+> Dardanius: Oh, Clitus!
+> Clitus: What terrible thing did Brutus ask you to do?
+> Dardanius: To kill him, Clitus. Look, he's thinking.
+> Clitus: Now that noble cup's so full of sadness that it's running over at his eyes.
+o|meditates|Is thinking deeply.
+p|noble vessel|A vessel's a cup or a jug. Brutus is crying at last.
+t|ill|Bad, evil.
+@ 14-18
+> Brutus: Come here, good Volumnius. Listen to me for a moment.
+> Volumnius: What is it, my lord?
+> Brutus: It's this, Volumnius. The ghost of Caesar has appeared to me at night, two separate times. Once at Sardis, and last night, here in the fields of Philippi. I know that my time has come.
+> Volumnius: No, my lord.
+> Brutus: Yes, I'm sure it has, Volumnius. You see how things are going, Volumnius. Our enemies have driven us to the edge of the pit. (Quiet trumpets.) It's better to jump in ourselves than to wait until they push us. Good Volumnius, you know that we two went to school together. For the sake of our old friendship, please hold the handle of my sword, while I run onto it.
+o|list|Listen.
+t|several|Separate.
+p|to the pit|A trap for wild animals, and also a grave.
+o|tarry|Wait.
+o|prithee|Beg you.
+w|Even for that our love of old|"For the sake of our old friendship."
+o|sword-hilts|The handle of the sword.
+?|Didn't he say that this was cowardly?|Yes, that very morning. But he also said that he'd never be led through Rome in chains. When it comes to it, the second thing's stronger. If this part's hard for you to read, that's all right. The play doesn't tell you that he's right. It shows you a man who can't see any other way out, when his friends keep telling him to run.
+@ 19-20
+> Volumnius: That's not a job for a friend, my lord. (The trumpets are still sounding.)
+> Clitus: Run, my lord, run! We can't stay here.
+j|That's not an office for a friend|That's three friends, and three refusals. It's the kindest thing that anybody does in the whole battle.
+@ 21
+> Brutus: Goodbye to you, and you, and you, Volumnius. Strato, you've been asleep all this time. Goodbye to you too, Strato. Fellow Romans, it makes my heart glad that in my whole life I've never found a man who wasn't true to me. I'll have more glory from losing today than Octavius and Mark Antony will get from winning like this. So goodbye, all of you. Brutus's tongue has nearly finished telling the story of his life. Night's hanging on my eyes. My bones want to rest. They've only worked to get to this hour. (Trumpets. Shouts of "Run, run, run!")
+o|attain unto|Reach, get.
+t|vile|Low, shameful.
+p|Night hangs upon mine eyes|Sleep, and death. He's hardly slept since the play began.
+j|I found no man but he was true to me|Is that so? Cassius lied to him, and forged the letters. He never found out.
+?|Is he lucky or blind?|He dies believing that nobody ever betrayed him. It's a beautiful thing to be able to say, and it isn't true. That was always his weakness. He thought that everyone was as honest as he was. It's also why people loved him.
+@ 22-25
+> Clitus: Run, my lord, run!
+> Brutus: Go! I'll follow. (Clitus, Dardanius and Volumnius go.) Please, Strato, stay with your master. You're a man whom people respect, and there's been some honor in your life. So hold my sword, and turn your face away, while I run onto it. Will you, Strato?
+> Strato: Give me your hand first. Goodbye, my lord.
+> Brutus: Goodbye, good Strato. (He runs onto his sword.) Caesar, rest now. I didn't kill you half as gladly as this. (He dies.)
+w|of a good respect|"With a good name."
+o|smatch|Taste.
+j|Give me your hand first|There've been a lot of handshakes in this play: the plotters', Antony's bloody ones. This one's just a servant who wants to say goodbye.
+w|now be still|"You can rest now." The ghost has got what it came for.
+?|Who's he talking to at the end?|Caesar. It isn't his wife, or his friends, or Rome. He loved him, and he killed him, and he's had him on his mind every day since. He says that he's happier to do this than he was to do that.
+@ 26-36
+> Trumpets. The fighting stops. Octavius, Antony, Messala, Lucilius and the army come in.
+> Octavius: Who's that man?
+> Messala: My master's servant. Strato, where's your master?
+> Strato: Free from the chains that you're in, Messala. The winners can only burn his body. Only Brutus beat Brutus, and nobody else gets any honor from his death.
+> Lucilius: That's how Brutus ought to be found. I thank you, Brutus, for proving that what I said was true.
+> Octavius: I'll take everyone who worked for Brutus into my service. Will you come and spend your time with me?
+> Strato: Yes, if Messala will recommend me to you.
+> Octavius: Do it, good Messala.
+> Messala: How did my master die, Strato?
+> Strato: I held the sword, and he ran onto it.
+> Messala: Then take him with you, Octavius. He did the last service for my master.
+o|bondage|Slavery. Messala's a prisoner.
+b|make a fire of him|Romans burned their dead.
+o|conquerors|Winners.
+t|entertain|Employ, take in.
+o|bestow|Spend.
+t|prefer|Recommend.
+t|latest|Last.
+@ 37
+> Antony: He was the noblest Roman of them all. All the plotters, except him, did what they did because they were jealous of great Caesar. He was the only one who joined them honestly, because he thought that it was for the good of everyone. He lived a gentle life. And everything was so well mixed in him that Nature could stand up and tell the whole world, "This was a man!"
+o|save only he|Except for him.
+t|envy|Jealousy, spite.
+b|the elements|People thought that everybody was made of earth, air, fire and water. If they were mixed just right, you were a perfect person.
+j|the noblest Roman of them all|"Brutus is an honourable man." When Antony said it in the Forum, he meant the opposite. Now he means it.
+?|Is he right?|Think about everything that Brutus did. He killed his friend. He got nearly every decision wrong. He was proud, and he let himself be used. And he's still the only one who never did a thing for himself. Can you be a good man and do something terrible? That's what the play's been asking you all along, and it doesn't answer.
+@ 38
+> Octavius: Let's treat him as his goodness deserves, with every respect, and a proper burial. Tonight his body will lie in my tent, with all the honor that a soldier should have. So tell the armies to rest, and let's go and share out the glories of this happy day. (They all go.)
+t|virtue|Goodness, worth.
+t|use|Treat.
+o|rites|Ceremonies.
+t|part|Share out.
+j|this happy day|He's standing among the bodies. "Happy" means "lucky". And look who gets the last word. Antony talks about Brutus. Octavius talks about who gets what.
+?|What happened next?|In real life, these two shared the world between them, and then they fought over it. Octavius won, and he ruled alone for more than forty years. He was called Caesar. Brutus killed one man so that Rome wouldn't have a king, and it got emperors for the next five hundred years.
+EXPLAIN|Brutus has lost. He asks three friends, one after another, to help him die, and they all refuse. At last his servant Strato holds the sword. His last words are to Caesar. Antony finds the body and says that he was the noblest Roman of them all, because he was the only one who did it for Rome and not out of jealousy. Then Octavius, who'll be the first emperor, goes off to share out the winnings.
