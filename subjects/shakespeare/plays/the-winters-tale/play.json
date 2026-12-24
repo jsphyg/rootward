@@ -1,0 +1,304 @@
+{
+ "title": "The Winter's Tale",
+ "slug": "the-winters-tale",
+ "src": "the-winters-tale",
+ "sp": [
+  [
+   "2.2",
+   3,
+   "Paulina"
+  ],
+  [
+   "2.2",
+   13,
+   "Paulina"
+  ],
+  [
+   "4.4",
+   198,
+   "Autolycus"
+  ],
+  [
+   "5.1",
+   39,
+   "Leontes"
+  ],
+  [
+   "5.2",
+   6,
+   "First Gentleman"
+  ],
+  [
+   "5.2",
+   9,
+   "Second Gentleman"
+  ],
+  [
+   "5.2",
+   25,
+   "Autolycus"
+  ]
+ ],
+ "fix": [
+  [
+   "1.2",
+   31,
+   6,
+   "we beat an acre",
+   "we heat an acre"
+  ],
+  [
+   "2.1",
+   32,
+   3,
+   "your bearts",
+   "your hearts"
+  ],
+  [
+   "3.1",
+   3,
+   2,
+   "surprised my sense.",
+   "surprised my sense,"
+  ],
+  [
+   "3.2",
+   15,
+   2,
+   "Apollos name",
+   "Apollo’s name"
+  ],
+  [
+   "4.4",
+   22,
+   14,
+   "Bight Phoebus",
+   "Bright Phoebus"
+  ],
+  [
+   "4.4",
+   45,
+   0,
+   "of an the colours",
+   "of all the colours"
+  ],
+  [
+   "4.4",
+   88,
+   0,
+   "to the orange",
+   "to the grange"
+  ],
+  [
+   "4.4",
+   162,
+   0,
+   "A cause more",
+   "A course more"
+  ],
+  [
+   "4.4",
+   237,
+   0,
+   "shall be be set",
+   "shall he be set"
+  ]
+ ],
+ "show": {
+  "Shepard": "Shepherd",
+  "Cleomenes Dion": "Cleomenes and Dion"
+ },
+ "names": [
+  "Everyone",
+  "All"
+ ],
+ "titles": {
+  "1.1": "Best friends for ever",
+  "1.2": "Too hot, too hot",
+  "2.1": "A sad tale's best for winter",
+  "2.2": "A baby in prison",
+  "2.3": "Paulina and the king",
+  "3.1": "Good air",
+  "3.2": "The trial",
+  "3.3": "Exit, pursued by a bear",
+  "4.1": "Time flies",
+  "4.2": "The prince keeps disappearing",
+  "4.3": "A thief on the road",
+  "4.4": "The sheep-shearing party",
+  "5.1": "Sixteen years later",
+  "5.2": "Like an old tale",
+  "5.3": "The statue"
+ },
+ "pitch": "A king decides, for no reason at all, that his wife's sleeping with his best friend. It takes him about an hour to wreck everything that he's got. Then sixteen years go by, and there's a party, and a thief, and a girl with flowers. It starts like Othello, and it turns into something that you've never seen before. It's also got a bear.",
+ "ask": "Can you ever put it right?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“heat” (1.2)",
+  "“your hearts” (2.1)",
+  "a comma (3.1)",
+  "“Apollo’s” (3.2)",
+  "“Bright”, “the”, “the”, “A” and “shall” (4.4)"
+ ],
+ "words": [
+  [
+   "issue",
+   "children, or how something ends"
+  ],
+  [
+   "heir",
+   "the person who'll be king next"
+  ],
+  [
+   "oracle",
+   "a message from a god"
+  ],
+  [
+   "honest",
+   "faithful to your husband or wife"
+  ],
+  [
+   "cuckold",
+   "a man whose wife cheats on him"
+  ],
+  [
+   "bastard",
+   "a child whose parents weren't married"
+  ],
+  [
+   "affection",
+   "strong feeling"
+  ],
+  [
+   "commission",
+   "permission, or an order"
+  ],
+  [
+   "visitation",
+   "a visit"
+  ],
+  [
+   "verily, sooth",
+   "truly"
+  ],
+  [
+   "moiety",
+   "half"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "mark",
+   "listen, notice"
+  ],
+  [
+   "wench",
+   "a girl"
+  ],
+  [
+   "swain",
+   "a country boy"
+  ],
+  [
+   "weeds",
+   "clothes"
+  ],
+  [
+   "fardel",
+   "a bundle"
+  ],
+  [
+   "character",
+   "handwriting"
+  ],
+  [
+   "dam",
+   "mother"
+  ],
+  [
+   "wanton",
+   "playful, or sexy"
+  ]
+ ],
+ "who": [
+  [
+   "Leontes",
+   "lee-ON-teez",
+   "The king of Sicilia. He's got everything, and he can't believe it."
+  ],
+  [
+   "Hermione",
+   "her-MY-oh-nee",
+   "His wife. She's funny and calm, and she's about to have a baby."
+  ],
+  [
+   "Mamillius",
+   "ma-MILL-ee-us",
+   "Their little boy."
+  ],
+  [
+   "Polixenes",
+   "po-LICK-suh-neez",
+   "The king of Bohemia, and Leontes's best friend since they were children."
+  ],
+  [
+   "Camillo",
+   "ka-MILL-oh",
+   "The adviser that everybody trusts."
+  ],
+  [
+   "Paulina",
+   "paw-LINE-uh",
+   "A lady of the court. She says what she thinks, to anybody."
+  ],
+  [
+   "Antigonus",
+   "an-TIG-oh-nus",
+   "Her husband. He's kind, and he does what he's told."
+  ],
+  [
+   "Cleomenes and Dion",
+   "klee-OM-uh-neez, DYE-on",
+   "The king's messengers to the god."
+  ],
+  [
+   "Time",
+   "",
+   "An old man with wings and an hourglass."
+  ],
+  [
+   "Perdita",
+   "PER-di-ta",
+   "A shepherd's daughter, or so she thinks."
+  ],
+  [
+   "Florizel",
+   "FLOR-i-zel",
+   "The prince of Bohemia. He calls himself Doricles when he's out."
+  ],
+  [
+   "The Shepherd and the Clown",
+   "",
+   "An old man and his son. \"Clown\" only means a countryman."
+  ],
+  [
+   "Autolycus",
+   "aw-TOL-i-kus",
+   "A thief who sings, and sells ribbons."
+  ],
+  [
+   "Mopsa and Dorcas",
+   "",
+   "Two farm girls who both like the Clown."
+  ]
+ ]
+}
