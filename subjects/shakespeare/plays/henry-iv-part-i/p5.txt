@@ -1,0 +1,178 @@
+== 5.1
+WHERE|d|The King’s camp near Shrewsbury.
+WHO|The king, with both his sons and his lords; Worcester, who's come to talk; and Falstaff, who's stuck near the front.
+WANT|Everybody says that they want peace.
+BEFORE|It's early morning, on the day of the battle. The rebels have sent Worcester to give the king their answer.
+@ 0-3
+> King: How bloody the sun looks, starting to come up over that bushy hill! The day looks pale because it's ill.
+> Prince: The south wind's playing the trumpet for it, and when it whistles in the leaves like that, it means that there's a storm coming, and a windy day.
+> King: Then let it be sad for whoever loses. Nothing looks bad to the ones who win.
+@ 4-9
+> King: Well, my Lord of Worcester! It isn't good that you and I should meet like this. You've tricked us, when we trusted you, and made us take off our comfortable clothes, and squash our old arms and legs into hard steel. This isn't good, my lord, this isn't good. What do you say? Will you undo this nasty knot of war that everybody hates? Will you move in that quiet circle again, where you gave a lovely, natural light, and stop being a burning meteor, that frightens everybody, and tells children who haven't been born yet that there's trouble on the way?
+> Worcester: Listen to me, my lord. As for me, I'd be quite happy to fill up the last bit of my life with quiet hours. I promise you, I didn't go looking for this fight.
+> King: You didn't go looking for it! Then how did it come?
+> Falstaff: Rebellion was lying in the road, and he found it.
+> Prince: Shh, chatterbox, shh!
+@ 10:0-15
+> Worcester: Your Majesty decided to stop looking kindly on me and all our family. But I've got to remind you, my lord, that we were your first friends, and your dearest. I broke my staff of office for you, in Richard's time, and I rode day and night to meet you on the road, and kiss your hand, when you weren't nearly as strong or as lucky as I was. It was me, and my brother, and his son who brought you home, and bravely faced all the dangers. You swore to us, at Doncaster, that you weren't planning anything against the country, and that you only wanted what had just come to you, Gaunt's place, and the dukedom of Lancaster.
+@ 10:16-41
+> Worcester: We swore to help you with that. But in no time luck came showering down on your head, and greatness flooded over you. There was our help, and the king being away, and all the wrongs of a wild time, and what you seemed to have suffered, and the winds that kept the king in that unlucky Irish war for so long that everybody in England thought that he was dead. You took your chance out of all that, and quickly let them talk you into grabbing all the power for yourself. You forgot your oath to us at Doncaster. We'd fed you, and you treated us like that rude baby, the young cuckoo, treats the sparrow. You took over our nest. You got so big on our food that though we loved you, we didn't dare to come near you, in case you swallowed us. We had to fly away quickly, to be safe, and raise this army. We're only fighting you with a weapon that you made yourself, by being unkind, and looking at us dangerously, and breaking every promise that you made us when you were starting out.
+@ 11
+> King: You've listed all these things, that's true, and had them read out in market squares and churches, to decorate rebellion's coat with some nice color, to please people who are always changing sides, and unhappy poor people, who stare and rub their hands when they hear that everything's going to be turned upside down. No rebellion's ever been short of watercolors like that to paint itself with, or of gloomy beggars, who are starving for a bit of chaos and confusion.
+@ 12
+> Prince: There are lots of men in both your armies who'll pay a high price for this meeting, if it comes to a fight. Tell your nephew that the Prince of Wales joins the whole world in praising Henry Percy. I swear by my hopes, if you leave out what he's doing now, I don't think that there's a braver gentleman alive today, or a more active one, or a bolder one, to brighten up our time with noble deeds. As for me, I'm ashamed to say it, but I've been a bad student of knighthood, and I hear that he thinks so too. But I'll say this in front of my father's Majesty. I'm happy to let him have the advantage of his great name. And to save the blood of both sides, I'll fight him, just the two of us, and we'll see who's lucky.
+@ 13
+> King: And, Prince of Wales, we'd dare to risk you, though there are a thousand reasons not to. No, good Worcester, no. We love our people. We even love the ones who've been led the wrong way onto your nephew's side. If they'll take our kind offer, then he, and they, and you, yes, every man, will be my friend again, and I'll be his. Tell your nephew that, and bring me word of what he'll do. But if he won't give in, we've got punishment waiting for you, and it'll do its job. So go. We don't want to be troubled with an answer now. It's a good offer. Think about it carefully.
+@ 14-15
+> Prince: I'd bet my life that they won't take it. Douglas and Hotspur together think that they can beat the whole world.
+> King: So everybody go back to your men. When we get their answer, we'll attack. And may God help us, because we're in the right!
+@ 16-19
+> Falstaff: Hal, if you see me down in the battle, stand over me, and protect me. That's what a friend does.
+> Prince: Only a giant could be that kind of friend to you. Say your prayers, and goodbye.
+> Falstaff: I wish that it was bedtime, Hal, and everything was all right.
+> Prince: Why, you owe God a death.
+@ 20
+> Falstaff: It isn't due yet. I'd hate to pay him before the day. Why should I be in such a hurry with somebody who hasn't asked me for it? Well, it doesn't matter. Honor pushes me on. Yes, but what if honor pushes me off when I go on? What then? Can honor put back a leg? No. Or an arm? No. Or take away the pain of a wound? No. So honor isn't any good at surgery, then? No. What is honor? A word. What's in that word "honor"? What is that "honor"? Air. That's a neat bill! Who's got it? The man who died on Wednesday. Can he feel it? No. Can he hear it? No. So you can't sense it, then? No, not if you're dead. But won't it live with people who are alive? No. Why not? Because they'll say bad things about you, and it can't stand that. So I don't want any of it. Honor's nothing but a painted sign on a coffin. And that's the end of my lesson.
+== 5.2
+WHERE|d|The rebel camp.
+WHO|Worcester and Vernon, coming back. Then Hotspur.
+WANT|Worcester wants to keep a secret.
+BEFORE|The king's just offered to forgive everybody, if they'll all go home.
+@ 0-3
+> Worcester: Oh, no, Sir Richard, my nephew mustn't know about the king's kind and generous offer.
+> Vernon: It'd be best if he did.
+> Worcester: Then we're all finished. It's impossible, it can't be true, that the king would keep his promise to love us. He'll always suspect us, and find a time to punish us for this by blaming us for something else. We'd have suspicious eyes on us for the rest of our lives. People trust a traitor like they trust a fox. However tame he is, and however well you look after him, and lock him up, he's got the wild tricks of his family in him. However we look, sad or happy, people will read it wrong. We'll be like oxen being fed in a stable. The better they treat us, the closer we are to being killed. They may forget what my nephew did. He's got the excuse of being young and hot-blooded, and a nickname that lets him get away with it: hare-brained Hotspur, who goes by his temper. Everything that he's done's going to come down on my head, and his father's. We taught him. He caught it from us, and we're where it all started, so we'll pay for all of it. So, good cousin, whatever happens, don't let Harry know about the king's offer.
+@ 4-10
+> Vernon: Say whatever you like, and I'll say that it's true. Here comes your nephew.
+> Hotspur: My uncle's back. Let my Lord of Westmoreland go. Uncle, what's the news?
+> Worcester: The king's going to fight you right away.
+> Douglas: Send Lord Westmoreland back with our challenge.
+> Hotspur: Lord Douglas, you go and tell him that.
+> Douglas: I will, and very happily.
+@ 11-15
+> Worcester: The king doesn't look as if he's got any mercy.
+> Hotspur: Did you beg for any? God forbid!
+> Worcester: I told him politely about our complaints, and about how he'd broken his oath. And he put that right by swearing now that he never broke it. He calls us rebels and traitors, and he's going to whip us for that hateful name with his proud army.
+> Douglas: Get your weapons, gentlemen! To arms! I've thrown a fine challenge in King Henry's teeth. Westmoreland, who was our hostage, took it. It's sure to bring him here quickly.
+@ 16-17
+> Worcester: The Prince of Wales stepped out in front of the king, nephew, and challenged you to fight him on your own.
+> Hotspur: Oh, I wish that it was only up to us, and that nobody had to be out of breath today except me and Harry Monmouth! Tell me, tell me, how did he say it? Did it sound as if he was sneering?
+@ 18
+> Vernon: No, I swear by my soul. I've never in my life heard a challenge given so modestly, unless it was a brother asking a brother to practice fighting with him. He gave you all the respect that a man can have. He praised you like a prince, and told us what you've done like a history book, and he kept on saying that praise wasn't good enough for you. And this suited him like a real prince: he talked about himself, and he blushed, and he told himself off for wasting his youth, so nicely that it was as if he was the teacher and the student at the same time. Then he stopped. But let me tell the world, if he lives through this hateful day, England's never had such a sweet hope, or one that people have got so wrong because he was wild.
+@ 19
+> Hotspur: Cousin, I think that you're in love with his foolishness. I've never heard of any prince who was such a wild man. But let him be whatever he likes. Before tonight I'm going to put my soldier's arms around him, and hug him until he shrinks. Arm yourselves, arm yourselves quickly! And friends, soldiers, companions, you'd better think for yourselves about what you've got to do. I haven't got the gift of talking, and I can't stir up your blood by persuading you.
+@ 20-24
+> Messenger: My lord, here are some letters for you.
+> Hotspur: I can't read them now. Oh, gentlemen, life's short! And if we spend that short time badly, it'd be too long, even if life rode on the hand of a clock, and was over at the end of an hour. If we live, we'll live to walk on kings. If we die, it's a brave death, when princes die with us! And as for our consciences, it's right to pick up a weapon, if you've got a good reason for it.
+> Messenger: My lord, get ready. The king's coming fast.
+@ 25
+> Hotspur: I'm glad that he's stopped me talking, because I'm no good at it. Only this: let every man do his best. And here I'm pulling out a sword, and I mean to stain its steel with the best blood that I can find, in the adventure of this dangerous day. Now, Esperance! Percy! And attack! Blow all the proud trumpets of war, and with that music let's all put our arms around each other. I'd bet heaven against earth that some of us will never be able to do that a second time.
+== 5.3
+WHERE|d|Plain between the camps.
+WHO|Sir Walter Blunt, dressed up as the king; Douglas, hunting for the king; and Falstaff, hunting for somewhere to sit down.
+WANT|Douglas wants to kill the king and finish it.
+BEFORE|The battle's started. Several of the king's friends are wearing his coat, so that the enemy can't tell which one's him.
+@ 0-5
+> Blunt: What's your name, you who keep getting in my way in this battle? What honor are you hoping to win from my head?
+> Douglas: My name's Douglas. And I'm following you around the battle because somebody told me that you're a king.
+> Blunt: They told you the truth.
+> Douglas: Lord Stafford paid a high price today for looking like you, because this sword finished him off in place of you, King Harry. And it'll do the same to you, unless you give yourself up to me as my prisoner.
+> Blunt: I wasn't born to give up, you proud Scot, and you'll find that I'm a king who'll get revenge for Lord Stafford's death.
+@ 6-13
+> Hotspur: Oh, Douglas, if you'd fought like this at Holmedon, I'd never have beaten a Scot.
+> Douglas: It's all over, we've won. The king's lying here dead.
+> Hotspur: Where?
+> Douglas: Here.
+> Hotspur: This, Douglas? No, I know this face very well. He was a brave knight, and his name was Blunt. He's dressed up like the king.
+> Douglas: Then may a fool go with your soul, wherever it's going! You borrowed a title, and you paid too much for it. Why did you tell me that you were a king?
+> Hotspur: The king's got a lot of men fighting in his coats.
+@ 14-15
+> Douglas: Now I swear by my sword, I'll kill all his coats. I'll murder his whole wardrobe, piece by piece, until I get to the king.
+> Hotspur: Up, and let's go! Our soldiers have got a good chance of winning.
+@ 16-17
+> Falstaff: I could get away without paying in London, but I'm scared of what I'd pay here. The only place that they mark it up here is on your head. Wait! Who are you? Sir Walter Blunt. There's honor for you! Nobody can call that empty! I'm as hot as melted lead, and as heavy too. God keep lead out of me! I don't need any more weight than my own guts. I've led my ragged men to a place where they got shot to pieces. Fewer than three of my hundred and fifty are left alive, and they'll be at the edge of town, begging, for the rest of their lives. But who's this?
+@ 18-22
+> Prince: What, are you standing around here doing nothing? Lend me your sword. There are lots of nobles lying stiff and cold under the feet of the enemy's horses, and nobody's got revenge for them yet. Please, lend me your sword.
+> Falstaff: Oh, Hal, please, let me get my breath back for a bit. Turk Gregory never fought like I have today. I've finished off Percy. I've made sure of him.
+> Prince: He's sure, all right. He's sure to kill you. Please, lend me your sword.
+> Falstaff: No, I swear to God, Hal, if Percy's alive, you can't have my sword. But take my pistol, if you like.
+@ 23-25
+> Prince: Give it to me. What, is it in its case?
+> Falstaff: Yes, Hal. It's hot, it's hot. There's something in there that'll bring down a city.
+> Prince: What, is this a time to joke and play around?
+@ 26
+> Falstaff: Well, if Percy's alive, I'll pierce him. If he comes my way, that's it. If he doesn't, and I go his way on purpose, let him make a steak out of me. I don't like that grinning honor that Sir Walter's got. Give me life. If I can save it, good. If not, honor comes without being asked, and that's the end of it.
+== 5.4
+WHERE|d|Another part of the field.
+WHO|The king and both his sons; Douglas; Hotspur; and Falstaff.
+WANT|The prince made his father a promise. Here's his chance.
+BEFORE|The battle's been going on all day. The prince is bleeding.
+@ 0-5
+> King: Please, Harry, go and rest. You're bleeding too much. Lord John of Lancaster, you go with him.
+> Lancaster: Not me, my lord, unless I'm bleeding too.
+> Prince: Please, your Majesty, go back to the front. If you stay back here, it'll frighten your friends.
+> King: I will. My Lord of Westmoreland, take him to his tent.
+> Westmoreland: Come on, my lord, I'll take you to your tent.
+@ 6-10
+> Prince: Take me, my lord? I don't need your help. God forbid that a little scratch should drive the Prince of Wales off a battlefield like this, where nobles are lying covered with blood, being walked on, and rebels are winning and butchering people!
+> Lancaster: We're resting too long. Come on, cousin Westmoreland, we've got work to do over there. For God's sake, come on.
+> Prince: By God, you've fooled me, Lancaster. I didn't think that you had so much spirit. I loved you as a brother before, John, but now I respect you like my own soul.
+> King: I saw him holding off Lord Percy, much harder than I'd have expected from such a young soldier.
+> Prince: Oh, this boy gives us all courage!
+@ 11-13
+> Douglas: Another king! They keep on growing, like the Hydra's heads. I'm Douglas, and I kill everybody who wears those colors. What are you, that you're pretending to be the king?
+> King: The king himself. And Douglas, I'm truly sorry that you've met so many of his shadows, and not the real king. I've got two boys looking for Percy and you all over the field. But since you've been lucky enough to run into me, I'll test you. So defend yourself.
+@ 14-15
+> Douglas: I'm afraid that you're another fake. And yet you really do behave like a king. But I'm sure that you're mine, whoever you are, and this is how I'll win you.
+> Prince: Lift up your head, you horrible Scot, or you'll probably never lift it up again! The spirits of brave Shirley, Stafford and Blunt are in my arms. It's the Prince of Wales who's threatening you, and he never makes a promise that he doesn't mean to pay. (Douglas runs away.) Cheer up, my lord. How's your Grace? Sir Nicholas Gawsey's sent for help, and so has Clifton. I'll go to Clifton right away.
+@ 16-19
+> King: Wait, and get your breath back. You've won back the good name that you'd lost, and by saving me like this you've shown that you care about my life.
+> Prince: Oh, God! People did me a terrible wrong if they ever said that I was waiting for you to die. If that was true, I could've left Douglas's arrogant hand over you. It would've finished you as quickly as all the poison in the world, and saved your son from doing the dirty work.
+> King: Go to Clifton. I'll go to Sir Nicholas Gawsey.
+@ 20-23
+> Hotspur: If I'm not wrong, you're Harry Monmouth.
+> Prince: You talk as if I'd say that it wasn't my name.
+> Hotspur: My name's Harry Percy.
+> Prince: Why, then I'm looking at a very brave rebel. I'm the Prince of Wales. And don't think, Percy, that you'll share any more glory with me. Two stars can't move in the same circle, and one England can't stand having two rulers, Harry Percy and the Prince of Wales.
+@ 24-28
+> Hotspur: And it won't, Harry, because the time's come for one of us to die. I wish to God that your name for fighting was as great as mine by now!
+> Prince: I'll make it greater before I leave you. And I'll cut off all the honors that are blooming on your helmet, to make a crown of flowers for my own head.
+> Hotspur: I can't stand your boasting any more.
+> Falstaff: Well done, Hal! Go on, Hal! Oh no, you won't find this a children's game, I can tell you!
+@ 29-30
+> Hotspur: Oh, Harry, you've robbed me of my youth! I can bear losing my life, that breaks so easily, better than losing those proud honors that you've won from me. They hurt my mind more than your sword hurts my body. But our thoughts depend on our life, and life's a fool that time laughs at. And time, that looks over the whole world, has to stop too. Oh, I could tell you the future, but the cold, earthy hand of death's on my tongue. No, Percy, you're dust, and food for...
+@ 31:0-14
+> Prince: For worms, brave Percy. Goodbye, great heart! Badly made ambition, how you've shrunk! When there was a spirit in this body, a kingdom was too small for it. But now two steps of the cheapest earth are enough. This earth that's holding you up, dead, isn't holding up any living man who's so brave. If you could hear me being polite, I wouldn't show how much I feel. But let me cover your torn face with my scarf. And I'll thank myself, for you, for doing this kind thing. Goodbye, and take your praise with you to heaven! Let your shame sleep with you in your grave, and not be written on your tombstone!
+@ 31:15-23
+> Prince: What, my old friend! Couldn't all that flesh keep a little life in? Poor Jack, goodbye! I could've spared a better man more easily than you. Oh, I'd miss you heavily, if I was much in love with foolishness! Death hasn't hit such a fat deer today, though he's hit lots of dearer ones in this bloody fight. I'll see you again soon, when they've cut you open. Until then, lie here in the blood, next to noble Percy.
+@ 32
+> Falstaff: Cut open! If you cut me open today, you can salt me, and eat me too, tomorrow. Good God, it was time to fake it, or that hot, violent Scot would've paid me off in full. Fake it? That's a lie. I'm no fake. If you die, you're a fake, because you're only a copy of a man, without a man's life in it. But if you fake dying, so that you can stay alive, you're no fake. You're the true, perfect picture of life itself. The better part of courage is being careful, and that better part's saved my life. Good God, I'm scared of this gunpowder Percy, though he's dead. What if he's faking it too, and gets up? I swear, I'm afraid that he'd be better at it than me. So I'll make sure of him. Yes, and I'll swear that I killed him. Why couldn't he get up, like I did? Only a pair of eyes could prove me wrong, and nobody can see me. So, boy, with a new wound in your leg, you come along with me.
+@ 33-36
+> Prince: Come on, brother John. That was a very brave first battle for you.
+> Lancaster: But wait! Who's this? Didn't you tell me that this fat man was dead?
+> Prince: I did. I saw him dead, not breathing, and bleeding on the ground. Are you alive? Or are our eyes playing tricks on us? Please, say something. We won't trust our eyes without our ears. You aren't what you look like.
+@ 37-39
+> Falstaff: No, that's certain, I'm not two men. But if I'm not Jack Falstaff, then I'm a rascal. There's Percy. If your father's going to honor me for it, good. If not, he can kill the next Percy himself. I'm expecting to be an earl or a duke, I can promise you.
+> Prince: Why, I killed Percy myself, and I saw you dead.
+> Falstaff: Did you? Lord, Lord, how people do lie! I'll give you this, I was down, and out of breath. And so was he. But we both got up at the same moment, and fought for a whole hour by Shrewsbury clock. If you believe me, good. If not, let the people who ought to reward courage have the sin on their own heads. I'll swear on my deathbed that I gave him this wound in his leg. If the man was alive, and said that it wasn't true, good God, I'd make him eat a piece of my sword.
+@ 40-42
+> Lancaster: That's the strangest story that I've ever heard.
+> Prince: This is the strangest fellow, brother John. (To Falstaff) Come on, carry your luggage nobly on your back. As for me, if a lie will do you any good, I'll cover it with gold, in the nicest words that I've got. The trumpet's sounding the retreat. We've won. Come on, brother, let's go to the highest part of the field, and see which of our friends are alive, and who's dead.
+> Falstaff: I'll follow, as they say, for a reward. If anybody rewards me, may God reward him! If I get great, I'll get smaller, because I'll clean myself out, and give up wine, and live a clean life, like a noble ought to.
+== 5.5
+WHERE|d|Another part of the field.
+WHO|The king and his sons, with their prisoners, Worcester and Vernon.
+WANT|The king wants to finish it. He can't, quite.
+BEFORE|Hotspur's dead, and his army's run away. The king's just found out that nobody ever told Hotspur about his offer of peace.
+@ 0-2
+> King: That's how rebellion always gets punished. Worcester, you wicked man! Didn't we send kindness, and a pardon, and words of love to all of you? And you turned what we offered upside down, and abused your nephew's trust? Three of our knights have been killed today, and a noble earl, and a lot of other people. They'd be alive now, if you'd carried honest messages between our armies, like a Christian.
+> Worcester: I did it to save myself. I'll take what's coming to me patiently, because it's falling on me, and I can't get out of its way.
+@ 3-4
+> King: Take Worcester away to be killed, and Vernon too. We'll think about the others. What's happening on the field?
+> Prince: When that noble Scot, Lord Douglas, saw that luck had turned against him, and noble Percy was dead, and all his men were running away in fear, he ran with the rest. He fell down a hill, and he was so badly bruised that the men who were chasing him caught him. Douglas is at my tent. And please, your Grace, may I decide what happens to him?
+@ 5-7
+> King: With all my heart.
+> Prince: Then, brother John of Lancaster, you can have the honor of doing this good thing. Go to Douglas, and let him go wherever he likes, free, with nothing to pay. We've felt how brave he is on our helmets today. It's taught us to value great deeds like that, even when it's our enemies who do them.
+> Lancaster: Thank you, your Grace, for this great kindness. I'll pass it on right away.
+@ 8
+> King: Then this is what's left. We'll split up our army. You, son John, and my cousin Westmoreland will go to York as fast as you can, to meet Northumberland and the Archbishop, Scroop. We hear that they're busy getting their weapons ready. You and I, son Harry, will go to Wales, to fight Glendower and the Earl of March. If rebellion meets another day like this one, it'll lose its power in this country. And since this business has gone so well, let's not stop until we've won back everything that's ours.

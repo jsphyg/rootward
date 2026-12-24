@@ -16,9 +16,13 @@ def flat(el):
 cl=lambda s:re.sub(r'\s+',' ',s.replace('\u2060','')).strip()
 def scene(sec):
     out=[]
+    nested={id(x) for td in sec.iter(X+'td') for x in td.iter(X+'tr')}   # a bill or list inside a speech
     for tr in sec.iter(X+'tr'):
+        if id(tr) in nested: continue
         a,b=tr.findall(X+'td');sp=[]
         blocks=list(b.iter(X+'p')) or [b]
+        if b.find('.//'+X+'table') is not None:
+            out.append({'who':cl(flat(a)),'lines':[cl('['+cl(flat(x)).strip('[]')+']') for x in b.findall(X+'p')]+[cl(' '.join(flat(y) for y in x)) for x in b.iter(X+'tr')]});continue
         for q in blocks:
             inl=lambda s:re.search('salutation|valediction|signature',s.get(T) or '')   # "Dear so-and-so" inside a prose letter isn't a verse line
             ls=[s for s in q if s.tag==X+'span' and not inl(s)]
