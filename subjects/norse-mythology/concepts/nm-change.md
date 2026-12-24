@@ -2,6 +2,7 @@
 id: nm-change
 title: How the old faith ended
 prereqs: [nm-sources]
+story: change
 big: Over several centuries the Norse lands turned Christian, sometimes by choice and sometimes by force.
 recap: Kings in Denmark, Norway and Sweden took up Christianity over time. In Iceland the assembly chose it around the year 1000 to keep the peace.
 check:

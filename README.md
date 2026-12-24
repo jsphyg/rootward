@@ -19,7 +19,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/greek-mythology/`: Greek Mythology. All 13 units are written (71 pages), with timelines, family trees, journey maps and a story-order game. The plan is `path.md`.
 - `subjects/macbeth/`: Macbeth with help, the whole play with a plain version and notes. Built by its own `source/build.py` and copied to `docs/macbeth/` during publication. See its `README.md`.
 - `subjects/shakespeare/`: the other annotated plays and the shelf page. Built by its own `publish.py` into `docs/shakespeare/` during publication. See its `README.md`.
-- `subjects/vocabulary-myths/`: Vocabulary Myths, 93 short stories that teach 508 SAT words, with a review quiz. Built by its own `source/build.sh` and copied to `docs/vocabulary-myths/` during publication. See its `README.md`.
+- `subjects/vocabulary-myths/`: Vocabulary Myths, 103 short stories that teach 524 SAT words, with a review quiz. Built by its own `source/build.sh` and copied to `docs/vocabulary-myths/` during publication. See its `README.md`.
 - `subjects/memorization/`: Memorization (34 pages).
 - `subjects/weather-book/`: The Weather Book, 20 chapters shown as a plain reader (not concept pages yet). Pick-up notes: `project/notes/weather-book.md`.
 - `calculus-concept-list.md`: the Calculus plan (44 pages). Each other subject keeps its plan in its own folder.

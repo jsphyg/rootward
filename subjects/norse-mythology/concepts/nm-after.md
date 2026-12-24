@@ -2,6 +2,7 @@
 id: nm-after
 title: The green world after
 prereqs: [nm-battle]
+story: after
 big: After the fire a new green earth rises, and some gods and two people survive.
 recap: The earth comes up again from the sea. Vidar, Vali, Thor's sons Modi and Magni, and the returned Baldr and Hod meet again. Two humans, Lif and Lifthrasir, survive and repeople the world.
 check:

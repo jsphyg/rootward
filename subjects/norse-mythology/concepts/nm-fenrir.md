@@ -2,6 +2,7 @@
 id: nm-fenrir
 title: The binding of Fenrir
 prereqs: [nm-children]
+story: fenrir
 big: The gods tie up the giant wolf with a magic ribbon, and Tyr pays for it with his hand.
 recap: Fenrir broke two great chains. Dwarfs made a thin ribbon called Gleipnir from impossible things. The wolf let them tie him only if a god put a hand in his mouth, and Tyr did.
 check:

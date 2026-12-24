@@ -2,6 +2,7 @@
 id: nm-battle
 title: The last battle
 prereqs: [nm-signs, nm-fenrir]
+story: battle
 big: Gods and giants meet on the plain of Vigrid, and most of the greatest die.
 recap: Heimdall blows his horn. Fenrir swallows Odin and Vidar avenges him. Thor kills the serpent and dies of its poison. Freyr falls to Surt, Tyr and the hound Garm kill each other, as do Heimdall and Loki. Surt burns the world.
 check:

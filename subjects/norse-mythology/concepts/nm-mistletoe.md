@@ -2,6 +2,7 @@
 id: nm-mistletoe
 title: The mistletoe dart
 prereqs: [nm-dreams, nm-loki]
+story: mistletoe
 big: Loki tricks blind Hod into throwing the one thing that can kill Baldr.
 recap: Loki learned Frigg's secret while disguised as an old woman. He put mistletoe into blind Hod's hand and guided the throw. Baldr fell, and was burned on his ship.
 check:
