@@ -1,0 +1,787 @@
+== 3.1
+WHERE|e|Before the castle.
+WHO|Cassio, with some musicians. A clown, who's one of Othello's servants. Then Iago and Emilia.
+WANT|Cassio wants to talk to Desdemona.
+BEFORE|It's the morning after. Cassio hasn't been to bed.
+@ 0-6
+> Cassio comes in with some musicians.
+> Cassio: Gentlemen, play here. I'll pay you for your trouble. Something short, and wish the general good morning. (Music.)
+> The clown comes in.
+> Clown: Why, gentlemen, have your instruments been to Naples? Is that why they talk through the nose like that?
+> First Musician: What, sir? What do you mean?
+> Clown: Are these wind instruments, please?
+> First Musician: Yes, sir, of course they are.
+b|play here|It was a custom to wake up a new bride and groom with music. He's trying to be charming.
+w|content your pains|"Pay you for your trouble."
+j|speak i' the nose|Naples was famous for a disease that you caught from sex, and it could eat away your nose. It's a dirty joke, before breakfast.
+j|wind-instruments|He's thinking of another kind of wind.
+@ 7-13
+> Clown: Oh, and there hangs a tail.
+> First Musician: Where does a tale hang, sir?
+> Clown: Why, sir, next to a lot of wind instruments that I know. But, gentlemen, here's some money for you. The general likes your music so much that he begs you, out of love, not to make any more noise with it.
+> First Musician: All right, sir, we won't.
+> Clown: If you've got any music that nobody can hear, go ahead. But as for hearing music, they say, the general isn't very fond of it.
+> First Musician: We haven't got any like that, sir.
+> Clown: Then put your pipes in your bag, because I'm going. Go, vanish into thin air, off you go! (The musicians go.)
+j|thereby hangs a tail|A tail hangs next to the "wind instrument" on an animal's behind. The musician thinks that he means a "tale", a story.
+j|music that may not be heard|"Play some silent music, please."
+j|the general does not greatly care|After last night, he's in no mood. Remember what Lorenzo says in The Merchant of Venice, about not trusting a man who has no music in him? Shakespeare keeps thinking about it.
+@ 14-18
+> Cassio: Do you hear, my honest friend?
+> Clown: No, I don't hear your honest friend. I hear you.
+> Cassio: Please, stop playing with words. Here's a little piece of gold for you. If the lady who looks after the general's wife is up and stirring, tell her that a man called Cassio would like a word with her. Will you do that?
+> Clown: She's stirring, sir. If she stirs over here, I'll see about telling her.
+> Cassio: Please do, my friend. (The clown goes.)
+o|quillets|Word games.
+b|the gentlewoman|He means Emilia, Iago's wife.
+t|stirring|Awake and out of bed. The clown pretends that it's what you do with a spoon.
+o|entreats|Begs.
+?|Why's there a clown here?|Nobody much likes this bit, and it often gets cut. But after a night like that, a few bad jokes give everybody a minute to breathe. You're going to need it. There isn't much more to laugh at.
+@ 19-24
+> Iago comes in.
+> Cassio: I'm glad to see you, Iago.
+> Iago: You haven't been to bed, then?
+> Cassio: Why, no. It was already day before we said goodbye. I've taken the liberty, Iago, of sending in to your wife. I want to ask her to get me in to see good Desdemona.
+> Iago: I'll send her to you right away. And I'll think of some way to get the Moor out of the way, so that you can talk more freely.
+> Cassio: Thank you so much. (Iago goes.) I've never known a man from my own city who was kinder or more honest.
+t|In happy time|"Just at the right moment."
+t|suit|Request.
+o|Procure|Get.
+t|presently|Right away.
+o|devise a mean|Think of a way.
+o|converse|Talk.
+j|kind and honest|He's helping Cassio to be alone with Desdemona. How kind!
+b|A Florentine|Cassio's from Florence. He means "even one of my own people".
+?|How many people have called Iago honest now?|Othello has, Cassio has, and soon Desdemona will. He's the man whom you go to when you're in trouble. Everybody's got a story about how he helped them. It'd be very hard to be the first person to say something against him.
+@ 25-29
+> Emilia comes in.
+> Emilia: Good morning, good lieutenant. I'm sorry about your trouble, but I'm sure that everything will be all right. The general and his wife are talking about it, and she's sticking up for you. The Moor says that the man you hurt is famous in Cyprus, and he's got important relatives, and that it made good sense to refuse you. But he swears that he loves you. He doesn't need anybody to beg him. He'll take the first safe chance that he gets to bring you back.
+> Cassio: All the same, please, if you think that it's right, or that it can be done, let me have a few words with Desdemona alone.
+> Emilia: Please, come in. I'll put you somewhere where you'll have time to say what's on your heart.
+> Cassio: I'm very grateful to you. (They go.)
+o|stoutly|Strongly.
+o|affinity|Family connections.
+o|wholesome|Healthy, good.
+o|protests|Swears.
+p|take the safest occasion by the front|Grab the chance as soon as it comes.
+t|advantage|A chance.
+o|discourse|Talk.
+o|bestow|Put.
+w|speak your bosom|"Say what's on your heart."
+?|Does Cassio need to do any of this?|No! That's what hurts. Emilia's just told him that Othello loves him, and he's planning to take him back as soon as it's safe. All he had to do was wait. But Iago told him to go to Desdemona, so he goes.
+EXPLAIN|Cassio brings some musicians to cheer up Othello, and a clown sends them away. Then he asks Emilia to get him in to see Desdemona. Emilia tells him that Othello was going to give him his job back anyway. He goes in to see Desdemona all the same.
+== 3.2
+WHERE|f|A room in the castle.
+WHO|Othello, Iago and some gentlemen.
+WANT|Othello's got work to do.
+BEFORE|Iago promised to get Othello out of the way for a while.
+@ 0-4
+> Othello, Iago and some gentlemen come in.
+> Othello: Give these letters to the ship's pilot, Iago, and have him give my respects to the senate. When you've done that, I'll be walking on the walls. Come to me there.
+> Iago: Right, my good lord, I'll do it.
+> Othello: Shall we go and see the defenses, gentlemen?
+> Gentlemen: We'll follow you, my lord. (They go.)
+t|works|The castle walls.
+t|Repair|Come.
+o|fortification|Walls and defenses.
+?|Why's this here?|Look at him. He's busy, he's calm, he's good at his job, and he's got letters to send. It takes twenty seconds. It's the last time that you'll see him like this.
+EXPLAIN|Othello sends some letters home, and goes to look at the castle walls. It's an ordinary morning.
+== 3.3
+WHERE|g|The garden of the castle.
+WHO|Desdemona and Cassio. Then Othello and Iago, alone together, for a long time.
+WANT|Desdemona wants to help a friend. Iago's going to use it.
+BEFORE|This is one of the greatest scenes that Shakespeare ever wrote. At the start of it, Othello's completely happy. Watch how it's done, one small step at a time.
+@ 0-7
+> Desdemona, Cassio and Emilia come in.
+> Desdemona: Don't worry, good Cassio. I'll do everything I can for you.
+> Emilia: Please do, madam. I know that my husband's as sad about it as if it had happened to him.
+> Desdemona: Oh, he's an honest man. Don't worry, Cassio, I'll make you and my husband as good friends as you were before.
+> Cassio: You're so kind, madam. Whatever happens to Michael Cassio, he'll never be anything but your loyal servant.
+> Desdemona: I know that. Thank you. You love my husband, and you've known him a long time. You can be sure that he won't keep away from you any longer than he has to, for good manners.
+> Cassio: Yes, but, lady, those good manners may last so long, or live on so little, or things may turn out in such a way, that with me gone and somebody else in my place, my general will forget how I loved him and worked for him.
+> Desdemona: Don't be afraid of that. Here, with Emilia listening, I promise you your job. Believe me, if I promise to be a friend, I do it to the last letter. My husband won't get any rest. I'll keep him awake until he's tame, and talk to him until he can't stand it. His bed will be like a school, and his table like a church confession. I'll mix Cassio's business into everything he does. So cheer up, Cassio. Your lawyer will die before she gives up your case.
+j|honest fellow|Even Desdemona says it.
+o|Bounteous|Generous.
+o|strangeness|Coldness.
+o|a polite distance|As far off as good sense needs.
+o|policy|Careful behavior.
+o|nice and waterish diet|Thin, weak food.
+o|supplied|Filled by someone else.
+o|warrant|Promise.
+p|watch him tame|You tamed a hawk by keeping it awake until it gave in. She's going to nag him until he says yes.
+t|board|Dinner table.
+o|shrift|Confession to a priest.
+o|intermingle|Mix in.
+o|solicitor|Lawyer.
+j|shall rather die|She says it with a smile, the way that people do. Shakespeare's put it there on purpose.
+?|Is she doing the right thing?|She's being a good friend. She's also very young, and very sure that everything can be fixed. She thinks that it's a small thing between friends, and she'll tease him until he laughs. It would have worked, too, if it wasn't for one man.
+@ 8-13
+> Emilia: Madam, here comes my lord.
+> Cassio: Madam, I'll say goodbye.
+> Desdemona: Why, stay, and hear me talk to him.
+> Cassio: Not now, madam. I feel terrible, and I wouldn't do myself any good.
+> Desdemona: Well, do what you think is best. (Cassio goes.)
+> Othello and Iago come in.
+o|ill at ease|Uncomfortable.
+o|Unfit|Not ready.
+o|discretion|Good sense.
+j|I'll take my leave|He's ashamed to face Othello. That's the only reason. But look at how it's going to seem, from the other end of the garden.
+@ 14-19
+> Iago: Huh! I don't like that.
+> Othello: What did you say?
+> Iago: Nothing, my lord. Or if... I don't know what.
+> Othello: Wasn't that Cassio who just left my wife?
+> Iago: Cassio, my lord! No, surely not. I can't believe that he'd sneak away and look so guilty, just because he saw you coming.
+> Othello: I do believe it was him.
+j|I like not that|Four little words, said half to himself. That's how it starts. He could have been talking about the weather.
+o|parted from|Left.
+j|steal away so guilty-like|He says that he can't believe it. And so he gets to say it. "Steal." "Guilty."
+?|Has Iago accused anyone of anything?|No. He's said that he can't believe something. If you want to make somebody think of a thing, tell them that it can't possibly be true.
+@ 20-27
+> Desdemona: Hello, my lord! I've been talking to a man who's got something to ask you. He's miserable because you're angry with him.
+> Othello: Whom do you mean?
+> Desdemona: Why, your lieutenant, Cassio. My good lord, if I've got any charm, or any power to move you, forgive him now. If he isn't a man who truly loves you, who did wrong by mistake and not on purpose, then I can't tell an honest face when I see one. Please, call him back.
+> Othello: Did he leave just now?
+> Desdemona: Yes, he did. He's so ashamed that he's left part of his sadness here with me, so that I can be sad with him. My love, call him back.
+> Othello: Not now, sweet Desdemona. Some other time.
+> Desdemona: But will it be soon?
+> Othello: Sooner, sweetheart, because of you.
+o|languishes|Is miserable.
+w|His present reconciliation take|"Make friends with him now."
+o|errs|Does wrong.
+t|cunning|On purpose, knowing it.
+j|I have no judgment in an honest face|She's right about Cassio's. She's wrong about somebody else's.
+o|sooth|Truly.
+o|hence|Away from here.
+@ 28-34
+> Desdemona: Will it be tonight at supper?
+> Othello: No, not tonight.
+> Desdemona: Tomorrow at dinner, then?
+> Othello: I won't be eating at home. I'm meeting the captains at the castle.
+> Desdemona: Why, then, tomorrow night. Or Tuesday morning. Tuesday noon, or night, or Wednesday morning! Please, say when, but don't let it be more than three days. Honestly, he's sorry. And to ordinary people like us, what he did, except that they say that in wartime you have to make an example of the best men, is hardly bad enough to get a private telling off. When shall he come? Tell me, Othello. I wonder what you could ever ask me that I'd refuse, or hang back over like that. What! Michael Cassio, who came along when you were courting me, and so many times, when I said something bad about you, he took your side! And I've got to work this hard to bring him back? Trust me, I could do a lot...
+> Othello: Please, no more. He can come when he likes. I won't refuse you anything.
+> Desdemona: Why, I'm not asking you for a present. It's as if I was begging you to wear your gloves, or eat good food, or keep warm, or asking you to do something nice for yourself. No, when I ask you for something that really tests your love, it'll be something heavy and difficult, and you'll be scared to say yes.
+o|penitent|Sorry.
+o|trespass|Offense.
+o|cheque|Telling off.
+o|mammering|Hesitating.
+o|dispraisingly|Badly.
+t|ta'en your part|Taken your side.
+o|boon|Favor, gift.
+t|sue|Beg.
+o|peculiar profit|Special benefit.
+o|poise|Weight.
+j|came a-wooing with you|So Cassio carried messages between them. She tells him that as a reason to trust him.
+?|Is this a fight?|No, it's a game, and they're both enjoying it. She teases, and he pretends to be tired of it, and then he gives in. "I will deny thee nothing." It's what a happy marriage sounds like. Iago's standing there, watching it, and he's working out how to use it.
+@ 35-39
+> Othello: I won't refuse you anything. So please, give me this. Leave me alone for a little while.
+> Desdemona: Would I refuse you? No. Goodbye, my lord.
+> Othello: Goodbye, my Desdemona. I'll come to you right away.
+> Desdemona: Come, Emilia. (to Othello) Do whatever you feel like. Whatever you are, I'll obey you. (Desdemona and Emilia go.)
+> Othello: You wonderful little thing! Damn my soul, but I do love you! And when I don't love you, the whole world will have fallen apart again.
+t|straight|Right away.
+o|fancies|Moods.
+t|wretch|It means "poor creature", but here it's a loving pet name.
+o|Perdition|Hell, damnation.
+j|Chaos is come again|"When I stop loving you, the world will end." He's smiling. It's a joke, and it's a promise.
+?|How does he feel right now?|He's completely in love. It's worth putting your finger on the page here. Now follow the conversation down, and see if you can find the place where it changes.
+@ 40-49
+> Iago: My noble lord...
+> Othello: What is it, Iago?
+> Iago: Did Michael Cassio know that you were in love, when you were courting my lady?
+> Othello: He did, from start to finish. Why do you ask?
+> Iago: Only to settle something that I was thinking. That's all.
+> Othello: Why, what were you thinking, Iago?
+> Iago: I didn't think that he knew her then.
+> Othello: Oh, yes. He carried messages between us very often.
+> Iago: Really!
+> Othello: Really! Yes, really. Do you see something in that? Isn't he honest?
+o|woo'd|Courted.
+o|acquainted|Known.
+o|oft|Often.
+j|Indeed!|One word. He says it with his eyebrows.
+o|discern'st|See.
+j|Is he not honest|Nobody had said that he wasn't. Othello's just asked the question himself.
+@ 50-55
+> Iago: Honest, my lord!
+> Othello: Honest! Yes, honest.
+> Iago: My lord, for all I know.
+> Othello: What do you think?
+> Iago: Think, my lord!
+> Othello: "Think, my lord!" My God, he's echoing me, as if there was some monster in his mind that's too ugly to show. You mean something. I heard you say just now that you didn't like it, when Cassio left my wife. What didn't you like? And when I told you that he knew my secrets, the whole time that I was courting her, you said, "Really!" And you frowned, and your forehead wrinkled up like a purse, as if you'd shut some horrible idea in your brain. If you love me, show me what you're thinking.
+o|hideous|Horribly ugly.
+o|of my counsel|In on my secrets.
+o|contract and purse|Wrinkle up, like a purse with its strings pulled.
+o|conceit|Idea.
+j|he echoes me|He's worked out exactly what Iago's doing. "He just keeps repeating what I say." And it still works.
+?|Who's doing the talking?|Count the words. Iago's said almost nothing. "Honest, my lord!" "Think, my lord!" He leaves holes in the conversation, and Othello falls into them. He's building the monster himself, out of silence.
+@ 56-65
+> Iago: My lord, you know that I love you.
+> Othello: I think that you do. And because I know that you're full of love and honesty, and that you weigh your words before you let them out, these pauses of yours scare me all the more. In a disloyal crook, that's just a trick that they all use. But in a fair man, they're secret signs, coming from a heart that can't control its feelings.
+> Iago: As for Michael Cassio, I dare to swear that I think he's honest.
+> Othello: I think so too.
+> Iago: Men should be what they look like. If they aren't, I wish that they didn't look like men at all!
+> Othello: Sure, men should be what they look like.
+> Iago: Why, then, I think that Cassio's an honest man.
+> Othello: No, there's more to this. Please, tell me what you're thinking, just as it comes to you, and give your worst thoughts the worst words.
+> Iago: My good lord, forgive me. I've got to do my duty, but I don't have to do what even slaves don't have to. Say what I'm thinking? Why, what if it's filthy, and false? Where's the palace where dirty things don't get in sometimes? Who's got a heart so clean that some nasty ideas don't come and sit down in court there next to the good ones?
+> Othello: You're plotting against your friend, Iago, if you think that he's been wronged, and you don't let him hear what you think.
+t|stops|Pauses.
+o|close delations|Secret accusations.
+j|Men should be what they seem|This is the man who said, "I am not what I am."
+o|ruminate|Think it over, like a cow chewing.
+o|apprehensions|Ideas.
+o|Keep leets and law-days|Hold court. He means that bad thoughts sit down beside good ones.
+o|meditations|Thoughts.
+j|tricks of custom|He's describing Iago, without knowing it. "A crook would do this as a trick. But you're honest."
+?|What words keep coming back?|"Honest." "Think." "Love." They pass them back and forth like a ball, and each time that a word comes back it's a little dirtier. By the end of the scene, "honest" means nothing at all.
+@ 66-71
+> Iago: I beg you, maybe I'm guessing wrong, and I admit that it's a curse in me to go looking for wrongs, and my jealousy often sees faults that aren't there. So please, be wise, and don't pay any attention to somebody who imagines things so badly. Don't build yourself trouble out of the scattered, uncertain things that I notice. It wouldn't be good for your peace of mind, or for my being a man, or honest, or wise, to let you know what I'm thinking.
+> Othello: What do you mean?
+> Iago: A good name, in a man or a woman, my dear lord, is the most precious jewel that their soul's got. If somebody steals my purse, he steals trash. It's something, and it's nothing. It was mine, it's his, and it's belonged to thousands of people. But if he steals my good name from me, he robs me of something that doesn't make him rich, and it makes me truly poor.
+> Othello: By God, I'll know what you're thinking!
+> Iago: You couldn't, if my heart was in your hand. And you won't, while it's in my care.
+> Othello: Ha!
+o|perchance|Perhaps.
+t|vicious|Wrong.
+o|imperfectly conceits|Imagines badly.
+o|observance|Noticing.
+t|immediate|Closest, most precious.
+j|Who steals my purse steals trash|It's one of the most famous speeches about honor ever written. And yesterday he told Cassio that a good name was worth nothing. He'll say anything, to anybody.
+o|filches|Steals.
+j|it is my nature's plague|He tells Othello, "I'm a suspicious man, and I make things up. Don't listen to me." It's completely true.
+o|whilst|While.
+o|custody|Care.
+@ 72-74
+> Iago: Oh, watch out for jealousy, my lord! It's the green-eyed monster that plays with the food that it eats. A man whose wife's cheating can be perfectly happy, if he knows it, and he doesn't love her. But oh, what hellish minutes a man counts, when he's crazy about her, and he isn't sure! He suspects her, and he still loves her so much!
+> Othello: Oh, how awful!
+> Iago: If you're poor, and you're happy with it, you're rich enough. But all the riches in the world are as poor as winter to a man who's always afraid of being poor. Good God, keep the souls of all my family safe from jealousy!
+p|green-eyed monster|Jealousy's like a cat, playing with the mouse before it eats it. People still say "green-eyed monster", and it comes from here.
+t|mock|Play with, torment.
+o|cuckold|A man whose wife sleeps with somebody else.
+o|bliss|Perfect happiness.
+o|tells he o'er|He counts.
+o|dotes|Loves madly.
+o|fineless|Endless.
+o|tribe|Family.
+j|beware, my lord, of jealousy|Othello hadn't said a word about being jealous. Now somebody's put the word in front of him. It's like saying, "Don't think about elephants."
+@ 75
+> Othello: Why, what's all this? Do you think that I'd live a life of jealousy, and have new suspicions with every change of the moon? No! Once I'm in doubt, I settle it, once and for all. You can swap me for a goat, if I ever let my soul get busy with blown-up, flyblown guesses like the ones that you're talking about. It doesn't make me jealous to hear that my wife's beautiful, that she eats well, loves company, talks freely, sings, plays and dances well. When a woman's good, those things make her even better. And I'm not going to have the smallest fear that she'll cheat, just because I'm not much to look at. She had eyes, and she chose me. No, Iago. I'll see before I doubt. When I doubt, I'll get proof. And when I've got proof, there's only one thing to do: get rid of love, or get rid of jealousy, right away!
+t|resolved|Sure, settled.
+o|exsufflicate and blown surmises|Blown-up, flyblown guesses.
+o|inference|What you're suggesting.
+t|revolt|Being unfaithful.
+j|For she had eyes, and chose me|It's the best answer that there is. If he'd hold on to it, the play would stop right here.
+j|I'll see before I doubt|He thinks like a soldier. You find out, you decide, you act. It works with ships. And notice that he can't bear to be in doubt, not even for a day.
+?|Is he safe?|It sounds like it. It's a sensible, generous speech. But look at the last line. He's already talking about proof, and about what he'd do. Five minutes ago he'd never thought about it in his life.
+@ 76-79
+> Iago: I'm glad of that, because now I can show you my love and duty more openly. So here it is, because I owe it to you. I'm not talking about proof yet. Watch your wife. Look at her carefully when she's with Cassio. Keep your eyes like this, not jealous, but not too trusting either. I don't want your generous, noble nature to be tricked because you're so good. Watch out. I know what people are like in my country. In Venice, wives let God see the tricks that they wouldn't dare to show their husbands. Their idea of a good conscience isn't not doing it. It's not getting caught.
+> Othello: Is that what you think?
+> Iago: She lied to her father when she married you. And when she seemed to shake, and be afraid of how you looked, that was when she loved you most.
+> Othello: Yes, she did.
+o|franker|More open.
+t|secure|Too trusting, careless.
+o|self-bounty|Your own goodness.
+j|I know our country disposition well|This is very clever. Othello isn't from Venice. He's an outsider, and he's only been married for a few days. "You wouldn't know this, but our women are all like that." How can he argue?
+j|She did deceive her father|Brabantio's last words. Iago's been saving them up.
+j|And so she did|Three quiet words. He's just agreed with him. That might be the moment.
+@ 80-88
+> Iago: Well, there you are, then. She was so young, and she could put on such an act, and sew up her father's eyes so tight, that he thought it was witchcraft! But I shouldn't have said that. I humbly beg you to forgive me, for loving you too much.
+> Othello: I'm in your debt for ever.
+> Iago: I can see that this has upset you a little.
+> Othello: Not at all, not at all.
+> Iago: Honestly, I'm afraid that it has. I hope that you'll remember that what I've said comes from love. But I can see that you're upset. Please, don't stretch what I've said to mean anything worse or bigger than suspicion.
+> Othello: I won't.
+> Iago: If you did, my lord, my words would lead to something horrible that I never meant. Cassio's my good friend... My lord, I can see that you're upset.
+> Othello: No, not very upset. I'm sure that Desdemona's honest.
+> Iago: May she always be! And may you always think so!
+t|seeming|False show.
+p|seal her father's eyes up|When you trained a hawk, you sewed its eyelids shut.
+w|close as oak|"As tight as the grain in oak."
+j|For too much loving you|He's apologizing for being too good a friend.
+o|dash'd|Knocked down.
+o|jot|Tiny bit.
+t|moved|Upset.
+t|strain|Stretch.
+o|grosser issues|Worse conclusions.
+t|success|Result.
+j|long live you to think so|Listen to that one. "I hope that you can go on believing it." It's a knife with a bow on it.
+?|What does "bound" mean?|It means "grateful". It also means "tied up". He's right both ways, and he only knows one of them.
+@ 89-92
+> Othello: And yet, how nature can wander away from itself...
+> Iago: Yes, that's the point! To be honest with you, she wasn't interested in any of the men who were suggested to her, from her own country, with her own color of skin, and her own rank, when everything in nature goes that way. Ugh! You can smell something rotten in a wish like that, something twisted, something unnatural. But forgive me. I'm not talking about her exactly. Though I am afraid that her desires may come back to her better judgment, and she may start to compare you with the men of her own country, and maybe she'll be sorry.
+> Othello: Goodbye, goodbye. If you see any more, let me know more. Get your wife to watch. Leave me, Iago.
+> Iago: (going) My lord, I'll say goodbye.
+j|nature erring from itself|That's what Brabantio said in court, almost word for word. Now Othello's saying it about himself: "Maybe it isn't natural to love me."
+o|affect|Like.
+o|clime|Country.
+o|complexion|Skin color.
+o|degree|Rank.
+t|will|Desire, lust.
+o|rank|Stinking.
+o|disproportion|Something out of shape.
+o|recoiling|Coming back.
+o|fall to match|Start to compare.
+t|happily|Perhaps.
+o|repent|Be sorry.
+?|What did Iago just say to his face?|"There must be something sick about a white woman who'd want you." He said it straight out, to a general, and Othello thanked him. It worked because everybody's been saying it since the first scene, and somewhere deep down, a part of Othello had always been afraid of it. That's what racism does in this play. Iago doesn't need to invent it. He just has to touch it.
+@ 93-96
+> Othello: Why did I get married? This honest man must see and know more, much more, than he's telling me.
+> Iago: (coming back) My lord, I wish that I could get you to stop thinking about this. Leave it to time. It's right that Cassio should have his job back, because he does it very well. But if you hold him off for a while, you'll get to see what he's like, and how he works. Notice whether your lady pushes hard for you to take him back. You'll be able to tell a lot from that. Meanwhile, just think that I worry too much, and I'm afraid that I do. And believe that she's innocent, I beg you.
+> Othello: Don't worry. I can control myself.
+> Iago: I'll say goodbye once more. (He goes.)
+o|unfolds|Tells.
+o|scan|Think about.
+o|perceive|See.
+w|strain his entertainment|"Push for him to be taken back."
+o|vehement|Strong.
+o|importunity|Begging.
+j|Much will be seen in that|He knows exactly how hard she'll push. He set it up.
+t|free|Innocent.
+t|government|Self-control.
+j|Why did I marry|It took about ten minutes.
+?|What would you say to him, if you could?|"Ask her!" People in the audience have really shouted things at the stage during this scene. There's a story about a man who stood up and yelled at Iago. You know something that he needs to know, and you can't tell him.
+@ 97:0-9
+> Othello: This man's tremendously honest, and he understands all about what people are like. If I find out that she's gone wild, I'll let her go, even if the strings that hold her are my own heartstrings. I'll whistle her off, and let her fly with the wind, and look after herself. Maybe it's because I'm black, and I haven't got the smooth way of talking that ladies' men have, or because I'm getting a little old, though not very old... She's gone. I've been tricked.
+j|exceeding honesty|Yes, there it is.
+p|haggard|A wild hawk. He's thinking of her as a hunting bird that won't come back.
+o|jesses|The straps on a hawk's legs.
+p|whistle her off|Send her away, as you'd let a useless hawk go.
+o|Haply|Perhaps.
+j|for I am black|He's hardly ever mentioned it. Everybody else has. Now it's inside his head, and it comes first on the list.
+o|chamberers|Ladies' men.
+o|vale of years|Old age. A vale's a valley, going down.
+j|She's gone|"Maybe", "maybe", and then "She's gone." There's no proof of anything. He's walked straight past "maybe".
+@ 97:10-19
+> Othello: And all that I can do is hate her. Oh, the curse of marriage! We can say that these delicate creatures are ours, but not what they want! I'd rather be a toad, and live on the damp air in a dungeon, than keep a corner of something that I love for other people to use. But it's the curse of great men. They've got it worse than ordinary people. You can't escape it, any more than death. We're doomed to wear horns from the moment that we're born. Here comes Desdemona.
+o|loathe|Hate.
+t|appetites|Desires.
+o|vapour|Damp air.
+j|keep a corner in the thing I love|She's a "thing" now, and it's all about who gets to use her.
+o|Prerogatived|Lucky, privileged.
+o|unshunnable|That you can't escape.
+b|forked plague|People said that a man whose wife cheated grew horns on his head. It's an old joke, and he isn't laughing.
+t|quicken|Start to live, in the womb.
+@ 98-106
+> Desdemona and Emilia come back.
+> Othello: If she's false, oh, then heaven's making fun of itself! I won't believe it.
+> Desdemona: Hello, my dear Othello! Your dinner's ready, and the noble people of the island, whom you've invited, are waiting for you.
+> Othello: It's my fault.
+> Desdemona: Why are you talking so quietly? Aren't you well?
+> Othello: I've got a pain here in my forehead.
+> Desdemona: Why, that's from not sleeping. It'll go away. Let me tie this around it tightly, and it'll be better within an hour.
+> Othello: Your handkerchief's too small. (He pushes the handkerchief away, and it falls.) Leave it alone. Come on, I'll go in with you.
+> Desdemona: I'm very sorry that you're not well. (Othello and Desdemona go.)
+t|generous|Noble.
+o|attend|Wait for.
+j|a pain upon my forehead|Where the horns would grow. She thinks that it's a headache.
+t|watching|Staying awake.
+t|napkin|Handkerchief.
+j|I'll not believe't|One look at her, and he can't believe it. That's how close it is.
+?|What's just happened to the handkerchief?|She takes it out because she loves him, and she wants to make his head better. He pushes it away, and it drops, and neither of them picks it up. They're too busy worrying about each other. Everything that follows hangs on that.
+@ 107
+> Emilia: I'm glad I've found this handkerchief. It was the first present that the Moor ever gave her. My strange husband's asked me to steal it a hundred times. But she loves it so much, because he made her swear that she'd always keep it, that she has it with her all the time, to kiss it and talk to it. I'll get the pattern copied, and give it to Iago. What he's going to do with it, God knows. I don't. I only want to please him.
+o|remembrance|Present, keepsake.
+o|wayward|Odd, moody.
+o|token|Love present.
+o|conjured|Made her swear.
+o|evermore|Always.
+w|have the work ta'en out|"Have the pattern copied."
+j|I nothing but to please his fantasy|She knows that it's wrong. She knows that he's odd about it. She does it anyway, because just once she'd like him to be nice to her.
+@ 108-121
+> Iago comes back.
+> Iago: Well! What are you doing here by yourself?
+> Emilia: Don't scold me. I've got a thing for you.
+> Iago: A thing for me? It's a common thing...
+> Emilia: What!
+> Iago: To have a silly wife.
+> Emilia: Oh, is that all? What will you give me now for that handkerchief?
+> Iago: What handkerchief?
+> Emilia: What handkerchief! Why, the one that the Moor first gave to Desdemona, that you've told me to steal so often.
+> Iago: Have you stolen it from her?
+> Emilia: No, honestly. She dropped it by accident, and luckily I was here, and I picked it up. Look, here it is.
+> Iago: Good girl! Give it to me.
+> Emilia: What are you going to do with it, that you've been so keen on having me steal it?
+> Iago: (grabbing it) Why, what's that to you?
+j|it is a common thing|"Thing" was slang for a woman's private parts. He's calling his wife a whore, and then he pretends that he meant something else.
+o|chide|Scold.
+o|negligence|Carelessness.
+o|to the advantage|Luckily.
+o|wench|Girl.
+o|earnest|Eager.
+?|What's their marriage like?|You find out in about thirty seconds. He insults her as soon as he sees her. She's got something that he wants, so for once she's got a little power, and she plays with it. Then he grabs it out of her hand. "What's that to you?" Compare it with the handkerchief that Desdemona kisses.
+@ 122-123
+> Emilia: If you don't need it for something important, give it back to me. Poor lady, she'll go crazy when she finds that she hasn't got it.
+> Iago: Don't tell anybody that you know about it. I've got a use for it. Go, leave me. (Emilia goes.) I'll drop this handkerchief in Cassio's rooms, and let him find it. To a jealous man, little things as light as air are as strong as proof from the Bible. This may do something. The Moor's changing already from my poison. Dangerous ideas are like poisons. At first you hardly notice the bad taste, but once they've worked on the blood a little, they burn like sulfur mines. I told you so! Look, here he comes!
+o|import|Importance.
+o|Be not acknown|Don't admit that you know.
+o|confirmations|Proofs.
+b|holy writ|The Bible.
+j|Trifles light as air|It's a square of cloth. He's going to hang a whole murder case on it.
+t|conceits|Ideas.
+o|distaste|Taste bad.
+p|the mines of Sulphur|Sulfur burns, and it stinks, and it's very hard to put out. Hell was supposed to be full of it.
+@ 124-131
+> Othello comes back.
+> Iago: Not poppies, or mandrake, or all the sleeping potions in the world, will ever give you back the sweet sleep that you had yesterday.
+> Othello: Ha! Ha! She's false to me!
+> Iago: Why, what's this, general? No more of that.
+> Othello: Go away! Get out! You've put me on the rack! I swear, it's better to be cheated a lot than to know just a little about it.
+> Iago: What, my lord?
+> Othello: What did I feel of the hours that she stole to be with him? I didn't see it, I didn't think it, it didn't hurt me. I slept well the next night, I was free and happy. I didn't find Cassio's kisses on her lips. If a man's been robbed, and he doesn't miss what's gone, don't tell him, and he hasn't been robbed at all.
+> Iago: I'm sorry to hear this.
+b|mandragora|Mandrake, a plant that makes you sleep. So do poppies.
+t|owedst|Had, owned.
+j|that sweet sleep|He's just ruined a man, and he says something this beautiful about it.
+o|Avaunt|"Go away!" You said it to devils.
+b|the rack|A torture machine that stretched your body.
+t|abused|Cheated.
+o|wanting|Missing.
+j|Cassio's kisses on her lips|He's imagining it now, in pictures. It's as real to him as if he'd seen it.
+?|Is Iago sorry for him?|It's beautiful enough to make you wonder. He sounds like a doctor who's sad about a patient. But he's admiring his own work. He's looking at a man who'll never sleep properly again, and thinking, "I did that."
+@ 132
+> Othello: I'd have been happy if the whole army, down to the ditch diggers, had tasted her sweet body, as long as I hadn't known. Oh, now, for ever, goodbye to my peace of mind! Goodbye to happiness! Goodbye to the soldiers with feathers in their hats, and the great wars that turn ambition into something good! Oh, goodbye! Goodbye to the neighing horse, and the shrill trumpet, the drum that lifts your heart, the whistling fife, the king's flag, and all the glory, the pride, the show and the ceremony of war! And you deadly cannons, whose rough throats copy the awful thunder of God, goodbye! Othello's work is over!
+o|Pioners|The lowest soldiers, who dug ditches.
+o|tranquil|Peaceful.
+o|plumed|With feathers.
+o|steed|Horse.
+o|trump|Trumpet.
+o|fife|Small flute for marching.
+o|pomp and circumstance|Show and ceremony.
+t|mortal|Deadly.
+o|engines|Machines. He means cannons.
+o|clamours|Noise.
+o|occupation|Job, life's work.
+?|Why's he saying goodbye to the army?|It doesn't seem to make sense. Nobody's fired him. But he hung his whole life on her. He was a soldier with no home, and then somebody loved him. If that was a lie, then he doesn't know who he is any more. He says "farewell" six or seven times. And he talks about "Othello" as if he's somebody who's died.
+@ 133-138
+> Iago: Is it possible, my lord?
+> Othello: (grabbing him) You villain, you'd better prove that my love's a whore! You'd better be sure! Give me proof that I can see with my own eyes, or I swear on my immortal soul, you'd have been better off born a dog than have to face me when I'm angry!
+> Iago: Has it come to this?
+> Othello: Make me see it! Or at least prove it so well that there isn't a hook or a loop left to hang a doubt on! Or God help you!
+> Iago: My noble lord...
+> Othello: If you're telling lies about her, and torturing me, don't ever pray again. Give up all pity. Pile horror on top of horror. Do things that make heaven cry, and the whole earth stare. Because you can't do anything that'll damn you more than that!
+o|wrath|Anger.
+o|probation|Proof.
+p|no hinge nor loop|Nothing to hang a doubt on.
+o|woe upon|"God help."
+o|slander|Tell lies about.
+t|remorse|Pity.
+o|accumulate|Pile up.
+j|give me the ocular proof|For one minute, he's got it right. He's got his hands on the right man, and he's asking the right question: "Where's your proof?" Watch how Iago gets out of it.
+@ 139-144
+> Iago: Oh, God, forgive me! Are you a man? Have you got a soul, or any sense? Goodbye, I'll give up my job. Oh, I'm a miserable fool, who's lived to see my honesty turned into a crime! Oh, what a monstrous world! Listen, listen, world: it isn't safe to be straight and honest! Thank you for the lesson. From now on I'll never love a friend, since love gets you into such trouble.
+> Othello: No, stay. You should be honest.
+> Iago: I should be smart. Honesty's a fool, and it loses the thing that it works for.
+> Othello: My God, I think that my wife's honest, and I think that she isn't. I think that you're right, and I think that you aren't. I've got to have some proof. Her name was as fresh and clean as the moon goddess's face, and now it's as dirty and black as my own. If there are ropes, or knives, or poison, or fire, or rivers to drown in, I won't put up with it! I wish that I could be sure!
+> Iago: I see, sir, that you're eaten up with feeling. I'm sorry that I ever mentioned it. You want to be sure?
+> Othello: Want to! No, I will be!
+j|O monstrous world!|He acts hurt. He was about to be strangled for lying, and he storms off because he's too honest for this world. And Othello says, "No, stay."
+o|sith|Since.
+o|offence|Harm.
+b|Dian|Diana, the goddess of the moon and of young girls who don't marry.
+j|begrimed and black|He's using his own skin as a word for dirt. A few days ago he said that his parts, his title and his perfect soul would speak for him.
+o|repent me|Am sorry.
+t|satisfied|Certain. Iago's going to twist it into another meaning in a second.
+?|What can't he stand?|"I think my wife be honest and think she is not." Most people live with not knowing things. He can't. It's the not knowing that's killing him, and he'd rather have the worst answer than no answer at all.
+?|When could Othello have got out of this?|Three or four times, just in this scene. He could have thrown Iago out when he had him by the throat. He could have said, "Fetch Cassio, and say it to his face." Every time, Iago looks hurt, or walks off, and Othello calls him back.
+@ 145-148
+> Iago: And you can be. But how? How do you want to be sure, my lord? Do you want to stand there with your mouth open, and watch while he's on top of her?
+> Othello: Death and damnation! Oh!
+> Iago: It'd be very hard work, I think, to get them to let you watch. Damn them, if any human eyes ever see them in bed except their own! So what, then? How, then? What can I say? How can you be sure? You can't possibly see it, not if they were as randy as goats, as hot as monkeys, as horny as wolves in heat, and as stupid as drunks. But all the same, I say, if good strong evidence, that leads straight to the door of the truth, will satisfy you, you can have it.
+> Othello: Give me one good, living reason to think that she's unfaithful.
+o|supervisor|Somebody who watches.
+o|grossly gape on|Stare at, with your mouth open.
+j|Behold her topp'd|It's the same word that he used in 1.1, for the ram and the ewe. The same filthy picture, and a different man is having to look at it.
+o|tedious|Tiresome.
+o|prospect|View.
+o|bolster|Share a pillow.
+o|prime|Randy.
+t|salt|Lustful.
+t|in pride|In heat.
+o|imputation and strong circumstances|Good evidence that isn't quite proof.
+p|the door of truth|He's offering to take him to the door. He doesn't say that you can go in.
+j|It is impossible you should see this|Othello asked to see it. So he explains that it can't be seen, and he describes it.
+@ 149-153
+> Iago: I don't like this job. But I'm in this business so deep, pushed along by silly honesty and love, that I'll go on. I shared a bed with Cassio lately, and I had a terrible toothache, and I couldn't sleep. Some men have such loose souls that they mumble about their business when they're asleep. Cassio's one of them. I heard him say in his sleep, "Sweet Desdemona, let's be careful. Let's hide our love." And then, sir, he grabbed my hand, and squeezed it, and cried, "Oh, sweet thing!" And then he kissed me hard, as if he was pulling up kisses by the roots that were growing on my lips. Then he laid his leg over my thigh, and sighed, and kissed me, and then he cried, "Damn the luck that gave you to the Moor!"
+> Othello: Oh, monstrous! Monstrous!
+> Iago: No, it was only his dream.
+> Othello: But it shows that they'd already done it. It's very suspicious, even if it's just a dream.
+> Iago: And it may help to thicken up some other proof that's a little thin.
+o|Prick'd|Pushed.
+b|I lay with Cassio|Soldiers often shared a bed. It was ordinary.
+o|wary|Careful.
+t|gripe|Grab.
+o|wring|Squeeze.
+o|denoted|Showed.
+o|foregone conclusion|Something that's already happened. Now it means something that's bound to happen.
+o|shrewd|Bad, serious.
+j|this was but his dream|He made it up! And he says, "Don't take it seriously." So now it's Othello who's arguing that it's true.
+o|demonstrate|Show.
+?|What kind of proof is that?|It's a dream. Somebody else's dream, that nobody can check, that never happened, told by the man who's accusing them. Back in 1.3, the senators wouldn't move one ship without asking whether a story made sense. Othello was in the room.
+@ 154-160
+> Othello: I'll tear her all to pieces!
+> Iago: No, be sensible. We haven't seen anything done yet. She may still be honest. Just tell me this. Haven't you sometimes seen a handkerchief with strawberries on it in your wife's hand?
+> Othello: I gave her one like that. It was my first present.
+> Iago: I don't know about that. But I saw Cassio wipe his beard today with a handkerchief like that. I'm sure that it was your wife's.
+> Othello: If it was that one...
+> Iago: If it was that one, or any one that was hers, it counts against her, along with the other proofs.
+> Othello: Oh, I wish that the slave had forty thousand lives! One's too poor and too weak for my revenge. Now I see that it's true. Look here, Iago. I'm blowing all my foolish love up to heaven, like this. It's gone. Get up, black vengeance, out of your empty cell! Love, give up your crown, and your throne in my heart, to cruel hate! Swell up, my chest, with what you're carrying, because it's full of snakes' poison!
+j|yet we see nothing done|He's so fair!
+b|Spotted with strawberries|Sewn with little red strawberries, on white.
+j|wipe his beard with|It's a wonderful detail. Her precious present, and he's wiping his mouth on it. It's a lie, too. The handkerchief's in Iago's pocket.
+j|the other proofs|What other proofs? There was a dream, and "I like not that".
+t|fond|Foolish.
+o|vengeance|Revenge.
+o|fraught|Load.
+o|aspics'|Poisonous snakes'.
+j|Now do I see 'tis true|He hasn't seen a single thing.
+@ 161-163
+> Iago: But stay calm.
+> Othello: Oh, blood, blood, blood!
+> Iago: Be patient, I say. Maybe you'll change your mind.
+o|content|Calm.
+j|O, blood, blood, blood|Listen to what's happened to his language. The man who talked like music in 1.3 has got one word left.
+@ 164
+> Othello: Never, Iago. It's like the Black Sea, whose freezing current runs on, and never turns back with the tide, but keeps straight on to the Sea of Marmara and the Dardanelles. That's how my bloody thoughts are going, fast and violent. They'll never look back, and never sink back into gentle love, until a huge, wide revenge has swallowed them up. Now, by that heaven there, shining like marble (he kneels), I make this promise, with the respect that you owe to a holy oath.
+b|the Pontic sea|The Black Sea. The water really does flow out of it one way, through narrow straits, and it doesn't seem to come back.
+o|compulsive|Pushing.
+o|ebb|Going out, like the tide.
+b|the Propontic and the Hellespont|The sea and the narrow channel between the Black Sea and the Mediterranean.
+o|capable|Huge, big enough for everything.
+o|yond|That, over there.
+o|reverence|Respect.
+o|sacred vow|Holy promise.
+@ 165-169
+> Iago: Don't get up yet. (He kneels.) Be my witnesses, you stars that burn for ever, and you air and sky that wrap around us, that Iago's giving up his brains, his hands and his heart to serve Othello, who's been wronged! Let him give the orders, and I'll think that it's a kindness to obey, however bloody it is. (They get up.)
+> Othello: I accept your love, not with empty thanks, but gladly. And I'm going to put you to work right now. Within three days, let me hear you say that Cassio's dead.
+> Iago: My friend's dead. It's done, because you asked. But let her live.
+> Othello: Damn her, the filthy tart! Oh, damn her! Come with me, somewhere private. I'm going in to find some quick way to kill the beautiful devil. Now you're my lieutenant.
+> Iago: I'm yours for ever. (They go.)
+o|clip|Wrap around.
+o|execution|Use.
+o|lewd minx|Filthy, loose woman.
+j|But let her live|Othello hadn't said that he'd kill her. Now he has.
+o|furnish me with|Get myself.
+j|the fair devil|All through the play, people have called Othello a devil because he's black. Now he's calling her one.
+j|Now art thou my lieutenant|That's the job that he wanted, in the first scene. He's got it. He doesn't even slow down.
+?|What does it look like, on stage?|Two men are kneeling side by side, with their hands up, swearing to be true to each other for ever. It looks like a wedding. Othello's just swapped his wife for Iago. And this all happened in one conversation, in a garden, before dinner.
+EXPLAIN|Desdemona promises to help Cassio, and she nags Othello about it in a loving way. When she's gone, Iago starts asking little questions. He never says that she's cheating. He just looks worried, and stops talking, and tells Othello not to be jealous. By the end, Othello's sure of it. Then he drops Desdemona's handkerchief, and Emilia picks it up and gives it to Iago. Iago says that he's seen Cassio with it. Othello swears to kill them both.
+== 3.4
+WHERE|e|Before the castle.
+WHO|Desdemona and Emilia. Then Othello. Then Cassio, and a woman called Bianca who's in love with him.
+WANT|Desdemona wants to find her handkerchief. Othello wants to see it.
+BEFORE|She's got no idea that anything's wrong.
+@ 0-12
+> Desdemona, Emilia and the clown come in.
+> Desdemona: Do you know where Lieutenant Cassio lies?
+> Clown: I wouldn't dare to say that he lies anywhere.
+> Desdemona: Why, man?
+> Clown: He's a soldier. If you tell a soldier that he lies, he'll stab you.
+> Desdemona: Oh, come on. Where's he staying?
+> Clown: If I told you where he's staying, I'd be telling you where I lie.
+> Desdemona: Does that make any sense?
+> Clown: I don't know where he's staying. If I made up a place, and said that he lies here, or he lies there, I'd be lying in my throat.
+> Desdemona: Can you ask around, and find out?
+> Clown: I'll ask the whole world questions, and get my answers that way.
+> Desdemona: Find him, and tell him to come here. Tell him that I've talked to my husband for him, and I hope that it'll all be fine.
+> Clown: That's not too hard for a man's brain, so I'll have a go at it. (He goes.)
+j|lies|To stay somewhere, and to tell lies. He gets seven or eight jokes out of it. The whole play's about lying.
+o|sirrah|A way of talking to a servant.
+o|devise|Make up.
+o|edified|Informed.
+o|catechise|Teach by questions and answers, as they do in church.
+t|moved|Asked, persuaded.
+o|compass|Reach.
+@ 13-21
+> Desdemona: Where could I have lost that handkerchief, Emilia?
+> Emilia: I don't know, madam.
+> Desdemona: Believe me, I'd rather have lost my purse, full of gold coins. If my noble Moor didn't have such a loyal mind, and nothing in him as low as what jealous people have got, it'd be enough to make him think bad things.
+> Emilia: Isn't he jealous?
+> Desdemona: Who, him? I think that the sun, where he was born, dried all that out of him.
+> Emilia: Look, he's coming.
+> Desdemona: I won't leave him alone now until he sends for Cassio.
+> Othello comes in.
+> Desdemona: How are you, my lord?
+j|I know not, madam|It's a lie. Emilia gave it to Iago an hour ago. She could stop all of this right now, with one sentence.
+b|crusadoes|Gold coins from Portugal, with a cross on them.
+o|baseness|Lowness.
+b|humours|People thought that liquids in your body caused your moods. She says that the sun dried up the jealous one.
+?|Why doesn't Emilia tell her?|She may be scared of Iago. She may be ashamed. She may think that it's only a handkerchief, and he'll give it back. She doesn't know what it's being used for. Lots of terrible things happen because somebody decides that it isn't worth mentioning.
+@ 22-31
+> Othello: I'm well, my good lady. (to himself) Oh, it's hard to pretend! (out loud) How are you, Desdemona?
+> Desdemona: I'm well, my good lord.
+> Othello: Give me your hand. This hand's damp, my lady.
+> Desdemona: It hasn't got old yet, or been sad.
+> Othello: That shows that you're generous, and free with your heart. It's hot, hot and damp. This hand of yours needs to be kept in, with no dinner, and a lot of prayers, punishment, and religious exercises. There's a young, sweating devil in here, and he's always breaking out. It's a good hand, an open one.
+> Desdemona: You can certainly say that. It's the hand that gave you my heart.
+> Othello: A generous hand! In the old days, people gave their hearts along with their hands. But the new fashion's only hands, no hearts.
+> Desdemona: I don't know anything about that. Come on now, your promise.
+> Othello: What promise, sweetheart?
+> Desdemona: I've sent somebody to tell Cassio to come and talk to you.
+o|dissemble|Pretend.
+b|moist|People thought that a hot, damp hand meant a lustful person.
+t|liberal|Generous, or loose.
+o|sequester from liberty|Locking up.
+o|castigation|Punishment.
+o|devout|Religious.
+t|frank|Generous, or too open.
+b|heraldry|Family badges. He means "the new fashion".
+j|that hand that gave away my heart|He's holding her hand and calling her a whore in code, and she thinks that he's teasing. She answers with something sweet.
+o|chuck|Dear, "chicken".
+?|What does she think is going on?|She thinks that he's tired, or teasing. He's examining her, like a doctor or a judge, and looking for signs. He even finds some. If you've already decided that somebody's guilty, then a warm hand's evidence.
+@ 32-37
+> Othello: I've got a bad, runny cold. Lend me your handkerchief.
+> Desdemona: Here, my lord.
+> Othello: The one that I gave you.
+> Desdemona: I haven't got it with me.
+> Othello: No?
+> Desdemona: No, really, my lord.
+o|salt and sorry rheum|A nasty, runny cold.
+j|That which I gave you|It's a test. He's borrowed one of Iago's tricks. He doesn't tell her what he's after.
+@ 38-43
+> Othello: That's bad. An Egyptian woman gave that handkerchief to my mother. She did magic, and she could almost read people's minds. She told my mother that as long as she kept it, it'd make her lovable, and make my father love only her. But if she lost it, or gave it away, my father would hate the sight of her, and go looking for somebody new. When she was dying, she gave it to me, and told me, when I got married, to give it to my wife. I did. So take care of it. Love it like your own precious eyes. If you lost it, or gave it away, nothing could be worse.
+> Desdemona: Is that possible?
+> Othello: It's true. There's magic in the cloth. A prophetess who was two hundred years old sewed it, in a holy trance. The worms that made the silk were blessed. It was dyed with a liquid made from mummies, that skilled people had kept from the hearts of dead girls.
+> Desdemona: Really! Is that true?
+> Othello: Completely true. So take good care of it.
+> Desdemona: Then I wish to God that I'd never seen it!
+o|charmer|Woman who did magic.
+o|amiable|Lovable.
+o|loathed|Hated.
+o|fancies|Loves.
+o|heed|Care.
+t|perdition|Disaster.
+b|sibyl|A woman who could see the future, in old stories.
+o|compasses|Trips around the sky. So she was two hundred years old.
+o|hallow'd|Holy.
+b|mummy|A real medicine and dye, supposed to be made from Egyptian mummies.
+o|Conserved|Kept.
+o|veritable|True.
+j|there's magic in the web of it|At his trial he said that he didn't use any magic. "This only is the witchcraft I have used." Now he's frightening her with it.
+?|Is the story true?|You can't be sure. Later in the play he tells it differently. Either he's making it up to scare her, or it really is something from his mother, and she's been carrying it around like a pretty cloth. Either way, she fell in love with his stories. Now he's telling her one that terrifies her.
+@ 44-54
+> Othello: Ha! Why?
+> Desdemona: Why are you talking so jerkily and wildly?
+> Othello: Is it lost? Is it gone? Speak! Is it missing?
+> Desdemona: Heaven help us!
+> Othello: What did you say?
+> Desdemona: It isn't lost. But what if it was?
+> Othello: What!
+> Desdemona: I'm telling you, it isn't lost.
+> Othello: Get it. Let me see it.
+> Desdemona: Why, I can, sir, but I won't do it now. This is a trick to make me stop asking. Please, take Cassio back.
+> Othello: Get me the handkerchief. I've got a bad feeling.
+o|startingly|Jerkily.
+t|rash|Wildly.
+o|misgives|Feels that something's wrong.
+j|It is not lost|It's the only lie that she's told him. She's frightened, and she tells it, and it's the worst thing that she could have done.
+j|a trick to put me from my suit|She thinks that he's changing the subject. So she goes straight back to Cassio.
+?|Why does she lie?|He's just told her that losing it means that she'll lose his love for ever. So she says that it isn't lost. It's the kind of small, scared lie that anybody might tell. To him it's a confession.
+@ 55-65
+> Desdemona: Come on, come on. You'll never find a better man.
+> Othello: The handkerchief!
+> Desdemona: Please, talk to me about Cassio.
+> Othello: The handkerchief!
+> Desdemona: A man who's built his whole life on your love, who's shared dangers with you...
+> Othello: The handkerchief!
+> Desdemona: Really, you're being unfair.
+> Othello: Get away! (He goes.)
+> Emilia: Isn't this man jealous?
+> Desdemona: I've never seen him like this before. There must be something strange about this handkerchief. I'm so unhappy that I've lost it.
+> Emilia: You can't tell what a man's like in a year or two. They're all stomachs, and we're just their food. They eat us hungrily, and when they're full, they burp us up. Look, here come Cassio and my husband!
+o|sufficient|Capable.
+j|The handkerchief!|They're having two different conversations. Every time that he says "handkerchief", she says "Cassio". It'd be funny, if you didn't know what she was doing to herself.
+o|sooth|Truth.
+o|belch|Burp.
+j|all but stomachs, and we all but food|She's been married to Iago for years. She says this kind of thing as if it's just how life is.
+?|Is Emilia right about men?|She's right about hers. Desdemona's shocked, and she doesn't believe it. One of them's been married for years, and the other one for about a week. The play's going to test them both.
+@ 66-71
+> Cassio and Iago come in.
+> Iago: There's no other way. She's the one who has to do it. And look, what luck! Go and beg her.
+> Desdemona: Hello, good Cassio! What's new with you?
+> Cassio: Madam, the same thing that I asked before. I beg you, help me to live again, and be somebody whom he loves. I honor him with my whole heart. I can't wait any longer. If I've done something so terrible that nothing I've done in the past, or how sorry I am now, or how good I mean to be in the future, can win back his love, it'd be a kindness just to know. Then I'll make myself accept it, and shut myself away in some other life, and take whatever luck throws at me.
+> Desdemona: Oh dear, most gentle Cassio! My pleading isn't in tune just now. My lord isn't my lord. I wouldn't know him, if his face had changed as much as his mood. So help me, every holy angel, I've done my best for you. He's been furious with me, because I spoke up so freely! You'll have to be patient for a while. I'll do what I can, and I'll do more than I'd dare to do for myself. That'll have to be enough.
+> Iago: Is my lord angry?
+o|importune|Beg.
+o|the office of my heart|My heart's duty.
+o|futurity|The future.
+p|To fortune's alms|To whatever scraps luck throws me, like a beggar.
+o|advocation|Pleading.
+t|favour|Face.
+t|humour|Mood.
+o|sanctified|Holy.
+p|within the blank|The blank's the middle of a target. She's been standing where the arrows hit.
+o|suffice|Be enough for.
+j|My lord is not my lord|She's right. And she's got no idea who he's turned into, or who did it. He's standing next to her.
+@ 72-74
+> Emilia: He's just left, and he was certainly in a strange state.
+> Iago: Can he be angry? I've seen a cannon blow his lines of men into the air, and, like the devil, blast his own brother away from right next to him. And he can be angry? Then it's something important. I'll go and find him. There must be something serious in it, if he's angry.
+> Desdemona: Please do. (Iago goes.) It must be some state business, from Venice, or some secret plot that he's found out about here in Cyprus, that's muddied his clear mind. When that happens, men get cross about little things, though it's the big ones that they're really thinking about. That's just how it is. If your finger aches, it makes the rest of your healthy body feel the pain too. No, we've got to remember that men aren't gods, and we can't expect them to be as nice as they were on the wedding day. Shame on me, Emilia! What a bad soldier I am! I was accusing him in my heart of being unkind. But now I see that I'd bribed the witness, and he's been charged falsely.
+t|moment|Importance.
+o|unhatch'd practise|A plot that isn't ready yet, like an egg.
+o|demonstrable|Known.
+o|puddled|Muddied.
+o|wrangle|Quarrel.
+o|indues|Brings.
+o|observances|Loving attention.
+o|the bridal|The wedding.
+o|Beshrew me|"Shame on me!"
+j|unhandsome warrior|He called her "my fair warrior" when he landed. She thinks that she's let him down.
+o|Arraigning|Accusing, in court.
+o|suborn'd|Bribed.
+o|indicted|Charged with a crime.
+j|and can he be angry|Iago knows exactly why he's angry.
+?|What does she do when he's cruel to her?|She finds an excuse for him. She holds a little trial in her head, with a witness and a charge, and she finds him not guilty. It's just what he should have done for her.
+@ 75-81
+> Emilia: Please God, let it be state business, as you think, and not some jealous idea or silly notion about you.
+> Desdemona: Oh dear! I've never given him any reason.
+> Emilia: But that's no answer for jealous people. They aren't jealous because they've got a reason. They're jealous because they're jealous. It's a monster that makes itself pregnant, and gives birth to itself.
+> Desdemona: God keep that monster out of Othello's mind!
+> Emilia: Amen to that, lady.
+> Desdemona: I'll go and look for him. Cassio, walk around here. If he's in the right mood, I'll ask him again, and do all that I can.
+> Cassio: I humbly thank you, my lady. (Desdemona and Emilia go.)
+t|conception|Idea.
+t|toy|Silly notion.
+w|Alas the day|"Oh dear!"
+j|jealous for they are jealous|Emilia knows more about jealousy than anybody in the castle. Think about whom she lives with.
+o|Begot|Conceived.
+b|a monster|Iago called jealousy a monster too, in the last scene. He said it had green eyes.
+o|uttermost|Very best.
+@ 82-90
+> Bianca comes in.
+> Bianca: Hello, my friend Cassio!
+> Cassio: What are you doing out? How are you, my beautiful Bianca? Really, sweetheart, I was coming to your house.
+> Bianca: And I was going to your rooms, Cassio. What, you've stayed away a week? Seven days and nights? A hundred and sixty-eight hours? And when a lover's away, an hour's a hundred and sixty times longer than it is on the clock! Oh, it's tiring to count!
+> Cassio: Forgive me, Bianca. I've been weighed down with heavy thoughts. But when I've got some time to myself, I'll pay you back for being away so long. Sweet Bianca (he gives her Desdemona's handkerchief), copy this pattern for me.
+> Bianca: Oh, Cassio, where did this come from? It's a present from some new friend. Now I know why you've been away. Has it come to this? Well, well.
+> Cassio: Oh, stop it, woman! Throw your nasty guesses back in the devil's teeth, where you got them from! Now you're jealous that this comes from some other girlfriend, something to remember her by. No, I promise you, Bianca.
+> Bianca: Why, whose is it?
+> Cassio: I don't know, sweetheart. I found it in my bedroom. I like the pattern a lot. Before somebody asks for it back, and I expect they will, I'd like to have it copied. Take it and do it, and leave me for now.
+o|Save you|"God save you!", "Hello!"
+b|Bianca|Her name means "white" in Italian. She sleeps with men for money, or people say that she does. But she loves Cassio.
+t|make|Are doing.
+b|Eight score eight hours|A score's twenty, so it's a hundred and sixty-eight. That's a week exactly.
+o|tedious|Long and boring.
+o|the dial|The clock.
+o|reckoning|Counting.
+o|continuate|Uninterrupted.
+o|Strike off this score|Pay off this bill.
+w|Take me this work out|"Copy this pattern for me."
+o|token|Love present.
+j|You are jealous now|Look, there's another jealous person, about the very same handkerchief. She asks him straight out, and he tells her, and that's the end of it. It takes about a minute.
+o|remembrance|Keepsake.
+o|chamber|Bedroom.
+@ 91-97
+> Bianca: Leave you! Why?
+> Cassio: I'm waiting here for the general. And I don't think that it'd do me any good, and I don't want him to see me with a woman.
+> Bianca: Why, please?
+> Cassio: It isn't that I don't love you.
+> Bianca: It's just that you don't. Please, walk with me a little way, and tell me if I'll see you tonight.
+> Cassio: I can only go a little way with you, because I've got to wait here. But I'll see you soon.
+> Bianca: All right. I've got to put up with it. (They go.)
+o|addition|Help to my good name.
+o|woman'd|With a woman.
+t|bring|Walk with.
+o|circumstanced|Forced to accept how things are.
+?|Is Cassio a nice man?|He's polite to ladies. He called Desdemona "divine", and he'd never say a rude word about her. But he's embarrassed to be seen with Bianca, and he sends her off with some sewing to do. In this play, even the good men sort women into two piles.
+EXPLAIN|Othello asks Desdemona for the handkerchief, and tells her that it's magic. She's scared, and says that it isn't lost, and then she makes it worse by talking about Cassio. He storms out. Emilia says that jealous people don't need a reason. Then we see that Cassio's found the handkerchief in his bedroom. He gives it to his girlfriend, Bianca, to copy, and she's jealous too.

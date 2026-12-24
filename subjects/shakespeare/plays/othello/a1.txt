@@ -1,0 +1,747 @@
+== 1.1
+WHERE|a|Venice. A street.
+WHO|Iago, a soldier. Roderigo, a rich young man who's in love with a girl called Desdemona. Brabantio, her father, a powerful man in the city.
+WANT|Iago wants to ruin somebody's night. Roderigo wants the girl.
+BEFORE|It's the middle of the night. Roderigo's just heard some news that he didn't want to hear, and he thinks that Iago should have told him sooner.
+@ 0-3
+> Roderigo and Iago come in.
+> Roderigo: Huh! Don't tell me that. I'm really upset with you, Iago. You've been using my money as if it was yours, and you knew about this!
+> Iago: For God's sake, you won't listen to me! If I ever even dreamed that this would happen, you can hate me.
+> Roderigo: You told me that you hated him.
+o|Tush|"Huh!", "nonsense!"
+p|As if the strings were thine|A purse was a little bag that closed with strings. Iago's been spending Roderigo's money.
+o|'Sblood|"God's blood!", a strong swear word.
+o|Abhor|Hate.
+t|unkindly|Badly.
+?|What are they talking about?|"This." "Such a matter." "Him." They don't say what's happened, or who "he" is. You've walked in on the middle of a conversation in the dark. Shakespeare makes you wait, and by the time that you hear the man's name, you've heard a lot of hate.
+@ 4:0-10
+> Iago: Despise me, if I don't. Three important men of the city went to him in person, to ask him to make me his lieutenant. They took off their hats to him. And I swear, I know what I'm worth. I deserve that job, and nothing less. But he's in love with his own pride and his own plans. He dodged them with a long, puffed-up speech, stuffed full of army words. And in the end, he turned them down. "The truth is," he says, "I've already picked my officer." And who was that?
+o|Despise|Hate, look down on.
+t|suit|Request.
+b|lieutenant|The second in command. It's the job that he wanted.
+o|Off-capp'd|Took their hats off, to show respect.
+o|bombast|Padded, puffed up. It's really the cotton stuffing in clothes.
+o|circumstance|Long-winded talk.
+o|epithets|Terms, words.
+o|Nonsuits|Turns down.
+o|mediators|People who speak for you.
+o|Certes|Certainly.
+?|Is he telling the truth about the job?|We can't check. Three important men may have asked for him, or he may have made it up. Notice that from the very first speech, everything you know about Othello comes from somebody who hates him. It's how rumors work.
+@ 4:11-25
+> Iago: Well, a great mathematician, a man called Michael Cassio, from Florence, a fellow who's almost damned by having a pretty wife. He's never led a troop of men on a battlefield. He knows no more about how to line up for a battle than an old lady at her spinning wheel does, except what he's read in books, and politicians in their robes can talk about that as well as he can. He's a soldier who's all talk and no practice. But he got the job, sir. And I, though my general's seen with his own eyes what I can do, at Rhodes and Cyprus and in other places, Christian and heathen, I've been left with no wind in my sails by this bookkeeper. This number counter's going to be his lieutenant, and I, God help us, I'm his Moorship's flag carrier.
+o|Forsooth|"Truly". He's sneering.
+o|arithmetician|Somebody who does sums. He means that Cassio learned about war from books.
+b|Florentine|A man from Florence, so a foreigner in Venice.
+j|A fellow almost damn'd in a fair wife|unsure Nobody's sure what this means. Cassio hasn't got a wife in this play. Shakespeare may have changed his mind and forgotten to cross it out.
+o|squadron|Troop of soldiers.
+o|spinster|A woman who spins thread at home.
+o|theoric|Theory.
+o|toged consuls|Politicians in robes.
+o|prattle|Chatter.
+t|election|He got picked.
+b|Rhodes|An island in the Mediterranean. Venice and the Turks fought over islands like it.
+o|heathen|Not Christian.
+p|be-lee'd and calm'd|Like a ship when another one's taken all its wind. It can't move.
+o|debitor and creditor|Money owed and money due. He means a bookkeeper.
+o|counter-caster|Somebody who counts with little discs.
+o|God bless the mark|"God help us!"
+j|his Moorship's|Like "his worship's", with "Moor" stuck in. It's a sneer at his master's race.
+t|ancient|The flag carrier, or "ensign". It's an important job, but it's a step below lieutenant.
+?|So why does he hate him?|He says that it's because he didn't get promoted. It sounds real. Everybody's worked with somebody who got the job because he'd been to the right school. But keep a list as you read. He's going to give you other reasons, and they don't all fit together.
+@ 5-7
+> Roderigo: I swear, I'd rather have been the man who hanged him.
+> Iago: Well, there's nothing that you can do. That's the trouble with being a soldier. You get promoted because somebody wrote a letter, or somebody likes you, and not in the old way, when the next man in line moved up. Now, sir, you can judge for yourself. Have I got any reason at all to love the Moor?
+> Roderigo: I wouldn't work for him, then.
+o|Preferment|Promotion.
+o|gradation|Going up step by step.
+o|affined|Bound.
+b|the Moor|A Moor was a black or brown-skinned person from Africa. That's how they talk about Othello. Notice how long it takes before anybody says his name.
+@ 8:0-14
+> Iago: Oh, sir, relax. I work for him so that I can use him. We can't all be masters, and not every master gets a loyal servant. You'll see plenty of faithful fools bowing and scraping. They're in love with being slaves. They wear out their lives like their master's donkey, for nothing but their feed, and when they get old they're thrown out. Honest fools like that should be whipped, if you ask me. Then there are others, who put on the look and the clothes of loyalty, but keep their hearts busy looking after themselves. They only make a show of serving their lords. They do very well out of them, and when they've lined their coats with money, they bow down to themselves. Those fellows have got some spirit.
+o|content you|Calm down.
+w|serve my turn upon him|"Use him for what I want", or "get even with him".
+o|duteous|Obedient.
+o|knee-crooking knave|A servant who's always bowing.
+o|doting|Being silly with love.
+o|obsequious bondage|Slavery with a lot of bowing.
+o|nought|Nothing.
+o|provender|Animal feed.
+o|cashier'd|Fired.
+o|trimm'd|Dressed up.
+o|visages|Faces, masks.
+o|thrive|Do well.
+p|lined|Filled their pockets.
+w|Do themselves homage|"They bow down to themselves."
+?|What's funny about "content you"?|He's explaining to his friend that only an idiot trusts people, and his friend's listening with his mouth open. It never occurs to Roderigo to ask, "What about me?"
+@ 8:15-25
+> Iago: And I tell you that I'm one of them. It's as sure as your name's Roderigo that if I were the Moor, I wouldn't want to be Iago. When I follow him, I'm only following myself. Heaven's my judge, I don't do it for love or duty. I only seem to, for my own private reasons. Because the day that what I do on the outside shows what's really going on in my heart, I'll soon be wearing my heart on my sleeve, for the crows to peck at. I'm not what I am.
+o|peculiar end|Private purpose.
+o|demonstrate|Show.
+o|native act and figure|True workings and shape.
+o|extern|On the outside.
+p|wear my heart upon my sleeve|Show everybody what you feel. People still say it, and it comes from here. He thinks that only an idiot would do it.
+o|daws|Birds like small crows. They were thought to be stupid.
+b|I am not what I am|In the Bible, God says, "I am that I am." Iago turns it inside out.
+?|Why's he telling Roderigo this?|It's an extraordinary thing to say out loud. "I pretend to be loyal, and I use people." And Roderigo nods, and it never crosses his mind that he might be one of the people. Iago tells you the truth about himself all the time. Nobody ever listens to it.
+@ 9-10
+> Roderigo: What incredible luck Thick-lips has got, if he can get away with this!
+> Iago: Wake up her father. Get him out of bed. Go after him, poison his happiness, shout about him in the streets. Make her family furious. He's living in a lovely warm country, but we can plague him with flies. Even if his joy's real joy, let's throw so much trouble on it that it loses some of its color.
+j|the thicklips|A racist insult. Roderigo wanted to marry her himself, and that's how he deals with it.
+t|full fortune|Great luck.
+t|owe|Own.
+o|carry't|Get away with it.
+o|Rouse|Wake.
+o|incense|Make furious.
+o|kinsmen|Family.
+o|vexation|Trouble, annoyance.
+p|Plague him with flies|He can't ruin the man's happiness yet. So he'll start by making it itch.
+@ 11-14
+> Roderigo: This is her father's house. I'll shout.
+> Iago: Do it, with a frightened voice and a terrible yell, the way people do when somebody's been careless at night, and they see a fire in a crowded city.
+> Roderigo: Hey, Brabantio! Mr. Brabantio, hey!
+> Iago: Wake up! Hey, Brabantio! Thieves! Thieves! Thieves! Look after your house, your daughter and your money bags! Thieves! Thieves!
+o|timorous accent|Frightening voice.
+o|dire|Terrible.
+o|populous|Crowded.
+j|your daughter and your bags|In 'house, daughter, bags', she's one more thing to steal. Fathers thought about daughters that way.
+@ 15-19
+> Brabantio comes to a window upstairs.
+> Brabantio: What's the reason for this terrible noise? What's the matter down there?
+> Roderigo: Sir, is all your family at home?
+> Iago: Are your doors locked?
+> Brabantio: Why? Why are you asking me that?
+o|summons|Call.
+o|wherefore|Why.
+@ 20-24
+> Iago: Good God, sir, you've been robbed! For shame, put your robe on. Your heart's broken, you've lost half your soul. Now, right now, this very minute, an old black ram's on top of your white ewe. Get up, get up! Ring the bell, and wake the snoring citizens, or the devil's going to make you a grandfather. Get up, I say!
+> Brabantio: What, are you out of your mind?
+> Roderigo: Most respected sir, don't you know my voice?
+> Brabantio: No, I don't. Who are you?
+> Roderigo: My name's Roderigo.
+o|'Zounds|"God's wounds!", a strong swear word.
+j|an old black ram|A sheep, a male one. It's a filthy, racist picture of a man making love to his daughter, and he shouts it at the father.
+o|topping|Mating with.
+o|ewe|A female sheep.
+o|snorting|Snoring.
+b|the devil|Devils were painted black. He means that the baby would be too.
+o|grandsire|Grandfather.
+o|reverend|Respected.
+?|Why does he make it so ugly?|He could have said, "Your daughter's run away and got married." It would have been true. But he wants the old man to see something disgusting, so that he can't think straight. It's how Iago works. He doesn't give people facts. He gives them pictures.
+@ 25-30
+> Brabantio: You're even less welcome, then. I've ordered you not to hang around my doors. I've told you honestly and plainly that you're not getting my daughter. And now you've gone crazy, you're full of supper and too much drink, and you come here, out of spite, to wake me up.
+> Roderigo: Sir, sir, sir...
+> Brabantio: But you can be sure that I've got the temper and the position to make you sorry for this.
+> Roderigo: Be patient, good sir.
+> Brabantio: What are you telling me about robbers for? This is Venice. My house isn't a farm out in the country.
+> Roderigo: Most honored Brabantio, I've come to you with an honest and innocent heart.
+o|charged|Ordered.
+o|haunt about|Hang around.
+o|distempering draughts|Drinks that upset your head.
+o|malicious bravery|Spiteful showing off.
+o|start my quiet|Disturb my peace.
+t|place|His position. He's a senator.
+o|grange|A lonely farmhouse.
+j|this is Venice|"Things like that don't happen here." It's a rich, safe, well-run city, and he's proud of it.
+@ 31-36
+> Iago: Good God, sir, you're one of those people who won't serve God if it's the devil who tells them to. We've come to do you a favor, and because you think that we're thugs, you're going to let your daughter get mounted by an African horse. You'll have grandchildren who neigh at you. You'll have racehorses for cousins, and ponies for relatives.
+> Brabantio: What kind of a foul-mouthed wretch are you?
+> Iago: I'm a man, sir, who's come to tell you that your daughter and the Moor are making the beast with two backs right now.
+> Brabantio: You're a villain.
+> Iago: You're... a senator.
+> Brabantio: You'll pay for this! I know you, Roderigo.
+o|ruffians|Thugs.
+b|a Barbary horse|A horse from North Africa. He's gone from sheep to horses.
+t|nephews|Grandsons.
+o|coursers|Racehorses.
+o|gennets|Small Spanish horses.
+o|germans|Close relatives.
+o|profane|Foul-mouthed.
+j|the beast with two backs|Two people making love. Rude people still say it.
+j|You are—a senator|You can hear him about to say something much worse, and stopping himself.
+@ 37
+> Roderigo: Sir, I'll answer for anything. But please, tell me. Maybe it's what you want, and you wisely agreed to it, and I half think that you did, that your beautiful daughter's been taken, at this dead hour of the night, with nobody better or worse to guard her than a hired man, a gondola rower, to the filthy hugs of a lustful Moor. If you know about it, and you've allowed it, then we've been very rude to you. But if you don't know, then it seems to me that you shouldn't be scolding us. Don't think that I've got so few manners that I'd play jokes on a man like you. I'll say it again. Your daughter, if you didn't give her permission, has done a terrible thing. She's tied her duty, her beauty, her mind and her fortune to a wandering stranger, who belongs here and everywhere. Go and see for yourself. If she's in her room, or in your house, then set the law on me for lying to you.
+o|beseech|Beg.
+o|odd-even|Around midnight, when you can't tell which day it is.
+o|knave of common hire|Servant that anybody can hire.
+b|gondolier|The man who rows a gondola, one of Venice's long black boats.
+o|gross clasps|Filthy hugs.
+o|lascivious|Lustful.
+o|allowance|Permission.
+o|saucy|Rude.
+o|rebuke|Scolding.
+o|civility|Good manners.
+t|wit|Mind.
+o|extravagant and wheeling|Wandering and rolling around.
+t|Straight|Right away.
+o|deluding|Tricking.
+?|What has she actually done?|She left her father's house, in a boat, at night, to marry the man whom she chose. That's all. But listen to how it's told: "gross revolt", "gross clasps". And it matters that nobody's mentioned what she thinks about it.
+@ 38
+> Brabantio: Strike a light! Give me a candle! Wake up all my people! This is a lot like a dream that I had. I'm crushed already by the thought that it's true. Light, I say! Light! (He goes in from the window.)
+o|tinder|Dry stuff that catches fire from a spark.
+o|taper|Candle.
+o|accident|Event.
+o|oppresses|Weighs down.
+j|not unlike my dream|So he's been afraid of it for a while.
+?|Why's everybody in the dark?|There's no light on the stage except a few candles. People shout names, and nobody's sure who's who. The play begins like this, and it's going to end like this too. When you can't see, you have to believe what you hear.
+@ 39
+> Iago: Goodbye, I've got to leave you. It wouldn't look right, and it wouldn't be healthy for my job, if I had to give evidence against the Moor. And I would, if I stayed. I know that the state may annoy him with some sort of telling off, but it can't safely fire him. He's needed so badly for the war over Cyprus, that's happening right now, that they couldn't find another man as good as him to lead it, not to save their souls. So though I hate him as much as I hate the pains of hell, I've got to live, and that means that I have to wave a flag of love, and it's only a flag. If you want to be sure of finding him, take the search party to the Sagittary. I'll be there with him. So, goodbye. (He goes.)
+o|meet|Right, proper.
+o|produced|Brought out as a witness.
+o|gall|Annoy, hurt.
+o|cheque|Telling off.
+o|cast|Fire.
+o|embark'd|Busy with. It's also a word for getting on a ship.
+b|Cyprus|A big island in the Mediterranean. Venice owned it, and the Turks wanted it.
+o|fathom|Ability. It's how you measure deep water.
+o|the Sagittary|An inn, or a house.
+j|a flag and sign of love|He's the flag carrier. It's his job to wave a sign.
+?|What have you learned about Othello?|He's so good that Venice can't do without him, and the man who says so is his enemy. So you know that he's black, that he's a general, and that he's the best that they've got. You still haven't heard his name.
+@ 40-44
+> Brabantio comes out below, with servants carrying torches.
+> Brabantio: It's true, and it's terrible. She's gone. There's nothing left of my miserable life but bitterness. Now, Roderigo, where did you see her? Oh, unhappy girl! With the Moor, you say? Who'd be a father! How did you know that it was her? Oh, she's fooled me worse than I could have imagined! What did she say to you? Get more candles! Wake up all my family! Are they married, do you think?
+> Roderigo: I really think that they are.
+> Brabantio: Oh, God! How did she get out? She's betrayed her own blood! Fathers, from now on don't trust what your daughters are thinking, because of how you see them behave. Aren't there magic spells that can lead a young girl wrong? Haven't you read about something like that, Roderigo?
+> Roderigo: Yes, sir, I have indeed.
+t|despised|Hated, worthless.
+o|kindred|Family.
+o|from hence|From now on.
+t|property|Nature.
+o|maidhood|Being a young unmarried girl.
+t|abused|Deceived.
+j|Is there not charms|He can't believe that she chose this. So it has to be magic.
+@ 45-47
+> Brabantio: Get my brother up. Oh, I wish that you'd had her! Some of you go one way, and some another. Do you know where we can catch her and the Moor?
+> Roderigo: I think that I can find him, if you'll get some good guards and come along with me.
+> Brabantio: Please, lead the way. I'll call at every house. I can give orders at most of them. Get weapons! And wake up some of the night watch. Come on, good Roderigo. I'll reward you for your trouble. (They go.)
+j|would you had had her|Two minutes ago he was throwing Roderigo out. Now anybody would be better than a black man.
+o|apprehend|Arrest.
+t|discover|Find.
+o|deserve your pains|Reward you for your trouble.
+EXPLAIN|Iago's a soldier who hates his general, because somebody else got the job that he wanted. The general's a black man called Othello. He's just run off and married a rich white girl, Desdemona. So Iago gets a foolish young man to help him wake up her father, and they shout horrible things up at his window. The father goes out with torches and swords to find Othello. And Iago slips away, so that he can go and pretend to be Othello's friend.
+== 1.2
+WHERE|a|Another street.
+WHO|Othello at last. Iago's with him. Then Cassio, the new lieutenant. Then the angry father.
+WANT|Brabantio wants to put Othello in prison. The Duke wants him for a war.
+BEFORE|You've heard about a filthy, wicked stranger. Now have a look at him.
+@ 0-3
+> Othello and Iago come in, with servants carrying torches.
+> Iago: I've killed men in war, because that's my trade. But I really believe that it's a matter of conscience not to plan a murder. Sometimes I'm not wicked enough for my own good. Nine or ten times, I nearly stabbed him here, under the ribs.
+> Othello: It's better as it is.
+> Iago: No, but he went on and on, and he said such nasty, insulting things about your honor, that with the little bit of goodness I've got, I had a hard time not hitting him. But please, sir, are you properly married? Because you can be sure of this. That great man's very popular, and when he says a thing, it counts for as much as the Duke. He'll make you divorce. Or he'll make as much trouble for you as the law, with all his power behind it, gives him the rope for.
+w|very stuff o' the conscience|"A real matter of right and wrong."
+o|contrived|Planned.
+j|I lack iniquity|"I'm just not wicked enough." It's the funniest line in the scene, if you've been listening.
+o|yerk'd|Stabbed.
+o|prated|Talked on and on.
+o|scurvy|Nasty.
+o|provoking|Insulting.
+w|did full hard forbear him|"I could hardly stop myself hitting him."
+o|fast|Firmly.
+o|magnifico|A great man of Venice. He means Brabantio.
+o|potential|Powerful.
+p|Will give him cable|Rope. How much slack will the law let him have?
+?|Who's he talking about?|He's telling Othello about the horrible things that somebody said, and how he nearly stabbed him for it. We were there. It was Iago who said them.
+@ 4
+> Othello: Let him do his worst. What I've done for the state will speak louder than his complaints. People don't know this yet, and I'll tell them, when I find out that it's an honor to boast, but I come from a line of kings. What I deserve is as great as the good fortune that I've got now, and I don't have to take my hat off to it. Because I can tell you, Iago, if I didn't love gentle Desdemona, I wouldn't let my free, roaming life be shut in and tied down, not for all the treasure in the sea. But look! What lights are those over there?
+o|spite|Worst.
+o|signiory|The government of Venice.
+p|out-tongue|Shout louder than.
+o|promulgate|Announce.
+o|royal siege|Royal rank. A "siege" was a throne.
+t|demerits|What I deserve. It's a good thing here.
+o|unbonneted|With my hat off, or without needing to take it off.
+p|unhoused|With no house. He's lived in tents and on ships all his life.
+o|circumscription and confine|Limits, a cage.
+o|yond|Over there.
+?|Is this the man you were expecting?|He's calm. He's proud, but he doesn't shout about it. He comes from kings, and he only mentions it by the way. And he says, very simply, that he gave up his freedom because he loves her. Everything that Iago said about him was a lie, and you've found it out in ten lines.
+@ 5-8
+> Iago: That's her father, who's been woken up, and his friends. You'd better go inside.
+> Othello: No. I have to be found. My character, my position and my clear conscience will show me as I am. Is it them?
+> Iago: By Janus, I don't think so.
+> Cassio comes in, with some officers carrying torches.
+t|parts|Good qualities.
+t|title|Position, or legal right.
+t|perfect|Clear, blameless.
+o|manifest|Show.
+b|Janus|A Roman god with two faces. Iago couldn't have picked a better one to swear by.
+?|What's Iago hoping for?|He's hoping that Othello will run and hide. Then he'd look guilty. Othello stays exactly where he is, because he hasn't done anything wrong. It's how innocent people think, and it doesn't always protect them.
+@ 9-13
+> Othello: It's the Duke's servants, and my lieutenant. Good evening to you, friends! What's the news?
+> Cassio: The Duke sends his greetings, general. And he needs you to come as fast as you can, this very minute.
+> Othello: What's the matter, do you think?
+> Cassio: It's something from Cyprus, as far as I can guess. It's something urgent. The warships have sent a dozen messengers tonight, one after another, on each other's heels. And a lot of the senators have been got out of bed, and they're at the Duke's already. They've been shouting for you. When you weren't at your lodgings, the senate sent out three different search parties to find you.
+> Othello: It's good that it's you who found me. I'll just say a word to somebody here in the house, and I'll go with you. (He goes in.)
+o|haste-post-haste|As fast as possible.
+o|divine|Guess.
+t|heat|Urgency.
+o|galleys|Warships with oars.
+o|sequent|One after another.
+o|hotly|Urgently.
+o|lodging|Rooms.
+t|several|Separate, different.
+o|quests|Search parties.
+@ 14-20
+> Cassio: Ensign, what's he doing here?
+> Iago: Well, tonight he's climbed aboard a treasure ship on dry land. If it's a legal prize, he's made for life.
+> Cassio: I don't understand.
+> Iago: He's married.
+> Cassio: To whom?
+> Othello comes back.
+> Iago: Why, to... Come on, captain, shall we go?
+t|makes|Is doing.
+j|boarded a land carack|A pirate climbs on board a ship and robs it. So he's saying that Othello married for money, and there's a dirty joke in it too.
+o|prize|A ship that you've captured. If it wasn't legal, you had to give it back.
+j|To who|unsure In Act 3 it turns out that Cassio knew all about it, so either he's pretending here, to keep a secret, or Shakespeare forgot.
+j|Marry|"Marry!" just means "why!", but he's playing with the word.
+?|Why does he say it like that?|Two people are in love, and they've got married. He could have said that. He says that a pirate's robbed a ship. Whatever Iago looks at gets dirty.
+@ 21-28
+> Othello: I'm ready.
+> Cassio: Here's another gang coming to look for you.
+> Iago: It's Brabantio. General, be careful. He means trouble.
+> Brabantio and Roderigo come in, with officers carrying torches and weapons.
+> Othello: Hey! Stop there!
+> Roderigo: Sir, it's the Moor.
+> Brabantio: Down with him, the thief! (Both sides pull out their swords.)
+> Iago: You, Roderigo! Come on, sir, I'll fight you.
+o|Have with you|"Let's go."
+o|be advised|Be careful.
+j|You, Roderigo|He picks the one man there who's on his own side. Nobody's going to get hurt, and it looks very loyal.
+@ 29
+> Othello: Put away your shiny swords, or the dew will make them rusty. Good sir, people will obey you because of your age, more than because of your weapons.
+w|Keep up your bright swords|"Put your swords back."
+j|the dew will rust them|There are swords all around him, and he makes a small, quiet joke. They haven't been used, so they're still shiny. He knows what a real battle's like, and this isn't one.
+?|What does one line tell you?|It's one of the best entrances in Shakespeare. Nobody could be more in control. He doesn't pull out his sword, he doesn't raise his voice, and everyone stops. Remember how he sounds here.
+@ 30
+> Brabantio: Oh, you filthy thief, where have you hidden my daughter? You're damned, and you've put a spell on her! I'll ask anybody with any sense. If she wasn't tied up in chains of magic, would a girl so gentle, beautiful and happy, who was so against marriage that she ran from the rich, curly-haired darlings of our country, ever have made everybody laugh at her by running away from her home to the sooty chest of a thing like you? A thing to be afraid of, not to enjoy! Let the world be my judge, isn't it obvious that you've used wicked spells on her, and tricked a delicate girl with drugs or poisons that make the mind weak? I'll have it argued in court. It's likely, and anybody can see it. So I'm arresting you, for corrupting people, and for doing black magic, which is against the law. Get hold of him! If he fights back, beat him down, and it's his own fault.
+o|stow'd|Hidden.
+o|enchanted|Put a spell on.
+w|refer me to all things of sense|"I'll ask anybody with any sense."
+o|opposite|Against.
+o|shunned|Kept away from.
+b|wealthy curled darlings|Rich young men with fancy hair.
+o|incur a general mock|Get laughed at by everybody.
+o|guardage|Protection.
+j|sooty bosom|Black as chimney dirt. This old man used to have Othello to dinner.
+j|such a thing as thou|"Thing". Not even a man.
+o|gross in sense|Obvious.
+o|practised on|Tricked.
+o|minerals|Poisons, drugs.
+o|motion|Her mind, or her will.
+o|disputed on|Argued in court.
+o|palpable|So plain that you could touch it.
+o|attach|Arrest.
+o|inhibited|Forbidden.
+o|Subdue|Beat, control.
+o|at his peril|At his own risk.
+?|Does he believe this about magic?|Yes, probably. A lot of people did. But ask why he needs to believe it. If it isn't magic, then his quiet, obedient daughter looked at all the men whom he picked, and then she picked a black soldier. He'd rather believe in witches.
+@ 31-35
+> Othello: Stop, all of you, my side and the rest. If this was my moment to fight, I'd have known it without anybody telling me. Where do you want me to go, to answer this charge?
+> Brabantio: To prison, until the law gets around to calling you in to answer it.
+> Othello: What if I obey you? How will that please the Duke? His messengers are right here beside me, to take me to him on some urgent business of the state.
+> First Officer: That's true, most worthy sir. The Duke's in a meeting, and I'm sure that they've sent for you too, my lord.
+> Brabantio: What! The Duke's in a meeting? At this time of night? Bring him along, then. This isn't some small complaint. The Duke himself, or any of my fellow senators, will have to feel this as if it had happened to them. Because if people can get away with things like this, slaves and heathens will be running our country. (They go.)
+o|inclining|Side.
+p|cue|The signal for an actor to speak. A "prompter" whispers lines to actors who forget them.
+o|direct session|The proper sitting of the court.
+t|present|Urgent.
+o|council|Meeting.
+o|signior|Sir.
+t|idle|Silly, unimportant.
+w|have passage free|"Be allowed."
+o|Bond-slaves|Slaves.
+o|pagans|People who aren't Christians.
+?|What's he afraid of?|He says it in the last line. It's not only about his daughter. If a man like Othello can marry into a family like his, then who's in charge? And here's the problem that's waiting for him: tonight, Venice needs Othello a lot more than it needs him.
+EXPLAIN|Now you meet Othello, and he's nothing like what you've been told. He's calm and dignified, and he comes from a royal family. Two groups come looking for him at once. One's from the Duke, who needs him for a war. The other's Desdemona's father with a gang, who says that he must have used black magic on her. Othello stops the fight with one quiet line, and they all go off to see the Duke.
+== 1.3
+WHERE|b|A council-chamber.
+WHO|The Duke and his senators. Then Othello, Brabantio, Desdemona and everybody else.
+WANT|The Duke wants to save Cyprus. Brabantio wants his daughter back.
+BEFORE|Two bits of trouble are about to meet in the same room.
+@ 0-5
+> The Duke and the senators are sitting at a table, with officers around them.
+> Duke: These reports don't agree with each other, so it's hard to believe them.
+> First Senator: That's right, they're all different. My letters say a hundred and seven ships.
+> Duke: And mine say a hundred and forty.
+> Second Senator: And mine say two hundred. But though they don't agree on an exact number, and that often happens when people are guessing, they all say that there's a Turkish fleet, and that it's heading for Cyprus.
+> Duke: Yes, when I think about it, that's likely enough. I don't feel safe just because they've got the numbers wrong. I believe the main point, and it scares me.
+o|composition|Agreement.
+t|credit|A reason to believe them.
+o|disproportion'd|Not matching.
+o|jump|Agree.
+o|just account|Exact number.
+o|the aim reports|The report's a guess.
+b|A Turkish fleet|The Turkish empire was huge, and Muslim, and Venice was frightened of it. They'd really fought over Cyprus, about thirty years before the play.
+o|approve|Believe, accept.
+@ 6-13
+> Sailor: (outside) Hey! Hey! Hello!
+> First Officer: It's a messenger from the warships.
+> A sailor comes in.
+> Duke: Now, what is it?
+> Sailor: The Turkish fleet's heading for Rhodes. Signor Angelo told me to report that to the government.
+> Duke: What do you make of this change?
+> First Senator: It can't be right. It doesn't stand up to any test of reason. It's a show, to make us look the wrong way. Think how important Cyprus is to the Turks. It matters more to them than Rhodes does, and they could take it more easily too, because it isn't as ready for war, and it hasn't got the defenses that Rhodes has. If we remember that, we can't believe that the Turks are so stupid as to leave the place that they want most until last, and pass up something that's easy and useful, to stir up a danger that won't get them anything.
+> Duke: No, you can be sure that he's not going to Rhodes.
+o|preparation|Fleet that's ready for war.
+o|makes for|Is heading for.
+o|assay|Test.
+o|pageant|Show.
+o|concerns|Matters to.
+o|facile|Easy.
+t|question|Fighting.
+o|brace|Readiness.
+o|wake and wage|Stir up and risk.
+o|profitless|Useless.
+j|To keep us in false gaze|Remember that phrase. "It's a show, to keep you looking the wrong way." Somebody in this play is very good at that, and he isn't a Turk.
+?|Why do we need all this about ships?|It feels slow, but watch how these men think. They get a report, and they don't just believe it. They ask whether it fits, who'd gain from it, and whether it's a trick. It's how to deal with a false story. Before the end of the play, you'll wish that somebody else had done it.
+@ 14-22
+> First Officer: Here's more news.
+> A messenger comes in.
+> Messenger: The Turks, my lords, were steering straight for the island of Rhodes, and they've joined up there with another fleet.
+> First Senator: Yes, that's what I thought. How many, do you guess?
+> Messenger: Thirty ships. And now they've turned around, and they're heading openly for Cyprus. Signor Montano, your loyal and brave servant, sends his respects, and tells you this, and begs you to believe him.
+> Duke: So it's Cyprus for sure. Isn't Marcus Luccicos in town?
+> First Senator: He's in Florence now.
+> Duke: Write to him from us, as fast as you can.
+> First Senator: Here come Brabantio and the brave Moor.
+o|Ottomites|Turks.
+o|injointed|Joined up.
+o|restem|Steer back again.
+o|frank appearance|No attempt to hide it.
+o|servitor|Servant.
+o|recommends|Informs.
+b|Signior Montano|He's the governor of Cyprus.
+o|dispatch|Send it.
+@ 23-28
+> Brabantio, Othello, Iago, Roderigo and some officers come in.
+> Duke: Brave Othello, we have to send you right away against our enemy, the Turks. (to Brabantio) I didn't see you there. Welcome, noble sir. We missed your advice and your help tonight.
+> Brabantio: And I missed yours. My good lord, forgive me. It wasn't my job, or anything that I'd heard about this business, that got me out of bed, and I'm not worrying about the country either. My own private sorrow's like a flood when the gates open. It swallows up all the other sorrows, and it's still as big as ever.
+> Duke: Why, what's the matter?
+> Brabantio: My daughter! Oh, my daughter!
+> Duke and Senator: Is she dead?
+o|employ|Use.
+j|I did not see you|The Duke greets Othello first, and he doesn't notice Brabantio. It tells you who matters tonight.
+t|general|Everybody's.
+o|aught|Anything.
+t|particular|Private.
+p|flood-gate|A gate that holds back a river.
+o|engluts|Gulps down.
+@ 29-34
+> Brabantio: Yes, to me. She's been tricked, stolen from me and ruined, with spells and drugs bought from fake doctors. She isn't stupid, or blind, or crazy. So nature couldn't go so horribly wrong without witchcraft.
+> Duke: Whoever's done this wicked thing, and cheated your daughter of herself and you of her, you can read the bloody book of law yourself, and take the harshest meaning that you like, yes, even if it was my own son whom you were accusing.
+> Brabantio: I humbly thank your grace. Here's the man. It's this Moor. It seems that you've sent specially for him, about the country's business.
+> Duke and Senator: We're very sorry about that.
+> Duke: (to Othello) What have you got to say about this?
+> Brabantio: Nothing, except that it's true.
+t|abused|Tricked.
+o|corrupted|Ruined.
+o|mountebanks|Fake doctors who sell fake medicines.
+o|preposterously|Ridiculously, back to front.
+o|err|Go wrong.
+o|deficient|Weak in the head.
+o|Sans|Without.
+o|beguiled|Cheated.
+t|proper|Own.
+w|Stood in your action|"Was the man you're accusing."
+o|mandate|Order.
+j|We are very sorry for't|The Duke's just promised him the harshest punishment there is, for anybody at all. Then he finds out who it is.
+@ 35
+> Othello: Most powerful, serious and respected lords, my very noble and good masters, it's completely true that I've taken away this old man's daughter. It's true that I've married her. That's the whole of my crime, from top to bottom, and there's nothing more to it. I'm rough in the way I talk, and I haven't got the gift of smooth, peaceful words. Since I was seven years old, until nine months ago, these arms of mine have done their best work in fields full of tents. I can't say much about this big world, except about fighting and battles. So I won't make myself look any better by speaking for myself. But if you'll kindly be patient, I'll tell you a plain, simple story about how I loved her. I'll tell you what drugs, what spells, what magic words and what mighty magic, since that's what I'm accused of, I used to win his daughter.
+o|potent|Powerful.
+o|approved|Tested, proven.
+w|The very head and front of my offending|"The whole of my crime."
+j|Rude am I in my speech|He says that he's no good at talking. Then he talks, and it's like music. The whole room's listening.
+o|pith|Strength.
+w|nine moons wasted|"Nine months ago."
+o|pertains to|Has to do with.
+o|broil|Fighting.
+o|unvarnish'd|Plain, not polished up.
+o|conjuration|Magic words.
+o|withal|With.
+?|Why does he tell them that he can't talk?|Partly it's a clever way to start a speech. It makes people trust you. But it's also a warning about him. He was in the army when he was seven. He knows everything about war, and he's had nine months of ordinary life. He doesn't know much about how people behave in houses.
+@ 36-40
+> Brabantio: She was never a bold girl. She was so quiet and shy that she blushed at herself. And that she, against nature, her age, her country, her good name and everything else, should fall in love with somebody she was afraid to look at! It's a lame, faulty mind that would believe that somebody so perfect could go so wrong, against all the rules of nature. We've got to look for some cunning trick from hell to explain it. So I say again that he worked on her with some strong drink that affects the blood, or some potion with a spell on it.
+> Duke: Saying so doesn't prove it. You need fuller and clearer evidence than these thin clothes and weak, everyday guesses that you're bringing against him.
+> First Senator: But speak, Othello. Did you use sly tricks or force to overpower this girl's feelings, and poison them? Or did it come from asking her, and from honest talk, one soul to another?
+> Othello: Please, send for the lady to come from the Sagittary, and let her talk about me in front of her father. If she says anything bad about me, don't just take away the trust and the job that you've given me. Sentence me to death.
+> Duke: Bring Desdemona here.
+o|maiden|Unmarried girl.
+w|Blush'd at herself|"She blushed at her own feelings."
+t|credit|Good name.
+o|maim'd|Lame, damaged.
+t|practises|Tricks.
+o|vouch|Swear.
+o|dram|A small drink.
+o|wrought upon|Worked on.
+o|overt|Open, clear.
+p|thin habits|Thin clothes. He means that the accusation's flimsy.
+t|modern|Ordinary, everyday.
+o|affordeth|Gives.
+t|foul|Wicked.
+j|let her speak of me|His whole defense is "Ask her." He trusts her completely, and he bets his life on what she'll say.
+?|What does Brabantio know about his daughter?|Not much, it turns out. He says that she's quiet, shy, and scared of her own shadow. In about five minutes she's going to walk in and prove every word of it wrong. She'd been leaning in the doorway for months, listening to those stories, and he never noticed.
+@ 41-43:11
+> Othello: Ensign, take them there. You know the place best. (Iago goes, with some servants.) And until she comes, I'll tell you, as honestly as I confess my sins to heaven, how I won this lovely lady's love, and she won mine.
+> Duke: Tell us, Othello.
+> Othello: Her father loved me. He often invited me, and he always asked me for the story of my life, year by year, the battles, the sieges, the luck that I've had. I went through it all, from when I was a boy, to the very moment that he asked me to tell it. I talked about terrible disasters, and exciting adventures at sea and on land. I talked about escaping by a hair, when a city wall was broken and death was a step away, and about being captured by a cruel enemy and sold as a slave, and how I got free, and what I did on my travels.
+o|conduct|Lead.
+o|vices of my blood|My sins.
+o|thrive|Succeed.
+j|Her father loved me|It's worth stopping at. Brabantio had him to dinner, over and over. He was a wonderful guest, and that's what he was supposed to stay.
+t|Still|Always.
+b|sieges|When an army sits around a city until it gives up.
+o|spake|Spoke.
+t|moving accidents|Exciting events.
+o|by flood and field|At sea and on land.
+o|hair-breadth scapes|Escapes as narrow as a hair.
+o|breach|A gap that's been broken in a wall.
+o|insolent|Proud, cruel.
+o|foe|Enemy.
+o|redemption|Being bought free.
+o|portance|How I behaved.
+@ 43:12-27
+> Othello: I got to talk about huge caves and empty deserts, rough quarries, rocks, and hills whose tops touch the sky. That's how it went. And about the cannibals, who eat each other, and men whose heads grow below their shoulders. Desdemona really wanted to hear this. But the housework was always calling her away. So she'd get it done as fast as she could, and come back, and gobble up my story with a greedy ear. I noticed that. And once, I picked a good moment, and I found a way to get her to beg me, with all her heart, to tell her the whole story of my wanderings. She'd heard bits of it, but never all of it together.
+o|antres|Caves.
+t|idle|Empty.
+o|hint|Chance.
+o|process|Story.
+b|The Anthropophagi|Man-eaters. It's Greek.
+b|men whose heads|Travel books of the time really did describe them, with pictures.
+w|seriously incline|"Lean in and really want to."
+o|thence|Away from there.
+p|a greedy ear|She eats his stories up, like food.
+o|pliant|Suitable.
+o|earnest|Sincere, serious.
+o|pilgrimage|Long journey.
+o|dilate|Tell in full.
+o|parcels|Bits.
+o|intentively|All together, with full attention.
+@ 43:28-42
+> Othello: I said yes. And I often made her cry, when I talked about some sad thing that happened to me when I was young. When I'd finished my story, she gave me a world of sighs for my trouble. She swore that it was strange, it was more than strange, it was sad, it was so terribly sad. She wished that she hadn't heard it. But she wished that God had made a man like that for her. She thanked me. And she told me that if I had a friend who loved her, I should just teach him how to tell my story, and that would win her. I took the hint, and I spoke. She loved me for the dangers that I'd been through, and I loved her because she felt for me. That's the only witchcraft that I've used. Here comes the lady. Let her tell you.
+w|beguile her of her tears|"Make her cry."
+o|distressful stroke|Sad blow.
+o|pains|Trouble.
+o|passing strange|Stranger than strange.
+o|wondrous|Terribly.
+j|such a man|"Such a man for her", or "that she could have been a man like that". She may mean both. She's been stuck in the house all her life, and he's been everywhere.
+j|if I had a friend that loved her|She's asking him to marry her, as plainly as a girl like her could do it.
+o|bade|Told.
+o|woo|Win somebody's love.
+w|she loved me for the dangers I had pass'd|"She loved me for what I'd been through, and I loved her because she felt sorry for me."
+j|the witchcraft I have used|He told her a story. That's the magic.
+?|How did they fall in love?|She listened. He'd been a slave and a soldier, and he'd probably never had anybody cry for him before. It's beautiful, and Shakespeare lets you see the thin place in it as well. They don't know each other very well. She fell in love with his story, and he fell in love with the way she listened to it.
+@ 44-47
+> Desdemona, Iago and some servants come in.
+> Duke: I think that this story would win my daughter too. Good Brabantio, make the best of a bad job. Men would rather fight with a broken sword than with their bare hands.
+> Brabantio: Please, listen to her. If she says that she did half the chasing, then let me be destroyed if I ever blame the man! Come here, young lady. Do you see anybody, in all this noble company, whom you ought to obey most?
+> Desdemona: My noble father, I can see here that my duty's divided. I owe you my life and my upbringing. My life and my upbringing both teach me to respect you. You're the master of my duty, and up to now I've been your daughter. But here's my husband. And my mother chose you over her own father. I say that I owe the Moor, my lord, as much duty as she showed to you.
+o|mangled|Damaged, cut up.
+o|wooer|The one who does the chasing.
+o|perceive|See.
+t|learn|Teach.
+t|education|Upbringing.
+o|preferring you before|Putting you ahead of.
+t|challenge|Claim.
+o|profess|Say openly.
+?|What's she like?|You've heard that she's shy, quiet, bewitched and stolen. Then she walks into a room full of the most powerful men in Venice, in the middle of the night, and she speaks perfectly clearly. Her argument's so good that he can't answer it: "Mom left her father for you." There's no spell on this girl.
+@ 48
+> Brabantio: God be with you! I'm finished. My lord, let's get on with the country's business. I'd rather adopt a child than have one of my own. Come here, Moor. I give you, with all my heart, something that I'd keep from you with all my heart, if you hadn't got it already. (to Desdemona) Because of you, my jewel, I'm truly glad that I haven't got any other children. Your running away would teach me to be a tyrant, and tie weights to their legs. I'm finished, my lord.
+t|get|Have, be the father of.
+j|with all my heart|The first one means "gladly", and he doesn't mean it. The second one means it.
+j|jewel|It might have been his pet name for her. It sounds bitter now.
+o|clogs|Heavy blocks of wood, tied to an animal's leg to stop it from running away.
+o|tyranny|Cruelty.
+?|How do you feel about Brabantio now?|He's been horrible. He's also a father whose only child has left without saying goodbye. Both things are true. He says, "I have done, my lord," and goes back to work, and you can hear that something's broken.
+@ 49-50
+> Duke: Let me talk as you would, and give you a wise saying or two, that may be a step to help these lovers back into your good books. When there's no cure, the pain's over, because you've seen the worst, and you've stopped hoping. If you cry over trouble that's gone, you're asking for some more. When luck takes something from you, and you can't keep it, be patient, and you turn the harm into a joke. A man who's been robbed, and smiles, steals something back from the thief. And a man who cries for nothing robs himself.
+> Brabantio: So let the Turks cheat us out of Cyprus! We haven't lost it, as long as we can smile! It's easy to take a wise saying when you've got nothing to be sad about, and you can just enjoy how it sounds. But if you've got to pay for your sorrow by borrowing from poor patience, then you've got the saying and the sorrow both to carry. These sayings are sweet or bitter, and they work both ways. But words are words. I've never heard yet of a broken heart that was cured through the ear. I humbly beg you, get on with the country's business.
+t|sentence|A wise saying, and also a judge's decision. They keep playing with the two.
+o|grise|Step.
+o|mourn|Cry for.
+o|mischief|Trouble.
+o|bootless|Useless.
+j|He robs himself|The Duke's speech rhymes, two lines at a time, like a greeting card.
+j|So let the Turk of Cyprus us beguile|He throws it straight back, in rhyme. "All right, let's smile while the Turks take Cyprus!"
+o|gall|Bitterness.
+o|equivocal|Able to go either way.
+j|the bruised heart was pierced through the ear|He says that words can't get at your heart through your ear. In this play, he's going to be proved very wrong.
+?|Why does the Duke's advice fail?|It's good advice, and it rhymes. But it's what people say when it isn't their daughter. Everyone who's ever been told "what's done is done" at a bad moment knows how Brabantio feels.
+@ 51-52
+> Duke: The Turks are heading for Cyprus with a huge fleet. Othello, you know best how strong the place is. We've got a man there who's good enough, but public opinion decides these things, and people feel safer with you. So you'll have to put up with spoiling the shine of your new happiness with this rough and violent trip.
+> Othello: My lords, habit's a tyrant, and it's made the hard, steel bed of war into the softest feather bed for me. I know that I naturally jump at anything hard. I'll take on this war against the Turks. So I bow to you, and I humbly ask you to make proper arrangements for my wife, with somewhere to live, some money, and the sort of comfort and company that suit the way she's been brought up.
+o|fortitude|Strength.
+o|substitute|Somebody who's standing in.
+o|sovereign mistress of effects|The queen who decides what gets done.
+o|slubber|Smear, spoil.
+o|gloss|Shine.
+o|boisterous|Rough.
+o|expedition|Trip.
+o|tyrant custom|Habit, which bosses you around.
+o|flinty|Hard as stone.
+o|thrice-driven bed of down|A mattress of the very softest feathers.
+o|agnise|Recognize in myself.
+o|alacrity|Eagerness.
+o|crave|Ask for.
+o|exhibition|Money to live on.
+o|besort|Suitable company.
+o|breeding|Upbringing.
+@ 53-58
+> Duke: If you like, she can stay at her father's.
+> Brabantio: I won't have it.
+> Othello: Nor will I.
+> Desdemona: Nor will I. I don't want to live there, and make my father angry whenever he sees me. Most gracious Duke, please listen kindly to what I've got to say, and give me your permission, to help a simple girl like me.
+> Duke: What do you want, Desdemona?
+> Desdemona: I loved the Moor so that I could live with him. My wild behavior, and the storm that I've made of my life, can trumpet that to the whole world. My heart belongs completely to what my lord is. I saw Othello's face in his mind. I gave my soul and my future to his honor and his courage. So, dear lords, if I'm left behind, a moth in peacetime, and he goes to the war, I'll lose the very things that I love him for. And I'll have a long, sad wait, while he's away. Let me go with him.
+o|reside|Live.
+o|unfolding|What I'm about to explain.
+o|prosperous|Kind, favorable.
+t|charter|Permission.
+p|storm of fortunes|She's turned her own life upside down, and she did it on purpose.
+j|I saw Othello's visage in his mind|"I saw his real face, and it was inside." Everyone else in this act has talked about the color of his skin.
+o|consecrate|Give, as something holy.
+p|A moth of peace|A little thing that flutters around at home and does nothing.
+o|bereft|Taken away.
+o|interim|Time in between.
+?|How brave is this?|She's asking to go to a war. She stands up in front of the government, and says that she loves him, body and soul, and that she didn't marry him so that she could sit at home. Everyone who says that she's meek hasn't been paying attention.
+@ 59
+> Othello: Please say yes to her. Heaven knows, I'm not asking because I want to please my appetite, or because I'm hot with desire. Those young feelings are dead in me. I'm asking so that I can be generous to what she wants. And God forbid that you should think that I'll neglect your serious, important work because she's with me. No. If Cupid's feathery little games ever make my eyes and my brain dull and sleepy, and my fun spoils my work, then let housewives make a frying pan out of my helmet, and let every shameful trouble come and attack my good name!
+o|palate|Taste.
+o|defunct|Dead, finished.
+o|bounteous|Generous.
+o|defend|Forbid.
+o|scant|Neglect.
+b|Cupid|The god of love, a boy with wings.
+o|wanton|Playful, lustful.
+o|speculative and officed instruments|My eyes and brain, that have a job to do.
+o|disports|Fun.
+j|make a skillet of my helm|A frying pan out of his helmet. He's picturing the most shameful thing that he can think of, for a soldier.
+o|indign|Shameful.
+o|adversities|Troubles.
+o|estimation|Good name.
+?|What's he so sure about?|That love will never get in the way of his work, or cloud his judgment. He's very certain, and he says it in front of the whole government. In tragedies, it's worth writing down the things that people are certain about.
+@ 60-66
+> Duke: You can decide that between you, whether she stays or goes. This can't wait. We've got to move fast.
+> First Senator: You have to leave tonight.
+> Othello: With all my heart.
+> Duke: We'll meet here again at nine in the morning. Othello, leave one of your officers behind. He'll bring you our orders, and anything else that goes with your rank.
+> Othello: If you please, my lord, I'll leave my ensign. He's an honest and trustworthy man. I'll have him bring my wife, and anything else that you think I need.
+> Duke: That's fine. Good night, everyone. (to Brabantio) And noble sir, if goodness is beautiful, your son-in-law's much more fair than black.
+> First Senator: Goodbye, brave Moor. Look after Desdemona.
+o|commission|Orders.
+o|quality and respect|Rank and importance.
+j|of honesty and trust|He's talking about Iago. Watch the word "honest" from now on. People are going to use it about him again and again.
+o|conveyance|Care, escort.
+o|delighted|Delightful.
+j|far more fair than black|He means it kindly. But it's a strange compliment: "He's so good that he's practically white."
+@ 67-68
+> Brabantio: Watch her, Moor, if you've got eyes in your head. She's lied to her father, and she may lie to you. (The Duke, the senators and the officers go.)
+> Othello: I'd bet my life that she's faithful! Honest Iago, I've got to leave my Desdemona with you. Please, get your wife to look after her. Bring them on when you get the best chance. Come, Desdemona. I've only got an hour to spend with you, for love, and business, and telling you what to do. We've got to obey the clock. (Othello and Desdemona go.)
+j|She has deceived her father, and may thee|It's the last thing that he says to them, and it's a curse. Iago's standing right there, and he hears it.
+t|faith|Being faithful.
+j|Honest Iago|There it is again.
+o|prithee|Please.
+b|thy wife|Her name's Emilia.
+o|in the best advantage|At the best moment.
+@ 69-77
+> Roderigo: Iago...
+> Iago: What is it, noble heart?
+> Roderigo: What do you think I'm going to do?
+> Iago: Why, go to bed and get some sleep.
+> Roderigo: I'm going to go and drown myself right now.
+> Iago: If you do, I'll never like you again. Why, you silly man!
+> Roderigo: It's silly to live when living's torture. And when death's our doctor, he writes us a prescription to die.
+> Iago: Oh, rubbish! I've been looking at the world for twenty-eight years, and ever since I could tell a good turn from a bad one, I've never met a man who knew how to love himself. Before I'd say that I was going to drown myself for the love of some hen, I'd change places with a baboon.
+> Roderigo: What should I do? I'm ashamed of being so crazy about her, but I haven't got the strength to fix it.
+t|incontinently|Right away.
+o|torment|Torture.
+j|death is our physician|He's being dramatic, and Iago doesn't take him seriously for a second.
+o|betwixt|Between.
+o|Ere|Before.
+o|guinea-hen|A noisy, spotted bird. It was slang for a cheap woman.
+t|fond|Crazy, foolish.
+t|virtue|Strength, power.
+o|amend|Fix.
+b|four times seven years|So he's twenty-eight.
+@ 78-79
+> Iago: Strength! I don't give a fig for that! It's up to us whether we're like this or like that. Our bodies are gardens, and our wills are the gardeners. We can plant nettles, or sow lettuce. We can put in one herb, and pull out another. We can grow just one kind, or lots of different ones. We can let it go to waste because we're lazy, or work hard and feed the soil. The power to do it, and the right to change it, is all in our wills. If we didn't have reason in one side of the scales, to balance the animal part in the other, our low, hot natures would make us do ridiculous things. But we've got reason to cool down our wild feelings, our sexual itches, our lusts that run away with us. And this thing that you call love, I think that it's just a cutting from that plant.
+> Roderigo: It can't be.
+j|a fig|It was a rude hand sign: "I don't care."
+p|our wills are gardeners|You choose what you grow. It's a really good speech, and you could put it on a wall. Look at who's saying it.
+o|nettles|Weeds that sting.
+b|hyssop|A garden herb. So is thyme.
+t|gender|Kind.
+o|sterile|With nothing growing.
+o|manured|Fed with dung.
+o|corrigible authority|The power to put things right.
+o|poise|Balance.
+o|sensuality|The body's desires.
+o|preposterous|Ridiculous.
+o|motions|Feelings.
+o|carnal stings|Sexual urges.
+p|unbitted|With no bit in its mouth, like a horse that nobody can steer.
+o|sect or scion|A cutting from a plant.
+@ 80~It is merely a lust
+> Iago: It's just an itch in the blood, and you're letting it happen. Come on, be a man! Drown yourself? Drown cats and blind puppies! I've told you that I'm your friend, and I'm tied to you with ropes that'll never break. I've never been able to help you as much as I can now. Put money in your purse. Come to the war. Hide your pretty face behind a fake beard. I say, put money in your purse. Desdemona can't go on loving the Moor for long, put money in your purse, and he won't go on loving her. It started violently, and you'll see it break up the same way. Just put money in your purse. These Moors keep changing what they want. Fill your purse with money. The food that tastes to him now as sweet as honey will soon be as bitter as medicine.
+o|merely|Only.
+j|drown cats and blind puppies|That's what people did with ones that they didn't want.
+o|perdurable|Everlasting.
+o|stead|Help.
+j|Put money in thy purse|He says it about nine times in this scene. "Sell what you've got, get cash, and bring it." He never says that he's going to be the one spending it.
+o|usurped|Fake, borrowed.
+o|commencement|Beginning.
+o|answerable sequestration|A separation to match.
+t|wills|Desires.
+o|locusts|The sweet beans of a tree.
+o|coloquintida|A very bitter fruit, used as medicine.
+?|Does Iago believe in love?|"It is merely a lust of the blood." He's just listened to Othello and Desdemona tell the most beautiful love story, and this is what he heard. Maybe he's saying it to keep Roderigo hoping. Or maybe he really can't see it, like somebody who can't hear music.
+@ 80~She must change for youth
+> Iago: She'll have to change to somebody young. When she's had enough of his body, she'll see what a mistake she's made. She's got to have a change, she's got to. So put money in your purse. If you really need to go to hell, find a nicer way to do it than drowning. Get all the money that you can. If a holy ceremony, and a weak promise between a wandering savage and a very clever Venetian girl, isn't too much for my brains and all the devils in hell, you'll have her. So get money. To hell with drowning yourself! It's quite the wrong thing to do. You'd do better to get hanged for having your fun, than to be drowned and go without her.
+o|sated|Full, tired of it.
+o|sanctimony|Holiness. He means the marriage.
+j|an erring barbarian|A wandering savage. "Barbarian" also plays on Barbary, in Africa.
+o|supersubtle|Very clever, very sly.
+o|vow|Promise.
+o|pox of|"To hell with".
+o|compassing|Getting.
+j|all the tribe of hell|He says it like a joke, as if the devils are on his team.
+@ 81-89
+> Roderigo: Will you really help me, if I count on it?
+> Iago: You can be sure of me. Go and get money. I've told you often, and I'll tell you again and again, I hate the Moor. My reason's deep in my heart, and yours is just as good. Let's join together to get our revenge on him. If you can sleep with his wife, you'll have your pleasure and I'll have my fun. There are a lot of things in time's womb that are waiting to be born. Quick march! Go and get your money. We'll talk more about this tomorrow. Goodbye.
+> Roderigo: Where shall we meet in the morning?
+> Iago: At my rooms.
+> Roderigo: I'll come early.
+> Iago: Go on, goodbye. Listen, Roderigo?
+> Roderigo: What is it?
+> Iago: No more drowning, do you hear?
+> Roderigo: I'm a changed man. I'm going to sell all my land. (He goes.)
+o|fast to|Firmly behind.
+o|issue|Result.
+o|hearted|Deep in my heart.
+o|conjunctive|Joined together.
+o|cuckold|Sleep with a man's wife.
+p|the womb of time|The future's pregnant, and something's going to be born.
+o|Traverse|An army order: "March!"
+o|betimes|Early.
+j|sell all my land|He was going to die for love. Now he's going to go broke for it.
+@ 90:0-8
+> Iago: That's how I always turn a fool into my wallet. I'd be insulting everything that I've learned if I wasted my time with an idiot like that, except for my fun and my profit. I hate the Moor. And people are saying that he's done my job for me between my sheets. I don't know if it's true. But just because I suspect something like that, I'm going to act as if I was sure. He thinks well of me. That'll help me to work on him.
+o|profane|Insult something precious.
+o|expend|Spend.
+o|snipe|A bird that's easy to trap. A fool.
+j|'twixt my sheets|He says that people think that Othello's slept with Emilia. There's no sign anywhere in the play that it's true.
+o|abroad|Going around.
+o|surety|Certain.
+?|Has he got a new reason?|In 1.1 it was the job. Now it's his wife. And listen to how he says it: "I know not if't be true, but I'll act as if it is." A rumor's enough. He's going to do whatever he feels like, and find the reasons afterward.
+@ 90:9-21
+> Iago: Cassio's a handsome man. Let me see now. To get his job, and to please myself with a double trick... How, how? Let's see. After a while, I'll whisper lies in Othello's ear, that Cassio's too friendly with his wife. He's got the looks and the smooth manners to be suspected. He's made to turn women's heads. The Moor's got an open, honest nature. He thinks that people are honest if they only look it. He can be led by the nose as easily as a donkey. I've got it! It's begun. Hell and night must bring this monster baby into the light of the world. (He goes.)
+t|proper|Handsome.
+p|plume up|Put a feather in its cap.
+o|knavery|Wickedness.
+t|abuse Othello's ear|Fill it with lies.
+o|dispose|Manner.
+o|framed|Made.
+t|free|Generous, trusting.
+t|tenderly|Easily.
+o|engender'd|Conceived, begun.
+p|this monstrous birth|The "womb of time" again. He's thought of the plan, and now he's going to be its mother.
+?|What's Othello's weak spot?|"He thinks men honest that but seem to be so." It isn't that he's stupid, or violent. It's that he's honest himself, so he can't imagine somebody who isn't. Iago's plan is to use the best thing about him. And notice that you're the only one whom he tells. For the rest of the play, you'll know, and you won't be able to do anything about it.
+EXPLAIN|The Duke needs Othello to go and fight the Turks. Brabantio says that Othello used magic to steal his daughter. So Othello explains: he told her the story of his life, and she fell in love with him. Desdemona comes in and says that it's true, and that she wants to go to Cyprus with him. The Duke lets them go. Then Iago, whom everybody calls honest, talks Roderigo into giving him all his money, and he makes up a plan. He's going to tell Othello that his wife's in love with Cassio.

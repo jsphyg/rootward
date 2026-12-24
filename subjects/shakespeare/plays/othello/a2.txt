@@ -1,0 +1,679 @@
+== 2.1
+WHERE|c|A Sea-port in Cyprus. An open place near the quay.
+WHO|Montano, the governor of Cyprus, and some gentlemen. Then ship after ship comes in: Cassio, then Desdemona with Iago and Emilia, then Othello.
+WANT|Everybody wants the ships to be safe. Iago wants to get to work.
+BEFORE|We've left Venice for good. It's some weeks later, on an island in the middle of the sea, and there's a huge storm.
+@ 0-5
+> Montano and two gentlemen come in.
+> Montano: What can you see out at sea, from the point?
+> First Gentleman: Nothing at all. The waves are huge. I can't make out a single sail between the sky and the sea.
+> Montano: I think that the wind's been loud on land, too. I've never known a stronger blast shake our walls. If it's been bullying the sea like that, what wooden ship could hold together, with mountains of water falling on it? What's going to come of this?
+> Second Gentleman: It'll scatter the Turkish fleet. Just go and stand on the foaming shore. The angry waves look as if they're hitting the clouds. The windblown water, with its high, monstrous mane, looks as if it's throwing itself at the stars of the Little Bear, and putting out the ones that guard the North Star. I've never seen a rage like it on the wild sea.
+> Montano: If the Turkish fleet hasn't found shelter in some bay, they've drowned. They can't possibly get through it.
+o|cape|Point of land.
+o|discern|See.
+o|highwrought|Stormy, worked up.
+o|the main|The open sea.
+o|Descry|See, make out.
+o|battlements|The tops of the castle walls.
+o|ruffian'd|Behaved like a thug.
+p|ribs of oak|The wooden frame of a ship. "Mountains" are waves.
+o|hold the mortise|Keep their joints together.
+o|segregation|Scattering.
+o|chidden billow|Scolded wave.
+o|pelt|Hit.
+p|monstrous mane|The wave's like the mane of a wild horse or a lion.
+b|the burning bear|The stars of the Little Bear. The North Star's in it, and sailors steered by that.
+o|quench|Put out.
+o|molestation|Disturbance.
+o|enchafed|Angry.
+o|embay'd|Safe in a bay.
+w|bear it out|"Get through it."
+?|Why start with a storm?|Venice was all rules, courts and council meetings. The law worked there. Now we're out where nothing's safe and nobody's in control. And notice that the storm does its damage before the scene starts. The other kind is just getting off the boat.
+@ 6-13
+> A third gentleman comes in.
+> Third Gentleman: News, boys! Our war's over! This wild storm's given the Turks such a beating that their plan's stopped dead. A fine ship from Venice has seen most of their fleet badly damaged and wrecked.
+> Montano: What! Is that true?
+> Third Gentleman: The ship's in the harbor, one from Verona. Michael Cassio, the lieutenant of that great soldier, the Moor Othello, has come ashore. The Moor's still at sea. He's on his way here to take full charge of Cyprus.
+> Montano: I'm glad. He'll make a fine governor.
+> Third Gentleman: But this same Cassio, though he's cheerful about the Turks' losses, looks worried, and he's praying that the Moor's safe. They got separated by the terrible storm.
+> Montano: Please God that he is. I've served under him, and he commands like a real soldier. Let's go down to the shore! We'll see the ship that's come in, and look out for brave Othello, until we can't tell the sea from the blue sky.
+> Third Gentleman: Come on, let's do that. Every minute we can expect more ships.
+o|tempest|Storm.
+o|designment halts|Plan's stopped, or is limping.
+o|grievous|Terrible.
+o|sufferance|Damage.
+w|is in full commission here|"Is coming to take full charge here."
+t|sadly|Seriously, worried.
+o|foul|Bad, dirty.
+o|An indistinct regard|A blur, all one color.
+o|expectancy|Waiting for.
+o|arrivance|Arrivals.
+j|our wars are done|The war's over before it starts. So now there's a great soldier on an island with nothing to fight.
+@ 14-21
+> Cassio comes in.
+> Cassio: Thank you, brave men of this fighting island, for thinking so well of the Moor! Oh, may heaven protect him from the weather! I lost him on a dangerous sea.
+> Montano: Has he got a good ship?
+> Cassio: It's strongly built, and he's got a pilot who's known to be an expert. So my hopes haven't died of too much feeding. They've got a good chance of getting better. (Voices outside shout, "A sail, a sail, a sail!")
+> A fourth gentleman comes in.
+> Cassio: What's that noise?
+> Fourth Gentleman: The town's empty. There are crowds of people standing along the edge of the sea, and they're shouting, "A sail!"
+> Cassio: I hope that it's the governor. (Guns fire.)
+t|approve|Admire.
+o|the elements|The weather.
+o|bark|Ship.
+o|stoutly timber'd|Built of strong wood.
+o|pilot|The man who steers.
+o|allowance|Reputation.
+p|not surfeited to death|His hope's like a patient. It hasn't been overfed, so it may get well.
+p|the brow o' the sea|The edge of the cliff.
+@ 22-27
+> Second Gentleman: They're firing a friendly salute. They're on our side, at least.
+> Cassio: Please, sir, go and find out for us who it is that's come in.
+> Second Gentleman: I will. (He goes.)
+> Montano: But tell me, good lieutenant, is your general married?
+> Cassio: Very luckily. He's won a girl who's better than any description, or any wild praise. She's better than the cleverest things that poets can write. Just as she is, the way God made her, she wears out anybody who tries to invent words for her.
+> The second gentleman comes back.
+o|discharge their shot of courtesy|Fire guns to say hello.
+o|wived|Married.
+o|achieved|Won.
+o|paragons|Is better than.
+o|quirks|Clever phrases.
+o|blazoning|Praising.
+o|vesture of creation|The clothes that God gave her. He means her own natural self.
+o|ingener|Inventor.
+j|most fortunately|This is how Cassio talks about women, in big, polite, flowery phrases. He's from Florence, and he's proud of his manners. It's going to be used against him.
+@ 28-32
+> Cassio: Well! Who's come in?
+> Second Gentleman: It's a man called Iago, the general's ensign.
+> Cassio: He's had a wonderful, lucky trip. Even the storms, the high seas, the howling winds, the jagged rocks and the sandbanks, those traitors hiding under the water to catch an innocent ship, have a feeling for beauty. They gave up their deadly habits, and let the heavenly Desdemona pass safely by.
+> Montano: Who's she?
+> Cassio: The lady that I was talking about. She's our great captain's captain. Bold Iago was put in charge of bringing her, and he's landed here a week before we expected. Great God, look after Othello, and fill his sail with your own powerful breath, so that he can bless this bay with his tall ship, and pant with love in Desdemona's arms, and put new fire in our worn-out hearts, and bring comfort to all of Cyprus!
+o|gutter'd|Jagged.
+o|congregated sands|Sandbanks.
+o|ensteep'd|Hidden under water.
+o|clog|Block.
+o|keel|The bottom of a ship.
+o|omit|Give up.
+t|mortal|Deadly.
+j|our great captain's captain|She's the boss of the boss. He means it as a compliment.
+o|conduct|Care.
+o|footing|Landing.
+o|anticipates|Comes before.
+o|A sennight's|A week's.
+b|Jove|The king of the Roman gods.
+o|extincted|Put out, like a fire.
+?|Is Cassio in love with her?|No, but he talks as if she's a goddess. "The divine Desdemona." The rocks and the waves let her pass because she's so beautiful. It's just good manners, turned up very loud. But you can see how it would sound if somebody repeated it.
+@ 33-40
+> Desdemona, Emilia, Iago and Roderigo come in, with servants.
+> Cassio: Oh, look! The ship's treasure has come ashore! Kneel to her, men of Cyprus. Hail, lady! May the grace of heaven be in front of you, and behind you, and all around you!
+> Desdemona: Thank you, brave Cassio. What news have you got of my husband?
+> Cassio: He isn't here yet. All I know is that he's well, and he'll be here soon.
+> Desdemona: Oh, but I'm afraid... How did you lose each other?
+> Cassio: The great fight between the sea and the sky separated us. But listen! A sail! (Voices outside shout, "A sail, a sail!" Guns fire.)
+> Second Gentleman: They're saluting the castle. It's a friend, too.
+> Cassio: Go and get the news. (A gentleman goes.) Good ensign, welcome. (to Emilia) Welcome, madam. Don't be annoyed, good Iago, that I'm being so friendly. It's the way I was brought up that makes me so bold. (He kisses her.)
+w|let her have your knees|"Kneel to her."
+o|Enwheel|Circle.
+o|tidings|News.
+o|contention|Fight.
+o|fellowship|Being together.
+o|citadel|Castle.
+o|gall your patience|Annoy you.
+w|extend my manners|"Greet her the way I do", with a kiss.
+j|'tis my breeding|He's politely telling Iago that he's got better manners than Iago has. And he's kissing his wife. Iago smiles.
+@ 41-49
+> Iago: Sir, if she gave you as much of her lips as she often gives me of her tongue, you'd have had enough.
+> Desdemona: Oh dear, she hardly ever speaks.
+> Iago: Honestly, too much. I always find it so, when I want to go to sleep. In front of your ladyship, I admit, she puts her tongue away in her heart, and scolds in her thoughts.
+> Emilia: You've got no reason to say that.
+> Iago: Come on, come on, you women. You're pretty as pictures when you go out, as noisy as bells in your sitting rooms, and wildcats in your kitchens. You act like saints when you hurt people, and devils when they hurt you. You play at doing the housework, and you work hard in bed.
+> Desdemona: Oh, shame on you, you liar!
+> Iago: No, it's true, or I'm a Turk. You get up to play, and go to bed to work.
+> Emilia: I won't ask you to write my praises.
+> Iago: No, don't.
+j|As of her tongue|He means her nagging.
+o|bestows on|Gives.
+t|still|Always.
+t|list|Want.
+o|chides|Scolds.
+j|pictures out of doors|It's an old joke, that women are quiet and pretty in public and terrible at home. He tells it with a grin, and nobody quite notices that he means it.
+o|Players|Actors, or people who are only playing at it.
+b|housewives|It could mean a good housekeeper, or a loose woman. He means both.
+o|fie|"Shame!"
+o|slanderer|Somebody who tells lies about people.
+@ 50-60
+> Desdemona: What would you write about me, if you had to praise me?
+> Iago: Oh, gentle lady, don't make me do it. I'm nothing if I'm not critical.
+> Desdemona: Come on, try. Has somebody gone down to the harbor?
+> Iago: Yes, madam.
+> Desdemona: (to herself) I'm not really cheerful. I'm hiding how I feel, by pretending. (out loud) Come on, how would you praise me?
+> Iago: I'm working on it. But my ideas come out of my head like glue out of rough wool. They pull my brains out with them. But my Muse is in labor, and here's the baby. "If she's pretty and clever, prettiness and brains, the one's for using, and the other one uses it."
+> Desdemona: That's good! What if she's dark and clever?
+> Iago: "If she's dark, but she's got a brain, she'll find a white man who'll like her dark skin."
+> Desdemona: It's getting worse and worse.
+> Emilia: What if she's pretty and stupid?
+> Iago: "No pretty woman was ever stupid yet. Even her silliness helped her get an heir."
+o|put me to't|Make me do it.
+j|I am nothing, if not critical|He says it like a joke, and it's the truth. He can find something wrong with anything.
+o|assay|Try.
+w|The thing I am|"Hide how I really feel."
+j|I am not merry|She's terrified that Othello's drowned. So she's keeping herself busy with silly jokes. It's a very human thing to do.
+o|invention|Imagination.
+o|pate|Head.
+b|birdlime|Sticky glue for catching birds.
+o|frize|Rough wool.
+b|my Muse labours|A Muse is a goddess who gives poets ideas. This one's having a baby.
+t|fair|Beautiful, and also light-skinned.
+t|black|Dark-haired or dark-skinned. People thought that it was the opposite of pretty.
+j|a white|A white man, and also the middle of a target. "Hit the white" was a dirty joke.
+t|folly|Silliness, and also sleeping around.
+?|Isn't this the wrong time for jokes?|That's what makes it good. She's waiting to find out whether her husband's alive. Everybody's watching the sea and pretending not to. And under cover of being the funny man, Iago's telling her exactly what he thinks of women: they're all for sale.
+@ 61-68
+> Desdemona: Those are silly old jokes, to make fools laugh in a bar. What miserable praise have you got for a woman who's ugly and stupid?
+> Iago: "No woman's so ugly, and so stupid too, that she doesn't do the dirty tricks that the pretty, clever ones do."
+> Desdemona: Oh, what ignorance! You're giving the best praise to the worst ones. But what could you say about a really good woman, somebody so good that even spite itself would have to speak up for her?
+> Iago: "A woman who was always pretty, and never proud, could always find the words, and was never loud, was never short of money, but never dressed up, and didn't do what she wanted, though she knew that she could, who, when she was angry, and could have her revenge, told herself to put up with it, and let her anger go, who was never so silly as to swap a cod's head for a salmon's tail, who could think, and never tell you what was on her mind, and see men following her, and never look around, she'd be a woman, if there ever was a woman like that..."
+> Desdemona: To do what?
+> Iago: "To breastfeed idiots, and keep track of the grocery bill."
+> Desdemona: Oh, what a weak, feeble ending! Don't listen to him, Emilia, even if he is your husband. What do you think, Cassio? Isn't he a rude, dirty-minded teacher?
+> Cassio: He says what he thinks, madam. You may like him better as a soldier than as a scholar.
+t|fond|Silly.
+o|paradoxes|Sayings that sound as if they can't be true.
+o|alehouse|Bar.
+t|foul|Ugly. A line later, "foul" also means dirty.
+o|pranks|Tricks.
+o|vouch|Good word, approval.
+o|gay|Dressed up in bright clothes.
+j|the cod's head for the salmon's tail|Swap something good for something useless. There's probably something rude in it.
+o|nigh|Near.
+o|wight|Person.
+o|suitors|Men who want to marry her.
+j|chronicle small beer|Write down how much weak beer got drunk. After twelve lines of building her up, he says that all the perfect woman's good for is housework.
+o|suckle|Breastfeed.
+o|impotent|Weak.
+t|liberal|Loose-mouthed, rude.
+o|relish|Enjoy.
+j|in the soldier than in the scholar|He's looking down on him again: "He's not educated, of course." It stings.
+?|Is he describing anybody we know?|A woman who's beautiful, and not proud, who can speak and isn't loud, who gives up what she wants. It sounds very much like Desdemona. He can see exactly how good she is. And he ends it with a sneer, because he can't leave a good thing standing.
+@ 69-73
+> Iago: (to himself) He's taking her by the hand. Yes, nice, whisper. I'll catch a big fly like Cassio with a spider's web as small as this. Yes, smile at her, go on. I'll tie you up in your own good manners. "You're so right, it is, indeed." If little tricks like these lose you your job as lieutenant, you'll wish that you hadn't kissed your three fingers so often, and now you're doing it again, playing the gentleman. Very good. Well kissed! Excellent manners! "It is, indeed." Your fingers on your lips again? I wish that they were enema tubes! (A trumpet sounds.) The Moor! I know his trumpet.
+> Cassio: You're right.
+> Desdemona: Let's go and meet him.
+> Cassio: Look, here he comes!
+> Othello comes in, with servants.
+o|palm|The inside of the hand.
+p|as little a web as this|He's the spider. All that Cassio's done is hold her hand politely.
+o|ensnare|Trap.
+o|gyve|Chain up.
+b|kissed your three fingers|A fancy way for a gentleman to greet a lady.
+o|play the sir|Act the fine gentleman.
+o|apt|Likely.
+o|clyster-pipes|Tubes for giving somebody an enema. He's got a disgusting mind.
+?|What did you actually see?|A polite man held a worried lady's hand. That's all. But now you've seen it through Iago's eyes too, and it looks different, doesn't it? He's just shown you how the trick works, and it worked on you a little.
+@ 74-78
+> Othello: Oh, my beautiful warrior!
+> Desdemona: My dear Othello!
+> Othello: I'm as amazed as I'm happy to see you here before me. Oh, joy of my soul! If every storm's followed by a calm like this, then let the winds blow until they've woken up the dead! Let my poor ship climb hills of water as high as Olympus, and drop down again as low as hell is from heaven! If I died now, I'd die at my happiest. I'm afraid that my soul's so completely happy that there'll never be another joy like this one, in whatever's coming.
+> Desdemona: God forbid! Our love and our happiness are going to grow, just as our days do!
+> Othello: Amen to that, sweet heaven! I can't say enough about how happy I am. It chokes me here. It's too much joy. And let this, and this (he kisses her), be the biggest fights that our hearts ever have!
+j|fair warrior|She wanted to go to the war with him. He loves her for it.
+t|content|Happiness.
+o|bark|Ship.
+b|Olympus-high|Olympus is the mountain where the Greek gods lived.
+o|absolute|Complete.
+o|Succeeds|Follows.
+b|discords|Wrong notes in music, and also quarrels.
+?|Why does he talk about dying?|He's so happy that it frightens him. "If it were now to die, 'twere now to be most happy." He's a man who's never had much peace, and he can't believe that it'll last. She answers, simply, that it'll just get better. They love each other in different ways, and it's one of the loveliest moments in the play. Remember it.
+@ 79-80
+> Iago: (to himself) Oh, you're in tune now! But I'll loosen the strings that are making this music, honest as I am.
+> Othello: Come on, let's go to the castle. Here's the news, friends. Our war's over. The Turks have drowned. How are my old friends on this island? Honey, they're going to love you in Cyprus. They've always been very good to me. Oh, my sweet, I'm chattering on, and I'm silly with happiness. Please, good Iago, go down to the bay, and get my trunks off the ship. Bring the captain up to the castle. He's a good man, and he deserves a lot of respect. Come, Desdemona. I say it again, it's good to see you in Cyprus. (Othello, Desdemona and the servants go.)
+b|set down the pegs|Pegs hold a violin's strings tight. If you turn them down, the music goes sour.
+j|As honest as I am|He enjoys the word more than anyone.
+o|prattle|Chatter.
+o|dote|Am crazy with love.
+o|disembark my coffers|Unload my trunks.
+t|challenge|Deserve.
+@ 81-82
+> Iago: (to a servant) Meet me at the harbor in a minute. (to Roderigo) Come here. If you're brave, and they say that even low men get nobler than they really are when they're in love, listen to me. The lieutenant's on guard duty tonight. First, I've got to tell you this. Desdemona's quite plainly in love with him.
+> Roderigo: With him! Why, that's impossible.
+t|presently|Right away.
+o|valiant|Brave.
+t|list me|Listen to me.
+o|court of guard|Guardhouse.
+j|'tis not possible|For once in his life, Roderigo's got it right.
+?|Why does Roderigo keep believing him?|Because he wants to. If Desdemona's in love with Cassio, then she's the sort of woman who might fall for Roderigo one day. Iago's insulting her, and Roderigo hears hope.
+@ 83~Lay thy finger thus
+> Iago: Put your finger on your lips, and let me teach you something. Think how violently she fell in love with the Moor at first, and only because he bragged and told her fantastic lies. Do you think that she'll go on loving him for chattering? Don't let your wise heart believe it. She's got to have something nice to look at. And what fun's it going to be for her to look at the devil? When you've had your fun, and your blood's cooled down, you need something to heat it up again and make you hungry. You need good looks, somebody of your own age, with the same manners and the same kind of beauty. And the Moor's got none of that. So, without the things that she needs, her delicate nature's going to feel cheated. She'll begin to feel sick, and dislike the Moor, and hate him. Nature itself will teach her, and push her to choose somebody else.
+o|instructed|Taught.
+o|fantastical|Made up, wild.
+o|discreet|Wise.
+b|the devil|He means Othello, because he's black.
+o|inflame|Set on fire.
+o|satiety|Being full.
+t|favour|Looks.
+o|sympathy in years|Being the same age.
+o|defective|Lacking.
+t|for want of|Because she lacks.
+o|heave the gorge|Feel like throwing up.
+o|disrelish|Dislike.
+j|very nature will instruct her|There it is again: "Nature says that they don't belong together." Her father said it, and now Iago does. Think about who keeps saying it, and what they want.
+@ 83~Now, sir, this granted
+> Iago: Now, sir, if you agree with that, and it's obvious and natural, who's standing higher up the ladder for this bit of luck than Cassio? He's a smooth-talking rascal, with only enough conscience to look polite and kind on the outside, so that he can get what his filthy, hidden desires are after. Nobody, nobody! He's a slippery, sly rascal, who looks for chances, and he can make up a chance even when there isn't one. He's a devil of a rascal. Besides, he's handsome, and he's young, and he's got everything that silly, green girls look for. He's a perfect plague of a rascal. And the woman's noticed him already.
+o|pregnant|Obvious.
+o|eminent|High up.
+o|voluble|Smooth-talking.
+o|conscionable|Having a conscience.
+o|humane seeming|Looking kind.
+o|compassing|Getting.
+o|salt|Lustful.
+o|counterfeit|Fake.
+o|requisites|Things that are needed.
+o|pestilent|Like a plague.
+j|a slipper and subtle knave|A slippery rascal with no conscience, who fakes his chances. He's describing himself perfectly.
+@ 84-86
+> Roderigo: I can't believe that about her. She's so good and so holy.
+> Iago: Holy, my foot! The wine that she drinks is made from grapes, like everybody's. If she was holy, she'd never have loved the Moor. Holy pudding! Didn't you see her playing with the palm of his hand? Didn't you notice that?
+> Roderigo: Yes, I did. But that was just politeness.
+j|Blessed fig's-end|"Holy, my foot!"
+t|condition|Character.
+j|made of grapes|She's human, just like anybody else.
+o|paddle with|Play with.
+j|that was but courtesy|He's right again. He's a fool, but he saw what we saw. Iago's got to talk him out of his own eyes.
+@ 87-92
+> Iago: It was lust, I swear by this hand! It's the first page, the secret introduction to a whole story of lust and dirty thoughts. Their lips were so close that their breath hugged. Filthy thoughts, Roderigo! When little things like that lead the way, the main event comes right behind, with two bodies as one. Yuck! But sir, do as I tell you. I've brought you from Venice. Be on guard tonight. I'll see that you get your orders. Cassio doesn't know you. I won't be far away. Find some way to make Cassio angry. Talk too loudly, or insult the way he runs things, or do anything else that you like, when you get the chance.
+> Roderigo: All right.
+> Iago: Sir, he's hasty, and he loses his temper fast. Maybe he'll hit you. Provoke him, so that he will. Because I'll use that to start a riot in Cyprus, and it won't settle down again until Cassio's been fired. So you'll have a shorter road to what you want, because I'll have a way to help you, and we'll have got rid of the thing that's blocking us. As long as it's there, we've got no hope.
+> Roderigo: I'll do it, if I can find a chance.
+> Iago: You will, I promise. Meet me in a little while at the castle. I've got to get his things off the ship. Goodbye.
+> Roderigo: Goodbye. (He goes.)
+o|Lechery|Lust.
+p|index and obscure prologue|The list at the front of a book, and the speech at the start of a play.
+o|mutualities|Little shared touches.
+o|marshal|Lead.
+o|incorporate|Two bodies in one.
+o|tainting|Insulting.
+o|minister|Provide.
+o|rash|Hasty.
+o|choler|Anger.
+o|haply|Perhaps.
+o|mutiny|Riot.
+o|qualification|Calming down.
+o|displanting|Getting rid of.
+o|impediment|Thing that's in the way.
+t|prosperity|Success.
+o|warrant|Promise.
+o|necessaries|Luggage.
+@ 93:0-13
+> Iago: I really do believe that Cassio loves her. And that she loves him is likely, and easy to believe. The Moor, though I can't stand him, is a faithful, loving, noble man. And I'm pretty sure that he'll be a very loving husband to Desdemona. Now, I love her too, and not just out of lust, though maybe I'm guilty of a sin that's just as big. It's partly to feed my revenge. Because I suspect that the lustful Moor's jumped into my seat. The thought of it eats away at my insides like poison. Nothing can satisfy me, or ever will, until I'm even with him, a wife for a wife.
+t|apt|Likely.
+o|howbeit|Although.
+j|a constant, loving, noble nature|He hates Othello, and he still sees exactly how good he is. He isn't mistaken about anybody.
+o|peradventure|Perhaps.
+o|accountant|Guilty.
+p|diet my revenge|Feed it, like a hungry animal.
+j|leap'd into my seat|He means that Othello's slept with Emilia.
+o|gnaw my inwards|Eat away at my insides.
+?|How many reasons is that?|Let's count. He lost the job. Othello may have slept with his wife. And now he says that he "loves" Desdemona, too. In a minute he'll add that Cassio may have slept with his wife as well. When somebody gives you that many reasons, you start to wonder whether any of them is the real one. A famous poet called it "the motive-hunting of a motiveless malignity". He meant evil that's looking around for an excuse.
+@ 93:14-26
+> Iago: Or if I can't do that, I'll make the Moor so jealous that good sense can't cure him. To do that, if this piece of trash from Venice, whom I'm holding back from running too fast, does what I set him on to do, I'll have our Michael Cassio at my mercy. I'll tell the Moor filthy lies about him, because I'm afraid that Cassio's worn my nightcap too. I'll make the Moor thank me, love me, and reward me for making a complete donkey of him, and for plotting against his peace and quiet, until he goes crazy. It's all in here (he points to his head), but it's still a muddle. You never see the plain face of a trick until it's been played. (He goes.)
+p|trash|Worthless person. Then "to trash" means to hold back a hunting dog. He's talking about Roderigo both times.
+p|on the hip|A wrestling hold. "I'll have him where I want him."
+o|rank garb|Filthy way.
+j|my night-cap|He thinks that Cassio's been in his bed, too. He thinks that about everyone.
+o|egregiously|Outstandingly.
+o|practising upon|Plotting against.
+o|Knavery's|A trick's.
+j|make the Moor thank me|He's not just going to destroy him. He wants to be thanked for it.
+EXPLAIN|There's a terrible storm, and it wrecks the Turkish ships, so the war's over before it's begun. Everybody lands safely in Cyprus. Othello and Desdemona are so happy to see each other that it scares him. But Iago's seen Cassio hold Desdemona's hand, just to be polite. He tells Roderigo that they're in love. The plan is to get Cassio into a fight tonight, so that he loses his job.
+== 2.2
+WHERE|c|A street.
+WHO|A herald, who reads out the news.
+WANT|To get the party started.
+BEFORE|The Turks have drowned, and the general's married.
+@ 0-1
+> A herald comes in with an announcement, and people follow him.
+> Herald: This is what our noble and brave general, Othello, wants. Now that the news has come that the Turkish fleet's completely destroyed, everybody should celebrate. Some can dance, some can light bonfires, and everyone can have whatever fun and games they like. Because, besides this good news, it's the party for his wedding. That's what he wanted announced. All the kitchens and wine cellars are open. You're all free to feast from now, five o'clock, until the bell strikes eleven. God bless the island of Cyprus, and our noble general Othello! (They go.)
+o|tidings|News.
+o|mere perdition|Complete destruction.
+w|put himself into triumph|"Celebrate."
+o|revels|Parties.
+t|addiction|Taste, what he likes.
+o|nuptial|Wedding.
+o|offices|Kitchens and storerooms, where the food and drink are.
+j|full liberty of feasting|Free drinks for six hours, on an army base, with Iago there.
+?|What's this tiny scene for?|It tells you that tonight everybody's going to be drinking. It also gives the actors time to change. And it's kind. It's the last time in the play that a whole town's happy.
+EXPLAIN|Othello's told everybody to have a party tonight, because the Turks are gone and he's just got married. There's free food and drink for everyone until eleven.
+== 2.3
+WHERE|d|A hall in the castle.
+WHO|Cassio, who's in charge of the guard. Iago, who's brought some wine. Later, Othello, who's been got out of bed.
+WANT|Iago wants Cassio drunk. Cassio wants to be polite.
+BEFORE|It's Othello's wedding night, and he wants everything kept quiet.
+@ 0-3
+> Othello, Desdemona and Cassio come in, with servants.
+> Othello: Good Michael, take care of the guard tonight. Let's set a good example, and know when to stop, and not have more fun than is sensible.
+> Cassio: Iago's got his orders. But even so, I'll see to it myself.
+> Othello: Iago's very honest. Good night, Michael. Come and talk to me first thing tomorrow. (to Desdemona) Come, my dear love. We've made our purchase, and now comes the fun of it. You and I haven't enjoyed it yet. Good night. (Othello, Desdemona and the servants go.)
+t|stop|Self-control.
+o|outsport discretion|Party beyond what's sensible.
+o|notwithstanding|All the same.
+j|Iago is most honest|Keep counting.
+o|ensue|Follow.
+j|The purchase made|They're married, but they haven't had their wedding night yet. They've been on different ships.
+?|What does Othello get wrong here?|Nothing that anybody could blame him for. He's got two officers. One of them's a bit of a drinker, and the other one's the most trusted man in the army. He tells the bad one to keep an eye on things, and he goes to bed happy.
+@ 4-13
+> Iago comes in.
+> Cassio: Welcome, Iago. We've got to go on guard.
+> Iago: Not yet, lieutenant. It isn't ten o'clock. Our general's got rid of us this early because he's in love with his Desdemona, and we can't blame him for that. He hasn't had his wild night with her yet, and she's a treat for a god.
+> Cassio: She's a most beautiful lady.
+> Iago: And I bet that she's full of tricks.
+> Cassio: She's certainly a fresh and delicate creature.
+> Iago: What an eye she's got! I think that it's asking for something.
+> Cassio: It's an inviting eye. And yet I think that it's perfectly modest.
+> Iago: And when she speaks, isn't it like a trumpet calling you to love?
+> Cassio: She really is perfect.
+o|cast|Dismissed.
+o|made wanton|Played at love.
+o|full of game|Good fun in bed.
+o|parley of provocation|A trumpet call that invites you to come and talk.
+o|alarum|A call to battle.
+o|exquisite|Beautiful, perfect.
+?|What's Iago trying to do?|He's fishing. He throws out one dirty hint after another, and he waits to see whether Cassio will grab one. And Cassio won't. "Exquisite." "Delicate." "Modest." "Perfection." He admires her, and he won't say one nasty word. So that won't work. Iago will have to try wine.
+@ 14-21
+> Iago: Well, here's to a happy marriage bed! Come on, lieutenant, I've got a jug of wine. And there are a couple of young men from Cyprus outside who'd love to drink to the health of black Othello.
+> Cassio: Not tonight, good Iago. I've got a very bad head for drinking. I wish that people would invent some other way to be friendly.
+> Iago: Oh, they're our friends. Just one cup. I'll drink the rest for you.
+> Cassio: I've only had one cup tonight, and I sneaked some water into that. And look what a change it's made in me! It's my bad luck to be weak this way, and I don't dare to test it any more.
+> Iago: What, man! It's a party night! They want to.
+> Cassio: Where are they?
+> Iago: Here at the door. Please, call them in.
+> Cassio: I'll do it, but I don't like it. (He goes.)
+o|stoup|Big jug.
+o|brace|Pair.
+o|gallants|Fine young men.
+o|fain|Gladly.
+o|measure|Drink.
+o|unhappy brains|A bad head.
+o|craftily qualified|Secretly watered down.
+o|innovation|Change.
+o|infirmity|Weakness.
+o|task|Test.
+w|it dislikes me|"I don't like it."
+?|Why does he give in?|He says no three times. He knows exactly what'll happen. But he can't bear to be rude. "The gallants desire it." That's his weak spot, manners. Othello's weak spot is trust, Roderigo's is hope, and Cassio's is that he can't say no to a nice invitation.
+?|What would you have said?|It's a good test. You know that you shouldn't, and somebody nice is standing there with a glass, and there are guests outside. "Just one." Almost everybody's been Cassio, one time or another.
+@ 22
+> Iago: If I can get just one more cup into him, on top of what he's already had tonight, he'll be as quarrelsome and touchy as a young lady's lap dog. Now, my lovesick fool Roderigo, who's been turned almost inside out by love, has been drinking to Desdemona tonight by the bucket, and he's on guard duty. And there are three young men of Cyprus, proud and noble, who are very touchy about their honor, just what you'd expect on this fighting island. I've got them muddled tonight with full cups, and they're on guard too. Now, in this flock of drunks, I've got to make our Cassio do something that'll upset the island. But here they come. If things turn out the way that I'm dreaming, my boat's sailing along, with the wind and the tide.
+o|fasten|Fix, force.
+t|offence|Readiness to take offense.
+o|caroused|Drunk.
+o|Potations pottle-deep|Drinks by the half gallon.
+o|swelling|Proud.
+w|hold their honours in a wary distance|"Are quick to think that they've been insulted."
+o|fluster'd|Muddled.
+t|consequence|What happens next.
+o|stream|Current.
+@ 23-31
+> Cassio comes back with Montano and some gentlemen, and servants bring wine.
+> Cassio: By God, they've given me a big drink already.
+> Montano: Honestly, a little one, not more than a pint, on my word as a soldier.
+> Iago: Some wine here! (He sings.) "Let me clink the little can, clink, clink! And let me clink the little can! A soldier's a man, and life's only short. Why, then, let a soldier drink." Some wine, boys!
+> Cassio: By God, that's an excellent song!
+> Iago: I learned it in England, where they're really powerful drinkers. Your Dane, your German, and your big-bellied Dutchman... Drink up! ...they're nothing next to your Englishman.
+> Cassio: Is your Englishman such an expert drinker?
+> Iago: Why, he can drink your Dane under the table, easily. He doesn't even sweat to beat your German. And he'll make your Dutchman throw up before they can fill the next jug.
+o|rouse|Big drink.
+o|canakin|Little can.
+o|span|A short time. It's really the width of a hand.
+o|potent in potting|Powerful drinkers.
+o|swag-bellied Hollander|Dutchman with a hanging belly.
+o|with facility|Easily.
+o|Almain|German.
+o|pottle|Half-gallon jug.
+o|ere|Before.
+j|I learned it in England|The people watching were English, and most of them were probably holding a beer. It'd get a cheer.
+@ 32-41
+> Cassio: To the health of our general!
+> Montano: I'll drink to that, lieutenant, and I'll match you.
+> Iago: Oh, sweet England! (He sings.) "King Stephen was a fine lord, and his pants only cost him a crown. He thought that they were sixpence too expensive, and so he called the tailor a crook. He was a man of great fame, and you're only a nobody. It's pride that ruins the country, so put your old coat on." Some wine here!
+> Cassio: Why, that's an even better song than the other one!
+> Iago: Do you want to hear it again?
+> Cassio: No, because I think that a man who does those things doesn't deserve his job. Well, God's above everything. And some souls have to be saved, and some souls mustn't be saved.
+> Iago: That's true, good lieutenant.
+> Cassio: As for me, no offense to the general, or anybody important, I hope I'll be saved.
+> Iago: And so do I, lieutenant.
+> Cassio: Yes, but if you don't mind, not before me. The lieutenant's got to be saved before the ensign. Let's have no more of this. Let's get on with our work. God forgive us our sins! Gentlemen, let's get to work. Don't think that I'm drunk, gentlemen. This is my ensign. This is my right hand, and this is my left. I'm not drunk now. I can stand up well enough, and I can speak well enough.
+> Everyone: Excellently!
+w|do you justice|"Drink as much as you."
+b|King Stephen|A real king of England. It's part of a real old song.
+o|peer|Lord.
+o|breeches|Pants.
+o|crown|A coin worth sixty pence.
+o|lown|Rascal.
+o|renown|Fame.
+o|auld|Old. It's Scottish.
+j|the lieutenant is to be saved before the ancient|He's pulling rank about getting into heaven. It's very funny. It's also exactly the thing that Iago can't stand about him.
+j|this is my ancient|He's proving that he isn't drunk. He points at people, and he names his hands. On stage he usually gets one of them wrong.
+@ 42-48
+> Cassio: Good, very well, then. So you mustn't think that I'm drunk. (He goes.)
+> Montano: To the platform, gentlemen. Come on, let's set up the guard.
+> Iago: You see that man who's just gone out? He's a good enough soldier to stand next to Caesar and give orders. But just look at his weakness. It's exactly as big as his good side, like a day and a night of the same length. It's a pity about him. I'm afraid that Othello trusts him too much. Some day, when he's like this, he'll shake up this whole island.
+> Montano: But is he often like this?
+> Iago: It's always how he gets to sleep. He'll stay awake for twenty-four hours, if drink doesn't rock him.
+> Montano: Somebody ought to tell the general. Maybe he doesn't see it. Or he's so kind that he only values what's good in Cassio, and doesn't look at his faults. Isn't that so?
+> Roderigo comes in.
+b|Caesar|Julius Caesar, the great Roman general.
+o|equinox|The time of year when day and night are the same length.
+o|horologe|Clock.
+w|a double set|"Twice around."
+o|vice|Weakness, bad habit.
+j|'tis pity of him|A lie, and it's told as if he's really worried. Cassio never drinks. Now the governor of Cyprus thinks that he's a drunk.
+o|Prizes|Values.
+@ 49-54
+> Iago: (quietly, to Roderigo) Hello, Roderigo! Please, go after the lieutenant. Go! (Roderigo goes.)
+> Montano: And it's a great pity that the noble Moor should trust the job of second-in-command to a man with such a deep-rooted weakness. It'd be honest to tell the Moor so.
+> Iago: I won't do it, not for the whole of this lovely island. I love Cassio very much, and I'd do a lot to cure him of this. But listen! What's that noise? (Somebody outside shouts, "Help! Help!")
+> Cassio comes back, chasing Roderigo.
+> Cassio: You crook! You rascal!
+> Montano: What's the matter, lieutenant?
+o|hazard|Risk.
+o|ingraft|Deep-rooted.
+j|I do love Cassio well|He won't say anything against him. He leaves it to somebody else to do it, and he stays "honest".
+@ 55-62
+> Cassio: That a rascal like that should teach me my duty! I'll beat him until he looks like a basket!
+> Roderigo: Beat me!
+> Cassio: Are you still talking, you crook? (He hits Roderigo.)
+> Montano: No, good lieutenant! (He holds him back.) Please, sir, stop.
+> Cassio: Let me go, sir, or I'll knock you on the head.
+> Montano: Come on, come on, you're drunk.
+> Cassio: Drunk! (They fight.)
+> Iago: (quietly, to Roderigo) Get out of here! Go out and shout that there's a riot. (Roderigo goes.) No, good lieutenant! Oh dear, gentlemen! Help! Lieutenant! Sir! Montano! Sir! Help, gentlemen! This is a fine sort of guard! (A bell rings.) Who's ringing that bell? The devil! The town'll be up! For God's sake, lieutenant, stop! You'll be shamed for ever.
+o|twiggen bottle|A bottle covered in basketwork.
+o|prate|Chatter.
+o|mazzard|Head.
+j|Drunk!|It's the one word that he can't stand, because it's true.
+b|Diablo|"The devil!", in Spanish. It isn't far from his own name.
+t|goodly|Fine. He's being sarcastic.
+j|You will be shamed for ever|He sounds so worried. He set up every bit of it.
+?|What's Roderigo's job in this?|He's the match. He insults Cassio, he gets hit, he runs away, and he rings the bell. He thinks that he's fighting for love. He's a small piece on somebody else's board.
+@ 63-67
+> Othello comes back, with servants.
+> Othello: What's the matter here?
+> Montano: Good God, I'm still bleeding. I'm badly hurt. (He faints.)
+> Othello: Stop, or you'll die!
+> Iago: Stop! Lieutenant! Sir! Montano! Gentlemen! Have you forgotten where you are, and what your duty is? Stop! The general's speaking to you! Stop, stop, for shame!
+t|to the death|Very badly.
+o|Hold|Stop.
+@ 68
+> Othello: Well, what's this? How did this start? Have we turned into Turks? Are we doing to ourselves what God wouldn't let the Turks do to us? As you're Christians, shame on you, stop this savage fighting! The next man who moves to satisfy his own anger doesn't care much about his life. He'll die the moment he moves. Stop that awful bell. It's scaring the whole island. What's the matter, gentlemen? Honest Iago, you look sick with sadness. Speak. Who started this? If you love me, tell me.
+o|ariseth|Starts.
+j|Are we turn'd Turks|God sank the Turks, and now the Christians are killing each other.
+p|to carve for his own rage|To help himself, like somebody cutting meat at dinner.
+w|Holds his soul light|"Doesn't care much about his life."
+o|upon his motion|The moment he moves.
+o|propriety|Its proper peace.
+t|charge|Order.
+j|Honest Iago|He asks the one man who did it.
+@ 69-72
+> Iago: I don't know. They were friends just now, just this minute, as loving as a bride and groom getting undressed for bed. And then, just now, as if some star had driven them mad, their swords were out, and they were trying to stab each other in a bloody fight. I can't tell you how this silly quarrel started. I wish that I'd lost these legs in some glorious battle, before they brought me here to be part of it!
+> Othello: Michael, how did you come to forget yourself like this?
+> Cassio: Please, forgive me. I can't speak.
+> Othello: Good Montano, you've always been polite. Everybody's noticed how serious and calm you are, for a young man. Wise people think a lot of you. What's the matter? Why are you throwing away your good name like this, and swapping it for the name of somebody who gets into fights at night? Answer me.
+j|like bride and groom|Of all the things that he could have said! He's just got the groom out of bed.
+o|Devesting them|Undressing.
+b|some planet|People thought that the planets could drive you crazy.
+o|tilting|Stabbing.
+o|peevish odds|Silly quarrel.
+w|are thus forgot|"Have forgotten yourself like this."
+o|wont|In the habit of.
+o|gravity|Seriousness.
+o|censure|Judgment.
+p|unlace|Undo, like a purse. He's letting his good name spill out.
+o|opinion|Reputation.
+@ 73-75
+> Montano: Good Othello, I'm badly hurt. Your officer, Iago, can tell you everything that I know. I need to save my breath, because it hurts to talk. But I don't know of anything that I said or did wrong tonight, unless it's wrong to look after yourself, and it's a sin to defend yourself when somebody attacks you.
+> Othello: Now, by God, my blood's beginning to take over from my good sense! My anger's blackened my judgment, and it's trying to lead the way. If I move once, or just lift this arm, the best man here will go down. Tell me how this filthy riot began, and who started it. And whoever's proved to be guilty, even if he was my own twin brother, he'll lose me. What! In a town in wartime, that's still wild, with the people's hearts full to the brim with fear, to be running private, homemade quarrels, at night, in the guardhouse, where everybody ought to be safe! It's monstrous! Iago, who started it?
+> Montano: If you take sides, because he's your friend or your officer, and you say more or less than the truth, you're no soldier.
+o|amiss|Wrong.
+o|self-charity|Looking after yourself.
+o|assails|Attacks.
+j|My blood begins my safer guides to rule|"I'm starting to lose my temper." Remember the quiet man in 1.2, with the swords around him? This is the first crack.
+o|collied|Blackened, like coal.
+o|Assays|Tries.
+o|rebuke|Punishment.
+o|rout|Riot.
+o|approved|Proved guilty.
+p|twinn'd with me|Been my own twin.
+o|manage|Carry on.
+o|partially affined|Taking sides because you're close.
+?|Did you hear that?|"If I once stir." There's something under all that calm, and it's frightening. It needs to know, right now, who did it. He can't stand not knowing. Iago's listening very carefully.
+@ 76
+> Iago: Don't say that, it hurts me. I'd rather have my tongue cut out than have it do any harm to Michael Cassio. But I tell myself that the truth can't hurt him. This is how it was, general. Montano and I were talking, and a man came in, shouting for help, and Cassio was following him with his sword out, ready to use it on him. Sir, this gentleman stepped in front of Cassio, and begged him to stop. I ran after the man who was shouting, in case he scared the town, and that's what happened. He was fast, and he got away. I came straight back, because I heard swords clashing, and Cassio swearing loudly. I could never have said that about him before tonight. When I got back, and it was only a moment, I found them close together, hitting and stabbing, just as they were when you separated them yourself. That's all I can tell you. But men are only men. The best of them sometimes forget themselves. Cassio did hurt him a little, the way that men in a rage hit the people who wish them well. But I'm sure that Cassio must have had some terrible insult from the man who ran away, that nobody could put up with.
+w|Touch me not so near|"Don't say something that hurts me so much."
+o|entreats his pause|Begs him to stop.
+o|clamour|Shouting.
+o|the rather|The sooner.
+o|high in oath|Swearing loudly.
+o|indignity|Insult.
+?|Is any of that a lie?|Hardly any! Go back and check. Almost every fact in it's true. He just leaves out that he knows the man who ran away, that he sent him, and that he poured the wine. He even makes excuses for Cassio. It's a masterpiece. Every kind word makes it sound worse.
+@ 77-81
+> Othello: I know, Iago, that you're honest, and you love him, so you're cutting this down to make it sound better for Cassio. Cassio, I love you. But you'll never be an officer of mine again.
+> Desdemona comes in, with servants.
+> Othello: Look, now you've got my gentle love out of bed! I'll make an example of you.
+> Desdemona: What's the matter?
+> Othello: Everything's fine now, sweetheart. Come back to bed. (to Montano) Sir, I'll see to your wounds myself. Take him away. (They take Montano away.) Iago, go around the town, and calm down anybody whom this rotten fight's upset. Come, Desdemona. It's a soldier's life, to have his sweet sleep broken by fighting. (Everybody goes except Iago and Cassio.)
+o|mince|Cut up small, make less of.
+j|never more be officer of mine|It took him about five minutes. He loves Cassio, and he hears one report from one man, and he makes up his mind for ever. That's a good quality in a battle.
+o|sweeting|Sweetheart.
+o|surgeon|Doctor.
+o|balmy slumbers|Sweet sleep.
+o|strife|Fighting.
+@ 82-86
+> Iago: What, are you hurt, lieutenant?
+> Cassio: Yes, and no doctor can help me.
+> Iago: Why, God forbid!
+> Cassio: My good name, my good name, my good name! Oh, I've lost my good name! I've lost the part of me that lives for ever, and what's left is just an animal. My good name, Iago, my good name!
+> Iago: As I'm an honest man, I thought that you'd been wounded in your body. That matters more than your good name. A good name's a useless, false thing that other people put on you. You often get it without earning it, and you lose it without deserving to. You haven't lost your good name at all, unless you say that you have. Come on, man! There are ways to win the general back. He's only fired you because he was angry. It's more for show than because he hates you, just as somebody might beat his harmless dog to scare a proud lion. Ask him again, and he's yours.
+o|surgery|Medical help.
+o|immortal|Living for ever.
+o|bestial|Like an animal.
+o|repute|Think.
+o|cast in his mood|Fired because he was angry.
+t|policy|Good management, for show.
+o|affright an imperious lion|Scare a proud lion.
+o|sue to|Beg.
+j|Reputation is an idle and most false imposition|He says here that a good name's worth nothing. Remember it, because he's going to say the exact opposite to somebody else.
+?|Why's he so upset?|He says it six times. He isn't crying about the job. He's crying because people will think of him as a drunk now, and he can't stop them. In a small place like an army base, your name's all you've got.
+@ 87-95
+> Cassio: I'd rather beg him to despise me than trick such a good commander into having such a worthless, drunken, silly officer. Drunk! And talking nonsense, like a parrot! And squabbling, and swaggering, and swearing, and talking garbage to my own shadow! Oh, you invisible spirit of wine, if you haven't got a name yet, let's call you the devil!
+> Iago: Who was the man that you were chasing with your sword? What had he done to you?
+> Cassio: I don't know.
+> Iago: Is that possible?
+> Cassio: I remember a whole lot of things, but nothing clearly. A quarrel, but not what it was about. Oh, God, that men should put an enemy in their mouths, to steal their brains! That we should turn ourselves into animals, with joy, and pleasure, and partying, and cheering!
+> Iago: Why, but you're all right now. How did you get better?
+> Cassio: The devil of drunkenness has kindly made room for the devil of anger. One fault shows me another, and makes me really despise myself.
+> Iago: Come on, you're too hard on yourself. The way things are in this country, I really wish that this hadn't happened. But it has, so do yourself a favor, and fix it.
+> Cassio: If I ask him for my job back, he'll tell me that I'm a drunk! If I had as many mouths as the Hydra, an answer like that would shut them all. To be a sensible man, and then a fool, and then an animal! It's so strange! Every cup too many is cursed, and there's a devil in it.
+w|speak parrot|"Talk nonsense."
+o|squabble|Quarrel.
+o|discourse fustian|Talk garbage.
+o|wherefore|Why.
+o|pleasance|Pleasure.
+o|applause|Cheering.
+o|wrath|Anger.
+o|moraler|Preacher.
+o|befallen|Happened.
+b|Hydra|A monster in Greek stories with a lot of heads. If you cut one off, two more grew.
+o|inordinate|Too much.
+j|an enemy in their mouths|It's one of the best things that anyone's ever said about drinking. He says it to the man who filled his cup.
+j|I know not|"Who was he?" "I don't know." That's what Iago needed to find out. He's safe.
+?|Is he a good man?|He could have blamed the wine, or the man who poured it, or the man who insulted him. He blames himself, and he says that he's disgusting. It's to his credit. But if he'd been a little less ashamed, he might have wondered who kept filling his cup.
+@ 96-103
+> Iago: Come, come, good wine's a good friend, if you treat it right. Don't say any more against it. And, good lieutenant, I think that you think that I love you.
+> Cassio: You've proved it, sir. Me, drunk!
+> Iago: You, or any man alive, can get drunk some time. I'll tell you what to do. Our general's wife is the general now. I can say that, because he's given himself up completely to looking at her, and noticing how beautiful and wonderful she is. Tell her everything. Keep asking her to help you get your job back. She's so generous, so kind, so ready to help, such an angel, that she thinks she's doing something wrong if she doesn't do more than you ask. There's a broken joint between you and her husband. Beg her to put a splint on it. I'd bet everything I've got that this crack in your friendship will mend stronger than it was before.
+> Cassio: That's good advice.
+> Iago: I swear that I mean it, with real love and honest kindness.
+> Cassio: I believe you. First thing in the morning, I'll beg the good Desdemona to speak up for me. There's no hope for me if I get stopped here.
+> Iago: You're right. Good night, lieutenant. I've got to go on guard.
+> Cassio: Good night, honest Iago. (He goes.)
+b|a good familiar creature|"Familiar" meant friendly. It also meant a witch's pet devil. So he's making a joke on Cassio's "devil".
+o|contemplation|Looking at and thinking about.
+o|denotement|Noticing.
+o|importune|Keep asking.
+t|free|Generous.
+o|disposition|Nature.
+p|splinter|Put a splint on, like a broken bone.
+o|lay|Bet.
+o|betimes|Early.
+o|undertake|Speak up.
+o|cheque|Stop.
+j|Good night, honest Iago|He's just lost his job because of him, and he thanks him.
+?|Is it bad advice?|No, it's excellent advice! Desdemona would help him, and Othello would probably give in. That's what's so clever. If Cassio ever went back over it, he wouldn't find anything wrong. Wait until you hear what it's for.
+@ 104:0-14
+> Iago: So who says that I'm playing the villain? When this advice that I'm giving is free and honest, and it makes sense, and it really is the way to win the Moor back? Because it's very easy to get kind Desdemona to help with any honest request. She's made as generous as the air and the water. And then, for her to win the Moor over, if it was to make him give up his baptism, and everything that stands for being saved from sin, his soul's so chained up by his love for her, that she can make him, or unmake him, or do whatever she wants. Whatever she feels like is a god to him, and he's too weak to fight it. So how can I be a villain, to advise Cassio to take this road that leads straight to what's good for him? It's a sermon from hell!
+o|Probal|Reasonable.
+t|inclining|Kind, willing.
+o|subdue|Win over.
+o|framed as fruitful|Made as generous.
+o|renounce|Give up.
+o|enfetter'd|Chained.
+o|function|Power to act.
+t|parallel|Matching his plan.
+j|what's he then that says I play the villain|He's talking to us. He's enjoying himself, and he wants us to see how good he is at it. We're the only people he can show off to.
+o|Divinity|Theology, the study of God.
+@ 104:15-26
+> Iago: When devils want to get people to do the blackest sins, they start by looking like angels, as I'm doing now. Because while this honest fool's begging Desdemona to fix his life, and she's begging the Moor to do it, I'll pour this poison into Othello's ear: that she wants Cassio back because she wants his body. And the harder she tries to help him, the less the Moor will trust her. So I'll turn her goodness into tar, and out of her own kindness I'll make the net that'll catch them all.
+o|put on|Encourage.
+t|suggest|Tempt.
+o|Plies|Keeps begging.
+p|pour this pestilence into his ear|Poison, through the ear. Brabantio said that words can't get to your heart that way.
+o|repeals him|Tries to get him back.
+o|strives|Tries.
+o|credit|Trust.
+p|pitch|Black, sticky tar. Her goodness is white, and he's going to make it black.
+p|the net|In 2.1 it was a spider's web for one fly. Now it's a net for everybody.
+o|enmesh|Catch, tangle.
+?|What's he going to use against her?|Her kindness. That's all. The better she is, the worse it'll look. He used Othello's trust and Cassio's manners, and now it's Desdemona's good heart. He never uses people's faults against them if he can use what's best in them. It might be the most frightening thing about him.
+@ 105-107
+> Roderigo comes back.
+> Iago: Hello, Roderigo!
+> Roderigo: I'm not much use in this hunt. I'm not the dog that catches anything. I'm just one of the ones that bark. My money's almost gone. I've been thoroughly beaten up tonight. And I think that how it'll end is that all I'll have for my trouble is experience, and then I'll go back to Venice with no money at all, and a little more sense.
+p|fills up the cry|A pack of hunting dogs needs a lot of barking. He's just there for the noise.
+o|cudgelled|Beaten with a stick.
+o|issue|Result.
+t|wit|Sense.
+j|return again to Venice|It's the smartest idea that he's had, and he's worked it out for himself. Now watch.
+?|Is Roderigo funny any more?|A bit. He's bruised, he's broke, and he compares himself to the dog at the back of the pack. But look how close he is to getting out. "I'll go home with no money and a bit more sense." If he'd gone, a lot of people would still be alive.
+@ 108
+> Iago: How poor people are who've got no patience! What cut ever healed, except little by little? You know that we're working with brains, and not with magic, and brains need time. Isn't it going well? Cassio's hit you, and by that little hurt, you've got Cassio fired. Other things grow well in the sun, but the fruits that flower first will be ripe first. Be patient for a while. Good Lord, it's morning! Fun and action make the hours seem short. Go to bed. Go to your lodgings. Off you go, I say. You'll hear more later. No, go on! (Roderigo goes.) There are two things to do. My wife has to speak up for Cassio to her mistress. I'll set her on to it. And meanwhile I'll take the Moor aside, and bring him back just at the moment when he'll find Cassio begging his wife. Yes, that's the way! I mustn't let a good plan go cold by waiting. (He goes.)
+o|by degrees|Little by little.
+o|dilatory|Slow.
+o|cashier'd|Got fired.
+o|billeted|Lodging.
+o|hereafter|Later.
+t|move|Speak up.
+t|jump|Exactly.
+o|Soliciting|Begging.
+j|we work by wit, and not by witchcraft|Brabantio said that Othello used magic. The real spells in this play are made of talk.
+?|What's he actually done tonight?|He's got Cassio fired, he's got the governor of Cyprus stabbed, he's ruined Othello's wedding night, and he's got everybody thanking him for it. He made it up as he went along. And it isn't even breakfast time.
+EXPLAIN|Iago talks Cassio into having a drink, though Cassio knows that he can't hold it. Then he gets Roderigo to pick a fight with him. Cassio's so drunk that he stabs the governor. Othello comes out, furious, and asks honest Iago what happened. So Cassio loses his job. Then Iago comforts him, and tells him to ask Desdemona for help. It's good advice, and it's a trap. When she asks Othello to forgive Cassio, Iago's going to say that it's because she's in love with him.
