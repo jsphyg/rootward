@@ -1,0 +1,601 @@
+== 3.1
+WHERE|a|The wood. Titania lying asleep.
+WHO|Bottom and the other workmen, then Puck, and then Titania and her fairies.
+WANT|The workmen want to rehearse without frightening anybody. Puck wants to play a trick.
+BEFORE|Titania is asleep a few steps away, with the love juice on her eyes. The workmen don't know that she's there.
+@ 0-5
+> The six workmen come in.
+> Bottom: Are we all here?
+> Quince: Right on time. And this is a wonderfully good place for our rehearsal. This green patch will be our stage, this hawthorn bush will be our dressing room, and we'll act it here just as we'll act it for the duke.
+> Bottom: Peter Quince...
+> Quince: What is it, Bottom, old friend?
+> Bottom: There are things in this comedy of Pyramus and Thisby that people will never like. First, Pyramus has to pull out a sword to kill himself, and the ladies won't be able to stand it. What's your answer to that?
+o|Pat, pat|Exactly on time.
+o|brake|Thick bushes.
+b|tiring-house|Dressing room. "Tiring" is short for "attiring", getting dressed.
+t|bully|Good old friend. It was a compliment then.
+t|abide|Bear, put up with.
+j|This green plot shall be our stage|The actors were standing on a real stage, pretending that it was grass, and saying "let's pretend that this grass is a stage".
+@ 6-10
+> Snout: By Our Lady, that's a terrible worry.
+> Starveling: I think that we'll have to leave the killing out, in the end.
+> Bottom: Not at all. I've got an idea that'll make everything all right. Write me a prologue. Let it say that we won't hurt anyone with our swords, and that Pyramus isn't really killed. And to make them feel even better, tell them that I, Pyramus, am not Pyramus, but Bottom the weaver. That'll stop them being frightened.
+> Quince: All right, we'll have a prologue like that, and it'll be written in lines of eight and six.
+> Bottom: No, make it two more. Write it in eight and eight.
+b|By'r lakin|"By our little lady", the Virgin Mary. It's a mild oath.
+o|parlous|Terrible.
+w|when all is done|"In the end."
+t|device|Plan.
+o|prologue|A speech before the play starts.
+t|more better|They doubled things up for emphasis. It wasn't a mistake then, though it's still funny in Bottom's mouth.
+b|eight and six|Lines of eight beats and six beats, the pattern of old ballads and songs.
+j|make it two more|He doesn't know what the numbers mean, but bigger must be better.
+?|What are they actually worried about?|That their acting will be too good. They're sure that the audience will believe every bit of it, so they plan to explain that it isn't real. It's a silly version of a real question: when you watch a play, how much do you believe it?
+@ 11-15
+> Snout: Won't the ladies be afraid of the lion?
+> Starveling: I'm afraid so, I can tell you.
+> Bottom: Gentlemen, you should think about this. To bring in, God help us, a lion among ladies is a terrible thing! There's no more frightening wild bird than your lion. We'd better be careful.
+> Snout: Then another prologue has to say that he isn't a lion.
+> Bottom: No, you have to say his name, and half his face has to show through the lion's neck, and he has to speak through it himself, and say this, or something to the same defect: "Ladies", or "Fair ladies, I'd like you", or "I'd ask you", or "I'd beg you not to be afraid, not to shake. I promise you on my life. If you think that I've come here as a lion, I'd be in trouble. No, I'm no such thing. I'm a man like other men." And then he should tell them his name, and say plainly that he's Snug the joiner.
+o|afeard|Afraid.
+j|wild-fowl|A bird. He thinks that a lion's a bird, or he just likes the sound of it.
+w|look to't|"Be careful about it."
+j|to the same defect|He means "effect". A defect is something wrong.
+b|a lion among ladies|In 1594, at a party for the Scottish king's baby son, a lion was supposed to pull a cart into the hall. They used a man, in case a real one scared the ladies. Shakespeare may have heard about it.
+w|it were pity of my life|"I'd be risking my life."
+j|let him name his name|This will be the politest lion ever.
+@ 16-21
+> Quince: Well, we'll do that. But there are two hard things. One's how to get moonlight into a room, because, you know, Pyramus and Thisby meet by moonlight.
+> Snug: Does the moon shine on the night when we do our play?
+> Bottom: A calendar, a calendar! Look in the almanac! Find moonshine, find moonshine!
+> Quince: Yes, it does shine that night.
+> Bottom: Well then, leave one of the windows open in the big room where we're playing, and the moon can shine in.
+> Quince: Yes, or else someone has to come in with a bundle of thorns and a lantern, and say that he's come to disfigure, or to play, Moonshine. Then there's another thing. We need a wall in the big room, because the story says that Pyramus and Thisby talked through a crack in a wall.
+t|chamber|Room.
+b|almanac|A yearly book with the dates of the moon in it.
+o|casement|Window that opens.
+j|the moon may shine in|For once it's a good idea. In a real outdoor theater, though, the play would have been in the afternoon.
+b|bush of thorns and a lantern|People saw a man in the moon, with a bundle of sticks and a dog, as we see a face.
+j|disfigure|He means "figure", to stand for. "Disfigure" means to ruin somebody's looks.
+o|chink|Crack.
+@ 22-24
+> Snug: You can't bring in a wall. What do you say, Bottom?
+> Bottom: Somebody has to play Wall. Put some plaster on him, or some clay, or some rough plaster, to show that he's a wall. And let him hold his fingers like this, and Pyramus and Thisby can whisper through that gap.
+> Quince: If we can do that, then everything's fine. Come on, sit down, every one of you, and practice your parts. Pyramus, you start. When you've said your speech, go into that bush, and everyone else do the same when it's your turn.
+o|loam|Clay.
+o|rough-cast|Rough plaster with bits of stone in it.
+o|cranny|Small gap.
+t|cue|The last words of someone else's speech, which tell you to start. Each actor had only his own lines and his cues.
+j|present Wall|A man is going to play a wall. Shakespeare's own stage had no scenery either. You had to say "this is a forest", and people had to imagine it. So he's laughing at himself.
+?|Could you really play a wall?|They'll do it in Act 5, and it's one of the best laughs in the play. But think about it. The actor who plays Puck says "I'm a fairy", and you believe him. Snout says "I'm a wall", and you don't. What's the difference?
+@ 25-31
+> Puck comes in behind them.
+> Puck: Who are these yokels, showing off so close to the fairy queen's bed? What, a play! I'll be the audience. Maybe I'll be an actor too, if I feel like it.
+> Quince: Speak, Pyramus. Thisby, step forward.
+> Bottom: "Thisby, the flowers with odious savors sweet..."
+> Quince: Odors, odors.
+> Bottom: "...odors savors sweet, so is your breath, my dearest Thisby dear. But listen, a voice! Stay here for a while, and soon I'll come back to you." (He goes.)
+> Puck: That's the strangest Pyramus who ever played here. (He goes after him.)
+o|hempen home-spuns|People in rough homemade clothes, so country bumpkins.
+o|swaggering|Showing off.
+o|cradle|Titania's bed.
+w|a play toward|"A play about to start."
+o|auditor|Listener.
+j|odious savours|"Odious" means disgusting. He's supposed to say "odorous", sweet-smelling.
+j|An actor too perhaps|Uh-oh. Puck has had an idea.
+@ 32-36
+> Flute: Do I have to speak now?
+> Quince: Yes, you do. You have to understand that he's only gone to see a noise that he heard, and he's coming back.
+> Flute: "Most shining Pyramus, most white as a lily, and red as the red rose on its proud bush, most lively young man, and also most lovely Jew, as true as the truest horse that would never get tired, I'll meet you, Pyramus, at Ninny's tomb."
+> Quince: "Ninus's tomb", man! And you mustn't say that yet. That's what you answer to Pyramus. You're saying your whole part at once, cues and all. Pyramus, come in! You've missed your cue. It's "never get tired".
+> Flute: Oh. "As true as the truest horse that would never get tired."
+j|see a noise|You can't see a noise. They mix up eyes and ears all through the play.
+j|lily-white of hue|He's white like a lily and red like a rose, both at once.
+o|juvenal|Young man.
+o|eke|Also.
+j|lovely Jew|It's only there to rhyme with "hue", and maybe because it's the start of "juvenal". It makes no sense.
+j|truest horse|A very odd thing to call your sweetheart.
+j|Ninny's tomb|"Ninus" was a king who built a great city. A "ninny" is an idiot.
+j|cues and all|He's never acted, so he reads out everything on his paper.
+?|Is bad acting hard to act?|Very. It needs perfect timing. Shakespeare's company was the best in London, and here they get to play the worst actors in the world. Watch how kind Quince is, though. He never stops correcting, and he never gets really cross.
+@ 37-41
+> Puck comes back, and Bottom has a donkey's head.
+> Bottom: "If I were handsome, Thisby, I'd be only yours."
+> Quince: Oh, a monster! We're haunted! Pray, gentlemen! Run, gentlemen! Help! (They all run away except Bottom.)
+> Puck: I'll follow you, I'll lead you round and round, through bogs, bushes and thorns. Sometimes I'll be a horse, and sometimes a hound, a pig, a headless bear, or a fire. I'll neigh and bark and grunt and roar and burn, everywhere you turn. (He goes.)
+> Bottom: Why are they running away? It's a trick to scare me.
+b|with an ass's head|Puck has turned his head into a donkey's. He can't see it or feel it. He doesn't know.
+j|If I were fair|He walks in with a donkey's head on and says "if I were handsome".
+o|bog|A swamp.
+p|sometime a fire|The strange light that you sometimes see over a swamp at night. People followed it and got lost.
+o|knavery|Trick.
+j|make me afeard|He's the only one who isn't scared, and he's the one who's scaring them.
+?|Why does Puck chase them, when they've done nothing wrong?|Because it's fun. He likes turning into things and watching people run. It's harmless, more or less, though it wouldn't feel that way to a tailor who's being chased through a swamp by a headless bear.
+@ 42-47
+> Snout comes back.
+> Snout: Oh, Bottom, you've changed! What do I see on you?
+> Bottom: What do you see? You see your own donkey's head, do you? (Snout runs away.)
+> Quince comes back.
+> Quince: Bless you, Bottom, bless you! You've been translated. (He goes.)
+> Bottom: I see what they're up to. They want to make an ass of me, and scare me, if they can. But I won't move from here, whatever they do. I'll walk up and down and sing, so that they can hear I'm not afraid. (He sings.) "The blackbird, who's so black, with his orange beak, the thrush with his true song, the wren with his little pipe..."
+j|an ass-head of your own|"You're an idiot." He says it with a donkey's head on.
+t|translated|Changed, transformed. Helena used the same word in 1.1, when she wished that she could be "translated" into Hermia.
+j|to make an ass of me|He keeps saying it, and he has no idea. That's the joke, and it goes on for the rest of the play.
+o|ousel cock|A male blackbird.
+o|throstle|Song thrush.
+t|quill|Voice, or a small feather.
+?|Do you like Bottom more now?|Most people do about here. His friends have all run off, it's dark, and he's alone in a forest. He decides that he won't be scared, and he sings. He's a fool, and he's brave.
+@ 48-50
+> Titania: (waking up) What angel's waking me from my bed of flowers?
+> Bottom: (singing) "The finch, the sparrow and the lark, and the plain gray cuckoo, whose song many a man hears, and doesn't dare to answer no..." Well, really, who'd argue with such a silly bird? Who'd call a bird a liar, however often he says "cuckoo"?
+> Titania: Please, dear human, sing again. My ear's in love with your voice, and my eye's in love with your shape. You're so wonderful that I have to say it, I have to swear it, the first time I see you: I love you.
+j|What angel wakes me|A man with a donkey's head is bellowing a song about birds. She hears an angel.
+b|cuckoo gray|The cuckoo's call was a joke about "cuckolds", men whose wives slept with other men. So no husband dares to say "that's not true".
+o|give a bird the lie|Call a bird a liar.
+o|enamour'd|In love.
+o|enthralled|Made a slave.
+w|thy fair virtue's force|"The power of your goodness."
+w|On the first view|"At first sight."
+@ 51-53
+> Bottom: I think, madam, that you haven't got much reason for that. But to tell the truth, reason and love don't spend much time together these days. It's a pity that some good neighbor doesn't make them friends. There, I can make a clever joke sometimes.
+> Titania: You're as wise as you are beautiful.
+> Bottom: No, I'm neither. But if I were clever enough to get out of this wood, that would be clever enough for me.
+o|gleek|Make a joke.
+j|reason and love keep little company|The donkey says the wisest line in the play. Lysander has just told Helena that it was reason that made him love her.
+j|as wise as thou art beautiful|It's perfectly true. He's exactly as wise as he's beautiful.
+w|serve mine own turn|"Be enough for what I need."
+?|How does Bottom take it?|Quite calmly. A fairy queen has just told him that she loves him, and he says politely that she hasn't got much reason to. He isn't dazzled, and he isn't greedy. He'd just like to go home. That's what makes him so good.
+@ 54-60
+> Titania: Don't wish to leave this wood. You'll stay here, whether you want to or not. I'm no ordinary spirit. Summer itself follows me about. And I love you, so come with me. I'll give you fairies to look after you. They'll bring you jewels from the bottom of the sea, and sing while you sleep on a bed of flowers. I'll take away your heavy human body, so that you can fly about like a spirit of the air. Peaseblossom! Cobweb! Moth! Mustardseed!
+> The four fairies come in.
+> Peaseblossom: Ready.
+> Cobweb: And me.
+> Moth: And me.
+> Mustardseed: And me.
+> All: Where shall we go?
+j|whether thou wilt or no|She's telling him that he's a prisoner. She says it very sweetly.
+t|rate|Rank, value.
+w|doth tend upon my state|"Waits on me like a servant."
+o|purge thy mortal grossness|Clean away the heavy, human part of you.
+b|Peaseblossom|The flower of a pea plant. All four are named after very small, light things.
+b|Moth|It probably meant "mote", a speck of dust. The two words sounded alike.
+@ 61-65
+> Titania: Be kind and polite to this gentleman. Jump around him when he walks, and dance where he can see you. Feed him apricots and blackberries, purple grapes, green figs and mulberries. Steal honey from the bumblebees. Cut off their wax-covered legs to make candles, and light them from the glowworms' eyes, to light my love to bed and to wake him. Pull the wings off painted butterflies, and fan the moonbeams from his sleeping eyes. Bow to him, elves, and be polite.
+> Peaseblossom: Hail, human!
+> Cobweb: Hail!
+> Moth: Hail!
+> Mustardseed: Hail!
+o|gambol|Skip about.
+o|apricocks and dewberries|Apricots and a kind of blackberry.
+o|night-tapers|Candles.
+o|crop|Cut off.
+b|glow-worm's eyes|A beetle that shines in the dark. The light's really in its tail.
+p|fan the moonbeams|So that they don't wake him up. The poetry's lovely, and it's all for a donkey.
+j|Hail, mortal!|They bow very low, one after another, and he has to work out what to do about it.
+@ 66-72
+> Bottom: I beg your pardon, sirs. What's your name, please?
+> Cobweb: Cobweb.
+> Bottom: I'd like to get to know you better, good Mr. Cobweb. If I cut my finger, I'll make use of you. And your name, good sir?
+> Peaseblossom: Peaseblossom.
+> Bottom: Please give my best to Mrs. Squash, your mother, and Mr. Peapod, your father. Good Mr. Peaseblossom, I'd like to know you better, too. And your name, sir, please?
+> Mustardseed: Mustardseed.
+> Bottom: Good Mr. Mustardseed, I know how patient you are. That big cowardly beef has eaten many gentlemen from your family. I promise you, your relatives have often made my eyes water. I'd like to know you better, good Mr. Mustardseed.
+w|I cry your worships mercy|"I beg your pardon, sirs."
+j|if I cut my finger|People put cobwebs on cuts to stop the bleeding.
+o|Squash|An unripe pea pod.
+o|Peascod|Pea pod.
+j|ox-beef hath devoured|You eat mustard with roast beef. And mustard makes your eyes water, so he's "crying" for the family.
+o|kindred|Relatives.
+?|What's so charming about this?|He's in a fairy court with magic servants, and he does what any friendly man would do at a party. He asks each one's name and says something nice about their family. The great lords in this play aren't half as polite.
+@ 73
+> Titania: Come, wait on him, and take him to my bower. I think that the moon looks as if she's going to cry. And when she cries, every little flower cries too, for some girl who's been forced. Tie up my love's tongue, and bring him quietly.
+o|bower|A shady place in the garden, a bedroom of leaves.
+p|a watery eye|The moon's misty, so there'll be dew.
+t|enforced chastity|unsure Either a girl who's been raped, or a girl who's been forced to stay single.
+j|Tie up my love's tongue|He's still talking. Or he's braying.
+?|Is Titania happy?|She's having a wonderful time. She's in love, everything about him delights her, and she's giving him all she has. It's also a trick, and her husband has done it to punish her. The play never lets you decide whether to laugh with her or feel sorry for her.
+EXPLAIN|The workmen rehearse in the wood and worry that their play will be too frightening. For fun, Puck gives Bottom a donkey's head, and his friends run away screaming. Bottom has no idea why. His singing wakes Titania, and because of the magic juice she falls madly in love with him.
+
+== 3.2
+WHERE|a|Another part of the wood.
+WHO|Oberon and Puck, watching, and all four lovers.
+WANT|Oberon wants to fix the mistake. Puck wants to enjoy it. The lovers all want the wrong person.
+BEFORE|Lysander has the juice on his eyes and loves Helena. Demetrius still loves Hermia. Hermia woke up alone and went to look for Lysander.
+@ 0-4:5
+> Oberon comes in.
+> Oberon: I wonder if Titania's awake, and what the first thing was that she saw, because she'll be crazy about it.
+> Puck comes in.
+> Oberon: Here comes my messenger. Hello, you mad spirit! What's going on tonight in this haunted wood?
+> Puck: My lady's in love with a monster. She was asleep near her secret, holy place, when a gang of fools, rough workmen who earn their living in the shops of Athens, met to practice a play for the great Theseus's wedding.
+o|in extremity|To the extreme.
+o|night-rule|Things that go on at night.
+o|consecrated|Holy.
+t|dull|Drowsy.
+o|patches|Fools, clowns.
+t|rude mechanicals|Uneducated workmen. It isn't about manners.
+o|stalls|Shops, market booths.
+?|Who's in charge of the wood?|Oberon thinks that he is. But he gave one careless order, his servant followed it, and now he has to go around fixing things. Even the king of the fairies can't quite control love, or Puck.
+@ 4:6-17
+> The stupidest of the lot, who was playing Pyramus, left the stage and went into a bush. I took my chance, and stuck a donkey's head on him. Then he had to answer his Thisby, so out comes my actor. When they saw him, they were like wild geese who've spotted a man with a net, or a flock of gray-headed crows that fly up cawing when a gun goes off, and scatter all over the sky.
+o|shallowest thick-skin|Stupidest blockhead.
+t|barren sort|Empty-headed group.
+o|Forsook|Left.
+w|at this advantage take|"Catch him at just the right moment."
+o|nole|Head.
+o|mimic|Actor. He says it with a sneer.
+o|fowler|A man who catches birds.
+o|russet-pated choughs|Crows with gray heads.
+t|Sever themselves|Scatter.
+p|madly sweep the sky|He makes a gang of terrified workmen into a sky full of birds. He's a nasty piece of work, and he can certainly tell a story.
+@ 4:18-28
+> That's how his friends ran when they saw him. Down they went, one on top of the other. One of them shouted "Murder!", and called for help from Athens. They were already out of their minds with fear, so things that have no minds began to hurt them too. Thorns grabbed at their clothes, and took a sleeve from one and a hat from another. I led them on, half mad with terror, and I left sweet Pyramus there, transformed. And at that very moment, Titania woke up, and straightaway loved an ass.
+b|at our stamp|unsure Maybe Puck stamps his foot. Some editors think that the word should be "stump".
+j|senseless things|Bushes, which have no minds.
+o|apparel|Clothes.
+w|from yielders all things catch|"Everything grabs at people who are giving up."
+j|loved an ass|He saves the best word for the very end, and rhymes it with "pass".
+?|Didn't we just see all this?|Yes, and it's worth hearing again, because now you get it from the person who did it. He's so proud. He does the crowd, the voices, the birds, and he waits for Oberon to laugh.
+@ 5-9
+> Oberon: This has turned out better than I could have planned. But have you put the love juice on the Athenian's eyes, as I told you to?
+> Puck: I caught him asleep, so that's done too. The Athenian girl was beside him, so when he woke up he had to see her.
+> Hermia and Demetrius come in.
+> Oberon: Keep still. This is that Athenian.
+> Puck: That's the girl, but that isn't the man.
+t|falls out|Happens.
+o|devise|Plan.
+o|latch'd|Moistened, or caught.
+w|of force she must be eyed|"He couldn't help seeing her."
+t|Stand close|Keep still, stay hidden.
+j|but not this the man|You can see the smile come off his face.
+@ 10-12
+> Demetrius: Oh, why are you so angry with me when I love you so much? Save words like that for your worst enemy.
+> Hermia: I'm only scolding you now, but I should do worse. I'm afraid that you've given me a reason to curse you. If you've killed Lysander in his sleep, then you're already up to your ankles in blood, so jump right in and kill me too. The sun wasn't as faithful to the day as he was to me. Would he have sneaked away while I was asleep? I'd sooner believe that someone could drill a hole through the whole earth, and that the moon could creep through it and annoy her brother, the sun, on the other side. You must have murdered him. A murderer would look like that, so pale and so grim.
+> Demetrius: That's how the murdered look, and I look like that too. You've stabbed me through the heart with your cruelty. But you, the murderer, look as bright and clear as Venus up there in the sky.
+o|rebuke|Scold.
+o|chide|Scold.
+p|o'er shoes in blood|He's waded in up to his shoes, so he might as well go all the way.
+b|the Antipodes|The people on the other side of the world, where it's day when it's night here.
+p|bored|Drilled through.
+j|Venus|He can't even hear that she's accusing him of murder. He says that she has lovely eyes.
+b|glimmering sphere|The star's crystal ball in the sky.
+@ 13-15
+> Hermia: What has that got to do with my Lysander? Where is he? Oh, good Demetrius, will you give him back to me?
+> Demetrius: I'd sooner give his dead body to my dogs.
+> Hermia: Get away, you dog! You mutt! You've pushed me too far. Did you kill him, then? From now on you don't count as a man! For once, tell me the truth, for my sake. Would you have dared to look at him when he was awake? So you killed him while he was sleeping? How brave! A worm or a snake could have done that. A snake did do it. No snake ever had a more forked tongue than you, you serpent!
+o|carcass|Dead body of an animal.
+o|cur|A dog of no breed, a mutt.
+o|Henceforth|From now on.
+j|O brave touch|"What a brave thing to do!" She means the opposite.
+o|adder|A poisonous snake.
+p|doubler tongue|Forked, and lying. She dreamed of a snake, and it was Lysander who smiled and watched.
+o|Durst|Dared.
+?|Is Hermia right to suspect him?|She's got good reasons. Demetrius said that he wanted to kill Lysander, and Lysander's gone. What she can't imagine is the truth, that Lysander simply walked away. She'd sooner believe in murder.
+@ 16-20
+> Demetrius: You're angry for no reason. I haven't killed Lysander, and as far as I know he isn't dead.
+> Hermia: Then please tell me that he's all right.
+> Demetrius: If I could, what would I get for it?
+> Hermia: You'd get never to see me again. I hate being near you, so I'm going. Don't look for me, whether he's dead or not. (She goes.)
+> Demetrius: There's no point in following her when she's this angry. I'll stay here for a while. Sadness feels even heavier when you haven't slept. Sleep owes me a debt, and maybe it'll pay some of it back if I wait here. (He lies down and sleeps.)
+w|on a misprised mood|"On a mistaken anger."
+w|for aught that I can tell|"As far as I know."
+t|vein|Mood.
+p|bankrupt sleep|Sleep's a man who owes him money and can't pay.
+o|tender|Offer.
+j|what should I get therefore|He's trying to do business with a girl who thinks that her love's been murdered.
+@ 21-24
+> Oberon: What have you done? You've made a complete mistake, and put the love juice on someone who really was in love. Because of you, a true love has gone wrong, and a false one hasn't been put right.
+> Puck: Then fate's in charge. For every man who keeps his word, a million break one promise after another.
+> Oberon: Go through the wood faster than the wind, and find Helena of Athens. She's sick with love, and she's gone pale from sighing. Trick her into coming here. I'll put a spell on his eyes, ready for when she comes.
+> Puck: I'm going, I'm going, look how I'm going! Faster than an arrow from a Tartar's bow!
+o|misprision|Mistake.
+o|ensue|Follow.
+w|holding troth|"Keeping his promise."
+o|confounding oath on oath|Breaking one promise after another.
+o|fancy-sick|Lovesick.
+t|cheer|Face.
+b|costs the fresh blood dear|People thought that every sigh used up a drop of blood.
+o|against|Ready for when.
+b|Tartar's bow|The Tartars, from Central Asia, were famous for shooting fast from horseback.
+?|Is Puck sorry?|Not at all. He's just said that one faithful man in a million is about right, so what does it matter? Oberon's the one who minds. He wants to run the wood neatly, and his servant thinks that a mess is much more fun.
+@ 25-29
+> Oberon: (putting the juice on Demetrius's eyes) Purple flower, hit by Cupid's arrow, sink into his eye. When he sees his love, let her shine as brightly as Venus in the sky. When you wake up, if she's here, beg her to cure you.
+> Puck comes back.
+> Puck: Captain of the fairies, Helena's nearby, and so is the young man I got wrong, begging her to love him. Shall we watch their silly show? Lord, what fools these people are!
+> Oberon: Stand back. The noise they're making will wake Demetrius up.
+> Puck: Then two of them will chase one girl at the same time. That'll be fun all by itself. The things that I like best are the ones that go completely wrong.
+o|dye|Color.
+b|apple of his eye|The pupil.
+o|espy|See.
+t|fond pageant|Silly show. They're going to sit and watch, as if it were a play. So are we.
+j|what fools these mortals be|The most famous line in the scene. "Mortals" are people. You're one too, and you came to watch.
+w|sport alone|"Great fun all by itself."
+o|preposterously|Back to front, in the wrong order.
+?|How many mistakes are there now?|Stop and count before it gets fast. Lysander loved Hermia, and now he loves Helena, because of Puck's mistake. Demetrius loved Hermia, and he's about to love Helena, because of Oberon's cure. This morning nobody wanted Helena. In a minute both men will.
+@ 30-35
+> Lysander and Helena come in.
+> Lysander: Why do you think that I'm making fun of you? People don't cry when they're joking. Look, I'm crying as I promise. Promises that are born in tears have to be true. How can you think I'm laughing at you, when I'm wearing the badge of truth?
+> Helena: You get trickier and trickier. When one true promise kills another, what a holy, wicked fight! Those promises belong to Hermia. Will you drop her? Weigh one promise against the other, and you'll find they weigh nothing. Put what you said to her and what you said to me on the two sides of a scale, and they'll balance, and both be as light as a fairy tale.
+> Lysander: I had no sense when I swore it to her.
+> Helena: And you've got none now, in my opinion, if you're giving her up.
+> Lysander: Demetrius loves her, and he doesn't love you.
+o|derision|Making fun of someone.
+o|vow|Make a solemn promise.
+o|nativity|Birth.
+p|badge of faith|His tears. Servants wore badges to show who their master was.
+o|devilish-holy fray|A fight between two holy things that's the devil's work.
+w|give her o'er|"Give her up."
+p|two scales|An old-fashioned balance with a pan on each side.
+j|he loves not you|It's the worst thing that he could say to her, and one second later it stops being true.
+?|Why does Lysander think that crying proves it?|He really is crying, and he really believes it. He's just forgotten that he promised the same to Hermia this evening. The play keeps asking you this: if someone truly means it when he says it, does that make it true?
+@ 36
+> Demetrius: (waking up) Oh, Helen, goddess, nymph, perfect, holy! What can I compare your eyes to, my love? Crystal is mud next to them. Oh, how ripe your lips look, like two cherries kissing! High mountain snow, blown by the east wind, looks black as a crow when you hold up your hand. Oh, let me kiss this princess of pure white, this promise of happiness!
+j|goddess, nymph, perfect, divine|This is the man who said that it made him sick to look at her. He wakes up and starts at the top of his voice.
+t|in show|To look at.
+o|congealed|Frozen.
+b|Taurus' snow|Snow on a range of mountains in Turkey.
+p|this seal of bliss|Her hand. A seal on a letter's a promise.
+?|Is this good love poetry?|It's what bad poets wrote all the time: eyes like crystal, lips like cherries, hands like snow. He praises her in bits, like someone reading from a list. Shakespeare wrote a sonnet that laughs at exactly this, the one that starts "My mistress' eyes are nothing like the sun".
+?|Can you see what's coming?|Helena has spent the whole play wishing that Demetrius would love her. Here he is on his knees. You'd expect her to be overjoyed. Read what she says next, and ask yourself whether you'd believe him.
+@ 37
+> Helena: Oh, this is cruel! This is hell! I see that you've all decided to laugh at me. If you had any manners, you wouldn't hurt me like this. Can't you just hate me, as I know you do? Do you have to join together to make fun of me too? If you were real men, and not only in looks, you wouldn't treat a lady like this, and make promises and swear and praise me too much, when I know you hate me. You're rivals. You both love Hermia. And now you're competing to laugh at Helena. What a fine thing to do, how manly, to make a poor girl cry! No decent man would insult a girl like this, and use up her patience, just for fun.
+w|you all are bent|"You're all determined."
+o|merriment|Fun.
+o|superpraise|Praise too much.
+t|parts|Qualities.
+j|A trim exploit|"A really fine thing to do." She means that it's disgusting.
+o|conjure|Bring up, as if by magic.
+o|extort|Use up by force.
+j|I am sure you hate me|She has what she's wanted all through the play: Demetrius is on his knees to her. She doesn't believe a word of it, and it makes her miserable.
+@ 38-42
+> Lysander: You're being cruel, Demetrius. Don't. You love Hermia, and you know that I know it. So with all my heart, I give you my share of Hermia's love. And you give me your share of Helena's, because I love her, and I will until I die.
+> Helena: Nobody ever wasted more breath making fun of someone.
+> Demetrius: Lysander, keep your Hermia. I don't want her. If I ever loved her, it's all gone. My heart was only a guest in her house, and now it's come home to Helen, to stay.
+> Lysander: Helen, that isn't true.
+> Demetrius: Don't insult a love that you don't understand, or you'll pay dearly for it. Look, here comes your love. There's your darling.
+o|yield you up|Hand over to you.
+o|bequeath|Leave to someone in a will. They're trading two women like land.
+w|I will none|"I don't want her."
+o|sojourn'd|Stayed for a while.
+o|Disparage|Insult.
+o|aby|Pay for.
+j|will do till my death|He told Hermia the same thing about four hours ago.
+?|Is Demetrius telling the truth?|In a funny way, yes. He did love Helena first. So when he says that his heart was only visiting Hermia and has now come home, it fits. The juice may be putting back what was there before.
+@ 43-48
+> Hermia comes back.
+> Hermia: Dark night stops our eyes working, but it makes our ears better. What it takes from one it pays back twice to the other. My eyes didn't find you, Lysander. My ears brought me to your voice. But why did you leave me like that?
+> Lysander: Why would I stay, when love was telling me to go?
+> Hermia: What love could make Lysander leave my side?
+> Lysander: Lysander's love, beautiful Helena, who lights up the night more than all those shining dots up there. Why are you looking for me? Didn't you understand? I left because I hate you.
+> Hermia: You don't mean what you're saying. It can't be true.
+o|recompense|Payment.
+w|the ear more quick of apprehension|"Better at hearing."
+o|bide|Stay.
+o|engilds|Covers in gold, brightens.
+p|fiery oes|Shining circles, the stars.
+o|bare|Had for.
+j|it cannot be|She's so sure of him that she takes it for a joke. She's the only one of the four who hasn't had any juice, and hasn't changed at all. Neither has Helena, come to that. It's only the men.
+?|Why doesn't Hermia see anything wrong at first?|She's so happy to have found him. She makes a clever little speech about eyes and ears, and she hasn't noticed that he isn't smiling. Give an actor that pause before "But why unkindly", and it breaks your heart.
+@ 49:0-10
+> Helena: So she's in it too! Now I see that all three of them have joined together to play this mean joke on me. Cruel Hermia! You ungrateful girl! Did you plan it, did you help them to torment me like this? All the secrets that we told each other, the way we promised to be sisters, the hours we spent together, when we were angry with time for running so fast and making us say goodbye. Have you forgotten all that? All our school days, all our childhood?
+o|confederacy|Plot, gang.
+o|conjoin'd|Joined together.
+t|Injurious|Insulting, hurtful.
+o|contrived|Planned.
+p|To bait me|To set dogs on me, as people did to bears for sport.
+t|foul|Ugly, mean.
+p|hasty-footed time|Time's a man who walks too fast.
+@ 49:11-27
+> We were like two clever gods, Hermia. We used to sew one flower together, both on one piece of cloth, both on one cushion, both singing one song, as if our hands, our bodies, our voices and our minds were all one. We grew up together like a double cherry. It looks like two, but it's joined. Two lovely fruits on one stem. We had two bodies and one heart. And will you tear apart our old love and join with men to laugh at your poor friend? It isn't friendly. It isn't how a girl should act. All women could be angry with you for it, though I'm the only one who's hurt.
+t|artificial|Skilled, good at making things.
+b|sampler|A piece of cloth for practicing sewing.
+o|warbling|Singing.
+o|incorporate|In one body.
+p|a double cherry|Two cherries that have grown joined together. It's the loveliest picture of friendship in the play.
+b|coats in heraldry|A family's coat of arms could show the same shield twice and still belong to one person.
+o|asunder|Apart.
+o|rent|Tear.
+?|Why does this speech hurt?|Everything else in the scene is a mistake or magic. This is real. She truly loves Hermia, and she thinks that she's lost her too. Look at what Shakespeare's comparing: the men swap girls in a second, and these two have been friends all their lives.
+@ 50-53
+> Hermia: I'm shocked by your angry words. I'm not laughing at you. I think you're laughing at me.
+> Helena: Didn't you tell Lysander to follow me and praise my eyes and my face, as a joke? And didn't you make your other lover, Demetrius, who kicked me away just now, call me a goddess, wonderful, rare and precious? Why would he say that to someone he hates? And why would Lysander say that he doesn't love you, when he does, and say that he loves me, if you hadn't told him to? So what if I'm not as popular as you are, or as lucky, or as loved? I love someone who doesn't love me. You should be sorry for me, not make fun of me.
+> Hermia: I don't understand what you mean.
+> Helena: Yes, go on, keep pretending to look sad. Make faces at me when I turn my back, and wink at each other. Keep up the joke. If you do it well, somebody will write it down. If you had any pity or any manners, you wouldn't use me like this. But goodbye. It's partly my own fault. When I'm dead or gone, that'll fix it.
+o|passionate|Angry, emotional.
+o|spurn|Kick away.
+o|celestial|Heavenly.
+o|tender me|Offer me.
+o|forsooth|Really! She says it with scorn.
+w|by your setting on|"Because you told them to."
+t|in grace|Popular.
+o|persever|Keep on.
+w|Make mouths upon me|"Make faces at me."
+o|chronicled|Written down in the history books.
+t|argument|Subject of a joke.
+j|I understand not|You can hardly blame her. Try to see it as Hermia does. She fell asleep beside the man who loved her, and she's woken up to this.
+@ 54-61
+> Lysander: Wait, sweet Helena, and let me explain. My love, my life, my soul, beautiful Helena!
+> Helena: Oh, very good!
+> Hermia: My love, don't laugh at her like that.
+> Demetrius: If she can't ask you to stop, I can make you.
+> Lysander: You can't make me any more than she can ask me. Your threats are as weak as her begging. Helen, I love you, I swear it on my life. I'd lose my life for you to prove that he's lying when he says I don't.
+> Demetrius: I say I love you more than he does.
+> Lysander: If you say that, come outside and prove it.
+> Demetrius: Quick, come on!
+j|O excellent!|"Oh, very funny!"
+o|entreat|Beg.
+o|compel|Force.
+w|withdraw, and prove it too|"Come away and fight me."
+j|do not scorn her so|Hermia still thinks that Lysander's being mean to Helena. It hasn't sunk in yet.
+?|Who's on whose side now?|Nobody's on anyone's. Lysander wants Helena, Demetrius wants Helena, Helena thinks that all three are against her, and Hermia thinks that it's all a joke about Helena. Four people are having four different conversations at once.
+@ 62-69
+> Hermia: Lysander, where's all this going? (She holds on to him.)
+> Lysander: Get off, you Ethiopian!
+> Demetrius: No, no, he'll only pretend to break free. (to Lysander) Go on, act as if you want to follow me, but don't come. You're a coward, go on!
+> Lysander: Let go, you cat, you thorn! Horrible thing, let go, or I'll shake you off like a snake!
+> Hermia: Why have you got so rude? What's changed, my love?
+> Lysander: Your love? Get away, you brown Tartar! Get away, you disgusting medicine! You hateful poison!
+> Hermia: Aren't you joking?
+> Helena: Yes, he is, and so are you.
+w|whereto tends all this|"Where's all this leading?"
+b|you Ethiope|He's insulting her for being darker than Helena. "Tawny Tartar" does the same. It's racist, it was an ordinary insult then, and it's the ugliest moment in the scene.
+o|take on|Make a fuss.
+j|you are a tame man|"You're a coward." Lysander can't go, because Hermia's hanging on to him.
+o|burr|A prickly seed that sticks to your clothes.
+o|potion|A drink with medicine or poison in it.
+w|Do you not jest?|"You're joking, aren't you?" Four small words, and she's begging.
+o|sooth|In truth.
+@ 70-74
+> Lysander: Demetrius, I'll keep my promise to fight you.
+> Demetrius: I'd like it in writing. I can see that something weak is holding you back. I don't trust your word.
+> Lysander: What, should I hurt her, hit her, kill her? I hate her, but I won't hurt her.
+> Hermia: What could hurt me more than that you hate me? Hate me! Why? Oh, what's this, my love? Aren't I Hermia? Aren't you Lysander? I'm as pretty now as I was before. Last night you loved me, and last night you left me. Then you left me, oh, God forbid, and you meant it?
+> Lysander: Yes, I swear I did, and I never wanted to see you again. So stop hoping, stop asking and stop doubting. Nothing's more certain. It's no joke. I hate you, and I love Helena.
+j|bond|A written promise, and also something that ties you up. The "weak bond" is Hermia's arms.
+o|wherefore|Why.
+o|erewhile|A little while ago.
+w|In earnest, shall I say?|"And did you really mean it?"
+w|Am not I Hermia?|"Am I still me, if you don't love me?" It's the question under this whole play. If love can switch off in a night, what was it?
+?|When does it stop being funny?|For many people, right here. The audience has been laughing for ten minutes, and then she says "Hate me! wherefore?", and it goes quiet. Shakespeare gives it a few seconds. Then he starts the best fight in the play.
+?|What would you see on the stage here?|Hermia is hanging on to Lysander, and he's dragging her about and trying to shake her off. Meanwhile he's trying to look brave for Demetrius. It's a wrestling match with poetry in it.
+@ 75-77
+> Hermia: Oh! (to Helena) You trickster! You worm in the flower! You love thief! Did you come at night and steal my love's heart from him?
+> Helena: Oh, very nice! Aren't you ashamed? Haven't you got any shyness at all? Do you want to make me lose my temper? Shame on you, you fake, you puppet!
+> Hermia: Puppet! Why puppet? Oh, so that's the game! Now I see. She's been comparing our heights. She's told him how tall she is, and she's won him with her tall, tall figure. Has he put you up so high because I'm so short and so low? How low am I, you painted maypole? Tell me! How low am I? I'm not so low that my nails can't reach your eyes!
+o|juggler|Trickster.
+o|cankerblossom|A worm that eats flowers.
+o|bashfulness|Shyness.
+j|you puppet|She means "fake". Hermia thinks that it means "small". From here on everything's about height.
+o|statures|Heights.
+o|personage|Figure.
+b|painted maypole|A tall striped pole that people danced around in May. Helena's tall and thin.
+j|How low am I?|She's furious with a man who's left her, and she decides that it's because she's short. The part was written for two boy actors, one tall and one small, and Shakespeare made a joke out of them.
+@ 78-84
+> Helena: Please, gentlemen, even if you're laughing at me, don't let her hurt me. I've never been bad-tempered. I'm no good at fighting. I'm a real girl when it comes to being a coward. Don't let her hit me. You may think that I could beat her, because she's a bit lower than me...
+> Hermia: Lower! There, again!
+> Helena: Dear Hermia, don't be so angry with me. I've always loved you, Hermia. I always kept your secrets, and I never did you any harm, except that, because I love Demetrius, I told him that you were running away to this wood. He followed you, and I followed him. But he shouted at me, and said he'd hit me, and kick me, and kill me too. And now, if you'll just let me go, I'll take my silliness back to Athens and not follow you anymore. Let me go. You can see how foolish I am.
+> Hermia: Well, go, then! Who's stopping you?
+> Helena: My silly heart, which I'm leaving behind.
+> Hermia: What, with Lysander?
+> Helena: With Demetrius.
+t|curst|Bad-tempered.
+o|shrewishness|Being a bad-tempered woman.
+t|right maid|A real girl.
+t|something lower|A bit shorter. She can't help it, she says "lower" again.
+o|evermore|Always.
+t|simple|Foolish.
+j|I told him of your stealth|She slips her confession into the middle of a long sentence, and hopes that nobody will notice.
+?|How has Helena changed the subject?|She's a head taller than Hermia, and she hides behind two men and asks them to protect her. It makes Hermia look like a wild animal. Maybe she's really frightened, and maybe she's enjoying the attention for once. Actors do it both ways.
+@ 85-90
+> Lysander: Don't be afraid. She won't hurt you, Helena.
+> Demetrius: No, sir, she won't, even if you're on her side.
+> Helena: Oh, when she's angry she's sharp and fierce! She was a little fox when she was at school. She may be little, but she's fierce.
+> Hermia: "Little" again! Nothing but "low" and "little"! Why are you letting her insult me like this? Let me get at her!
+> Lysander: Go away, you dwarf, you tiny thing made of weeds that stop children growing! You bead! You acorn!
+> Demetrius: You're too eager to help a woman who doesn't want your help. Leave her alone. Don't talk about Helena, and don't take her side. If you show her even the smallest bit of love, you'll pay for it.
+t|keen and shrewd|Sharp and spiteful.
+o|vixen|A female fox. A fierce girl.
+j|she is fierce|This line's on T-shirts now. Helena doesn't mean it as praise.
+o|flout|Insult.
+o|minimus|Tiny creature. It's Latin for "smallest".
+b|knot-grass|A weed. People thought that if children ate it they'd stay small.
+o|officious|Too keen to help.
+j|You bead, you acorn|He's run out of insults, so he's just naming small round things.
+@ 91-95
+> Lysander: Now she isn't holding me. Follow me, if you dare, and we'll see who has more right to Helena.
+> Demetrius: Follow? No, I'll go beside you, cheek to cheek. (The two men go.)
+> Hermia: You, madam, all this trouble's because of you. No, don't back away!
+> Helena: I don't trust you, and I'm not staying any longer with someone so bad-tempered. Your hands are quicker than mine for a fight, but my legs are longer for running away. (She goes.)
+> Hermia: I'm amazed, and I don't know what to say. (She goes.)
+w|cheek by jole|"Side by side." Neither of them will walk behind.
+o|coil|Trouble, fuss.
+w|'long of you|"Because of you."
+j|My legs are longer though|She gets in one last joke about height, and runs.
+t|amazed|Completely confused, lost in a maze.
+?|Who has behaved worst?|Think before you answer. The men are drugged, so you can't blame them for changing. But you can look at how they do it. Neither of them can stop loving one girl without insulting her. The women weren't drugged, and they turned on each other in five minutes.
+@ 96-97
+> Oberon: This is your carelessness. You keep making mistakes, or else you do it on purpose.
+> Puck: Believe me, king of shadows, it was a mistake. Didn't you say that I'd know the man by his Athenian clothes? So I'm not to blame, because I did put it on an Athenian's eyes. And I'm glad that it's worked out like this, because I think all this fighting's great fun.
+o|negligence|Carelessness.
+o|committ'st thy knaveries|Do your naughty tricks.
+b|king of shadows|"Shadow" could mean a spirit. It could also mean an actor. Remember it at the very end.
+o|'nointed|Put ointment on.
+o|sort|Turn out.
+o|jangling|Quarreling.
+j|the Athenian garments|He's right, too. It's what Oberon said, word for word.
+?|Do you agree with Puck?|You've been laughing for twenty minutes at four people who are miserable. So you're more like Puck than you might want to be. Oberon tells him off, and you're allowed to feel a little told off as well.
+@ 98
+> Oberon: These two are looking for a place to fight. So hurry, Robin, and make the night darker. Cover the starry sky with fog as black as hell's river, and lead these angry men so far astray that they never meet. Sometimes talk like Lysander, and make Demetrius angry with insults, and sometimes shout like Demetrius. Lead them away from each other like that until sleep, which looks like death, creeps over them with its heavy legs and its bat's wings. Then squeeze this plant into Lysander's eye. It'll undo the mistake, and he'll see the way he used to. When they wake up, all of this will seem like a silly dream, and the lovers will go back to Athens, friends until they die. While you're doing that, I'll go to my queen and ask for her Indian boy. Then I'll free her eyes from the monster, and there'll be peace.
+o|Hie|Hurry.
+o|welkin|Sky.
+b|Acheron|A river in the Greek hell.
+o|testy|Bad-tempered.
+o|rail|Shout insults.
+o|death-counterfeiting sleep|Sleep that looks like death.
+t|virtuous property|Powerful quality.
+o|wonted|Usual.
+o|wend|Go.
+o|league|Friendship, agreement.
+j|beg her Indian boy|He never forgets what he came for. It's about to be all right for everybody, once he has got his own way.
+@ 99-100
+> Puck: My fairy lord, we have to be quick. The dragons that pull the night are crossing the clouds fast, and there's the morning star. When it comes, wandering ghosts go home to their graveyards. The souls of people who were drowned, or buried at crossroads, have already gone back to bed with the worms. They're afraid of daylight showing their shame, so they hide from the light, and have to live forever with dark night.
+> Oberon: But we're a different kind of spirit. I've often played with the morning, and walked in the woods like a forester until the red gate of the east opens on the sea, and the sun turns the green water gold. But hurry anyway, and don't waste time. We can finish this before day.
+b|night's swift dragons|Dragons pulled the chariot of the night.
+b|Aurora's harbinger|The messenger of the dawn, the morning star.
+b|crossways and floods|People who'd killed themselves were buried at crossroads, not in the churchyard. The drowned had no grave.
+o|for aye|Forever.
+o|consort with|Keep company with.
+w|spirits of another sort|"We're not that kind of ghost." Shakespeare makes sure that you know: these fairies aren't devils. They like the morning.
+o|oft|Often.
+b|Neptune|The sea.
+p|yellow gold his salt green streams|Sunrise over the sea. After all that shouting, it's a moment to breathe.
+@ 101-111
+> Puck: Up and down, up and down, I'll lead them up and down. They're afraid of me in country and town. Goblin, lead them up and down! Here comes one.
+> Lysander comes back.
+> Lysander: Where are you, proud Demetrius? Say something!
+> Puck: (as Demetrius) Here, villain, with my sword out! Where are you?
+> Lysander: I'll be right with you.
+> Puck: Follow me, then, to flatter ground. (Lysander follows the voice.)
+> Demetrius comes back.
+> Demetrius: Lysander! Say something! You runaway, you coward, have you gone? Speak! Are you in a bush? Where are you hiding?
+> Puck: (as Lysander) You coward, are you boasting to the stars, and telling the bushes that you want a fight, and then you won't come? Come on, you chicken, you child! I'll beat you with a stick. A sword's too good for you.
+> Demetrius: Are you there?
+> Puck: Follow my voice. We can't fight here.
+o|Goblin|A naughty spirit. He's talking to himself.
+o|drawn|With my sword out.
+o|plainer|Flatter, more open.
+o|recreant|Coward.
+o|defiled|Made dirty.
+j|Follow my voice|He's doing both of their voices, in the dark. The two men are running round in circles, trying to kill each other, and shouting at a fairy.
+?|Why does Oberon want them to miss each other?|Because they'd really kill each other. They have swords, it's dark, and they're both out of their minds. The fog's a safety net. In a tragedy nobody would have sent the fog.
+@ 112-118
+> Lysander comes back.
+> Lysander: He goes ahead of me and keeps daring me. When I get to where he's calling, he's gone. The villain's much faster than me. I ran fast, but he ran faster, and now I've stumbled onto dark, rough ground, and I'll rest here. (He lies down.) Come, gentle day! As soon as I see your gray light, I'll find Demetrius and pay him back. (He sleeps.)
+> Puck and Demetrius come back.
+> Puck: (as Lysander) Ho, ho, ho! Coward, why don't you come?
+> Demetrius: Wait for me, if you dare! I know that you keep running ahead of me and changing places, and you don't dare to stand and look me in the face. Where are you now?
+> Puck: Come here. I'm here.
+> Demetrius: No, you're laughing at me. You'll pay for this if I ever see your face in daylight. Go away. I'm so tired that I have to stretch out on this cold ground. I'll come and find you in the morning. (He lies down and sleeps.)
+o|lighter-heel'd|Faster.
+t|Abide|Wait for.
+o|wot|Know.
+o|constraineth|Forces.
+w|measure out my length|"Lie down flat."
+j|Ho, ho, ho!|This was Puck's own laugh in the old stories. It has nothing to do with Santa.
+@ 119-123
+> Helena comes back.
+> Helena: Oh, tired night, long, boring night, be shorter! Shine, morning, so that I can go back to Athens in the light, away from these people who hate my company. And sleep, who sometimes closes the eyes of the sad, take me away from myself for a while. (She lies down and sleeps.)
+> Puck: Only three? One more, and two of each makes four. Here she comes, angry and sad. Cupid's a naughty boy, to drive poor girls mad like this.
+> Hermia comes back.
+> Hermia: I've never been so tired or so sad. I'm soaked with dew and scratched by thorns, and I can't crawl any farther. My legs can't go where my heart wants to. I'll rest here until morning. Heaven protect Lysander, if they're going to fight! (She lies down and sleeps.)
+o|Abate|Make shorter.
+p|Steal me awhile|"Take me away from myself." It's a lovely way to ask for sleep.
+o|knavish|Naughty.
+o|Bedabbled|Splashed, soaked.
+w|Heavens shield Lysander|He called her a dwarf, a dog's medicine and a snake, and he said that he hated her. Her last thought is a prayer for him.
+?|Did the four of them all fall asleep in the same place?|Yes, within a few feet of each other, in the dark, and not one of them knows it. In the daylight world that would be ridiculous. In this wood, somebody has arranged it.
+@ 124
+> Puck: Sleep well on the ground. I'll put a cure on your eye, gentle lover. (He squeezes the juice on Lysander's eyes.) When you wake up, you'll be happy to see the girl whom you used to love. The old country saying will come true when you wake: everyone should have what's his. Jack will get Jill, nothing will go wrong, the man will get his horse back, and everything will be all right.
+b|Jack shall have Jill|An old saying that means "every boy gets his girl".
+j|The man shall have his mare again|Another saying. It compares the women to horses, and he doesn't seem to mind.
+?|What has Puck not done?|He's cured Lysander. He hasn't cured Demetrius. So Demetrius is still under the spell, and he's going to stay that way. Everyone gets the right partner, and one of them is only in love because of a drug. Does that bother you? It's bothered people for a long time.
+EXPLAIN|Oberon sees that Puck has put the juice on the wrong man, so he puts it on Demetrius too. Now both men are in love with Helena, and nobody wants Hermia. Helena thinks that all three of them are making fun of her, and the two old friends have a terrible fight. The men go off to kill each other, and Puck leads them in circles in the dark until all four fall asleep. Then he cures Lysander.
