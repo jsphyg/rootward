@@ -113,6 +113,48 @@ T("organ: one key", play("organ", [add("button 1,0 S"), 0.3, press(true), 0.2]),
 T("organ: two keys", play("organ", [add("button 1,0 S; button 0,0 S; resistor 0,1 S 470000; wire 0,2 S; wire 0,3 E; wire 1,0 W"), 0.3, only(0), 0.2, only(0, false), 0.3, only(1), 0.2]), [1, 1]);
 T("organ: two keys, same resistor", play("organ", [add("button 1,0 S; button 0,0 S; resistor 0,1 S 330000; wire 0,2 S; wire 0,3 E; wire 1,0 W"), 0.3, only(0), 0.2, only(0, false), 0.3, only(1), 0.2]), [1, 0]);
 T("organ: a wire, so it never stops", play("organ", [add("wire 1,0 S"), 0.5]), [0, 0]);
+// Logic. set(n) puts the named switches in setting n; gate(k, v) changes the kind of the k-th chip.
+const set = n => c => { const t = E.ofType(c, "switch").filter(p => p.tag).sort((a, b) => ({ B1: 0, B2: 1, A1: 2, A2: 3 }[a.tag] ?? a.tag.charCodeAt(0)) - ({ B1: 0, B2: 1, A1: 2, A2: 3 }[b.tag] ?? b.tag.charCodeAt(0))); t.forEach((p, i) => p.closed = !!(n >> i & 1)); }, gate = (k, v) => c => { near(c, "gate", k).value = v; }, W = (x, y, d, cols = 5) => cut(p => p.a === x + y * cols && p.b === p.a + { E: 1, W: -1, S: cols, N: -cols }[d]);
+const hold1 = n => [c => { c.parts.find(p => p.tag === n).closed = true; }, 0.2, c => { c.parts.find(p => p.tag === n).closed = false; }, 0.6];
+T("both: untouched", play("both", []), [0, 0]);
+T("both: one line, then side by side", play("both", [add("wire 2,1 S"), W(2, 1, "S"), add("wire 2,1 E; wire 1,1 S; wire 1,2 E")]), [1, 1]);
+T("both: only A joined", play("both", [add("wire 2,1 E")]), [0, 0]);
+T("gate: untouched, all settings", play("gate", [set(0), set(1), set(2), set(3)]), [0, 0]);
+T("gate: second transistor, all settings", play("gate", [add("transistor 3,3 S NPN"), 0.1, set(0), set(1), set(2), set(3)]), [1, 1]);
+T("gate: plain wires in the gap", play("gate", [add("wire 3,3 S; wire 3,4 S"), 0.1, set(0), set(1), set(2), set(3)]), [0, 0]);
+T("gate: tried only two settings", play("gate", [add("transistor 3,3 S NPN"), 0.1, set(1), set(2)]), [1, 0]);
+T("chip: AND, then OR", play("chip", [add("gate 1,2 E AND"), gate(0, "OR")]), [1, 1]);
+T("chip: NAND", play("chip", [add("gate 1,2 E NAND")]), [0, 0]);
+T("chip: plain wires", play("chip", [add("wire 1,2 E; wire 2,2 E")]), [0, 0]);
+T("nand: untouched", play("nand", []), [0, 0]);
+T("nand: NAND, then both ends on A", play("nand", [gate(0, "NAND"), W(3, 1, "S"), add("wire 1,2 S; bridge 1,3 E; wire 3,3 N"), 0.1]), [1, 1]);
+T("nand: the other way round, along the edge", play("nand", [gate(0, "NAND"), W(3, 1, "S"), add("wire 1,1 E; bridge 2,1 E; wire 4,1 S; wire 4,2 W"), 0.1]), [1, 1]);
+T("nand: NOR works as a NOT as well", play("nand", [gate(0, "NAND"), gate(0, "NOR"), W(3, 1, "S"), add("wire 1,2 S; bridge 1,3 E; wire 3,3 N"), 0.1]), [1, 1]);
+T("nand: B left in", play("nand", [gate(0, "NAND"), add("wire 1,2 S; bridge 1,3 E; wire 3,3 N"), 0.1]), [1, 0]);
+T("nand: B just switched on", play("nand", [gate(0, "NAND"), set(2), 0.1]), [1, 0]);
+T("xor: XOR and four flips", play("xor", [gate(0, "XOR"), set(0), 0.1, set(1), 0.1, set(3), 0.1, set(2), 0.1, set(0), 0.1]), [1, 1]);
+T("xor: OR, four flips", play("xor", [set(1), 0.1, set(3), 0.1, set(2), 0.1, set(0), 0.1]), [0, 0]);
+T("ownxor: OR, NAND, AND", play("ownxor", [add("gate 1,3 E NAND; gate 2,4 E AND"), 0.1, set(1), 0.1, set(2), 0.1, set(3), 0.1]), [1, 1]);
+T("ownxor: with an XOR chip", play("ownxor", [add("gate 1,3 E NAND; gate 2,4 E AND"), gate(0, "XOR"), 0.1]), [1, 0]);
+T("ownxor: XOR chip from the start", play("ownxor", [gate(0, "XOR"), add("gate 1,3 E NAND; gate 2,4 E AND"), 0.1, set(1), 0.1]), [0, 0]);
+T("ownxor: another way, OR AND NAND swapped", play("ownxor", [add("gate 1,3 E AND; gate 2,4 E NAND"), 0.1]), [0, 0]);
+T("memory: untouched, press both", play("memory", [0.3, ...hold1("ON"), ...hold1("OFF")]), [0, 0]);
+T("memory: one wire, ON, OFF", play("memory", [add("wire 4,3 W"), 0.3, ...hold1("ON"), ...hold1("OFF")]), [1, 1]);
+T("memory: ON only", play("memory", [add("wire 4,3 W"), 0.3, ...hold1("ON"), ...hold1("ON")]), [1, 0]);
+{ const r = play("memory", [add("wire 4,3 W"), 1]); T("memory: starts dark, nothing pressed" + (E.lit(r.c.parts.find(p => p.tag === "L"), r.s) ? " (LIT!)" : ""), r, [0, 0]); }
+T("half: XOR, AND, 1 + 1", play("half", [add("gate 1,2 E XOR"), add("gate 1,3 E AND"), set(3), 0.1]), [1, 1, 1]);
+T("half: chips swapped", play("half", [add("gate 1,2 E AND"), add("gate 1,3 E XOR"), set(3), 0.1]), [0, 0, 0]);
+T("half: OR for the ones", play("half", [add("gate 1,2 E OR"), add("gate 1,3 E AND"), set(3), 0.1]), [0, 0, 0]);
+T("full: untouched", play("full", [set(7), 0.1]), [0, 0, 0]);
+T("full: XOR, OR, all on", play("full", [add("gate 4,6 E XOR"), add("gate 1,5 E OR"), set(7), 0.1]), [1, 1, 1]);
+T("full: XOR for the carry works too", play("full", [add("gate 4,6 E XOR"), add("gate 1,5 E XOR"), set(7), 0.1]), [1, 1, 1]);
+T("full: AND for the carry", play("full", [add("gate 4,6 E XOR"), add("gate 1,5 E AND"), set(7), 0.1]), [1, 0, 0]);
+T("adder: untouched", play("adder", [set(15), 0.1]), [0, 0, 0]);
+T("adder: XOR, AND, 2 + 3, 3 + 3", play("adder", [add("gate 5,2 E XOR"), add("gate 5,3 E AND"), set(11), 0.1, set(15), 0.1]), [1, 1, 1]);
+T("adder: OR for the carry", play("adder", [add("gate 5,2 E XOR"), add("gate 5,3 E OR"), set(11), 0.1, set(15), 0.1]), [1, 0, 0]);
+T("adder: only 3 + 3 shown", play("adder", [add("gate 5,2 E XOR"), add("gate 5,3 E AND"), set(15), 0.1]), [1, 1, 0]);
+{ const m = M.adder, c = E.build(m.start + "; gate 5,2 E XOR; gate 5,3 E AND", m.cols, m.rows), t0 = Date.now(), rows = E.table(c, m.tabs[1]); console.log("     all 16 sums tried in " + (Date.now() - t0) + " ms: " + rows.map(r => m.tabs[1].label(r.set) + "=" + r.got.reduce((a, v, i) => a + (v ? [4, 2, 1][i] : 0), 0)).join(" ")); if (!rows.every(r => r.right)) bad++; let s; const t1 = Date.now(); for (let k = 0; k < 40; k++) s = E.step(c, 0.002, s); console.log("     one step of the big board: " + ((Date.now() - t1) / 40).toFixed(2) + " ms"); }
+for (const m of MISSIONS.slice(20)) { const c = E.build(m.start, m.cols, m.rows), at = {}; for (const p of c.parts) { const r = p.m === undefined ? [[p.a, p.b]] : [[p.a, p.m], [p.m, p.b]]; for (const e of r) { const k = e.sort((a, b) => a - b).join(); if (at[k]) { bad++; console.log("FAIL " + m.id + ": two parts on one space " + k); } at[k] = 1; } } if (m.hints.length !== m.goals.length) { bad++; console.log("FAIL hints " + m.id); } }
 for (const id of ["blink", "note", "organ"]) { const m = M[id]; if (!m.cols) bad++; }
 for (const m of MISSIONS) { const r = play(m.id, []); console.log("     " + m.id + " opens with: " + r.text); }
 for (const x of EXAMPLES) { const c = E.build(x.start, x.cols, x.rows); E.ofType(c, "switch", "button").forEach(p => p.closed = true); const s = E.solve(c); console.log("     example " + x.name + ": " + E.lights(c).map(p => (p.value || p.type) + " " + E.A(s.I[p.id])).join(", ") + (E.shorted(c, s) ? "  SHORT" : "") + " | " + E.explain(c, s).text); }

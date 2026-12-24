@@ -5,6 +5,8 @@
 // (peg number = column + row * cols). Direction matters for two parts:
 //   battery: a is minus, b is plus.     led: current may only go from a to b.
 // A transistor covers three pegs in a row: a is the collector, m (the middle) the base, b the emitter.
+// A gate chip also covers three pegs: a and b are its inputs, m (the middle) is its output. It is powered from the battery through the board.
+// A bridge is a wire that hops over its middle peg without touching it.
 // Method: nodal analysis. Every peg gets one unknown voltage and "current in = current out"
 // gives one equation each. LEDs are curved, so they are solved by Newton's method.
 // Transistors use the Ebers-Moll equations.
@@ -18,6 +20,8 @@
   const LED_IS = {};
   for (const k in LED_V) LED_IS[k] = 0.01 / (Math.exp((LED_V[k] - 0.01 * LED_RS) / NVT) - 1);
 
+  const GATES = { AND: (x, y) => x && y, OR: (x, y) => x || y, NAND: (x, y) => !(x && y), NOR: (x, y) => !(x || y), XOR: (x, y) => x !== y };
+  const GATE_IN = 1e-6, GATE_OUT = 1 / 100, GATE_DELAY = 0.003; // a weak pull to minus on each input, 100 ohm behind the output
   const isContact = p => p.type === "switch" || p.type === "button";
   const clone = c => ({ cols: c.cols, rows: c.rows, parts: c.parts.map(p => ({ ...p })) });
 
@@ -63,13 +67,26 @@
   function conducts(p, dt) { return !p.broken && !(isContact(p) && !p.closed) && !(p.type === "capacitor" && !dt); }
 
   // Solve one moment. Returns volts per peg (undefined where nothing is connected) and amps per part, a to b.
+  const pegs = p => p.type === "transistor" || p.type === "gate" ? [p.a, p.m, p.b] : [p.a, p.b];
+  // What a chip reads on its inputs. Between the two levels it keeps its last reading.
+  const reads = (v, was) => v > 1.7 ? true : v < 1.3 ? false : !!was;
+  function wants(p, s, supply) { const z = s.V[supply.a], x = reads(s.V[p.a] - z, p.x), y = reads(s.V[p.b] - z, p.y); return { x, y, on: GATES[p.value](x, y) }; }
+
+  // After everything settles, chips included. dt = 0 only.
   function solve(c, dt = 0, prev) {
+    const chips = c.parts.filter(p => p.type === "gate"); if (dt || !chips.length) return once(c, dt, prev);
+    const d = clone(c), mine = d.parts.filter(p => p.type === "gate"), supply = d.parts.find(p => p.type === "battery" && !p.broken); let s = once(d, 0, prev); if (!supply) return s;
+    for (let n = 0; n < 60; n++) { const off = mine.filter(p => { const w = wants(p, s, supply); p.x = w.x; p.y = w.y; p.next = w.on; return w.on !== !!p.on; }); if (!off.length) break; for (const p of n > 16 ? off.slice(0, 1) : off) p.on = p.next; s = once(d, 0, s); }
+    s.chips = Object.fromEntries(mine.map(p => [p.id, { x: p.x, y: p.y, on: !!p.on }])); return s;
+  }
+
+  function once(c, dt = 0, prev) {
     const guess = prev && prev.V;
     const N = c.cols * c.rows, up = Array.from({ length: N }, (_, i) => i);
     const find = i => { while (up[i] !== i) i = up[i] = up[up[i]]; return i; };
-    const live = c.parts.filter(p => conducts(p, dt)), used = new Set();
-    for (const p of c.parts) { used.add(p.a); used.add(p.b); if (p.type === "transistor") used.add(p.m); }
-    for (const p of live) { up[find(p.a)] = find(p.b); if (p.type === "transistor") up[find(p.m)] = find(p.b); }
+    const supply = c.parts.find(p => p.type === "battery" && !p.broken), live = c.parts.filter(p => conducts(p, dt) && (p.type !== "gate" || supply)), used = new Set();
+    for (const p of c.parts) for (const k of pegs(p)) used.add(k);
+    for (const p of live) { up[find(p.a)] = find(p.b); if (p.type === "transistor" || p.type === "gate") up[find(p.m)] = find(p.b); if (p.type === "gate") up[find(p.b)] = find(supply.a); }
     // One reference peg per separate piece: the minus end of its first battery, or any peg.
     const ref = {};
     for (const p of c.parts) if (p.type === "battery" && !p.broken && ref[find(p.a)] === undefined) ref[find(p.a)] = p.a;
@@ -91,6 +108,7 @@
       };
       for (const p of live) {
         if (p.type === "led") { const v = V[p.a] - V[p.b], q = led(v, p.value); stamp(p, q.g, q.i - q.g * v); }
+        else if (p.type === "gate") { const G = supply.a; stamp({ a: p.a, b: G }, GATE_IN, 0); stamp({ a: p.b, b: G }, GATE_IN, 0); stamp({ a: p.m, b: p.on ? supply.b : G }, GATE_OUT, 0); }
         else if (p.type === "transistor") {
           const q = J[p.id], s = p.value === "PNP" ? -1 : 1, B = base.get(p.id), C = at(p.a), M = at(p.m), Em = at(p.b), f = jn(q.be), k = jn(q.bc), old = dt && prev && prev.J && prev.J[p.id], gx = k.g * (1 + 1 / BETA_R);
           const into = (r, x, y, g) => { if (r < 0) return; if (x >= 0) A[r][x] += g; if (y >= 0) A[r][y] -= g; }, push = (r, i) => { if (r >= 0) b[r] -= i; };
@@ -116,8 +134,9 @@
     if (iter >= most) ok = false;
     const I = {}, IB = {}, volts = new Array(N);
     for (const p of c.parts) {
-      if (!conducts(p, dt)) { I[p.id] = 0; continue; }
+      if (!conducts(p, dt) || p.type === "gate" && !supply) { I[p.id] = 0; continue; }
       const v = V[p.a] - V[p.b];
+      if (p.type === "gate") { I[p.id] = ((p.on ? V[supply.b] : V[supply.a]) - V[p.m]) * GATE_OUT; continue; }
       if (p.type === "transistor") { const q = J[p.id], s = p.value === "PNP" ? -1 : 1, f = jn(q.be), k = jn(q.bc); I[p.id] = s * (f.i - k.i * (1 + 1 / BETA_R)); IB[p.id] = s * (f.i / BETA + k.i / BETA_R); }
       else if (p.type === "led") I[p.id] = led(v, p.value).i; else { const [g, j] = linear(p, dt); I[p.id] = g * v + j; }
     }
@@ -132,7 +151,7 @@
   function linear(p, dt) { // [conductance, extra current], both for a to b
     switch (p.type) {
       case "battery": return [1 / CELL_R, CELL_V / CELL_R];
-      case "wire": return [1 / WIRE_R, 0];
+      case "wire": case "bridge": return [1 / WIRE_R, 0];
       case "switch": case "button": return [1 / CONTACT_R, 0];
       case "lamp": return [1 / LAMP_R, 0];
       case "speaker": return [1 / SPK_R, 0];
@@ -155,7 +174,12 @@
     now.events = events; now.rough = left > dt * 1e-9; return now;
   }
   function settle(c, dt, s) { // book the results of one good moment
-    s.events = [];
+    let first = null; s.events = []; const supply = c.parts.find(p => p.type === "battery" && !p.broken);
+    for (const p of c.parts) if (p.type === "gate") { // each chip takes about three milliseconds to answer, and no two are exactly alike
+      if (!supply) { p.on = p.x = p.y = false; p.wait = 0; continue; } const w = wants(p, s, supply); p.x = w.x; p.y = w.y;
+      if (w.on === !!p.on) p.wait = 0; else { p.wait = (p.wait || 0) + dt; const due = p.wait / (GATE_DELAY * (1 + (p.id * 5 % 11) * 0.03)); if (due >= 1 && (!first || due > first.due)) first = { p, due, on: w.on }; }
+    }
+    if (first) { first.p.on = first.on; first.p.wait = 0; s.flipped = true; } // one at a time, so two chips can never answer in the same instant
     for (const p of c.parts) {
       const i = s.I[p.id] || 0;
       if (p.type === "capacitor") p.vc = (p.vc || 0) + i * dt / (p.value * 1e-6);
@@ -194,7 +218,7 @@
   const OHM = v => v >= 1e6 ? v / 1e6 + " million Ω" : v.toLocaleString("en-US") + " Ω";
   const A = i => { i = Math.abs(i); return i >= 1 ? i.toFixed(1) + " A" : i >= 0.01 ? Math.round(i * 1000) + " mA" : i >= 0.0001 ? (i * 1000).toFixed(1) + " mA" : i >= 1e-6 ? (i * 1000).toFixed(2) + " mA" : "0 mA"; };
   const VV = v => { v = Math.abs(v); return (v < 0.05 ? "0" : v.toFixed(1)) + " V"; };
-  const NAME = { battery: "battery", wire: "wire", switch: "switch", button: "push button", lamp: "lamp", resistor: "resistor", led: "LED", capacitor: "capacitor", transistor: "transistor", speaker: "speaker" };
+  const NAME = { battery: "battery", wire: "wire", switch: "switch", button: "push button", lamp: "lamp", resistor: "resistor", led: "LED", capacitor: "capacitor", transistor: "transistor", speaker: "speaker", gate: "chip", bridge: "hop wire" };
 
   // Say in plain words what is going on. kind: idle, dark, warn, bad, good. "answer" means it gives away a puzzle.
   function explain(c, s) {
@@ -206,6 +230,8 @@
     if (dead && dead.type === "transistor") return say("bad", dead.why && Math.abs(dead.why.ib) > BASE_MAX ? `The transistor burned out. ${A(dead.why.ib)} rushed through its middle peg, which only needs a milliamp or two. Always put a resistor, such as 1000 Ω, on the way to the middle peg.` : "The transistor burned out. It was only half on while a lot of current went through it, and that made it too hot.", [], [dead.id]);
     if (dead) return say("bad", `The lamp burned out. It got ${VV(dead.why ? dead.why.v : 9)}, and it is made for 6 V. Too much push makes the thin wire inside melt.`, [], [dead.id]);
     if (shorted(c, s)) return say("bad", `Short circuit! ${A(Math.max(...bat.map(p => Math.abs(s.I[p.id]))))} is rushing round a path with nothing to hold it back. Real wires and batteries would get dangerously hot. Take out a wire, or put a part in that path.`, [], c.parts.filter(p => Math.abs(s.I[p.id]) > SHORT_A).map(p => p.id));
+    const clash = ofType(c, "gate").find(p => conducts(p, 1) && bat.length && Math.abs(s.I[p.id]) > 0.0135);
+    if (clash) return say("bad", "Two parts are fighting over one wire. A chip says one thing there, and something else says the opposite. Give each output its own wire.", [clash.m], [clash.id]);
     const cap = ofType(c, "capacitor").filter(p => Math.abs(p.vc || 0) > 0.3), on = L.filter(p => lit(p, s)), batI = Math.max(0, ...bat.map(p => Math.abs(s.I[p.id] || 0)));
     const hot = on.find(p => p.type === "led" && s.I[p.id] > LED_HOT);
     if (hot) return say("warn", `The LED is lit but running hot at ${A(s.I[hot.id])}. A bigger resistor would keep it safe.`, [], [hot.id]);
@@ -225,12 +251,20 @@
       if (cap.length) return say("idle", `The capacitor is holding ${VV(cap[0].vc)}. Nothing is flowing now.`);
       return Object.assign(gap(c, null, say) || say("dark", "Nothing is flowing yet."), {});
     }
+    const chips = ofType(c, "gate");
+    if (chips.length) {
+      const q = off[0], near = squash({ ...c, parts: c.parts }), me = near.parts.find(x => x.id === q.id), from = me && near.parts.find(x => x.type === "gate" && (x.m === me.a || x.m === me.b)), some = on.length ? "Part of it works. " : "";
+      if (from) { const g = chips.find(x => x.id === from.id), n = (g.x ? 1 : 0) + (g.y ? 1 : 0), need = { AND: "It needs both inputs on", OR: "It needs at least one input on", NAND: "It turns off only when both inputs are on", NOR: "It turns on only when both inputs are off", XOR: "It needs exactly one input on" }[g.value];
+        if (g.on) return say("dark", `${some}The ${g.value} chip is trying to light the ${NAME[q.type]}, but the ${NAME[q.type]} may be backward or have no way back to −.`, [], [q.id], true);
+        return say("dark", `${some}The ${NAME[q.type]} is dark because the ${g.value} chip feeding it is off. ${need}, and right now ${n === 2 ? "both are" : n === 1 ? "one is" : "neither is"}.`, [g.m], [g.id], true); }
+      return say("dark", some + `No chip's output reaches the dark ${NAME[q.type]}. A chip's output is its middle peg.`, [], [q.id], true);
+    }
     const p = off[0], who = L.length > 1 ? `One ${NAME[p.type]}` : `The ${NAME[p.type]}`, some = on.length ? "Part of it works. " : "";
     const w = t => some + who + " " + t, me = [p.id];
-    const wiresOnly = { ...c, parts: c.parts.filter(q => q.type === "wire" || isContact(q) && q.closed) }, wired = solve(wiresOnly, 0);
+    const wiresOnly = { ...c, parts: c.parts.filter(q => q.type === "wire" || q.type === "bridge" || isContact(q) && q.closed) }, wired = solve(wiresOnly, 0);
     if (wiresOnly.parts.some(q => q.a === p.a || q.b === p.a) && wiresOnly.parts.some(q => q.a === p.b || q.b === p.b) && wired.joined(p.a, p.b))
       return say("dark", w("is dark because a plain wire joins its two ends. The current takes that easy way round and skips it."), [p.a, p.b], me, true);
-    const plain = d => change(d, q => { if (isContact(q)) q.closed = true; if (q.type !== "battery" && q.type !== "wire" && !isContact(q)) { q.type = "resistor"; q.value = 100 + (q.id * 7) % 13; } });
+    const plain = d => change(d, q => { if (isContact(q)) q.closed = true; if (q.type !== "battery" && q.type !== "wire" && q.type !== "bridge" && !isContact(q)) { q.type = "resistor"; q.value = 100 + (q.id * 7) % 13; } });
     const loopy = plain(c); for (const q of ofType(c, "transistor")) loopy.parts.push({ id: 1e6 + q.id, type: "resistor", a: q.m, b: q.b, value: 150 });
     const ls = solve(loopy);
     if (Math.abs(ls.I[p.id]) < 1e-7) return gap(c, p, (k, t, pg, pt) => say(k, some + t, pg, pt && pt.length ? pt : me, true)) || say("dark", w("isn't in a loop with the battery."), [], me, true);
@@ -269,19 +303,38 @@
   }
 
   // Read a layout written as text, such as "battery 1,3 N; wire 1,2 N; lamp 2,1 E". N, E, S, W is the way from a to b.
+  const LONG = ["transistor", "gate", "bridge"]; // parts that cover three pegs
   function build(text, cols = 5, rows = 5) {
-    const D = { E: 1, W: -1, S: cols, N: -cols }, base = { resistor: 100, led: "red", capacitor: 1000, transistor: "NPN" };
-    return { cols, rows, parts: text.split(";").map(t => t.trim()).filter(Boolean).map((t, k) => { const [type, xy, dir, v] = t.split(/\s+/), [x, y] = xy.split(",").map(Number), a = x + y * cols; return { id: k + 1, type, a, b: a + D[dir] * (type === "transistor" ? 2 : 1), ...(type === "transistor" ? { m: a + D[dir] } : {}), value: type in base ? (v === undefined ? base[type] : isNaN(+v) ? v : +v) : undefined, closed: v === "on", broken: false, vc: 0, heat: 0 }; }) };
+    const D = { E: 1, W: -1, S: cols, N: -cols }, base = { gate: "AND", resistor: 100, led: "red", capacitor: 1000, transistor: "NPN" };
+    return { cols, rows, parts: text.split(";").map(t => t.trim()).filter(Boolean).map((t, k) => { const w = t.split(/\s+/), mark = w.find(q => q[0] === "#"), [type, xy, dir, v] = w.filter(q => q !== mark), [x, y] = xy.split(",").map(Number), a = x + y * cols; return { id: k + 1, type, a, b: a + D[dir] * (LONG.includes(type) ? 2 : 1), ...(LONG.includes(type) ? { m: a + D[dir] } : {}), ...(mark ? { tag: mark.slice(1).replace("!", ""), fixed: mark.endsWith("!") } : {}), value: type in base ? (v === undefined ? base[type] : isNaN(+v) ? v : +v) : undefined, closed: v === "on", broken: false, vc: 0, heat: 0 }; }) };
+  }
+
+  // Wires only join pegs, so treat every wired group as one peg. That makes a copy that is many times faster to solve.
+  function squash(c) {
+    const d = clone(c), up = Array.from({ length: c.cols * c.rows }, (_, i) => i), find = i => { while (up[i] !== i) i = up[i]; return i; }, joins = q => q.type === "wire" || q.type === "bridge" || isContact(q) && q.closed;
+    for (const q of d.parts) if (joins(q)) up[find(q.a)] = find(q.b);
+    d.parts = d.parts.filter(q => !joins(q) && !isContact(q)); for (const q of d.parts) { q.a = find(q.a); q.b = find(q.b); if (q.m !== undefined) q.m = find(q.m); }
+    d.parts = d.parts.filter(q => q.a !== q.b || q.type === "gate"); return d;
+  }
+
+  // Try every setting of the named switches and see which named lights come on.
+  // t is {in: names, out: names, want: (a, b, ...) => [true or false for each light]}. Each row: which are on, the lights, what was wanted.
+  const kept = new Map(); let tables = 0;
+  function table(c, t) {
+    t.key = t.key || ++tables; const key = t.key + "|" + c.parts.map(p => [p.type, p.a, p.m, p.b, p.value, p.tag, p.broken, t.in.includes(p.tag) ? "" : p.closed].join()).join(";"); if (kept.has(key)) return kept.get(key); if (kept.size > 12) kept.clear();
+    const rows = [], sw = t.in.map(n => c.parts.find(p => p.tag === n && isContact(p))), lamp = t.out.map(n => c.parts.find(p => p.tag === n));
+    for (let k = 0; k < 1 << t.in.length; k++) {
+      const set = t.in.map((n, i) => !!(k >> i & 1)), d = change(c, p => { const i = t.in.indexOf(p.tag); if (i >= 0) p.closed = set[i]; p.on = p.x = p.y = false; }), q = squash(d), s = solve(q);
+      const got = lamp.map(l => { const p = l && q.parts.find(x => x.id === l.id); return !!p && lit(p, s); }), want = t.want(...set).map(Boolean), short = shorted(q, s) || shorted(d, { I: {} });
+      rows.push({ set, names: t.in.filter((n, i) => set[i]), got, want, short, right: sw.every(Boolean) && lamp.every(Boolean) && !short && got.every((g, i) => g === want[i]) });
+    }
+    kept.set(key, rows); return rows;
   }
 
   // Listen closely to a speaker: run a copy of the circuit in very fine steps and look for a repeating pattern.
   // Call run() until it returns true. Then hz is the pitch (0 if there is none) and wave holds one full cycle.
   function listen(c, dt = 4e-5, span = 0.044) {
-    // Wires only join pegs, so treat every wired group as one peg. That makes the copy many times faster.
-    const d = clone(c), up = Array.from({ length: c.cols * c.rows }, (_, i) => i), find = i => { while (up[i] !== i) i = up[i]; return i; }, joins = q => q.type === "wire" || isContact(q) && q.closed;
-    for (const q of d.parts) if (joins(q)) up[find(q.a)] = find(q.b);
-    d.parts = d.parts.filter(q => !joins(q) && !isContact(q)); for (const q of d.parts) { q.a = find(q.a); q.b = find(q.b); if (q.m !== undefined) q.m = find(q.m); }
-    d.parts = d.parts.filter(q => q.a !== q.b);
+    const d = squash(c);
     const p = ofType(d, "speaker").find(q => !q.broken), out = { hz: 0, wave: null, done: false };
     if (!p || !ofType(d, "transistor").length || !ofType(d, "capacitor").length) { out.done = true; out.run = () => true; return out; }
     const I = [], N = Math.round(span / dt); let s;
@@ -297,9 +350,9 @@
     return out;
   }
 
-  const reset = c => { for (const p of c.parts) { p.ups = []; p.on = undefined; p.clock = 0; } };
+  const reset = c => { for (const p of c.parts) { if (p.type === "gate") continue; p.ups = []; p.on = undefined; p.clock = 0; } };
   // Seconds from one start to the next, once something has come on three times at an even pace.
   function pace(p) { const u = p.ups || []; if (u.length < 3) return 0; const a = u[1] - u[0], b = u[2] - u[1]; return Math.abs(a - b) < 0.3 * Math.max(a, b) + 0.004 ? (a + b) / 2 : 0; }
 
-  root.Loop = { reset, pace, build, listen, solve, step, explain, lit, glow, watts, across, ofType, lights, OHM, without, change, clone, combos, shorted, isContact, led, A, VV, NAME, LED_V, K: { WIRE_R, CELL_V, CELL_R, LAMP_R, LED_RS, SHORT_A, LED_HOT, LED_MAX, CONTACT_R, SPK_R, BETA } };
+  root.Loop = { LONG, GATES, pegs, table, squash, reset, pace, build, listen, solve, step, explain, lit, glow, watts, across, ofType, lights, OHM, without, change, clone, combos, shorted, isContact, led, A, VV, NAME, LED_V, K: { WIRE_R, CELL_V, CELL_R, LAMP_R, LED_RS, SHORT_A, LED_HOT, LED_MAX, CONTACT_R, SPK_R, BETA } };
 })(typeof module !== "undefined" ? module.exports : window);
