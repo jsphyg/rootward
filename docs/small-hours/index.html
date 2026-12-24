@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-home="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small hours</title>
+<meta name="claude:search" content="Four quiet places that work as slow games. In Tide you hold as you breathe in and let go as you breathe out, and the sea follows. Sand garden is raked with a finger until a wave smooths it, Lantern river is watched and touched only when your mind wanders, and Night pond answers slow touches with ripples, notes, koi and fireflies. Painted full-screen scenes with soft generated sound, no scores, timers or losing. A calm meditation, breathing and zen garden game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--moon:#f4f1e6;--night:#0b1524}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:var(--night)}
+body{color:var(--moon);font:400 17px/1.5 "Zen Maru Gothic","Hiragino Maru Gothic ProN",Nunito,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+[hidden]{display:none!important}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;opacity:0;transition:opacity 1.8s ease}
+.ready canvas{opacity:1}
+canvas:focus-visible{box-shadow:inset 0 0 0 2px #f4f1e688}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+#home{position:fixed;inset:0;display:grid;grid-template-rows:38fr 21fr 21fr 20fr;transition:opacity .7s ease,visibility 0s .7s;opacity:0;visibility:hidden}
+.at-home #home{opacity:1;visibility:visible;transition:opacity 1.1s ease .35s,visibility 0s}
+header{position:absolute;top:0;left:0;right:0;padding:clamp(18px,4.5vh,44px) 22px 0;pointer-events:none;text-shadow:0 1px 12px #0b1524aa}
+h1{margin:0;font-size:clamp(34px,10vw,50px);line-height:1.05;font-weight:400;letter-spacing:-.01em}
+header p{margin:8px 0 0;max-width:12.5em;text-wrap:balance}
+#home a{display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px clamp(12px,2.2vh,22px);color:var(--moon);text-decoration:none;text-shadow:0 1px 10px #0009,0 0 2px #0006;outline-offset:-6px;touch-action:manipulation;-webkit-user-drag:none}
+#home a b{font-weight:500;font-size:clamp(23px,6.2vw,30px);line-height:1.15}
+#home a span{font-size:16px;line-height:1.35}
+#home a.pale{color:#33242b;text-shadow:none;background:radial-gradient(70% 90px at 24% calc(100% - 44px),#e8c9b9f2 30%,#e8c9b900)}
+:focus-visible{outline:2px solid var(--moon);outline-offset:2px}
+#top{position:fixed;top:10px;left:10px;right:10px;display:flex;gap:4px;pointer-events:none;z-index:3}
+#top button{pointer-events:auto;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;opacity:.92;transition:opacity 1.6s ease;background:#0a122033}
+#top button:first-child{margin-right:auto}
+#top svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.quiet:not(.at-home) #top button{opacity:.42;background:#0a122014}
+#top button:hover,#top button:focus-visible{opacity:1!important}
+.at-home #back,.at-home #how{visibility:hidden}
+.pale-place{--moon:#33242b}
+.pale-place #top button{background:#fff3}
+.pale-place.quiet #top button{opacity:.62;background:#fff1}
+#sound .off{display:none}#sound[aria-pressed=false] .off{display:inline}#sound[aria-pressed=false] .on{display:none}
+#say{position:fixed;left:0;right:0;top:clamp(66px,11vh,110px);margin:auto;width:min(21em,100% - 48px);text-align:center;text-wrap:balance;font-size:18px;line-height:1.5;color:#f4f1e6;background:#0c1322b8;padding:14px 20px;border-radius:22px;opacity:0;transition:opacity 1.6s ease;pointer-events:none;z-index:2}
+#say.on{opacity:1}
+#wave{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);min-height:48px;padding:0 24px;border-radius:24px;background:#fff7f0cc;color:#33242b;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity 1.4s ease,visibility 0s 1.4s;z-index:3}
+#wave.on{opacity:1;visibility:visible;transition:opacity 1.4s ease}
+#atlas{position:fixed;top:8px;left:12px;height:44px;padding:0 12px 0 4px;display:flex;align-items:center;gap:2px;font-size:16px;color:var(--moon);text-decoration:none;text-shadow:0 1px 10px #0b1524aa;z-index:4;visibility:hidden}
+.at-home #atlas{visibility:visible}
+#atlas svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.has-atlas header{padding-top:max(56px,6.5vh)}
+#sorry{position:fixed;inset:auto 24px 40%;text-align:center;z-index:5}
+@media(orientation:landscape) and (max-height:480px){header p{display:none}h1{font-size:28px}#home{grid-template-rows:34fr 22fr 22fr 22fr}header{padding-top:12px}.has-atlas header{padding-top:44px}h1{line-height:1.5}#home a{padding-bottom:6px}#home a span{display:none}#home a b{font-size:20px}#say{top:60px;width:min(34em,100% - 140px)}}
+@media(prefers-reduced-motion:reduce){#home,#say,#top button,#wave,canvas{transition-duration:.4s!important}}
+</style>
+</head>
+<body class="at-home">
+<canvas id="cv" tabindex="0" role="img" aria-label="A quiet painted scene that answers your touch"></canvas>
+<main id="home">
+<a href="#tide" data-p="tide"><b>Tide</b><span>Breathe, and the sea follows</span></a>
+<a href="#sand-garden" data-p="sand" class="pale"><b>Sand garden</b><span>Draw slow lines, then let them go</span></a>
+<a href="#lantern-river" data-p="river"><b>Lantern river</b><span>Notice when your mind wanders</span></a>
+<a href="#night-pond" data-p="pond"><b>Night pond</b><span>Touch the water and wait</span></a>
+<header><h1>Small hours</h1><p>Four quiet places. Nothing to win, nothing to finish.</p></header>
+</main>
+<div id="top">
+<button id="back" aria-label="Back to the four places"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="how" aria-label="How this place works"><svg viewBox="0 0 24 24"><path d="M9.2 9.2a2.9 2.9 0 115 2c-1.2 1-2.2 1.5-2.2 3.1M12 17.6v.1"/></svg></button>
+<button id="sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3.5L12 18V6L7.500 10z"/><path class="on" d="M15.500 9.500a3.600 3.600 0 010 5M18 7a7 7 0 010 10"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+</div>
+<a id="atlas" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Atlas</a>
+<p id="say" role="status"></p>
+<button id="wave">Let the wave in</button>
+<p id="sorry" hidden>This browser can’t paint these places. Opening the page in Chrome should help.</p>
+<script src="gl.js?v=1"></script>
+<script src="sound.js?v=1"></script>
+<script src="tide.js?v=1"></script>
+<script src="sand.js?v=2"></script>
+<script src="river.js?v=1"></script>
+<script src="pond.js?v=1"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>
