@@ -2,6 +2,7 @@
 id: myth-birth-zeus
 title: The baby who escaped
 prereqs: [myth-kronos]
+story: birth-zeus
 big: Rhea saves her youngest child, Zeus, by feeding Kronos a stone, and Zeus grows up to free his brothers and sisters.
 recap: Rhea hid baby Zeus on Crete and gave Kronos a stone wrapped in cloth, which he swallowed. Grown up, Zeus made Kronos cough up the stone and then his five other children.
 check:

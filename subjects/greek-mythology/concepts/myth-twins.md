@@ -2,6 +2,7 @@
 id: myth-twins
 title: Apollo and Artemis
 prereqs: [myth-olympians]
+story: twins
 big: Born on a tiny island while their mother was on the run, the twins grow into the god of prophecy and the goddess of the hunt.
 recap: Leto, chased by Hera's anger, gave birth to Artemis and Apollo on the island of Delos. Apollo killed the serpent Python and took over the oracle at Delphi. Artemis ruled the wild.
 check:

@@ -2,6 +2,7 @@
 id: nm-fishing
 title: Thor goes fishing
 prereqs: [nm-utgard]
+story: fishing
 big: Thor baits a hook with an ox head and catches the serpent that circles the world.
 recap: Out fishing with the giant Hymir, Thor hooked the Midgard serpent and hauled it up. Hymir panicked and the line was cut, so the serpent sank back to wait for Ragnarok.
 check:

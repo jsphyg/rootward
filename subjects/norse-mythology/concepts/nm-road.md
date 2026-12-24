@@ -2,6 +2,7 @@
 id: nm-road
 title: The road to Utgard
 prereqs: [nm-thor]
+story: road
 big: On a journey into giant country, Thor gains two servants and meets a giant too big to believe.
 recap: A farm boy, Thjalfi, broke a goat bone, so Thjalfi and his sister Roskva became Thor's servants. On the road they slept in a giant's glove and Thor failed to hurt the giant with his hammer.
 check:

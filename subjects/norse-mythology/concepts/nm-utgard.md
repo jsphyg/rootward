@@ -2,6 +2,7 @@
 id: nm-utgard
 title: The contests of Utgard-Loki
 prereqs: [nm-road]
+story: utgard
 big: Thor and his friends lose every contest, then learn that they were competing against impossible things.
 recap: Loki lost an eating match to Fire, Thjalfi lost a race to Thought, and Thor could not empty a horn joined to the sea, lift a cat that was the world serpent, or beat an old woman who was Old Age.
 check:

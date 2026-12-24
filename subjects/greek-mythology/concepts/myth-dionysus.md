@@ -2,6 +2,7 @@
 id: myth-dionysus
 title: Dionysus, born twice
 prereqs: [myth-zeus-hera]
+story: dionysus
 big: The god of wine and theatre is born from his father's thigh and must make the world take him seriously.
 recap: Dionysus' mortal mother Semele died when Zeus showed his full glory, and Zeus carried the baby in his thigh until birth. When pirates seized the young god, vines took over their ship and they turned into dolphins.
 check:

@@ -2,6 +2,7 @@
 id: myth-punished
 title: Famous punishments
 prereqs: [myth-hubris, myth-underworld]
+story: punished
 big: A few great offenders get punishments made to last forever, each fitted to the crime.
 recap: In Tartarus, Sisyphus rolls a boulder uphill forever, Tantalus can never reach food or water, and Ixion spins on a burning wheel.
 check:

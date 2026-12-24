@@ -2,6 +2,7 @@
 id: myth-athena
 title: Athena and the contest for Athens
 prereqs: [myth-olympians]
+story: athena
 big: Athena is born fully armed from her father's head, and wins a city by offering it an olive tree.
 recap: Zeus swallowed Metis to stop a prophecy, and Athena later sprang fully armed from his head. She and Poseidon competed for Athens: he offered a salt spring, she an olive tree, and the olive won.
 check:

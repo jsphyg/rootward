@@ -2,6 +2,7 @@
 id: myth-typhon
 title: Typhon and the Giants
 prereqs: [myth-titanwar]
+story: typhon
 big: Zeus has to defend his new throne against a huge monster and then against an army of Giants.
 recap: After the Titans, Zeus faced Typhon, a monster with a hundred snake heads, and beat him with thunderbolts. Later the Giants attacked, and the gods needed the mortal hero Heracles to defeat them.
 check:

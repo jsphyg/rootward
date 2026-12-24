@@ -2,6 +2,7 @@
 id: nm-hrungnir
 title: The giant with a stone head
 prereqs: [nm-thor]
+story: hrungnir
 big: Thor duels the strongest giant and ends up with a splinter of stone stuck in his head.
 recap: The giant Hrungnir raced Odin into Asgard, boasted there, and was challenged by Thor. Thor's hammer beat the giant's whetstone, but a piece of stone lodged in Thor's head.
 check:

@@ -2,6 +2,7 @@
 id: myth-orpheus
 title: Orpheus and Eurydice
 prereqs: [myth-underworld]
+story: orpheus
 big: A musician charms the dead to win back his wife, and loses her with a single look.
 recap: Orpheus, the greatest of musicians, went below to bring back his wife Eurydice. Hades let her follow him on condition that he not look back until they were out. He looked, and lost her forever.
 check:

@@ -2,6 +2,7 @@
 id: myth-atalanta
 title: Atalanta and the golden apples
 prereqs: [myth-calydon]
+story: atalanta
 big: A huntress who will only marry someone who can outrun her is beaten by three pieces of fruit.
 recap: Atalanta agreed to marry only a man who could beat her in a footrace. Hippomenes won by dropping three golden apples from Aphrodite, which she stopped to pick up.
 check:

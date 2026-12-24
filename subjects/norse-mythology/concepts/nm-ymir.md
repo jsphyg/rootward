@@ -2,6 +2,7 @@
 id: nm-ymir
 title: The giant and the cow
 prereqs: [nm-void]
+story: ymir
 big: The first being was the giant Ymir, fed by a cow who licked the first god-ancestor out of the ice.
 recap: Ymir formed from the melting ice and drank the milk of the cow Audhumla. She licked salty ice until a man, Buri, appeared. Buri's son Bor married the giant's daughter Bestla, and they had Odin, Vili and Ve.
 check:

@@ -2,6 +2,7 @@
 id: myth-flood
 title: The great flood
 prereqs: [myth-pandora]
+story: flood
 big: Zeus drowns a wicked generation, and two survivors make new people by throwing stones.
 recap: Zeus sent a flood to destroy humanity. Deucalion and Pyrrha survived in a chest and landed on a mountain. Told to throw their mother's bones, they threw stones of the earth, which became new people.
 check:

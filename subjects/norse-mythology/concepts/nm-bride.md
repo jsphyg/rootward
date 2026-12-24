@@ -2,6 +2,7 @@
 id: nm-bride
 title: Thor wears a wedding dress
 prereqs: [nm-thor]
+story: bride
 big: To win back his stolen hammer, Thor dresses up as the bride of a giant.
 recap: The giant Thrym stole Mjolnir and demanded Freyja as his bride. Thor went veiled in her place, with Loki as bridesmaid. When the hammer was laid in the bride's lap, Thor seized it.
 check:

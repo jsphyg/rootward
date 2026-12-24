@@ -2,6 +2,7 @@
 id: myth-arachne
 title: Arachne, the weaver
 prereqs: [myth-hubris, myth-athena]
+story: arachne
 big: A brilliant weaver challenges Athena, and ends up spinning forever as the first spider.
 recap: Arachne boasted that she wove better than Athena and matched the goddess in a contest. Her tapestry showing the gods' misdeeds was flawless. Athena, enraged, destroyed it and turned her into a spider.
 check:

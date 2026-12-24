@@ -2,6 +2,7 @@
 id: myth-hubris
 title: Hubris: the fatal boast
 prereqs: [myth-olympians]
+story: hubris
 big: The quickest way to disaster in a Greek myth is to act as if you are better than a god.
 recap: Hubris is arrogance that goes too far, especially against the gods, and it is answered by Nemesis, payback. Niobe boasted she was better than the goddess Leto because she had more children, and lost them all.
 check:

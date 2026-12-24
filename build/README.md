@@ -120,6 +120,11 @@ foot of both pages, and cross-course prerequisites show on their target as "Used
 These links change no prerequisites, levels or saved progress. The list of courses is `COURSES` in
 `build/build.py`; add a new math or science course there.
 
+## Links from a myth to its short story
+
+A Greek or Norse page header may add `story: arachne`, the name of a page in `subjects/vocabulary-myths/site/`.
+The page then shows a link to that short story at its foot. The checker tests that the story exists.
+
 ## Splitting a subject
 
 When pages move into a new subject, two optional `subject.md` lines keep readers from losing anything:
