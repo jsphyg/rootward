@@ -23,7 +23,7 @@ const App = { size: [1, 1], css: [1, 1], dpr: 1, still: false, pace: 1 };
 
   // ---- moving between places
   const go = (p, quick) => {
-    if (p === at) return; if (at) { mine[at] = Places[at].K; Places[at].up?.(); Places[at].leave?.(); Places[at].K = Places[at].poster; }
+    if (p === at) return; if (at) { mine[at] = Places[at].K; Places[at].keyed = false; Places[at].up?.(); Places[at].leave?.(); Places[at].K = Places[at].poster; }
     at = p; since = 0; hush(); $('wave').classList.remove('on'); body.classList.remove('quiet');
     if (p) { if (who && who !== p) z = 0; who = p; const P = Places[p]; P.K = mine[p]; P.enter(); body.classList.remove('at-home'); body.classList.toggle('pale-place', !!P.light); cv.setAttribute('aria-label', P.title + '. ' + P.how); $('home').inert = true; stayAwake(); if (quick) z = 1; cv.focus({ preventScroll: true }); }
     else { body.classList.add('at-home'); body.classList.remove('pale-place'); $('home').inert = false; letSleep(); if (who) links[who].focus({ preventScroll: true }); }

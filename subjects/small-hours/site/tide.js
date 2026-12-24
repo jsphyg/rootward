@@ -54,7 +54,7 @@ vec3 scene(vec2 f){
  return c;}`;
   let hold = false, t0 = 0, last = 0, ins = [], g = 0, gv = 0, w = .55, wv = 0, wetY = .55, wet = .6, seed = 1, crest = 0, cresting = 0, light = 0, grow = 0, px = 0, py = 0, breaths = 0, avg = 4, now = 0, K = .1, prev = 0;
   const me = {
-    title: 'Tide', focus: .60, poster: .72, color: '#0b1a2c',
+    title: 'Tide', focus: .60, poster: .72, color: '#0b1a2c', holdKey: [.5, .3],
     how: 'Hold anywhere while you breathe in. Let go while you breathe out. Any pace is right, and it works with your eyes closed.',
     get K() { return K; }, set K(v) { K = v; },
     get breaths() { return breaths; },
