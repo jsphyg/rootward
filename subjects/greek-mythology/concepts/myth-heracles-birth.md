@@ -2,6 +2,7 @@
 id: myth-heracles-birth
 title: The birth of Heracles
 prereqs: [myth-hero, myth-zeus-hera]
+story: heracles-birth
 big: The strongest of all heroes is born with a powerful enemy: the queen of the gods.
 recap: Heracles was the son of Zeus and the mortal Alcmene, so Hera hated him. As a baby he strangled two snakes. After Hera drove him mad and he killed his own children, he was told to serve King Eurystheus and perform labors.
 check:

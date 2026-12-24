@@ -2,6 +2,7 @@
 id: myth-labors-far
 title: Labors 5 to 8: dirt, birds and horses
 prereqs: [myth-labors-beasts]
+story: labors-far
 big: The next four tasks take wits as much as muscle: filthy stables, deadly birds, a wild bull and man-eating mares.
 recap: Labors five to eight were cleaning the Augean stables by diverting rivers, scattering the Stymphalian birds with a rattle, capturing the Cretan bull and taming the man-eating mares of Diomedes.
 check:

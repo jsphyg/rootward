@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The King’s List · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of the great boar hunt. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A huge dark boar with red eyes and white tusks charging out from under willow trees, and a woman with a bow standing alone in front of it"><rect width="1000" height="430" fill="#5d7f86"/><path d="M0 0H1000V170H0Z" fill="#7d9ea0"/><path d="M0 210Q200 150 420 200T1000 170V320H0Z" fill="#4d6e58"/><path d="M0 300Q300 262 600 296T1000 280V430H0Z" fill="#6d8a4c"/>
+ <path d="M900 0q-30 120 10 300h60q-20-160 10-300z" fill="#4a3324"/><path d="M560 0H1000V40Q800 80 560 0z" fill="#3f6640"/><path d="M560 -10q-14 70 -6 120" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M590 -10q-6 107 -1 173" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M620 -10q2 84 4 156" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M650 -10q-14 121 9 139" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M680 -10q-6 98 -6 122" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M710 -10q2 75 -1 175" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M740 -10q-14 112 4 158" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M770 -10q-6 89 9 141" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M800 -10q2 126 -6 124" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M830 -10q-14 103 -1 177" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M860 -10q-6 80 4 160" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M890 -10q2 117 9 143" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M920 -10q-14 94 -6 126" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M950 -10q-6 71 -1 179" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M980 -10q2 108 4 162" stroke="#4a7345" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M1010 -10q-14 85 9 145" stroke="#5f8a52" stroke-width="9" fill="none" stroke-linecap="round"/>
+ <g stroke="#8fa85e" stroke-width="6" stroke-linecap="round"><path d="M430 340l-8-50M446 342l4-60M470 346l10-44M900 350l-6-50M920 352l8-56M60 340l-6-44M78 342l6-50"/></g>
+ <ellipse cx="740" cy="372" rx="190" ry="20" fill="#2c3b22" opacity=".5"/><path d="M640 212l-4-44 12 40z" fill="#1c1210"/><path d="M653 204.52799152300489l-3.3-44 12 40z" fill="#1c1210"/><path d="M666 197.25445077485978l-2.6-44 12 40z" fill="#1c1210"/><path d="M679 190.37257388448057l-1.9000000000000004-44 12 40z" fill="#1c1210"/><path d="M692 184.06515380249948l-1.2000000000000002-44 12 40z" fill="#1c1210"/><path d="M705 178.49972504690157l-0.5-44 12 40z" fill="#1c1210"/><path d="M718 173.82411373547038l0.1999999999999993-44 12 40z" fill="#1c1210"/><path d="M731 170.16251110284145l0.8999999999999995-44 12 40z" fill="#1c1210"/><path d="M744 167.61217479542753l1.5999999999999996-44 12 40z" fill="#1c1210"/><path d="M757 166.24084556276003l2.3-44 12 40z" fill="#1c1210"/><path d="M770 166.08494796179048l3-44 12 40z" fill="#1c1210"/><path d="M783 167.14862286613985l3.6999999999999993-44 12 40z" fill="#1c1210"/><path d="M796 169.4036174782971l4.399999999999999-44 12 40z" fill="#1c1210"/><path d="M809 172.79003576620852l5.1-44 12 40z" fill="#1c1210"/><path d="M822 177.21792939153812l5.799999999999999-44 12 40z" fill="#1c1210"/><path d="M835 182.56968687216383l6.5-44 12 40z" fill="#1c1210"/><path d="M848 188.703157519177l7.199999999999999-44 12 40z" fill="#1c1210"/><path d="M861 195.45542717194354l7.899999999999999-44 12 40z" fill="#1c1210"/><path d="M874 202.6471454420513l8.6-44 12 40z" fill="#1c1210"/><path d="M887 210.08728952806862l9.299999999999999-44 12 40z" fill="#1c1210"/><path d="M610 240q10-66 110-76 120-6 180 70 24 60-20 100-140 40-240-4-40-30-30-90z" fill="#33211b"/><path d="M640 330l-12 48h26l16-40zM700 344l-4 34h26l4-34zM820 340l6 38h26l-2-42zM868 322l18 50h26l-14-60z" fill="#241612"/><path d="M898 236q40-10 34-36t22-16" stroke="#33211b" stroke-width="8" fill="none" stroke-linecap="round"/>
+ <path d="M640 206q-60-6-96 40-34 24-56 28-6 22 10 34 60 24 126 0 40-40 16-102z" fill="#3f2a22"/><ellipse cx="492" cy="291" rx="15" ry="20" fill="#6b4438"/><circle cx="488" cy="284" r="4" fill="#1c1210"/><circle cx="490" cy="298" r="4" fill="#1c1210"/><path d="M536 304q-14-44-40-52 6 34 22 56zM566 308q-6-48-30-62 0 36 12 64z" fill="#fff8e2"/><path d="M604 206q-2-30-24-36-4 26 6 44z" fill="#33211b"/><circle cx="572" cy="244" r="9" fill="#e8401c"/><circle cx="572" cy="244" r="3.5" fill="#fff1b8"/><path d="M554 232l30 0" stroke="#1c1210" stroke-width="6" stroke-linecap="round"/>
+ <path d="M640 232l-66-34" stroke="#e6d2a0" stroke-width="5"/><path d="M582 190l-12-4 4 18z" fill="#c8471f"/><path d="M640 232q-6 20 0 34" stroke="#d9341c" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <g fill="#f0a24a" opacity=".55"><path d="M476 288q-40-10-74 8 30 2 40 10-20 0-30 8 40 6 66-10z"/></g>
+ <g transform="translate(226 384)"><path d="M-30 0L-10-66H4L-14 0ZM26 0L4-66H16L42-2Z" fill="#b97f55"/><path d="M-36 0h24v7h-26zM26 0h24v6h-22z" fill="#5a3a26"/><path d="M-20-128q20-10 40 0l10 74q-30 12-58 0z" fill="#2f6b62"/><path d="M-24-88h50" stroke="#d9b25e" stroke-width="6"/><path d="M-26-134l-18 54 12 4 18-50z" fill="#7c4a28"/><path d="M-36-140l-4-18M-28-140l0-20M-20-138l4-18" stroke="#f4e7b8" stroke-width="4"/><path d="M12-118L74-126M-10-116q-6 20 20 4" stroke="#b97f55" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M66-190q40 62 6 128" stroke="#6b4329" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M66-190L18-122 72-62" stroke="#f4e7b8" stroke-width="2" fill="none"/><circle cx="4" cy="-148" r="17" fill="#b97f55"/><path d="M-14-142q-4-26 18-26 18 0 18 14-14-4-22 2 0 24-14 28-26 14-44 0 30-2 44-18z" fill="#8a3a1c"/><circle cx="14" cy="-150" r="2.6" fill="#241811"/></g></svg>
+<figcaption>She let out her breath and shot.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 60 of 60, the Greek myth of the great boar hunt</p>
+<h1>The King’s List</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="heracles-end.html">Story 59: The Wool on the Step</a></nav>
+<article id="story">
+<p>King Oeneus made a list, so that he wouldn’t forget anybody.</p>
+<p>It had been the best harvest in years, and he wanted to thank the gods for it. He wrote it on a wax tablet at the kitchen table. There was wheat for Demeter, and wine for Dionysus, and oil for Athena. There was something for each of them, down to the little gods who look after gates. He read it over twice, and sent it to the temple.</p>
+<p>It was the priest who noticed, on the day after the feast. There was one <button class="term" data-w="omission">omission</button>. He’d left out Artemis.</p>
+<p>“I’m sure that she’ll understand,” said the king. “It was only a mistake.”</p>
+<p>She did understand that. She sent a boar.</p>
+<h3>Who was in charge</h3>
+<p>It was as big as an ox, and its eyes were red, and its breath burned the leaves off the trees. It went through the wheat, and then the vines, and then the olives. After a week of it, everybody in Calydon was living behind the city wall. They stood on the top and watched it <button class="term" data-w="ravage">ravage</button> the best harvest in years.</p>
+<p>The king had a son called Meleager. He was twenty, and people liked him. He wrote to every hero in Greece, and they came. Jason came, and Theseus. The twins came from Sparta. Nestor came, and he was young then. There were about thirty altogether, and every one of them was used to being the captain.</p>
+<p>It got <button class="term" data-w="contentious">contentious</button> at once. They argued about where to put the nets. They argued about who should stand where, and who had killed the biggest thing, and how big it had been. Then the door opened, and a young woman came in out of the rain with a bow on her back. She asked where she could leave her wet cloak.</p>
+<p>It was Atalanta. She’d grown up in the woods, and she could run down a deer.</p>
+<p>The room was split into two <button class="term" data-w="faction">factions</button> before her cloak was off. Half of them wanted her, because they’d seen her shoot. The other half said that they’d go home before they would hunt with a girl. The loudest were the queen’s two brothers, Plexippus and Toxeus.</p>
+<p>“It’s nothing but <button class="term" data-w="prejudice">prejudice</button>,” said Meleager. “You haven’t even seen what she can do.”</p>
+<p>“We don’t need to,” said his uncle Toxeus. He didn’t seem to hear how that sounded.</p>
+<p>“We’ll go by <button class="term" data-w="merit">merit</button>,” said Meleager. “Whoever’s good can come. That’s all.” He’d gone rather pink. Everybody could see why, except him.</p>
+<p>So she came.</p>
+<h3>The box</h3>
+<p>There’s something else that you should know about, because nobody in that room did.</p>
+<p>When Meleager was seven days old, the three Fates had come to look at him. His mother was lying there in the firelight, and they thought that she was asleep. The first one said that he would be brave. The second one said that he’d be kind. The third one was looking into the fire.</p>
+<p>“He’ll live just as long as that log does,” she said.</p>
+<p>They went out. Queen Althaea got up from her bed, and pulled the log out with her bare hands, and poured the water jug over it. She put it in a box, and she put the box under the floor. She had never told anybody. Every night for twenty years, before she went to sleep, she had got down on her knees and checked it. She was the only mother in Greece who knew that her son was safe.</p>
+<h3>The boar</h3>
+<p>They found it in a marsh, under the willows.</p>
+<p>It came out like a cart with no driver. Jason threw his spear, and killed a very good dog. Telamon ran at it, and fell over a root. Nestor saw it coming straight for him, and he stuck the end of his spear in the ground, and swung himself up on it into an oak tree. He stayed there. He lived to be extremely old, and he told a great many stories, and that one was always short.</p>
+<p>It wasn’t funny for everybody. Two men were dead before the nets were even up.</p>
+<p>Atalanta hadn’t said anything. She was standing by herself, with her feet a little apart. She let out her breath and shot. The arrow went in just behind the boar’s ear, and there was a thin red line down the bristles.</p>
+<p>“First blood!” shouted Meleager. He was the one who saw it. “She’s got it! It’s hers!”</p>
+<p>Some of the men went as red as the boar. A big man called Ancaeus pushed out in front of them all, with an ax. “Now you can watch how a <em>man</em> does it,” he said to her. He went up on his toes, and lifted the ax over his head with both hands. That left all the rest of him with nothing in front of it, and the boar put its head down.</p>
+<p>After that nobody made any speeches. They closed in on it together, and it was slow, and horrible. It was Meleager who finished it. He stood there with his foot on its neck, breathing hard, and they all shook his hand. For about five minutes, everybody was friends.</p>
+<h3>The skin</h3>
+<p>The skin and the tusks go to the one who made the kill. That’s the custom. Meleager cut them off, and he carried them over to Atalanta.</p>
+<p>“You drew first blood,” he said. “You’ve earned it on <button class="term" data-w="merit">merit</button>.”</p>
+<p>She was so pleased that she couldn’t think of what to say.</p>
+<p>“He’s gone soft in the head,” said his uncle Plexippus. “It ought to stay in the family. If the boy doesn’t want it, it’s ours.” The two of them walked up to her and pulled it out of her arms.</p>
+<p>The <button class="term" data-w="faction">factions</button> were back, as fast as that. You could hear people moving over to one side or the other.</p>
+<p>“Let them have it,” said Atalanta quietly. “It’s a pigskin.”</p>
+<p>She meant it. She’d had a lot of practice. But Meleager was looking at her empty arms, and at the mud on her sleeve where they’d pushed her. He was very angry, and it was <button class="term" data-w="warranted">warranted</button>. Anybody would say so. What he did about it wasn’t <button class="term" data-w="warranted">warranted</button> at all. He still had his spear in his hand.</p>
+<p>It took about as long as it takes to say it. Then both of his uncles were lying in the grass, and he was looking down at them, and he was twenty years old.</p>
+<h3>Four times</h3>
+<p>The queen had heard the horns. They’d killed it, and her son was alive. She was on her way to the temple, with flowers, when she met the men who were bringing home her brothers.</p>
+<p>She asked who had done it, and they told her.</p>
+<p>She went back to her own room and lifted up the floor. There was a good fire burning. She’d carried those boys on her back when they were small. They were loud, and full of <button class="term" data-w="prejudice">prejudice</button>, and they had taught her how to swim. She held the log out over the flames, and then she pulled it back. He was her son. He was <button class="term" data-w="culpable">culpable</button>, and he was her son. She held it out again. Four times she went to the fire with it, and four times she took it away.</p>
+<p>The fifth time she let go.</p>
+<p>Then she put both hands into the fire to get it out again. She had done it once before. But it was twenty years old by now, and very dry.</p>
+<h3>The road home</h3>
+<p>Meleager was walking back with Atalanta. They hadn’t talked. He didn’t know what was going to happen to him, and he was trying to think of how he would tell his mother.</p>
+<p>He stopped in the road.</p>
+<p>“Is it warm?” he said. “I feel very warm.”</p>
+<p>It was a cold evening. She put her hand on his forehead, and took it away again fast. There wasn’t a mark on him. She sat down on the grass and held his head in her lap. He asked her to say goodbye to his father for him, and to his little sister. He thought for a moment. “And to my mother,” he said.</p>
+<p>She never found out why. She thought about it for the rest of her life. She was the best tracker in Greece, and there wasn’t one footprint.</p>
+<h3>The list</h3>
+<p>The queen didn’t live long after that. It was a quiet house by the winter.</p>
+<p>But things grow. The next year there was wheat again, and it was nearly as good, and the king sat down at the kitchen table with his wax tablet. He wrote <em>Artemis</em> at the top, in big letters. Then he put down all of the others. He went over it three times with his finger. There was no <button class="term" data-w="omission">omission</button>.</p>
+<p>All of the <button class="term" data-w="contentious">contentious</button> people had gone home. It was nobody’s fault. Everybody told him so, and it wasn’t any <button class="term" data-w="solace">solace</button>. He sat and looked at the two empty chairs.</p>
+<p>“Is it finished?” said somebody. It was his daughter, Deianira. She was seven. She had come down in her nightdress, because she’d seen the light. “I can carry it to the temple with you. I’m strong.”</p>
+<p>“Yes,” said the king. “I think that’s everybody.”</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li aria-current="page">The King’s List<small>you are here</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 338 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The forgotten goddess, the burned leaves, the good dog, the root, Nestor in his tree, the man with the ax, the first blood, the skin pulled out of her arms, and the four times that the queen goes to the fire are all in Ovid. In Ovid she takes her own life afterward, and Artemis turns most of Meleager’s sisters into birds. Deianira was spared. She grew up and married Heracles, and you have just read about her.</p>
+<p class="note">Made up here: the box being checked every night, the queen trying to get the log back, the walk home, and the second list. Homer tells an older version, with no log and no Atalanta in it, where the fight is between two towns.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "omission": [ "oh-MISH-un", "noun", "Something left out, or the act of leaving it out.", [ "He left out one name.", "This time nobody is missing." ], "From the verb <em>omit</em>."
+ ],
+ "contentious": [ "kun-TEN-shus", "adjective", "Likely to cause an argument, or fond of arguing.", [ "They started arguing right away.", "The people who argued have gone." ], "You <em>contend</em> with somebody when you fight them."
+ ],
+ "faction": [ "FAK-shun", "noun", "A small group inside a bigger one that disagrees with the rest.", [ "The heroes have split into two sides.", "The two sides are back." ], "Think of a <em>fraction</em>. It’s only a part of the whole."
+ ],
+ "prejudice": [ "PREJ-uh-dis", "noun", "An unfair opinion about somebody that you form before you know the facts.", [ "They’ve made up their minds about her before seeing her shoot.", "Her brothers were quick to judge people." ], "<em>Pre</em>, before, and <em>judge</em>. You judged them first."
+ ],
+ "merit": [ "MAIR-it", "noun", "The quality of being good enough to deserve praise or a reward.", [ "Only skill should count.", "She earned it by being good." ], "A <em>merit</em> badge is one that you had to earn."
+ ],
+ "warranted": [ "WOR-un-tid", "adjective", "Fair and called for, because there’s a good reason.", [ "He had a good reason to be angry.", "There was no good reason for what he did." ], "Police need a <em>warrant</em>, which shows that they have a good reason."
+ ],
+ "ravage": [ "RAV-ij", "verb", "To do terrible damage to a place.", [ "It’s wrecking the whole harvest." ], "A relative of <em>ravine</em>, a deep cut made by rushing water."
+ ],
+ "culpable": [ "KUL-puh-bul", "adjective", "Deserving the blame for something.", [ "He’s the one to blame." ], "Latin <em>culpa</em>, fault. <em>Mea culpa</em> means that it’s my fault."
+ ],
+ "solace": [ "SOL-us", "noun", "Comfort when you are sad or in trouble.", [ "It doesn’t comfort him." ], "From the Latin for comfort. <em>Console</em> comes from the same place."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"ravage":"A Year Behind a Deer","culpable":"The Other Baby","solace":"Do Not Open"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "omission",
+  "t": "There was one <u>omission</u>. He’d left out Artemis.",
+  "s": "As used in the text, what does the word “omission” most nearly mean?",
+  "o": [
+   "Lucky chance",
+   "Loud complaint",
+   "Extra guest",
+   "Thing left out"
+  ],
+  "a": 3,
+  "y": "The next sentence tells you."
+ },
+ {
+  "w": "prejudice",
+  "t": "“It’s nothing but <u>prejudice</u>,” said Meleager. “You haven’t even seen what she can do.”",
+  "s": "As used in the text, what does the word “prejudice” most nearly mean?",
+  "o": [
+   "Being afraid of animals",
+   "Judging before you know",
+   "Good advice",
+   "Family pride"
+  ],
+  "a": 1,
+  "y": "They made up their minds first."
+ },
+ {
+  "w": "merit",
+  "t": "The judges didn’t know who had written which story, so the prize was given purely on ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "remorse",
+   "delusion",
+   "merit",
+   "prejudice"
+  ],
+  "a": 2,
+  "y": "The best story won."
+ },
+ {
+  "w": "faction",
+  "t": "By the summer the club had split into two ______, and they sat on opposite sides of the room.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "factions",
+   "skirmishes",
+   "omissions",
+   "buttresses"
+  ],
+  "a": 0,
+  "y": "They’re groups that don’t agree."
+ },
+ {
+  "w": "warranted",
+  "t": "He was very angry, and it was <u>warranted</u>. Anybody would say so.",
+  "s": "As used in the text, what does the word “warranted” most nearly mean?",
+  "o": [
+   "Surprising",
+   "Dangerous",
+   "Fair",
+   "Pretend"
+  ],
+  "a": 2,
+  "y": "They’d pushed her, and he had a good reason to be angry."
+ },
+ {
+  "w": "contentious",
+  "t": "Nobody at the table brought up the new parking rules. It was a ______ subject, and they wanted to enjoy their dinner.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "posthumous",
+   "contentious",
+   "rudimentary",
+   "docile"
+  ],
+  "a": 1,
+  "y": "It would have started an argument."
+ },
+ {
+  "w": "culpable",
+  "t": "He was her son. He was <u>culpable</u>, and he was her son.",
+  "s": "As used in the text, what does the word “culpable” most nearly mean?",
+  "o": [
+   "In danger",
+   "Young",
+   "Far away",
+   "Guilty"
+  ],
+  "a": 3,
+  "y": "He had killed her brothers. This word came from an earlier story."
+ },
+ {
+  "w": "solace",
+  "t": "It was nobody’s fault. Everybody told him so, and it wasn’t any <u>solace</u>.",
+  "s": "As used in the text, what does the word “solace” most nearly mean?",
+  "o": [
+   "Comfort",
+   "Surprise",
+   "Use to the town",
+   "Secret"
+  ],
+  "a": 0,
+  "y": "It didn’t make him feel any better. This word came from an earlier story."
+ }
+];
+const KEY='vocab-calydon-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','calydon')}catch(e){}</script>
+</body>
+</html>
