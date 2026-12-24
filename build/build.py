@@ -483,7 +483,9 @@ def load_concept(path, rep):
         if not example: rep.err(where, "has no :::example worked example")
         if not practice: rep.err(where, "has no :::practice problem")
     drill = {"drill": pg.drill} if pg.drill else {}
-    story = story_link(str(hdr["story"]), where, rep) if hdr.get("story") else None
+    st = hdr.get("story") or []
+    story = [x for x in (story_link(str(i), where, rep) for i in (st if isinstance(st, list) else [st])) if x]
+    if len(story) == 1: story = story[0]
     return {**drill, "id": cid, "title": str(hdr.get("title", cid)), "prereqs": prereqs, "big": big, "recap": recap,
             **({"story": story} if story else {}),
             "check": check, "body": body_html, "example": example, "practice": practice, "problems": problems, "stub": stub, "_page": pg, "_where": where}

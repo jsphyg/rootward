@@ -2,7 +2,7 @@
 id: myth-homecoming
 title: The beggar and the bow
 prereqs: [myth-phaeacians]
-story: penelope
+story: [homecoming, penelope]
 big: Disguised as a beggar, Odysseus tests his household, strings his great bow and takes back his home.
 recap: Athena disguised Odysseus as a beggar. His old dog and nurse knew him. Only he could string his bow and shoot through twelve axe heads. He killed the suitors, and Penelope tested him with the secret of their bed.
 check:

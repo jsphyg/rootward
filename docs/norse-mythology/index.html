@@ -640,8 +640,8 @@ function courseLinks(c){
 
 /* The same myth as a short story in Vocabulary Myths (story: in the page header). */
 function storyLink(c){
-  const s = c.story; if(!s) return "";
-  return `<div class="next"><strong>A short story that teaches SAT words, from the myth of ${esc(s.who)}:</strong><a class="lnk" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a></div>`;
+  return [].concat(c.story || []).map(s =>
+    `<div class="next"><strong>A short story that teaches SAT words, from the myth of ${esc(s.who)}:</strong><a class="lnk" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a></div>`).join("");
 }
 
 function pageHTML(id){

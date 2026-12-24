@@ -2,6 +2,7 @@
 id: myth-phaeacians
 title: Calypso and the kind strangers
 prereqs: [myth-sirens]
+story: phaeacians
 big: Odysseus turns down immortality to go home, and finds help from people who love a good story.
 recap: Calypso kept Odysseus for seven years and offered to make him immortal. Ordered by Zeus to release him, she let him build a raft. Shipwrecked again, he was found by Princess Nausicaa, and the Phaeacians carried him to Ithaca.
 check:

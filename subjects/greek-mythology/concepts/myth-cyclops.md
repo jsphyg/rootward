@@ -2,6 +2,7 @@
 id: myth-cyclops
 title: Odysseus and the Cyclops
 prereqs: [myth-ithaca]
+story: cyclops
 big: Trapped in a giant's cave, Odysseus escapes by calling himself Nobody, then spoils it by boasting.
 recap: The Cyclops Polyphemus trapped Odysseus' men and began eating them. Odysseus gave his name as Nobody, blinded him and escaped under sheep, then shouted his real name, and Polyphemus asked his father Poseidon to curse him.
 check:

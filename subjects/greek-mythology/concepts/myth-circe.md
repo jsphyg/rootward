@@ -2,6 +2,7 @@
 id: myth-circe
 title: Winds, giants and Circe
 prereqs: [myth-cyclops]
+story: circe
 big: Home is in sight when a crew opens the wrong bag, and soon afterwards half the men are pigs.
 recap: Aeolus gave Odysseus the contrary winds in a bag; his crew opened it and blew them back. Man-eating Laestrygonians destroyed all but one ship. On Circe's island men became pigs until Odysseus, protected by a herb from Hermes, made her restore them.
 check:
