@@ -1,0 +1,412 @@
+== 3.1
+WHERE|d|London. A street.
+WHO|Prince Edward, the new king, who's twelve; his little brother York; Richard; Buckingham; the Cardinal; Hastings; and Catesby.
+WANT|Richard wants both boys in the Tower. The boy wants his mother, and his other uncles.
+BEFORE|They took his uncle Rivers and his half brother Grey away from him on the road. He's come into London with only Richard and Buckingham. His mother and brother are hiding in the church at Westminster.
+@ 0-3
+> Buckingham: Welcome to London, sweet Prince, to your own royal city.
+> Gloucester: Welcome, dear nephew, you king of my thoughts. The tiring journey's made you sad.
+> Prince: No, uncle. It's the troubles that we had on the way that made it boring, and tiring, and sad. I want more uncles here to welcome me.
+@ 4-5
+> Gloucester: Sweet Prince, you're young and good, and you haven't found out yet how many lies there are in the world. All that you can see of a man is what he shows you, and God knows, that hardly ever matches his heart. Those uncles that you're missing were dangerous. You listened to their sugary words, and you didn't see the poison in their hearts. God protect you from them, and from false friends like that!
+> Prince: God protect me from false friends! But they weren't false.
+@ 6-9
+> Gloucester: My lord, the Mayor of London's come to greet you.
+> Mayor: God bless your Grace with health and happy days!
+> Prince: Thank you, my good lord, and thank you, everybody. I thought that my mother and my brother York would've met us on the way, long before now. Bah, Hastings is such a slug! He hasn't come to tell us if they're coming or not.
+@ 10-13
+> Buckingham: And just in time, here he comes, sweating.
+> Prince: Welcome, my lord. Well, is our mother coming?
+> Hastings: God knows why, I don't, but your mother the Queen and your brother York have gone into the church to be safe. The sweet Prince wanted to come with me to meet you, but his mother kept him back by force.
+@ 14
+> Buckingham: Bah, what a crooked, sulky thing to do! Lord Cardinal, will you persuade the Queen to send the Duke of York to his princely brother right away? If she says no, Lord Hastings, go with him, and pull him out of her suspicious arms by force.
+@ 15
+> Cardinal: Lord Buckingham, if my weak words can win the Duke of York from his mother, you'll see him here soon. But if she won't listen when we ask her nicely, God in heaven forbid that we should break the holy right of a church to protect people! I wouldn't be guilty of a sin that deep for this whole country.
+@ 16
+> Buckingham: You're being too stubborn and silly, my lord, and too old-fashioned about the rules. Look at it the rough way that people do nowadays. It isn't breaking the protection to take him. That's only for people who've done something that makes them need it, and who've got enough sense to ask for it. This prince hasn't asked for it, and he doesn't need it. So in my opinion he can't have it. And if you take him away from a place that he isn't really in, you aren't breaking any right or any law. I've often heard of men hiding in a church. I've never heard of children doing it until now.
+@ 17-19:0
+> Cardinal: My lord, you can change my mind this once. Come on, Lord Hastings, will you go with me?
+> Hastings: I'm coming, my lord.
+> Prince: Good lords, go as fast as you can.
+@ 19:1-20
+> Prince: Tell me, uncle Gloucester, if our brother comes, where will we stay until we're crowned?
+> Gloucester: Wherever your royal self thinks best. If you'll take my advice, your Highness will rest for a day or two in the Tower. After that, anywhere that you like, and that's best for your health and for having fun.
+@ 21-25
+> Prince: I like the Tower the least of anywhere. Did Julius Caesar build that place, my lord?
+> Buckingham: He started it, my gracious lord. Since then, people in later times have built more of it.
+> Prince: Is it written down that he built it, or have people just told each other from one age to the next?
+> Buckingham: It's written down, my gracious lord.
+> Prince: But my lord, even if nobody had written it down, I think that the truth ought to live on from age to age, as if it's told to everybody who comes after us, right up to the day when everything ends.
+@ 26-28
+> Gloucester: (To himself) When they're so wise so young, they say that they never live long.
+> Prince: What did you say, uncle?
+> Gloucester: I said that fame lives long, even if it isn't written down. (To himself) That's how I put two meanings into one word, like the Vice, Iniquity, in the old plays.
+@ 29-32
+> Prince: That Julius Caesar was a famous man. His courage gave his mind something to write about, and then his mind wrote it down so that his courage would live. Death didn't beat this winner, because he's still alive in his fame, though he's dead. I'll tell you what, my cousin Buckingham...
+> Buckingham: What, my gracious lord?
+> Prince: If I live to be a man, I'll win back what used to be ours in France, or I'll die as a soldier, after living as a king.
+> Gloucester: (To himself) When spring comes early, the summer's usually short.
+@ 33-37
+> Buckingham: Now, right on time, here comes the Duke of York.
+> Prince: Richard of York! How's our loving brother?
+> York: I'm well, my feared lord. That's what I've got to call you now.
+> Prince: Yes, brother, and I'm as sorry about it as you are. The man who should've kept that title only just died. It lost a lot of its greatness when he did.
+@ 38-44
+> Gloucester: How's our nephew, the noble Lord of York?
+> York: Thank you, kind uncle. Oh, my lord, you said that useless weeds grow fast. My brother the Prince has grown much more than me.
+> Gloucester: He has, my lord.
+> York: So is he useless?
+> Gloucester: Oh, my sweet nephew, I mustn't say that.
+> York: Then you're nicer to him than you are to me.
+> Gloucester: He can give me orders, because he's my king. But you've got power over me too, as my relative.
+@ 45-51
+> York: Please, uncle, give me this dagger.
+> Gloucester: My dagger, little nephew? With all my heart.
+> Prince: Are you begging, brother?
+> York: Only from my kind uncle, because I know that he'll give it to me. And it's only a toy, so he won't be sorry to give it.
+> Gloucester: I'll give my nephew a bigger present than that.
+> York: A bigger present! Oh, the sword that goes with it.
+> Gloucester: Yes, sweet nephew, if it was light enough.
+@ 52-58
+> York: Oh, so I see that you'll only give light presents. When it's something with some weight, you'll say no to a beggar.
+> Gloucester: It's too heavy for your Grace to wear.
+> York: I wouldn't think much of it, even if it was heavier.
+> Gloucester: What, do you want my weapon, little lord?
+> York: Yes, so that I can thank you with the same word that you called me.
+> Gloucester: What word?
+> York: Little.
+@ 59-60
+> Prince: My Lord of York always has to argue. Uncle, you know how to bear with him.
+> York: You mean bear me, not bear with me. Uncle, my brother's making fun of both of us. Because I'm little, like a monkey, he thinks that you should carry me on your shoulders.
+@ 61
+> Buckingham: He's got such a sharp, quick mind! To soften the insult to his uncle, he cleverly makes fun of himself too. It's amazing that he's so smart and so young.
+@ 62-69
+> Gloucester: My lord, would you like to go on? My good cousin Buckingham and I will go to your mother, and beg her to meet you at the Tower, and welcome you.
+> York: What, are you going to the Tower, my lord?
+> Prince: My Lord Protector says that I've got to.
+> York: I won't sleep well in the Tower.
+> Gloucester: Why, what is there to be scared of?
+> York: My uncle Clarence's angry ghost. My grandmother told me that he was murdered there.
+> Prince: I'm not scared of any dead uncles.
+> Gloucester: Or of any living ones, I hope.
+@ 70
+> Prince: And if they're alive, I hope that I don't have to be. But come on, my lord. I'll go to the Tower, thinking about them with a heavy heart.
+@ 71-72
+> Buckingham: My lord, do you think that this little chatterbox York was put up to it by his sly mother, to tease you and mock you in that rude way?
+> Gloucester: Oh, for sure, for sure. He's a terrible boy. He's bold, and quick, and clever, and cheeky, and able. He's all his mother, from head to toe.
+@ 73-74
+> Buckingham: Well, leave them for now. Come here, Catesby. You've sworn to do what we're planning, and just as deeply to keep quiet about what we tell you. We gave you our reasons on the way here. What do you think? Won't it be easy to get Lord Hastings to agree that this noble Duke should be put on the royal throne of this famous island?
+> Catesby: He loves the Prince so much, because of his father, that he won't be talked into anything against him.
+@ 75-76
+> Buckingham: Then what about Stanley? What will he do?
+> Catesby: He'll do whatever Hastings does.
+@ 77
+> Buckingham: Well, then, just this. Go, good Catesby, and find out in a roundabout way what Lord Hastings thinks about our plan. And call him to the Tower tomorrow, to sit down with us about the crowning. If you find that he can be led, encourage him, and tell him all our reasons. If he's heavy, icy and unwilling, then you be like that too, and stop talking, and tell us which way he's leaning. Tomorrow we're having two separate meetings, and you'll have an important job in them.
+@ 78-83
+> Gloucester: Give Lord Hastings my best wishes, Catesby. Tell him that his old gang of dangerous enemies are going to have their blood let tomorrow at Pomfret Castle. And tell my friend to celebrate the good news by giving Mistress Shore one more sweet kiss.
+> Buckingham: Good Catesby, go and do this job well.
+> Catesby: I will, my good lords, as carefully as I can.
+> Gloucester: Will we hear from you before we go to sleep, Catesby?
+> Catesby: You will, my lord.
+> Gloucester: You'll find us both at Crosby Place.
+@ 84-87
+> Buckingham: Now, my lord, what'll we do if we see that Lord Hastings won't join in our plot?
+> Gloucester: Chop off his head, man. We'll do something. And look, when I'm king, ask me for the earldom of Hereford, and all the goods that my brother the King had with it.
+> Buckingham: I'll ask your Grace to keep that promise.
+> Gloucester: And you'll get it with no trouble at all. Come on, let's have supper early, so that afterward we can digest our plot into some sort of shape.
+== 3.2
+WHERE|d|Before Lord Hastings’ house.
+WHO|Lord Hastings; messengers; Catesby; Lord Stanley; a priest; and Buckingham.
+WANT|Catesby wants to know if Hastings will help Richard take the crown. Stanley wants to run.
+BEFORE|It's four in the morning, the day after the boys went to the Tower. Hastings hates the Queen's family, but he loved the old king, and he's loyal to his sons.
+@ 0-7
+> Messenger: Hello, my lord!
+> Hastings: Who's knocking at the door?
+> Messenger: A messenger from Lord Stanley.
+> Hastings: What time is it?
+> Messenger: Just on four o'clock.
+> Hastings: Can't your master sleep on these long nights?
+@ 8-10
+> Messenger: It looks like it, from what I've got to tell you. First, he sends your lordship his best wishes.
+> Hastings: And then?
+> Messenger: And then he says that he dreamed tonight that the boar had torn off his helmet. He also says that there are two meetings today, and that something might be decided at one that you and he will be sorry for at the other. So he wants to know if you'll get on a horse with him right now, and ride north as fast as you can, to get away from the danger that he can feel coming.
+@ 11:0-8
+> Hastings: Go, friend, go back to your lord. Tell him not to be scared of the separate meetings. He and I are at one, and my man Catesby's at the other. Nothing can go on there about us without me hearing of it. Tell him that his fears are thin, and he hasn't got any proof. And as for his dreams, I wonder that he's silly enough to trust the tricks of a bad night's sleep.
+@ 11:9-12:*
+> Hastings: If you run from the boar before he's chasing you, you'll make him angry, and he'll come after you when he wasn't going to. Go, tell your master to get up and come here. We'll go to the Tower together, and he'll see that the boar will be nice to us.
+> Messenger: My gracious lord, I'll tell him what you said.
+@ 13-18
+> Catesby: Good morning to my noble lord!
+> Hastings: Good morning, Catesby. You're up early. What's the news, what's the news in this wobbly country of ours?
+> Catesby: It really is a spinning world, my lord. And I don't think that it'll ever stand up straight until Richard's wearing the wreath of the kingdom.
+> Hastings: What? Wearing the wreath! Do you mean the crown?
+> Catesby: Yes, my good lord.
+@ 19-22
+> Hastings: They can cut this crown of mine off my shoulders before I see the real one put in such a wrong place. But can you tell if he's aiming for it?
+> Catesby: Yes, I bet my life on it. And he hopes that you'll be keen to help him get it. So he's sent you this good news. Today, this very day, your enemies, the Queen's family, are going to die at Pomfret.
+> Hastings: Well, I'm not going to cry about that, because they've always been my enemies. But God knows that I won't speak up for Richard, to shut out my master's sons, who come next by right. Not if I die for it.
+> Catesby: May God keep your lordship in that good mind!
+@ 23-26
+> Hastings: But a year from now I'll be laughing about this. The people who made my master hate me are dead in their tragedy, and I'm still alive to watch it. I tell you, Catesby...
+> Catesby: What, my lord?
+> Hastings: Before I'm two weeks older, I'll send a few more packing who aren't expecting it.
+> Catesby: It's a nasty thing to die, my gracious lord, when you aren't ready and you aren't looking for it.
+@ 27-29
+> Hastings: Oh, horrible, horrible! And that's what's happened to Rivers, Vaughan and Grey. And it'll happen to some other men, who think that they're as safe as you and me. You know how much princely Richard and Buckingham love us.
+> Catesby: Both of those princes have you up very high. (To himself) They're counting on his head being up on the bridge.
+> Hastings: I know that they do, and I've really earned it.
+@ 30-33
+> Hastings: Come on, come on, where's your boar spear, man? You're scared of the boar, and you're going out without a weapon?
+> Stanley: Good morning, my lord. Good morning, Catesby. You can laugh, but by the holy cross, I don't like these separate meetings. I don't.
+> Hastings: My lord, my life matters to me as much as yours does to you. And I swear that it's never mattered more than it does now. If I wasn't sure that we're safe, do you think that I'd be this cheerful?
+@ 34
+> Stanley: The lords at Pomfret were merry when they rode out of London. They thought that they were safe, and they really had no reason to worry. But look how quickly the day clouded over. This sudden stab of hatred scares me. I hope to God that I turn out to be a coward for nothing! Well, are we going to the Tower? It's getting late.
+@ 35-36
+> Hastings: Come on, I'm coming with you. Do you know what, my lord? The lords that you're talking about get their heads cut off today.
+> Stanley: They were honest men. They deserve to keep their heads more than some of the people who accused them deserve to keep their hats. But come on, my lord, let's go.
+@ 37-40
+> Hastings: Go ahead. I'll talk to this good man. Well now, friend, how's life treating you?
+> Pursuivant: All the better because your lordship's asking.
+> Hastings: I tell you, man, it's better for me now than the last time that we met on this spot. I was on my way to the Tower as a prisoner, because of the Queen's family. But now I tell you, and keep it to yourself, those enemies are being put to death today, and I'm better off than I ever was.
+@ 41-46
+> Pursuivant: May God keep it that way, and make your honor happy!
+> Hastings: Thank you, friend. Here, have a drink on me.
+> Pursuivant: God save your lordship!
+> Priest: Good to meet you, my lord. I'm glad to see your honor.
+> Hastings: Thank you with all my heart, good Sir John. I owe you for your last sermon. Come next Sunday, and I'll make it right.
+@ 47-49
+> Buckingham: What, Lord Chamberlain, are you talking to a priest? It's your friends at Pomfret who need a priest. Your honor hasn't got any last confessing to do.
+> Hastings: To be honest, when I met this holy man, I thought about those men that you're talking about. Well, are you going to the Tower?
+@ 50-53
+> Buckingham: I am, my lord, but I can't stay there long. I'll be leaving before you do.
+> Hastings: That's likely, because I'm staying for dinner.
+> Buckingham: (To himself) And for supper too, though you don't know it. Come on, are you ready?
+> Hastings: I'm coming with your lordship.
+== 3.3
+WHERE|c|Pomfret Castle.
+WHO|Rivers, Grey and Vaughan, who are about to be killed; and Sir Richard Ratcliff, who's in charge of it.
+WANT|They want to die well, and they want God to save the young princes.
+BEFORE|This is the "good news" that Catesby gave to Hastings.
+@ 0-5
+> Ratcliff: Come on, bring out the prisoners.
+> Rivers: Sir Richard Ratcliff, let me tell you this. Today you'll see a man die for truth, for duty and for loyalty.
+> Grey: God protect the Prince from the whole pack of you! You're a gang of cursed bloodsuckers.
+> Vaughan: Some of you are going to live to be sorry for this.
+> Ratcliff: Get on with it. Your lives have run out.
+@ 6
+> Rivers: Oh Pomfret, Pomfret! Oh, you bloody prison, you've always meant death and bad luck for noble lords! Inside your guilty walls Richard the Second was hacked to death. And now, to make your awful name even worse, we're giving you our innocent blood to drink.
+@ 7-8
+> Grey: Now Margaret's curse has landed on us, for standing by when Richard stabbed her son.
+> Rivers: She cursed Hastings then. She cursed Buckingham then. She cursed Richard then. Oh God, remember to listen to her prayers against them, the way that you've listened to the ones against us! And dear God, let our true blood be enough for you, and spare my sister and her princely sons. You know that it's being spilled unfairly.
+@ 9-10
+> Ratcliff: Hurry up. The time for you to die has come.
+> Rivers: Come on, Grey, come on, Vaughan, let's all hug each other, and say goodbye until we meet in heaven.
+== 3.4
+WHERE|c|The Tower of London.
+WHO|Buckingham; Stanley (called Derby here); Hastings; the Bishop of Ely; Ratcliff; Lovel; and then Richard.
+WANT|Most of them think that they're here to pick a day for crowning the boy.
+BEFORE|Catesby's told Richard what Hastings said: that he'd rather lose his head than see Richard wear the crown.
+@ 0-4
+> Hastings: My lords, let's get straight to it. We're here to decide about the crowning. In God's name, speak up. When's the royal day?
+> Buckingham: Is everything ready for it?
+> Derby: It is. All that's missing is the date.
+> Ely: I think that tomorrow would be a good day, then.
+@ 5-7
+> Buckingham: Who knows what the Lord Protector thinks about it? Who's closest to the noble Duke?
+> Ely: We think that your Grace would know his mind first.
+> Buckingham: Who, me, my lord? We know each other's faces. But as for our hearts, he doesn't know any more about mine than I know about yours, and I don't know any more about his than you know about mine. Lord Hastings, you and he are very close.
+@ 8
+> Hastings: I thank his Grace. I know that he loves me very much. But I haven't asked him what he wants about the crowning, and he hasn't told me. But you can name the day, my noble lords, and I'll vote for the Duke. I'm sure that he won't mind.
+@ 9-14
+> Ely: Now, here comes the Duke himself, just in time.
+> Gloucester: Good morning, my noble lords and cousins all. I've slept late. But I hope that no great plans were held up because I wasn't here.
+> Buckingham: If you hadn't come in on your cue, my lord, Lord Hastings would've spoken your lines. I mean, he'd have voted for you, about crowning the king.
+> Gloucester: Nobody's got a better right to than Lord Hastings. His lordship knows me well, and loves me well.
+> Hastings: Thank you, your Grace.
+@ 15-18
+> Gloucester: My Lord of Ely!
+> Ely: My lord?
+> Gloucester: The last time that I was in Holborn, I saw some good strawberries in your garden there. Please, send for some of them.
+> Ely: I will, my lord, with all my heart.
+@ 19-20
+> Gloucester: Cousin Buckingham, can I have a word with you? Catesby's sounded Hastings out about our business. He's found that the grumpy old gentleman's so worked up that he'd lose his head before he'd let his master's son, as he calls him so respectfully, lose the throne of England.
+> Buckingham: Step outside, my lord. I'll follow you.
+@ 21-23
+> Derby: We still haven't fixed the big day. I think that tomorrow's too soon. I'm not as ready as I'd be if it was put off.
+> Ely: Where's my Lord Protector? I've sent for those strawberries.
+@ 24-27
+> Hastings: His Grace looks cheerful and easy today. There's some idea or other that's pleasing him, when he says good morning as brightly as that. I don't think that there's a man in the whole Christian world who's worse at hiding his love or his hate. You can tell what's in his heart straight away from his face.
+> Derby: What did you see in his face today that tells you about his heart?
+> Hastings: Why, that he isn't angry with anybody here. If he was, it would've shown in the way that he looked.
+> Derby: I hope to God that he isn't.
+@ 28-30
+> Gloucester: Please, all of you, tell me what people deserve if they're plotting to kill me with devilish witchcraft, and they've hurt my body with their spells from hell?
+> Hastings: I love your Grace so tenderly, my lord, that I'll be the first here to sentence them, whoever they are. I say that they deserve to die, my lord.
+@ 31-32
+> Gloucester: Then use your own eyes. Look how I've been bewitched. See, my arm's all dried up, like a young tree that's been struck by lightning. And it was Edward's wife, that monstrous witch, together with that whore Shore, who marked me like this with their witchcraft.
+> Hastings: If they've done this, my gracious lord...
+@ 33
+> Gloucester: If! You look after that damned whore, and you say "if" to me? You're a traitor. Off with his head! By Saint Paul, I swear that I won't eat until I've seen it. Lovel and Ratcliff, see that it's done. The rest of you who love me, get up and follow me.
+@ 34:0-6
+> Hastings: I'm sad, I'm sad for England! Not one bit for me. I was a fool, and I could've stopped this. Stanley dreamed that the boar tore off his helmet, but I thought that it was beneath me, and I was too proud to run away. Three times today my horse tripped, and it jumped back when it saw the Tower, as if it didn't want to carry me to the slaughterhouse.
+@ 34:7-13
+> Hastings: Oh, now I need that priest that I was talking to. Now I'm sorry that I was crowing to that man about my enemies being butchered at Pomfret, and me being safe and in favor. Oh, Margaret, Margaret, now your heavy curse has landed on poor Hastings's miserable head!
+@ 35-37
+> Ratcliff: Hurry up, my lord. The Duke wants his dinner. Make your confession short. He's longing to see your head.
+> Hastings: Oh, the favor of human beings only lasts a moment, and we chase it harder than the favor of God! If you build your hopes on somebody smiling at you, you're like a drunken sailor up a mast. Every time you nod off, you're ready to fall down into the deadly deep sea.
+> Lovel: Come on, come on, hurry up. There's no use shouting.
+@ 38
+> Hastings: Oh, bloody Richard! Miserable England! I tell you, the most frightening time that anybody's ever seen is coming for you. Come on, take me to the block. Carry him my head. Some of the people who are smiling at me are going to be dead soon too.
+== 3.5
+WHERE|c|The Tower-walls.
+WHO|Richard and Buckingham, wearing rusty old armor; the Lord Mayor of London; Catesby; Lovel and Ratcliff.
+WANT|They've just killed a lord without a trial, and they need the Mayor to say that it was all right.
+BEFORE|Hastings has been dead for a few minutes.
+@ 0-2
+> Gloucester: Come on, cousin, can you shake, and go pale, and gasp in the middle of a word, and then start again, and stop again, as if you were half crazy with fear?
+> Buckingham: Pah, I can act like a great tragic actor. I can talk and look behind me, and peep around on every side. I can shake, and jump at a straw moving, and look very suspicious. I can do a look of horror as easily as a false smile. They're both ready at any time to help my schemes along. But has Catesby gone?
+@ 3-9
+> Gloucester: Yes. And look, he's bringing the Mayor with him.
+> Buckingham: Lord Mayor...
+> Gloucester: Watch the drawbridge there!
+> Buckingham: Listen! A drum.
+> Gloucester: Catesby, look over the walls.
+> Buckingham: Lord Mayor, the reason that we've sent for you...
+@ 10-14
+> Gloucester: Look behind you, defend yourself, there are enemies here!
+> Buckingham: God and our innocence protect us!
+> Gloucester: It's all right, they're friends. It's Ratcliff and Lovel.
+> Lovel: Here's the head of that low traitor, the dangerous Hastings, that nobody suspected.
+@ 15
+> Gloucester: I loved the man so much that I've got to cry. I thought that he was the plainest, most harmless person who ever breathed. I treated him like a diary, and my soul wrote all her secret thoughts in it. He painted over his wickedness so smoothly with a show of being good that nobody suspected him of anything, apart from the one thing that everybody could see. I mean his affair with Shore's wife.
+@ 16-17
+> Buckingham: Well, well, he was the best-hidden traitor who ever lived. Would you ever imagine it, or believe it? If we hadn't been saved by a miracle, and lived to tell you about it, this sly traitor had a plot to murder me and my good Lord of Gloucester today, in the council chamber.
+> Mayor: What, did he?
+@ 18-19
+> Gloucester: What, do you think that we're savages? Do you think that we'd go against the law, and rush a villain to his death like this, if we weren't forced to by extreme danger, and the peace of England, and our own safety?
+> Mayor: Then good luck to you! He deserved to die. And you've done well, my good lords, to warn other traitors not to try the same. I never expected any better from him, once he took up with Mistress Shore.
+@ 20
+> Gloucester: But we'd decided that he shouldn't die until your lordship came to see it. Our friends here love us so much that they were in a hurry, and got ahead of what we wanted. We wanted you to hear the traitor talk, my lord, and confess in fear how he planned his treason, and why. Then you could've told the citizens about it. Otherwise they might misunderstand us, and cry for him.
+@ 21-23
+> Mayor: But, my good lord, your word's as good to me as if I'd seen him and heard him talk. And don't worry, you noble princes. I'll tell our loyal citizens how fair you've been in all this.
+> Gloucester: That's why we wanted your lordship here, so that the world couldn't pick holes in what we did.
+> Buckingham: But since you came too late for what we'd planned, you can still tell people what you've heard that we meant to do. And so goodbye, my good Lord Mayor.
+@ 24:0-7
+> Gloucester: Go after him, after him, cousin Buckingham. The Mayor's hurrying to the Guildhall as fast as he can. When you see your best chance there, tell them that Edward's children aren't legitimate. Tell them how Edward put a citizen to death just for saying that he'd make his son heir to the Crown, when all that he meant was his shop, which had a crown on its sign.
+@ 24:8-13
+> Gloucester: And go on about his disgusting love of women, and his beastly appetite for one after another. Tell them that it reached their own servants, and daughters, and wives, wherever his greedy eye or his savage heart felt like hunting, with nothing to stop him. And, if you need to, come this close to me.
+@ 24:14-22
+> Gloucester: Tell them that when my mother was pregnant with that greedy Edward, my princely father, noble York, was fighting in France. When he counted up the time, he worked out that the child couldn't be his. And you could see it in Edward's face, because he looked nothing like the noble Duke my father. But go lightly on that one, and only hint at it, because you know, my lord, that my mother's still alive.
+@ 25-27
+> Buckingham: Don't worry, my lord. I'll make a speech as if the golden prize that I'm asking for was for me. And so goodbye, my lord.
+> Gloucester: If it goes well, bring them to Baynard's Castle. You'll find me in good company there, with holy fathers and learned bishops.
+> Buckingham: I'm going. Around three or four o'clock you can expect to hear the news from the Guildhall.
+@ 28
+> Gloucester: Lovel, go as fast as you can to Doctor Shaw. You go to Friar Penker. Tell them both to meet me at Baynard's Castle within the hour. Now I'll go in and make a few private arrangements, to get Clarence's brats out of sight. And I'll give orders that nobody at all is ever to visit the princes.
+== 3.6
+WHERE|d|The same.
+WHO|A scrivener. It was his job to copy out official papers in neat handwriting.
+WANT|He wants to tell somebody what he's noticed.
+BEFORE|He's holding the charges against Hastings. They've got to be read out in public today.
+@ 0-1:6
+> Scrivener: These are the charges against good Lord Hastings. I've copied them out in my best formal writing, so that they can be read aloud today at St. Paul's. And notice how neatly it all fits together. I spent eleven hours copying it, because Catesby only brought it to me last night. The first draft must have taken just as long.
+@ 1:7-13
+> Scrivener: And yet five hours ago Lord Hastings was alive. Nobody had accused him, nobody had questioned him, and he was free. What a lovely world it is! Who's so stupid that he can't see through this obvious trick? But who's so bold that he'll say that he sees it? The world's bad, and it's all going to end badly, when you can only look at wickedness like this in your own head.
+== 3.7
+WHERE|c|Baynard’s Castle.
+WHO|Richard; Buckingham; Catesby; the Lord Mayor; a crowd of citizens; and two bishops.
+WANT|Richard wants the crown, and he wants it to look as if they forced it on him.
+BEFORE|Buckingham's just been to the Guildhall, to make his speech to the people of London.
+@ 0-3
+> Gloucester: Well, my lord, what do the citizens say?
+> Buckingham: By the holy mother of our Lord, the citizens are silent. They won't say a word.
+> Gloucester: Did you bring up Edward's children not being legitimate?
+@ 4:0-9
+> Buckingham: I did. And I told them that he'd promised to marry Lady Lucy, and that somebody promised for him in France. I told them about his greed for women, and how he forced himself on the wives of London. I told them how cruel he was over nothing, and that he wasn't legitimate himself, since your father was in France, and he didn't look like the Duke. Then I brought up your face, and how you're the exact picture of your father, in the way that you look and in your noble mind.
+@ 4:10-17
+> Buckingham: I went through all your victories in Scotland, how well you lead in war, how wise you are in peace, how generous and good and humble you are. I didn't leave out a single thing that would help, and I didn't rush any of it. And when I got to the end of my speech, I told everybody who loved their country to shout, "God save Richard, England's royal king!"
+@ 5-6:4
+> Gloucester: Ah! And did they?
+> Buckingham: No, so help me God, they didn't say a word. They were like silent statues, or stones that breathe. They stared at each other and went as white as death. When I saw it, I told them off, and I asked the Mayor what they meant by being so stubborn and quiet.
+@ 6:5-9
+> Buckingham: He said that the people weren't used to being spoken to by anybody but the city's recorder. So we got the recorder to tell them my story over again. "This is what the Duke says. This is what the Duke suggested." But he didn't say anything to back it up himself.
+@ 6:10-17
+> Buckingham: When he'd finished, some of my own men at the far end of the hall threw their caps in the air, and about ten voices shouted, "God save King Richard!" So I made the most of those few. "Thank you, kind citizens and friends," I said. "All this clapping and loving shouting shows how wise you are, and how much you love Richard." And I stopped right there and came away.
+@ 7-9
+> Gloucester: What a lot of blocks of wood, with no tongues in them! Wouldn't they speak?
+> Buckingham: No, I swear, my lord.
+> Gloucester: So won't the Mayor and the city councilmen come?
+@ 10
+> Buckingham: The Mayor's right here. Pretend that you're worried. Don't let them talk to you until they've begged. And make sure that you've got a prayer book in your hand, and stand between two churchmen, my good lord. I'll make up a holy tune to go on top of that. And don't give in to us easily. Play the part of the girl. Keep saying no, and take it.
+@ 11-12
+> Gloucester: I'm going. If you can beg for them as well as I can say no for me, I'm sure that we'll get a happy ending.
+> Buckingham: Go, go, up onto the roof. The Lord Mayor's knocking.
+@ 13-17
+> Buckingham: Welcome, my lord. They're keeping me waiting here. I don't think that the Duke's going to see anybody. Here comes his servant. Well, Catesby, what does he say?
+> Catesby: My lord, he begs your Grace to visit him tomorrow, or the day after. He's indoors with two very holy fathers, deep in religious thought. He doesn't want any business of this world to drag him away from his prayers.
+@ 18-19
+> Buckingham: Go back to your lord, good Catesby. Tell him that I've come with the Mayor and the citizens to talk with him. It's about deep plans, and very important things that matter to all of us.
+> Catesby: I'll tell him what you say, my lord.
+@ 20-22
+> Buckingham: Ah ha, my lord, this prince is no Edward! He isn't lying around on some sinful sofa. He's on his knees, thinking about God. He isn't playing with a couple of whores. He's praying with two learned priests. He isn't sleeping, to make his lazy body fat. He's praying, to make his wide-awake soul rich. England would be lucky if this good prince would agree to be its king. But I'm really afraid that we'll never talk him into it.
+> Mayor: Why, God forbid that his Grace should say no to us!
+> Buckingham: I'm afraid that he will.
+@ 23-25
+> Buckingham: Well, Catesby, what does your lord say?
+> Catesby: My lord, he wonders why you've brought such a crowd of citizens to talk to him, when nobody warned him about it. He's afraid that you mean him some harm, my lord.
+@ 26
+> Buckingham: I'm sorry that my noble cousin suspects me of meaning him harm. By heaven, I've come because I love him completely. So go back once more, and tell his Grace. When holy, religious men are saying their prayers, it's hard to drag them away. That's how sweet it is to think about God.
+@ 27-29
+> Mayor: Look, there he is, standing between two clergymen!
+> Buckingham: They're two pillars of goodness for a Christian prince, to hold him up and stop him falling into pride. And look, he's got a prayer book in his hand. That's how you can really tell a holy man. Famous Plantagenet, most gracious prince, please listen kindly to what we ask, and forgive us for breaking in on your prayers.
+@ 30-32
+> Gloucester: My lord, you don't need to say sorry. I should be asking you to forgive me. I was so busy serving my God that I kept my friends waiting. But never mind that. What would your Grace like?
+> Buckingham: The same thing, I hope, that God above would like, and every good man in this island that's got no ruler.
+> Gloucester: I'm afraid that I must've done something that looks bad to the city, and you've come to tell me off for being ignorant.
+@ 33-34
+> Buckingham: You have, my lord. I wish that your Grace would put it right, because we're begging you!
+> Gloucester: Why else am I living in a Christian country?
+@ 35:0-5
+> Buckingham: Then I'll tell you what you're doing wrong. You're giving up the highest seat, the royal throne, the job that your ancestors did with a scepter in their hands. It's what fortune gave you and what you were born to. It's the glory of your royal family, and you're letting it go to a rotten branch.
+@ 35:6-12
+> Buckingham: And while you're being gentle and sleepy (and we've come to wake you up for our country's good), this noble island's lost its proper arms and legs. Its face is scarred with shame. Common plants have been grafted onto its royal trunk. It's nearly been shoved into the black hole where things are forgotten forever.
+@ 35:13-23
+> Buckingham: To cure it, we're begging your gracious self to take charge, and rule this land of yours as its king. Not as a protector, or a manager, or a stand-in, or some low agent working for somebody else, but because it's come down to you by blood. It's your birthright, your empire, your own. That's why I've come here with these citizens, who respect you and love you. They pushed me very hard to come, and ask you this fair thing.
+@ 36:0-9
+> Gloucester: I don't know if somebody like me should walk away and say nothing to somebody like you, or tell you off bitterly. If I don't answer, you might think that I was too ambitious to speak, and that by keeping quiet I'd agreed to wear the golden yoke of being king, which you're so foolishly trying to put on me. But if I tell you off for asking, when you're so full of faithful love for me, then I'd be scolding my friends.
+@ 36:10-14
+> Gloucester: So I'll speak, to avoid the first one. And so that I don't fall into the second one when I speak, here's my final answer. Your love deserves my thanks. But I'm not worth anything, so I've got to turn down your great request.
+@ 36:15-23
+> Gloucester: To start with, if everything was cleared out of the way, and I had a straight road to the crown, as something that was ready for me, and that I was born to have, I'm still so humble, and I've got so many big faults, that I'd rather hide from greatness. I'm a little boat that can't face a big sea. I don't want to get lost inside my own greatness, and be smothered by the smoke of my own glory.
+@ 36:24-32
+> Gloucester: But, thank God, you don't need me. And if you did need help, I'd need a lot of help to give it. The royal tree's left us some royal fruit. When time's quietly ripened it, it'll look very good on the throne, and I'm sure that we'll all be happy when he's king. What you want to put on me, I put on him. It's his by right, and by his lucky stars, and God forbid that I should tear it away from him!
+@ 37:0-10
+> Buckingham: My lord, this shows that your Grace has got a conscience. But when you think about it properly, your reasons are fussy and small. You say that Edward's your brother's son. We say so too, but not by a woman who was Edward's wife. First he was promised to Lady Lucy, and your mother's alive and can swear to it. After that he was engaged to Bona, the King of France's sister, by somebody who stood in for him.
+@ 37:11-17
+> Buckingham: He pushed both of those aside. Then a poor woman came to beg him for something. She was a mother of too many children, half mad with worry, a sad widow whose looks were going, in the afternoon of her best days. She caught his greedy eye. She pulled him down from the high place where his thoughts used to be, into something low, and into the hateful crime of having two wives. She's the one who gave him this Edward, in a bed that wasn't lawful. We're only being polite when we call him the Prince.
+@ 37:18-26
+> Buckingham: I could say worse, but out of respect for somebody who's alive, I'm keeping my tongue on a short rein. So, my good lord, take this honor that we're offering to your royal self. If you won't do it to bless us and the country, do it to pull your noble family out of these rotten times, and back into a line of true kings.
+@ 38-41
+> Mayor: Do it, my good lord. Your citizens are begging you.
+> Buckingham: Mighty lord, don't turn down the love that we're offering.
+> Catesby: Oh, make them happy, and say yes to what they're asking!
+> Gloucester: Oh dear, why do you want to pile all these worries on me? I'm not fit to be a king. Please don't be offended. I can't give in to you, and I won't.
+@ 42
+> Buckingham: You might be refusing out of love, because you don't want to push out the child, your brother's son. We know how tender your heart is, and how gentle, and kind, and full of womanly pity. We've seen it in the way that you treat your family, and everybody else too. But whether you say yes or not, your brother's son will never be our king. We'll put somebody else on the throne, and your family will be disgraced and finished. We've made up our minds, and we'll leave you with that. Come on, citizens. Damn it! I'm not begging any more.
+@ 43-46
+> Gloucester: Oh, don't swear, Lord Buckingham.
+> Catesby: Call them back, my lord, and give them what they want.
+> Another: Do it, my good lord, or the whole country will be sorry.
+> Gloucester: Will you force me into a world of worry? Well, call them back. I'm not made of stone. Your kind begging gets through to me, even if it's against my conscience and my soul.
+@ 47-48
+> Gloucester: Cousin Buckingham, and you wise, serious men, since you're going to strap greatness onto my back, and make me carry it whether I want to or not, I'll have to be patient and put up with the load. But if any black scandal or ugly blame comes from what you're putting on me, you forced me to do it, and that'll clear me of every dirty spot and stain. Because God knows, and you can partly see, how far I am from wanting it.
+@ 49-52
+> Mayor: God bless your Grace! We see it, and we'll say so.
+> Gloucester: If you do, you'll only be telling the truth.
+> Buckingham: Then I greet you with this kingly title. Long live Richard, England's royal king!
+> Mayor and Citizens: Amen.
+@ 53-56
+> Buckingham: Would you like to be crowned tomorrow?
+> Gloucester: Whenever you like, since you will have it so.
+> Buckingham: We'll come to your Grace tomorrow, then. And so we'll say goodbye, very happily.
+> Gloucester: Come on, let's get back to our holy work. Goodbye, good cousin. Goodbye, kind friends.

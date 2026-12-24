@@ -1,0 +1,430 @@
+{
+ "title": "Richard III",
+ "slug": "richard-iii",
+ "src": "richard-iii",
+ "sp": [
+  [
+   "1.1",
+   3,
+   "Gloucester"
+  ],
+  [
+   "1.3",
+   39,
+   "Queen Margaret"
+  ],
+  [
+   "1.3",
+   109,
+   "Gloucester"
+  ],
+  [
+   "3.2",
+   31,
+   "Hastings"
+  ],
+  [
+   "3.7",
+   14,
+   "Buckingham"
+  ],
+  [
+   "3.7",
+   16,
+   "Buckingham"
+  ],
+  [
+   "3.7",
+   24,
+   "Buckingham"
+  ],
+  [
+   "3.7",
+   48,
+   "Gloucester"
+  ],
+  [
+   "4.1",
+   7,
+   "Queen Elizabeth"
+  ],
+  [
+   "4.2",
+   24,
+   "King Richard"
+  ],
+  [
+   "4.2",
+   30,
+   "King Richard"
+  ],
+  [
+   "4.3",
+   3,
+   "Tyrrel"
+  ],
+  [
+   "4.4",
+   140,
+   "King Richard"
+  ],
+  [
+   "4.4",
+   153,
+   "King Richard"
+  ],
+  [
+   "5.3",
+   76,
+   "Richmond"
+  ],
+  [
+   "5.3",
+   93,
+   "King Richard"
+  ],
+  [
+   "5.3",
+   95,
+   "King Richard"
+  ]
+ ],
+ "fix": [
+  [
+   "2.2",
+   30,
+   3,
+   "unwilligness",
+   "unwillingness"
+  ],
+  [
+   "5.3",
+   57,
+   0,
+   "last",
+   "first"
+  ],
+  [
+   "5.3",
+   82,
+   1,
+   "Ten",
+   "Tell"
+  ],
+  [
+   "3.7",
+   4,
+   11,
+   "dicipline",
+   "discipline"
+  ],
+  [
+   "3.1",
+   0,
+   0,
+   "ofGloucester",
+   "of Gloucester"
+  ],
+  [
+   "4.1",
+   12,
+   0,
+   "fathers mother",
+   "father’s mother"
+  ],
+  [
+   "4.2",
+   1,
+   0,
+   "apart Cousin",
+   "apart. Cousin"
+  ],
+  [
+   "4.3",
+   1,
+   15,
+   "devil’—",
+   "devil”—"
+  ],
+  [
+   "4.4",
+   90,
+   4,
+   "Ill give",
+   "I’ll give"
+  ],
+  [
+   "4.4",
+   128,
+   15,
+   "must can you",
+   "must call you"
+  ],
+  [
+   "4.4",
+   97,
+   0,
+   "wail the tide",
+   "wail the title"
+  ],
+  [
+   "1.4",
+   11,
+   7,
+   "their tides",
+   "their titles"
+  ],
+  [
+   "2.1",
+   33,
+   1,
+   "righteous",
+   "riotous"
+  ],
+  [
+   "4.4",
+   184,
+   4,
+   "in Yorkshire",
+   "in Dorsetshire"
+  ],
+  [
+   "1.3",
+   30,
+   1,
+   "Your brother",
+   "Our brother"
+  ],
+  [
+   "5.3",
+   93,
+   24,
+   "yoemen",
+   "yeomen"
+  ],
+  [
+   "5.3",
+   57,
+   8,
+   "good angel fight",
+   "good angels fight"
+  ]
+ ],
+ "show": {
+  "Queen Elizabeth Duchess": "Queen Elizabeth and Duchess",
+  "Mayor Citizens": "Mayor and Citizens",
+  "Second murderer": "Second Murderer"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "The villain introduces himself",
+  "1.2": "The widow and the murderer",
+  "1.3": "The old queen's curses",
+  "1.4": "The dream, and the wine barrel",
+  "2.1": "Everybody shake hands",
+  "2.2": "The king is dead",
+  "2.3": "Three men in the street",
+  "2.4": "The boy with the sharp tongue",
+  "3.1": "Two boys go to the Tower",
+  "3.2": "Hastings gets a warning",
+  "3.3": "The road ends at Pomfret",
+  "3.4": "Strawberries",
+  "3.5": "Rusty armor",
+  "3.6": "The clerk who noticed",
+  "3.7": "The man with the prayer book",
+  "4.1": "Nobody can visit",
+  "4.2": "Is anybody sure of being king?",
+  "4.3": "The boys",
+  "4.4": "Three mothers, and a proposal",
+  "4.5": "A secret letter",
+  "5.1": "All-Souls' Day",
+  "5.2": "The other army",
+  "5.3": "The night before",
+  "5.4": "A horse!",
+  "5.5": "The two roses"
+ },
+ "pitch": "A clever, funny, murderous prince decides that he's going to be king, and he tells us exactly how he'll do it. There are six or seven people in the way. You'll be ashamed of how much you enjoy him.",
+ "ask": "Does he really feel sorry?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“Our brother is imprison’d” (1.3)",
+  "“betwixt their titles” (1.4)",
+  "“a riotous gentleman” (2.1)",
+  "“unwillingness” (2.2)",
+  "“discipline” (3.7)",
+  "“father’s mother” (4.1)",
+  "a full stop in King Richard’s first line in 4.2, and a quotation mark in 4.3",
+  "“I’ll give it to your daughter”, “To wail the title”, “I must call you so” and “in Dorsetshire” (4.4)",
+  "“The first was I”, “good angels”, “Tell the clock” and “yeomen” (5.3)",
+  "a missing space in a stage direction (3.1)"
+ ],
+ "words": [
+  [
+   "house",
+   "family"
+  ],
+  [
+   "Plantagenet",
+   "the family name of all these kings"
+  ],
+  [
+   "York and Lancaster",
+   "the two halves of the family, who fought for the crown"
+  ],
+  [
+   "the boar",
+   "Richard, whose badge was a white wild pig"
+  ],
+  [
+   "sovereign, liege",
+   "king, lord"
+  ],
+  [
+   "issue",
+   "children"
+  ],
+  [
+   "corse",
+   "dead body"
+  ],
+  [
+   "dispatch",
+   "hurry up, or kill"
+  ],
+  [
+   "warrant",
+   "a written order"
+  ],
+  [
+   "meed",
+   "reward"
+  ],
+  [
+   "sanctuary",
+   "a church where nobody could arrest you"
+  ],
+  [
+   "Protector",
+   "the man who rules for a king who's a child"
+  ],
+  [
+   "Pomfret",
+   "a castle in the north where people get killed"
+  ],
+  [
+   "withal",
+   "with it, as well"
+  ],
+  [
+   "hie",
+   "hurry"
+  ],
+  [
+   "post",
+   "ride fast"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "fond",
+   "foolish"
+  ],
+  [
+   "cousin",
+   "any relative"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "power",
+   "an army"
+  ],
+  [
+   "foe, adversary",
+   "enemy"
+  ]
+ ],
+ "who": [
+  [
+   "Richard",
+   "",
+   "Duke of Gloucester, and the King's youngest brother. He wants the crown."
+  ],
+  [
+   "King Edward the Fourth",
+   "",
+   "The oldest brother. He's the king, and he's ill."
+  ],
+  [
+   "Clarence",
+   "",
+   "The middle brother. His first name's George."
+  ],
+  [
+   "Buckingham",
+   "BUCK-ing-um",
+   "A great lord, and Richard's partner."
+  ],
+  [
+   "Queen Elizabeth",
+   "",
+   "King Edward's wife. The old lords look down on her."
+  ],
+  [
+   "Rivers, Dorset and Grey",
+   "",
+   "Her brother and her two sons from an earlier marriage."
+  ],
+  [
+   "The two princes",
+   "",
+   "Edward and little York, the sons of the King and Queen."
+  ],
+  [
+   "The Duchess of York",
+   "",
+   "The mother of Edward, Clarence and Richard."
+  ],
+  [
+   "Lady Anne",
+   "",
+   "The widow of a prince that Richard killed."
+  ],
+  [
+   "Queen Margaret",
+   "",
+   "The widow of the last king, from the side that lost. She curses people."
+  ],
+  [
+   "Hastings",
+   "HAY-stingz",
+   "The King's best friend, and the Lord Chamberlain."
+  ],
+  [
+   "Stanley, Earl of Derby",
+   "DAR-bee",
+   "A careful lord. The play uses both names for him."
+  ],
+  [
+   "Catesby and Ratcliff",
+   "",
+   "Richard's men."
+  ],
+  [
+   "Tyrrel",
+   "TIR-ul",
+   "A man who needs money."
+  ],
+  [
+   "Richmond",
+   "",
+   "Henry Tudor, who's living in France. He's Stanley's stepson."
+  ]
+ ]
+}
