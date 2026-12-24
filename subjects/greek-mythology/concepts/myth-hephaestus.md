@@ -2,6 +2,7 @@
 id: myth-hephaestus
 title: Hephaestus, the smith
 prereqs: [myth-zeus-hera]
+story: hephaestus
 big: Thrown from Olympus, the lame god becomes the greatest maker in the universe and earns his way back.
 recap: Hephaestus, god of fire and metalwork, was thrown from Olympus and learned his craft. He trapped Hera on a golden throne until the gods brought him home. He made wonders such as Achilles' armour.
 check:

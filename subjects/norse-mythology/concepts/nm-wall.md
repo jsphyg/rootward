@@ -2,6 +2,7 @@
 id: nm-wall
 title: The wall and the eight-legged horse
 prereqs: [nm-loki]
+story: wall
 big: A builder almost wins the sun, the moon and Freyja, until Loki turns into a mare.
 recap: A builder offered to wall Asgard in one winter for a huge price. His stallion did half the work, so Loki became a mare and lured it away. Later Loki gave birth to Sleipnir.
 check:

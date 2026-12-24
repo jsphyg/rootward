@@ -2,6 +2,7 @@
 id: nm-creatures
 title: Trouble in the tree
 prereqs: [nm-yggdrasil]
+story: creatures
 big: Animals live all over Yggdrasil, and several of them are eating it.
 recap: An eagle sits at the top and the serpent Nidhogg gnaws a root below. The squirrel Ratatosk runs between them carrying insults, while stags nibble the leaves.
 check:

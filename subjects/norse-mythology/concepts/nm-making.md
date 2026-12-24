@@ -2,6 +2,7 @@
 id: nm-making
 title: A world made from a giant
 prereqs: [nm-ymir]
+story: making
 big: Odin and his brothers killed Ymir and built the world out of his body.
 recap: Ymir's flesh became earth, his blood the sea, his bones mountains and his skull the sky, held up by four dwarfs. His eyebrows made a wall around Midgard, the home of humans.
 check:

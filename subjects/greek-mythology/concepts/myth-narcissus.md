@@ -2,6 +2,7 @@
 id: myth-narcissus
 title: Echo and Narcissus
 prereqs: [myth-zeus-hera]
+story: narcissus
 big: A nymph who can only repeat others falls for a boy who can only love himself.
 recap: Hera cursed the nymph Echo to repeat only the last words she heard. Narcissus rejected her and was punished by falling in love with his own reflection. He wasted away and became a flower, and she faded to a voice.
 check:

@@ -2,6 +2,7 @@
 id: myth-prometheus
 title: Prometheus steals fire
 prereqs: [myth-olympians]
+story: prometheus
 big: A clever Titan takes humanity's side, steals fire from the gods and pays a dreadful price.
 recap: Prometheus tricked Zeus over the sharing of sacrificed meat and then stole fire for humans in a fennel stalk. Zeus chained him to a rock where an eagle ate his liver each day, until Heracles freed him.
 check:

@@ -2,6 +2,7 @@
 id: myth-pandora
 title: Pandora's jar
 prereqs: [myth-prometheus]
+story: pandora
 big: The first woman opens a jar, troubles fly out into the world, and hope stays inside.
 recap: To punish humans for receiving fire, Zeus had Pandora made and sent to Epimetheus. She opened a jar that released sickness and hardship. Only Hope stayed inside.
 check:

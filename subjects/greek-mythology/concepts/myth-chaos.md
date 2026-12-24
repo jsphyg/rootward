@@ -2,6 +2,7 @@
 id: myth-chaos
 title: Chaos, Earth and Sky
 prereqs: [myth-timeline]
+story: chaos
 big: In the best known account, the universe starts with a gap called Chaos, and then Earth, who gives birth to Sky.
 recap: In Hesiod's account, Chaos came first, then Gaia (Earth). Gaia gave birth to Ouranos (Sky), and their children included the Titans, three one-eyed Cyclopes and three giants with a hundred arms each.
 check:

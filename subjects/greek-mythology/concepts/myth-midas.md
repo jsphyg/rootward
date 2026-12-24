@@ -2,6 +2,7 @@
 id: myth-midas
 title: King Midas and the golden touch
 prereqs: [myth-dionysus]
+story: midas
 big: A king gets exactly what he wished for, and finds out that he cannot eat it.
 recap: Dionysus granted King Midas a wish, and Midas asked that whatever he touched turn to gold. His food and drink turned to gold too. He washed the gift away in the river Pactolus.
 check:

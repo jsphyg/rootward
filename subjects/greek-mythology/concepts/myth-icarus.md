@@ -2,6 +2,7 @@
 id: myth-icarus
 title: Daedalus and Icarus
 prereqs: [myth-labyrinth]
+story: icarus
 big: A father builds wings to escape Crete, and his son flies too close to the sun.
 recap: Imprisoned on Crete, Daedalus made wings of feathers and wax. He told Icarus to fly neither too low nor too high. Icarus soared too near the sun, the wax melted and he fell into the sea.
 check:

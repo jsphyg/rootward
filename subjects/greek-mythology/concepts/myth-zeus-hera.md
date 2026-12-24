@@ -2,6 +2,7 @@
 id: myth-zeus-hera
 title: Zeus, Hera and poor Io
 prereqs: [myth-olympians]
+story: zeus-hera
 big: Zeus keeps falling for others, Hera fights back, and innocent people often pay for it.
 recap: Zeus and Hera are king and queen, and his affairs make her furious. When Zeus hid Io by turning her into a cow, Hera set the hundred-eyed Argus to guard her. Hermes killed Argus, and Hera put his eyes on the peacock's tail.
 check:

@@ -2,6 +2,7 @@
 id: myth-aphrodite
 title: Aphrodite and Pygmalion
 prereqs: [myth-olympians]
+story: aphrodite
 big: The goddess of love rises from the sea, and nobody, god or human, is safe from her.
 recap: Aphrodite is the goddess of love and beauty. Hesiod says she was born from sea foam and came ashore at Cyprus. She was married to Hephaestus but loved Ares, and she brought Pygmalion's statue to life.
 check:

@@ -483,7 +483,9 @@ def load_concept(path, rep):
         if not example: rep.err(where, "has no :::example worked example")
         if not practice: rep.err(where, "has no :::practice problem")
     drill = {"drill": pg.drill} if pg.drill else {}
+    story = story_link(str(hdr["story"]), where, rep) if hdr.get("story") else None
     return {**drill, "id": cid, "title": str(hdr.get("title", cid)), "prereqs": prereqs, "big": big, "recap": recap,
+            **({"story": story} if story else {}),
             "check": check, "body": body_html, "example": example, "practice": practice, "problems": problems, "stub": stub, "_page": pg, "_where": where}
 
 def load_plan(path):
@@ -611,6 +613,16 @@ def course_links(root, rep):
             for t in as_list(h.get("prereqs")):
                 if t in pages and t.split(":", 1)[0] == me: add(t, "used", pid)
     return out
+
+def story_link(sid, where, rep):
+    """`story: arachne` in a page header: that page of Vocabulary Myths, which tells the same myth as a short story."""
+    f = HERE.parent / "subjects/vocabulary-myths/site" / f"{sid}.html"
+    page = f.read_text(encoding="utf-8") if f.exists() else ""
+    title = re.search(r"<title>(.*?) · ", page)
+    who = re.search(r"retelling the (?:Greek|Norse) myth of (.*?)\. With", page)
+    if not title or not who:
+        rep.err(where, f"story: '{sid}' is not a page in subjects/vocabulary-myths/site"); return None
+    return {"title": html.unescape(title.group(1)), "who": html.unescape(who.group(1)), "url": f"{SITE}vocabulary-myths/{sid}.html"}
 
 # ---------------------------------------------------------------- checks
 

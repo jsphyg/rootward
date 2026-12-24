@@ -2,6 +2,7 @@
 id: myth-phaethon
 title: Phaethon and the sun chariot
 prereqs: [myth-hubris]
+story: phaethon
 big: A boy insists on driving his father's chariot, which is the sun, and nearly burns the world.
 recap: The Sun swore to grant his son Phaethon any wish, and the boy asked to drive the sun chariot. He lost control and scorched the earth, and Zeus struck him down with a thunderbolt to stop it.
 check:

@@ -2,6 +2,7 @@
 id: nm-treasures
 title: A haircut and six treasures
 prereqs: [nm-loki, nm-thor]
+story: treasures
 big: A cruel haircut leads to the making of the greatest treasures of the gods, including Thor's hammer.
 recap: Loki cut off Sif's hair and had dwarfs make new golden hair. He then bet his head that other dwarfs could not do better. They made the hammer Mjolnir, and Loki kept his head only by a trick of words.
 check:

@@ -2,6 +2,7 @@
 id: myth-demeter
 title: Demeter and Persephone
 prereqs: [myth-olympians]
+story: demeter
 big: A mother's search for her stolen daughter explains why the year has a barren season.
 recap: Hades carried off Persephone. Her mother Demeter, goddess of grain, let nothing grow until she returned. Because Persephone had eaten pomegranate seeds below, she must spend part of each year there.
 check:

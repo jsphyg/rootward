@@ -2,6 +2,7 @@
 id: myth-shares
 title: Three brothers share the world
 prereqs: [myth-titanwar]
+story: shares
 big: Zeus, Poseidon and Hades draw lots to decide who rules the sky, the sea and the dead.
 recap: After beating the Titans, the three sons of Kronos drew lots. Zeus got the sky, Poseidon the sea and Hades the Underworld. The earth and Mount Olympus stayed shared.
 check:

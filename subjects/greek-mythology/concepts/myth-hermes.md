@@ -2,6 +2,7 @@
 id: myth-hermes
 title: Hermes, the baby thief
 prereqs: [myth-twins]
+story: hermes
 big: On the day he is born, Hermes invents the lyre and steals his big brother's cattle.
 recap: Newborn Hermes made the first lyre from a tortoise shell and stole Apollo's cattle, making them walk backwards to hide the trail. Zeus settled the quarrel: Hermes gave Apollo the lyre, and became messenger of the gods.
 check:

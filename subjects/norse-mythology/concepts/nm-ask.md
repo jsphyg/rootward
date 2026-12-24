@@ -2,6 +2,7 @@
 id: nm-ask
 title: The first two people
 prereqs: [nm-making]
+story: ask
 big: The first man and woman were made from two pieces of wood found on a shore.
 recap: The gods found two logs or trees and made Ask and Embla. They gave them life, mind and senses, and Midgard became their home.
 check:

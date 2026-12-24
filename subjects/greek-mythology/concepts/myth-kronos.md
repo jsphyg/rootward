@@ -2,6 +2,7 @@
 id: myth-kronos
 title: Kronos overthrows Sky
 prereqs: [myth-chaos]
+story: kronos
 big: The youngest Titan takes a sickle from his mother, defeats his father and seizes power.
 recap: Kronos ambushed his father Ouranos with a sickle made by Gaia and took over as ruler. Warned that his own child would overthrow him in turn, he began swallowing his children.
 check:

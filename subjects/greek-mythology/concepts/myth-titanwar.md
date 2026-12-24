@@ -2,6 +2,7 @@
 id: myth-titanwar
 title: The war with the Titans
 prereqs: [myth-birth-zeus]
+story: titanwar
 big: Zeus and his side fight the Titans for ten years and win with the help of the Cyclopes and the Hundred-Handers.
 recap: The Olympians fought the Titans for ten years. Zeus freed the Cyclopes, who gave him thunder and lightning, and the Hundred-Handers. The beaten Titans were locked in Tartarus, and Atlas was made to hold up the sky.
 check:

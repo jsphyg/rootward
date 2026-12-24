@@ -2,6 +2,7 @@
 id: nm-sunmoon
 title: Sun, Moon and the wolves
 prereqs: [nm-making]
+story: sunmoon
 big: Sun and Moon race across the sky because wolves are chasing them.
 recap: Sol drives the sun's chariot and Mani guides the moon. The wolf Skoll chases the sun and Hati chases the moon. Night and Day also ride across the sky.
 check:

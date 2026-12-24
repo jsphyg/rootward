@@ -2,6 +2,7 @@
 id: nm-skadi
 title: Choosing a husband by his feet
 prereqs: [nm-idunn]
+story: skadi
 big: Thiazi's daughter demands payment for her father, and picks a husband while seeing only feet.
 recap: Skadi came armed to Asgard. The gods offered her a husband chosen by the feet alone, and a good laugh. She hoped for Baldr but got Njord, and the two could not agree where to live.
 check:

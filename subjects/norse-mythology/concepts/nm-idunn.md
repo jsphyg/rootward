@@ -2,6 +2,7 @@
 id: nm-idunn
 title: The stolen apples
 prereqs: [nm-loki]
+story: idunn
 big: When Loki lets a giant steal Idunn and her apples, the gods start to grow old.
 recap: Idunn keeps the apples that keep the gods young. Loki lured her to the giant Thiazi, then had to rescue her. He flew back with her as a nut, and Thiazi was burned at the walls of Asgard.
 check:
