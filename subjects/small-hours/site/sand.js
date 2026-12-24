@@ -43,11 +43,15 @@ vec3 scene(vec2 f){
   const inStone = (x, y) => { for (let i = 0; i < stones.length; i++) { const s = stones[i], m = Math.max(s.rx, s.ry) * 1.1; if (Math.abs(x - s.x) < m && Math.abs(y - s.y) < m && rOf(s, i, x, y) < 1.02) return true; } return false; };
   const prof = u => { const v = (u / RAKE + .5) * TEETH; return -Math.cos((v - Math.floor(v) - .5) * 6.2832) * -1 * .5 - .08; }; // low in the middle of each tooth's groove
   const put = (ix, iy, h, m) => { if (ix < 0 || iy < 0 || ix >= fw || iy >= fh) return; const k = iy * fw + ix; F[k] += (h - F[k]) * m; };
+  const texture = () => {
+    gl = GLH.gl; if (tex) gl.deleteTexture(tex); tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.R16F, fw, fh);
+    for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
+    mark(0, 0, fw, fh);
+  };
   const make = () => {
     const [W, H] = App.css; const H2 = Math.max(H, Math.min(1400, window.screen ? screen.height : 0)); if (F && W === cw && H2 <= chh) return; const old = F && W === cw ? [F, fw, fh] : null;
     cw = W; chh = H2; sc = Math.min(1.5, 1500 / Math.max(W, H2)); fw = Math.round(W * sc); fh = Math.round(H2 * sc); F = new Float32Array(fw * fh); if (old) F.set(old[0].subarray(0, Math.min(F.length, old[0].length)));
-    gl = GLH.gl; if (tex) gl.deleteTexture(tex); tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.R16F, fw, fh);
-    for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
+    texture();
     const u = Math.min(W, H * .62); stones = [[.70, .30, .150, .115], [.255, .60, .105, .125], [.41, .665, .055, .045], [.84, .385, .045, .038]].map(([x, y, a, b]) => ({ x: x * W, y: y * H, rx: a * u, ry: b * u })); if (W > H) stones = [[.68, .40, .150, .115], [.27, .62, .105, .125], [.27 + .155 * u / W, .70, .055, .045], [.68 + .2 * u / W, .52, .045, .038]].map(([x, y, a, b]) => ({ x: x * W, y: y * H, rx: a * u, ry: b * u }));
     if (!old) { first(); } mark(0, 0, fw, fh);
   };
@@ -112,7 +116,7 @@ vec3 scene(vec2 f){
       p.int('Sa', 0); p.set('Sz', cw, chh, fw, fh); p.arr('St', '4', St); p.arr('Pe', '4', Pe); p.set('Wv', front, wetY, wet, wave ? wave.w : 0);
     },
     settle() { make(); petals = [[.12, .56], [.83, .62], [.55, .52]].map(([x, y], i) => ({ x: x * cw, y: y * App.css[1], z: 0, a: i * 2.1, v: 1, age: 0 })); },
-    lost() { tex = null; const f = F, w = cw; cw = 0; F = null; make(); },
+    lost() { tex = null; if (F) texture(); }, // the drawing itself lives in F, so it survives
     rough() { let s = 0; for (let i = 0; i < F.length; i += 7) s += Math.abs(F[i]); return s / F.length * 7; }, get stones() { return stones; }, get front() { return front; }
   };
   return me;
