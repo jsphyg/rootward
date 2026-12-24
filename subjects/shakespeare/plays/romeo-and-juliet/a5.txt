@@ -11,6 +11,7 @@ p|bosom's lord|His heart, the king who sits in his chest.
 j|found me dead|He tells it as a good dream. In 1.4 he had a bad one, and Mercutio laughed at him for believing it. Now he believes the good one.
 t|shadows|Dreams, pictures.
 o|flattering|Pleasing, and maybe not true.
+o|unaccustom’d|Unusual.
 @ 2-4
 > Balthasar comes in, dressed for riding.
 > Romeo: News from Verona! Hello, Balthasar! Have you got any letters from the friar? How's my wife? Is my father well? How's my Juliet? I'm asking that twice, because nothing can be wrong if she's well.
@@ -31,6 +32,9 @@ o|import|Suggest.
 o|misadventure|Disaster. The Chorus used that word too.
 o|post-horses|Fast hired horses.
 w|no letters to me from the friar|He asks twice. The answer to everything is in that letter.
+w|Is it even so?|"Is that true?" It's as quiet as anything in the play.
+w|hence to-night|"I'm leaving here tonight."
+o|deceived|Mistaken.
 ?|What's different about him?|Compare him with 3.3, where he rolled on the floor and cried over good news. This is the worst news in the world, and he says seven words. He's stopped performing. He's also stopped listening.
 @ 9:2-16
 > Well, Juliet, I'll lie beside you tonight. How shall I do it? Oh, how fast bad ideas come to a desperate man! I remember a man who sells medicines, somewhere near here. I noticed him the other day, in torn clothes, with bushy eyebrows, sorting plants. He looked half starved. Being poor had worn him down to the bone. In his sad little shop there was a tortoise hanging up, a stuffed alligator, and the skins of some ugly fish. On the shelves there were a few empty boxes, clay pots, old seeds, bits of string and dried rose petals, spread out thinly to look like more.
@@ -43,6 +47,10 @@ b|An alligator stuff'd|Shops like this hung up strange animals to look impressiv
 w|beggarly account|"A miserably small number."
 o|bladders|Animal bladders, used as containers.
 j|to make up a show|He's in the worst moment of his life, and he remembers every sad little thing on those shelves. Grief can make you see like that.
+w|I will lie with thee|"I'll lie beside you."
+p|O mischief, thou art swift|Evil's a fast runner, and it gets to desperate people first.
+o|musty|Stale, damp.
+?|Why does he spend so long on the shop?|He's planning to die, and he's thinking about a stuffed alligator and some old string. It's strange, and it's true to life. Your mind grabs small things when the big one's too much. It also makes you see the man who'll take the money.
 @ 9:17-25
 > I saw how poor he was, and I said to myself: "If someone needed poison, and in Mantua they put you to death for selling it, this poor wretch would sell it to him." I thought of it before I needed it, and now this poor man has to sell it to me. I think that this is the house. It's a holiday, so the shop's shut. Hey! Apothecary!
 o|penury|Great poverty.
@@ -61,6 +69,9 @@ o|soon-speeding gear|Fast-working stuff.
 p|hasty powder|Gunpowder, for the third time. In 2.6 the friar said that wild joys end "like fire and powder".
 t|mortal|Deadly.
 t|utters|Sells.
+w|make thee rich|"No law will help a poor man."
+o|famine|Starvation.
+p|trunk|Body.
 @ 15-18
 > Apothecary: My poverty says yes. My conscience doesn't.
 > Romeo: Then I'm paying your poverty, and not your conscience.
@@ -72,6 +83,7 @@ o|compounds|Mixtures.
 p|I sell thee poison|Money kills more people than poison does. It's a grown-up thought, and he's found it a day too late.
 o|cordial|Medicine that's good for the heart.
 ?|What would you say to Romeo here?|"Wait." Ask who told you. Ask the friar why he didn't write. He's been grieving for about five minutes. Nobody's there to say it, because he's sent his only friend away to hire horses.
+?|Who's the real criminal in this scene?|The seller breaks the law because he's starving. The buyer breaks it because he's rich enough to pay forty gold coins. Romeo sees that, for a moment, and it makes him bigger than the boy who cried on the friar's floor.
 EXPLAIN|Romeo's servant saw the funeral, so he rides to Mantua and tells Romeo that Juliet is dead. He doesn't know about the friar's plan. Romeo buys poison from a poor man who sells medicines, and he sets out for her tomb to die beside her.
 
 == 5.2
@@ -91,6 +103,8 @@ b|searchers of the town|Officials who looked for people with the plague.
 o|pestilence|The plague. When someone had it, the whole house was locked up with everyone inside. Shakespeare's audience had seen that happen on their own streets.
 w|stay'd|Stopped.
 b|visiting the sick|Mercutio said "a plague on both your houses". Here it is. A real plague is what finishes them.
+w|if his mind be writ|"If he's written down what he thinks."
+?|Could the friar have sent it another way?|He could have sent Balthasar, as he'd promised Romeo. Then the servant would have known the truth. He sent another friar instead, and we never find out why. It's the kind of small thing that you only see afterward.
 @ 5-7
 > Friar Laurence: So who took my letter to Romeo?
 > Friar John: I couldn't send it. Here it is. I couldn't even find anyone to bring it back to you, they were all so scared of catching it.
@@ -100,6 +114,7 @@ t|nice|Trivial.
 o|full of charge|Full of important matters.
 t|dear import|Great importance.
 o|iron crow|A crowbar.
+o|infection|Catching the disease.
 @ 8-9
 > Friar John: Brother, I'll go and get it.
 > Friar Laurence: Now I have to go to the tomb alone. Juliet will wake up in less than three hours. She'll be angry with me because Romeo hasn't heard about any of this. But I'll write to Mantua again, and hide her here until he comes. Poor living body, shut up in a dead man's tomb!
@@ -129,7 +144,9 @@ o|canopy|A cloth roof over a bed.
 o|obsequies|Funeral ceremonies.
 o|strew|Scatter.
 p|muffle me|Wrap me up, hide me.
+p|tears distill’d by moans|Tears squeezed out by crying, like perfume.
 ?|What do you think of Paris now?|He's come alone, at night, with flowers, and nobody's watching. So he does have real feelings for her. He's one of the people in this story who never did anything wrong, and never got told the truth.
+?|How is this like the start of the play?|There's a young man in the dark, sad about a girl who can't love him back, saying it in rhyme. That was Romeo with Rosaline. Paris is what Romeo used to be.
 @ 4-6
 > Romeo and Balthasar come in with a torch and tools.
 > Romeo: Give me the pickax and the iron bar. Take this letter, and give it to my father early in the morning. Give me the light. On your life, whatever you hear or see, stay away and don't disturb me. I'm going down into this grave partly to see my lady's face, but mainly to take a valuable ring from her finger. I need it for something important. So go. But if you're suspicious and come back to see what I'm doing, I swear I'll tear you to pieces and scatter you over this hungry graveyard. The night's wild, and so am I, wilder than hungry tigers or the roaring sea.
@@ -140,6 +157,8 @@ t|dear employment|Important business.
 t|jealous|Suspicious.
 o|inexorable|That can't be stopped.
 p|hungry churchyard|The graveyard's a mouth that eats people.
+p|bed of death|A bed and a grave, once more.
+o|pry|Spy, look in.
 ?|Would he really hurt Balthasar?|Probably not. He's trying to scare him away so that nobody will stop him. A minute later he gives him money and says "live, and be prosperous". The kindness is the real Romeo.
 @ 7-9
 > Romeo: Then you're a real friend. Take this money. Live, and be happy. Goodbye, my good friend.
@@ -156,6 +175,10 @@ o|apprehend|Arrest.
 o|unhallow'd|Unholy.
 j|thou must die|Paris means it as a threat. Romeo agrees with him.
 t|youth|Young man. Romeo's hardly older. He sounds about a hundred.
+w|think upon these gone|"Think about these dead people."
+o|affright|Frighten.
+w|By urging me to fury|"By making me furious."
+?|Whose fault is Paris's death?|Romeo begs him three times to go. Paris thinks that he's protecting Juliet's body from a criminal. Both of them are trying to do right by the same girl, and neither knows that the other loved her.
 @ 12-15
 > Paris: I don't care what you beg. I'm arresting you as a criminal.
 > Romeo: Do you want to make me angry? Then here, boy! (They fight.)
@@ -164,6 +187,7 @@ t|youth|Young man. Romeo's hardly older. He sounds about a hundred.
 o|conjurations|Serious requests.
 o|felon|Criminal.
 o|the watch|The night guards, the police of the time.
+w|have at thee|"Here I come, then!" The servants shouted the same thing in 1.1.
 @ 16:0-13
 > Romeo: I will. Let me look at this face. It's Mercutio's relative, Count Paris! What did my servant say when we were riding, and I was too upset to listen? I think he told me that Paris was going to marry Juliet. Did he say that? Or did I dream it? Or am I mad, and only thought so because he was talking about Juliet? Oh, give me your hand. You're in the same book of bad luck as I am. I'll bury you in a fine grave. A grave? No, a tower full of light, because Juliet's lying here, and her beauty makes this tomb as bright as a palace at a party. Lie there, dead man, buried by another dead man.
 o|peruse|Look at carefully.
@@ -172,6 +196,8 @@ p|sour misfortune's book|A list of unlucky people, with both their names on it.
 t|lantern|A tower with windows all round, which lets in the light.
 p|feasting presence|The room where a king holds a feast. He met her at a party, she lit it up, and she's lighting up this one.
 o|interr'd|Buried. The second dead man is Romeo himself.
+w|attend him|"Listen to him."
+o|triumphant grave|A splendid grave.
 @ 16:14-26
 > People are often cheerful just before they die. Nurses call it the lightning before death. How can I call this lightning? Oh, my love! My wife! Death has sucked the honey out of your breath, but he hasn't had any power over your beauty yet. He hasn't beaten you. Your lips and cheeks are still red, and Death hasn't put up his white flag there. Tybalt, are you lying there in your bloody sheet? What better favor can I do you than to kill the man who killed you, with the same hand?
 b|lightning before death|A dying person sometimes gets better for a moment before the end. It's also "lightening", as in feeling light.
@@ -179,6 +205,7 @@ p|beauty's ensign|A flag, as if Death were an army that hasn't yet taken the cas
 w|crimson in thy lips|She's red because the drug's wearing off and her blood is moving again. He's looking straight at the proof that she's alive, and he doesn't understand it.
 o|in twain|In two.
 o|sunder|Cut off.
+t|favour|Kindness.
 ?|How long does he miss her by?|Minutes. The whole speech lasts about three. The friar's already in the graveyard, tripping over stones. In many old versions of the story she wakes up while he's still alive. Shakespeare left it so that they miss each other.
 @ 16:27-38
 > Forgive me, cousin! Oh, dear Juliet, why are you still so beautiful? Should I believe that Death himself is in love with you, and keeps you here in the dark to be his lover? In case that's true, I'll stay with you. I'll never leave this palace of dim night again. I'll stay here with the worms, who are your maids now. Here I'll rest forever, and shake the weight of the unlucky stars off my tired body. Eyes, look for the last time!
@@ -188,6 +215,8 @@ o|amorous|In love.
 o|paramour|Lover.
 p|set up my everlasting rest|"Stay here forever." The nurse used the same card-player's phrase, "set up his rest", over Juliet's bed. It means to bet everything that you have.
 p|yoke of inauspicious stars|A yoke is the heavy wooden bar on an ox's neck. "Inauspicious" means unlucky. These are the "star-cross'd lovers" of the first speech.
+w|look your last|"Look for the last time."
+?|How does he talk about death?|As if Death were another man who wants her. Her father said the same in 4.5, and she said it herself in 3.2. Romeo's jealous. He's going to stay and guard her, for ever.
 @ 16:39-17:*
 > Arms, take your last hug! Lips, the doors of breath, sign this deal with Death, which has no end, with a kiss. Come, bitter guide. You desperate captain, now crash this tired, seasick ship into the rocks! Here's to my love! (He drinks.) That man told the truth. It works quickly. I die with a kiss. (He dies.)
 > Friar Laurence comes in at the other end of the graveyard, with a lantern and tools.
@@ -196,6 +225,8 @@ o|engrossing|Greedy, buying up everything.
 t|conduct|Guide. He's talking to the drink.
 p|sea-sick weary bark|His body is a worn-out ship. In 1.4 he let someone else steer it.
 j|Here's to my love!|He drinks a toast, exactly as she did in 4.3.
+t|righteous|Lawful, holy.
+?|Is this a brave way to die, or a waste?|He sounds calm and grand, and the lines are some of the most beautiful that Shakespeare wrote. And she's breathing beside him. Try to hear both at once. The poetry's lovely, and he's making a terrible mistake.
 @ 18-29
 > Friar Laurence: Saint Francis help me! How many times have I tripped over graves tonight? Who's there?
 > Balthasar: A friend, and someone who knows you well.
@@ -214,6 +245,8 @@ j|stumbled at graves|"They stumble that run fast." That was his own advice in 2.
 o|grubs|Worms.
 o|discern|See, make out.
 j|I dreamt my master|It wasn't a dream. He half saw it, and he's too scared to say so.
+o|vainly|For nothing.
+o|menace|Threaten.
 @ 30-31
 > Friar Laurence: Romeo! Oh no, whose blood is this on the stone doorway? What are these bloody swords doing here, in this peaceful place? (He goes into the tomb.) Romeo! Oh, he's pale! Who else? What, Paris too, covered in blood? What a cruel hour did this! She's moving. (Juliet wakes up.)
 > Juliet: Oh, friar, you're here to comfort me! Where's my husband? I remember where I'm supposed to be, and here I am. Where's my Romeo?
@@ -222,6 +255,9 @@ o|masterless|Without owners, dropped.
 t|unkind|Cruel, and also unnatural.
 t|comfortable|Who brings comfort.
 w|there I am|She's calm. She thinks that the plan has worked.
+o|discolour’d|Stained with blood.
+t|lamentable chance|Terrible accident.
+w|steep’d in blood|"Soaked in blood."
 @ 32-33
 > Friar Laurence: I hear a noise. Lady, come out of that nest of death. A power that's greater than ours has ruined our plans. Come away. Your husband's lying there dead, and Paris too. Come, I'll find a place for you with some nuns. Don't stay to ask questions, the guards are coming. Come on, Juliet. I don't dare to stay any longer.
 > Juliet: Go, then. I won't come. (The friar runs.) What's this? A cup in my love's hand? I see. It was poison, and he died too soon. Oh, you selfish thing, you drank it all, and you didn't leave a friendly drop for me? I'll kiss your lips. Maybe there's still some poison on them. (She kisses him.) Your lips are warm.
@@ -233,7 +269,9 @@ t|churl|Rude, stingy person. She says it lovingly.
 o|Haply|Perhaps.
 o|restorative|A medicine that brings you back to life. She means the kiss.
 w|Thy lips are warm|Four short words. That's how close it was.
+t|contradict|Go against.
 ?|Why does the friar run away?|He's scared of being caught. He leaves a thirteen-year-old girl alone with her dead husband. He's been kind and clever all through the play, and at the one moment when she needs him to be brave, he isn't. The nurse left her, her parents left her, and now he does.
+?|What's he offering her?|To hide her in a convent for the rest of her life, so that nobody will find out what he did. He has just told her in half a line that her husband's dead. She has about twenty seconds to take it in.
 @ 34-35
 > Watchman: (outside) Show us, boy. Which way?
 > Juliet: A noise? Then I'll be quick. Oh, lucky knife! This is where you belong. (She stabs herself.) Rust there, and let me die. (She falls on Romeo's body and dies.)
@@ -268,6 +306,9 @@ t|circumstance|Details.
 o|Sovereign|My lord, my ruler.
 p|his house|The knife's home, its case.
 w|dead before|"She was already dead." They have to lose her twice.
+o|shriek abroad|Scream in the streets.
+w|startles in our ears|"Gives us such a fright."
+?|What do her parents see?|They buried her two days ago. Now she's warm, and there's blood. Nobody can explain it to them. Capulet notices whose knife it is before anything else.
 @ 55-60
 > Lady Capulet: This sight is like a bell that calls me to my grave.
 > Montague comes in with others.
@@ -279,6 +320,7 @@ w|my old age|She's about twenty-eight. It's how this has made her feel.
 w|my wife is dead|In 1.1 she spoke only twice, and once it was to say how glad she was that he wasn't in the fight.
 t|untaught|Rude, never taught manners.
 w|press before thy father|Children should die after their parents. He says it as if he were scolding a boy at the dinner table.
+o|liege|Lord.
 @ 61-63
 > Prince: Stop your crying for a moment, until we've cleared this up and found out how it began. Then I'll lead you all in mourning, even to death. Until then, be patient. Bring me the people we suspect.
 > Friar Laurence: I'm the one you should suspect most, because of the time and the place, though I'm the least able to do it. I'm standing here to accuse myself and to excuse myself.
@@ -288,6 +330,8 @@ o|ambiguities|Things that aren't clear.
 p|their spring, their head|Where a river starts.
 o|direful|Terrible.
 o|impeach and purge|Accuse, and clear of blame.
+t|mischance|Bad luck.
+o|parties of suspicion|The people we suspect.
 @ 64:0-20
 > Friar Laurence: I'll be short, because I haven't got long to live. Romeo, who's dead there, was Juliet's husband, and she was his faithful wife. I married them. Their secret wedding was on the day that Tybalt died, and his death got the new husband banished. It was Romeo, not Tybalt, whom Juliet was crying for. You wanted to cure her sadness, so you were going to force her to marry Count Paris. She came to me, wild with despair, and told me to find a way out, or she'd kill herself there and then. So I gave her a drug to make her sleep, and it worked. It made her look dead. Meanwhile I wrote to Romeo to come here tonight and help me take her out of this grave, when the drug wore off.
 j|I will be brief|He isn't. It takes him forty lines, and we know every bit of it already. Many productions cut it.
@@ -296,6 +340,10 @@ o|Betroth'd|Promised in marriage.
 o|perforce|By force.
 o|tutor'd by my art|Taught by my knowledge of plants.
 t|form|Appearance.
+p|siege of grief|Sadness attacking her, like an army round a town.
+w|short date of breath|"The short time that I've got left to live."
+o|potion|A drink that works like magic.
+p|borrow’d grave|A grave that she was only using for a while.
 @ 64:21-40
 > But Friar John, who was carrying my letter, was held up by accident, and last night he gave it back to me. So at the hour when she was going to wake up, I came all alone to take her out of the tomb. I meant to hide her in my cell until I could send for Romeo. But when I came, a few minutes before she woke up, Paris and faithful Romeo were already dead. She woke up, and I begged her to come out and to bear what heaven had done. But then a noise scared me away, and she was too desperate to come with me. It seems that she killed herself. That's all I know. Her nurse knows about the marriage. If any of this went wrong through my fault, let me be put to death, a little before my time.
 o|prefixed|Arranged.
@@ -303,6 +351,8 @@ o|closely|Secretly.
 o|privy|In on the secret.
 o|Miscarried|Went wrong.
 o|rigour|Harshness.
+o|entreated|Begged.
+w|did violence on herself|"Killed herself."
 ?|Is it an honest confession?|Mostly. He says that he married them, and he offers his life. He also says "a noise did scare me", in the middle of a long sentence, and hopes that nobody will ask about it.
 @ 65-68
 > Prince: We've always known you as a holy man. Where's Romeo's servant? What can he tell us?
@@ -311,6 +361,7 @@ o|rigour|Harshness.
 > Page: He came with flowers to put on his lady's grave. He told me to stand back, and I did. Then someone came with a light to open the tomb, and soon my master drew his sword on him, and I ran to call the guards.
 o|in post|In a hurry, on fast horses.
 w|what made your master|"What was your master doing?"
+w|raised the watch|"Called the guards."
 @ 69
 > Prince: This letter shows that the friar's telling the truth about their love and the news of her death. Romeo writes that he bought poison from a poor man, and came to this tomb to die and lie beside Juliet. Where are these enemies? Capulet! Montague! Look at how you've been punished for your hatred. Heaven has found a way to kill your happiness with love. And I closed my eyes to your fighting, and I've lost two of my own family. We've all been punished.
 o|scourge|A whip, a punishment.
@@ -318,6 +369,8 @@ t|winking at|Closing my eyes to.
 o|brace|Pair. He means Mercutio and Paris.
 w|kill your joys with love|"Your joys" are their children. They used hatred, and heaven used love to punish them.
 j|all are punish'd|He doesn't leave himself out.
+w|doth make good|"Proves."
+t|discords|Quarrels.
 ?|What does the Prince mean by "heaven"?|He thinks that God used the children's love to punish their parents' hate. You don't have to agree. You could also say that a lot of people made small mistakes, and that it was nobody's plan at all. The play lets you choose.
 @ 70-73
 > Capulet: Oh, brother Montague, give me your hand. This is my daughter's wedding gift from your family. I can't ask for anything more.
@@ -332,4 +385,5 @@ o|glooming|Dark, gloomy.
 p|will not show his head|No light at the end. She was the sun.
 ?|Is it a happy ending?|The Chorus promised two things: they'd die, and the fighting would stop. Both have happened. The fathers shake hands and compete over statues, and it's all much too late. Look at what it cost: Mercutio, Tybalt, Paris, Lady Montague, Romeo and Juliet. Nobody ever does say what the quarrel was about.
 ?|Is this a good way to be sorry?|It's generous, and it's also two rich men seeing who can spend more. Some people find it moving, and some think that they still haven't learned anything. Juliet said that only beggars can count what they're worth.
+?|What are they giving each other?|A handshake, and then statues. The marriage that would have joined these families was real, and it happened, and they never knew until now. They're having the wedding talk that fathers have, over two bodies.
 EXPLAIN|Romeo goes to the tomb, kills Paris, who tries to stop him, and takes poison beside Juliet. A few minutes later she wakes up, finds him dead, and kills herself with his knife. The friar explains everything, and the two fathers finally make peace over the bodies of their children.

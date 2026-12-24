@@ -1,0 +1,258 @@
+{
+ "title": "A Midsummer Night's Dream",
+ "slug": "a-midsummer-nights-dream",
+ "fix": [
+  [
+   "1.1",
+   32,
+   0,
+   "true lovers have ever cross’d",
+   "true lovers have been ever cross’d"
+  ],
+  [
+   "3.2",
+   106,
+   1,
+   "o plainer ground",
+   "To plainer ground"
+  ]
+ ],
+ "sp": [
+  [
+   "2.1",
+   40,
+   "Oberon"
+  ],
+  [
+   "2.2",
+   3,
+   "Fairies"
+  ],
+  [
+   "3.2",
+   3,
+   "Oberon"
+  ],
+  [
+   "5.1",
+   6,
+   "Theseus"
+  ],
+  [
+   "5.1",
+   111,
+   "Theseus"
+  ]
+ ],
+ "names": [
+  "Pyramus",
+  "Thisby",
+  "Fairies",
+  "Fairy",
+  "Hermia and Lysander",
+  "Wall",
+  "Lion",
+  "Moonshine"
+ ],
+ "titles": {
+  "1.1": "The course of true love",
+  "1.2": "Bottom wants every part",
+  "2.1": "A quarrel in fairyland",
+  "2.2": "The wrong pair of eyes",
+  "3.1": "A rehearsal goes wrong",
+  "3.2": "Everyone chases everyone",
+  "4.1": "Waking up",
+  "4.2": "Where’s Bottom?",
+  "5.1": "The play at last"
+ },
+ "src": "a-midsummer-nights-dream",
+ "pitch": "Four young people run away into a wood at night, and a fairy with a magic flower gets the wrong one. It’s the easiest Shakespeare play to enjoy, and one of the funniest.",
+ "ask": "Why is Helena so angry?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“true lovers have been ever cross’d” (1.1)",
+  "“To plainer ground” (3.2)"
+ ],
+ "words": [
+  [
+   "wherefore",
+   "why (not “where”)"
+  ],
+  [
+   "anon, straight, presently",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "stay",
+   "wait"
+  ],
+  [
+   "fond",
+   "foolish"
+  ],
+  [
+   "mad",
+   "crazy, not angry"
+  ],
+  [
+   "fair",
+   "beautiful, or blonde"
+  ],
+  [
+   "fancy",
+   "love, or imagination"
+  ],
+  [
+   "dote",
+   "to be madly in love, in a silly way"
+  ],
+  [
+   "sport",
+   "fun, games"
+  ],
+  [
+   "shadow",
+   "a spirit, an actor or something that isn’t real"
+  ],
+  [
+   "eyes",
+   "count how many times you see this word"
+  ],
+  [
+   "fret",
+   "to worry or be angry"
+  ],
+  [
+   "spite",
+   "a cruel thing to do"
+  ],
+  [
+   "sprite",
+   "a spirit"
+  ],
+  [
+   "wood",
+   "a forest, and also “mad”"
+  ],
+  [
+   "weeds",
+   "clothes"
+  ],
+  [
+   "mortal",
+   "a human, someone who dies"
+  ],
+  [
+   "yon, yonder",
+   "over there"
+  ],
+  [
+   "durst",
+   "dared"
+  ],
+  [
+   "methinks",
+   "it seems to me"
+  ]
+ ],
+ "who": [
+  [
+   "Hermia",
+   "HER-mee-uh",
+   "Small, dark and fierce. She loves Lysander."
+  ],
+  [
+   "Lysander",
+   "lie-SAN-der",
+   "He loves Hermia."
+  ],
+  [
+   "Demetrius",
+   "dih-MEE-tree-us",
+   "Hermia’s father wants him to marry her. He used to love Helena."
+  ],
+  [
+   "Helena",
+   "HEL-en-uh",
+   "Tall and fair, and unsure of herself. She loves Demetrius."
+  ],
+  [
+   "Egeus",
+   "ee-JEE-us",
+   "Hermia’s father. He’s always angry."
+  ],
+  [
+   "Theseus",
+   "THEE-see-us",
+   "The duke of Athens. He’s getting married in four days."
+  ],
+  [
+   "Hippolyta",
+   "hih-POL-ih-tuh",
+   "The queen of the Amazons, a nation of women fighters. Theseus beat her in a war."
+  ],
+  [
+   "Oberon",
+   "OH-buh-ron",
+   "The king of the fairies."
+  ],
+  [
+   "Titania",
+   "tih-TAH-nee-uh",
+   "The queen of the fairies."
+  ],
+  [
+   "Puck, or Robin Goodfellow",
+   "",
+   "Oberon’s servant. He loves playing tricks on people."
+  ],
+  [
+   "Peaseblossom, Cobweb, Moth and Mustardseed",
+   "",
+   "Titania’s fairies."
+  ],
+  [
+   "Nick Bottom",
+   "",
+   "A weaver. He plays Pyramus, and he’d like to play everybody else."
+  ],
+  [
+   "Peter Quince",
+   "",
+   "A carpenter. He’s in charge of the play."
+  ],
+  [
+   "Francis Flute",
+   "",
+   "He mends bellows, and he has to play the girl, Thisbe (THIZ-bee)."
+  ],
+  [
+   "Tom Snout",
+   "",
+   "A tinker, who mends pots. He plays a wall."
+  ],
+  [
+   "Snug",
+   "",
+   "A joiner, who makes furniture. He plays the lion."
+  ],
+  [
+   "Robin Starveling",
+   "",
+   "A tailor. He plays the moonlight."
+  ],
+  [
+   "Philostrate",
+   "FILL-oh-strayt",
+   "He’s in charge of the duke’s entertainment."
+  ]
+ ]
+}

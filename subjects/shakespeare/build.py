@@ -53,7 +53,7 @@ def act(a):
         marks=[]
         for idx,(k,ph,b,u) in enumerate(notes):
             if idx in used: continue
-            m=re.search(r'(?<![\w])'+re.escape(ph)+r'(?![\w])',text)
+            m=re.search(r'(?<![\w])'+(f'[{ph[0].upper()}{ph[0].lower()}]'+re.escape(ph[1:]) if ph[0].isalpha() else re.escape(ph))+r'(?![\w])',text)
             if m: marks.append((m.start(),m.end(),idx))
         marks.sort()
         for x,y in zip(marks,marks[1:]):
@@ -61,7 +61,7 @@ def act(a):
         marks=[m for i,m in enumerate(marks) if not any(m[0]<n[1] for n in marks[:i])]
         out='';pos=0
         for x,y,idx in marks:
-            used.add(idx);k,ph,bd,u=notes[idx];NOTES.append({'k':k,'p':ph,'b':bd,'u':u});ALL.append((sid,k,ph,bd,u))
+            used.add(idx);k,ph,bd,u=notes[idx];NOTES.append({'k':k,'p':text[x:y],'b':bd,'u':u});ALL.append((sid,k,ph,bd,u))
             out+=E(text[pos:x])+f'<span class="n k-{k}" role="button" tabindex="0" data-n="{len(NOTES)-1}">{E(text[x:y])}</span>';pos=y
         return (out+E(text[pos:])).replace('[','<i class="sd">').replace(']','</i>')
     for sc in scenes:
