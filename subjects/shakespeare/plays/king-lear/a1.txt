@@ -1,0 +1,983 @@
+== 1.1
+WHERE|a|King Lear’s palace
+WHO|Lear, the king of Britain, who's over eighty. His three daughters: Goneril and Regan, who are married, and Cordelia, the youngest, who isn't. The Earl of Kent and the Earl of Gloucester, two old noblemen. Edmund, Gloucester's son. The king of France and the Duke of Burgundy, who both want to marry Cordelia.
+WANT|Lear wants to stop working without stopping being the king, and he wants his daughters to say how much they love him.
+BEFORE|It's Britain, long ago, before there were any Christians there. The old king's decided to retire, and to cut up the country between his three daughters. Everybody already knows more or less who's getting what.
+@ 0-7
+> Kent, Gloucester and Edmund come in.
+> Kent: I thought that the king liked the Duke of Albany better than the Duke of Cornwall.
+> Gloucester: It always seemed that way to us. But now that he's dividing up the kingdom, you can't tell which duke he values most. The shares are so carefully weighed that neither of them could look at the other's and want to swap.
+> Kent: Isn't this your son, my lord?
+> Gloucester: I've paid for him to be brought up, sir. I've blushed so many times when I admitted that he was mine that I've got a face like brass by now.
+> Kent: I can't conceive what you mean.
+> Gloucester: Well, sir, this young fellow's mother could conceive. And after that she grew a round belly, and she had a son for her cradle, sir, before she had a husband for her bed. Can you smell something wrong?
+> Kent: I can't wish that you hadn't done it, when it turned out this handsome.
+t|affected|Liked.
+b|Albany|The Duke of Albany is Goneril's husband. Albany's an old name for Scotland.
+b|Cornwall|The Duke of Cornwall is Regan's husband. Cornwall's the far southwest of England.
+o|equalities|Equal shares.
+o|curiosity|Looking closely, being picky.
+o|moiety|Share.
+t|breeding|Bringing up, education.
+t|at my charge|At my expense.
+o|brazed|Hardened, like brass.
+j|conceive you|Kent means "understand you". Gloucester takes it as "get pregnant".
+j|round-wombed|He's telling a rude joke about his son's mother, while the son's standing right there.
+t|ere|Before.
+t|fault|Something that he did wrong. It was also a hunting word, for when dogs lose the smell.
+t|issue|Result. It also means child.
+t|proper|Handsome.
+?|Why start with gossip?|We learn two things. The country's already been divided, so the big show that's coming next isn't a real contest. And Gloucester has a son from outside his marriage, and he makes jokes about it in front of him. This play has two fathers in it, and they both think that they know their children.
+?|How does Edmund feel?|He doesn't say. He stands there and he's polite. But he's just heard his father say that he used to be embarrassed by him, and tell a dirty joke about his mother. Remember his face here, when you hear him on his own in the next scene.
+@ 8-14
+> Gloucester: But I've got a legal son too, sir, about a year older than this one, and I don't love him any more than this one. This rascal came into the world a bit cheekily, before anybody had sent for him. But his mother was pretty, and it was good fun making him, and I've got to admit that the bastard's mine. Do you know who this noble gentleman is, Edmund?
+> Edmund: No, my lord.
+> Gloucester: It's the Earl of Kent. From now on, remember him as my honorable friend.
+> Edmund: I'm at your service, my lord.
+> Kent: I'm sure I'll love you, and I hope that I get to know you better.
+> Edmund: Sir, I'll work hard to deserve it.
+> Gloucester: He's been away for nine years, and he's going away again. The king's coming.
+b|by order of law|Born inside a marriage. That son's called Edgar. By law he'll get everything: the title, the house and the land.
+t|account|Opinion. Gloucester says that he loves them both the same.
+o|knave|Rascal. He's saying it fondly.
+o|saucily|Cheekily.
+t|fair|Pretty.
+j|good sport at his making|"We had fun." Kent must be wondering where to look.
+o|whoreson|"Son of a whore." You could say it to a friend as a joke, but here it's also literally what he's calling him.
+o|sue|Ask, beg.
+t|study deserving|Work to deserve it.
+t|out|Away, abroad.
+j|away he shall again|He tells Kent this, not Edmund. It might be the first that Edmund's heard of it.
+@ 15-19
+> A trumpet sounds. King Lear comes in, with Cornwall, Albany, Goneril, Regan, Cordelia and servants.
+> King Lear: Gloucester, go and look after the lords of France and Burgundy.
+> Gloucester: I will, your majesty. (Gloucester and Edmund go.)
+> King Lear: Meanwhile, I'll tell you the plan that I've been keeping quiet. Give me that map. You should know that I've divided my kingdom into three. I've firmly decided to shake all the work and worry off my old shoulders, and to give them to somebody younger and stronger, while I crawl toward death with nothing to carry. My son Cornwall, and you, my son Albany, whom I love just as much: I'm determined to announce now what each of my daughters will get, so that nobody fights over it later. The princes of France and Burgundy are great rivals for my youngest daughter's love. They've been staying at my court for a long time, courting her, and they'll get their answer today. Tell me, my daughters, since I'm about to take off all of it, ruling, owning land, the worries of government: which of you should I say loves me most? Then I can give the biggest gift where love and merit both ask for it. Goneril, you're the oldest. Speak first.
+t|Attend|Look after.
+o|liege|Lord, king.
+t|we shall express|Kings say "we" when they mean "I".
+t|darker purpose|Secret plan. He doesn't mean anything evil.
+t|fast intent|Firm plan.
+o|Conferring|Giving.
+p|crawl toward death|Like a baby. He's imagining a nice, slow, easy old age, with somebody else doing everything.
+t|Our son of Cornwall|His son-in-law.
+t|constant will|Firm wish.
+t|publish|Announce.
+o|dowers|The land and money that a bride brings with her.
+o|amorous sojourn|Stay for love.
+o|divest|Take off, like clothes.
+b|Interest of territory|Owning land.
+p|our largest bounty|He's making love into a competition with a prize.
+t|nature|Natural love, here a child's love for a parent. It's one of the biggest words in this play.
+t|challenge|Claim.
+?|What's so wrong with this plan?|Two things. First, he's cutting a country into pieces, and Shakespeare's audience knew that countries like that end up in civil war. Second, he's asking his children to say how much they love him, out loud, in public, for land. Whoever's the best at talking wins. You can't measure love like that, and only somebody who's been flattered his whole life would think that you could.
+?|Is it a real contest?|No. The map's already drawn. Kent and Gloucester said that the shares were weighed. He gives Goneril hers before the others have even spoken. He just wants to hear the speeches. He thinks that it's going to be a lovely afternoon.
+@ 20-25
+> Goneril: Sir, I love you more than words can manage. You're dearer to me than my eyesight, or space, or freedom. You're beyond anything that you could put a price on, however rich or rare. You're worth no less than life itself, with grace, health, beauty and honor. I love you as much as any child ever loved, or any father ever found. It's a love that makes breath too poor and speech too weak. I love you beyond every kind of "so much".
+> Cordelia: (to herself) What will Cordelia do? Love him, and be quiet.
+> King Lear: You'll be the lady of all this land, from this line to this one, with its shady forests and rich plains, its full rivers and wide fields. It belongs to your children and Albany's, for ever. What does our second daughter say, our dearest Regan, the wife of Cornwall? Speak.
+> Regan: Sir, I'm made of the same metal as my sister, and I think that I'm worth the same. In my heart I find that she's described exactly how I love you. Only she doesn't go far enough. I say that I'm the enemy of every other joy that the senses can feel, and I'm only happy when I'm loving your dear highness.
+> Cordelia: (to herself) Then it's poor Cordelia! But no, I'm not poor, because I'm sure that my love's richer than my tongue.
+> King Lear: This big third of our beautiful kingdom belongs to you and your family for ever. It's just as large and valuable and pleasant as the one that I gave Goneril. Now, our joy, you're the last and the smallest, but not the least. The vineyards of France and the milk of Burgundy are fighting for your young love. What can you say to win a third that's richer than your sisters'? Speak.
+t|wield the matter|Handle it, carry it.
+j|Dearer than eye-sight|It sounds beautiful, and it doesn't mean anything. Keep hold of the word "eyesight", though. The play will come back to it.
+j|speech unable|She says that there aren't any words for it, and she says it in a great many words.
+j|I love you|What she doesn't mention is one single thing that he's ever done.
+b|Aside|She's talking to us. Nobody on the stage can hear.
+o|champains|Open plains.
+o|meads|Meadows.
+t|issue|Children.
+o|self-same metal|Same material. In those days "metal" and "mettle", which means spirit, were one word.
+t|prize me at her worth|Value me at the same price. She's talking about money already.
+j|she comes too short|"What she said, plus one." Lear doesn't notice that it's an auction.
+t|profess|Declare, claim.
+b|most precious square of sense|unsure Probably "the finest measure of feeling that there is". Nobody's certain what the "square" is.
+o|felicitate|Made happy.
+o|validity|Value.
+j|our joy|He's saved his favorite for last, like the best present.
+t|vines of France and milk of Burgundy|The two countries, by what they produce: wine and dairy.
+o|interess'd|Have a claim, be joined to.
+j|more opulent|He's just let it slip. She's supposed to get the best piece. So he has fixed the contest for her, and all that she's got to do is say something nice.
+?|Are the sisters lying?|Yes, though we can't be sure of that yet. Regan says that nothing in the world makes her happy except loving her father, and her husband's standing next to her. What gives it away is that it's all size and no detail. It's like a birthday card that you buy.
+@ 26-36
+> Cordelia: Nothing, my lord.
+> King Lear: Nothing!
+> Cordelia: Nothing.
+> King Lear: You'll get nothing for nothing. Speak again.
+> Cordelia: I'm unlucky. I can't lift my heart up into my mouth. I love your majesty as much as I'm supposed to, no more and no less.
+> King Lear: What, what, Cordelia! Fix your speech a bit, or you might spoil your chances.
+> Cordelia: My good lord, you're my father, you brought me up, you've loved me. I give you back what's right for that: I obey you, I love you, and I honor you most of all. Why do my sisters have husbands, if they say that they give you all of their love? When I get married, perhaps, the man who takes my hand will take half of my love with him, and half of my care and duty. I'll certainly never marry like my sisters, and love only my father.
+> King Lear: But do you mean this from your heart?
+> Cordelia: Yes, my good lord.
+> King Lear: So young, and so hard?
+> Cordelia: So young, my lord, and honest.
+j|Nothing, my lord|It's the most famous "nothing" in the English theater. She could mean "nothing that would win a prize". That isn't what he hears.
+b|Nothing will come of nothing|It was an old saying in philosophy. He's wrong about that. Everything in this play comes out of this nothing.
+p|heave|Lift something heavy. Her heart's too heavy to get up as far as her mouth.
+t|bond|Duty, what ties a child to a parent. It also means a contract, and it sounds cold.
+o|mar|Spoil.
+t|fortunes|Her future, and her money.
+o|begot|Fathered.
+o|bred|Brought up.
+j|Why have my sisters husbands|It's a very good question. She's caught them out, in front of everybody, using arithmetic.
+o|Haply|Perhaps.
+o|plight|Promise of marriage.
+j|Half my love|He's been measuring love like land. So she measures it back at him: half and half.
+o|untender|Hard, unkind.
+t|true|Honest, and also loyal. She means both.
+?|Why doesn't she just say it?|People have argued about that for four hundred years. She thinks that it would be a lie, because he's paying for it, and it would make her the same as her sisters. She's right. But she's also stubborn, and she's a lot like him. She could have said, "I love you, Dad, and I won't do this for land." She says that she loves him "according to my bond", which sounds like something off a form.
+?|Whose side should you be on?|You could play it either way. An old man asks for some kind words on his last day at work, and his favorite child embarrasses him in public. Or a bully demands to be flattered, and one person says no. Both of those are happening. What decides it is what each of them does next.
+@ 37-41
+> King Lear: All right, then. Your honesty can be your dowry! By the holy light of the sun, by the secrets of Hecate and the night, by all the power of the stars that make us live and die, here and now I stop being your father. We're not related. You don't have my blood. From now on, for ever, you're a stranger to my heart and to me. The savage Scythian, or a man who'd eat his own children to fill his belly, will get as much friendship and pity and help from me as you will, you who used to be my daughter.
+> Kent: My good lord...
+> King Lear: Quiet, Kent! Don't step between the dragon and his anger. I loved her most, and I was planning to rest in her kind care. (To Cordelia) Get out of my sight! As I hope to have peace in my grave, I'm taking her father's heart away from her! Call France. Is nobody moving? Call Burgundy. Cornwall and Albany, share this third too, along with what my two daughters have got. Let her pride find her a husband. She calls it being honest. I'm giving the two of you my power, my place, and all the grand things that go with being a king. I'll stay with each of you in turn, month by month, with a hundred knights, and you'll pay for them. I'll only keep the name of king, and the honors that go with it. The power, the money, and the running of everything else are yours, dear sons. To prove it, divide this crown between you. (He gives them the crown.)
+> Kent: King Lear, I've always honored you as my king, loved you as my father, followed you as my master, and remembered you in my prayers as my great protector...
+> King Lear: The bow's bent and ready. Get out of the way of the arrow.
+j|thy truth, then, be thy dower|He's taken her word "true" and thrown it back at her.
+b|Hecate|The goddess of witches and the night.
+t|operation of the orbs|Power of the stars and planets. People believed that they ran our lives.
+o|disclaim|Give up.
+o|Propinquity|Closeness, being related.
+b|Scythian|From a people near the Black Sea. The Greeks and Romans told horror stories about them.
+t|generation|Children.
+o|messes|Meals.
+o|gorge|Stuff.
+t|sometime|Former.
+p|the dragon and his wrath|He's proud of it. He thinks that his temper's something grand.
+t|set my rest|Bet everything, and also "settle down for my retirement".
+j|kind nursery|Nursing. This is what's underneath all of it. He wanted his favorite child to look after him when he was old.
+t|avoid|Leave.
+t|digest|Eat up, take in.
+o|invest|Dress. He's putting his power on them like a coat.
+o|Pre-eminence|Highest place.
+t|Ourself|I, the royal "we" again.
+b|an hundred knights|That's a hundred soldiers with horses and servants, turning up at your house and expecting dinner.
+t|additions|Titles, honors.
+o|sway|Power.
+j|This coronet part|One crown, two men. How are you supposed to do that? You'd have to break it.
+o|patron|Protector.
+o|make from the shaft|Get out of the way of the arrow.
+?|What's he actually giving away?|All of the power, and none of the respect. He wants to be a king without having to be in charge of anything. But why would anybody obey a man who can't do anything to them? People obeyed him because he was the king, and he thought that it was because he was Lear. That's the lesson that's waiting for him.
+?|How long did this take?|About three minutes. He's thrown out the daughter that he loves best, and he's changed the whole plan for the country without even sitting down. He'd worked it all out with a map, and now he's doing it in a temper.
+@ 42-46
+> Kent: Let it hit me, then, even if the point goes right into my heart. Kent will be rude when Lear is mad. What are you doing, old man? Do you think that duty will be scared to speak, when power's bowing down to flattery? An honorable man has got to be blunt when a king's being stupid. Take it back. Think it over carefully, and stop this horrible, hasty thing. I'll bet my life on it: your youngest daughter doesn't love you least. People aren't empty-hearted just because they speak quietly and don't sound hollow.
+> King Lear: Kent, if you want to live, no more.
+> Kent: I've only ever thought of my life as a pawn to use against your enemies. I'm not afraid to lose it, if it's to keep you safe.
+> King Lear: Get out of my sight!
+> Kent: See better, Lear, and let me stay the target that you look at.
+p|the fork|The two points of the arrow's head.
+j|What wilt thou do, old man|Nobody talks to a king like this. A minute ago he was "Royal Lear". Now he's "old man".
+t|plainness|Plain speaking.
+t|doom|Decision, judgment.
+o|consideration|Thinking.
+t|answer my life my judgment|I'll stake my life on my opinion.
+p|Reverbs no hollowness|Empty barrels make the most noise. He's telling him who the barrels are.
+p|pawn|The least valuable piece in chess, or something that you bet.
+o|wage|Bet, or fight.
+j|See better, Lear|Lear said "out of my sight". Kent says that his sight's what's wrong with him.
+b|blank|The white spot in the middle of a target.
+?|Is Kent helping?|He's right about everything, and he's making it worse. He's calling a furious king old, mad and stupid, in front of his whole court. Lear can't back down now without looking weak. But Kent knows that, and he does it anyway, because he thinks that somebody has to.
+@ 47-53
+> King Lear: Now, by Apollo...
+> Kent: By Apollo, king, you're swearing by your gods for nothing.
+> King Lear: You slave! You villain! (He puts his hand on his sword.)
+> Albany and Cornwall: Dear sir, stop.
+> Kent: Go on, then. Kill your doctor, and pay the disease. Take back what you've decided. Or, as long as I can get a shout out of my throat, I'll tell you that you're doing wrong.
+> King Lear: Listen to me, traitor! By the loyalty that you owe me, listen! You've tried to make me break my word, which I've never dared to do. You've been so proud that you came between my decision and my power, and neither my nature nor my position can put up with that. Here's the reward that you've earned, to prove that I've still got my power. I'm giving you five days to collect what you need to protect you from the troubles of the world. On the sixth, turn your hated back on my kingdom. If anybody finds your banished body in my country on the tenth day after that, you'll die that moment. Get out! By Jupiter, I won't take this back.
+> Kent: Goodbye, king. If this is how you're going to be, then freedom lives somewhere else, and staying here is the banishment. (To Cordelia) May the gods take you into their loving care, young lady. You think fairly, and you've spoken well. (To Regan and Goneril) And I hope that what you do will live up to your big speeches, so that something good comes of all those words of love. So Kent says goodbye to all of you, princes. He'll go on being the same old Kent in a new country. (He goes.)
+b|Apollo|The god of the sun. This is before Christianity came to Britain, so they swear by the old gods.
+o|vassal|Slave, servant.
+o|miscreant|Villain, unbeliever.
+p|Kill thy physician|Kent's the doctor. Flattery's the disease.
+o|recreant|Traitor.
+o|allegiance|Loyalty to a king.
+t|sentence|Decision.
+t|made good|Proved.
+j|Our potency|He's just given all of his power away. This is the last order that anybody's going to jump to.
+o|provision|Getting things ready.
+o|trunk|Body.
+o|sith|Since.
+j|banishment is here|"I'm not the one who's being locked out."
+t|approve|Prove to be true.
+t|effects|Results.
+o|adieu|Goodbye.
+t|shape his old course|Go on in his old way.
+@ 54-62
+> Trumpets. Gloucester comes back with the king of France, the Duke of Burgundy and servants.
+> Gloucester: Here are France and Burgundy, my noble lord.
+> King Lear: My lord of Burgundy, I'll speak to you first. You and this king have been rivals for my daughter. What's the smallest dowry that you'd take with her, before you'd give up on love?
+> Burgundy: Your royal majesty, I don't want any more than you've already offered, and you won't offer any less.
+> King Lear: Noble Burgundy, when she was dear to me, that's what I priced her at. But her price has dropped. Sir, there she is. If there's anything in that little thing that seems so real, or if all of it, with my anger thrown in and nothing else, suits your grace, there she is, and she's yours.
+> Burgundy: I don't know what to say.
+> King Lear: With all of those faults of hers, without a friend, newly adopted by my hate, with my curse for a dowry, and my oath that she's a stranger to me: will you take her or leave her?
+> Burgundy: I'm sorry, royal sir. Nobody can choose on terms like that.
+> King Lear: Then leave her, sir. I swear by the power that made me, I've told you everything that she's got. (To the king of France) As for you, great king, I wouldn't wander so far from your friendship as to marry you to something that I hate. So please, turn your love in a better direction than toward a wretch that nature's almost ashamed to say is hers.
+t|in the least|At the lowest.
+t|present dower|Money and land right now.
+j|cease your quest of love|He talks about love, and he's asking for a price.
+o|crave|Ask.
+o|tender|Offer.
+j|her price is fall'n|"Dear" means loved, and also expensive. He's playing on both. She's standing right there, like something in a shop window.
+o|aught|Anything.
+t|seeming|unsure Either "that pretends to be real", or "that won't pretend". Both have been suggested.
+t|pieced|Added.
+t|owes|Owns.
+p|new-adopted to our hate|His hate's her new father.
+o|stranger'd|Made into a stranger.
+o|Election|Choice.
+o|avert your liking|Turn your love away.
+o|wretch|Miserable creature.
+?|What's he doing?|He's trying to make sure that nobody will have her. He could have let her go quietly. Instead he's telling two princes that she's worthless. That's what happens when love turns over: it isn't gone, it's just pointing the other way.
+@ 63-65
+> King of France: This is very strange. Just now she was the thing that you loved most, the subject of all your praise, the comfort of your old age, the best and dearest. And in the blink of an eye she's done something so terrible that it's stripped off all those layers of love? Her crime must be so unnatural that it's monstrous, or else the love that you used to swear to has gone bad. And I could never believe that of her. It'd take a miracle to plant that in my mind. Reason couldn't.
+> Cordelia: I beg your majesty: if it's because I don't have that smooth and oily trick of saying things that I don't mean, since when I mean something, I do it before I talk about it, please tell them so. Tell them that it wasn't some ugly sin, or murder, or something dirty, that it wasn't anything unchaste or dishonorable that lost me your love. It was only that I don't have something, and I'm richer without it: eyes that are always begging, and a kind of tongue that I'm glad I haven't got, even though not having it has made you stop liking me.
+> King Lear: It'd be better if you'd never been born than that you didn't please me better.
+t|argument|Subject.
+p|balm|Soothing cream.
+o|trice|Moment.
+p|dismantle|Take off a cloak. He's talking about love as if it's layers of clothes.
+t|monsters it|Makes it a monster.
+o|fore-vouch'd|That you swore before.
+o|taint|Rot.
+t|for I want|Because I don't have.
+j|glib and oily art|She doesn't look at her sisters. She doesn't need to.
+t|purpose not|Not mean it.
+o|unchaste|Sexually wrong. If nobody explains, everybody's going to assume that it was this.
+o|still-soliciting|Always begging.
+j|Better thou|It's a terrible thing to say to a child. And her crime, in his own words, is that she didn't "please" him.
+?|What's France's point?|He's thinking like a detective. Either she's done something monstrous, or there's something wrong with Lear's love. He's met her, so he knows that it isn't the first. It's a polite way of telling a king that he's lost his mind.
+@ 66-71
+> King of France: Is that all? That she's slow to talk, and leaves things unsaid that she's planning to do? My lord of Burgundy, what do you say to the lady? It isn't love when it's mixed up with things that have got nothing to do with it. Do you want her? She's a dowry all by herself.
+> Burgundy: King Lear, just give me the share that you offered yourself, and I'll take Cordelia by the hand here and now, as Duchess of Burgundy.
+> King Lear: Nothing. I've sworn it. I won't move.
+> Burgundy: Then I'm sorry. You've lost a father so completely that you've got to lose a husband too.
+> Cordelia: Good luck to Burgundy! If what he loves is money and position, I won't be his wife.
+> King of France: Beautiful Cordelia, you're richest now that you're poor, most wanted now that you're thrown away, and most loved now that you're hated! I take hold of you and your goodness, here and now. If it's legal, I'm picking up what somebody's thrown out. Gods, gods! It's strange that their cold neglect should make my love catch fire. King, your daughter without a dowry has been thrown my way, and she's queen of me, and my people, and our beautiful France. All the dukes in watery Burgundy couldn't buy this precious girl from me, that nobody here put a price on. Say goodbye to them, Cordelia, even though they've been unkind. You're losing this place to find a better one.
+o|tardiness in nature|Being naturally slow or shy.
+t|history|Story.
+j|Love's not love|France is the only person in the room who's talking about love as if it's love.
+o|regards|Concerns.
+o|aloof from the entire point|Away from the main point.
+j|She is herself a dowry|It's the best line that anybody's said about her, and he's just met the family.
+t|portion|Dowry.
+j|Nothing: I have sworn|She said "nothing", and it cost her everything. Now it's his turn to say it.
+t|Peace be with Burgundy|"Bye, then."
+o|respects|Concerns, thoughts.
+w|most rich, being poor|All three of these are opposites that are both true. She's poor in money and rich in everything else.
+p|kindle|Catch fire.
+o|waterish|Watery. Burgundy has a lot of rivers, and he also means that its duke is weak.
+o|unprized|Not valued, or beyond price. He might mean both.
+t|unkind|Cruel, and also "not acting like family". "Kind" meant both.
+?|Is this too good to be true?|It's a bit like a fairy tale. The youngest daughter gets thrown out with nothing, and a king falls in love with her because of it. Shakespeare got the plot from an old story, and you can feel it here. But look at what it does. It takes the one person who loves Lear, and puts her on the other side of the sea.
+@ 72-78
+> King Lear: You've got her, France. She can be yours. I don't have a daughter like that, and I'll never see that face of hers again. So go, without my favor, my love or my blessing. Come, noble Burgundy. (Trumpets. Everybody goes except the king of France, Goneril, Regan and Cordelia.)
+> King of France: Say goodbye to your sisters.
+> Cordelia: You're our father's jewels, and Cordelia's leaving you with tears in her eyes. I know what you are, and since I'm your sister, I really don't want to call your faults by their names. Treat our father well. I'm trusting him to the hearts that you say you've got. But oh, if he still loved me, I'd put him somewhere better. So goodbye to you both.
+> Regan: Don't tell us what our duty is.
+> Goneril: You'd better work on pleasing your husband. He took you in like a beggar. You held back on obedience, and you deserve to miss what you've missed.
+> Cordelia: Time will unfold what's been folded up and hidden. If people cover their faults, shame laughs at them in the end. I hope that things go well for you!
+> King of France: Come, my beautiful Cordelia. (They go.)
+o|benison|Blessing.
+j|noble Burgundy|He goes out arm in arm with the man who wouldn't take her.
+t|wash'd eyes|Eyes with tears in them. They're also eyes that can see clearly.
+o|loath|Unwilling.
+j|professed bosoms|"The love that you claim to have."
+t|prefer|Recommend.
+t|Prescribe not us|Don't tell us.
+t|study|Effort.
+p|fortune's alms|Charity. Alms are money for beggars.
+o|scanted|Held back.
+w|worth the want that you have wanted|You deserve to be without the thing that you don't have.
+o|plaited|Folded, like cloth.
+o|derides|Laughs at.
+?|What does Cordelia know?|She's known them for her whole life. She knows that the speeches were fake, and she's worried about him. It's worth noticing that he's just cursed her in front of two kings, and the thing that she's thinking about is who's going to look after him.
+@ 79-87
+> Goneril: Sister, I've got quite a lot to say about something that matters to both of us. I think that our father's leaving here tonight.
+> Regan: Yes, definitely, and with you. Next month it's us.
+> Goneril: You see how he keeps changing his mind, now that he's old. We've seen plenty of it. He always loved our sister most, and it's just too obvious how badly he judged it when he threw her out now.
+> Regan: It's his age. But he's never really known himself.
+> Goneril: He was hasty even in his best and healthiest years. So from now on we've got to expect not only the faults that he's had for so long that they've grown into him, but also the wild stubbornness that comes with being weak and old and angry.
+> Regan: We'll probably get sudden fits from him, like this business of banishing Kent.
+> Goneril: He and France have still got more polite goodbyes to say. Please, let's stick together. If our father goes on using his authority in the kind of mood that he's in, then this giving up of his will only hurt us.
+> Regan: We'll think about it some more.
+> Goneril: We've got to do something, and while the iron's hot. (They go.)
+o|appertains to|Is about, concerns.
+o|hence|Away from here.
+j|with you; next month with us|They've been handed the whole country, and already he's something that you take turns at.
+o|grossly|Obviously.
+o|infirmity|Weakness.
+j|slenderly known himself|It's a cruel thing to say, and it's exactly right. She's described the whole play.
+t|time|Life.
+o|rash|Hasty.
+t|condition|Character.
+p|long-engraffed|Grafted on, like a branch that's grown into a tree.
+o|waywardness|Stubbornness, being difficult.
+o|choleric|Bad-tempered.
+o|unconstant starts|Sudden fits.
+o|compliment|Polite ceremony.
+t|hit together|Agree, stick together.
+t|last surrender|Giving up the crown, just now.
+t|offend|Hurt, cause trouble for.
+p|i' the heat|"Strike while the iron's hot."
+?|Are they wrong about him?|No. That's what makes it good. They're cold, and they lied to his face ten minutes ago, but everything that they say here is true. He's always been hasty. He doesn't know himself. He did just banish his most loyal man for being honest. They aren't monsters yet. They're two people who've just been left in charge of a difficult parent, and who don't love him.
+EXPLAIN|King Lear's old, and he wants to retire. He asks his three daughters how much they love him, and he says that the best answer will get the most land. The two older ones pile it on. The youngest, Cordelia, really does love him, and she won't play. He throws her out with nothing, and he banishes his friend Kent for sticking up for her. The king of France marries her anyway. Lear divides everything between the other two, and they're already worrying about how to handle him.
+== 1.2
+WHERE|c|The Earl of Gloucester’s castle.
+WHO|Edmund, Gloucester's son from outside his marriage. Gloucester. Edgar, his legal son.
+WANT|Edmund wants his brother's land.
+BEFORE|It's a little later, at Gloucester's house. We met Edmund when his father was making jokes about him. He was very polite.
+@ 0-1
+> Edmund comes in, holding a letter.
+> Edmund: Nature, you're my goddess, and yours is the law that I serve. Why should I put up with the disease of custom, and let the fussy rules of society take away what's mine, just because I came twelve or fourteen months later than a brother? Why "bastard"? Why "base"? My body's as well made, my mind's as fine, and I look as much like my father as any respectable lady's child. Why do they brand us with "base", with "baseness", "bastardy", "base, base"? We were made in the hot secret of nature, and that puts more good stuff and more fire into us than goes into making a whole tribe of idiots, between sleeping and waking, in a dull, stale, tired bed. Well then, legal Edgar, I've got to have your land. Our father loves the bastard Edmund as much as the legal one. Nice word, "legal"! Well, my "legal" one, if this letter works, and my plan goes well, Edmund the base will beat the legal one. I'm growing. I'm doing well. Now, gods, stand up for bastards!
+t|nature|He means the wild kind, where the strongest wins. Lear used the same word for a child's love of a parent. They're using one word for opposite things.
+o|Wherefore|Why.
+p|plague of custom|To him, tradition's an illness.
+o|curiosity|Fussy rules.
+o|moon-shines|Months.
+o|Lag of|Behind.
+b|bastard|Somebody whose parents weren't married. By law he couldn't inherit anything from his father.
+w|base|Low, worthless. He keeps turning the word over until it doesn't mean anything.
+t|dimensions|Body.
+o|compact|Put together.
+t|generous|Noble.
+j|honest madam's issue|A respectable wife's child. "Madam" isn't a compliment.
+p|brand|Burn a mark on, as people did to criminals.
+t|composition|Strength, good stuff.
+t|fierce quality|Energy.
+j|dull, stale, tired bed|That's what he thinks of marriage.
+o|fops|Fools.
+o|'tween asleep and wake|Half asleep.
+t|speed|Succeed.
+t|invention|Plan.
+o|top|Beat.
+j|stand up for bastards|It's a prayer, and it's a cheer, and some people hear a dirty joke in it too. Audiences usually love him by this point. That's the problem.
+?|Does he have a point?|Yes, he's got a very good one. He's as clever and strong as his brother. The only thing that he did wrong was to get born to the wrong mother, and he didn't choose that. Shakespeare gives him a real complaint, and he makes him funny and honest with us. Then you've got to watch what he does about it.
+?|What does he mean by "Nature"?|For Edmund, it's the law of the jungle. If you can take it, it's yours. For Gloucester and Lear, nature means the bond between parents and children, and everybody in their proper place. The whole play's an argument about which of them is right.
+@ 2-9
+> Gloucester comes in.
+> Gloucester: Kent banished like that! And France gone off in a temper! And the king left tonight! He's signed away his power, and now he's living on an allowance! And all of it done on the spur of the moment! Edmund, hello! What's the news?
+> Edmund: If your lordship pleases, there isn't any. (He puts the letter away.)
+> Gloucester: Why are you trying so hard to put that letter away?
+> Edmund: I haven't got any news, my lord.
+> Gloucester: What was that paper you were reading?
+> Edmund: Nothing, my lord.
+> Gloucester: No? Then why did you need to stuff it in your pocket in such a panic? If it's nothing, it doesn't need to hide like that. Let's see it. Come on. If it's nothing, I won't need glasses.
+o|choler|Anger.
+o|subscribed|Signed away.
+o|exhibition|Allowance, pocket money.
+p|Upon the gad|Suddenly, as if somebody had poked him with a spike.
+j|Putting up the letter|He makes sure that his father sees him hiding it.
+o|earnestly|Eagerly.
+j|Nothing, my lord|They're Cordelia's exact words. She said it and it was true. He says it and it's a trick.
+o|terrible dispatch|Panicky hurry.
+o|quality|Nature.
+j|I shall not need spectacles|He can't see what's in front of him, with glasses or without. The play's full of lines about eyes and seeing, so keep an eye out for them.
+?|Why's this so clever?|He doesn't tell his father anything. He hides something badly, and he waits to be asked. People don't trust what you push at them, but they trust what they had to pull out of you. Gloucester thinks that he's being sharp.
+@ 10-15
+> Edmund: I beg you to forgive me, sir. It's a letter from my brother that I haven't finished reading. And from what I have read, I don't think that you should look at it.
+> Gloucester: Give me the letter, sir.
+> Edmund: I'll do wrong whether I keep it or give it to you. What's in it, as far as I understand it, is bad.
+> Gloucester: Let's see, let's see.
+> Edmund: I hope, for my brother's sake, that he only wrote it to test how good I am.
+> Gloucester: (reading) "This rule that we've got to respect old people makes life bitter for us in our best years. It keeps our money from us until we're too old to enjoy it. I'm starting to think that being bossed around by old people is a stupid, useless kind of slavery. They don't rule us because they've got the power, but because we let them. Come and see me, so that I can say more about this. If our father would sleep until I woke him up, you'd enjoy half of his income for ever, and your brother would love you. Edgar."
+o|o'er-read|Read over.
+o|perused|Read.
+o|o'er-looking|Reading.
+o|detain|Hold back.
+t|to blame|Wrong, shameful.
+o|essay or taste|Test.
+j|for my brother's justification|He's defending his brother, and every word that he says makes it worse.
+o|policy and reverence of age|This custom of respecting old people.
+o|oldness|Old age.
+o|relish|Enjoy.
+t|fond|Foolish.
+t|sways|Rules.
+t|suffered|Allowed.
+j|sleep till I waked him|In other words, never. It's a nice, soft way of saying "dead".
+o|revenue|Income.
+j|the beloved of your brother|The same as Lear's offer: love, with money attached.
+?|Is there anything true in the letter?|There's something. It says that the old only have power because the young put up with it. Goneril and Regan could have written that. Edmund wrote the letter, so these are his own thoughts, and he's put his brother's name on them.
+@ 16-24
+> Gloucester: Hm. A plot! "Sleep until I woke him up, you'd enjoy half of his income." My son Edgar! Did he have a hand that could write this? A heart and a brain to think of it? When did this get to you? Who brought it?
+> Edmund: Nobody brought it, my lord. That's the clever part. I found it thrown in at my bedroom window.
+> Gloucester: Do you recognize your brother's handwriting?
+> Edmund: If it were about something good, my lord, I'd dare to swear that it was his. But since it's about that, I'd like to think that it wasn't.
+> Gloucester: It's his.
+> Edmund: It's his hand, my lord. But I hope that his heart isn't in it.
+> Gloucester: Has he never tried to find out what you think about this before?
+> Edmund: Never, my lord. But I've often heard him say that when sons are grown up and fathers are getting weaker, the father should be looked after by the son, and the son should manage his money.
+> Gloucester: Oh, the villain, the villain! It's exactly what he says in the letter! The horrible villain! The unnatural, hateful, beastly villain! Worse than beastly! Go and look for him, boy. I'll arrest him. The disgusting villain! Where is he?
+o|casement|Window that opens.
+o|closet|Private room.
+t|character|Handwriting.
+o|durst|Dare.
+o|fain|Gladly.
+j|It is his hand, my lord|Of course he recognizes it. He forged it.
+o|heretofore|Before now.
+o|sounded you|Tried to find out what you think.
+t|perfect age|Grown up.
+t|ward|A child who's looked after by a guardian. He's turned it upside down.
+j|the son manage his revenue|It's what Lear's just done. He gave his children everything, and now they'll be managing him.
+o|Abhorred|Hated.
+t|Unnatural|A child who hates a parent goes against nature. It's the worst word that he's got.
+o|sirrah|What you call a servant or a boy.
+o|apprehend|Arrest.
+?|Why does he believe it so quickly?|He says "villain" five times, and he never once says, "That doesn't sound like Edgar." It's a mirror of what Lear did this morning. Both fathers throw out the child who loves them, because of some words, and they believe the ones who've got something to gain. And Gloucester's just seen a king's family fall apart, so he's ready to see it everywhere.
+@ 25-31
+> Edmund: I don't really know, my lord. If you'd please hold back your anger at my brother until you can get better proof of what he means to do, you'll be on safe ground. But if you go at him violently, and you've misunderstood him, it'd leave a big hole in your own honor, and smash his obedience to pieces. I'd bet my life for him that he only wrote this to test how much I love your honor, and that there's nothing more dangerous behind it.
+> Gloucester: Do you think so?
+> Edmund: If your honor thinks that it's right, I'll put you somewhere where you'll hear us talk about this. Then your own ears can make you sure. And we won't have to wait any longer than this evening.
+> Gloucester: He can't be a monster like that...
+> Edmund: And he isn't, for sure.
+> Gloucester: ...to his father, who loves him so tenderly and completely. Heaven and earth! Edmund, go and find him. Worm your way into his confidence for me, please. Arrange it however you think best. I'd give up my title and everything that I own to be certain about this.
+> Edmund: I'll look for him right away, sir. I'll handle it as best I can, and I'll let you know.
+o|indignation|Anger.
+o|testimony|Proof.
+t|where|Whereas.
+t|feel|Test.
+o|pretence of danger|Dangerous plan.
+j|I dare pawn down my life for him|He's the reasonable one. He's asking his father to be fair and to wait for proof, because he's going to make the proof.
+o|meet|Right.
+o|auricular assurance|Proof by ear.
+o|wind me into him|Get into his confidence for me.
+o|frame|Arrange.
+t|unstate myself|Give up my title and my land. It's what Lear's just done.
+o|due resolution|Certainty.
+t|presently|Right away.
+t|convey|Manage.
+o|withal|With it.
+@ 32
+> Gloucester: These eclipses of the sun and moon that we've had lately mean something bad for us. Science can explain them one way or another, but we still get whipped by what comes after them. Love goes cold, friends drop each other, brothers fight. There are riots in the cities, civil war in the country, treason in the palaces, and the bond between son and father cracks. This villain of mine fits the prediction: there's a son against his father. The king's gone off his natural course: there's a father against his child. We've seen our best days. Plots, falseness, betrayal and every kind of ruin and disorder will chase us all the way to our graves, and won't leave us in peace. Find this villain, Edmund. You won't lose by it. Be careful. And the noble, loyal Kent's been banished! His crime was honesty! It's strange. (He goes.)
+b|late eclipses|There really were eclipses of the moon and the sun in the fall of 1605, not long before the play was first acted.
+o|portend|Are a warning of.
+t|wisdom of nature|Science.
+p|scourged|Whipped.
+o|sequent effects|What comes after.
+o|mutinies|Riots.
+o|discord|Fighting.
+o|'twixt|Between.
+p|bias of nature|In the game of bowls, the bias is the weight that makes a ball curve. The king's rolling the wrong way.
+o|machinations|Plots.
+t|hollowness|Being false. Remember what Kent said about hollow sounds.
+o|disquietly|Without peace.
+t|lose thee nothing|He's hinting that there's something in it for Edmund.
+j|his offence, honesty|He can see perfectly well what the king did wrong. He can't see that he's doing the same thing.
+?|Is he silly to believe in the stars?|His son's about to laugh at him for it. But look at his list: families breaking, cities rioting, treason, war. As a weather forecast for this play, it's pretty good. He's right about what's coming, and he's completely wrong about why.
+@ 33
+> Edmund: That's the most brilliant stupidity in the world. When things go wrong for us, and it's often because we've made ourselves sick with our own behavior, we blame our disasters on the sun, the moon and the stars. As if we were villains because we had to be! As if heaven forced us to be fools! As if we were crooks, thieves and traitors because some planet was on top, and drunks, liars and cheats because the planets made us! As if everything bad in us had been pushed there by the gods! What a wonderful excuse for old Lustful Man, to blame a star for being like a goat! My father got together with my mother under the Dragon's Tail, and I was born under the Great Bear. So it follows that I'm rough and oversexed. Rubbish! I'd have been exactly what I am if the purest star in the sky had been twinkling while they were making a bastard of me. Edgar...
+o|foppery|Stupidity.
+p|surfeit|Being sick from eating too much.
+o|treachers|Traitors.
+b|spherical predominance|When one planet's stronger than the others.
+o|enforced obedience|Being forced to obey.
+o|evasion|Excuse.
+j|goatish|Goats were famous for lust.
+b|the dragon's tail|A place where the moon's path crosses the sun's. It was supposed to be unlucky.
+b|Ursa major|The Great Bear. The Big Dipper is part of it.
+o|nativity|Birth.
+o|lecherous|Full of lust.
+o|maidenliest|Purest.
+o|firmament|Sky.
+j|I should have been that I am|He's proud of it. Nobody made him bad, thank you very much. He did it himself.
+?|Is he right?|Most of us would agree with him, and not with his father. You're responsible for what you do, and you can't blame the planets. That's what's uncomfortable about Edmund. He's the most modern person in the play, and he's got the clearest head, and he's using it to destroy his family.
+@ 34-40
+> Edgar comes in.
+> Edmund: And here he comes, right on time, like the ending of an old comedy. My part is wicked sadness, with a sigh like a beggar from the madhouse. Oh, these eclipses are a warning of all these divisions! Fa, sol, la, mi.
+> Edgar: Hello, brother Edmund! What are you thinking about so seriously?
+> Edmund: I'm thinking, brother, about a prediction that I read the other day, about what's supposed to follow these eclipses.
+> Edgar: Do you bother with that sort of thing?
+> Edmund: I promise you, what he writes about is turning out badly: children and parents turning against nature, death, food shortages, old friendships ending, splits in the country, threats and curses against the king and the nobles, pointless distrust, friends banished, armies melting away, marriages breaking up, and I don't know what else.
+> Edgar: How long have you been a follower of astrology?
+o|pat|Exactly on time.
+o|catastrophe|The end of a play, where everything gets sorted out.
+j|my cue|He thinks of himself as an actor, and he's letting us watch him get into character.
+b|Tom o' Bedlam|A name for beggars who'd been in Bedlam, a hospital for mad people in London. Remember the name Tom.
+j|these eclipses do portend|He's doing an impression of his father.
+b|fa, sol, la, mi|He's humming the notes of a scale. It sounds bored and innocent.
+o|succeed|Follow.
+o|dearth|Not enough food.
+o|amities|Friendships.
+o|maledictions|Curses.
+o|diffidences|Distrust.
+o|dissipation of cohorts|Soldiers deserting.
+o|nuptial breaches|Broken marriages.
+j|sectary astronomical|Edgar's teasing him. It's the way brothers talk, and it's the last time that they'll be easy together.
+@ 41-54
+> Edmund: Come on, never mind. When did you last see my father?
+> Edgar: Last night.
+> Edmund: Did you talk to him?
+> Edgar: Yes, for two whole hours.
+> Edmund: Did you part on good terms? Did you notice that he was unhappy with you, from what he said, or from his face?
+> Edgar: Not at all.
+> Edmund: Think about how you might have offended him. And please, for my sake, keep away from him until his anger's had a bit of time to cool. Right now he's raging so much that even hurting you would hardly calm him down.
+> Edgar: Some villain's been telling lies about me.
+> Edmund: That's what I'm afraid of. Please, keep yourself under control and stay away until his anger's slowed down. And, as I say, come back to my room with me. When it's right, I'll take you from there to hear my lord speak. Please, go. Here's my key. If you do go outside, take a weapon.
+> Edgar: A weapon, brother!
+> Edmund: Brother, I'm giving you the best advice that I can. Go armed. I'm not an honest man if anybody means you any good. I've told you what I've seen and heard, but only a pale version. It's nothing like how horrible it really is. Please, go.
+> Edgar: Will I hear from you soon?
+> Edmund: I'm working for you in this. (Edgar goes.) A father who'll believe anything! And a noble brother, whose nature's so far from doing any harm that he doesn't suspect anybody of it. My plots ride easily on his silly honesty! I can see how to do it. If I can't get land by birth, let me get it by brains. Anything's all right with me if I can shape it to fit. (He goes.)
+o|countenance|Face.
+o|Bethink yourself|Think.
+o|at my entreaty|Because I'm asking you.
+o|forbear his presence|Stay away from him.
+o|qualified|Cooled, softened.
+o|allay|Calm down.
+j|Some villain hath done me wrong|He's exactly right, and he says it to the villain.
+o|continent forbearance|Self-control.
+o|fitly|At a good time.
+t|stir abroad|Go outside.
+j|I am no honest man|It's true, too. He likes telling the truth when nobody can hear it.
+o|faintly|Weakly.
+o|anon|Soon.
+o|credulous|Who'll believe anything.
+p|My practises ride easy|His tricks are a rider, and his brother's goodness is the horse.
+t|wit|Brains.
+o|meet|Right.
+o|fashion|Shape.
+?|Why does Edgar fall for it too?|Edmund explains it. His brother wouldn't do a thing like that himself, so it doesn't cross his mind that somebody else would. Good people make easy victims. It isn't that Edgar's stupid. He's just never needed to be suspicious at home.
+?|Why tell him to carry a weapon?|If his father sees Edgar creeping around the house with a sword, he'll look just like a man who's planning a murder. Edmund's making the picture that he's already described. He never has to lie very much. He just tells each of them that the other one's dangerous.
+EXPLAIN|Edmund's Gloucester's son, but his parents weren't married, so he can't inherit anything. He doesn't see why not. He forges a letter that makes it look as if his brother Edgar wants to kill their father for his money. Gloucester believes it at once. Then Edmund tells Edgar that their father's furious with him and he'd better hide. Neither of them checks with the other.
+== 1.3
+WHERE|b|The Duke of Albany’s palace
+WHO|Goneril, Lear's oldest daughter. Oswald, who runs her house for her.
+WANT|She wants to pick a fight with her father.
+BEFORE|A few weeks have gone by, or not quite. Lear's been staying with Goneril, with his hundred knights. He's out hunting.
+@ 0-4
+> Goneril comes in with Oswald, her steward.
+> Goneril: Did my father hit one of my gentlemen for telling off his fool?
+> Oswald: Yes, madam.
+> Goneril: He wrongs me day and night. Every hour he bursts out with one big offense or another, and it sets us all fighting. I won't stand for it. His knights are getting wild, and he tells us off himself about every little thing. When he gets back from hunting, I won't speak to him. Say that I'm sick. If you don't serve him as well as you used to, you'll be doing the right thing. I'll take the blame for it.
+> Oswald: He's coming, madam. I can hear him.
+b|steward|The man who runs a big house: the servants, the food, the money.
+o|chiding of|Telling off.
+b|his fool|A professional joker, who lived in a great house and was allowed to say almost anything.
+t|crime|Offense.
+t|at odds|Fighting.
+o|riotous|Wild.
+o|upbraids|Tells off.
+t|come slack of|Do less than.
+o|answer|Take responsibility for.
+@ 5-7
+> Goneril: Be as tired and careless as you like, you and the other servants. I want it to come to an argument. If he doesn't like it, he can go to our sister. I know that she and I think the same about this: we won't be bossed around. Silly old man, he still wants to use all the authority that he's given away! I swear on my life, old fools turn into babies again. When you see that being nice to them does harm, you've got to be strict with them as well. Remember what I've told you.
+> Oswald: Yes, madam.
+> Goneril: And give his knights colder looks. It doesn't matter what comes of it. Tell the other servants. I want to make an excuse out of this, and I will, so that I can speak my mind. I'll write to my sister right away, so that she does exactly what I'm doing. Get dinner ready. (They go.)
+o|weary negligence|Tired carelessness.
+o|to question|To a head, to an argument.
+o|dislike|Doesn't like.
+t|Idle|Silly.
+j|That he hath given away|She's put her finger on it. He gave up the job, and he's still giving the orders.
+j|Old fools are babes again|She'd told him that she loved him beyond everything that you could value.
+o|checks as flatteries|Telling them off, as well as being nice to them.
+t|abused|Deceived, or misused.
+o|breed|Create.
+o|occasions|Excuses.
+t|straight|Right away.
+o|To hold my very course|Do the same as me.
+?|Who's right?|You can see her side. Imagine that your father moves in with a hundred of his friends, hits your staff, and complains about dinner. But look at how she does it. She doesn't talk to him about it. She tells the servants to be rude to him, so that he'll get angry, and then she'll have an excuse. She's setting a trap for an old man in her own house.
+EXPLAIN|Lear's been staying at his daughter Goneril's house, and she's sick of it. His knights are noisy, he hit one of her men, and he still acts as if he were in charge. So she tells her servants to be rude to him. She wants him to complain, so that she can have it out with him.
+== 1.4
+WHERE|b|A hall in the same.
+WHO|Kent, in disguise. Lear and his knights. Oswald. Lear's Fool. Goneril and her husband Albany.
+WANT|Lear wants his dinner and his jester. Goneril wants half of his men gone.
+BEFORE|It's the same day. Kent was told to leave the country or die. He hasn't left.
+@ 0-10
+> Kent comes in, in disguise.
+> Kent: If I can only borrow another accent as well, to hide the way I speak, then I can carry out the good plan that I shaved my beard off for. Now, banished Kent, if you can serve the man who's condemned you, I hope that your master, whom you love, will find you very hard-working.
+> Horns are heard. King Lear comes in with knights and servants.
+> King Lear: Don't make me wait a second for dinner. Go and get it ready. (A servant goes.) Hello! What are you?
+> Kent: A man, sir.
+> King Lear: What do you do? What do you want with us?
+> Kent: I'm no less than what I look like. I serve anybody faithfully who'll trust me, I love anybody who's honest, I keep company with anybody who's wise and doesn't say much, I'm afraid of Judgment Day, I fight when I've got no choice, and I don't eat fish.
+> King Lear: What are you?
+> Kent: A very honest fellow, and as poor as the king.
+> King Lear: If you're as poor for a subject as he is for a king, you're poor enough. What do you want?
+o|defuse|Disguise.
+o|issue|Result.
+t|razed my likeness|Shaved off my beard, changed how I look.
+j|Now, banish'd Kent|He could be killed for this. He's come back as a servant to the man who banished him.
+o|a jot|A moment.
+t|profess|Do for a living. Kent takes it as "claim".
+t|converse|Spend time.
+b|judgment|Judgment Day, when God decides about everybody.
+b|to eat no fish|unsure Perhaps he means that he's a good Protestant, since Catholics ate fish on Fridays. Or perhaps that he's a manly meat eater. It's a joke that's got lost.
+j|as poor as the king|It's cheeky, and it's true. The king hasn't got anything now.
+?|Why does Kent come back?|He doesn't get anything out of it. Lear treated him terribly, and he'd be killed if anybody recognized him. But he thinks that Lear's going to need somebody. It's worth putting him next to Cordelia. The two people who love Lear most are the two who told him no.
+@ 11-22
+> Kent: A job.
+> King Lear: Who do you want to work for?
+> Kent: You.
+> King Lear: Do you know me, fellow?
+> Kent: No, sir. But there's something in your face that makes me want to call you master.
+> King Lear: What's that?
+> Kent: Authority.
+> King Lear: What can you do?
+> Kent: I can keep an honorable secret, ride, run, spoil a good story by telling it, and give a plain message bluntly. I can do whatever ordinary men are good for, and the best thing about me is that I work hard.
+> King Lear: How old are you?
+> Kent: I'm not so young, sir, that I'd love a woman for her singing, and I'm not so old that I'd be silly about her for no reason at all. I've got forty-eight years on my back.
+> King Lear: Come with me. You can work for me. If I still like you after dinner, I won't get rid of you yet. Dinner, come on, dinner! Where's my boy? My fool? Go and call my fool here. (A servant goes.)
+o|countenance|Face, the way that you carry yourself.
+j|Authority|It's the kindest thing that he could say. Kent knows that it's exactly what Lear's just lost.
+o|counsel|Secret.
+j|mar a curious tale|"I'm bad at telling stories." It's a funny thing to put on a job application.
+o|diligence|Hard work.
+o|dote|Be silly about somebody.
+j|forty eight|He could be lying about that. He sounded a lot older in the first scene.
+t|knave|Boy, servant.
+j|if I like thee no worse after dinner|He's in a good mood. It's a chance to see why people like him.
+@ 23-34
+> Oswald comes in.
+> King Lear: You, you there, where's my daughter?
+> Oswald: Excuse me... (He goes.)
+> King Lear: What did that fellow say? Call the idiot back. (A knight goes.) Hey, where's my fool? I think that the whole world's asleep. (The knight comes back.) Well! Where's that mutt?
+> Knight: He says that your daughter isn't well, my lord.
+> King Lear: Why didn't the slave come back when I called him?
+> Knight: Sir, he told me as bluntly as he could that he wouldn't.
+> King Lear: He wouldn't!
+> Knight: My lord, I don't know what's going on. But in my opinion your highness isn't being treated with the love and ceremony that you're used to. There's a lot less kindness now, from the ordinary servants, and from the duke himself, and from your daughter.
+j|So please you|"Excuse me." And he just keeps walking. Nobody's ever done that to Lear before.
+o|clotpoll|Blockhead.
+o|mongrel|Mixed-breed dog.
+o|roundest|Bluntest.
+j|He would not|It's not a word that a king hears often.
+t|entertained|Treated.
+o|ceremonious|Formal and respectful.
+o|wont|Used to.
+o|abatement|Lessening.
+o|dependants|Servants.
+j|I know not what the matter is|He's being very careful. Nobody wants to be the one to tell him.
+?|Why does this matter so much?|It's only a servant being rude. But Lear's finding out what happens when you give up power and keep the title. He said that he'd have "the name" of a king. Here's the first person who's noticed that a name doesn't do anything.
+@ 35-46
+> King Lear: Ha! Do you think so?
+> Knight: Please forgive me, my lord, if I'm wrong. It's my duty not to keep quiet when I think that your highness is being wronged.
+> King Lear: You're only reminding me of what I'd thought myself. I've noticed a very faint carelessness lately. I blamed it on my own fussy suspicions, and not on anybody really meaning to be unkind. I'll look into it some more. But where's my fool? I haven't seen him for two days.
+> Knight: Since my young lady went to France, sir, the fool's been pining away.
+> King Lear: Don't talk about that. I've noticed it. Go and tell my daughter that I want to speak to her. (A servant goes.) And you, go and call my fool here. (Another servant goes. Oswald comes back.) Oh, you, sir, you! Come here, sir. Who am I, sir?
+> Oswald: My lady's father.
+> King Lear: "My lady's father"! My lord's rascal! You son-of-a-bitch dog! You slave! You mutt!
+> Oswald: I'm not any of those things, my lord. I beg your pardon.
+> King Lear: Are you staring back at me, you rascal? (He hits him.)
+> Oswald: I won't be hit, my lord.
+o|rememberest|Reminds.
+o|conception|Thought.
+o|jealous curiosity|Suspicious fussiness.
+t|very pretence|Real intention.
+o|pined away|Got thin and sad.
+j|No more of that|He won't say her name. It's the first sign that he knows what he did.
+j|My lady's father|It's polite, and it's accurate, and it's the rudest thing that he could have said. He asked who he was, and the answer wasn't "the king".
+o|whoreson|Son of a whore.
+o|cur|Dog.
+p|bandy looks|Hit looks back and forth, like a tennis ball. A servant's supposed to look at the floor.
+?|Who's the Fool?|He's the king's jester, and he's the only one who can say what he thinks. He's been hiding away since Cordelia left. So he was fond of her, and he's upset about it, and he isn't going to let Lear forget it.
+@ 47-51
+> Kent: Or tripped up either, you low football player. (He trips him up.)
+> King Lear: Thank you, fellow. You're a good servant, and I'll love you for it.
+> Kent: Come on, sir, get up, go! I'll teach you who's who. Go, go! If you want to measure your length on the floor again, you clumsy oaf, stay. But go! Go on. Have you got any sense? There. (He pushes Oswald out.)
+> King Lear: Now, my friendly fellow, thank you. Here's something on account, for your work. (He gives him money.)
+> The Fool comes in.
+b|base football player|Football was a rough street game. No gentleman would play it.
+j|Tripping up his heels|He's an earl, and he's having a wonderful time.
+b|differences|Differences of rank, who's above whom.
+o|lubber|Clumsy fool.
+t|earnest|A first payment, to seal a deal.
+@ 52-61
+> Fool: Let me hire him too. Here's my fool's cap. (He holds his cap out to Kent.)
+> King Lear: Hello, my pretty boy! How are you?
+> Fool: You there, you'd better take my cap.
+> Kent: Why, Fool?
+> Fool: Why? For taking the side of somebody who's out of favor. If you can't smile whichever way the wind's blowing, you'll soon catch cold. There, take my cap. This fellow's banished two of his daughters, and he did the third one a favor without meaning to. If you follow him, you've really got to wear my cap. Hello, uncle! I wish that I had two caps and two daughters!
+> King Lear: Why, my boy?
+> Fool: If I gave them everything that I've got, I'd keep my caps for myself. There's mine. Beg your daughters for another one.
+> King Lear: Be careful, boy. Remember the whip.
+> Fool: Truth's a dog that has to go to the kennel. He's got to be whipped out of the house, while Lady the bitch can lie by the fire and stink.
+> King Lear: It stings me like poison!
+b|coxcomb|A fool's cap, with a red crest on it like a rooster's.
+j|Let me hire him too|He offers Kent the uniform, because only an idiot would work for this man.
+o|an|If.
+p|smile as the wind sits|Go along with whoever's winning.
+j|banished two on's daughters|He's got it backward on purpose. Lear thinks that he banished Cordelia and kept the other two. The Fool says that he's lost the two that he kept.
+j|a blessing against his will|Cordelia got a kind husband, and she got away.
+o|nuncle|"Mine uncle." It's the Fool's pet name for him.
+j|two coxcombs|One for each stupid thing that he did.
+t|living|Property.
+j|beg another of thy daughters|He'd have two caps then. And he'd have to beg for it.
+j|the brach may stand by the fire|Flattery's a dog too, and she gets the warm place. He means Goneril.
+o|pestilent gall|Something as bitter as poison.
+?|How can he get away with it?|It's his job. A jester could say what nobody else could, as long as it was funny. Lear says "the whip", and it's half a joke and half not. Kent said the same things in plain words, and he got banished. The Fool puts them in riddles and songs, and Lear listens. Well, he hears them, anyway.
+@ 62-74
+> Fool: Boy, I'll teach you a speech.
+> King Lear: Go on.
+> Fool: Listen, uncle. Have more than you show. Say less than you know. Lend less than you've got. Ride more than you walk. Hear more than you believe. Bet less than you could win. Leave your drink and your women, and stay at home. And then you'll have more than two tens in every twenty.
+> Kent: That's nothing, Fool.
+> Fool: Then it's like the advice of a lawyer who hasn't been paid. You didn't give me anything for it. Can't you make any use of nothing, uncle?
+> King Lear: Why, no, boy. You can't make anything out of nothing.
+> Fool: (to Kent) Please tell him that that's how much rent he gets from his land. He won't believe a fool.
+> King Lear: You're a bitter fool!
+> Fool: Do you know the difference, my boy, between a bitter fool and a sweet one?
+> King Lear: No, lad. Teach me.
+> Fool: That lord who advised you to give away your land, bring him here and put him next to me. You can stand in for him. Then the sweet fool and the bitter fool will both appear right away: one in his jester's costume, here, and the other one found over there.
+> King Lear: Are you calling me a fool, boy?
+> Fool: You've given away all your other titles. You were born with that one.
+t|owest|Own.
+t|goest|Walk.
+o|trowest|Believe.
+t|Set less than thou throwest|Don't bet everything on one throw of the dice.
+o|in-a-door|Indoors.
+j|two tens to a score|A score's twenty, so more than two tens is a profit. It's just ordinary good sense, set to a rhyme. Lear's done the opposite of every line.
+j|an unfee'd lawyer|A lawyer whom you haven't paid won't say anything.
+j|nothing can be made out of nothing|He said the same thing to Cordelia. The Fool's just made him say it again.
+j|the rent of his land comes to|He hasn't got any land. So the rent's nothing.
+t|bitter|Sarcastic.
+b|motley|The patchwork costume that a jester wears.
+j|The other found out there|He's pointing at Lear.
+j|that thou wast born with|It's the funniest line in the scene, and nobody but him would live through saying it.
+?|What does he want?|He's trying to make Lear see it. It's the same message over and over: you had everything, and you gave it away, and you kept nothing. He isn't being kind about it. But he's here. He's still here when nobody's paying him to be. It's how he shows that he's fond of him.
+@ 75-85
+> Kent: This isn't completely foolish, my lord.
+> Fool: No, really, the lords and great men won't let me have all of it. If I had a monopoly on foolishness, they'd want a share. And the ladies too. They won't let me keep all the fool to myself. They'd be snatching at it. Give me an egg, uncle, and I'll give you two crowns.
+> King Lear: What two crowns would those be?
+> Fool: Why, after I've cut the egg in the middle, and eaten up the inside, the two crowns of the egg. When you split your crown in the middle, and gave both parts away, you were carrying your donkey on your back through the mud. There wasn't much sense in your bald crown when you gave your gold one away. If I'm talking like a fool, whip the first man who says so. (He sings) "Fools have never had such a bad year, because wise men have turned silly. They don't know how to use their brains, and they act just like apes."
+> King Lear: Since when have you been so full of songs, boy?
+> Fool: I've done it, uncle, ever since you made your daughters into your mothers. You gave them the stick, and pulled down your own pants. (He sings) "Then they cried because they were so happy, and I sang because I was so sad, that a king like that should play peekaboo and join the fools." Please, uncle, get a teacher who can teach your fool to lie. I'd love to learn how to lie.
+> King Lear: If you lie, boy, we'll have you whipped.
+> Fool: I wonder how you and your daughters can be related. They'll have me whipped for telling the truth. You'll have me whipped for lying. And sometimes I get whipped for keeping quiet. I'd rather be anything than a fool. But I wouldn't be you, uncle. You've trimmed your brains on both sides, and you've left nothing in the middle. Here comes one of the trimmings.
+j|not altogether fool|"Not completely foolish." The Fool takes it as "not the only fool".
+b|monopoly|King James sold monopolies to his friends: the right to be the only one who could sell something. People hated it.
+j|two crowns|A crown was also a coin. So he's offering a lot of money for an egg.
+t|the meat|The part that you eat.
+b|borest thy ass|In an old story, a man carries his donkey, when the donkey ought to be carrying him.
+w|crown|He uses it three ways: the king's crown, the top of a head, and half an eggshell.
+j|If I speak like myself|"If you think that this is foolish, you're the one who should be whipped."
+o|foppish|Silly.
+o|wont|Used.
+j|thy daughters thy mothers|It's a picture that you can't get rid of. He's bent over, and he's given them the stick himself.
+o|breeches|Pants.
+b|bo-peep|Peekaboo.
+o|holding my peace|Keeping quiet.
+o|pared|Trimmed, peeled.
+j|nothing i' the middle|He's done the egg joke again, but this time it's Lear's head.
+j|here comes one o' the parings|Goneril's walking in.
+@ 86-92
+> Goneril comes in.
+> King Lear: Hello, daughter! Why have you got that frown on? I think that you've been frowning too much lately.
+> Fool: You were a fine fellow when you didn't have to care whether she was frowning. Now you're a zero without a number in front. I'm better off than you are now. I'm a fool, and you're nothing. (To Goneril) Yes, all right, I'll hold my tongue. Your face is telling me to, even though you haven't said anything. "Hush, hush. If you throw away the crust and the crumb because you're tired of them, you'll want some later." (He points at Lear) That's an empty pea pod.
+> Goneril: Sir, it isn't only this fool of yours, who's allowed to say anything. Others in your rude crowd keep complaining and fighting every hour, and breaking out into gross riots that nobody can stand. Sir, I thought that if I told you about it, you'd be sure to put it right. But now, from what you've said and done yourself lately, I'm getting afraid that you're protecting this behavior, and encouraging it by allowing it. If you are, you'll be blamed for it, and we'll have to do something about it. To keep the country healthy, that might hurt you. At any other time it would be shameful. But since it's necessary, everybody will call it sensible.
+> Fool: Because you know, uncle, the sparrow fed the cuckoo for so long that its young ones bit its head off. So out went the candle, and we were left in the dark.
+b|frontlet|A band that ladies wore on their foreheads at night, to stop wrinkles. He means her frown.
+j|an O without a figure|A zero with no number in front of it. Put a one before it, and it's ten. By itself it's nothing.
+j|I am a fool, thou art nothing|"Nothing" again. It's getting closer to him every time.
+o|forsooth|Truly.
+o|crum|The soft part of the bread.
+o|shealed peascod|Pea pod with the peas taken out.
+t|all-licensed|Allowed to do anything.
+o|retinue|Followers.
+o|carp|Complain.
+o|rank|Gross.
+t|safe redress|Sure way of putting it right.
+t|put it on|Encourage it.
+o|allowance|Permission.
+o|censure|Blame.
+o|in the tender of|Out of care for.
+o|weal|State, country.
+w|necessity|Her last seven lines are one sentence, and it's horrible to read. That's on purpose. What it means is, "I'm going to do something to you, and everybody will agree with me." She's hidden it like a letter from a lawyer.
+b|cuckoo|Cuckoos lay their eggs in other birds' nests. The small bird feeds the huge chick, and thinks that it's hers.
+t|it head|Its head. People used "it" like that.
+o|darkling|In the dark.
+?|Is she telling the truth about the knights?|We don't really know. She says that they're drunk and violent. Lear says that they're perfect gentlemen. Shakespeare doesn't show us any of them doing anything bad, and the only knight who talks is very polite. Some directors have them wreck the place, and then you feel for her. If they're quiet, she's lying. It's the director's choice, and it changes the whole play.
+@ 93-100
+> King Lear: Are you our daughter?
+> Goneril: Come on, sir. I wish that you'd use that good sense that I know you've got plenty of, and get rid of these moods that have been changing you lately from what you really are.
+> Fool: Can't a donkey tell when the cart's pulling the horse? Hooray, Jill! I love you.
+> King Lear: Does anybody here know me? This isn't Lear. Does Lear walk like this? Talk like this? Where are his eyes? Either his mind's getting weak, and his senses are asleep, or... Ha! Am I awake? It can't be true. Who is there who can tell me who I am?
+> Fool: Lear's shadow.
+> King Lear: I'd like to find out. Because all the signs, being a king, and knowing things, and having my reason, would trick me into thinking that I had daughters.
+> Fool: And they'll make you into an obedient father.
+> King Lear: What's your name, beautiful lady?
+o|fraught|Full, loaded.
+o|dispositions|Moods.
+j|the cart draws the horse|The daughter's telling the father off. Everything's back to front.
+b|Whoop, Jug|It's probably a bit of an old song. "Jug" was a nickname for Joan.
+j|This is not Lear|He's being sarcastic. He's pretending not to know who he is, to show her how ridiculous this is. And then it stops being a joke.
+o|notion|Mind.
+o|discernings|Senses, understanding.
+o|lethargied|Asleep.
+j|Lear's shadow|It's only two words, and it's the truest answer that he could get.
+t|false persuaded|Wrongly convinced.
+j|Which they will make an obedient father|He goes on with Lear's sentence. The daughters are the parents now.
+j|Your name, fair gentlewoman|He's pretending that they've never met. It's childish, and it's sad.
+?|"Who is it that can tell me who I am?" Why's that so important?|It's the question of the whole play. He's been the king since before anybody can remember. If nobody treats him like one, what's left? He's asking it as a joke, to be nasty to his daughter. But it's a real question, and it's worth watching for the answer.
+@ 101-105
+> Goneril: This pretending to be amazed, sir, is a lot like your other new tricks. Please understand me properly. You're old and respected, so you should be wise. You keep a hundred knights and squires here. They're so disorderly, so wild and rude, that our court's caught their manners, and looks like a noisy inn. All this eating and lust makes it more like a bar or a brothel than an honorable palace. It's so shameful that something's got to be done right away. So I'm asking you, and if you won't do it, I'll take what I'm begging for: cut down your followers a bit. And let the ones who stay be the kind of men who suit your age, and who know their place, and yours.
+> King Lear: Darkness and devils! Saddle my horses! Call my people together! You rotten bastard! I won't bother you. I've still got a daughter left.
+> Goneril: You hit my people, and your disorderly mob treats its betters like servants.
+> Albany comes in.
+> King Lear: It's too late to be sorry... (To Albany) Oh, sir, are you here? Is this what you want? Speak, sir. Get my horses ready. Ingratitude, you devil with a heart of marble, you're uglier in a child than any sea monster!
+t|admiration|Being amazed.
+o|savour|Smell, style.
+o|pranks|Tricks.
+o|reverend|To be respected.
+b|squires|Young gentlemen who served knights.
+o|debosh'd|Debauched, wild.
+o|epicurism|Eating and drinking too much.
+o|graced|Honorable.
+o|remedy|Cure.
+j|will take the thing she begs|"I'm asking nicely. If you say no, I'll do it anyway."
+o|disquantity your train|Cut down the number of your followers.
+o|depend|Be in your service.
+o|besort|Suit.
+j|Degenerate bastard|It's the worst that he's got: "you can't really be my child". You've just seen a real bastard, and what that word can do.
+o|Yet|Still.
+o|rabble|Mob.
+p|marble-hearted fiend|A devil with a heart of stone.
+j|the sea-monster|He'll keep reaching for animals and monsters when he talks about his daughters.
+@ 106-110
+> Albany: Please, sir, be patient.
+> King Lear: (to Goneril) You horrible vulture! You're lying. My followers are excellent, rare men, who know every detail of their duty, and are very careful to live up to their good names. Oh, that tiny little fault, how ugly it looked in Cordelia! It twisted me out of my proper shape like a machine, and pulled all the love out of my heart, and added to my bitterness. Oh, Lear, Lear, Lear! Beat at this gate that let your stupidity in, and your precious good sense out! (He hits his own head.) Go, go, my people.
+> Albany: My lord, I'm not guilty. I don't even know what's upset you.
+> King Lear: That may be true, my lord. Listen, Nature, listen, dear goddess, listen! If you meant to let this creature have children, change your mind! Make her barren! Dry up the parts of her that give life, and never let a baby grow in her worthless body to do her honor! If she's got to have one, make her a child out of spite, that'll live to be a twisted, unnatural torture to her. Let it stamp wrinkles on her young forehead, and wear lines into her cheeks with falling tears. Let it turn all of a mother's pain and kindness into something to laugh at and despise. Then she'll feel how much sharper than a snake's tooth it is to have an ungrateful child! Go, go! (He goes.)
+> Albany: Now, by the gods that we worship, what's all this about?
+o|kite|A bird that eats dead things.
+o|parts|Qualities.
+o|worships|Honor.
+j|most small fault|He's finally said it. It was small. It's taken him two weeks and one rude dinner.
+t|engine|Machine, here one that pulls things apart, like the rack.
+o|wrench'd|Twisted.
+o|gall|Bitterness.
+j|Beat at this gate|He's hitting himself on the head.
+b|nature|Edmund prayed to the same goddess, two scenes ago. He asked her for land. Lear's asking her for this.
+o|sterility|Not being able to have children.
+o|derogate|Worthless.
+o|teem|Have children.
+o|spleen|Spite. People thought that it came from that part of the body.
+o|thwart|Twisted.
+o|disnatured|Unnatural.
+o|cadent|Falling.
+o|fret channels|Wear grooves, like water in rock.
+t|benefits|Kind acts.
+p|sharper than a serpent's tooth|It's become a proverb. People usually forget how awful the speech around it is.
+?|Does she deserve this?|She's been cold and sneaky, and she's told him to lose some of his staff. He's asked the gods to make her childless, or else to give her a child who'll torture her. It's much, much too big for what she's done. It's the same as in the first scene: somebody displeases him, and he goes straight to the worst thing that he can think of. If you've ever been frightened of a parent's temper, you'll know this.
+@ 111-117
+> Goneril: Don't upset yourself trying to find out why. Let him have whatever moods his old age gives him.
+> King Lear comes back.
+> King Lear: What, fifty of my followers at one stroke! Within two weeks!
+> Albany: What's the matter, sir?
+> King Lear: I'll tell you. (To Goneril) By life and death! I'm ashamed that you've got the power to shake my manhood like this. I'm ashamed that these hot tears, which I can't stop, make you look as if you're worth them. I hope that storms and fogs hit you! I hope that the deep wounds of a father's curse cut through every sense that you've got! Silly old eyes, if you cry about this again, I'll pluck you out, and throw you on the ground with the water that you're wasting, to make mud. Has it come to this? All right, then. I've still got a daughter left, and I'm sure that she's kind and comforting. When she hears about this, she'll skin your wolf's face with her nails. You'll find out that I can go back to being what you think I've thrown away for ever. You will, I promise you. (He goes, with Kent and his servants.)
+> Goneril: Did you hear that, my lord?
+> Albany: I love you very much, Goneril, but I can't be so one-sided that...
+o|afflict|Upset.
+o|scope|Room.
+o|dotage|Being old and foolish.
+j|fifty of my followers at a clap|She only said "a little". He's gone out and found that it's half of them.
+o|a fortnight|Two weeks.
+o|perforce|Whether I like it or not.
+o|untented|Too deep to clean. A "tent" was a roll of cloth for cleaning a wound.
+t|fond|Foolish.
+p|I'll pluck ye out|He's talking to his own eyes. It's another line to remember.
+o|Beweep|Cry about.
+o|temper clay|Mix with earth to make it soft.
+o|flay|Skin.
+j|kind and comfortable|He's sure about Regan. We heard her last scene, and he didn't.
+o|resume|Take back.
+j|I cannot be so partial|It's the first that we've heard of Albany having any opinions. She doesn't let him finish the sentence.
+?|Is Lear funny here, or sad?|Both. He storms out, and he storms back in, because he's just found out that it's worse. It's what people do when they're really angry. And he's crying, and he hates it. He thinks that crying's for women, and that it means that she's won. That fight, not to cry, goes on for the whole next act.
+@ 118-122
+> Goneril: Please, that's enough. Oswald, hey! (To the Fool) You, sir, you're more crook than fool. Go after your master.
+> Fool: Uncle Lear, uncle Lear, wait and take your fool with you. "If you caught a fox, and a daughter like that, they should both go to be killed, if my cap could buy a rope. So the fool follows after." (He goes.)
+> Goneril: This man's had good advice: a hundred knights! Oh, yes, it's very smart and safe to let him keep a hundred knights with their weapons ready. So that every time he has a dream, or hears a whisper, or gets an idea or a complaint or a dislike, he can protect his silly old age with their power, and hold our lives in his hands. Oswald, I say!
+> Albany: Well, you may be too afraid.
+> Goneril: It's safer than trusting too much. Let me always get rid of the harm that I'm afraid of, and not always be afraid of being harmed. I know what he's like. I've written to my sister about what he's said. If she keeps him and his hundred knights, after I've shown her why it's wrong...
+t|content|Be quiet.
+j|tarry and take the fool|"Take me with you", and also "take the name of fool with you".
+b|halter|A rope for hanging. "Daughter", "slaughter", "halter" and "after" all rhymed in Shakespeare's time.
+j|good counsel|She's being sarcastic.
+o|politic|Smart, careful.
+o|At point|Armed and ready.
+t|buzz|Rumor.
+o|enguard|Protect.
+o|in mercy|In his power.
+t|still|Always.
+j|Safer than trust too far|It's how she sees everything. And a hundred armed men who only obey an angry old man really are a danger.
+@ 123-130
+> Oswald comes back.
+> Goneril: Oswald, there you are! Have you written that letter to my sister?
+> Oswald: Yes, madam.
+> Goneril: Take some men with you, and get on your horses. Tell her all about what I'm afraid of, and add any reasons of your own that'll make it stronger. Off you go, and hurry back. (Oswald goes.) No, no, my lord. I don't condemn this milky, gentle way of yours. But, if you'll forgive me, you get blamed much more for not being wise than you get praised for being harmfully mild.
+> Albany: I can't tell how far you can see ahead. When we try to make things better, we often spoil what's already fine.
+> Goneril: No, but...
+> Albany: Well, well. We'll see what happens. (They go.)
+t|particular|Personal.
+o|compact|Strengthen.
+j|such reasons of your own|"Make some up, if you like."
+p|milky gentleness|Milk was a word for being soft. Lady Macbeth says something like it about her husband.
+o|attask'd for|Blamed for.
+o|mildness|Being gentle.
+o|mar|Spoil.
+j|How far your eyes may pierce|Eyes again. He's being polite, but he doesn't like this.
+o|event|Outcome. "Let's wait and see."
+?|What kind of marriage is this?|He's supposed to be a duke with half of a kingdom, and she's telling him to be quiet. He thinks that she's gone too far, and he hasn't got the nerve to say so properly. Keep an eye on him, though. He's one of the few people in this play who's still making his mind up.
+EXPLAIN|Kent comes back in disguise, and he gets a job with Lear. Goneril's servants have started being rude to the king. The Fool keeps telling him, in jokes, that he was stupid to give everything away. Then Goneril comes in, and tells him to cut down the number of his knights. He explodes. He puts a terrible curse on her, and he storms off to Regan, because he's sure that she'll be nicer.
+== 1.5
+WHERE|b|Court before the same.
+WHO|Lear, Kent in his disguise, and the Fool.
+WANT|Lear wants to get to Regan's. The Fool wants to make him laugh.
+BEFORE|It's a few minutes later, outside. They're waiting for the horses.
+@ 0-11
+> King Lear, Kent and the Fool come in.
+> King Lear: Go ahead of us to Gloucester with this letter. Don't tell my daughter any more about what you know than she asks you about when she's read it. If you don't hurry, I'll be there before you.
+> Kent: I won't sleep, my lord, until I've delivered your letter. (He goes.)
+> Fool: If a man's brains were in his heels, wouldn't they be in danger of getting blisters?
+> King Lear: Yes, boy.
+> Fool: Then please cheer up. Your brains will never have to wear slippers.
+> King Lear: Ha, ha, ha!
+> Fool: You'll see that your other daughter will treat you kindly. She's as much like this one as a crab apple's like an apple. But I can tell what I can tell.
+> King Lear: Why, what can you tell, my boy?
+> Fool: She'll taste as much like this one as one crab apple does like another. Can you tell me why your nose is in the middle of your face?
+> King Lear: No.
+> Fool: Why, to keep your eyes on either side of your nose. So what a man can't smell out, he can spy out.
+b|Gloucester|Probably the town, where Regan and Cornwall are living nearby.
+o|demand out of|Questions about.
+o|diligence|Hurry, hard work.
+o|afore|Before.
+o|kibes|Sore places on the heels, from the cold.
+j|thy wit shall ne'er go slip-shod|You wear slippers when you've got sore heels. Lear's brains won't get sore, because he hasn't got any, or he wouldn't be going to Regan's.
+t|kindly|Nicely. It also means "according to her kind", like the rest of her family.
+o|crab|Crab apple, small and very sour.
+j|as a crab does to a crab|"They're the same. You're going from one sour apple to another." He's trying to warn him.
+j|spy into|"You didn't smell it, so you could at least have looked."
+?|Why won't he just say it straight?|He has, already. Lear doesn't want to hear it. He's got one daughter left, and he needs to believe in her. So the Fool tells him in a riddle, and Lear laughs, or he says "No", and he isn't really listening. You can tell what he's thinking about from the next line.
+@ 12-25
+> King Lear: I did her wrong...
+> Fool: Can you tell me how an oyster makes its shell?
+> King Lear: No.
+> Fool: Me neither. But I can tell you why a snail's got a house.
+> King Lear: Why?
+> Fool: Why, to put its head in. Not to give it away to its daughters, and leave its horns without a cover.
+> King Lear: I'll forget what I am. Such a kind father! Are my horses ready?
+> Fool: Your donkeys have gone to see to them. The reason why the seven stars aren't more than seven is a lovely one.
+> King Lear: Because there aren't eight of them?
+> Fool: Yes, exactly. You'd make a good fool.
+> King Lear: To take it back by force! Monstrous ingratitude!
+> Fool: If you were my fool, uncle, I'd have you beaten for getting old before your time.
+> King Lear: How's that?
+> Fool: You shouldn't have got old until you'd got wise.
+j|I did her wrong|"Her" is Cordelia. It comes out of nowhere, and it's the most important thing that he's said since the play started.
+j|why a snail has a house|"Even a snail's got more sense than you."
+b|horns|A snail's horns. It was also a joke about husbands whose wives cheated.
+t|nature|Here, his natural love as a father.
+j|Thy asses are gone about 'em|"Your servants, the donkeys who still work for you."
+b|the seven stars|The Pleiades, a little group of stars.
+j|Because they are not eight|He gets the joke! For one second he plays along.
+j|thou wouldst make a good fool|He's the one with experience.
+b|To take 't again perforce|unsure Either he's thinking of taking his kingdom back by force, or of how Goneril's taken back what she promised.
+j|till thou hadst been wise|It's the saddest joke in the scene. He did it in the wrong order.
+?|Why does he keep changing the subject?|His thoughts are jumping. He answers the Fool's riddles, and in between them bits of what's really going on inside him come out: Cordelia, his horses, the ingratitude, taking it back. It's just what somebody does when they're trying to make conversation, and something terrible's on their mind.
+@ 26-31
+> King Lear: Oh, don't let me be mad, not mad, sweet heaven! Keep me balanced. I don't want to be mad! (A gentleman comes in.) Hello! Are the horses ready?
+> Gentleman: Ready, my lord.
+> King Lear: Come on, boy.
+> Fool: If there's a girl who's a virgin now, and she's laughing at me leaving, she won't be a virgin for long, unless things get cut shorter. (They go.)
+j|let me not be mad|He can feel it coming. It's worse than being mad already. He's still well enough to be scared.
+t|in temper|Balanced, in my right mind.
+j|laughs at my departure|He's talking to the audience. "If you think that this is just funny, you're silly." And he ends it on a dirty joke, because that's his job.
+o|maid|Virgin.
+?|Why end the act like this?|It's a very quiet moment, after all of that shouting. An old man asks not to lose his mind. Then somebody says that the horses are ready, and they've got to go. It shows us what this is going to be about. It isn't really about land or knights any more. It's about whether he can hold himself together.
+EXPLAIN|Lear's waiting for his horses. The Fool tells him riddles, to cheer him up, and to warn him that Regan's going to be just like Goneril. Lear's hardly listening. He says, "I did her wrong," about Cordelia. And then he prays that he won't go mad.
