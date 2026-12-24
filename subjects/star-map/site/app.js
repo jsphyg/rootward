@@ -178,7 +178,7 @@ function drawCompass(cam) {
 function drawLabels() {
   const taken = [...reserved]; ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
   for (const l of labels.sort((a, b) => a.rank - b.rank)) {
-    ctx.font = l.font; const w = ctx.measureText(l.text).width, x = l.center ? l.x - w / 2 : l.x, box = [x - 3, l.y - 16, x + w + 3, l.y + 6];
+    ctx.font = l.font; const w = ctx.measureText(l.text).width, x = l.center ? l.x - w / 2 : l.x, box = [x - 3, l.y - (l.rank === -200 ? 15 : 12), x + w + 3, l.y + 4];
     if (taken.some(t => t[0] < box[2] && box[0] < t[2] && t[1] < box[3] && box[1] < t[3])) continue;
     taken.push(box); ctx.fillStyle = l.color; ctx.fillText(l.text, x, l.y);
   }
@@ -375,7 +375,7 @@ function listTowns() {
   const raw = $("tq").value.trim(), q = plain(raw), pick = p => () => { usePlace({ ...p, guess: false }, true); $("dplace").close(); };
   const c = raw.match(/^(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)$/);
   if (c) { const p = cleanPlace({ lat: +c[1], lon: +c[2] }); return rows($("towns"), p ? [[p.name, "Use this", pick(p)]] : [], "Latitude goes from -90 to 90 and longitude from -180 to 180."); }
-  const found = q ? towns.filter(t => t.key.includes(q)).map(t => [rank(t.key, q), t]).sort((a, b) => a[0] - b[0]).map(x => x[1]) : towns;
+  const found = q ? towns.filter(t => t.key.includes(q)).map(t => [rank(t.key, q), t]).sort((a, b) => a[0] - b[0]).map(x => x[1]) : towns.filter(t => abs(wrap(t.lon - place.lon + 180) - 180) < 15 && abs(t.lat - place.lat) < 25);
   rows($("towns"), found.slice(0, 40).map(t => [t.town, t.area, pick({ lat: t.lat, lon: t.lon, name: t.town })]), "No town by that name here. Try a bigger one nearby, or type latitude and longitude, like 34.0, -81.0.");
 }
 const NOTE = $("pnote").textContent;
@@ -385,6 +385,7 @@ $("gps").onclick = () => {
   const note = t => { $("pnote").textContent = t; }, no = () => note("Your browser didn't share your location. Type a nearby town instead, it works just as well.");
   if (!navigator.geolocation) return no(); note("Finding you…");
   navigator.geolocation.getCurrentPosition(r => {
+    if (!$("dplace").hasAttribute("open")) return;                   // they picked a town while the browser was still asking
     const lat = +r.coords.latitude.toFixed(2), lon = +r.coords.longitude.toFixed(2), t = nearestTown(lat, lon);
     usePlace({ lat, lon, name: t ? t.town : degrees({ lat, lon }), guess: false }, true); $("dplace").close();
   }, no, { timeout: 12000, maximumAge: 600000 });
@@ -406,7 +407,7 @@ function listHits() {
   rows($("hits"), found.slice(0, 80).map(x => [x.text, x.small, () => { $("dsearch").close(); choose(x.c); if (!pointing) goTo(x.c); }]), "Nothing by that name. This map has about 5,000 stars, 88 constellations and the planets.");
 }
 $("search").onclick = () => { $("q").value = ""; listHits(); $("dsearch").showModal(); $("q").focus(); }; $("q").oninput = listHits;
-for (const [box, list] of [["q", "hits"], ["tq", "towns"]]) $(box).addEventListener("keydown", e => { if (e.key === "Enter" && $(box).value.trim()) $(list).querySelector("button")?.click(); });
+for (const [box, list] of [["q", "hits"], ["tq", "towns"]]) $(box).addEventListener("keydown", e => { if (e.key !== "Enter" || e.isComposing) return; e.preventDefault(); if ($(box).value.trim()) $(list).querySelector("button")?.click(); }); // without preventDefault, the same Enter presses the button that gets focus back, and the list opens again
 
 /* ---------- settings ---------- */
 function apply() {

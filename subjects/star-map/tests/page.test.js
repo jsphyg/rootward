@@ -88,9 +88,12 @@ function phoneAngles(az, alt, roll = 0) {
 
   // Place
   p = await open({ geo: [34.0007, -81.0348] }); p.$("where").click(); p.$("gps").click(); ok("my location: rounded, named, saved", /over Columbia/.test(p.$("where").textContent) && p.map.view().place.lat === 34 && !p.$("dplace").hasAttribute("open"), p.$("where").textContent);
+  { p.$("where").click(); await p.type("tq", ""); ok("towns nearby are listed first", /Atlanta|Charlotte/.test(p.$("towns").textContent), p.$("towns").textContent.slice(0, 40)); await p.type("tq", "denver"); const e = new p.win.Event("keydown", { bubbles: true, cancelable: true }); e.key = "Enter"; p.$("tq").dispatchEvent(e); ok("Enter picks the first town, and doesn't press anything else", e.defaultPrevented && /Denver/.test(p.$("where").textContent)); }
   p.$("where").click(); await p.type("tq", "columbia"); ok("towns: Columbia SC comes first", /SC/.test(p.$("towns").querySelector("button").textContent), p.$("towns").textContent.slice(0, 60)); await p.type("tq", "34.0, -81.03"); p.$("towns").querySelector("button").click(); ok("typed latitude and longitude", /34.00° N, 81.03° W/.test(p.$("where").textContent), p.$("where").textContent);
   p.$("where").click(); await p.type("tq", "95, 0"); ok("impossible latitude is refused", !p.$("towns").querySelector("button")); await p.type("tq", "sao paulo"); ok("accents are not needed", /Paulo/.test(p.$("towns").textContent)); p.close();
   p = await open({ geo: "no" }); p.$("where").click(); p.$("gps").click(); ok("location refused: says to type a town", /didn't share/.test(p.$("pnote").textContent) && p.$("dplace").hasAttribute("open")); p.close();
+
+  { let answer; p = await open({ store: { place: COLUMBIA } }); Object.defineProperty(p.win.navigator, "geolocation", { value: { getCurrentPosition: yes => { answer = yes; } } }); p.$("where").click(); p.$("gps").click(); await p.type("tq", "denver"); p.$("towns").querySelector("button").click(); answer({ coords: { latitude: 0, longitude: 0 } }); ok("a late location answer doesn't replace the town you picked", /Denver/.test(p.$("where").textContent)); p.close(); }
 
   // Pointing: feed in the angles a phone would report, and check the map faces the same way
   p = await open({ store: { place: COLUMBIA } }); const decl = p.map.view().decl; let worst = 0;
