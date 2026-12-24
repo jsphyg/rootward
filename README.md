@@ -32,6 +32,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/focus-timer/`: Focus Timer meditation app, copied to `docs/focus-timer/` during publication.
 - `subjects/motion-chimes/`: Motion Chimes, a page where movement seen by the camera plays wind chimes. Copied to `docs/motion-chimes/` during publication.
 - `subjects/theremin/`: Air Theremin, a camera-played theremin page. Copied to `docs/theremin/` during publication.
+- `subjects/loopboard/`: Loopboard, a circuit simulator with twenty missions. `site/` is copied to `docs/loopboard/` during publication. Check it with `node subjects/loopboard/tests/engine.test.js` and `node subjects/loopboard/tests/missions.test.js`.
 - `docs/`: the built site that GitHub Pages serves. Do not edit by hand.
 
 ## Picking the project back up

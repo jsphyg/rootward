@@ -44,6 +44,8 @@ mkdir -p docs/motion-chimes
 cp -R subjects/motion-chimes/. docs/motion-chimes/
 mkdir -p docs/theremin
 cp -R subjects/theremin/. docs/theremin/
+mkdir -p docs/loopboard
+cp -R subjects/loopboard/site/. docs/loopboard/
 mkdir -p docs/orbit
 # Built from jsphyg/orbit-calculator with "python3 pack.py"; copy assets/ here to update.
 cp -R subjects/orbit/. docs/orbit/
