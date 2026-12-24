@@ -1,0 +1,466 @@
+{
+ "title": "Antony and Cleopatra",
+ "slug": "antony-and-cleopatra",
+ "src": "antony-and-cleopatra",
+ "sp": [
+  [
+   "1.1",
+   3,
+   "Philo"
+  ],
+  [
+   "1.2",
+   75,
+   "Antony"
+  ],
+  [
+   "2.1",
+   11,
+   "Pompey"
+  ],
+  [
+   "2.3",
+   16,
+   "Antony"
+  ],
+  [
+   "2.5",
+   12,
+   "Cleopatra"
+  ],
+  [
+   "2.5",
+   47,
+   "Cleopatra"
+  ],
+  [
+   "2.7",
+   68,
+   "Boy"
+  ],
+  [
+   "3.3",
+   5,
+   "Cleopatra"
+  ],
+  [
+   "3.7",
+   27,
+   "Antony"
+  ],
+  [
+   "3.7",
+   31,
+   "Antony"
+  ],
+  [
+   "3.13",
+   44,
+   "Antony"
+  ],
+  [
+   "3.13",
+   56,
+   "Antony"
+  ],
+  [
+   "4.2",
+   9,
+   "Antony"
+  ],
+  [
+   "4.4",
+   5,
+   "Antony"
+  ],
+  [
+   "4.4",
+   14,
+   "Antony"
+  ],
+  [
+   "4.8",
+   3,
+   "Antony"
+  ],
+  [
+   "4.12",
+   6,
+   "Antony"
+  ],
+  [
+   "4.14",
+   9,
+   "Antony"
+  ],
+  [
+   "4.15",
+   5,
+   "Cleopatra"
+  ],
+  [
+   "5.1",
+   17,
+   "Caesar"
+  ],
+  [
+   "5.2",
+   11,
+   "Gallus"
+  ],
+  [
+   "5.2",
+   91,
+   "Cleopatra"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   3,
+   1,
+   "see in him.",
+   "see in him"
+  ],
+  [
+   "1.3",
+   32,
+   5,
+   "Life perfect",
+   "Like perfect"
+  ],
+  [
+   "2.5",
+   47,
+   2,
+   "gracious message.",
+   "gracious message"
+  ],
+  [
+   "3.4",
+   2,
+   5,
+   "The good gods me",
+   "The good gods will mock me"
+  ],
+  [
+   "3.6",
+   18,
+   1,
+   "but did",
+   "but did it"
+  ],
+  [
+   "3.7",
+   29,
+   1,
+   "Strange that power",
+   "Strange that his power"
+  ],
+  [
+   "3.13",
+   60,
+   8,
+   "what I am.",
+   "what I am,"
+  ],
+  [
+   "4.8",
+   7,
+   9,
+   "with rattling",
+   "with our rattling"
+  ],
+  [
+   "4.14",
+   3,
+   0,
+   "Sometimes we",
+   "Sometime we"
+  ],
+  [
+   "4.14",
+   4,
+   0,
+   "my lord,",
+   "my lord."
+  ],
+  [
+   "4.14",
+   11,
+   0,
+   "eunuch; peace",
+   "eunuch; peace!"
+  ],
+  [
+   "5.2",
+   39,
+   4,
+   "And Antony",
+   "An Antony"
+  ],
+  [
+   "5.2",
+   83,
+   5,
+   "shall be enclouded",
+   "shall we be enclouded"
+  ],
+  [
+   "5.2",
+   106,
+   0,
+   "goodness in worm",
+   "goodness in the worm"
+  ],
+  [
+   "5.2",
+   116,
+   5,
+   "venomous fool",
+   "venomous fool,"
+  ],
+  [
+   "4.15",
+   31,
+   6,
+   "is scottish",
+   "is sottish"
+  ]
+ ],
+ "show": {
+  "Enobarbas": "Enobarbus",
+  "Mecaenas Agrippa": "Mecaenas and Agrippa",
+  "Caesar Antony Lepidus": "Caesar, Antony, and Lepidus"
+ },
+ "names": [
+  "Everyone",
+  "All"
+ ],
+ "titles": {
+  "1.1": "Let Rome melt",
+  "1.2": "Fortunes and bad news",
+  "1.3": "The goodbye fight",
+  "1.4": "Caesar isn't pleased",
+  "1.5": "Where is he now?",
+  "2.1": "Pompey makes plans",
+  "2.2": "A wedding, and a golden boat",
+  "2.3": "Stay away from Caesar",
+  "2.4": "Hurry up, Lepidus",
+  "2.5": "Don't hit the messenger",
+  "2.6": "Peace, for now",
+  "2.7": "The party on the boat",
+  "3.1": "Don't win too much",
+  "3.2": "Octavia says goodbye",
+  "3.3": "How tall is she?",
+  "3.4": "The wife in the middle",
+  "3.5": "And then there were two",
+  "3.6": "She comes home on foot",
+  "3.7": "By sea or by land?",
+  "3.8": "Caesar's orders",
+  "3.9": "Antony's orders",
+  "3.10": "She turns and runs",
+  "3.11": "One kiss",
+  "3.12": "The schoolteacher's message",
+  "3.13": "The hand that he kissed",
+  "4.1": "The old thug",
+  "4.2": "The last supper with friends",
+  "4.3": "Music under the ground",
+  "4.4": "Putting his armor on",
+  "4.5": "Enobarbus has gone",
+  "4.6": "The money comes after him",
+  "4.7": "Winning",
+  "4.8": "Home like a hero",
+  "4.9": "Enobarbus and the moon",
+  "4.10": "By sea today",
+  "4.11": "Caesar waits",
+  "4.12": "The ships give up",
+  "4.13": "Tell him that I'm dead",
+  "4.14": "Clouds",
+  "4.15": "The tomb",
+  "5.1": "Antony's sword",
+  "5.2": "The queen's best clothes"
+ },
+ "pitch": "He runs a third of the world, and she's the queen of Egypt. They're both getting older, they fight all the time, and they can't stay away from each other. And there's a cold, clever young man in Rome who's waiting for them to make a mistake. It's huge, it's funny, and it never sits still.",
+ "ask": "Is it worth losing the world for somebody?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "two stray full stops (1.1, 2.5)",
+  "“Like” (1.3)",
+  "“will” (3.4)",
+  "“did” (3.6)",
+  "“his power” (3.7)",
+  "commas (3.13, 5.2)",
+  "“our rattling” (4.8)",
+  "“Sometime”, a full stop and “peace!” (4.14)",
+  "“sottish” (4.15)",
+  "“An Antony”, “shall we be” and “the worm” (5.2)"
+ ],
+ "words": [
+  [
+   "triumvir",
+   "one of the three men who share the Roman world"
+  ],
+  [
+   "triumph",
+   "a parade in Rome after you've won a war"
+  ],
+  [
+   "Egypt",
+   "often it means Cleopatra herself"
+  ],
+  [
+   "dotage",
+   "silly love, like an old man's"
+  ],
+  [
+   "bounty",
+   "kindness, being generous"
+  ],
+  [
+   "becomes",
+   "suits"
+  ],
+  [
+   "square",
+   "to quarrel"
+  ],
+  [
+   "competitor",
+   "partner"
+  ],
+  [
+   "revolted",
+   "changed sides"
+  ],
+  [
+   "render, yield",
+   "give, or give up"
+  ],
+  [
+   "naught",
+   "ruined, or worthless"
+  ],
+  [
+   "yare",
+   "quick and ready"
+  ],
+  [
+   "sirrah",
+   "a word for somebody below you"
+  ],
+  [
+   "knave",
+   "a servant, or a crook"
+  ],
+  [
+   "eunuch",
+   "a man who's been castrated"
+  ],
+  [
+   "Mars",
+   "the god of war"
+  ],
+  [
+   "Venus",
+   "the goddess of love"
+  ],
+  [
+   "Isis",
+   "an Egyptian goddess"
+  ],
+  [
+   "Jove",
+   "king of the gods"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "dispatch",
+   "hurry, or finish"
+  ]
+ ],
+ "who": [
+  [
+   "Mark Antony",
+   "AN-tuh-nee",
+   "One of the three rulers of the Roman world. He's a great soldier, and he's a lot of fun."
+  ],
+  [
+   "Cleopatra",
+   "klee-oh-PAT-ruh",
+   "The queen of Egypt. Nobody ever knows what she'll do next."
+  ],
+  [
+   "Octavius Caesar",
+   "ok-TAY-vee-us SEE-zer",
+   "Another of the three rulers. He's young, and careful, and he doesn't drink."
+  ],
+  [
+   "Lepidus",
+   "LEP-i-dus",
+   "The third ruler. He wants everybody to be friends."
+  ],
+  [
+   "Enobarbus",
+   "ee-no-BAR-bus",
+   "Antony's friend. He says what everybody else is thinking."
+  ],
+  [
+   "Charmian",
+   "CHAR-mee-un (or KAR-mee-un)",
+   "Cleopatra's lady. She's always joking."
+  ],
+  [
+   "Iras",
+   "EYE-rus",
+   "Cleopatra's other lady."
+  ],
+  [
+   "Octavia",
+   "ok-TAY-vee-uh",
+   "Caesar's sister. She's kind and quiet."
+  ],
+  [
+   "Sextus Pompeius",
+   "SEX-tus pom-PAY-us",
+   "Pompey. His father was killed fighting Julius Caesar, and he's got a lot of ships."
+  ],
+  [
+   "Menas",
+   "MEE-nus",
+   "A pirate who works for Pompey."
+  ],
+  [
+   "Agrippa and Mecaenas",
+   "uh-GRIP-uh, muh-SEE-nus",
+   "Caesar's friends and advisers."
+  ],
+  [
+   "Mardian and Alexas",
+   "MAR-dee-un, uh-LEX-us",
+   "Cleopatra's servants."
+  ],
+  [
+   "Eros",
+   "EER-oss",
+   "Antony's servant."
+  ],
+  [
+   "Scarus",
+   "SKAIR-us",
+   "One of Antony's soldiers."
+  ],
+  [
+   "Dolabella and Proculeius",
+   "dol-uh-BEL-uh, pro-kew-LAY-us",
+   "Two of Caesar's officers."
+  ]
+ ]
+}

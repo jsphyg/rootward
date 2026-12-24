@@ -39,7 +39,15 @@
    "Claudio"
   ]
  ],
- "fix": [],
+ "fix": [
+  [
+   "4.2",
+   33,
+   0,
+   "in this manner refused",
+   "in this very manner refused"
+  ]
+ ],
  "names": [],
  "titles": {
   "1.1": "A merry war",
@@ -63,7 +71,9 @@
  "pitch": "Beatrice and Benedick can’t stand each other, and all their friends can see that they’re in love. It’s a romantic comedy about two people who won’t stop arguing.",
  "ask": "Who won?",
  "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
- "fixes": [],
+ "fixes": [
+  "“in this very manner refused” (4.2)"
+ ],
  "words": [
   [
    "ado",

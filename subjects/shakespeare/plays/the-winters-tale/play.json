@@ -102,6 +102,20 @@
    0,
    "shall be be set",
    "shall he be set"
+  ],
+  [
+   "2.3",
+   5,
+   7,
+   "The thought",
+   "The very thought"
+  ],
+  [
+   "3.3",
+   15,
+   0,
+   "that’s not the point",
+   "that’s not to the point"
   ]
  ],
  "show": {
@@ -135,8 +149,10 @@
  "fixes": [
   "“heat” (1.2)",
   "“your hearts” (2.1)",
+  "“The very thought” (2.3)",
   "a comma (3.1)",
   "“Apollo’s” (3.2)",
+  "“to the point” (3.3)",
   "“Bright”, “the”, “the”, “A” and “shall” (4.4)"
  ],
  "words": [
@@ -300,5 +316,6 @@
    "",
    "Two farm girls who both like the Clown."
   ]
- ]
+ ],
+ "checked": "Only some doubtful meanings could be compared with published notes on this play. Where editors disagree, the note says so."
 }

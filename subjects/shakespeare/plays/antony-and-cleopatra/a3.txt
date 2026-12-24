@@ -1,0 +1,971 @@
+== 3.1
+WHERE|d|A plain in Syria.
+WHO|Ventidius, one of Antony's generals. He's just won a big battle.
+WANT|His friend wants him to go on and win more. He's too careful for that.
+BEFORE|Antony sent Ventidius to fight the Parthians, Rome's worst enemies.
+@ 0-1
+> Ventidius marches in, with Silius, and Roman soldiers. They're carrying the body of a prince.
+> Ventidius: Now, Parthia, you always hit us with your arrows, and now we've hit you. Luck's let me get revenge for the death of Marcus Crassus. Carry the king's son's body in front of our army. King Orodes, your Pacorus has paid for Marcus Crassus.
+b|darting Parthia|Parthian soldiers rode away from you, and turned round and shot arrows at you over the horse's tail.
+j|struck|He's hit the people who do the hitting.
+b|Marcus Crassus|A great Roman, who ruled with Julius Caesar and the first Pompey. The Parthians had killed him, and people said that they poured gold in his mouth. Orodes was their king, and Pacorus was his son.
+@ 2
+> Silius: Noble Ventidius, while your sword's still warm with Parthian blood, go after the ones who are running away. Ride through Media, and Mesopotamia, and all the places where they'll hide. Then Antony, your great captain, will put you in a victory chariot, with flowers on your head.
+o|fugitive|Running away.
+o|spur|Ride fast.
+o|routed|Beaten.
+o|grand|Great.
+@ 3
+> Ventidius: Oh, Silius, Silius, I've done enough. Remember this: a man in a lower place can do something too great. Learn this from me, Silius. It's better to leave something undone than to get too famous when the man we serve isn't there. Caesar and Antony have always won more through their officers than by themselves. Sossius had my job in Syria. He was Antony's officer, and he got more famous every minute, and it lost him Antony's favor. If you do more in a war than your captain can, you've become your captain's captain. A soldier should be ambitious. But he'd rather lose than win something that puts his captain in the shade. I could do more good for Antony, but it'd offend him. And if he was offended, all that I'd done would be for nothing.
+o|act|Deed.
+o|renown|Fame.
+o|by the minute|Every minute.
+p|gain which darkens him|If you win too much, your boss is standing in your shadow.
+o|perish|Be lost.
+?|Why does he stop?|He's just won the biggest battle in the whole play, and nobody knows him. If he went on, he could win a country. He doesn't dare. "If you do more than your captain can, you're your captain's captain." You may have worked for somebody like that. It's a tiny scene, and people often cut it. But it tells you how Antony got to be so great. Other people did it.
+@ 4-5
+> Silius: You've got something, Ventidius, that makes a soldier more than just a sword. Are you going to write to Antony?
+> Ventidius: I'll humbly tell him what we've done in his name. That's the magic word in a war. I'll say how his flags, and his well-paid men, have chased the Parthian horsemen off the field like tired old nags, and nobody had ever beaten them before.
+o|distinction|Being different, honor.
+o|signify|Tell.
+o|effected|Done.
+o|horse|Soldiers on horses.
+o|jaded|Driven, like worn out old horses.
+@ 6-7
+> Silius: Where is he now?
+> Ventidius: He's going to Athens. We'll get there before him, as fast as we can with all that we've got to carry. Come on, there! March!
+> They go.
+o|purposeth|Plans to go.
+o|weight|Baggage.
+EXPLAIN|One of Antony's generals has won a great battle in the east, while Antony was drinking on a boat. His friend says that he should go on and win more. He says no. If he gets too famous, Antony will be jealous, and it'll be the end of him.
+== 3.2
+WHERE|b|Rome. An ante-chamber in Caesar’s house.
+WHO|Agrippa and Enobarbus, who make jokes. Then Caesar, saying goodbye to his sister.
+WANT|Caesar wants Antony to be good to her.
+BEFORE|Pompey's gone home. Antony and Octavia are off to Athens.
+@ 0-3
+> Agrippa comes in at one door, and Enobarbus at another.
+> Agrippa: Well, have the brothers gone?
+> Enobarbus: They've finished with Pompey, and he's gone. The other three are signing the papers. Octavia's crying, because she's got to leave Rome. Caesar's sad. And Lepidus has been feeling sick ever since Pompey's party, Menas says, like a girl in love.
+> Agrippa: Noble Lepidus!
+o|parted|Left.
+o|dispatch’d|Finished.
+o|sealing|Signing.
+b|green sickness|An illness that girls were supposed to get when they were in love. He's got a hangover.
+@ 4-11
+> Enobarbus: He's a very fine man. Oh, how he loves Caesar!
+> Agrippa: Yes, but how he adores Mark Antony!
+> Enobarbus: Caesar? He's the Jupiter of all men.
+> Agrippa: What's Antony? He's the god of Jupiter.
+> Enobarbus: Did you say Caesar? Wow! There's nobody like him!
+> Agrippa: Oh, Antony! Oh, you magic bird!
+> Enobarbus: If you want to praise Caesar, just say "Caesar". That's enough.
+> Agrippa: Yes, he's been serving them both big helpings of praise.
+j|O, how he loves Caesar|They're doing an impression of Lepidus. He crawls to both of them, and he can't decide which one's greater.
+o|non-pareil|One with no equal.
+b|Arabian bird|The phoenix. There was only ever one of them in the world.
+o|plied|Kept feeding.
+?|What are they laughing at?|Lepidus can't say anything nice about one of them without saying something nicer about the other. He's scared of them both. So these two do an impression of him, and it gets sillier and sillier. Then he walks in.
+@ 12-15
+> Enobarbus: But he loves Caesar best. And he loves Antony. Oh! Hearts can't think it, tongues can't say it, sums can't add it up, writers can't write it, singers can't sing it, how much he loves Antony. But as for Caesar, kneel down, kneel down, and be amazed.
+> Agrippa: He loves them both.
+> Enobarbus: They're the dung, and he's their beetle.
+> There are trumpets outside.
+> Enobarbus: There. It's time to ride. Goodbye, noble Agrippa.
+> Agrippa: Good luck, good soldier. Goodbye.
+o|scribes, bards|Writers and singers.
+o|cast, write, sing, number|Work out, write, sing, count. It goes with the list before it.
+j|They are his shards, and he their beetle|Shards are patches of dung. He's a beetle, crawling happily from one to the other. They could also be a beetle's wing cases, that hold it up.
+o|to horse|The signal to ride.
+@ 16-19
+> Caesar, Antony, Lepidus, and Octavia come in.
+> Antony: Don't come any further, sir.
+> Caesar: You're taking away a big part of me. Treat it well. Sister, be the wife that I think you are, and that I'd bet everything I've got on. Most noble Antony, she's a perfect piece of goodness, and we've put her between us, to stick our love together like cement. Don't let her be the battering ram that knocks the whole castle down. If we don't both take care of her, it'd have been better to be friends without her.
+> Antony: Don't offend me by not trusting me.
+o|band|Promise, bond.
+o|approof|Being proved good.
+o|builded|Standing.
+p|the ram to batter|A big log for knocking down walls. Octavia could hold them together, or break them apart.
+o|mean|Thing in between.
+@ 20-23
+> Caesar: I've said it.
+> Antony: However hard you look, you won't find the smallest reason for what you seem to be afraid of. So may the gods keep you, and make every Roman heart do what you want! We'll say goodbye here.
+> Caesar: Goodbye, my dearest sister. I hope that you'll be well. I hope that the wind and the sea are kind to you, and make you happy! Goodbye.
+> Octavia: My noble brother!
+o|curious|Fussy, looking hard.
+o|ends|Plans.
+o|elements|Weather.
+@ 24-28
+> Antony: It's April in her eyes. It's the spring of love, and these are the showers that bring it on. Cheer up.
+> Octavia: (to Caesar) Sir, look after my husband's house. And...
+> Caesar: What, Octavia?
+> Octavia: I'll whisper it to you.
+> Antony: Her tongue won't do what her heart says, and her heart can't tell her tongue what to say. She's like a swan's feather, floating on the water at high tide, and it doesn't go one way or the other.
+p|The April’s in her eyes|She's crying. It rains in April.
+p|the swan’s down-feather|The tide's stopped, just before it turns. The feather doesn't move. She loves them both, and she can't go either way.
+?|Is this marriage going to work?|Everybody's crying. Caesar's crying, and he never does. Antony says something really beautiful about her tears. He means it, too. He's good at meaning things. He's meant all of them so far.
+?|What does she whisper?|We never find out. She starts to say something, out loud, about looking after her husband's house. And she stops. "I'll tell you in your ear." Then Antony says that beautiful thing about a feather, and nobody asks her. She's got about two lines, and everybody else is telling her how she feels. If you were her, what would you be saying to your brother just then?
+@ 29-33
+> Enobarbus: (to Agrippa) Is Caesar going to cry?
+> Agrippa: (to Enobarbus) There's a cloud on his face.
+> Enobarbus: (to Agrippa) That'd be bad in a horse, and it's bad in a man.
+> Agrippa: (to Enobarbus) Well, Enobarbus, when Antony found Julius Caesar dead, he nearly roared with crying. And he cried when he found Brutus killed at Philippi.
+> Enobarbus: (to Agrippa) Yes, he had a runny nose that year. He howled over what he'd been glad to destroy, believe me, until I was crying too.
+j|a cloud in’s face|Caesar's about to cry. But a horse with a dark face, and no white on it, was supposed to be bad-tempered. So he takes it to be about horses.
+o|rheum|A cold, a runny nose.
+o|confound|Destroy.
+j|Till I wept too|He doesn't think that Antony's tears are worth much.
+@ 34-39
+> Caesar: No, sweet Octavia, I'll always write to you. Time won't go faster than I'll be thinking of you.
+> Antony: Come on, sir, come on. I'll wrestle with you, to see who loves you more. Look, I've got you here. Now I'm letting you go, and giving you to the gods.
+> Caesar: Goodbye. Be happy!
+> Lepidus: May all the stars light up your way!
+> Caesar: Goodbye, goodbye!
+> He kisses Octavia.
+> Antony: Goodbye!
+> The trumpets play. They all go.
+o|still|Always.
+o|Out-go|Go faster than.
+j|I’ll wrestle with you|He's hugging Caesar.
+EXPLAIN|Antony and Octavia are leaving for Athens. Two of the soldiers make fun of Lepidus, who loves everybody. Caesar tells Antony to be good to his sister, and it sounds a bit like a threat. She cries, and she can't say what's wrong. Antony's kind to her. It all looks very nice, and nobody quite believes in it.
+== 3.3
+WHERE|a|Alexandria. Cleopatra’s palace.
+WHO|Cleopatra, and the messenger that she beat up.
+WANT|She wants to hear that Octavia's ugly.
+BEFORE|She sent for a description of Antony's new wife.
+@ 0-7
+> Cleopatra comes in with Charmian, Iras, and Alexas.
+> Cleopatra: Where's the man?
+> Alexas: He's half scared to come in.
+> Cleopatra: Oh, nonsense.
+> The same messenger comes in.
+> Cleopatra: Come here, sir.
+> Alexas: Good majesty, King Herod himself wouldn't dare to look at you unless you were in a good mood.
+> Cleopatra: I'll have that Herod's head. But how, when Antony's gone, and he's the one who could get it for me? (To the messenger) Come closer.
+o|afeard|Afraid.
+b|Herod of Jewry|The king who killed the babies. In plays he was always roaring. If he's scared, then anybody would be.
+j|Through whom I might command it|She wants a man's head, and she's only sorry that Antony isn't there to get it.
+@ 8-14
+> Messenger: Most gracious majesty...
+> Cleopatra: Did you see Octavia?
+> Messenger: Yes, great queen.
+> Cleopatra: Where?
+> Messenger: In Rome, madam. I looked her in the face, and saw her walking between her brother and Mark Antony.
+> Cleopatra: Is she as tall as me?
+> Messenger: She isn't, madam.
+o|dread|Terrible, great.
+@ 15-19
+> Cleopatra: Did you hear her talk? Is her voice high or low?
+> Messenger: I heard her talk, madam. It's low.
+> Cleopatra: That's not so good. He can't like her for long.
+> Charmian: Like her! Oh, Isis! It's impossible.
+> Cleopatra: I think so too, Charmian. She's got a dull voice, and she's a dwarf! How does she walk? Does she walk like a queen? Think, if you've ever seen a queen.
+o|shrill-tongued|With a high, sharp voice.
+j|he cannot like her long|He's said that her voice is low. That's supposed to be a good thing. She's going to make it into a bad one.
+o|dwarfish|He never said that. He said that she was shorter.
+o|gait|Way of walking.
+?|How's he learned to do this?|Last time he told her the truth, and she hit him. So now he's careful. Is she tall? No, she's short. How does she walk? She creeps. He's got gold in his hand by the end of it. He hasn't told any lies, exactly.
+@ 20-25
+> Messenger: She creeps. You can't tell if she's moving or standing still. She looks more like a body than somebody alive. She's more like a statue than something that breathes.
+> Cleopatra: Are you sure?
+> Messenger: Yes, or I haven't got any eyes.
+> Charmian: There aren't three people in Egypt who could have noticed more.
+> Cleopatra: He's very clever, I can see that. There's nothing in her so far. This man's got good taste.
+> Charmian: Excellent.
+j|She creeps|He's learned. Last time he told the truth, and he got hit. He's not going to make that mistake again.
+o|station|Standing.
+o|breather|Living person.
+o|observance|Eyes, power to notice.
+o|perceive’t|See it.
+@ 26-32
+> Cleopatra: Guess how old she is, please.
+> Messenger: Madam, she was a widow...
+> Cleopatra: A widow! Did you hear that, Charmian?
+> Messenger: And I think that she's thirty.
+> Cleopatra: Do you remember her face? Is it long or round?
+> Messenger: It's too round.
+> Cleopatra: People with round faces are usually stupid, too. What color's her hair?
+b|thirty|Cleopatra was about thirty herself. She doesn't say anything about that one.
+b|round|People who studied faces said that a round one meant that you were stupid.
+@ 33-35
+> Messenger: Brown, madam. And her forehead's as low as she could wish.
+> Cleopatra: Here's some gold for you. You mustn't mind that I was sharp with you before. I'll use you again. I think that you're very good at your job. Go and get ready. Our letters are written.
+> The messenger goes.
+> Charmian: He's a nice man.
+j|As low as she would wish it|People liked a high forehead. "As low as you'd want" means "horribly low".
+o|sharpness|Bad temper.
+o|proper|Good, handsome.
+@ 36-41
+> Cleopatra: Yes, he is. I'm very sorry that I was so rough with him. From what he says, this woman's nothing special.
+> Charmian: Nothing at all, madam.
+> Cleopatra: The man's seen a queen, so he should know.
+> Charmian: Has he seen a queen? God help us, he's worked for you for so long!
+> Cleopatra: There's one more thing that I want to ask him, good Charmian. But it doesn't matter. Bring him to me when I'm writing. It may all turn out all right.
+> Charmian: I'm sure of it, madam.
+> They go.
+o|harried|Handled roughly.
+o|no such thing|Nothing special.
+o|defend|Forbid.
+o|warrant|Promise.
+?|Does she really believe him?|She's not stupid. She knows that he's scared stiff, and that he's being paid. But she asks him one thing at a time, and he gives her what she wants, and Charmian says "Excellent." By the end she's feeling much better. We've all asked a friend, "But is she prettier than me?" It isn't a question. You know what they've got to say.
+EXPLAIN|Cleopatra sends for the same messenger, and asks him what Octavia's like. He's learned his lesson. He says that she's short, and she's got a round face, and she creeps. Cleopatra's delighted. She gives him gold, and says that he's got very good judgment.
+== 3.4
+WHERE|c|Athens. A room in Antony’s house.
+WHO|Antony and Octavia. They're married, and it isn't going well.
+WANT|Octavia wants her husband and her brother to stop fighting.
+BEFORE|They've been living in Athens. Caesar's been making trouble.
+@ 0-1
+> Antony comes in with Octavia.
+> Antony: No, no, Octavia, it isn't only that. I could excuse that, and a thousand things like it. But he's started a new war with Pompey. He's made his will, and read it out in public. He hardly talked about me. When he had to say something good about me, he was cold and sick about it, and he gave me the smallest bit that he could. When somebody gave him a good chance to do it, he didn't take it, or he said it through his teeth.
+o|semblable import|The same sort.
+o|waged|Fought.
+b|made his will, and read it|He was showing the people what he'd leave to them, to make them love him. In the history books it was Antony's will that he read out.
+o|scantly|Hardly at all.
+o|perforce|By force.
+o|vented|Said.
+o|narrow measure|Small amount.
+o|hint|Chance.
+o|from his teeth|Through his teeth, without meaning it.
+@ 2
+> Octavia: Oh, my good lord, don't believe all of it. Or if you've got to believe it, don't be angry about all of it. If you two split up, no unluckier woman ever stood in the middle, praying for both sides. The good gods will laugh at me when I pray, "Oh, bless my lord and husband!" and then undo it by shouting just as loud, "Oh, bless my brother!" I want my husband to win, and I want my brother to win, and one prayer wrecks the other one. There isn't any middle way between them at all.
+o|Stomach|Be angry about.
+o|division|Split.
+o|parts|Sides.
+o|presently|Right away.
+w|Husband win, win brother|She's praying for both. If one prayer works, the other one doesn't.
+@ 3
+> Antony: Kind Octavia, give your best love to whichever one tries hardest to keep it. If I lose my honor, I lose myself. I'd be better not to be yours than to be yours with all my branches cut off. But you asked if you could go between us, so you can. While you do it, lady, I'll get ready for a war that'll put your brother in the shade. Go as fast as you can. So you've got what you wanted.
+o|draw to|Go toward.
+o|branchless|Cut down, like a tree with no branches.
+o|raise|Start.
+o|stain|Make look small.
+@ 4-5
+> Octavia: Thank you, my lord. May great Jupiter use me to bring you together, though I'm so very weak! If you two went to war, it'd be as if the world split open, and dead men had to fill up the hole.
+> Antony: When you can see who started this, be angry with him. We can't both be so exactly in the wrong that you can love us both just the same. Get ready to go. Choose who you'd like to take with you, and spend whatever you want.
+> They go.
+o|reconciler|Person who makes peace.
+o|cleave|Split open.
+o|solder up|Glue, with hot metal.
+o|rift|Crack.
+o|move with|Go equally to.
+o|Provide your going|Get ready to go.
+?|Can she win?|Everybody else in this play knows whose side they're on. She's got two sides, and she loves them both. Whatever happens, somebody that she loves will lose. She sees it exactly. She says that it'd be like the world cracking open, and filling the crack with dead men. And Antony's kind to her, and he lets her go. He tells her to take whatever she wants. He doesn't tell her that he'll miss her.
+EXPLAIN|Antony's angry with Caesar. He says that he's started a new war, and he's been saying nasty things about him. Octavia's stuck between her husband and her brother. She asks if she can go to Rome and make peace. Antony says yes. He'll be getting ready for war while she's gone.
+== 3.5
+WHERE|b|The same. Another room.
+WHO|Enobarbus, and Eros, who looks after Antony.
+WANT|They're swapping news.
+BEFORE|Octavia's going to Rome to make peace.
+@ 0-6
+> Enobarbus and Eros come in, and meet each other.
+> Enobarbus: Hello, Eros, my friend!
+> Eros: There's strange news, sir.
+> Enobarbus: What is it, man?
+> Eros: Caesar and Lepidus have gone to war with Pompey.
+> Enobarbus: That's old. How did it come out?
+> Eros: Caesar used Lepidus in the war against Pompey, and then he said that they weren't equals any more. He wouldn't let him share the glory. And he didn't stop there. He accused him of writing letters to Pompey, before. Nobody else said it, but he had him arrested. So the poor third one's locked up, until death lets him out.
+o|success|Result. It didn't have to be a good one.
+o|rivality|Being an equal partner.
+o|resting|Stopping.
+o|appeal|Accusation. Caesar was the only one who said it, and that was enough.
+o|up|Locked up.
+o|enlarge his confine|Let him out of his prison.
+@ 7-9
+> Enobarbus: Then, world, you've only got two jaws left. You can throw all the food that you've got between them, and they'll grind each other up. Where's Antony?
+> Eros: He's walking in the garden, like this. He's kicking the straws in front of him, and shouting, "Lepidus, you fool!" And he says that he'll cut the throat of the officer who murdered Pompey.
+> Enobarbus: Our great fleet's ready to go.
+p|a pair of chaps|Chaps are jaws. There used to be three of them. Now there are only two, and they'll chew each other up.
+o|spurns|Kicks.
+o|rush|Straw. Floors were covered with it.
+o|rigg’d|Ready to sail.
+@ 10-12
+> Eros: To Italy, to fight Caesar. There's more, Enobarbus. My lord wants you right away. I could've told you my news later.
+> Enobarbus: It'll be a disaster. But never mind. Take me to Antony.
+> Eros: Come on, sir.
+> They go.
+o|naught|A disaster.
+?|What's just happened?|It went by very fast. Pompey's dead. Lepidus is in prison for ever. The last time that we saw them they were holding hands and singing. Shakespeare doesn't show us any of it. Two men tell each other in a corridor. There were three rulers, and a rebel. Now there are two. It's like watching pieces being taken off a chess board.
+EXPLAIN|Enobarbus hears the news. Caesar's beaten Pompey, and Pompey's been killed. Then he locked up Lepidus. So now there are only two men left, Caesar and Antony. They're going to fight.
+== 3.6
+WHERE|c|Rome. Caesar’s house.
+WHO|Caesar and his friends. Then his sister, who's come home.
+WANT|Caesar wants everybody to know what Antony's done.
+BEFORE|Octavia left Athens to make peace. As soon as she'd gone, Antony left too.
+@ 0-1
+> Caesar comes in with Agrippa and Mecaenas.
+> Caesar: He's done all this in Alexandria, and more, to spit in Rome's face. It was like this. In the market place, on a silver platform, he and Cleopatra sat on gold thrones, in front of everybody. At their feet was Caesarion, who they say's my father's son, and all the bastards that the two of them have made since then. He gave Egypt to her. He made her the queen of lower Syria, and Cyprus, and Lydia, with nobody over her.
+o|Contemning|Looking down on.
+o|tribunal silver’d|Silver platform.
+b|Caesarion|Cleopatra's son with Julius Caesar.
+b|my father’s son|Julius Caesar was really his great-uncle, and had adopted him. If there's a real son, it's a danger to him.
+o|unlawful issue|Bastards.
+o|stablishment|Rule.
+o|Absolute|With nobody above her.
+?|Why's he so angry about some chairs?|Antony and Cleopatra sat on golden thrones, in front of everybody, and gave away countries to their children. Some of them were Rome's countries. She was dressed as a goddess. To Caesar, it looks like a man who's starting his own empire. And he's perfectly right.
+@ 2-5
+> Mecaenas: In front of everybody?
+> Caesar: In the public square, where they have their sports. He said that his sons were kings of kings. He gave Alexander great Media, and Parthia, and Armenia. He gave Ptolemy Syria, and Cilicia, and Phoenicia. She was dressed as the goddess Isis that day, and they say that she often sees people dressed like that.
+> Mecaenas: Rome should be told.
+> Agrippa: They're already sick of how rude he is. They'll stop thinking well of him.
+b|Alexander|Antony and Cleopatra had twins, a boy and a girl, and then another boy.
+o|habiliments|Clothes.
+b|Isis|The great goddess of Egypt.
+o|audience|Meetings.
+o|queasy|Sick to the stomach.
+o|insolence|Rudeness.
+@ 6-8
+> Caesar: The people know. And now they've heard what he's accusing me of.
+> Agrippa: Who's he accusing?
+> Caesar: Me. He says that when we'd beaten Sextus Pompey in Sicily, we didn't give him his share of the island. Then he says that he lent me some ships, and didn't get them back. And he's upset that Lepidus was thrown out of the three of us. And that when he was, we kept all his money.
+o|spoil’d|Robbed, beaten.
+o|rated|Given.
+o|unrestored|Not given back.
+o|frets|Complains.
+o|triumvirate|Group of three rulers.
+o|deposed|Thrown out.
+o|detain|Keep.
+o|revenue|Income.
+@ 9-12
+> Agrippa: Sir, somebody should answer that.
+> Caesar: It's done already, and the messenger's gone. I told him that Lepidus had got too cruel. He was using his power badly, and he deserved what he got. As for what I've conquered, he can have a share. But then I want the same from his Armenia, and the other kingdoms that he's conquered.
+> Mecaenas: He'll never agree to that.
+> Caesar: Then we mustn't agree to this.
+o|yield|Agree.
+@ 13-16
+> Octavia comes in with a few servants.
+> Octavia: Hello, Caesar, my lord! Hello, dearest Caesar!
+> Caesar: I never thought that I'd call you a woman who's been thrown away!
+> Octavia: You haven't called me that, and you've got no reason to.
+o|cast-away|Thrown away. She hasn't said a word yet.
+@ 17
+> Caesar: Why have you crept up on us like this? You're not coming like Caesar's sister. Antony's wife should have an army to walk in front of her. We should've heard the horses long before we saw her. There should've been men in the trees all along the road. People should've been fainting because they'd waited so long to see you. There should've been so many soldiers with you that the dust went up to the roof of heaven. But you've come to Rome like a girl who's going to market. You didn't let us make a show of our love, and if people can't see it, they often think that it isn't there. We'd have met you by sea and by land, and had a bigger welcome for you at every stop.
+o|usher|Somebody who walks in front.
+o|ere|Before.
+o|ascended|Gone up.
+o|populous|Huge.
+j|A market-maid to Rome|He's upset because she came quietly. There weren't any crowds, so nobody saw how much he loves her.
+o|prevented|Come too soon for.
+o|ostentation|Big show.
+o|augmented|Bigger each time.
+?|Is he being a good brother?|He's very sorry for her. He really does love her, I think. But listen to what he's upset about. There were no horses. There was no dust. There weren't any men in the trees. It's as if she'd spoiled a parade. He used her to tie up a deal. Now he's going to use her to start a war. She's come all this way to make peace, and he hasn't asked her what she wants.
+@ 18-22
+> Octavia: My good lord, nobody made me come like this. I did it because I wanted to. My lord Mark Antony heard that you were getting ready for war, and he told me, and it made me sad. So I begged him to let me come back.
+> Caesar: And he soon said yes, because you were in the way of him and what he wanted.
+> Octavia: Don't say that, my lord.
+> Caesar: I've got people watching him, and I hear what he does on the wind. Where is he now?
+> Octavia: In Athens, my lord.
+o|constrain’d|Forced.
+o|withal|With it.
+o|pardon|Permission.
+o|obstruct|Something in the way.
+w|My lord, in Athens|She thinks that she knows where her husband is. Everybody else in the room knows better.
+@ 23
+> Caesar: No, my poor sister. Cleopatra's only got to nod, and he's gone to her. He's given his empire to a whore, and now they're getting all the kings of the earth together for a war. He's got Bocchus, the king of Libya. Archelaus of Cappadocia. Philadelphos, the king of Paphlagonia. The Thracian king, Adallas. King Malchus of Arabia. The king of Pont. Herod of Jewry. Mithridates, the king of Comagene. Polemon and Amyntas, the kings of Mede and Lycaonia. And there's a longer list of crowns than that.
+o|nodded him to her|She's only got to nod.
+o|levying|Collecting for war.
+b|Bocchus, the king of Libya|He's got a list of ten kings. It doesn't matter if you don't know them. It's supposed to sound like the whole world.
+o|sceptres|Kings.
+@ 24-25
+> Octavia: Oh, I'm so unhappy! My heart's cut in two, between two people I love who are hurting each other!
+> Caesar: You're welcome here. Your letters stopped us from starting. Then we saw that he was cheating you, and that we were in danger from doing nothing. Cheer up. Don't let these times upset you. They're forcing us to do things that'll spoil your happiness. What's been decided has got to happen, so don't cry over it. Welcome to Rome. Nothing's dearer to me than you. You've been treated worse than anybody could imagine. The high gods want justice for you, and they're using us, and everybody who loves you, to get it. Be comforted. You're always welcome here.
+o|wretched|Unhappy.
+o|afflict|Hurt.
+o|withhold|Stop.
+o|negligent danger|Danger from not paying attention.
+o|time|What's happening.
+o|content|Happiness.
+o|destiny|Fate.
+o|unbewail’d|Without being cried over.
+o|abused|Badly treated.
+o|ministers|Servants.
+@ 26-29
+> Agrippa: Welcome, lady.
+> Mecaenas: Welcome, dear madam. Everybody in Rome loves you, and feels sorry for you. It's only that cheat Antony, who doesn't care how disgusting he is, who's turned you out. He's given his great power to a slut, and she's making a big noise with it against us.
+> Octavia: Is that true, sir?
+> Caesar: Quite true. You're welcome, sister. Please, go on being patient. My dearest sister!
+> They go.
+o|large|Free.
+o|abominations|Disgusting acts.
+o|regiment|Power.
+o|trull|Whore.
+o|noises it|Makes a noise.
+EXPLAIN|Caesar tells his friends what Antony's been doing. He sat on a gold throne in Alexandria, with Cleopatra dressed as a goddess, and gave away countries to their children. Then Octavia arrives, with hardly anybody, to make peace. She thinks that Antony's in Athens. Caesar has to tell her that he's gone back to Cleopatra. So it's going to be war.
+== 3.7
+WHERE|d|Near Actium. Antony’s camp.
+WHO|Antony, Cleopatra, and a lot of soldiers who think that he's wrong.
+WANT|Cleopatra wants to be in the war. Everybody wants Antony to fight on land.
+BEFORE|It's war. Caesar's army's on its way to Greece.
+@ 0-6
+> Cleopatra comes in with Enobarbus.
+> Cleopatra: I'll get even with you, don't you worry.
+> Enobarbus: But why, why, why?
+> Cleopatra: You've been speaking against me being in this war. You say that it isn't right.
+> Enobarbus: Well, is it? Is it?
+> Cleopatra: The war was declared on me. So why shouldn't I be here myself?
+> Enobarbus: (to himself) Well, I could tell you. If we took mares to war as well as stallions, the stallions would be no use at all. The mares would be carrying the soldier, and his horse too.
+o|forspoke|Spoken against.
+o|denounced against us|It's a war against her. Caesar said that he was fighting the queen, and not Antony. It sounded better in Rome.
+j|horse and mares together|If you bring female horses to a war, the males can't think about anything else. He's being very rude about it, under his breath.
+@ 7-10
+> Cleopatra: What did you say?
+> Enobarbus: Antony can't think with you here. You'll take his heart, and his head, and his time, and he can't spare them now. They already say that he isn't serious. In Rome they say that a eunuch called Photinus, and your maids, are running this war.
+> Cleopatra: I hope that Rome sinks, and that their tongues rot for saying things about us! I'm paying for part of this war. I'm the head of my kingdom, and I'm going to be there, like a man. Don't argue. I won't stay behind.
+> Enobarbus: All right, I've finished. Here comes the emperor.
+o|puzzle|Confuse.
+o|Traduced|Talked about badly.
+o|levity|Silliness.
+o|eunuch|A man who's been castrated.
+o|charge|Cost.
+o|president|Head.
+@ 11-13
+> Antony comes in with Canidius.
+> Antony: Isn't it strange, Canidius, that he could get across the Ionian Sea so fast, from Tarentum and Brundusium, and take Toryne? (To Cleopatra) Have you heard about it, sweetheart?
+> Cleopatra: Nobody's more surprised by speed than slow people.
+o|take in|Capture.
+o|Celerity|Speed.
+@ 14-19
+> Antony: That's a good one. The best of men could've said it, to make fun of being slow. Canidius, we're going to fight him at sea.
+> Cleopatra: At sea! Of course.
+> Canidius: Why would my lord do that?
+> Antony: Because he's daring us to.
+> Enobarbus: You dared him to fight you man to man.
+> Canidius: Yes, and to have the battle at Pharsalia, where Julius Caesar fought Pompey. But when it doesn't suit him, he won't do it. And you should do the same.
+o|slackness|Being slow.
+j|By sea! what else|She's got ships.
+j|So hath my lord dared him to single fight|"You dared him to do something, and he was too clever. So why are you doing what he dares you?"
+b|Pharsalia|Where Julius Caesar beat the first Pompey.
+o|vantage|Advantage.
+@ 20-21
+> Enobarbus: You haven't got good men on your ships. Your sailors drive mules, and cut corn. They were grabbed in a hurry, and forced to come. The men in Caesar's fleet have often fought Pompey. Their ships are quick, and yours are heavy. It's no shame to you if you won't fight him at sea, when you're ready for him on land.
+> Antony: At sea, at sea.
+o|muleters|Men who drive mules.
+o|reapers|Farm workers who cut the corn.
+o|Ingross’d|Collected up.
+o|impress|Forcing men to be soldiers.
+o|yare|Quick and light.
+o|fall|Come to.
+@ 22-25
+> Enobarbus: Great sir, then you're throwing away all your skill as a soldier on land. You're splitting up your army, and most of it's foot soldiers with scars. You're not using what you're famous for knowing. You're giving up something that's sure to work, and trusting yourself to luck and accident, when you could be safe.
+> Antony: I'll fight at sea.
+> Cleopatra: I've got sixty ships, and Caesar hasn't got any better.
+> Antony: We'll burn the ships that we don't need. We'll put all our men on the rest, and beat Caesar back from Actium when he comes. If we lose, we can still do it on land.
+b|Actium|A place on the coast of Greece.
+o|merely|Completely.
+o|absolute|Perfect.
+o|Distract|Split up.
+o|footmen|Foot soldiers.
+o|unexecuted|Not used.
+o|forego|Give up.
+o|assurance|Being safe.
+o|hazard|Danger.
+o|overplus|Extra.
+?|Why doesn't he want her there?|He says that she'll take up Antony's mind, and his time. He says it with a rude joke about horses. She says, "I'm paying for this war. I'm the head of my country. I'm coming." It's hard to argue with that, and he doesn't. But he hasn't changed his mind.
+@ 26-29
+> A messenger comes in.
+> Antony: What do you want?
+> Messenger: The news is true, my lord. They've seen him. Caesar's taken Toryne.
+> Antony: Can he be there himself? It's impossible. It's strange that even his army's there. Canidius, you'll look after our nineteen legions on land, and our twelve thousand horsemen. We're going to our ship. (To Cleopatra) Come on, my sea goddess!
+b|Toryne|A town near Actium. You say it "to-RYE-nee".
+o|descried|Seen.
+o|power|Army.
+b|Thetis|A sea goddess. He means Cleopatra.
+?|Why won't he listen?|Three different soldiers tell him. They all give him good reasons. He's got the best army in the world, and his ships are full of farm boys. He says, "At sea, at sea." He never gives a reason, only that Caesar dared him. She's standing next to him, and she's got sixty ships. He can't say it in front of his men. So he just says it louder.
+@ 30-33
+> A soldier comes in.
+> Antony: Hello, good soldier. What is it?
+> Soldier: Oh, noble emperor, don't fight at sea. Don't trust those rotten planks. Don't you believe in this sword, and in my scars? Let the Egyptians and the Phoenicians go splashing about like ducks. We've always won by standing on the ground, and fighting foot to foot.
+> Antony: Well, well. Let's go!
+> Antony, Cleopatra, and Enobarbus go.
+o|misdoubt|Not trust.
+o|Phoenicians|People from what's now Lebanon. They were famous sailors.
+o|a-ducking|Splashing about, like ducks.
+@ 34-37
+> Soldier: By Hercules, I think that I'm right.
+> Canidius: You are, soldier. But he isn't doing this with his own strength. Our leader's being led, and we're women's men.
+> Soldier: You're keeping the legions and the horses together on land, aren't you?
+> Canidius: Marcus Octavius, Marcus Justeius, Publicola, and Caelius are going to sea. But we're all staying on land. Caesar's so fast that you can't believe it.
+j|we are women’s men|He means that Cleopatra's in charge.
+o|Carries|Goes.
+?|Who knows what's going to happen?|A soldier with no name begs him to stay on land. "Don't trust those rotten planks." Antony says, "Well, off we go." Everybody below him can see it. The higher up you are in this play, the worse you seem to see.
+@ 38-44
+> Soldier: While he was still in Rome, he sent his army out in such little pieces that he fooled all the spies.
+> Canidius: Who's his second in command, do you know?
+> Soldier: They say that it's somebody called Taurus.
+> Canidius: I know him well.
+> A messenger comes in.
+> Messenger: The emperor wants Canidius.
+> Canidius: These times are like a woman having a baby. Every minute some more news comes out.
+> They go.
+o|distractions|Small separate groups.
+o|Beguiled|Fooled.
+p|time’s with labour|It's like a woman giving birth. Every minute there's another piece of news.
+o|throes|Pushes out, with pain.
+EXPLAIN|It's just before the battle of Actium. Enobarbus tells Cleopatra that she shouldn't be there, and she's furious. Antony decides to fight at sea, because Caesar's dared him to. All his officers beg him to fight on land, where he's stronger. Even an ordinary soldier begs him. He won't listen.
+== 3.8
+WHERE|d|A plain near Actium.
+WHO|Caesar, and Taurus, his general.
+WANT|Caesar wants everybody to do exactly what they're told.
+BEFORE|The battle's about to start.
+@ 0-3
+> Caesar marches in with Taurus, and his army.
+> Caesar: Taurus!
+> Taurus: My lord?
+> Caesar: Don't attack on land. Keep them together. Don't start a battle until we've finished at sea. Don't do anything that isn't written on this paper. Everything depends on this one throw.
+> They go.
+o|whole|All together.
+o|prescript|Orders.
+o|scroll|Paper.
+o|jump|Chance, risk.
+EXPLAIN|Caesar tells his general not to fight on land until the battle at sea's over. He's got it all written down.
+== 3.9
+WHERE|d|Another part of the plain.
+WHO|Antony, and Enobarbus.
+WANT|Antony wants to watch.
+BEFORE|He's just about to go to his ship.
+@ 0-1
+> Antony comes in with Enobarbus.
+> Antony: Let's put our men on the other side of that hill, where Caesar's army can see them. From there we can count the ships, and then decide what to do.
+> They go.
+o|squadrons|Groups of soldiers.
+o|yond|That.
+o|battle|Army.
+o|proceed accordingly|Decide what to do.
+?|Do you see the difference?|One of them says, "Here's a piece of paper. Don't do anything that isn't on it." The other one says, "Let's go up that hill, and have a look, and then we'll see." They're both only a few lines long. If you had to bet on one of them, that's all that you'd need.
+EXPLAIN|Antony puts his men on a hill, where he can see the ships. He'll decide what to do when he's had a look.
+== 3.10
+WHERE|d|Another part of the plain.
+WHO|Antony's officers, who are watching the sea.
+WANT|They can't believe what they're seeing.
+BEFORE|The two fleets are fighting.
+@ 0-2
+> Canidius marches past with Antony's army, one way. Taurus marches past with Caesar's, the other way. Then you hear the noise of a battle at sea.
+> Enobarbus comes in.
+> Enobarbus: It's lost, it's lost, it's all lost! I can't look any more. The Antoniad's turned round, the Egyptian flagship, with all sixty of their ships. They're running away. It's burned my eyes to see it.
+o|Naught|Lost, ruined.
+o|admiral|The leading ship.
+o|rudder|What you steer a ship with.
+o|blasted|Burned.
+@ 3-7
+> Scarus comes in.
+> Scarus: Gods and goddesses, the whole lot of you!
+> Enobarbus: What are you so upset about?
+> Scarus: We've lost most of the world, and it was sheer stupidity. We've kissed away kingdoms and countries.
+> Enobarbus: How does the fight look?
+o|synod|Meeting of the gods.
+o|cantle|Piece, corner.
+o|very ignorance|Pure stupidity.
+@ 8-9
+> Scarus: On our side it looks like the plague, when the spots come out, and you know that you're going to die. That filthy Egyptian nag, and I hope that she gets leprosy! Right in the middle of the fight, when both sides were like a pair of twins, or ours was even a bit older, she put up her sails and ran away. She was like a cow that's been stung by a fly in June.
+> Enobarbus: I saw it. It made my eyes sick, and I couldn't watch any more.
+b|token’d pestilence|The plague. When the red spots came out, you were going to die.
+o|ribaudred|unsure Nobody's quite sure of the word. It's something like "filthy".
+o|nag|Old horse. He means Cleopatra.
+b|leprosy|A disease that rots your skin.
+o|elder|Stronger.
+b|breese|A fly that stings cattle. When it bites a cow, the cow puts its tail up and runs. A "breeze" is also what fills your sails.
+?|Why don't we see the battle?|It's one of the most famous sea battles there's ever been, and it's happening off the stage. We just get two men's faces while they're watching it. They can't bear to look. If you've ever watched somebody watching a match, you'll know that you can tell the score from that.
+?|Why did she run?|Nobody knows, and she never really says. She says that she was frightened. They were winning. Then she turned round, and went home, and took all sixty ships with her. People have been arguing about it for two thousand years. But it isn't what makes these men cry. She's allowed to be scared. It's that he went after her.
+@ 10-11
+> Scarus: As soon as she'd turned round, Antony, that great man that her magic's ruined, put out his wings like a lovesick duck. He left the battle at its height, and flew after her. I've never seen anything so shameful. Experience, and courage, and honor have never done such a thing to themselves before.
+> Enobarbus: Oh, no, oh, no!
+o|loof’d|Turned round into the wind, to get away.
+o|Claps on|Puts on fast.
+o|doting|Silly with love.
+o|mallard|Duck. He used to be an eagle.
+o|in height|When it was at its fiercest.
+o|violate|Do harm to.
+@ 12-15
+> Canidius comes in.
+> Canidius: Our luck at sea's out of breath, and it's sinking, and it's terribly sad. If our general had been the man that he used to be, it would've gone well. Oh, he's shown us how to run away, and he did it so shamefully himself!
+> Enobarbus: Oh, is that what you're thinking of? Then it's good night to all of it.
+> Canidius: They've run toward the Peloponnese.
+o|lamentably|Sadly.
+o|grossly|Plainly, shamefully.
+o|thereabouts|Thinking of that.
+b|Peloponnesus|The south part of Greece.
+@ 16-18
+> Scarus: It's easy to get there. I'll go, and wait for what happens.
+> Canidius: I'm going to hand over my soldiers and my horses to Caesar. Six kings have already shown me how to give up.
+> Enobarbus: I'm still going to follow Antony's wounded luck, though my good sense is telling me not to.
+> They go.
+o|attend|Wait for.
+o|render|Hand over.
+o|yielding|Giving up.
+o|chance|Luck.
+p|Sits in the wind against me|His good sense has got the smell of trouble, like a hunting dog.
+EXPLAIN|The battle's going well, and then Cleopatra's ships turn round and run away. Antony leaves his men, and runs after her. His officers can't believe it. It's the most shameful thing that they've ever seen. One of them's going to change sides, and take his army with him. Enobarbus thinks about it, and stays. He knows that it's stupid.
+== 3.11
+WHERE|a|Alexandria. Cleopatra’s palace.
+WHO|Antony, who's ashamed. And Cleopatra, who's sorry.
+WANT|He wants the ground to swallow him up.
+BEFORE|Cleopatra ran away from the battle, and Antony ran after her.
+@ 0-2
+> Antony comes in with some servants.
+> Antony: Listen! The ground's telling me not to walk on it any more. It's ashamed to carry me! Friends, come here. It's got so dark for me in the world that I've lost my way for ever. I've got a ship full of gold. Take it, and share it out. Run, and make your peace with Caesar.
+> All: Run! Not us.
+o|lated|Late, like a traveler when it's got dark.
+o|Laden|Loaded.
+@ 3
+> Antony: I ran away myself. I've taught cowards how to run, and show their backs. Friends, go. I've decided what I'm going to do, and I don't need you for it. Go. My treasure's in the harbor. Take it. Oh, I followed the thing that I'm ashamed to look at. Even my hairs are fighting each other. The white ones are telling off the brown ones for being so reckless, and the brown ones are telling off the white ones for being scared, and silly in love. Friends, go. I'll give you letters to some friends of mine, who'll clear the way for you. Please don't look sad, and don't say that you don't want to. Take the hint that my despair's giving you. When a man's left himself, leave him. Go straight to the sea. I'll give you that ship, and the treasure. Leave me for a bit, please. Please, now. No, do it. I can't give orders any more, so I'm asking you. I'll see you soon.
+> He sits down.
+o|fled|Run away.
+o|instructed|Taught.
+o|course|Plan.
+o|mutiny|Fight against each other.
+o|Reprove|Tell off.
+o|rashness|Doing things without thinking.
+o|loathness|Not wanting to.
+o|proclaims|Announces.
+w|I have lost command|He was a man who gave orders. Now he's got to say please.
+?|What's he like when he's lost?|He's thinking about his servants. He gives them a ship full of gold, and tells them to go and make friends with the enemy. He'll write letters for them. He isn't blaming anybody. He's so ashamed that he thinks the ground doesn't want him on it. And they won't go. You can see why men love him, even when he's just done the stupidest thing in history.
+@ 4-9
+> Charmian and Iras bring Cleopatra in. Eros comes after them.
+> Eros: No, kind madam, go to him. Comfort him.
+> Iras: Do it, dearest queen.
+> Charmian: Do it! What else can you do?
+> Cleopatra: Let me sit down. Oh, God!
+> Antony: No, no, no, no, no.
+b|Juno|The queen of the gods. She's saying "Oh, God!"
+@ 10-15
+> Eros: Can you see who's here, sir?
+> Antony: Oh, shame, shame, shame!
+> Charmian: Madam!
+> Iras: Madam, oh, good empress!
+> Eros: Sir, sir...
+> Antony: Yes, my lord, yes. At Philippi he wore his sword like a dancer, while I was the one who hit skinny, wrinkled Cassius. I was the one who finished off mad Brutus. He just let his officers do it. He'd never led men in a real battle. And now... It doesn't matter.
+o|like a dancer|Only for show. You wore a sword when you danced, and you didn't pull it out.
+b|Cassius|He and Brutus killed Julius Caesar.
+o|Dealt on lieutenantry|Let his officers do the fighting.
+o|squares|Groups of soldiers in a square shape.
+?|What's he saying about Caesar?|"I killed Brutus and Cassius. He stood there holding his sword like a dancer." He's been beaten by somebody who can't even fight, and he can't get over it. It's true, too. But nobody gives you half the world for what you did last time.
+@ 16-20
+> Cleopatra: Oh, hold me up.
+> Eros: The queen, my lord, the queen.
+> Iras: Go to him, madam, talk to him. He isn't himself at all, he's so ashamed.
+> Cleopatra: All right, then. Help me. Oh!
+> Eros: Noblest sir, get up. The queen's coming. Her head's hanging down, and she'll die if you don't comfort her.
+o|unqualitied|Not himself.
+o|sustain|Hold up.
+o|declined|Hanging down.
+o|but|Unless.
+@ 21-24
+> Antony: I've done wrong to my good name. It was a shameful thing, turning away like that.
+> Eros: Sir, the queen.
+> Antony: Oh, where have you led me, Egypt? Look, I'm turning my face away so that you can't see that I'm ashamed. I'm looking back at everything that I've left behind, and it's ruined.
+> Cleopatra: Oh, my lord, my lord, forgive my frightened ships! I never thought that you'd follow me.
+o|swerving|Turning away.
+b|Egypt|He means Cleopatra.
+w|How I convey my shame|He won't look at her.
+o|’Stroy’d|Destroyed.
+o|fearful|Frightened.
+@ 25-27
+> Antony: Egypt, you knew too well that my heart was tied to your rudder by its strings, and that you'd pull me after you. You knew that you were the complete master of my soul. If you beckoned, I'd come, even if the gods were telling me not to.
+> Cleopatra: Oh, forgive me!
+> Antony: Now I've got to beg from that young man, and wriggle, and make deals like poor people do. I used to play with half the world, just as I pleased, and make men, and break them. You knew how completely you'd conquered me. You knew that love had made my sword weak, and that it'd do whatever my love said.
+p|to thy rudder tied by the strings|His heart's on a rope behind her ship. Heart strings were supposed to hold your heart in place.
+o|supremacy|Power.
+o|beck|Little sign to come.
+o|bidding|Order.
+o|treaties|Offers.
+o|palter|Cheat, wriggle.
+o|shifts of lowness|Tricks that poor people have to use.
+o|marring|Spoiling.
+@ 28-29
+> Cleopatra: I'm sorry, I'm sorry!
+> Antony: Don't cry, not one tear. One of them's worth everything that's been won and lost. Give me a kiss. That pays me for all of it. We've sent our schoolteacher to Caesar. Is he back? My love, I'm as heavy as lead. Hey, somebody, bring wine, and food! Luck knows that we laugh at her most when she hits us hardest.
+> They go.
+o|Fall not|Don't let fall.
+o|rates|Is worth.
+b|schoolmaster|He taught Antony's children. There's nobody else left to send.
+o|viands|Food.
+?|Is one kiss worth the world?|He's lost everything. His ships, and his good name, and half the earth. She cries. He says, "Don't. One of those tears is worth all of it. Give me a kiss. That pays me back." You could think that it's the most beautiful line in the play. You could think that he's a fool. The two soldiers who started the play would know what to say. It's the whole question, in about ten words.
+EXPLAIN|Antony's so ashamed that he can't look at anybody. He tells his friends to take his gold, and leave him. Cleopatra comes in, and they won't talk to each other at first. Then she says that she's sorry. She never thought that he'd follow her. He says that she should've known. He'll have to beg from Caesar now. But he kisses her, and says that it was worth it.
+== 3.12
+WHERE|d|Egypt. Caesar’s camp.
+WHO|Caesar, and a schoolteacher that Antony's sent.
+WANT|Caesar wants to split up Antony and Cleopatra.
+BEFORE|Caesar's followed them to Egypt.
+@ 0-4
+> Caesar comes in with Dolabella, Thyreus, and others.
+> Caesar: Let the man who's come from Antony come in. Do you know him?
+> Dolabella: Caesar, it's his schoolteacher. That proves that he's been plucked, if he's sending such a poor little feather off his wing. Not many months ago he had plenty of kings to carry his messages.
+> Euphronius comes in.
+> Caesar: Come here, and speak.
+o|argument|Proof.
+p|pluck’d|He's a bird with no feathers left.
+o|pinion|Feather from the wing.
+o|superfluous|More than enough.
+@ 5-7
+> Euphronius: I'm nobody, but I've come from Antony. A little while ago I mattered as much to his plans as the dew on a leaf does to the whole sea.
+> Caesar: All right. Say what you've come to say.
+> Euphronius: He says that you're the master of his luck, and he'd like to live in Egypt. If you say no, he'll ask for less. He begs you to let him breathe between heaven and earth, as an ordinary man in Athens. That's from him. Next, Cleopatra admits how great you are. She gives herself up to your power, and she's begging you for the crown of Egypt for her children. It's up to you now.
+o|petty|Small, unimportant.
+b|myrtle-leaf|Myrtle's the plant of Venus, the goddess of love.
+o|declare thine office|Say what you've come for.
+o|Requires|Asks.
+o|private|Ordinary.
+o|craves|Begs.
+o|circle|Crown.
+o|hazarded|Left to depend on.
+@ 8-9
+> Caesar: As for Antony, I won't listen to him. The queen will be heard, and she'll get what she wants, if she drives her disgraced friend out of Egypt, or kills him there. If she does that, I'll listen to what she's asking for. Tell them both.
+> Euphronius: May luck go with you!
+o|audience|Being listened to.
+o|so she|As long as she.
+o|sue|Beg.
+@ 10-13
+> Caesar: Take him through our soldiers.
+> Euphronius goes.
+> Caesar: (to Thyreus) Now's the time to see how well you can talk. Hurry. Get Cleopatra away from Antony. Promise her what she wants, in our name, and make up some more offers of your own. Women aren't strong even when things are going well. When they're in need, the purest nun would break her promises. See how clever you are, Thyreus. Say what you want for doing it, and we'll treat it like a law.
+> Thyreus: I'm going, Caesar.
+> Caesar: See how Antony's taking his fall. Watch how he moves, and tell me what you think it says about him.
+> Thyreus: I will, Caesar.
+> They go.
+o|bands|Soldiers.
+o|eloquence|Being good at talking.
+o|perjure|Make somebody break a promise.
+b|vestal|Vestal virgins were priestesses who swore never to sleep with a man.
+o|cunning|Cleverness.
+o|edict|Law, order.
+o|becomes his flaw|Takes his fall.
+?|What's Caesar trying to do?|He says no to Antony without even thinking. Then he says yes to Cleopatra, if she'll kill him. He's found the crack, and he's putting a knife in it. He sends his smoothest man. "Promise her anything. Make it up." He thinks that all women are weak, and that anybody can be bought. He's usually right. He even wants a report on how Antony's walking.
+EXPLAIN|Antony's had to send his children's teacher to Caesar, because he's got nobody else. He asks if he can live in Egypt, or just be an ordinary man in Athens. Caesar says no. Cleopatra can have what she wants, if she'll throw Antony out, or kill him. He sends a man called Thyreus to try to win her over.
+== 3.13
+WHERE|a|Alexandria. Cleopatra’s palace.
+WHO|Antony, Cleopatra, Enobarbus, and a very smooth young man from Caesar.
+WANT|Caesar's man wants Cleopatra to change sides. Enobarbus wants to know if he should.
+BEFORE|Caesar won't give Antony anything. He'll listen to Cleopatra if she gets rid of Antony.
+@ 0-5
+> Cleopatra comes in with Enobarbus, Charmian, and Iras.
+> Cleopatra: What are we going to do, Enobarbus?
+> Enobarbus: Think about it, and die.
+> Cleopatra: Whose fault is this, Antony's or ours?
+> Enobarbus: Only Antony's. He let what he wanted be the boss of his good sense. So what if you ran away from that great ugly face of war, when both sides were scaring each other? Why did he have to follow? He shouldn't have let an itch cut a piece out of him as a captain, not then, when half the world was fighting the other half, and it was all about him. He was chasing your flags as you ran, while his fleet stared at him. That was as shameful as losing.
+> Cleopatra: Please, be quiet.
+w|Think, and die|"Think about what we've done, and die of sadness."
+o|will|Desire.
+o|ranges|Rows of ships.
+o|Frighted|Scared.
+o|affection|Passion.
+o|nick’d|Cut a piece out of.
+o|meered question|The only reason for it.
+o|course|Chase.
+@ 6-12
+> Antony comes in with the schoolteacher.
+> Antony: Is that his answer?
+> Euphronius: Yes, my lord.
+> Antony: So the queen will get what she asked for, if she gives us up.
+> Euphronius: That's what he says.
+> Antony: Tell her. (To Cleopatra) Send this gray head to the boy Caesar, and he'll fill you up to the top with kingdoms.
+> Cleopatra: That head, my lord?
+o|grizzled|Gray.
+o|principalities|Countries.
+@ 13
+> Antony: (to Euphronius) Go back to him. Tell him that he's young, and the rose is still on him, and the world expects something special from that. A coward could own his money, and his ships, and his soldiers. His officers would win just as well for a child as they do for Caesar. So I dare him to put away his fine advantages, and fight me, old as I am, sword against sword, just the two of us. I'll write it down. Come with me.
+> Antony goes with the schoolteacher.
+p|he wears the rose|He's young. The flower's still fresh.
+o|ministers|Officers.
+o|gay comparisons|Fancy advantages. He means his money and his ships.
+o|declined|Getting old, going down.
+@ 14
+> Enobarbus: (to himself) Oh, yes, very likely, that Caesar, with his great army, will throw away his good luck, and get up on a stage with a swordsman! I can see that men's good sense is part of their luck. When things go wrong outside, they pull the inside down too, and it all goes together. He knows how things are measured. And he's dreaming that Caesar, who's full, will answer him, who's empty! Caesar, you've beaten his good sense as well.
+o|high-battled|With a great army.
+o|Unstate|Take away the greatness of.
+o|staged to the show|Put on a stage, for people to look at.
+o|sworder|Swordsman, gladiator.
+o|parcel|Part.
+o|quality|Character.
+o|all measures|How big and small things are.
+o|subdued|Beaten.
+?|What does Enobarbus see?|He's thinking it over, and it frightens him. Antony's just dared Caesar to a sword fight, as if it was a school playground. He really thinks that he'll come. Enobarbus sees that his luck's gone, and that his brain's gone with it. You could forgive a man for losing. But he's stopped being able to see that he's lost. It's hard to follow somebody like that.
+@ 15-18
+> A servant comes in.
+> Attendant: There's a messenger from Caesar.
+> Cleopatra: What, just like that? Look, my women! They used to kneel down to the bud. Now that the rose is over, they hold their noses. Let him in, sir.
+> The servant goes.
+> Enobarbus: (to himself) My honesty and I are starting to quarrel. If you're loyal to fools, it only makes you a fool. But if a man can stand to go on following a lord who's fallen, then he's beaten the man who beat his master. And he gets a place in the story.
+o|ceremony|Politeness.
+p|the blown rose|A rose that's finished. When she was young they knelt down. Now they hold their noses.
+o|square|Quarrel.
+o|allegiance|Loyalty.
+o|fall’n|Beaten.
+w|earns a place i’ the story|He thinks that if he stays, he'll be remembered. It's a story about loyalty, and he'd like to be the good one in it.
+?|Is it stupid to be loyal?|Enobarbus has a proper think about it. If your master's a fool, you're a fool to stay with him. But if you stay anyway, he says, you've beaten the man who beat him, and people will remember you. He's quite right both times. He's got to choose one.
+@ 19-24
+> Thyreus comes in.
+> Cleopatra: What does Caesar want?
+> Thyreus: Hear it in private.
+> Cleopatra: There are only friends here. Say it out loud.
+> Thyreus: Then maybe they're friends of Antony's.
+> Enobarbus: He needs as many as Caesar's got, sir, or he doesn't need us. If Caesar wants it, our master will jump to be his friend. As for us, you know, we belong to whoever he belongs to, and that's Caesar.
+o|haply|Perhaps.
+@ 25-30
+> Thyreus: All right. This is it, then, most famous lady. Caesar begs you not to worry about the position that you're in, and only to remember that he's Caesar.
+> Cleopatra: Go on. That's really royal.
+> Thyreus: He knows that you didn't stay with Antony because you loved him, but because you were afraid of him.
+> Cleopatra: Oh!
+> Thyreus: So he's sorry about the scars on your honor. They were forced on you, and you didn't deserve them.
+> Cleopatra: He's a god, and he knows what's really true. I didn't give my honor away. It was simply conquered.
+o|case|Position.
+j|as you fear’d him|He's giving her an excuse. "You never loved him. He made you." All that she's got to do is nod.
+j|O!|What sort of "Oh"? She could be surprised, or insulted, or she could be laughing. It's up to the actress.
+o|constrained|Forced.
+o|merely|Completely.
+@ 31
+> Enobarbus: (to himself) I'll ask Antony, to be sure about that. Oh, sir, sir, you've got so many leaks that we'll have to leave you to sink. The one you love best is leaving you.
+> He goes.
+o|leaky|Letting in water, like a ship that's going down.
+o|quit|Leave.
+@ 32-36
+> Thyreus: What should I tell Caesar that you'd like? He's nearly begging to be asked. He'd love it if you made his good luck into a stick to lean on. But it'd really warm his heart to hear from me that you'd left Antony, and put yourself under the protection of the landlord of the whole world.
+> Cleopatra: What's your name?
+> Thyreus: My name's Thyreus.
+> Cleopatra: Kindest messenger, tell great Caesar this. I kiss his conquering hand, through you. Tell him that I'm ready to put my crown down at his feet, and kneel there. Tell him that I'll hear what's going to happen to Egypt from him, because the whole world obeys his voice.
+> Thyreus: That's the noblest thing that you can do. When good sense and luck are fighting, and good sense only tries what it can do, no accident can shake it. Let me kiss your hand.
+o|require|Ask.
+o|staff|Walking stick.
+o|shroud|Protection, shelter. It also means the sheet that you're buried in.
+o|universal landlord|The owner of the whole world.
+o|in deputation|Through you.
+o|prompt|Ready.
+o|doom|Judgment.
+o|combating|Fighting.
+o|duty|Respect. He wants to kiss her hand.
+@ 37
+> Cleopatra: Your Caesar's father, when he was thinking about conquering kingdoms, often put his lips on that unworthy place, as if it was raining kisses.
+b|Your Caesar’s father|Julius Caesar. She's putting the messenger in his place, and she's flirting with him too.
+o|mused|Thought.
+o|taking kingdoms in|Conquering kingdoms.
+?|Is she cheating on Antony?|You can't tell. Enobarbus thinks so, and he goes to fetch him. She says that Caesar's a god, and that she'll put her crown at his feet. She may be selling Antony. She may be playing for time, or being polite to a snake. Hamlet would've turned round and told us. She never does. There's always somebody else in the room.
+@ 38-41
+> Antony and Enobarbus come back.
+> Antony: Favors, by great Jupiter! What are you, man?
+> Thyreus: I'm somebody who only does what he's told by the best man there is, and the one who deserves it most.
+> Enobarbus: (to himself) You're going to be whipped.
+j|Favours, by Jove|He's come in at just the wrong moment. "Favors" are little presents, and kisses.
+o|fullest|Best, luckiest.
+@ 42-46
+> Antony: Come here, somebody! Oh, you bird of prey! Gods and devils! My power's melting away. Not long ago, when I shouted "Hey!", kings used to run out like boys fighting for sweets, and shout, "What do you want?" Are you deaf? I'm still Antony.
+> Some servants come in.
+> Antony: Take this nobody away, and whip him.
+> Enobarbus: (to himself) It's safer to play with a lion's cub than with an old lion that's dying.
+> Antony: Moon and stars! Whip him. If twenty of the greatest kings who bow to Caesar had been so cheeky with the hand of this... What's her name, since she stopped being Cleopatra? Whip him, boys, until you see him screw up his face like a child, and howl for mercy. Take him away.
+o|kite|Big bird that steals. It was a word for a whore.
+p|a muss|A game where you throw something, and all the boys scramble for it. It used to be kings.
+w|Antony yet|He wouldn't need to say it if it was true.
+o|Jack|Low fellow.
+o|whelp|Cub.
+o|tributaries|Kings who pay money to Caesar.
+o|saucy|Cheeky.
+o|cringe|Twist up.
+@ 47-48:2
+> Thyreus: Mark Antony!
+> Antony: Drag him away. When he's been whipped, bring him back. This nobody of Caesar's can take him a message from us.
+> The servants drag Thyreus out.
+o|errand|Message.
+@ 48:3-50:*
+> Antony: (to Cleopatra) You were half rotten before I met you. Ha! Did I leave my bed empty in Rome, and not have proper children with a jewel of a woman, to be cheated by somebody who makes eyes at servants?
+> Cleopatra: My good lord...
+> Antony: You've always been a cheat. But when we get used to being wicked, and oh, how miserable it is, the wise gods sew up our eyes. They drop our good sense in our own filth. They make us love our mistakes, and they laugh at us, while we're showing off on the way to our ruin.
+o|blasted|Withered, ruined.
+o|Forborne|Given up.
+o|getting of a lawful race|Having proper children. In real life he had two with Octavia.
+o|feeders|Servants.
+o|boggler|Somebody who can't stay faithful. It's a word for a nervous horse.
+o|viciousness|Being wicked.
+b|seel|When you trained a hawk, you sewed its eyes shut for a while.
+o|confusion|Ruin.
+@ 51-53
+> Cleopatra: Oh, has it come to this?
+> Antony: When I found you, you were a cold mouthful on dead Caesar's plate. No, you were one of Pompey's leftovers. And there were hotter times that nobody's talked about, that you picked out for your own fun. I'm sure that you can guess what self-control might be, but you don't know what it is.
+> Cleopatra: What's this for?
+p|a morsel cold|She's an old dinner, left on a dead man's plate.
+o|trencher|Wooden plate.
+o|Unregister’d|Not written down.
+o|vulgar fame|Common gossip.
+o|Luxuriously|Lustfully.
+o|temperance|Self-control.
+@ 54
+> Antony: You let a man who takes tips, and says, "God bless you, sir," make friends with my playmate, your hand! It's a king's stamp, that great hearts have sworn on! Oh, I wish that I was on the hill of Basan, so that I could bellow louder than all the cattle with horns! I've got a reason to be wild. If I said it politely, I'd be like a man with a rope round his neck, thanking the hangman for being so quick.
+j|God quit you|"God bless you, sir." It's what a waiter says when you give him a tip.
+o|plighter|Something that you make promises with.
+b|the hill of Basan|It's in the Bible, and it was full of bulls. Bulls have horns, and so did men whose wives cheated on them.
+o|halter’d|With a rope round it.
+o|yare|Quick, neat.
+?|Do you still like him?|He's having a man whipped until he cries, for kissing a hand. The man's a messenger, and he's got nothing to do with it. He calls her a piece of old food. It's ugly. Why's he so angry, though? He says himself that Caesar keeps talking about what he is, and not what he was. He can't hit Caesar. This boy's got Caesar's shiny face on. So he hits that.
+@ 55-59
+> The servants bring Thyreus back.
+> Antony: Has he been whipped?
+> First Attendant: Hard, my lord.
+> Antony: Did he cry? Did he say sorry?
+> First Attendant: He asked for mercy.
+o|Soundly|Well, hard.
+@ 60:0-5
+> Antony: (to Thyreus) If your father's alive, he should be sorry that you weren't a girl. And you should be sorry that you followed Caesar when he was winning, because you've been whipped for it. From now on, I hope that a lady's white hand gives you a fever, and makes you shake when you look at it. Go back to Caesar, and tell him what a welcome you got.
+o|repent|Be sorry.
+o|triumph|Victory.
+p|The white hand of a lady fever thee|I hope that you get ill every time you see one.
+@ 60:6-18
+> Antony: Make sure that you say he makes me angry. He's proud, and he looks down on me. He keeps going on about what I am, and not what he knew I was. He makes me angry, and it's very easy to do it now, when the good stars that used to guide me have left the sky, and shot their fires down into hell. If he doesn't like what I say, and what I've done, tell him that he's got Hipparchus, who used to be my slave. He can whip him, or hang him, or torture him, whatever he likes, to get even with me. You tell him to do it. Get out, with your whip marks, go!
+> Thyreus goes.
+o|entertainment|Welcome.
+o|disdainful|Scornful.
+o|harping on|Going on and on about.
+o|orbs|The circles that stars move in.
+o|abysm|Bottomless hole.
+o|enfranched bondman|Slave who's been set free. He'd gone over to Caesar already, so Antony isn't giving much away.
+o|quit|Pay back.
+o|stripes|Marks from the whip.
+@ 61-65
+> Cleopatra: Have you finished yet?
+> Antony: Oh, my moon on earth's gone dark, and it only means one thing. Antony's going to fall.
+> Cleopatra: I'll have to wait for him.
+> Antony: To please Caesar, would you make eyes at somebody who does up his buttons?
+> Cleopatra: Don't you know me yet?
+j|Have you done yet?|She's been waiting for him to run out of breath.
+o|terrene moon|Moon on earth. It's Cleopatra, or it's the goddess Isis, who was the moon.
+o|portends|Means that something bad's coming.
+j|ties his points|Does up his laces. A servant did it.
+w|Not know me yet|It's three or four quiet words, after all that shouting. It stops him.
+@ 66-67
+> Antony: Are you cold toward me?
+> Cleopatra: Oh, my dear, if I am, let heaven make hail out of my cold heart, and poison it. Let the first stone fall on my neck, and when it melts, let my life melt too! Let the next one hit Caesarion! And one by one let them hit all my children, and all my brave Egyptians. And when the storm's melted, let them lie there without graves, until the flies and the gnats of the Nile have eaten them, and buried them!
+o|engender|Make.
+o|determines|Melts.
+b|Caesarion|Her oldest son.
+o|discandying|Melting.
+o|pelleted|Made of little balls.
+@ 68-69
+> Antony: That's enough for me. Caesar's camped at Alexandria, and I'm going to fight him there. Our army on land has held up nobly. Our broken fleet's come together again, and it's floating there, and it looks as dangerous as the sea. (To himself) Where have you been, my courage? (To Cleopatra) Do you hear me, lady? If I come back from the battle one more time, to kiss these lips, I'll be covered in blood. My sword and I will earn a place in the history books. There's still hope.
+> Cleopatra: That's my brave lord!
+o|sits down|Has made his camp.
+o|oppose his fate|Fight against him.
+o|knit|Joined up.
+o|fleet|Float.
+o|chronicle|Place in history.
+@ 70-71
+> Antony: I'll be three times as strong, and three times as brave, and have three times the breath, and I'll fight to kill. When I was lucky, and things were easy, men could buy their lives from me with a joke. Now I'll set my teeth, and send everybody who gets in my way down into the dark. Come on, let's have one more wild night. Call all my sad captains. Fill up the cups again. Let's laugh at the midnight bell.
+> Cleopatra: It's my birthday. I thought that it'd be a poor one. But my lord's Antony again, so I'll be Cleopatra.
+o|treble-sinew’d|Three times as strong.
+o|maliciously|Without mercy.
+o|nice|Easy, comfortable.
+o|gaudy night|Party. Some colleges still use the word.
+o|sad|Serious.
+o|poor|Quietly.
+?|Why do they always make up?|Ten minutes ago she was leftovers. Now it's her birthday, and they're having a party. Nothing's been explained. He never finds out what she was doing with that messenger. She curses herself, very beautifully, and he says, "I'm satisfied." He'd rather believe her than be right. Then he's shouting for wine. They're wonderful at this. It's just that Caesar's at the gate, and he's going to bed early.
+@ 72-74
+> Antony: We'll still be all right.
+> Cleopatra: Call all his noble captains to my lord.
+> Antony: Do it. We'll talk to them, and tonight I'll make the wine look out through their scars. Come on, my queen. There's still life in it. Next time I fight, I'll make death fall in love with me. I'll cut down as many as he does.
+> They all go, except Enobarbus.
+o|sap|Life, like the juice in a plant.
+o|contend|Compete.
+b|pestilent scythe|Death was a skeleton with a scythe, a long blade for cutting grass.
+@ 75
+> Enobarbus: Now he'll stare down the lightning. When you're furious, you're so scared that you're not scared any more. In that mood a dove would peck a hawk. I can see that every time our captain's brain gets smaller, his courage comes back. When courage eats up good sense, it's eating the sword that it fights with. I'm going to look for some way to leave him.
+> He goes.
+o|furious|Mad with anger.
+o|estridge|unsure Probably a goshawk, a big hunting bird. It could mean an ostrich.
+o|diminution|Getting smaller.
+w|It eats the sword it fights with|Courage needs brains. If it eats them up, it's got nothing left to fight with.
+EXPLAIN|Caesar won't give Antony anything. Antony dares him to a sword fight, and that shows Enobarbus that he's lost his mind. Then a smooth young man comes from Caesar, and tells Cleopatra that she could change sides. She lets him kiss her hand. Antony comes in, and he's furious. He has the man whipped, and he calls Cleopatra terrible names. She waits until he's finished. Then she says that she loves him, and they make up, and they're going to have one more party. Enobarbus decides to leave.

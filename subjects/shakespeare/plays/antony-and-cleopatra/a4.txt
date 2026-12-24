@@ -1,0 +1,784 @@
+== 4.1
+WHERE|d|Before Alexandria. Caesar’s camp.
+WHO|Caesar and his friends.
+WANT|Caesar wants to finish it tomorrow.
+BEFORE|Antony's whipped Caesar's messenger, and he's dared Caesar to a sword fight.
+@ 0-3
+> Caesar comes in, reading a letter, with Agrippa and Mecaenas, and his army.
+> Caesar: He calls me a boy. He tells me off, as if he could beat me out of Egypt. He's whipped my messenger. He's daring me to fight him, Caesar against Antony. Tell the old thug that I've got plenty of other ways to die. Until then, I'm laughing at him.
+> Mecaenas: Caesar, when a man as great as that starts to rage, he's been hunted until he's ready to drop. Don't let him get his breath. Use it, while he's out of his mind. An angry man never guarded himself well.
+> Caesar: Tell our best officers that tomorrow we're going to fight the last of all these battles. We've got enough men in our own army who were on Antony's side not long ago to go and catch him. See to it. And give the army a feast. We've got plenty of food, and they've earned a treat. Poor Antony!
+> They go.
+o|as|As if.
+o|rods|Sticks.
+o|ruffian|Thug.
+j|I have many other ways to die|"I can think of nicer ways to die than fighting him."
+o|breath|Rest.
+o|boot|Use, profit.
+o|distraction|Madness.
+o|files|Rows of soldiers.
+o|fetch him in|Catch him.
+o|store|Plenty.
+o|waste|Extra.
+w|Poor Antony|It's only two words. He may be sorry for him. He may be enjoying himself. It's probably the worst thing that anybody could call Antony.
+?|Why won't Caesar fight him?|He laughs. "I've got better ways to die." He's young, and he's not much of a fighter, and he knows it. He doesn't mind who knows it. Antony thinks that you prove something by fighting. Caesar thinks that you prove it by winning. He's got half of Antony's old army in his camp already. Why would he want to get hit?
+EXPLAIN|Caesar gets Antony's letter, daring him to a fight, and he laughs. One of his friends says that Antony's like a hunted animal, and they should finish him off while he's angry. Caesar says that they'll do it tomorrow. A lot of Antony's old soldiers are on his side now.
+== 4.2
+WHERE|a|Alexandria. Cleopatra’s palace.
+WHO|Antony, and his servants. Cleopatra and Enobarbus, watching.
+WANT|Antony wants one good evening with everybody.
+BEFORE|There's going to be a battle tomorrow.
+@ 0-7
+> Antony and Cleopatra come in with Enobarbus, and her ladies, and others.
+> Antony: He won't fight me, Enobarbus.
+> Enobarbus: No.
+> Antony: Why won't he?
+> Enobarbus: He thinks that he's twenty times luckier than you, so it'd be twenty men to one.
+> Antony: Tomorrow, soldier, I'll fight on sea and on land. I'll live, or I'll wash my dying honor in blood until it comes alive again. Will you fight well?
+> Enobarbus: I'll hit them, and shout, "Winner takes all!"
+> Antony: Well said. Come on. Call my servants. Let's have plenty to eat tonight.
+b|Domitius|It's Enobarbus's first name.
+o|of better fortune|Luckier.
+p|bathe my dying honour|His honor's dying. He's going to wash it in blood, to bring it back to life.
+o|Woo’t|Will you.
+j|Take all|It's what a gambler shouts when he puts his last money down.
+o|bounteous|Generous.
+?|What does Enobarbus say?|"Will you fight well?" he asks. And he says that he'll shout, "Winner takes all!" It's a good joke. He's already told us that he's going to leave. Antony says, "Well said," and slaps him on the back.
+@ 8-13
+> Some servants come in.
+> Antony: Give me your hand. You've been really honest. And so have you. And you, and you, and you. You've served me well, and kings have worked beside you.
+> Cleopatra: (to Enobarbus) What does he mean?
+> Enobarbus: (to Cleopatra) It's one of those odd things that sadness makes you do.
+> Antony: And you're honest too. I wish that I could be made into as many men as you are, and you could all be rolled up into one Antony. Then I could serve you as well as you've served me.
+> All: God forbid!
+o|honest|Loyal.
+o|fellows|Fellow servants.
+o|clapp’d up together|Squeezed into one.
+@ 14-17
+> Antony: Well, my good men, look after me tonight. Keep my cup full, and make as much of me as you did when my empire worked for me too, and did what I said.
+> Cleopatra: (to Enobarbus) What's he doing?
+> Enobarbus: (to Cleopatra) He's making his men cry.
+> Antony: Look after me tonight. It may be the end of your work. Maybe you won't see me again, or if you do, I'll be a cut up ghost. Maybe tomorrow you'll be working for somebody else. I'm looking at you like a man who's saying goodbye. My honest friends, I'm not sending you away. I'm like a master who's married to your good service, until death. Look after me for two hours tonight, that's all that I'm asking, and may the gods pay you back for it!
+o|Scant not|Don't be mean with.
+o|suffer’d|Obeyed.
+o|Tend|Look after.
+o|period|End.
+o|Haply|Perhaps.
+o|mangled shadow|Cut up ghost.
+o|yield|Reward.
+@ 18-19
+> Enobarbus: What are you doing, sir, making them so sad? Look, they're crying. And I'm an ass, there's an onion in my eyes. Shame on you, don't turn us into women.
+> Antony: Ho, ho, ho! May a witch get me if I meant it like that! I hope that good things grow where those tears fall! My dear friends, you're taking it too sadly. I said it to cheer you up. I wanted you to burn up the night with torches. Listen, dear hearts, I've got good hopes for tomorrow. I'm going to lead you to where I expect to win, and live, and not to die with honor. Let's go to supper. Come on, and we'll drown our worries.
+> They go.
+o|discomfort|Sadness.
+j|I, an ass, am onion-eyed|He made a joke about onions when Antony's wife died. He isn't laughing now.
+o|dolorous|Sad.
+o|hearts|Friends.
+o|drown consideration|Drink until we stop thinking.
+?|What's Antony up to?|He shakes hands with his servants, one by one. He tells them that kings used to do their job. And he asks for two hours. Then he sees that they're all crying, and he says, "Oh, I only wanted to cheer you up!" Cleopatra asks twice what he's doing. She's never seen him like this. Enobarbus makes a joke about it. But he's decided to leave tonight, and he hasn't told anybody. So he's got to stand there and watch it.
+EXPLAIN|It's the night before the battle. Antony says goodbye to his servants, as if he might die tomorrow. He makes them all cry, and Enobarbus too. Then he says that he didn't mean it like that, and they should have a party.
+== 4.3
+WHERE|d|The same. Before the palace.
+WHO|Some ordinary soldiers, on guard at night.
+WANT|They want to know what that noise is.
+BEFORE|It's the night before the battle.
+@ 0-8
+> Two soldiers come in.
+> First Soldier: Good night, brother. Tomorrow's the day.
+> Second Soldier: It'll settle it, one way or the other. Goodbye. Have you heard about anything strange in the streets?
+> First Soldier: No. What's the news?
+> Second Soldier: It's probably only a rumor. Good night to you.
+> First Soldier: Well, good night, sir.
+> Two more soldiers come in.
+> Second Soldier: Soldiers, keep a good lookout.
+> Third Soldier: You too. Good night, good night.
+> They stand in the four corners.
+o|determine|Settle it.
+o|Belike|Probably.
+@ 9-17
+> Fourth Soldier: This is our place. If our ships do well tomorrow, I'm quite sure that our men on land will stand firm.
+> Third Soldier: It's a brave army, and it means to win.
+> There's music. It's coming from under the ground.
+> Fourth Soldier: Quiet! What's that noise?
+> First Soldier: Listen, listen!
+> Second Soldier: Hush!
+> First Soldier: There's music in the air.
+> Third Soldier: It's under the ground.
+> Fourth Soldier: That's a good sign, isn't it?
+> Third Soldier: No.
+o|thrive|Do well.
+o|landmen|Soldiers on land.
+o|List|Listen.
+o|signs well|Is a good sign.
+@ 18-26
+> First Soldier: Quiet, I said! What does it mean?
+> Second Soldier: It's the god Hercules, who loved Antony. He's leaving him.
+> First Soldier: Let's walk over there, and see if the other guards can hear it too.
+> They go to the next guards.
+> Second Soldier: Hello, friends!
+> All: Hello! Hello! Can you hear this?
+> First Soldier: Yes. Isn't it strange?
+> Third Soldier: Can you hear it, friends? Can you hear it?
+> First Soldier: Let's follow the noise as far as we're allowed to go, and see how it ends.
+> All: All right. It's strange.
+> They go.
+b|the god Hercules|Antony said that Hercules was his ancestor. In the old history book, it was Bacchus, the god of wine, who left him. Shakespeare changed it.
+o|masters|Friends, sirs.
+o|have quarter|Are on guard.
+o|give off|End.
+?|Is it real?|Some men are standing in the dark, and there's music under the floor. It really comes from under the stage. It's oboes, and they make a thin, sad sound. One of them says, "It's a good sign, isn't it?" And another one says, "No." That's all. It might be magic. It might be that they're tired, and frightened. But they all hear it. And they all know what it means.
+EXPLAIN|Some soldiers are on guard at night. They hear strange music that seems to come from under the ground. One of them says that it's the god Hercules, who's always looked after Antony. He's leaving him.
+== 4.4
+WHERE|a|The same. A room in the palace.
+WHO|Antony, Cleopatra, and Eros. It's early in the morning.
+WANT|Antony wants his armor on. Cleopatra wants to help.
+BEFORE|It's the day of the battle.
+@ 0-8
+> Antony and Cleopatra come in with Charmian, and others.
+> Antony: Eros! My armor, Eros!
+> Cleopatra: Sleep a bit longer.
+> Antony: No, my chick. Eros, come on. My armor, Eros!
+> Eros comes in with the armor.
+> Antony: Come on, my good man, put my iron on me. If luck isn't with us today, it's because we're daring her. Come on.
+> Cleopatra: No, I'll help too. What's this for?
+> Antony: Oh, leave it, leave it! You're the one who puts armor on my heart. No, that's wrong, that's wrong. This one, this one.
+> Cleopatra: No, really, I'll help. It goes like this.
+o|chuck|Chick. It's a pet name.
+o|brave|Dare.
+b|The armourer of my heart|An armorer's a man who puts armor on a knight.
+j|false, false; this, this|She's put it on the wrong way.
+o|Sooth, la|Really, truly.
+@ 9-12
+> Antony: Good, good. Now we'll win. Do you see, my good man? Go and put your own on.
+> Eros: In a minute, sir.
+> Cleopatra: Haven't I buckled this well?
+> Antony: Beautifully, beautifully. If anybody unbuckles it, before I want to take it off for a rest, he'll hear a storm. You're all thumbs, Eros. My queen's better at this than you are. Hurry up. Oh, my love, I wish that you could see me fight today. It's a king's job, and you'd understand it. You'd see a real workman.
+o|Briefly|In a minute.
+o|Rarely|Beautifully.
+o|daff’t|Take it off.
+o|squire|A knight's helper.
+o|tight|Good at it.
+o|occupation|Job.
+o|workman|Expert.
+@ 13-18
+> A soldier in armor comes in.
+> Antony: Good morning, and welcome. You look like a man who's got a soldier's job to do. When we love our work, we get up early, and we're happy to do it.
+> Soldier: It's early, sir, but there are a thousand men in their armor already, waiting for you at the harbor.
+> There's shouting, and trumpets. Some captains and soldiers come in.
+> Captain: It's a fine morning. Good morning, general.
+> All: Good morning, general.
+o|charge|Job.
+o|betime|Early.
+o|riveted trim|Armor. Rivets are the metal pins that hold it together.
+o|port|Gate, or harbor.
+@ 19
+> Antony: Well blown, boys. This morning's like a young man who means to be somebody. It's starting early. (To Cleopatra) There, there. Come on, give me that. This way. Good. Goodbye, my lady, whatever happens to me. This is a soldier's kiss. It'd be a shame, and I'd deserve to be told off, if I stood here being polite like a shopkeeper. I'll leave you like a man of steel. (To the others) If you want to fight, stay close behind me. I'll take you there. Goodbye.
+> Antony goes with Eros, and the captains, and the soldiers.
+j|’Tis well blown|He may mean the trumpets. He may mean that the morning's opening, like a flower.
+o|of note|Important.
+o|rebukeable|It should be told off.
+o|check|Scolding.
+o|mechanic compliment|Politeness like shopkeepers have.
+@ 20-21
+> Charmian: Would you like to go to your room?
+> Cleopatra: Take me there. He goes out so bravely. I wish that he and Caesar could settle this great war with one fight! Then Antony... But now... Well, come on.
+> They go.
+o|gallantly|Bravely.
+?|Is this what they're like at home?|It's early. He's shouting for his boots, more or less, and she wants him to stay in bed. She helps with his armor, and she gets it wrong. He laughs at her. Then she gets it right, and he's so proud. There's no speech about heaven and earth. They could be any couple, before one of them goes to work. Then he kisses her, and goes. And she says, "Then Antony... But now..." She can't finish it.
+EXPLAIN|It's the morning of the battle. Cleopatra helps Antony to put his armor on. They're both in a good mood. His soldiers come to fetch him, and he kisses her goodbye. When he's gone, she says that she wishes it could be just one fight, between him and Caesar.
+== 4.5
+WHERE|d|Alexandria. Antony’s camp.
+WHO|Antony, and the soldier who told him to fight on land.
+WANT|The soldier's got some news that nobody wants to give.
+BEFORE|Enobarbus said that he'd look for some way to leave.
+@ 0-7
+> There are trumpets. Antony comes in with Eros, and meets a soldier.
+> Soldier: May the gods make this a happy day for Antony!
+> Antony: I wish that you and your scars had talked me into fighting on land!
+> Soldier: If you had, the kings who left you, and the soldier who went this morning, would still be behind you.
+> Antony: Who went this morning?
+> Soldier: Who? Somebody who was always near you. If you call Enobarbus, he won't hear you. Or he'll say from Caesar's camp, "I'm not yours."
+> Antony: What are you saying?
+> Soldier: Sir, he's with Caesar.
+o|prevail’d|Won me over.
+o|revolted|Changed sides.
+j|One ever near thee|He can't say it straight out. He goes round and round it.
+@ 8-11
+> Eros: He hasn't taken his boxes, or his money, sir.
+> Antony: Has he really gone?
+> Soldier: Yes, for certain.
+> Antony: Go, Eros, and send his money after him. Do it. Don't keep back a penny, that's an order. Write to him, and I'll sign it, a kind goodbye, and best wishes. Say that I hope he never has another reason to change his master. Oh, my bad luck's ruined honest men! Hurry. Enobarbus!
+> They go.
+o|chests|Boxes.
+o|Detain no jot|Don't keep back any of it.
+o|subscribe|Sign.
+o|Dispatch|Hurry.
+w|Corrupted honest men|"It's my fault. I had such bad luck that it made a good man do something bad."
+?|What would you have done?|His best friend's gone over to the enemy, on the morning of the battle. And he's left his money behind, he went in such a hurry. Antony doesn't shout. He's shouted at everybody else. He says, "Send it to him. Write him a nice letter. Tell him I hope that he never has to leave anybody again." He blames himself. Then he just says the name. He does it once, and there's nobody to answer.
+EXPLAIN|Antony finds out that Enobarbus has left him, and gone to Caesar. He left all his money behind. Antony isn't angry. He sends the money after him, with a kind letter.
+== 4.6
+WHERE|d|Alexandria. Caesar’s camp.
+WHO|Caesar. And Enobarbus, who's on his side now.
+WANT|Enobarbus wants to undo what he's done.
+BEFORE|Enobarbus has left Antony. He took nothing with him.
+@ 0-6
+> There's a trumpet call. Caesar comes in with Agrippa, Enobarbus, and others.
+> Caesar: Go on, Agrippa, and start the fight. I want Antony taken alive. Tell everybody.
+> Agrippa: I will, Caesar.
+> He goes.
+> Caesar: Soon there's going to be peace everywhere. If today goes well, the olive tree will grow in every corner of the world.
+> A messenger comes in.
+> Messenger: Antony's on the battlefield.
+> Caesar: Tell Agrippa to put the men who used to be Antony's at the front. Then Antony will be wasting his anger on himself.
+> They all go, except Enobarbus.
+o|took|Taken.
+o|prosperous|Lucky.
+b|three-nook’d world|People talked about the world as having three corners: Europe, Asia, and Africa.
+b|olive|Olive branches mean peace. And he was right. When he was emperor, there was peace for a very long time.
+o|charge|Order.
+o|van|Front.
+o|spend his fury|Use up his anger. Caesar puts Antony's old soldiers in the front row, so that Antony's got to kill his own men.
+@ 7
+> Enobarbus: Alexas left Antony. He went to Judea to do some business for him, and there he talked Herod into dropping Antony, and joining Caesar. And Caesar's paid him for it by hanging him. Canidius, and the others who left, have got jobs, but nobody trusts them. I've done wrong. I blame myself for it so badly that I'll never be happy again.
+o|Jewry|Judea, where the Jews lived.
+o|incline|Join.
+o|pains|Trouble.
+o|entertainment|Jobs, pay.
+o|sorely|Badly.
+@ 8-11
+> One of Caesar's soldiers comes in.
+> Soldier: Enobarbus, Antony's sent all your money after you, and a present on top of it. The man who brought it came while I was on guard. He's at your tent now, unloading his mules.
+> Enobarbus: You can have it.
+> Soldier: Don't laugh, Enobarbus. I'm telling you the truth. You'd better see the man safely out of the camp. I've got my own work to do, or I'd have done it for you. Your emperor's still a god.
+> He goes.
+o|overplus|On top of it.
+o|safed|Took safely.
+o|host|Army.
+o|attend|Do.
+w|Continues still a Jove|He's Caesar's man, and he's impressed.
+o|mine|A place where you dig up gold.
+@ 12
+> Enobarbus: I'm the worst man on earth, and nobody feels it more than I do. Oh, Antony, you gold mine of kindness, what would you have paid me if I'd been good, when you put a crown of gold on me for being wicked? This is bursting my heart. If sadness doesn't break it quickly, I'll find something quicker. But sadness will do it, I can feel it. Me, fight against you! No. I'll go and look for some ditch to die in. The dirtiest one's the best for the end of my life.
+> He goes.
+o|turpitude|Wickedness.
+o|blows|Swells up.
+o|thought|Sadness.
+o|mean|Way.
+?|Why does kindness hurt more?|He's sensible. He did the sensible thing, and he picked the winning side. It'd have been all right if Antony had been angry. He could've said, "You see? He's mad." But Antony sent him his money, and a present, and his love. It doesn't leave him anything to hold on to. He's also just seen what Caesar does with men who change sides. He puts them in the front row, or he hangs them. He made jokes about everything. He hasn't got one left.
+EXPLAIN|Enobarbus has joined Caesar, and he's already sorry. Caesar doesn't trust men who change sides. He puts them where they'll be killed first. Then a soldier says that Antony's sent on all Enobarbus's money, with a present. It breaks his heart. He says that he'd rather die in a ditch than fight Antony.
+== 4.7
+WHERE|d|Field of battle between the camps.
+WHO|Antony, and Scarus, who's been badly cut and doesn't care.
+WANT|They want to chase Caesar's army all the way back.
+BEFORE|The battle's started.
+@ 0-3
+> There are drums and trumpets. Agrippa comes in with others.
+> Agrippa: Get back. We've gone in too far. Caesar's in trouble himself, and they're pushing us harder than we expected.
+> They go. There's more fighting. Antony comes in with Scarus, who's hurt.
+> Scarus: Oh, my brave emperor, now that's what I call fighting! If we'd done this the first time, we'd have sent them home with bandages on their heads.
+o|engaged|Gone in.
+o|has work|Is in trouble.
+o|oppression|The pressure on us.
+o|droven|Driven.
+o|clouts|Bandages.
+@ 4-7
+> Antony: You're bleeding a lot.
+> Scarus: I had a cut here that was like a T, but now it's turned into an H.
+> Antony: They're going back.
+> Scarus: We'll chase them down the toilet holes. I've still got room for six more cuts.
+o|apace|Fast.
+j|a wound here that was like a T|Somebody's cut him again, so the T's got another line on it, and it's an H. It's also a joke, because people said "H" and "ache" the same way.
+o|bench-holes|Holes in a toilet seat.
+o|scotches|Cuts.
+?|Is he crazy?|Somebody's cut him open, and he's making a joke about the alphabet. "I've still got room for six more." It's what Antony does to people. Men who follow him turn into heroes for the day. You can see why they love him.
+@ 8-12
+> Eros comes in.
+> Eros: They're beaten, sir. We're so far ahead that it looks like winning.
+> Scarus: Let's cut up their backs, and catch them from behind, like hares. It's fun to hit a man who's running away.
+> Antony: I'll give you one reward for cheering me up, and ten for being brave. Come on.
+> Scarus: I'll limp along behind you.
+> They go.
+o|score|Cut lines in.
+o|maul|Hit hard.
+o|spritely|Cheerful.
+o|halt|Limp.
+EXPLAIN|Antony's winning! They've pushed Caesar's army back. A soldier called Scarus is covered in cuts, and he's having a wonderful time.
+== 4.8
+WHERE|d|Under the walls of Alexandria.
+WHO|Antony, coming home. And Cleopatra, coming out to meet him.
+WANT|He wants the whole city to hear about it.
+BEFORE|They've beaten Caesar's army on land.
+@ 0-1
+> Antony marches in with Scarus and the others.
+> Antony: We've beaten him back to his camp. Somebody run ahead, and tell the queen what we've done. Tomorrow, before the sun sees us, we'll finish off the ones who got away today. Thank you, all of you. You've got strong hands. You didn't fight as if you were helping me. You fought as if it was your own war. You were all heroes. Go into the city, and hug your wives and your friends, and tell them what you did. They'll cry for joy, and wash the dried blood off you, and kiss your fine cuts better. (To Scarus) Give me your hand.
+o|gests|Great deeds.
+o|doughty-handed|Strong and brave.
+o|Not as you served|Not as if you served.
+b|Hectors|Hector was the greatest fighter in Troy.
+o|clip|Hug.
+o|congealment|Dried blood.
+o|gashes|Cuts.
+@ 2-4
+> Cleopatra comes in with her ladies.
+> Antony: (to Scarus) I'll tell this great fairy what you did, and she'll bless you with her thanks. (To Cleopatra) Oh, daylight of the world, put your arms like a chain round my iron neck! Jump right through my armor to my heart, clothes and all, and ride on it like a winner, while it's beating!
+> Cleopatra: Lord of lords! Oh, my endlessly brave man, have you come out smiling from the world's great trap, and they didn't catch you?
+o|fairy|Magic woman. He doesn't mean a little one with wings.
+o|commend|Praise.
+p|thou day o’ the world|She's the daylight.
+o|proof of harness|Strong armor.
+p|Ride on the pants triumphing|He's out of breath, and his heart's jumping. She's going to ride on it, like a winner in a chariot.
+o|virtue|Courage.
+o|snare|Trap.
+?|Doesn't it make you happy?|"Have you come smiling from the world's great trap, and they didn't catch you?" Everything's gone right for once. He's won, and he's home, and he's shouting for trumpets. He's got gray hair, and he doesn't care. They're just as great as they always said that they were. You're allowed to enjoy it. The soldiers heard that music under the ground last night. But nobody's going to bring it up now.
+@ 5-6
+> Antony: My nightingale, we've beaten them back to bed. What do you think, girl? There's some gray mixed in with my young brown hair, but I've got a brain that feeds my muscles, and I can keep up with any young man. Look at this man. Let him kiss your hand. Kiss it, my soldier. He's fought today as if a god who hated people had put on his body to destroy them.
+> Cleopatra: I'll give you a suit of armor, my friend, all made of gold. It belonged to a king.
+p|nightingale|A small bird that sings beautifully at night.
+o|nerves|Muscles.
+o|Get goal for goal|Score as often as.
+@ 7
+> Antony: He's earned it, even if it was covered in jewels like the sun god's chariot. Give me your hand. We'll have a happy march through Alexandria, and carry our battered shields like the men who own them. If our great palace was big enough for this whole army, we'd all have supper together, and drink to tomorrow, and it's going to be royally dangerous. Trumpeters, blast the city's ears with your brass, and mix it up with our rattling drums, so that heaven and earth clap for us together when we come.
+> They go.
+o|carbuncled|Covered with red jewels.
+b|holy Phoebus’ car|The chariot of the sun god.
+o|hack’d targets|Battered shields.
+o|owe|Own.
+o|host|Army.
+o|carouses|Long drinks.
+o|peril|Danger.
+o|brazen din|Noise of brass trumpets.
+o|tabourines|Drums.
+EXPLAIN|Antony comes back from the battle like a hero. He kisses Cleopatra, and she gives his soldier a golden suit of armor. They're going to march through the city with drums and trumpets.
+== 4.9
+WHERE|d|Caesar’s camp.
+WHO|Some guards. And Enobarbus, who doesn't know that they're listening.
+WANT|Enobarbus wants Antony to forgive him.
+BEFORE|Antony sent him his money, and he can't bear it.
+@ 0-6
+> Some guards are standing in the dark.
+> First Soldier: If nobody comes to take over in the next hour, we've got to go back to the guard room. The night's bright, and they say that we'll be lined up to fight by two in the morning.
+> Second Soldier: Yesterday was a bad one for us.
+> Enobarbus comes in.
+> Enobarbus: Oh, night, be my witness...
+> Third Soldier: Who's this?
+> Second Soldier: Get close, and listen to him.
+o|court of guard|Guard room.
+o|shiny|Bright.
+o|embattle|Line up to fight.
+o|shrewd|Bad.
+o|Stand close|Hide.
+@ 7-10
+> Enobarbus: Be my witness, you holy moon. When people write down the names of men who changed sides, and hate them for it, say that poor Enobarbus was sorry, in front of your face!
+> First Soldier: Enobarbus!
+> Third Soldier: Quiet! Go on listening.
+> Enobarbus: Oh, great queen of real sadness, squeeze the poisonous wet of the night down onto me, so that this life, that won't do what I want, stops hanging on to me. Throw my heart against my fault, that's as hard as stone. It's so dried up with grief that it'll break into powder, and that'll be the end of all these horrible thoughts. Oh, Antony, you're nobler than what I did was shameful. Forgive me, just you yourself. The world can put me on the list as a man who left his master, and ran away. Oh, Antony! Oh, Antony!
+> He dies.
+o|revolted|Who've changed sides.
+o|upon record|In the history books.
+b|sovereign mistress of true melancholy|He's talking to the moon. People thought that she made you sad, or mad.
+o|damp|Mist. People thought that night air was poisonous.
+o|disponge|Drip, like a sponge.
+p|the flint|A very hard stone.
+o|foul|Horrible.
+o|infamous|Shameful.
+o|thine own particular|Your own self.
+o|rank me in register|Put me on the list.
+o|fugitive|Somebody who's run away.
+?|What does he die of?|He hasn't got a mark on him. He says that he's going to stop, and he stops. Doctors don't believe in it, but Shakespeare does. He's the man who said that nobody dies of love. He laughed at Cleopatra for dying twenty times. He laughed when Antony's wife died. And he's lying in a field at night, dead of being sorry, and saying one name. He'd hoped to get a place in the story. He's got one.
+@ 11-19
+> Second Soldier: Let's talk to him.
+> First Soldier: Let's listen, because it may be something that Caesar should know.
+> Third Soldier: Let's do that. But he's asleep.
+> First Soldier: He's fainted, more likely. Nobody ever said such a bad prayer before going to sleep.
+> Second Soldier: Let's go to him.
+> Third Soldier: Wake up, sir, wake up. Talk to us.
+> Second Soldier: Can you hear us, sir?
+> First Soldier: Death's got hold of him.
+> There are drums, a long way off.
+> First Soldier: Listen! The drums are waking everybody up, quietly. Let's carry him to the guard room. He's somebody important. Our hour's up.
+> Third Soldier: Come on, then. He may still come round.
+> They go, carrying him.
+j|he sleeps|They were very close by, and they never worked out what was happening.
+o|raught|Reached.
+o|Demurely|Quietly.
+o|of note|Important.
+EXPLAIN|Enobarbus comes out at night, near some guards. He tells the moon that he's sorry that he left Antony. He asks Antony to forgive him, and he dies of a broken heart. The guards think that he's asleep.
+== 4.10
+WHERE|d|Between the two camps.
+WHO|Antony and Scarus.
+WANT|Antony will fight anybody, anywhere.
+BEFORE|Caesar lost on land, so today he's coming by sea.
+@ 0-3
+> Antony comes in with Scarus, and their army.
+> Antony: Today they're getting ready to fight at sea. They didn't like us on land.
+> Scarus: We'll do both, my lord.
+> Antony: I wish that they'd fight in fire, or in the air. We'd fight there too. But this is the plan. Our foot soldiers will stay with us on the hills by the city. The ships have had their orders, and they've left the harbor. Let's go where we can see what they're up to, and watch how they do.
+> They go.
+o|preparation|Getting ready.
+j|i’ the fire or i’ the air|There are four elements: earth, water, fire, and air. He's done two of them. He'd be happy to do the others.
+o|foot|Foot soldiers.
+o|adjoining|Next to.
+o|haven|Harbor.
+o|appointment|Plan, weapons.
+o|endeavour|Effort.
+EXPLAIN|The next day Caesar's getting ready to fight at sea. Antony doesn't mind. He'd fight in the fire if they wanted to.
+== 4.11
+WHERE|d|Another part of the same.
+WHO|Caesar.
+WANT|He doesn't want to fight on land unless he's got to.
+BEFORE|Antony's best men are on the ships.
+@ 0-1
+> Caesar comes in with his army.
+> Caesar: We'll keep still on land, unless they attack us, and I don't think that they will. His best men have gone to the ships. Let's go down to the valleys, and get into the best place that we can.
+> They go.
+o|But being|Unless we're.
+o|vales|Valleys.
+EXPLAIN|Caesar isn't going to fight on land. Antony's best men are all on the ships.
+== 4.12
+WHERE|d|Another part of the same.
+WHO|Antony, and Cleopatra.
+WANT|Antony wants to kill her.
+BEFORE|They're watching the ships.
+@ 0-2
+> Antony comes in with Scarus.
+> Antony: They haven't started yet. I can see everything from over there, by that pine tree. I'll come straight back, and tell you how it looks.
+> He goes.
+> Scarus: Swallows have built their nests in Cleopatra's sails. The fortune tellers say that they don't know, and they can't tell what it means. They look grim, and they're scared to say what they know. Antony's brave one minute, and miserable the next. His luck's so worn out that first it gives him hope for what he hasn't got, and then it makes him afraid for what he has.
+> You can hear a battle at sea, a long way off.
+o|join’d|Started fighting.
+o|discover|See.
+o|Straight|Right away.
+b|Swallows have built|It was a bad sign when birds nested on your ship.
+o|augurers|Fortune tellers. In Rome they did it by watching birds.
+o|by starts|On and off.
+o|fretted|Worn out. It also means that it's a mixture.
+?|What's it like to be on his side now?|He's happy, and then he's miserable, and then he's happy again. He wins, and he loses. Scarus is watching him go up and down, and he can't keep up. And the fortune tellers look at the ground, and say that they really couldn't tell you.
+@ 3-4:8
+> Antony comes back.
+> Antony: It's all lost! This filthy Egyptian's betrayed me. My ships have given up to the enemy. Over there they're throwing their caps in the air, and drinking together, like old friends who've found each other. You whore, you've turned three times! You're the one who sold me to this beginner. The only war in my heart's against you now. Tell them all to run. When I've got my revenge on that witch, I've finished. Tell them all to run. Go.
+> Scarus goes.
+o|foul|Filthy.
+o|yielded|Given up.
+o|foe|Enemy.
+o|Triple-turn’d|She's gone from Pompey's son, to Julius Caesar, to Antony. Or he means that she's cheated on him three times.
+o|novice|Beginner.
+o|charm|Witch.
+@ 4:9-21
+> Antony: Oh, sun, I'll never see you come up again. Antony and his luck are saying goodbye here. This is where we shake hands. Has it all come to this? They used to follow me about like spaniels, and I gave them whatever they wanted. Now they're melting, and dripping their sugar all over Caesar, because he's in flower. And I'm the pine tree that stood above them all, and I've had my bark stripped off. I've been betrayed. Oh, that false Egyptian soul! That deadly witch! She only had to look, and I went to war, or came home. Her arms were my crown, and the reason for everything. And she's cheated me, like a real gypsy, with her tricks, until I've lost it all. Eros! Eros!
+o|part|Say goodbye.
+o|spaniel’d|Followed like a dog.
+o|discandy|Melt, like sweets.
+p|this pine is bark’d|He's a tall tree with its bark pulled off. It'll die.
+o|grave|Deadly.
+o|crownet|Little crown.
+o|chief end|Main reason for everything.
+b|fast and loose|A trick that gypsies did with a belt, to win your money. You could never guess right.
+o|Beguiled|Cheated.
+?|Did she betray him?|He's certain. The ships gave up without a fight, and they're hugging the enemy. They were her ships. But nobody in the play ever tells us that she ordered it. We never see her do it. Shakespeare could've put in one line, and he hasn't. So we've got to sit there and not know, while Antony shouts. He's been cheated, or he's wrong. It makes a very big difference to how you watch the rest of it.
+@ 5-8:6
+> Cleopatra comes in.
+> Antony: Ah, you witch! Get away!
+> Cleopatra: Why's my lord so angry with his love?
+> Antony: Get out, or I'll give you what you deserve, and spoil Caesar's victory parade. Let him have you, and hold you up in front of the shouting crowds! You can walk behind his chariot, and be the biggest stain on all women. They can show you like a monster, to poor little people, for pennies. And patient Octavia can plow up your face with the nails that she's been growing!
+> Cleopatra goes.
+o|Avaunt|Go away.
+j|Why is my lord enraged against his love?|She may not know. She may know very well.
+o|deserving|What you deserve.
+o|blemish|Spoil.
+b|triumph|A parade through Rome after a war. The people that you'd beaten had to walk in front of your chariot, in chains, and everybody laughed at them.
+o|plebeians|Common people.
+o|diminutives|Little people.
+o|doits|Tiny coins.
+o|plough thy visage|Scratch your face.
+?|What's he threatening her with?|He's saying that Caesar will drag her through Rome, and everybody will laugh at her. He says it to hurt her. It does. She'll never stop thinking about it now.
+@ 8:7-17
+> Antony: It's good that you've gone, if it's good to be alive. But it'd have been better if I'd killed you, because one death might've stopped a lot of others. Eros! I'm wearing the poisoned shirt. Hercules, you were my ancestor. Teach me how to be as angry as you were. Let me throw somebody up as high as the moon. Let me take those hands, that held the heaviest club, and finish off the best man I know, and that's me. The witch will die. She's sold me to that Roman boy, and I'm falling into the trap. She'll die for it. Eros!
+> He goes.
+b|The shirt of Nessus|Hercules killed a monster called Nessus. His wife gave him a shirt with the monster's blood on it. She thought that it'd make him love her, and it burned him to death.
+b|Alcides|It's another name for Hercules.
+b|Lichas|The boy who brought the shirt. Hercules was in such pain that he threw him into the sea.
+o|Subdue|Beat.
+EXPLAIN|Antony's ships have joined the enemy without fighting. He's sure that Cleopatra's sold him to Caesar. When she comes in, he screams at her until she runs away. He says that he's going to kill her.
+== 4.13
+WHERE|a|Alexandria. Cleopatra’s palace.
+WHO|Cleopatra, Charmian, Iras, and Mardian.
+WANT|Cleopatra wants to be safe, and she wants Antony to be sorry.
+BEFORE|Antony says that he's going to kill her.
+@ 0-3
+> Cleopatra comes in with Charmian, Iras, and Mardian.
+> Cleopatra: Help me, my women! Oh, he's madder than Ajax was about the shield. The wild boar of Thessaly never foamed at the mouth like that.
+> Charmian: To the tomb! Lock yourself in, and tell him that you're dead. The soul leaving the body doesn't hurt more than greatness does when it goes.
+> Cleopatra: To the tomb! Mardian, go and tell him that I've killed myself. Say that the last thing I said was "Antony". And please, make it sad. Off you go, Mardian, and tell me how he takes it. To the tomb!
+> They go.
+b|Telamon|He means Ajax. When Achilles died, Ajax wanted his shield, and they gave it to somebody else. He went mad.
+b|the boar of Thessaly|A huge wild pig that a goddess sent, to punish people.
+o|emboss’d|Foaming at the mouth.
+b|the monument|She's built her own tomb already. Kings and queens in Egypt did.
+o|rive|Tear.
+o|going off|Leaving.
+j|word it, prithee, piteously|She's telling him how to act it. "Make it sad."
+?|How could she?|He's coming to kill her, and she's terrified. Somebody says, "Tell him that you're dead." And she likes it. It's just like her. She used to say that she was ill when he was happy. "Tell me how he takes it." She wants to know if he'll cry. It's the same game that she's played from the beginning. But there's a sword in it now. You want to shout at her to stop. It isn't even her idea. It's Charmian's.
+EXPLAIN|Cleopatra's frightened of Antony. She goes to lock herself in her tomb, and she sends Mardian to tell him that she's killed herself. She wants to see if he'll be sorry.
+== 4.14
+WHERE|a|The same. Another room.
+WHO|Antony, and Eros, who loves him.
+WANT|Antony doesn't want to be Caesar's prisoner. Then he hears that Cleopatra's dead.
+BEFORE|Cleopatra's sent Mardian with a lie.
+@ 0-7:2
+> Antony comes in with Eros.
+> Antony: Eros, can you still see me?
+> Eros: Yes, noble lord.
+> Antony: Sometimes we see a cloud that looks like a dragon, or a mist like a bear, or a lion, or a castle with towers, or a hanging rock, or a mountain with two tops, or a blue cliff with trees on it, that nod at the world, and trick our eyes with air. You've seen them. They're the shows that the evening puts on.
+> Eros: Yes, my lord.
+> Antony: Something's a horse now, and as fast as you can think, the clouds rub it out. You can't see it any more. It's like water in water.
+> Eros: Yes, my lord.
+> Antony: My good boy Eros, your captain's like that now. Here I am, Antony. But I can't hold this shape that you can see, my boy.
+o|dragonish|Shaped like a dragon.
+o|vapour|Mist.
+o|citadel|Castle.
+o|pendent|Hanging.
+o|promontory|High land that sticks out into the sea.
+p|black vesper’s pageants|The evening's putting on a show, with clouds. "Vesper" means evening.
+o|rack|Clouds.
+o|dislimns|Rubs out.
+o|knave|Boy. He's being fond.
+?|What's he saying?|You've lain on your back and looked at clouds. That one's a horse. No, it's gone. He asks, "Can you still see me?" He was the greatest man in the world, and everybody said so. Now nobody's saying it, and he can't tell what shape he is. It's a very quiet speech, for a man who was screaming a minute ago. It might be the best thing that he ever says.
+@ 7:3-10
+> Antony: I fought these wars for Egypt, and for the queen. I thought that I had her heart, because she had mine. While it was still my own, it had a million other hearts tied to it, and they're gone now. She's fixed the cards with Caesar, Eros, and thrown away my glory, so that my enemy can win. No, don't cry, kind Eros. We've still got ourselves, to finish ourselves off with.
+o|annex’d|Joined.
+p|Pack’d cards|She's fixed the cards, so that Caesar would win.
+j|triumph|It means "victory". It's also where "trump" in cards comes from.
+@ 8-14
+> Mardian comes in.
+> Antony: Oh, your disgusting lady! She's stolen my sword from me.
+> Mardian: No, Antony. My lady loved you, and she tied her life to yours completely.
+> Antony: Get out, you cheeky eunuch! Shut up! She's betrayed me, and she'll die for it.
+> Mardian: You can only die once, and she's paid that. What you wanted to do has been done for you. The last thing that she said was, "Antony! Noblest Antony!" And then in the middle a terrible groan broke the name of Antony in two. Half of it was in her heart, and half was on her lips. She gave up her life, with your name buried in her like that.
+> Antony: Dead, then?
+> Mardian: Dead.
+o|robb’d me of my sword|She's taken his strength.
+o|discharged|Paid.
+o|render’d|Gave up.
+w|Dead, then|He was going to kill her. He's just been told, and he's got two words. Then he asks for his armor to come off.
+@ 15:0-8
+> Antony: Take off my armor, Eros. The long day's work is done, and we've got to sleep. (To Mardian) You're leaving here safe, and that's good pay for your trouble. Go.
+> Mardian goes.
+> Antony: Off, pull it off. The shield of Ajax had seven skins on it, and it couldn't keep this off my heart. Oh, sides, split! Heart, for once be stronger than the thing that holds you, and break your weak box! Quick, Eros, quick. I'm not a soldier any more. Go, you dented pieces. I've carried you nobly. Leave me for a moment.
+> Eros goes.
+b|seven-fold shield of Ajax|A hero's shield, with seven layers of leather.
+o|battery|Hammering.
+o|cleave|Split.
+o|continent|The thing that holds you, his chest.
+o|Apace|Quickly.
+@ 15:9-19
+> Antony: I'll catch up with you, Cleopatra, and cry until you forgive me. It's got to be like this, because now every extra minute's torture. The torch is out, so lie down, and don't wander any further. Now everything that I do spoils itself. The harder I pull, the more tangled I get. So close it up, and that's the end. Eros! I'm coming, my queen. Eros! Wait for me. We'll go hand in hand where the souls lie on flowers, and we'll be so lively that all the ghosts will stare. Nobody will follow Dido and Aeneas any more. They'll all be crowding round us. Come here, Eros, Eros!
+o|length|Extra time.
+p|the torch is out|She was the light.
+o|Mars|Spoils.
+o|stray|Wander.
+b|Where souls do couch on flowers|The fields where the good dead people went, in the old stories.
+o|port|Way of walking.
+b|Dido|The queen of Carthage. She loved Aeneas, and he left her, because he had to go and start Rome. Antony did it the other way round.
+o|want troops|Not have any followers.
+o|haunt|Company, crowd.
+@ 16-18
+> Eros comes back.
+> Eros: What would my lord like?
+> Antony: Since Cleopatra died, I've been living with such dishonor that the gods hate how low I am. I cut up the world with my sword, and I made cities of ships on the green back of the sea. And I'm not as brave as a woman. I haven't got as noble a mind as she had. By dying she's told Caesar, "Nobody's conquered me but me." You swore, Eros, that if the time ever came, and it really has now, when I could see nothing behind me but shame and horror, and no way to escape, you'd kill me if I told you to. Do it. The time's come. You're not hitting me. You're beating Caesar. Put some color in your cheeks.
+o|baseness|Being low.
+o|Quarter’d|Cut into four.
+b|Neptune|The god of the sea.
+w|less noble mind|He thinks that she's been braver than him. It's all built on a lie, and we know it, and he doesn't. It's horrible to watch.
+o|exigent|Emergency.
+o|prosecution|Chasing.
+@ 19-24
+> Eros: God stop me! Am I going to do what all the arrows of Parthia missed, and couldn't do, when they were our enemies?
+> Antony: Eros, would you like to stand at a window in great Rome, and see your master with his arms tied, and his neck bent, and his face burning with shame, while lucky Caesar's chariot rolls along in front of him, and shows everybody how low he is?
+> Eros: I wouldn't like to see it.
+> Antony: Come on, then. I need to be hurt to be cured. Pull out that honest sword of yours. You've worn it, and used it well, for your country.
+> Eros: Oh, sir, please, don't ask me!
+> Antony: When I set you free, didn't you swear to do this when I told you to? Do it now, or everything that you ever did for me was only an accident. Pull it out, and come on.
+o|withhold|Stop.
+o|window’d|Standing at a window.
+o|pleach’d|Folded, tied.
+o|corrigible|Bent, obedient.
+o|penetrative|Piercing.
+o|ensued|Followed.
+b|with a wound I must be cured|Romans thought that it was better to kill yourself than to be shamed by an enemy. That's what they believed then. It isn't how most people see it now.
+o|precedent|Earlier.
+o|accidents unpurposed|Things that you never meant.
+?|What's he so afraid of?|It isn't dying. It's a parade. Somebody will be standing at a window with a drink in their hand, and they'll look down, and there he'll be, with his hands tied, walking behind a boy. For a Roman, that was worse than anything. He's done it to other people.
+@ 25-33
+> Eros: Then turn that noble face away from me. The whole world worships it.
+> Antony: There.
+> He turns away.
+> Eros: My sword's out.
+> Antony: Then let it do what it came out for.
+> Eros: My dear master, my captain, and my emperor, before I do this terrible thing, let me say goodbye.
+> Antony: You've said it, man. Goodbye.
+> Eros: Goodbye, great chief. Should I do it now?
+> Antony: Now, Eros.
+> Eros: Then here it is. This is how I get away from the sadness of Antony's death.
+> He kills himself.
+o|countenance|Face.
+o|Lo thee|There you are.
+?|What does Eros do?|He was a slave, and Antony set him free, and he promised something for it. He was hoping that this day would never come. His master's turned his back, and shut his eyes. And he can't do it. He'd rather die. So he does. It's so quick that Antony doesn't see it. His name's the Greek for "love". Shakespeare didn't make it up. It was in the history book.
+@ 34
+> Antony: You're three times nobler than me! You're teaching me, brave Eros, what I should do, and what you couldn't. My queen and Eros have shown me how to be brave, and they've got into the history books before me. But I'll be a bridegroom in my death, and run to it like a lover's bed. Come on, then. Eros, your master's dying as your student. I learned from you how to do this.
+> He falls on his sword.
+> Antony: What! I'm not dead? I'm not dead? Guards! Oh, finish me off!
+o|instruction|Lesson.
+w|How! not dead|He's done it badly. It isn't like the stories at all. The greatest soldier in the world is lying on the floor, asking people to help him, and nobody will.
+o|dispatch|Finish off.
+@ 35-44
+> Dercetas and some guards come in.
+> First Guard: What's that noise?
+> Antony: I've done my work badly, friends. Oh, finish what I've started.
+> Second Guard: The star's fallen.
+> First Guard: And time's come to its end.
+> All: Oh, how terrible!
+> Antony: If anybody loves me, let him kill me.
+> First Guard: Not me.
+> Second Guard: Not me.
+> Third Guard: Nobody will.
+> The guards go.
+o|period|End.
+@ 45-49
+> Dercetas: You're dying, and your luck's gone, so your followers are running away. If I only show Caesar this sword, and tell him this, he'll let me in.
+> He takes Antony's sword. Diomedes comes in.
+> Diomedes: Where's Antony?
+> Dercetas: There, Diomedes, there.
+> Diomedes: Is he alive? Won't you answer me, man?
+> Dercetas goes.
+j|This sword but shown to Caesar|His master's dying on the floor. He's picking up the sword, so that he can get a job with the other side.
+o|enter me|Get me in.
+?|Where's everybody gone?|He asks four men to help him, and they all say no. The fifth one takes his sword, and goes off to see what he can get for it. He used to give men kingdoms. You'd like to think that somebody would've stayed and held his hand.
+@ 50-54
+> Antony: Is that you, Diomedes? Pull out your sword, and hit me hard enough to kill me.
+> Diomedes: Most perfect lord, my lady Cleopatra's sent me to you.
+> Antony: When did she send you?
+> Diomedes: Now, my lord.
+> Antony: Where is she?
+o|Sufficing|Hard enough.
+o|absolute|Perfect.
+@ 55-58
+> Diomedes: Locked in her tomb. She was afraid that this would happen. She saw that you suspected her of making a deal with Caesar, and that'll never be proved. She saw that nothing would stop your anger. So she sent to tell you that she was dead. But then she was scared of what it might do, and she's sent me to tell you the truth. And I'm afraid that I've come too late.
+> Antony: Too late, good Diomedes. Call my guards, please.
+> Diomedes: Hey, the emperor's guards! Guards, hey! Come here, your lord's calling!
+> Four or five of Antony's guards come in.
+o|prophesying|Seeing the future.
+o|disposed|Made a deal.
+o|purged|Got rid of.
+w|Too late, good Diomed|He isn't angry. He's just heard that she's alive, and that it was a trick. He doesn't say one bad word about her. He says, "Take me to her."
+@ 59-62
+> Antony: Good friends, carry me to where Cleopatra is. It's the last thing that I'll ask you to do.
+> First Guard: We're so sad, sir, so sad, that you won't live longer than all your faithful men.
+> All: What a terrible day!
+> Antony: No, my good men, don't please cruel fate by making it a present of your sadness. If something comes to punish us, and we welcome it, we're punishing it, because we look as if we don't mind. Pick me up. I've often led you. Now carry me, good friends, and I thank you all.
+> They go, carrying Antony.
+o|bides|Is.
+o|grace|Honor.
+o|lightly|Without minding.
+EXPLAIN|Antony feels like a cloud that's losing its shape. Then Mardian tells him that Cleopatra's dead. He stops being angry at once. He wants to die too, and be with her. He asks his servant Eros to kill him, but Eros kills himself instead. So Antony tries to do it, and he does it badly, and he's left dying. Then he hears that she's alive. He asks his men to carry him to her.
+== 4.15
+WHERE|e|The same. A monument.
+WHO|Cleopatra, high up in her tomb, with her women. And Antony, down below.
+WANT|They want to see each other once more.
+BEFORE|Antony's dying. He knows that she's alive.
+@ 0-6
+> Cleopatra comes in up above, with Charmian and Iras.
+> Cleopatra: Oh, Charmian, I'll never leave this place.
+> Charmian: Be comforted, dear madam.
+> Cleopatra: No, I won't. All strange and terrible things are welcome, but I don't want comfort. My sadness has got to be as big as the thing that's caused it.
+> Diomedes comes in down below.
+> Cleopatra: Well? Is he dead?
+> Diomedes: He's dying, but he isn't dead. Look out on the other side of your tomb. His guards have brought him there.
+o|hence|Here.
+o|size of sorrow|How sad we are.
+o|Proportion’d|Matched.
+@ 7-11
+> The guards carry Antony in, down below.
+> Cleopatra: Oh, sun, burn up the sky that you move in! Let the changing earth stand in the dark! Oh, Antony, Antony, Antony! Help, Charmian, help, Iras, help! Help, friends down there! Let's pull him up here.
+> Antony: Hush! Caesar's courage didn't beat Antony. Antony's beat itself.
+> Cleopatra: That's how it should be. Nobody should conquer Antony except Antony. But how terrible that it's true!
+> Antony: I'm dying, Egypt, dying. I'm only asking death to wait here for a moment, until I've put the last poor kiss of so many thousands on your lips.
+b|the great sphere|People thought that the sun was stuck on a big glass ball that went round the earth.
+o|darkling|In the dark.
+o|varying|Always changing from day to night.
+o|valour|Courage.
+o|o’erthrown|Beaten.
+o|importune|Beg.
+@ 12-13
+> Cleopatra: I don't dare to, my dear. Dear lord, I'm sorry, I don't dare to come down, in case they catch me. That lucky Caesar's never going to wear me like a brooch in his grand parade. As long as knives, and drugs, and snakes still work, I'm safe. Your wife Octavia, with her modest eyes, and her quiet judgment, won't get any honor by looking me over. But come on, come on, Antony. Help me, my women. We've got to pull you up. Help us, good friends.
+> Antony: Oh, quick, or I'll be gone.
+w|I dare not|She won't come down to him. She's sorry, but she won't. She's thinking about Caesar's soldiers.
+o|brooch’d|Decorated, as if she was a jewel pinned on.
+o|operation|Power.
+o|still conclusion|Quiet judgment.
+o|Demuring|Looking in a prim way.
+@ 14-15
+> Cleopatra: This is a fine game! How heavy my lord is! All our strength's turned into heaviness, and that's what weighs so much. If I had the power of a goddess, Mercury with his strong wings would fetch you up, and put you next to Jupiter. But come a little further... Wishing was always silly... Oh, come on, come on, come on.
+> They pull Antony up to Cleopatra.
+> Cleopatra: And welcome, welcome! Die where you've lived. Come alive with kissing. If my lips could do that, I'd wear them out like this.
+> All: How terribly sad!
+j|Here’s sport indeed|They're pulling a dying man up a wall on ropes, and she makes a joke. They used to go fishing.
+j|heaviness|It means "weight", and it means "sadness".
+b|Mercury|The gods' messenger, who had wings on his feet.
+o|Quicken|Come alive.
+?|Should it be funny?|He's hanging in the air. Three women are puffing and pulling. He's trying to die nobly, and he can't get a word in. "Let me talk." "No, let me talk." She's still winning. It's ridiculous, and it's them exactly. Nobody else in Shakespeare gets to die like this. You may well be laughing and crying at the same moment. I think that's what he wanted.
+@ 16-21
+> Antony: I'm dying, Egypt, dying. Give me some wine, and let me talk a bit.
+> Cleopatra: No, let me talk. Let me shout so loudly at that lying slut Luck that she gets angry, and breaks her wheel.
+> Antony: One word, sweet queen. Ask Caesar for your honor, and to keep you safe. Oh!
+> Cleopatra: You can't have both of those.
+> Antony: Listen to me, sweetheart. Don't trust anybody near Caesar, except Proculeius.
+> Cleopatra: I'll trust my own mind, and my own hands. Nobody near Caesar.
+o|rail|Shout.
+b|housewife Fortune|The goddess of luck had a wheel. When it turned, you went up or down. "Housewife" also meant "slut".
+o|Provoked|Made angry.
+w|They do not go together|She sees it straight away. She can be safe, or she can keep her honor.
+b|Proculeius|One of Caesar's officers. You say it "pro-kew-LAY-us".
+o|resolution|Firm mind.
+?|Do they ever agree?|He's dying, and he's giving her advice. "Ask Caesar for your honor, and your safety." "I can't have both." "Only trust Proculeius." "I'm not trusting anybody." She's right each time, as it happens. They're still arguing. It's how they say that they love each other.
+@ 22
+> Antony: Don't cry or be sad about how miserably it's changed, now that I'm at the end. Be happy, and think about how lucky I used to be. I was the greatest prince in the world, and the noblest. I'm not dying like a coward now. I haven't taken off my helmet to another Roman. I'm a Roman who's been bravely beaten by a Roman. Now my spirit's going. I can't say any more.
+o|Lament|Cry.
+o|basely|Shamefully.
+o|vanquish’d|Beaten.
+w|a Roman by a Roman|He's putting it as well as he can. He hasn't been beaten by a boy. He's been beaten by himself.
+@ 23
+> Cleopatra: Noblest of men, are you going to die? Don't you care about me? Have I got to stay in this dull world? Without you it's no better than a pigsty. Oh, look, my women!
+> Antony dies.
+> Cleopatra: The crown of the earth's melting. My lord! Oh, the flower crown of war's withered. The soldier's flagpole's fallen down. Now little boys and girls are as big as men. There's no difference any more. There's nothing special left underneath the moon.
+> She faints.
+o|abide|Stay.
+o|sty|Where pigs live.
+o|garland|Crown of flowers for the winner.
+p|The soldier’s pole|It could be a flag pole, or the pole star that guides you.
+o|the odds is gone|There's no difference between things now.
+o|remarkable|Special. It was quite a new word.
+@ 24-30
+> Charmian: Oh, be calm, lady!
+> Iras: Our queen's dead too.
+> Charmian: Lady!
+> Iras: Madam!
+> Charmian: Oh, madam, madam, madam!
+> Iras: Royal Egypt, empress!
+> Charmian: Hush, hush, Iras!
+@ 31:0-8
+> Cleopatra: I'm nothing now but a woman. I've got the same poor feelings as the girl who milks the cows, and does the dirtiest jobs. I should throw my crown at the cruel gods, and tell them that this world was as good as theirs, until they stole our jewel. Nothing's any good now. Being patient's stupid, and being impatient's for mad dogs. So is it a sin to run into death's secret house, before death dares to come to us?
+w|No more, but e’en a woman|They've called her "Royal Egypt" and "Empress". She says no. She's the same as any girl who's lost somebody.
+o|passion|Feeling.
+o|chares|Chores, jobs.
+o|sceptre|A king's or queen's golden rod.
+o|injurious|Cruel.
+o|naught|Worthless.
+o|sottish|Stupid.
+@ 31:9-18
+> Cleopatra: How are you, women? Come on, cheer up! What is it, Charmian? My noble girls! Oh, women, women, look, our lamp's burned out, it's gone out! Be brave, my good friends. We'll bury him. And then, whatever's brave, and whatever's noble, let's do it in the great Roman way, and make death proud to have us. Come away. The case that held that huge spirit's cold now. Oh, women, women! Come on. We haven't got any friends, except being brave, and the shortest way out.
+> They go, carrying Antony's body.
+o|Ere|Before.
+p|Our lamp is spent|The oil's run out, and the light's gone.
+j|Good sirs|She's talking to her women.
+?|Has she changed?|All through the play she's been acting. She faints when it suits her. This time she faints, and they think that she's dead, and it isn't a trick. When she wakes up she isn't making a show of it. "I'm like the girl who milks the cows." She'd never have said that before. She looks round at her women, and she says, "How are you?" I don't think she's asked anybody that in four acts.
+EXPLAIN|Antony's men bring him to Cleopatra's tomb. She's too frightened of Caesar to come down, so she and her women pull him up. They argue about who's going to talk. He tells her to remember how great he was, and he dies in her arms. She says that there's nothing left worth looking at. She faints. When she wakes up, she says that they'll bury him, and then she'll die like a Roman.
