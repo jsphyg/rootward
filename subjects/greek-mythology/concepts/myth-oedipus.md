@@ -2,6 +2,7 @@
 id: myth-oedipus
 title: Oedipus learns the truth
 prereqs: [myth-sphinx]
+story: oedipus
 big: Hunting for a killer, the king discovers that the man he wants is himself.
 recap: When plague struck Thebes, Oedipus swore to find the old king's killer. Step by step he learned that he had killed his real father and married his mother. Jocasta died, and Oedipus blinded himself and left Thebes.
 check:

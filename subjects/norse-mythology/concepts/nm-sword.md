@@ -2,6 +2,7 @@
 id: nm-sword
 title: The sword in the tree
 prereqs: [nm-odin]
+story: volsung
 big: A one-eyed stranger sticks a sword in a tree, and only Sigmund can pull it out.
 recap: In the Saga of the Volsungs, Odin drove a sword into the tree in King Volsung's hall. Sigmund drew it. Years later it broke against Odin's spear, and the pieces were saved for his son.
 check:

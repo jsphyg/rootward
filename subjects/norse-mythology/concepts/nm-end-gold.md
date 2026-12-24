@@ -2,6 +2,7 @@
 id: nm-end-gold
 title: The snake pit
 prereqs: [nm-brynhild]
+story: snakepit
 big: The treasure destroys Sigurd's in-laws too, and sinks out of sight in the Rhine.
 recap: King Atli married Gudrun and invited her brothers, wanting the gold. Gunnar and Hogni hid it and refused to tell. Both died, Gunnar in a snake pit, and Gudrun took revenge on Atli.
 check:

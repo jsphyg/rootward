@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cow Decides · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Cadmus and the dragon’s teeth. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Rows of armed men growing up out of a plowed field, some only as far as their helmets, while one man crouches behind a plow and a brown and white cow lies down in the distance"><rect width="1000" height="430" fill="#e9c48c"/><circle cx="820" cy="92" r="52" fill="#fbe8b4"/><path d="M0 214q180-40 360-20t330-14 310 18V240H0z" fill="#8d9a68"/><path d="M0 212H1000V430H0Z" fill="#543521"/><path d="M168 214L-1092 430h34L174 214z" fill="#3a2417"/><path d="M186 214L-1004 430h34L192 214z" fill="#3a2417"/><path d="M204 214L-916 430h34L210 214z" fill="#3a2417"/><path d="M222 214L-828 430h34L228 214z" fill="#3a2417"/><path d="M240 214L-740 430h34L246 214z" fill="#3a2417"/><path d="M258 214L-652 430h34L264 214z" fill="#3a2417"/><path d="M276 214L-564 430h34L282 214z" fill="#3a2417"/><path d="M294 214L-476 430h34L300 214z" fill="#3a2417"/><path d="M312 214L-388 430h34L318 214z" fill="#3a2417"/><path d="M330 214L-300 430h34L336 214z" fill="#3a2417"/><path d="M348 214L-212 430h34L354 214z" fill="#3a2417"/><path d="M366 214L-124 430h34L372 214z" fill="#3a2417"/><path d="M384 214L-36 430h34L390 214z" fill="#3a2417"/><path d="M402 214L52 430h34L408 214z" fill="#3a2417"/><path d="M420 214L140 430h34L426 214z" fill="#3a2417"/><path d="M438 214L228 430h34L444 214z" fill="#3a2417"/><path d="M456 214L316 430h34L462 214z" fill="#3a2417"/><path d="M474 214L404 430h34L480 214z" fill="#3a2417"/><path d="M492 214L492 430h34L498 214z" fill="#3a2417"/><path d="M510 214L580 430h34L516 214z" fill="#3a2417"/><path d="M528 214L668 430h34L534 214z" fill="#3a2417"/><path d="M546 214L756 430h34L552 214z" fill="#3a2417"/><path d="M564 214L844 430h34L570 214z" fill="#3a2417"/><path d="M582 214L932 430h34L588 214z" fill="#3a2417"/><path d="M600 214L1020 430h34L606 214z" fill="#3a2417"/><path d="M618 214L1108 430h34L624 214z" fill="#3a2417"/><path d="M636 214L1196 430h34L642 214z" fill="#3a2417"/><path d="M654 214L1284 430h34L660 214z" fill="#3a2417"/><path d="M672 214L1372 430h34L678 214z" fill="#3a2417"/><path d="M690 214L1460 430h34L696 214z" fill="#3a2417"/><path d="M708 214L1548 430h34L714 214z" fill="#3a2417"/>
+ <g transform="translate(872 226) scale(0.62 0.62)"><path d="M-60 0q-14-44 20-54 50-12 92 4 20 18 10 50z" fill="#9b5f38"/><circle cx="6" cy="-26" r="17" fill="#f7f0e0"/><path d="M-58-34q-34-20-46 0-2 16 14 20 18 4 32-4z" fill="#9b5f38"/><path d="M-98-16q-10 0-10 9 12 8 22 0z" fill="#e8cdb0"/><path d="M-84-44q-6-16 4-22 2 12 10 20z" fill="#efe3c4"/><circle cx="-88" cy="-28" r="2.6" fill="#241811"/><path d="M-50 0h40v-10h-40z" fill="#7d4a2b"/></g>
+ <g transform="translate(40 262) scale(-0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(117.88888888888889 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(177.77777777777777 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(255.66666666666666 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(315.55555555555554 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(393.44444444444446 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(453.3333333333333 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(531.2222222222222 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(591.1111111111111 262) scale(0.5 0.5)"><path d="M22-150V-112" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-112" rx="30" ry="8" fill="#241811"/></g><g transform="translate(80 304) scale(-0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(177.57142857142856 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(257.1428571428571 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(354.7142857142857 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(434.2857142857143 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(531.8571428571429 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(611.4285714285714 304) scale(0.68 0.68)"><path d="M22-150V-92" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 8h-34z" fill="#8a4a32"/><path d="M16-94l8 2" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-92" rx="30" ry="8" fill="#241811"/></g><g transform="translate(60 366) scale(-0.95 0.95)"><path d="M22-150V-60" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 40h-34z" fill="#8a4a32"/><path d="M16-94l8 34" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-60" rx="30" ry="8" fill="#241811"/></g><g transform="translate(193 366) scale(0.95 0.95)"><path d="M22-150V-60" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 40h-34z" fill="#8a4a32"/><path d="M16-94l8 34" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-60" rx="30" ry="8" fill="#241811"/></g><g transform="translate(308 366) scale(-0.95 0.95)"><path d="M22-150V-60" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 40h-34z" fill="#8a4a32"/><path d="M16-94l8 34" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-60" rx="30" ry="8" fill="#241811"/></g><g transform="translate(441 366) scale(0.95 0.95)"><path d="M22-150V-60" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 40h-34z" fill="#8a4a32"/><path d="M16-94l8 34" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-60" rx="30" ry="8" fill="#241811"/></g><g transform="translate(556 366) scale(-0.95 0.95)"><path d="M22-150V-60" stroke="#6b5236" stroke-width="5"/><path d="M22-172l7 24h-14z" fill="#cfd6d2"/><path d="M-20-100q20-12 40 0l-3 40h-34z" fill="#8a4a32"/><path d="M16-94l8 34" stroke="#b97f55" stroke-width="9" stroke-linecap="round"/><circle cy="-118" r="14" fill="#b97f55"/><path d="M-17-114q-3-26 17-27 20 1 17 27l-7 0-2-10h-16l-2 10z" fill="#b08a4a"/><path d="M-13-139q13-20 26 0l-4 4q-9-10-18 0z" fill="#a4435a"/><ellipse cy="-60" rx="30" ry="8" fill="#241811"/></g>
+ <g transform="translate(842 404) scale(-1.15 1.15)"><path d="M-30-44q-6-34 26-42l22 8 4 42z" fill="#7a3b22"/><path d="M-32-44h56l14 34h-20l-10-14-18 24h-26z" fill="#6a321d"/><path d="M18-72l28 18" stroke="#c08a5e" stroke-width="9" stroke-linecap="round"/><circle cx="14" cy="-94" r="14" fill="#c08a5e"/><path d="M0-90q-8-24 14-26 16 0 16 12-12-4-20 2z" fill="#33201a"/></g>
+ <path d="M742 330q46-6 62 26l30 56M804 356l-60 48M790 340l-62 20" stroke="#7b5a38" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M722 408l44-16 10 22z" fill="#9aa09a"/></svg>
+<figcaption>They came up before he’d got to the end of the row.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 69 of 78, the Greek myth of Cadmus and the dragon’s teeth</p>
+<h1>The Cow Decides</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="corinth.html">Story 68: His Side of It</a><a href="sphinx.html">Story 70: What Goes on Two Feet</a></nav>
+<article id="story">
+<p>The god at Delphi told Cadmus to give up.</p>
+<p>He had been looking for his sister for years by then. A white bull had carried her off into the sea, and his father had sent him after her with one order. He wasn’t to come home without her. His mother had come along to help him look. She had died on the way, in Thrace, among strangers, and he had buried her there. So when he stood in front of the god at last, he had only one question left, and he asked it.</p>
+<p>“Forget about your sister,” said the god. “Go outside and find a cow. Follow her. Build a city in the place where she lies down.”</p>
+<p>It wasn’t an answer. But he couldn’t go home, and nobody had ever offered him a city before.</p>
+<h3>The cow</h3>
+<p>She was standing in a field beside the road, with a white mark like a full moon on each side of her. When she saw Cadmus she stopped chewing. Then she set off, quite briskly, as if she’d been kept waiting.</p>
+<p>He walked behind her for days, and his men walked behind him. She went straight through a very pretty valley. She went past a hill with a view of the sea. One of the men tried leaning on her, to give her the idea, and she stepped on his foot.</p>
+<p>On the last evening she came out into the middle of a wide, flat plain. She looked around. She folded her front legs, and then her back legs, and let out a long breath through her nose.</p>
+<p>“Here?” said the men.</p>
+<p>There wasn’t anything there. But Cadmus bent down and pushed his fingers into the earth, and it was black and deep, and it crumbled like cake. It was the best <button class="term" data-w="arable">arable</button> land that he’d ever seen. There wasn’t a stone in it.</p>
+<p>“Here,” he said.</p>
+<p>That was the <button class="term" data-w="inception">inception</button> of Thebes. Other cities will tell you about a hero, or a prophecy, or a wolf. We had a cow, and her feet hurt.</p>
+<h3>The spring</h3>
+<p>He wanted to thank Athena, and for that he needed clean water. There was a spring in the woods nearby. He sent some of his men there with buckets.</p>
+<p>When it got late he sent some more. Then there wasn’t anybody left to send, so he went himself.</p>
+<p>The spring belonged to Ares, the god of war. Nobody had told them that. They’d walked in singing, and banged their buckets on the rock, and they had no idea that you could <button class="term" data-w="desecrate">desecrate</button> a place just by being thirsty in it. The thing that guarded it was a snake as thick as a tree, with three rows of teeth. It was lying on top of his friends.</p>
+<p>Cadmus wasn’t a big man. He threw the largest rock that he could lift, and it bounced off. After that he used his spear. It took him most of the night, and at the end of it the snake was pinned to an oak tree and he was sitting on the ground, staring at it. He couldn’t seem to stop.</p>
+<p>“Why are you looking at a dead snake, Cadmus?” said a voice. He never found out whose it was. “One day people will look at you, and you’ll be one.”</p>
+<h3>The first crop</h3>
+<p>It was Athena who told him about the teeth. She said to knock them out, and plow a field, and plant them.</p>
+<p>It isn’t the kind of advice that you argue with. He plowed it by himself, with nobody to talk to. That lovely black soil had never been <button class="term" data-w="cultivate">cultivated</button> before, and the first thing that anyone ever put in it was a bucket of teeth.</p>
+<p>They came up before he’d got to the end of the row. First there was a line of bright points, like frost. Those were the spears. Then there were helmets, and shoulders, and then a whole army was standing there up to its knees in the dirt, wide awake and furious.</p>
+<p>Everybody else in Greece will admit, if you press them, that their family came from somewhere else. These men were truly <button class="term" data-w="indigenous">indigenous</button>. They had grown there.</p>
+<p>Cadmus was one man with a plow. He picked up a clod of earth and threw it as hard as he could into the middle of them, and then he got down behind the plow. It hit somebody on the helmet. That man turned around and hit the man behind him. By the time that it had gone along two rows, all of them had a <button class="term" data-w="grievance">grievance</button>, and not one of them could have told you what it was.</p>
+<p>It was a terrible thing to watch. The army <button class="term" data-w="dwindle">dwindled</button> to a hundred, and then to thirty. By noon there were five of them left. They stood in a ring with their shields up, breathing hard.</p>
+<p>One of the five looked around at the field. His name was Echion. He opened his hand, and let his spear fall. “That’s enough,” he said.</p>
+<p>Cadmus stood up behind the plow. He had no friends, and no sister, and he couldn’t go home. They had no mothers, and they were an hour old, and the mud was still <button class="term" data-w="adhere">adhering</button> to their knees. They all looked at each other for some time.</p>
+<p>“Can any of you lay bricks?” said Cadmus.</p>
+<p>If you meet somebody from one of the <button class="term" data-w="indigenous">indigenous</button> families in Thebes, the really old ones, they’ll get around to telling you about their <button class="term" data-w="lineage">lineage</button>. It goes back to one of those five. Behind him, it goes back to a tooth.</p>
+<h3>The bill</h3>
+<p>You don’t kill a god’s snake for nothing. Cadmus had to work for Ares for eight years, as a servant. He did it without complaining. At the end of it the gods were so pleased with him that they gave him Ares’s own daughter to marry. Her name was Harmonia, and he had loved her since about the third year.</p>
+<p>All of the gods came down to the wedding. They’d never sat at a human table before. The Muses sang. Somebody gave the bride a necklace of gold, so beautiful that people stopped talking when she put it on, and it brought bad luck to every woman who wore it from that day.</p>
+<p>Some people will tell you that the necklace is what did it. Others say that when you <button class="term" data-w="desecrate">desecrate</button> a holy place you can’t just work it off. We’ve had a long time to think about it here. Cadmus and Harmonia had four daughters and a son, and the house was full of grandchildren. One boy was killed by his own dogs. One was killed by his own mother. There was a fire. Every few years there was another funeral, and the family at the long table <button class="term" data-w="dwindle">dwindled</button>, until there were two old people sitting at one end of it.</p>
+<p>So they left. They gave the city to the young ones and walked away north, holding on to each other’s arms.</p>
+<h3>The snakes</h3>
+<p>They were resting beside a road when he said it.</p>
+<p>“It was only a snake,” said Cadmus. “I’ve thought about it every day. If the gods care that much about a snake, then I wish that they’d make me one, and be done with it.”</p>
+<p>He was only tired. It’s the kind of thing that people say. But then he looked down, because his legs felt strange. They had begun to <button class="term" data-w="adhere">adhere</button> to each other, from the ankles up.</p>
+<p>He wasn’t frightened. He held out his hand to her while he still had one. “Quick,” he said. “Take it.”</p>
+<p>She held it until there was nothing to hold. Then she sat with that long green neck across her lap and stroked it. He put his head against her cheek, exactly as he used to. Some people were going by on the road, and they had stopped and begun to back away.</p>
+<p>“Well, don’t leave me here with the feet,” said Harmonia, to whichever god was listening.</p>
+<p>After a moment there were two of them. They went off through the grass side by side, into the trees.</p>
+<p>Everyone who comes to Thebes wants to know about its <button class="term" data-w="inception">inception</button>, and I think that they’re hoping for a palace. We take them out to see the field. It’s still the best <button class="term" data-w="arable">arable</button> land in Greece. Then, if they’d like, we show them the path to the spring. There are always two snakes there, and they’ve never hurt anybody. They used to be people, and they haven’t forgotten.</p>
+<p>But if you’re going in with a bucket, sing.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li><a href="fleece.html">What Do You Do?</a><small>Jason and the one sandal, putting the crew together</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li><a href="medea.html">Remember My Name</a><small>Medea and the Golden Fleece, forbidden help, and what it costs</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><h3 class="sh">Set 8: cursed families, cursed gold</h3><ol class="set" start="69"><li aria-current="page">The Cow Decides<small>you are here</small></li><li><a href="sphinx.html">What Goes on Two Feet</a><small>Oedipus and the Sphinx, a riddle, with teeth</small></li><li><a href="oedipus.html">The Last Question</a><small>Oedipus learns the truth, a detective story</small></li><li><a href="antigone.html">The Short Straw</a><small>Antigone says no, told by one of the guards</small></li><li><a href="volsung.html">The Blue Blanket</a><small>The sword in the tree, a saga, told by a fire</small></li><li><a href="otter.html">One Whisker</a><small>The otter and the cursed ring, a crime, and a fine</small></li><li><a href="sigurd.html">Dig More Than One</a><small>Sigurd and the dragon, a dragon tale</small></li><li><a href="brynhild.html">Somebody Else’s Face</a><small>Brynhild and the ring of fire, a love story that goes wrong</small></li><li><a href="snakepit.html">Where Is the Gold?</a><small>The snake pit, a grim one, in few words</small></li><li><a href="volund.html">Seven Hundred Rings</a><small>Volund the smith, a prison escape</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 435 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The cow, the spring, the dead men, the teeth, the five who lived and the years that Cadmus served are all in Apollodorus. The marks like a full moon are in Pausanias, a travel writer who went and looked at the place. The voice that speaks over the snake, and the ending, are from the Roman poet Ovid. Harmonia really does stroke the snake in Ovid, and ask to be changed too. The other half of the teeth went to Colchis, where Jason had to plant them.</p>
+<p class="note">Made up here: the person telling it, how bossy the cow is, and what Cadmus says to the five. In Apollodorus, some say that he threw stones and not a clod. The Greeks really did say that Thebes got its first writing from Cadmus, too.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "arable": [ "AIR-uh-bul", "adjective", "Good for growing crops.", [ "It was perfect land for growing things.", "It’s still wonderful farmland." ], "Latin <em>arare</em>, to plow."
+ ],
+ "inception": [ "in-SEP-shun", "noun", "The very beginning of something, such as a company or a plan.", [ "The city began with a tired cow.", "They want to know how the city began." ], "Latin for taking something up."
+ ],
+ "desecrate": [ "DESS-ih-krayt", "verb", "To treat a holy or respected place as if it didn’t matter.", [ "They’d spoiled a holy place, and they had no idea.", "He had killed a god’s snake at a god’s own spring." ], "It’s the opposite of <em>consecrate</em>, to make something <em>sacred</em>."
+ ],
+ "indigenous": [ "in-DIJ-uh-nus", "adjective", "Born in a place, or belonging to it from the start.", [ "They’d grown there, out of that very earth.", "These families have been there from the very start." ], "Latin for born inside. It has nothing to do with <em>indigent</em>, which means poor."
+ ],
+ "dwindle": [ "DWIN-dul", "verb", "To get smaller or fewer, little by little.", [ "There were fewer and fewer of them as they fought.", "Every few years the family got smaller." ], "From an old English word for fading away."
+ ],
+ "adhere": [ "ad-HEER", "verb", "To stick to something. You can also adhere to a rule, which means that you follow it.", [ "The mud was still stuck to them.", "His legs had begun to stick together." ], "<em>Adhesive</em> tape is sticky tape."
+ ],
+ "cultivate": [ "KUL-tih-vayt", "verb", "To grow plants with care, or to develop something slowly, such as a skill.", [ "Nobody had ever farmed it before." ], "It shares a root with <em>agriculture</em>."
+ ],
+ "grievance": [ "GREE-vuns", "noun", "A complaint about being treated unfairly, or the wrong itself.", [ "Each of them had something to be angry about." ], "A cousin of <em>grief</em> and <em>grave</em>. Something weighs on you."
+ ],
+ "lineage": [ "LIN-ee-ij", "noun", "The family that a person comes from, going back through the generations.", [ "They’ll tell you all about their ancestors." ], "It has <em>line</em> in it, as in a family line."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"cultivate":"By One Vote","grievance":"Nine Nights and Nine Nights","lineage":"Would Stay Again"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "indigenous",
+  "t": "These men were truly <u>indigenous</u>. They had grown there.",
+  "s": "As used in the text, what does the word “indigenous” most nearly mean?",
+  "o": [
+   "Belonging to that place from the start",
+   "Not to be trusted",
+   "Very angry",
+   "Well armed"
+  ],
+  "a": 0,
+  "y": "The next sentence tells you. They came up out of the ground."
+ },
+ {
+  "w": "dwindle",
+  "t": "By August the reservoir had ______ to a brown puddle with a shopping cart in it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "adhered",
+   "converged",
+   "dwindled",
+   "regenerated"
+  ],
+  "a": 2,
+  "y": "There was less and less of it."
+ },
+ {
+  "w": "desecrate",
+  "t": "They had no idea that you could <u>desecrate</u> a place just by being thirsty in it.",
+  "s": "As used in the text, what does the word “desecrate” most nearly mean?",
+  "o": [
+   "Pay for",
+   "Treat a holy place badly",
+   "Clean up",
+   "Get lost in"
+  ],
+  "a": 1,
+  "y": "The spring belonged to a god, and they’d walked in with buckets."
+ },
+ {
+  "w": "arable",
+  "t": "Only a tenth of the island is ______. The rest of it is rock, and the farmers guard every inch.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "inanimate",
+   "indigenous",
+   "secluded",
+   "arable"
+  ],
+  "a": 3,
+  "y": "You can only grow crops on a tenth of it."
+ },
+ {
+  "w": "adhere",
+  "t": "The mud was still <u>adhering</u> to their knees.",
+  "s": "As used in the text, what does the word “adhering” most nearly mean?",
+  "o": [
+   "Pointing",
+   "Sticking",
+   "Dripping",
+   "Belonging"
+  ],
+  "a": 1,
+  "y": "They’d only just come up out of the field."
+ },
+ {
+  "w": "inception",
+  "t": "He has worked for the company since its ______, when it was two people and a dog in a garage.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "jurisdiction",
+   "apex",
+   "trajectory",
+   "inception"
+  ],
+  "a": 3,
+  "y": "That’s how it was at the very beginning."
+ },
+ {
+  "w": "grievance",
+  "t": "All of them had a <u>grievance</u>, and not one of them could have told you what it was.",
+  "s": "As used in the text, what does the word “grievance” most nearly mean?",
+  "o": [
+   "Reason to complain",
+   "Brother",
+   "Wound",
+   "Secret plan"
+  ],
+  "a": 0,
+  "y": "Each of them thought that he’d been wronged. This word came from an earlier story."
+ },
+ {
+  "w": "lineage",
+  "t": "They’ll get around to telling you about their <u>lineage</u>. It goes back to one of those five. Behind him, it goes back to a tooth.",
+  "s": "As used in the text, what does the word “lineage” most nearly mean?",
+  "o": [
+   "Favorite foods",
+   "Long journeys",
+   "Line of ancestors",
+   "House in the country"
+  ],
+  "a": 2,
+  "y": "It’s about who they come from. This word came from an earlier story."
+ }
+];
+const KEY='vocab-cadmus-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','cadmus')}catch(e){}</script>
+</body>
+</html>

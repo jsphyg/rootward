@@ -2,6 +2,7 @@
 id: myth-antigone
 title: Antigone says no
 prereqs: [myth-oedipus]
+story: antigone
 big: A young woman buries her brother against the king's order, because she answers to a higher law.
 recap: Oedipus' sons Eteocles and Polynices killed each other fighting for Thebes. Their uncle Creon forbade burial of Polynices. Antigone buried him anyway and was condemned, and Creon changed his mind too late.
 check:

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Question · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Oedipus learns the truth. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A man with a stick and a small girl under his arm walking away down a long street toward a bright gate, while people along both sides stand with their heads bowed"><rect width="1000" height="430" fill="#3b2a2a"/><path d="M380 0H620V262H380z" fill="#f0c888"/><circle cx="500" cy="196" r="60" fill="#fbe7b6"/><path d="M380 230q60-20 120-10t120 0v34H380z" fill="#a98a72"/>
+ <path d="M0 0H380V262L0 400z" fill="#5a4037"/><path d="M1000 0H620V262L1000 400z" fill="#543b33"/><g fill="#2c1d1a"><path d="M60 90h50v90l-50 14zM180 110h40v70l-40 10zM280 130h30v56l-30 7z"/><path d="M940 90h-50v90l50 14zM820 110h-40v70l40 10zM720 130h-30v56l30 7z"/></g>
+ <path d="M380 0h26v262h-26zM594 0h26v262h-26z" fill="#7a5a48"/><path d="M370 0h260v36H370z" fill="#8a6954"/>
+ <path d="M0 400L380 256h240L1000 400v30H0z" fill="#b08c68"/><path d="M430 256h140l110 174H320z" fill="#d8b98c" opacity=".7"/><g transform="translate(408 262) scale(0.42 0.42)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#6f4a3a"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(338 292) scale(0.55 0.55)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#4c5f58"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(268 322) scale(0.6799999999999999 0.6799999999999999)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#7b5c3c"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(198 352) scale(0.81 0.81)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#5a4456"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(128 382) scale(0.94 0.94)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#6a5a4a"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(58 412) scale(1.07 1.07)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#43545f"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(592 262) scale(-0.42 0.42)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#5a4456"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(662 292) scale(-0.55 0.55)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#6a5a4a"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(732 322) scale(-0.6799999999999999 0.6799999999999999)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#43545f"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(802 352) scale(-0.81 0.81)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#6f4a3a"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(872 382) scale(-0.94 0.94)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#4c5f58"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g><g transform="translate(942 412) scale(-1.07 1.07)"><path d="M-20-96q20-14 40 0l10 96h-60z" fill="#7b5c3c"/><path d="M2-88q14 12 10 30" stroke="#a5724f" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M4-102l6 -8 6 6-6 10z" fill="#a5724f"/><circle cx="14" cy="-112" r="14" fill="#a5724f"/><path d="M0-112q0-16 16-16 14 2 14 12-12-4-18 2-4 12-10 10z" fill="#2f1f19"/><ellipse cx="16" cy="-56" rx="13" ry="6" fill="#c8a45e"/></g>
+ <g transform="translate(494 398) scale(1.02 1.02)"><ellipse cx="6" cy="4" rx="60" ry="8" fill="#6d5238" opacity=".6"/><path d="M-22-116q22-12 44 0l12 116h-68z" fill="#6b2f36"/><path d="M-22-116q-20 60-12 116h20z" fill="#57242b"/><circle cy="-134" r="16" fill="#9a6a4a"/><path d="M-17-128q-4-26 17-26 22 0 18 26-4 10-17 10-14 0-18-10z" fill="#8d8478"/><path d="M-18-104q-20 10-26 44" stroke="#6b2f36" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-46-62L-58 2" stroke="#4d331f" stroke-width="6" stroke-linecap="round"/><path d="M18-106q22 4 32 22" stroke="#6b2f36" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M36-68q14-8 28 0l10 68H28z" fill="#86c9bd"/><circle cx="50" cy="-82" r="12.500" fill="#a5724f"/><path d="M37-76q-4-20 13-20 17 0 14 20-2 16-6 24-8 4-16 0-4-10-5-24z" fill="#33201a"/></g></svg>
+<figcaption>You could hear the stick for a long time.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 71 of 78, the Greek myth of Oedipus learns the truth</p>
+<h1>The Last Question</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Four older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="sphinx.html">Story 70: What Goes on Two Feet</a><a href="antigone.html">Story 72: The Short Straw</a></nav>
+<article id="story">
+<p>It was an old murder, and nobody had ever looked into it properly.</p>
+<p>The king of Thebes took the case himself. He was good at this kind of thing. He’d solved one before, on a rock, with his life depending on it, and it had got him the crown and the queen and fifteen good years. Now there was a plague. The wheat was black in the fields, and there were small graves all along the north wall, and he’d sent to Delphi to ask what they had done wrong.</p>
+<p>The answer was short. Somebody had killed the old king, Laius, and he had never been caught. He was living in the city. Find him and throw him out, said the god, and the sickness will stop.</p>
+<p>“Then I’ll find him,” said Oedipus.</p>
+<p>He went out on the steps and <button class="term" data-w="denounce">denounced</button> the killer in front of everyone. Nobody was to give him bread, or fire, or a roof. “If it turns out that he’s living in my own house,” he said, “then I hope it falls on me too.”</p>
+<p>They cheered him. He was the kind of king who’d say a thing like that.</p>
+<h3>What was in the file</h3>
+<p>There wasn’t much. Laius had been on his way to Delphi, with four men and a carriage. One of the four had lived, a servant. He’d run all the way home, and he’d told them that it was robbers. There had been a whole gang of them. Then he’d asked to be sent to the hills to look after sheep, as far from the city as they could manage.</p>
+<p>“And nobody asked him anything else?” said Oedipus.</p>
+<p>“We had the Sphinx,” they said.</p>
+<p>He sent for the servant. The man was very old now, and it would take until the evening. So he started with somebody closer.</p>
+<h3>The first witness</h3>
+<p>Tiresias had been blind for longer than most people had been alive, and he’d never been wrong. A boy led him in by the hand. When he found out what it was about, he turned around to go.</p>
+<p>“Send me home,” he said. “It’ll be easier for both of us.”</p>
+<p>Oedipus asked him politely. Then he asked him again, not so politely. Then he said that a man who knew who the killer was, and wouldn’t say so, had probably helped him.</p>
+<p>The old man stopped with his hand on the boy’s shoulder.</p>
+<p>“It’s you,” he said.</p>
+<p>It was very quiet.</p>
+<p>“You’re the man that you’re looking for. You’ve got good eyes, and you can’t see where you live, or who you live with. Before tonight you’ll find out who your parents are. I don’t think that you’ll thank me.”</p>
+<p>“Can you <button class="term" data-w="substantiate">substantiate</button> that?” said Oedipus. His voice was cold. “Who’s been paying you?”</p>
+<p>“I’m going now,” said Tiresias. “You did ask.”</p>
+<h3>The second witness</h3>
+<p>The queen found him walking up and down.</p>
+<p>“Is that all?” said Jocasta. “Listen, I can <button class="term" data-w="refute">refute</button> every prophet in Greece. I have evidence.” She made him sit. “They told Laius that his own son was going to kill him. And there was a son. He was three days old. Laius had his feet pinned together, and he sent him up to be left on the mountain.” She said this quickly, and she looked at the wall. “So he never grew up, and he never killed anybody. And Laius was killed by robbers, at a place where three roads meet. So much for prophets.”</p>
+<p>She waited for him to laugh. He was looking at her very oddly.</p>
+<p>“Where what?” he said.</p>
+<p>“Three roads. On the way to Delphi.”</p>
+<p>After that his questions got shorter. She’d never known him so <button class="term" data-w="terse">terse</button>. When was it? Just before you came. How many men? Five. Was there a carriage? One. What did he look like?</p>
+<p>“He was tall,” said Jocasta. “He was starting to go gray.” She tried to think. “He looked a bit like you.”</p>
+<p>So he told her about the old man on the road. It was a stupid quarrel about who should get out of the way. He’d been hit with a whip, and he’d lost his temper. It certainly wasn’t <button class="term" data-w="premeditated">premeditated</button>. It had taken less than a minute, and he had hardly thought about it since.</p>
+<p>“But it was <em>robbers</em>,” she said. “He told the whole city.”</p>
+<p>“Yes,” said Oedipus. “One man isn’t a gang. If he still says robbers, then it wasn’t me.” He held on to that. He held it in both hands.</p>
+<h3>The third witness</h3>
+<p>This one just walked in. Nobody had sent for him. He was a cheerful old man from Corinth, with dust up to his knees, and he had news. The king of Corinth had died, in his bed, at a good age. They wanted Oedipus to come home and be king there too.</p>
+<p>Oedipus put his head back, and he laughed until he had to wipe his eyes. He’d been running away from that for his whole life. <em>You’ll kill your father.</em> And his father had died of being old, sixty miles away, with his boots off. He was <button class="term" data-w="vindicate">vindicated</button>. He would have liked to go after Tiresias and tell him.</p>
+<p>“I still can’t go back,” he said, “while my mother’s alive. There was another half to it.”</p>
+<p>“Is that what’s been keeping you away?” said the old man. He was delighted. He’d come all this way, and here was something he could do. “Then you can stop worrying! They weren’t your parents, sir. They couldn’t have any. I gave you to them myself. I was a shepherd in those days, and another fellow had found you up on the mountain. I took the pins out of your feet.” He beamed at him. “Didn’t you ever wonder about your name?”</p>
+<p>Jocasta was standing beside the pillar. She’d been about to say something. She put out her hand and held on to the stone.</p>
+<p>“Who was the other shepherd?” said Oedipus.</p>
+<p>“He was one of King Laius’s men, I think.”</p>
+<p>“Don’t,” said the queen.</p>
+<p>He turned around. All of the color had gone from her face. He’d never seen anybody look at him with so much pity.</p>
+<p>“Please,” she said. “I’ve never asked you for anything. Don’t ask the next question.”</p>
+<p>He thought that she was ashamed. He thought she was afraid that he’d turn out to be some slave’s child. He told her that he didn’t care who his parents were, but he was going to find out.</p>
+<p>She said his name, once, and went inside.</p>
+<h3>The last witness</h3>
+<p>By now the thing was <button class="term" data-w="inexorable">inexorable</button>. It was like a cart on a hill. He could have stepped out of the way of it at any time that day, and four different people had begged him to, but somebody had to stop asking, and he had never learned how.</p>
+<p>The servant came at sunset, between two guards. He took one look at the cheerful old man from Corinth, and he tried to leave.</p>
+<p>There had been two people to find. One was the man who’d run away from the crossroads. The other was the shepherd who had been given a baby. They were the same man. He had been carrying both halves of it for thirty-five years, by himself, up there with the sheep. When he came down to the city and saw who was sitting on the throne, he had asked to be sent away.</p>
+<p>“You gave this man a child,” said Oedipus.</p>
+<p>“I don’t remember.”</p>
+<p>“Whose was it?”</p>
+<p>“Please, sir,” said the old man. “I’m getting near the part that I can’t say.”</p>
+<p>“And I’m getting near the part that I can’t hear,” said Oedipus. “But I have to hear it.”</p>
+<p>So he said it. It was the king’s son. The queen had put him into his arms herself. He was supposed to leave him on the mountain, and it was cold, and the baby had got hold of his thumb. He had been sorry for him. He’d thought that if somebody took him right away, to another country, it would be all right.</p>
+<p>“If you’re that child,” he said, “God help you, sir.”</p>
+<p>It was <button class="term" data-w="indisputable">indisputable</button>. Every piece of it fitted with every other piece. He’d run out of questions.</p>
+<h3>The verdict</h3>
+<p>He ran into the house, and he was too late. The queen was dead.</p>
+<p>He’d killed his father, and he had married his mother, and he’d been a kind king and a good husband, and all of it was true together. He had been <button class="term" data-w="unwitting">unwitting</button>. Nobody in Thebes thought that he’d ever meant any harm. He found out that it made no difference to how it felt. You can be told that you’re not <button class="term" data-w="culpable">culpable</button>, and still not be able to look anyone in the face.</p>
+<p>When he came out on the steps again, he was blind. He’d done it himself. His people didn’t cry out. They stood there and wept, all the way back to the gate. It was the worst thing that any of them had ever seen, and he hadn’t needed to do it, and not one of them could get to him in time.</p>
+<p>He’d <button class="term" data-w="denounce">denounced</button> the killer that morning, and he had read out the sentence, no bread, no fire, no roof. His own brother-in-law offered to let him off it. Nobody could <button class="term" data-w="substantiate">substantiate</button> any wish to do wrong, he said. But Oedipus wanted it kept. It was the last order that he gave.</p>
+<p>He asked for his daughters. The smaller one couldn’t speak. Antigone was perhaps ten. She came straight down the steps, and picked up his stick, and put it into his right hand. Then she put her own shoulder under his left.</p>
+<p>It was a long street. The <button class="term" data-w="unwitting">unwitting</button> shepherd from Corinth was sitting at the side of it with his hands hanging down between his knees. He’d only brought good news. People took off their hats as the two of them went by. You could hear the stick for a long time, going down toward the gate. Four in the morning, two at noon.</p>
+<p>He had tried to <button class="term" data-w="refute">refute</button> a god, and he’d been as clever and as brave about it as anyone could be, and every step had taken him closer. That’s the <button class="term" data-w="inexorable">inexorable</button> part. But the rest of it was his. He could have shut the file at lunchtime and had his dinner. The proof would have stayed up there in the hills with the sheep, as <button class="term" data-w="indisputable">indisputable</button> as ever, and people would have gone on dying, and nobody would have known why.</p>
+<p>In the morning it rained. By the end of the week there were no new graves along the north wall.</p>
+<p>He’d told them that he would find the man.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li><a href="fleece.html">What Do You Do?</a><small>Jason and the one sandal, putting the crew together</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li><a href="medea.html">Remember My Name</a><small>Medea and the Golden Fleece, forbidden help, and what it costs</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><h3 class="sh">Set 8: cursed families, cursed gold</h3><ol class="set" start="69"><li><a href="cadmus.html">The Cow Decides</a><small>Cadmus and the dragon’s teeth, how a city got started</small></li><li><a href="sphinx.html">What Goes on Two Feet</a><small>Oedipus and the Sphinx, a riddle, with teeth</small></li><li aria-current="page">The Last Question<small>you are here</small></li><li><a href="antigone.html">The Short Straw</a><small>Antigone says no, told by one of the guards</small></li><li><a href="volsung.html">The Blue Blanket</a><small>The sword in the tree, a saga, told by a fire</small></li><li><a href="otter.html">One Whisker</a><small>The otter and the cursed ring, a crime, and a fine</small></li><li><a href="sigurd.html">Dig More Than One</a><small>Sigurd and the dragon, a dragon tale</small></li><li><a href="brynhild.html">Somebody Else’s Face</a><small>Brynhild and the ring of fire, a love story that goes wrong</small></li><li><a href="snakepit.html">Where Is the Gold?</a><small>The snake pit, a grim one, in few words</small></li><li><a href="volund.html">Seven Hundred Rings</a><small>Volund the smith, a prison escape</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 435 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">This follows a play that Sophocles wrote about 2,400 years ago. People still call it the best detective story ever written. The plague, the curse, the blind prophet, the queen’s story about the crossroads, the cheerful man from Corinth, the old shepherd and the two little girls are all in it, in this order. In the play Jocasta takes her own life, and Oedipus hurts his own eyes. The story only says that it happened.</p>
+<p class="note">Made up here: the shepherd waiting at the side of the road, Antigone picking up the stick, and the rain. In the play Creon makes Oedipus wait inside until he’s asked the god again. If a story like this one brings up something hard for you, tell somebody you trust. You don’t have to sit with it by yourself.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "denounce": [ "dih-NOWNSS", "verb", "To say in public that somebody or something is wrong or wicked.", [ "He told the whole city how wicked the killer was.", "That morning he’d condemned the killer in public." ], "A relative of <em>announce</em>, with an angry face."
+ ],
+ "substantiate": [ "sub-STAN-shee-ayt", "verb", "To give the facts that prove something is true.", [ "He wants to know whether there’s any proof.", "Nobody could prove that he’d meant any harm." ], "You give it some <em>substance</em>."
+ ],
+ "refute": [ "rih-FYOOT", "verb", "To prove that something is wrong.", [ "She says that she can prove the prophets wrong.", "He had tried to prove that the god was wrong." ], "It’s stronger than <em>deny</em>. You need evidence to refute a thing."
+ ],
+ "inexorable": [ "in-EK-sur-uh-bul", "adjective", "Impossible to stop, whatever you say or do.", [ "Nothing could have stopped it now.", "It was going to come out, whatever he did." ], "Latin <em>orare</em>, to beg. You can beg all you like."
+ ],
+ "indisputable": [ "in-dih-SPYOO-tuh-bul", "adjective", "So clearly true that nobody can argue.", [ "There was no way to argue with it.", "The proof would have been just as solid." ], "There’s no <em>dispute</em> about it."
+ ],
+ "unwitting": [ "un-WIT-ing", "adjective", "Not knowing what you’re really doing, or what you’re part of.", [ "He’d had no idea what he was doing.", "The old man hadn’t known what his news would do." ], "<em>Wit</em> used to mean to know. You did it without knowing."
+ ],
+ "terse": [ "TURS", "adjective", "Using very few words, often in a way that sounds cold.", [ "He was only using a few words at a time." ], "Latin for wiped clean. Everything extra has been rubbed off."
+ ],
+ "premeditated": [ "pree-MED-ih-tay-tid", "adjective", "Planned ahead of time, usually said of something bad.", [ "He hadn’t planned it." ], "<em>Pre</em>, before, and <em>meditate</em>, to think about."
+ ],
+ "vindicate": [ "VIN-dih-kayt", "verb", "To show that someone was right all along, or worth more than people said.", [ "It looked as if he’d been right all along." ], "It looks like <em>vindictive</em>, but it clears a name. It doesn’t take revenge."
+ ],
+ "culpable": [ "KUL-puh-bul", "adjective", "Deserving the blame for something.", [ "People tell him that it isn’t his fault." ], "Latin <em>culpa</em>, fault. <em>Mea culpa</em> means that it’s my fault."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"terse":"What Goes on Two Feet","premeditated":"We Regret to Inform You","vindicate":"A Chair for My Mother","culpable":"The Other Baby"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "denounce",
+  "t": "He went out on the steps and <u>denounced</u> the killer in front of everyone. Nobody was to give him bread, or fire, or a roof.",
+  "s": "As used in the text, what does the word “denounced” most nearly mean?",
+  "o": [
+   "Described",
+   "Spoke out against",
+   "Gave a reward to",
+   "Forgave"
+  ],
+  "a": 1,
+  "y": "He’s telling the whole city how he should be treated."
+ },
+ {
+  "w": "refute",
+  "t": "She ______ the rumor in ten seconds by opening the closet and showing them that nobody was in it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "refuted",
+   "denounced",
+   "condoned",
+   "fabricated"
+  ],
+  "a": 0,
+  "y": "She proved that it was wrong."
+ },
+ {
+  "w": "substantiate",
+  "t": "“Can you <u>substantiate</u> that?” said Oedipus. His voice was cold.",
+  "s": "As used in the text, what does the word “substantiate” most nearly mean?",
+  "o": [
+   "Repeat",
+   "Forget",
+   "Prove",
+   "Explain"
+  ],
+  "a": 2,
+  "y": "Somebody has just called him a murderer. He wants evidence."
+ },
+ {
+  "w": "inexorable",
+  "t": "You can build walls against the sea, but its rise is slow and ______, and in the end it will come over the top.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "unwitting",
+   "tenuous",
+   "spontaneous",
+   "inexorable"
+  ],
+  "a": 3,
+  "y": "Nothing will stop it."
+ },
+ {
+  "w": "unwitting",
+  "t": "The mail carrier was the thieves’ ______ helper. She’d been delivering the stolen diamonds for months, in boxes marked “cookies.”",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "unwitting",
+   "exacting",
+   "culpable",
+   "conspicuous"
+  ],
+  "a": 0,
+  "y": "She had no idea."
+ },
+ {
+  "w": "indisputable",
+  "t": "It was <u>indisputable</u>. Every piece of it fitted with every other piece.",
+  "s": "As used in the text, what does the word “indisputable” most nearly mean?",
+  "o": [
+   "Hard to believe",
+   "Badly made",
+   "Unfair",
+   "Impossible to argue with"
+  ],
+  "a": 3,
+  "y": "There was no other way to read it."
+ },
+ {
+  "w": "premeditated",
+  "t": "It certainly wasn’t <u>premeditated</u>. It had taken less than a minute, and he had hardly thought about it since.",
+  "s": "As used in the text, what does the word “premeditated” most nearly mean?",
+  "o": [
+   "Remembered",
+   "Planned",
+   "Legal",
+   "Painful"
+  ],
+  "a": 1,
+  "y": "He lost his temper. He hadn’t thought about it first. This word came from an earlier story."
+ },
+ {
+  "w": "vindicate",
+  "t": "And his father had died of being old, sixty miles away, with his boots off. He was <u>vindicated</u>.",
+  "s": "As used in the text, what does the word “vindicated” most nearly mean?",
+  "o": [
+   "Very sad",
+   "Left alone",
+   "Proved right",
+   "Made rich"
+  ],
+  "a": 2,
+  "y": "He’d said all along that he wouldn’t do it, and it seemed that he hadn’t. This word came from an earlier story."
+ }
+];
+const KEY='vocab-oedipus-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','oedipus')}catch(e){}</script>
+</body>
+</html>
