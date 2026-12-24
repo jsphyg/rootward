@@ -2,6 +2,7 @@
 id: myth-apple
 title: The golden apple
 prereqs: [myth-aphrodite, myth-athena]
+story: apple
 big: An uninvited goddess throws a golden apple into a wedding, and a shepherd's choice starts a war.
 recap: Eris, goddess of strife, threw an apple marked for the fairest. Hera, Athena and Aphrodite all claimed it. Paris of Troy judged, and chose Aphrodite, who had promised him the most beautiful woman in the world.
 check:

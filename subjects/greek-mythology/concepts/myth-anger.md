@@ -2,6 +2,7 @@
 id: myth-anger
 title: The anger of Achilles
 prereqs: [myth-helen, myth-achilles]
+story: anger
 big: In the tenth year of the war, an insult makes the best Greek fighter walk off the battlefield.
 recap: The Iliad begins in the war's tenth year. Agamemnon, forced to give back a captive to end Apollo's plague, took Achilles' captive Briseis instead. Achilles refused to fight, and the Trojans began to win.
 check:

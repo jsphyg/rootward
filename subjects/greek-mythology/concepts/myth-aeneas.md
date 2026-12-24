@@ -2,6 +2,7 @@
 id: myth-aeneas
 title: A Trojan goes to Italy
 prereqs: [myth-horse]
+story: aeneas
 big: The Romans told how a survivor of Troy sailed west and became the ancestor of their people.
 recap: Aeneas, son of Venus, escaped burning Troy carrying his father. In Virgil's Aeneid he wanders to Carthage, where Queen Dido loves him, and on to Italy, where his descendants include Romulus, founder of Rome.
 check:
