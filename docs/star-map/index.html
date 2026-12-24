@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>Star Map</title>
+<meta name="claude:search" content="A live map of the night sky that runs in the browser, in the style of a planetarium or stargazing app. It shows about 5,000 stars, all 88 constellations, the planets, the Sun and the Moon for the viewer's place and time. Drag to look around, pinch to zoom, tap anything to name it, search, or hold a phone up to the sky. Near-black sky with cream text and a red night mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#03050c;--panel:#241811;--chip:#2f2117e0;--raise:#3b2a1d;--ink:#f4e7b8;--muted:#cbbb92;--line:#4a3626;--accent:#86c9bd;--on:#14231f;--warn:#eda25e}
+:root.red{--sky:#050000;--panel:#140000;--chip:#1f0000e6;--raise:#330000;--ink:#ff5a4a;--muted:#d63a30;--line:#4d0000;--accent:#ff3b30;--on:#1a0000;--warn:#ff6a5a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+#app{position:relative;height:100vh;height:100dvh;overflow:hidden}
+#sky{position:absolute;left:0;top:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#sky:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+button,.home{font:inherit;font-size:15px;color:var(--ink);background:var(--chip);border:0;border-radius:22px;min-height:44px;padding:0 15px;cursor:pointer;touch-action:manipulation;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+button:focus-visible,.home:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.main{background:var(--accent);color:var(--on);font-weight:650}
+button[aria-pressed=true]{background:var(--accent);color:var(--on);font-weight:600}
+button.ic{width:44px;padding:0;flex:none}
+button.text{background:none;color:var(--accent);padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#top{position:absolute;left:0;right:0;top:0;padding:10px 10px 26px;background:linear-gradient(#03050cd9,#03050c00);pointer-events:none}
+.red #top{background:linear-gradient(#050000d9,#05000000)}
+#top>div>*,#top>button{pointer-events:auto}
+#bar{display:flex;gap:7px}
+#bar>*{flex:none}
+#bar .home{margin-right:auto}
+#where{margin-top:6px;font-size:14px;min-height:36px;padding:4px 12px;border-radius:14px;text-align:left;background:none;color:var(--muted);display:block;max-width:100%;white-space:normal}
+#where u{color:var(--accent);text-underline-offset:3px}
+#zoom{position:absolute;right:10px;top:42%;width:44px}
+#zoom button{font-size:22px;display:flex;margin-bottom:7px}
+#foot{position:absolute;left:0;right:0;bottom:0;padding:0 12px 14px;display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+#foot>*{pointer-events:auto}
+#card,#msg{width:100%;max-width:480px;background:var(--panel);border-radius:18px}
+#card{padding:13px 17px 13px;position:relative}
+#card h2{margin:0;font-size:20px;line-height:1.25;font-weight:650;padding-right:36px}
+#card p{margin:2px 0 0}
+#card .fine{font-size:14px;color:var(--muted)}
+#card .warn{color:var(--warn)}
+#card .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+#card .row button{background:var(--raise)}
+#card .ic{background:none;position:absolute;right:5px;top:4px;color:var(--muted)}
+#msg{padding:11px 16px;font-size:15px;display:flex;align-items:center;gap:10px}
+#msg span{flex:1}
+#msg button{flex:none}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:86vh;max-height:86dvh;background:var(--panel);color:var(--ink);border-radius:22px 22px 0 0;overflow:hidden}
+/* These two sit at the top, so a phone's keyboard doesn't cover the results. */
+#dsearch,#dplace{margin:0 auto auto;border-radius:0 0 22px 22px}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#000a}
+dialog header{display:flex;align-items:center;padding:12px 10px 6px 20px}
+dialog h1{font-size:21px;margin:0;flex:1 1 auto;white-space:nowrap;line-height:1.25;font-weight:650}
+dialog header button{flex:none;background:none;color:var(--accent)}
+.pad{padding:0 20px 22px;overflow-y:auto;overscroll-behavior:contain}
+.pad p{margin:0 0 12px}
+.find{padding:0 20px 8px}
+input[type=text]{font:inherit;width:100%;min-height:48px;padding:0 16px;border-radius:14px;border:0;background:var(--raise);color:var(--ink)}
+input::placeholder{color:var(--muted);opacity:1}
+ul.list{list-style:none;margin:0;padding:0 8px 16px;overflow-y:auto;overscroll-behavior:contain;height:50vh;height:50dvh}
+ul.list button{width:100%;justify-content:flex-start;text-align:left;white-space:normal;background:none;border-radius:12px;padding:6px 12px;gap:8px;font-size:16px}
+ul.list button:hover{background:var(--raise)}
+ul.list small{color:var(--muted);font-size:14px;margin-left:auto;flex:none}
+ul.list li p{margin:8px 12px;color:var(--muted)}
+.set{display:flex;align-items:center;gap:14px;padding:9px 0;cursor:pointer}
+.set span{flex:1}
+.set small{display:block;color:var(--muted);font-size:14px;line-height:1.35}
+.set input{appearance:none;-webkit-appearance:none;margin:0;flex:none;background:var(--line);cursor:pointer}
+.set input[type=checkbox]{width:50px;height:30px;border-radius:15px;position:relative}
+.set input[type=checkbox]::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--ink)}
+.set input[type=checkbox]:checked{background:var(--accent)}
+.set input[type=checkbox]:checked::after{left:24px;background:var(--on)}
+.set input[type=radio]{width:26px;height:26px;border-radius:50%;border:8px solid var(--line);background:var(--panel)}
+.set input[type=radio]:checked{border-color:var(--accent)}
+.pad h2{font-size:17px;margin:20px 0 4px;font-weight:650}
+.pad a{color:var(--accent);text-underline-offset:3px}
+fieldset{border:0;margin:0;padding:0}legend{padding:0}
+summary{cursor:pointer;color:var(--accent);min-height:44px;display:flex;align-items:center}
+.lic{font-size:14px;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:700px){dialog,#dsearch,#dplace{margin:auto;border-radius:22px}}
+@media(max-width:350px){button,.home{padding:0 11px;font-size:14px}#bar{gap:5px}}
+@media(max-height:430px){#zoom{top:60px}#zoom button{min-height:40px}}
+</style>
+</head>
+<body>
+<div id="app">
+ <canvas id="sky" tabindex="0" role="application" aria-label="Map of the sky. Arrow keys look around, plus and minus zoom. Use Search to find something by name."></canvas>
+ <div id="top">
+  <div id="bar">
+   <a class="home" href="../" aria-label="Back to Atlas">← Atlas</a>
+   <button id="search">Search</button>
+   <button id="night" aria-pressed="false" title="Red screen, so your eyes stay used to the dark">Night</button>
+   <button id="gear" class="ic" aria-label="Settings"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+  </div>
+  <button id="where"></button>
+ </div>
+ <div id="zoom"><button id="in" class="ic" aria-label="Zoom in">+</button><button id="out" class="ic" aria-label="Zoom out">−</button></div>
+ <div id="foot">
+  <div id="msg" role="status" hidden><span></span><button class="text" hidden></button></div>
+  <section id="card" aria-label="Selected" hidden>
+   <h2></h2><button class="ic" aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14"/></svg></button>
+   <p id="what"></p><p id="look"></p><p id="sun" class="warn" hidden>Never look straight at the real Sun.</p><p id="fine" class="fine"></p>
+   <div class="row"><button id="centre">Show me</button><button id="lineup" hidden>Line up</button></div>
+  </section>
+  <button id="point" class="main" hidden>Point at the sky</button>
+ </div>
+</div>
+
+<dialog id="dsearch" aria-labelledby="t1"><header><h1 id="t1">Find in the sky</h1><button data-close>Close</button></header>
+ <div class="find"><input id="q" type="text" placeholder="Star, planet or constellation" aria-label="Star, planet or constellation" autocomplete="off" spellcheck="false"></div><ul id="hits" class="list"></ul></dialog>
+
+<dialog id="dplace" aria-labelledby="t2"><header><h1 id="t2">Where are you?</h1><button data-close>Close</button></header>
+ <div class="find"><button id="gps" class="main" style="width:100%;margin-bottom:9px">Use my location</button><input id="tq" type="text" placeholder="Or type a nearby town" aria-label="Nearby town, or latitude and longitude" autocomplete="off" spellcheck="false">
+ <p id="pnote" style="margin:9px 2px 0;font-size:14px;color:var(--muted)">A town within 50 miles is close enough. Your place stays in this browser.</p></div><ul id="towns" class="list"></ul></dialog>
+
+<dialog id="dset" aria-labelledby="t3"><header><h1 id="t3">Settings</h1><button data-close>Close</button></header><div class="pad">
+ <label class="set"><span>Night vision<small>Turns everything red so your eyes stay used to the dark</small></span><input id="s-red" type="checkbox"></label>
+ <label class="set"><span>Constellation lines<small>The stick figures joining the stars</small></span><input id="s-lines" type="checkbox"></label>
+ <label class="set"><span>Constellation names<small>Names like Orion and Ursa Major</small></span><input id="s-names" type="checkbox"></label>
+ <label class="set"><span>Ground<small>Shade the ground and dim what is below the horizon</small></span><input id="s-ground" type="checkbox"></label>
+ <fieldset><legend><h2>Shape of the sky</h2></legend>
+ <label class="set"><span>True shapes<small>Constellations keep their shape everywhere (stereographic)</small></span><input id="s-stereo" type="radio" name="proj" value="stereo"></label>
+ <label class="set"><span>Camera lens<small>Straight lines stay straight, but the edges stretch (perspective)</small></span><input id="s-lens" type="radio" name="proj" value="lens"></label></fieldset>
+ <h2>Pointing your phone</h2>
+ <p>The map uses your phone's compass, and nearby metal or magnets can pull it several degrees off. If the sky looks turned, move the phone in a figure 8. You can also tap something you recognize, aim the middle of the screen at the real one, and tap Line up.</p>
+ <h2>How exact is it?</h2>
+ <p>The stars, Sun and planets are within a tenth of a degree of NASA's positions, and the Moon within a third. The Moon itself is half a degree wide. Close to the horizon, air bends light and lifts things by up to another half degree, which this map leaves out.</p>
+ <h2>Credits</h2>
+ <p>Stars, constellation lines and names: <a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noopener">d3-celestial</a> by Olaf Frohn, built from the XHIP star catalog and the IAU constellation charts.</p>
+ <details><summary>Star data license (BSD 3-Clause)</summary><div class="lic">Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</div></details>
+ <p>Planets: orbit formulas from NASA's Jet Propulsion Laboratory. Moon: the Astronomical Almanac's short formula. Compass correction: World Magnetic Model 2025, NOAA and the British Geological Survey. Towns: <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, shortened to the larger towns.</p>
+</div></dialog>
+<div id="live" class="vh" aria-live="polite"></div>
+<script src="sky.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
