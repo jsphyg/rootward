@@ -18,7 +18,7 @@ mutiny resentment antipathy
 nostalgia affliction
 elucidate scrutinize speculate contemplate
 admonish interrogate
-reinstate reconcile
+reinstate reconcile revert
 entrust divulge disclose concede forfeit
 barbaric pernicious belligerent
 pseudonym euphemism facade subterfuge ruse pretext illusion proxy
