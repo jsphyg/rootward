@@ -2,6 +2,7 @@
 id: myth-minotaur
 title: Minos and the Minotaur
 prereqs: [myth-europa]
+story: minotaur
 big: A king cheats a god, and the price is a monster at the heart of a maze.
 recap: Minos broke his promise to sacrifice a fine bull to Poseidon. The god's curse led to the birth of the Minotaur, half man and half bull, kept in the Labyrinth and fed with young Athenians.
 check:

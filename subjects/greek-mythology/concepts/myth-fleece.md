@@ -2,6 +2,7 @@
 id: myth-fleece
 title: Jason and the man with one sandal
 prereqs: [myth-hero]
+story: fleece
 big: A king sends his rightful heir on an impossible quest for a golden sheepskin.
 recap: Pelias, who had seized the throne of Iolcus, was warned about a man wearing one sandal. When Jason arrived like that, Pelias sent him to fetch the Golden Fleece from Colchis. Jason built the ship Argo and gathered heroes.
 check:

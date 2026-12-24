@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What Do You Do? · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Jason and the one sandal. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A young man wearing one sandal, sitting on a barrel on a beach with a list, facing a long line of very different heroes, with the ship behind them"><rect width="1000" height="430" fill="#9cc3c4"/><path d="M0 0H1000V120Q500 170 0 110z" fill="#b9d6d0"/><path d="M560 210q160-110 300-60t140 30v90H520z" fill="#7f9a68"/><path d="M700 250q140-70 300-50v80H660z" fill="#6b8757"/><path d="M0 216H600V300H0Z" fill="#4f8790"/><path d="M0 300Q240 262 520 272T1000 262V430H0Z" fill="#e6cd97"/><path d="M0 352Q300 326 1000 350V430H0Z" fill="#d9bb80"/>
+ <g><path d="M20 236q180 60 356 0l26-50q10-30-8-42 30 0 32 34l-26 82q-30 46-90 46H100Q40 300 20 236z" fill="#8a4b2a"/><path d="M24 246q180 54 356-2l10-20q-190 60-372 4z" fill="#c08a3e"/><path d="M196 236V30" stroke="#5a3a26" stroke-width="9"/><path d="M96 58q100-22 200 0l-8 112q-92 24-184 0z" fill="#f4e7b8"/><path d="M96 58q100-22 200 0" stroke="#5a3a26" stroke-width="7" fill="none"/><path d="M150 60l-2 116M246 60l2 116" stroke="#dcc98c" stroke-width="3"/><g stroke="#5a3a26" stroke-width="5" stroke-linecap="round"><path d="M90 262l-34 50M140 268l-28 50M190 270l-24 52M240 268l-20 52M290 260l-14 50"/></g><circle cx="396" cy="206" r="7" fill="#f4e7b8"/><circle cx="396" cy="206" r="3" fill="#241811"/></g>
+ <g transform="translate(996 392) scale(-0.784 0.784)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#b97f55"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#5a6f8f"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#4a2a1c"/></g><g transform="translate(948 386) scale(-0.8288000000000001 0.8288000000000001)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#8a5a3c"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#c08a3e"/><path d="M17-106q14 24 10 48" stroke="#8a5a3c" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#8a5a3c"/><circle cy="-134" r="15" fill="#8a5a3c"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#241811"/></g><g transform="translate(896 392) scale(-0.8736000000000002 0.8736000000000002)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#b97f55"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#3f7a5c"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#4a2a1c"/></g><g transform="translate(840 386) scale(-0.9408000000000001 0.9408000000000001)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#b97f55"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#a4435a"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#7a3b22"/></g><g transform="translate(780 392) scale(-0.9184 0.9184)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#8a5a3c"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#6a4a82"/><path d="M17-106q14 24 10 48" stroke="#8a5a3c" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#8a5a3c"/><circle cy="-134" r="15" fill="#8a5a3c"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#241811"/></g><g transform="translate(718 386) scale(-0.8512000000000001 0.8512000000000001)"><path d="M-20-112q-26 50-16 86 14-4 24 0l10-90z" fill="#9a968a"/><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#b97f55"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#7d7a70"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-8-130q8 14 22 3v11q-12 9-22-2z" fill="#dcd8ce"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#dcd8ce"/></g><g transform="translate(654 392) scale(-0.9856000000000001 0.9856000000000001)"><path d="M-22-114q22-12 44 0l14 112q-36 10-72 0z" fill="#efe2bd"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#3a241a"/></g><g transform="translate(596 386) scale(-0.9408000000000001 0.9408000000000001)"><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#b97f55"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-22-114q22-12 44 0l-3 64h-38z" fill="#5a6f8f"/><path d="M17-106q14 24 10 48" stroke="#b97f55" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#b97f55"/><circle cy="-134" r="15" fill="#b97f55"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#c9a25c"/></g><g transform="translate(530 392) scale(-1.0976000000000001 1.0976000000000001)"><path d="M-28-112q-26 50-16 86 14-4 24 0l10-90z" fill="#d49a4a"/><path d="M-15 0L-11-56H-1L-3 0ZM7 0L1-56H13L20-2Z" fill="#a86f4a"/><path d="M-18 0h18v5h-20zM6 0h19v5h-19z" fill="#5a3a26"/><path d="M-30-114q30-12 60 0l-3 64h-54z" fill="#8a5a2e"/><path d="M25-106q14 24 10 48" stroke="#a86f4a" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-5-124h10v14h-10z" fill="#a86f4a"/><circle cy="-134" r="15" fill="#a86f4a"/><path d="M-8-130q8 14 22 3v11q-12 9-22-2z" fill="#4a2a1c"/><path d="M-15-128q-7-26 14-26 18-1 17 14-10-5-18-2-3 10-13 14z" fill="#4a2a1c"/></g>
+ <path d="M768 262q22-30 40-22-2 24-30 34zM764 262q-20-26-38-16 6 22 30 28z" fill="#8a5aa8" transform="translate(-28 38)"/>
+ <path d="M398 402v-46h52v46q-26 8-52 0z" fill="#8a5a2e"/><ellipse cx="424" cy="356" rx="26" ry="7" fill="#a87440"/><path d="M398 370q26 8 52 0M398 390q26 8 52 0" stroke="#4a2f1c" stroke-width="4" fill="none"/>
+ <g transform="translate(424 356) scale(1.12 1.12)"><path d="M-14-10q20-8 34 0l22 10-8 12-46-4z" fill="#b97f55"/><path d="M30 0l6 40h10l-6-44z" fill="#b97f55"/><path d="M12 2l2 38h10l0-40z" fill="#c98d63"/><path d="M34 38h20v6H34z" fill="#5a3a26"/><path d="M36 30l12 8" stroke="#5a3a26" stroke-width="3"/><path d="M12 38h18q2 6-2 6H12z" fill="#c98d63"/><path d="M-20-66q18-10 36 0l4 62q-22 8-44 0z" fill="#e0b04e"/><g fill="#6b4a1e"><circle cx="-10" cy="-50" r="3"/><circle cx="4" cy="-42" r="3"/><circle cx="-8" cy="-30" r="3"/><circle cx="8" cy="-20" r="3"/><circle cx="-12" cy="-14" r="3"/></g><path d="M10-56q22 14 26 28" stroke="#c98d63" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M24-40l28 6-6 20-26-6z" fill="#f4e7b8"/><path d="M29-33l16 4M28-27l16 4" stroke="#6b4a1e" stroke-width="2"/><path d="M-6-78h10v14H-6z" fill="#c98d63"/><circle cy="-88" r="15" fill="#c98d63"/><path d="M-15-80q-8-28 16-28 18 2 14 16-12-6-18-2-2 16-8 24-6 10-14 8 4-10 10-18z" fill="#7a4a24"/></g></svg>
+<figcaption>They came down the hill for a week.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 65 of 68, the Greek myth of Jason and the one sandal</p>
+<h1>What Do You Do?</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Two older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="labyrinth.html">Story 64: The Other End of the Thread</a><a href="argo.html">Story 66: Nobody Asked the Ship</a></nav>
+<article id="story">
+<p>An old woman was sitting beside the river, and she wanted to be on the other side of it.</p>
+<p>Eleven people had gone past her that morning. They told her that the water was too high, or that they were late. Jason was late too. He was twenty years old, and he was on his way to ask his uncle for a kingdom. He looked at the water, and he looked at her. Then he turned around and bent his knees.</p>
+<p>“Get on,” he said.</p>
+<p>She was heavier than she looked. She got heavier toward the middle. She complained about his shoulders. Halfway over, the mud took hold of his left foot, and it gave him back the foot and kept the sandal.</p>
+<p>“You’ve lost a shoe,” said the old woman, when he put her down.</p>
+<p>“It’s only a shoe,” said Jason.</p>
+<p>She gave him a long look. He went up the bank, and when he turned to wave there was nobody there. There was a peacock feather on the grass, and it wasn’t even wet.</p>
+<h3>The uncle</h3>
+<p>Pelias wasn’t the <button class="term" data-w="legitimate">legitimate</button> king of Iolcus. He was the <button class="term" data-w="incumbent">incumbent</button> one. There’s a difference, but it’s hard to see it from underneath. He had taken the throne from his own half brother, who was Jason’s father, and that was twenty years ago, and he’d gotten comfortable.</p>
+<p>There was one thing that bothered him. A priest had told him to look out for a man with one sandal. So he’d spent twenty years looking at people’s feet. He was in the marketplace when the crowd opened up, and a tall boy with long hair and a leopard skin walked through it. He was leaving one footprint and one shoeprint.</p>
+<p>Pelias was charming. He gave the boy dinner. “Suppose that you were a king,” he said, as if it didn’t matter much, “and you found out that some fellow was going to take your throne away. What would you do with him?”</p>
+<p>Jason was honest, and he thought that it was a game. He gave it some thought.</p>
+<p>“I’d send him to get the Golden Fleece,” he said.</p>
+<p>It went very quiet.</p>
+<p>“What a good idea,” said Pelias.</p>
+<p>You can’t just tell people that you’re sending your nephew to the end of the world to be eaten. You need a <button class="term" data-w="pretext">pretext</button>. So the king had a dream, all of a sudden. A dead cousin had come to him in the night, and begged for the fleece to be brought home. “It’s a holy duty,” said Pelias, wiping his eyes. “If I were only younger, I’d go myself.” When Jason came back with it, he could have the throne, and welcome.</p>
+<p>“I’m going to need a boat,” said Jason.</p>
+<h3>What do you do?</h3>
+<p>They built one with fifty oars. A man called Argus built her, and Athena came down and helped. She put a beam in the front of the ship that was cut from a talking oak. It hadn’t said anything yet.</p>
+<p>Jason sent word all over Greece. He was honest about that, too. It was a dangerous <button class="term" data-w="venture">venture</button>, he said, and a very long way. The king at the other end was <button class="term" data-w="treacherous">treacherous</button>, and there was a dragon. He didn’t expect many people.</p>
+<p>They came down the hill for a week.</p>
+<p>He sat on a barrel on the beach beside the ship, and he asked each of them the same thing. “What do you do?”</p>
+<p>“I steer,” said Tiphys. “I know what a wave’s going to do before it does.”</p>
+<p>“I see things,” said Lynceus.</p>
+<p>“How well?”</p>
+<p>“There’s a gold ring under that barrel. It’s about four feet down.” They dug for it, and it was.</p>
+<p>“I can run on water,” said Euphemus. “I can’t <em>stop</em> on it.”</p>
+<p>“I sing,” said Orpheus. Somebody laughed. “You can laugh,” said Orpheus. “You’ll row better.”</p>
+<p>There were two brothers with purple wings, who finished each other’s sentences, and never quite stood on the ground. There was a man who could turn into anything. He’d been a fly on the barrel since breakfast, and he had enjoyed it all very much. Heracles stepped on board, and the ship went down six inches. An old man called Polyphemus came along the beach with a stick. “I fought the centaurs,” he said. “My legs aren’t what they were. I’d like to come anyway.” Jason wrote him down.</p>
+<p>Even the king’s own son came. Acastus told his father that he was only going down to say goodbye. It was a <button class="term" data-w="pretext">pretext</button>. He had his blanket rolled up under his arm.</p>
+<p>It was an <button class="term" data-w="eclectic">eclectic</button> lot, when you saw them all together. There were princes, and two thieves, and a boxer, and a poet, and at least three people whose fathers were gods and who mentioned it. The supper was <button class="term" data-w="eclectic">eclectic</button> too. Everybody had brought something from home, and nobody would eat anybody else’s cheese.</p>
+<h3>And what do you do?</h3>
+<p>It was Idas who said it. There’s always one.</p>
+<p>“We’ve all told you what <em>we</em> do,” he said, with his mouth full. “What do <em>you</em> do?”</p>
+<p>People stopped chewing. It was a fair question. Jason thought about it. He couldn’t fly, and he couldn’t see through the ground.</p>
+<p>“I don’t know,” he said. “I carried an old lady across a river.”</p>
+<p>Idas thought that this was the funniest thing he’d ever heard.</p>
+<p>They had to choose a captain. Everybody shouted for Heracles. Heracles didn’t stand up. He was cracking nuts with his fingers.</p>
+<p>“No,” he said. “I’ve always worked by myself. I’m the best there is at it, and I wouldn’t wish it on anybody. He’s the one who thought of asking all of us.” He looked at Idas. “He’s the captain. If anybody wants to argue, I’m not busy.”</p>
+<p>So Jason was the captain. He didn’t sleep. In the morning he walked up and down the beach for a while, and then he began to move people around. He put Lynceus up in front, and Tiphys at the back. One of them could see through a fog and couldn’t steer. The other could steer, and he couldn’t see any better than you can. They were <button class="term" data-w="complementary">complementary</button>. Each of them had a piece missing, and it was the shape of the other one. He put the old man on the bench beside the one who was the most afraid, and by noon they were both telling stories. He put Idas next to a very large, very patient person who was slightly deaf.</p>
+<p>It took him all day. He had an eye for it. He could look at two people and see how they were <button class="term" data-w="complementary">complementary</button>, when they couldn’t see it themselves. He’d had no idea that this was something you could <em>do</em>.</p>
+<h3>The last one</h3>
+<p>There was one man left on the beach in the evening. He’d let everybody else go ahead of him.</p>
+<p>“Idmon,” he said. “I know what’s going to happen.”</p>
+<p>“That’ll be useful,” said Jason. “Does it go well?”</p>
+<p>“It goes well for most of you,” said Idmon. “I don’t come back. It’s a wild pig. It isn’t even an important one.”</p>
+<p>Jason put down his pen.</p>
+<p>“Then go <em>home</em>,” he said. “I won’t tell anybody.”</p>
+<p>Idmon looked at the ship. They were all on her by now, and they were arguing about the cheese. “Anybody can <button class="term" data-w="venture">venture</button> out, when he thinks that he’ll be all right,” he said. “I’ve had a good look at both ways it could go. I could be an old man who didn’t. I’d sooner have been there.”</p>
+<p>Jason couldn’t think of one thing to say. So he moved over on the barrel, and Idmon sat down on the other half of it, and they watched the light go off the water.</p>
+<h3>Fifty oars</h3>
+<p>The whole town came to see them leave. Mothers cried. The <button class="term" data-w="incumbent">incumbent</button> came down to wave, with a clean handkerchief. Then he saw his own son on the third bench, and he stopped waving.</p>
+<p>“Row!” said Jason.</p>
+<p>It was a disgrace. They were fifty of the strongest people alive, and they’d none of them ever had to do a thing at the same time as anybody else. Fifty oars hit the water at fifty different moments. Two of them got tangled, and a third hit Idas on the ear. The ship went slowly around in a circle. On the shore, people looked politely at the sky.</p>
+<p>Orpheus got up. He climbed over everybody, and sat down in the front with his back against the beam, and tried a string. He played one low note, and waited, and played another one. It was about as fast as you breathe when you’re asleep.</p>
+<p>The oars came up. The oars went down, and it was one sound.</p>
+<p>They went out past the end of the harbor with the sun coming up in front of them. Under Orpheus’s shoulder, the oak beam gave a creak. It hadn’t said a word since it was a tree. It cleared its throat.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li aria-current="page">What Do You Do?<small>you are here</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li><a href="medea.html">Remember My Name</a><small>Medea and the Golden Fleece, forbidden help, and what it costs</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 380 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The lost sandal, the warning, the leopard skin and the dead cousin’s dream are in Pindar. The question that Pelias asks, and the answer that gets Jason into trouble, are in Apollodorus. Hera disguised as an old woman is in Apollonius of Rhodes, and so is nearly the whole crew, with their gifts: the eyes that see underground, the man who can run on water, the old fighter, Orpheus setting the beat, and Idmon, who knew. In Apollonius, too, everybody shouts for Heracles, and he turns it down.</p>
+<p class="note">Made up here: Jason on his barrel, the seating plan, the cheese, and the talk with Idmon. In Apollonius, Idmon comes so that people at home will speak well of him.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "incumbent": [ "in-KUM-bunt", "noun or adjective", "The person who holds a job or an office now.", [ "He was the one who had the job now.", "The king who holds the throne today comes to see them off." ], "Latin <em>cumbere</em>, to lie down. The incumbent is already lying on the couch."
+ ],
+ "pretext": [ "PREE-tekst", "noun", "A false reason that you give in order to hide the real one.", [ "He needs a false reason, to hide the real one.", "Saying goodbye wasn’t his real reason for going down there." ], "Latin for something woven in front, like a curtain."
+ ],
+ "venture": [ "VEN-chur", "noun or verb", "A risky thing to try. To venture is to go somewhere, or say something, that takes some courage.", [ "It’s a risky trip.", "It’s easy to set out when you think you’ll be safe." ], "It’s <em>adventure</em> with the front cut off."
+ ],
+ "eclectic": [ "ih-KLEK-tik", "adjective", "Made up of things picked from many different places.", [ "They were all kinds of people, from all over.", "The food came from fifty different kitchens." ], "Greek for picking out. You can hear <em>select</em> in it."
+ ],
+ "complementary": [ "kom-pluh-MEN-tuh-ree", "adjective", "Different, but fitting together so that each has what the other is missing.", [ "Each one can do what the other can’t.", "He sees which two people would fit together." ], "With an <em>e</em>, it <em>completes</em>. With an <em>i</em>, it’s a compliment, or it’s free."
+ ],
+ "legitimate": [ "lih-JIT-uh-mit", "adjective", "Allowed by the law or the rules, or fair and reasonable.", [ "The law didn’t say that he should be king." ], "Latin <em>lex</em>, law, as in <em>legal</em>."
+ ],
+ "treacherous": [ "TRECH-ur-us", "adjective", "Not to be trusted, or dangerous in a way that you can’t see at first.", [ "The king at the other end couldn’t be trusted." ], "The noun is <em>treachery</em>. An icy road can be treacherous too."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"legitimate":"The Other Way Was by Sea","treacherous":"The Other Way Was by Sea"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "incumbent",
+  "t": "Pelias wasn’t the legitimate king of Iolcus. He was the <u>incumbent</u> one.",
+  "s": "As used in the text, what does the word “incumbent” most nearly mean?",
+  "o": [
+   "Very old",
+   "Living far away",
+   "Loved by the people",
+   "Holding the job now"
+  ],
+  "a": 3,
+  "y": "He’s the one on the throne, whether or not he should be."
+ },
+ {
+  "w": "pretext",
+  "t": "He came back twice for his umbrella. It was only a ______. He wanted to see her again.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "lineage",
+   "pretext",
+   "cataclysm",
+   "consensus"
+  ],
+  "a": 1,
+  "y": "The umbrella wasn’t the real reason."
+ },
+ {
+  "w": "eclectic",
+  "t": "Her record collection is ______. There’s opera, and country, and one whole shelf of whale songs.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "homogeneous",
+   "treacherous",
+   "eclectic",
+   "austere"
+  ],
+  "a": 2,
+  "y": "It’s picked from all over the place."
+ },
+ {
+  "w": "complementary",
+  "t": "One of them could see through a fog and couldn’t steer. The other could steer, and he couldn’t see any better than you can. They were <u>complementary</u>.",
+  "s": "As used in the text, what does the word “complementary” most nearly mean?",
+  "o": [
+   "Each had what the other was missing",
+   "Very polite to each other",
+   "Not needed on the ship",
+   "Exactly the same"
+  ],
+  "a": 0,
+  "y": "Put them together and you’ve got one whole sailor."
+ },
+ {
+  "w": "venture",
+  "t": "They put all of their savings into the ______, which was a restaurant on a boat.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "aberration",
+   "pretext",
+   "venture",
+   "faction"
+  ],
+  "a": 2,
+  "y": "It’s a risky thing to try."
+ },
+ {
+  "w": "pretext",
+  "t": "You can’t just tell people that you’re sending your nephew to the end of the world to be eaten. You need a <u>pretext</u>.",
+  "s": "As used in the text, what does the word “pretext” most nearly mean?",
+  "o": [
+   "A good map",
+   "A false reason",
+   "A large army",
+   "A written law"
+  ],
+  "a": 1,
+  "y": "He made up a dream to hide what he was doing."
+ },
+ {
+  "w": "treacherous",
+  "t": "The king at the other end was <u>treacherous</u>, and there was a dragon.",
+  "s": "As used in the text, what does the word “treacherous” most nearly mean?",
+  "o": [
+   "Kind to strangers",
+   "Hard of hearing",
+   "Very rich",
+   "Not to be trusted"
+  ],
+  "a": 3,
+  "y": "He’ll smile, and he won’t mean it. You met this word two stories ago."
+ },
+ {
+  "w": "legitimate",
+  "t": "Pelias wasn’t the <u>legitimate</u> king of Iolcus. He was the incumbent one. There’s a difference, but it’s hard to see it from underneath.",
+  "s": "As used in the text, what does the word “legitimate” most nearly mean?",
+  "o": [
+   "Lawful",
+   "Richest",
+   "Popular",
+   "Youngest"
+  ],
+  "a": 0,
+  "y": "He had no right to it. You met this word two stories ago."
+ }
+];
+const KEY='vocab-fleece-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','fleece')}catch(e){}</script>
+</body>
+</html>

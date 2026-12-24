@@ -2,6 +2,7 @@
 id: myth-corinth
 title: Jason and Medea: the fall
 prereqs: [myth-medea]
+story: corinth
 big: Jason breaks his promise to Medea, and her revenge destroys everything he has.
 recap: Years later in Corinth, Jason left Medea to marry a princess. In Euripides' play Medea took a terrible revenge on the bride and on her own children, and escaped. Jason died alone, struck by a rotting beam of the Argo.
 check:

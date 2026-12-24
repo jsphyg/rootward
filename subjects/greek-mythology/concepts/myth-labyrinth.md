@@ -2,6 +2,7 @@
 id: myth-labyrinth
 title: Theseus in the Labyrinth
 prereqs: [myth-minotaur, myth-theseus-road]
+story: labyrinth
 big: With a ball of thread from a princess, Theseus kills the Minotaur and finds his way back out.
 recap: Theseus joined the tribute to Crete. Ariadne gave him thread to find his way out, and he killed the Minotaur. He left Ariadne on Naxos, forgot to change his black sail, and his father Aegeus died of grief, giving the Aegean Sea its name.
 check:

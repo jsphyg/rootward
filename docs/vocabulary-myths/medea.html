@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Remember My Name · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Medea and the Golden Fleece. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A woman sitting awake at night beside a single lamp with an open box of small jars on her knees, and through the window a ship on a dark river"><rect width="1000" height="430" fill="#2b2430"/><path d="M0 352H1000V430H0Z" fill="#4a3328"/><path d="M0 352H1000V360H0Z" fill="#6a4a38"/>
+ <path d="M590 300V130q0-86 96-86t96 86V300z" fill="#6a4f42"/><clipPath id="mw"><path d="M606 290V132q0-72 80-72t80 72V290z"/></clipPath><g clip-path="url(#mw)"><rect x="600" y="50" width="180" height="250" fill="#182338"/><g fill="#f4e7b8"><circle cx="634" cy="112" r="1.8"/><circle cx="664" cy="88" r="2.2"/><circle cx="722" cy="104" r="1.8"/><circle cx="748" cy="136" r="2"/><circle cx="690" cy="130" r="1.6"/><circle cx="648" cy="150" r="1.6"/></g><path d="M600 206q50-20 90-8t90-8v110H600z" fill="#141a22"/><path d="M600 236h180v64H600z" fill="#2a3f5c"/><circle cx="742" cy="196" r="22" fill="#f2c24e" opacity=".28"/><circle cx="742" cy="196" r="8" fill="#f8d878"/><path d="M632 246q36 16 80 0l8-16q12 4 6 16-8 20-26 20h-46q-18-2-22-20z" fill="#0c1016"/><path d="M644 260l-8 14M660 262l-8 14M676 262l-8 14M692 260l-8 14" stroke="#0c1016" stroke-width="3"/></g><path d="M606 176h160M686 60v230" stroke="#6a4f42" stroke-width="0"/><path d="M576 298h220v14H576z" fill="#80604e"/>
+ <circle cx="350" cy="214" r="150" fill="#f2b45a" opacity=".12"/><circle cx="350" cy="214" r="84" fill="#f2b45a" opacity=".2"/><path d="M322 356h56l-8-10h-14V256h-12v90h-14z" fill="#c08a3e"/><path d="M322 246h58q-6 14-29 14t-29-14z" fill="#d9a04c"/><path d="M351 206q16 22 0 40-16-18 0-40z" fill="#ffe08a"/>
+ <path d="M424 388v-96q0-14 14-14h112q14 0 14 14v96h-14v-40H438v40z" fill="#6b4326"/><path d="M438 278h112v-6H438z" fill="#8a5a34"/>
+ <g transform="translate(490 340) scale(1.3 1.3)"><path d="M-36-52q34-16 66 0l26 50q-4 32-18 50h-66q-12-24-12-46z" fill="#4b2f5e"/><path d="M-40 48q10-50 0-92M20 48q10-40 4-78" stroke="#392246" stroke-width="4" fill="none"/><path d="M-28-124q24-14 50 0l6 76h-62z" fill="#5e3c74"/><path d="M-30-116q-18 34 4 62" stroke="#a86f4a" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M24-116q18 34 0 60" stroke="#a86f4a" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-9-140h14v20H-9z" fill="#a86f4a"/><path d="M-26-152q-6-32 24-34 30 2 24 34 14 40 4 60-18 6-20-18-8-20-10-22-10 20-20 40-16-10-2-60z" fill="#1d130f"/><circle cx="-2" cy="-154" r="17" fill="#a86f4a"/><path d="M-20-154q2-20 20-20 16 2 15 16-16 0-22-8-4 10-13 12z" fill="#1d130f"/><path d="M-11-153q4 3 8 0M4-153q4 3 7 0" stroke="#241811" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M-19-166q17-12 35 0" stroke="#e0b04e" stroke-width="4" fill="none"/><path d="M-38-60h12v-14h-3v-5h-6v5h-3z" fill="#86c9bd"/><path d="M-22-60h12v-14h-3v-5h-6v5h-3z" fill="#d9402e"/><path d="M-6-60h12v-14h-3v-5h-6v5h-3z" fill="#e0b04e"/><path d="M10-60h12v-14h-3v-5h-6v5h-3z" fill="#8a5aa8"/><path d="M24-60h12v-14h-3v-5h-6v5h-3z" fill="#f4e7b8"/><path d="M-46-62h90v26h-90z" fill="#8a5a2e"/><path d="M-46-62h90v6h-90z" fill="#a87440"/><path d="M-6-58h10v9H-6z" fill="#e0b04e"/></g></svg>
+<figcaption>She’d been sitting there for five hours, not touching it.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 67 of 68, the Greek myth of Medea and the Golden Fleece</p>
+<h1>Remember My Name</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="argo.html">Story 66: Nobody Asked the Ship</a><a href="corinth.html">Story 68: His Side of It</a></nav>
+<article id="story">
+<p>Everybody in the palace was asleep except for Medea. Even the dogs had stopped.</p>
+<p>She had a box on her knees. It was full of small jars, and she’d made what was in them herself. Some of it could stop a fever. Some of it could stop a horse. She’d known since the afternoon which jar she would need, and she’d been sitting there for five hours, not touching it.</p>
+<h3>The afternoon</h3>
+<p>He had stood in front of her father’s chair, with salt in his hair, and asked for the Golden Fleece. He was very polite. He offered to pay for it.</p>
+<p>Her father was King Aeetes, and his father was the Sun. He was smiling. It was a bad sign, and only the family knew that.</p>
+<p>“Why not?” said the king. “I’d only ask you to do a little job for me first. I do it myself, most mornings. I’ve got two bulls. They have bronze feet, and they breathe fire. You’ll put a yoke on them, and plow the field, and plant these.” He shook a bag, and it rattled. “They’re teeth. Something will come up. You’ll want to deal with that before supper.”</p>
+<p>It was <button class="term" data-w="insurmountable">insurmountable</button>, and everybody in the room knew it. The stranger knew it too. Medea saw him look down at the floor. He was thinking about his friends, she thought, and what they would do if he said no.</p>
+<p>“All right,” he said.</p>
+<p>He walked out past her, and something happened to her under the ribs. She thought that she was ill.</p>
+<p>It wasn’t an accident. Hera wanted it. There had been a boy with wings behind one of the pillars, and he was gone now, and he’d left with one arrow fewer than he had come with. Nobody told Medea. She’d have liked to know.</p>
+<h3>Two hands</h3>
+<p>So she sat there with the box.</p>
+<p>She put out her hand, and she thought about her father. He was her father and he was her king. She had given him her <button class="term" data-w="allegiance">allegiance</button> before she could talk, and she’d never once taken it out to look at it. She drew back her hand.</p>
+<p>Then she thought about the bulls. She put it out again.</p>
+<p>She’d always been the sensible one. She was a priestess, and she kept the rules, and she knew why there were rules. Now something had gotten inside, and it was <button class="term" data-w="subvert">subverting</button> every one of them, and it used her own voice to do it. <em>It’s only a jar,</em> it said. <em>He’s a guest. You’d do it for a dog.</em></p>
+<p>A little before dawn, there was a knock. It was her sister, Chalciope, and she’d been crying. Her sons had made friends with the strangers. If the strangers lost, the king would kill the boys along with them.</p>
+<p>“Couldn’t you think of something?” said her sister. She didn’t say what. It was <button class="term" data-w="implicit">implicit</button>. She looked at the box, and she looked away again.</p>
+<p>And Medea’s heart jumped up like a fish. It was a <button class="term" data-w="pretext">pretext</button>, and it was a beautiful one. She’d be doing it for the boys. She knew perfectly well that it wasn’t for the boys.</p>
+<p>She took out the jar.</p>
+<h3>The temple</h3>
+<p>It was made from a flower. The flower grew in just one place, under the rock where the eagle came to Prometheus, where his blood had dripped on the ground. It was the most <button class="term" data-w="potent">potent</button> thing that she’d ever made. If you rubbed it on your skin, you couldn’t be cut or burned, for one day.</p>
+<p>“<em>One</em> day,” she said. She was saying it to the ground, outside the temple of Hecate, with the sun just up. “Put it on your shield too. And the spear. When the men come up out of the field, don’t fight them. There’ll be too many. Find a big stone, and throw it into the middle.”</p>
+<p>“A stone?” said Jason.</p>
+<p>“They’ll want to know who threw it.”</p>
+<p>He listened as though he had nothing else to do that day. It was a kind of gift that he had. It <button class="term" data-w="elicit">elicited</button> more from her in a quarter of an hour than her family had in her whole life. She told him about the jars, and the snow, and how you could hear the river from her room.</p>
+<p>“When I get home,” he said, “everybody in Greece is going to know what you did.” He told her about another king’s daughter, called Ariadne, who had helped a stranger once with a ball of thread. “The gods love her for it,” said Jason. “She has a crown of stars up there, with her name on it.”</p>
+<p>“And the stranger?” said Medea. “Did he take her home with him?”</p>
+<p>“It’s a long story,” said Jason.</p>
+<p>He was being <button class="term" data-w="circumspect">circumspect</button>. She noticed it. She folded it up small, and put it away to think about later.</p>
+<p>“When you’re home,” she said, “remember my name. It’s Medea.”</p>
+<p>“I’ll remember it,” he said. “Medea.”</p>
+<h3>The field</h3>
+<p>The bulls came at him with their heads down, and the fire went over him, and he walked through it like a man walking through warm rain. He plowed the field. He planted the teeth. They came up like beans, with their helmets first, and they had swords in their hands. He found a big stone and threw it into the middle.</p>
+<p>“Who threw that?” said one of them.</p>
+<p>By the time the sun went down there was nobody left to ask.</p>
+<p>The king had stopped smiling. You’d have thought that this was a good sign. He said that it was a fine day’s work, and that they’d talk about the fleece in the morning. He was going to <button class="term" data-w="renege">renege</button>. He was going to burn the ship in the night with everybody on it. But first he wanted to know who had <button class="term" data-w="subvert">subverted</button> him, in his own field, in front of his own people. He looked along the row of his family, one face at a time. There was only one of them who had a box.</p>
+<p>She went to her room. She kissed the bed, and both sides of the door. She cut off a long piece of her hair and left it on the pillow. The locks slid open by themselves when she sang to them, all the way down to the street, and she ran through the dark to the river without any shoes on.</p>
+<h3>The fleece</h3>
+<p>He swore an oath. She made him do it on the riverbank, with her hand in his. He swore by Zeus and by Hera that he would marry her, and that nothing would ever undo it. She had him say it twice. Promises are <button class="term" data-w="potent">potent</button> things. They’re like what’s in the jars. It depends on who has hold of them.</p>
+<p>The dragon had never slept in its life. It heard them coming for a mile. She walked up to it, singing, with her knees shaking, and she went on singing until its chin was on the ground. One eye closed. She waited. The other one closed.</p>
+<p>Jason stepped over its neck. The fleece was as big as a blanket, and it was the color of a cloud when the sun’s coming up behind it. He lifted it down, and it lit his whole face.</p>
+<p>She waited to see what it would <button class="term" data-w="elicit">elicit</button> from him. It might be thanks. It might only be her name.</p>
+<p>“<em>Look</em> at it,” said Jason.</p>
+<h3>The sea</h3>
+<p>This part goes quickly. She always told it quickly, and she only ever told it once.</p>
+<p>They got out to sea, and her father’s ships came after them. Her brother was in front. His name was Absyrtus, and he was good at his job, and they were caught. So she sent him a message. She said that the strangers had stolen her, and that she wanted to come home. He believed it. He came by himself, at night, to an island, to talk to his sister. Jason was behind the door. She turned away, and pulled her veil down over her eyes.</p>
+<p>There was red on it when she took it off.</p>
+<p>That’s how they got away. There’s always a way around a thing that looks <button class="term" data-w="insurmountable">insurmountable</button>, if you don’t mind what it costs. She’d learned that in a week.</p>
+<p>Nobody on the ship said a word to her about it. They gave her the best seat, out of the wind. They left a little more room around it than she needed. It was all quite <button class="term" data-w="implicit">implicit</button>. She sat very straight, and looked forward. She had given her <button class="term" data-w="allegiance">allegiance</button> to one man in a boat, and there wasn’t anywhere to go back to and ask for the old one.</p>
+<h3>The pillow</h3>
+<p>Her mother was the one who found the room.</p>
+<p>The bed hadn’t been slept in. The box was gone. There was the hair, on the pillow, tied up with a bit of blue wool, the same as she’d used to tie it when it was short. Down at the harbor men were running, and the king was shouting for more ships.</p>
+<p>She sat down on the bed. She took the hair into her lap, and smoothed it, and she said the name over to herself quietly, a few times, so that it would still be somebody’s.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li><a href="fleece.html">What Do You Do?</a><small>Jason and the one sandal, putting the crew together</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li aria-current="page">Remember My Name<small>you are here</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 380 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The box on her knees, the sleepless night, the sister at the door, the flower from Prometheus’s blood, the meeting at the temple, the talk about Ariadne, the big stone, the hair on the pillow, the locks that open by themselves and the dragon sung to sleep are all in Apollonius of Rhodes. He was one of the first writers to stay inside a person’s head while she makes up her mind. In his poem she really does ask Jason to remember her name.</p>
+<p class="note">Her brother’s death is told in different ways. In some versions he’s only a small boy. This one follows Apollonius, and it leaves out the worst of what he says. Made up here: what Jason says when he sees the fleece, and her mother in the empty room.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "insurmountable": [ "in-sur-MOUN-tuh-bul", "adjective", "Too big or too difficult to get over.", [ "Nobody could do what the king asked.", "It looked impossible to get past, and she found a way." ], "It’s a <em>mountain</em> that you can’t climb."
+ ],
+ "allegiance": [ "uh-LEE-juns", "noun", "Loyalty that you owe to a person, a group or a country.", [ "She was loyal to her father, and always had been.", "Now she’s loyal to Jason, and she can’t go back." ], "You <em>pledge allegiance</em> to the flag."
+ ],
+ "subvert": [ "sub-VURT", "verb", "To work against something secretly, from inside or underneath.", [ "The feeling is breaking her rules from the inside.", "Somebody close to him had secretly worked against him." ], "Latin <em>sub</em>, from below, and <em>vertere</em>, to turn. You turn it over from below."
+ ],
+ "implicit": [ "im-PLIS-it", "adjective", "Meant and understood, but not said out loud.", [ "Her sister means the box, and she doesn’t say it.", "Nobody says what they think of her. They leave a gap around her." ], "It’s <em>implied</em>. The opposite is <em>explicit</em>."
+ ],
+ "potent": [ "POH-tunt", "adjective", "Very strong or powerful, especially in its effect.", [ "It was the strongest thing she had ever made.", "A promise can do a great deal, for good or bad." ], "Latin for being able. <em>Potential</em> is what you’re able to do."
+ ],
+ "elicit": [ "ih-LIS-it", "verb", "To draw something out of somebody, such as an answer or a smile.", [ "It drew more out of her than her family ever had.", "She’s waiting to see what he’ll say to her." ], "The <em>e</em> means out. Don’t mix it up with <em>illicit</em>, which means against the law."
+ ],
+ "pretext": [ "PREE-tekst", "noun", "A false reason that you give in order to hide the real one.", [ "It gives her a good reason, so that she can hide the real one." ], "Latin for something woven in front, like a curtain."
+ ],
+ "circumspect": [ "SUR-kum-spekt", "adjective", "Careful to look at every side of something before you act.", [ "He’s being careful to leave something out." ], "Latin <em>circum</em>, around, and <em>specere</em>, to look. You look all around."
+ ],
+ "renege": [ "rih-NEG", "verb", "To go back on a promise or a deal.", [ "He was going to break his word about the fleece." ], "From Latin <em>negare</em>, to deny. It is usually followed by <em>on</em>."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"pretext":"What Do You Do?","circumspect":"The Picture in the Shield","renege":"This Is the Wall"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "insurmountable",
+  "t": "It was <u>insurmountable</u>, and everybody in the room knew it.",
+  "s": "As used in the text, what does the word “insurmountable” most nearly mean?",
+  "o": [
+   "A great honor",
+   "Impossible to get past",
+   "A kind of joke",
+   "Quickly done"
+  ],
+  "a": 1,
+  "y": "Bronze bulls that breathe fire aren’t something you can get over."
+ },
+ {
+  "w": "implicit",
+  "t": "Nobody ever told the new teacher not to sit in that chair. The rule was ______, and he found out by the look on their faces.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "flamboyant",
+   "irreversible",
+   "insurmountable",
+   "implicit"
+  ],
+  "a": 3,
+  "y": "Everybody understood it, and nobody said it."
+ },
+ {
+  "w": "allegiance",
+  "t": "She had given him her <u>allegiance</u> before she could talk, and she’d never once taken it out to look at it.",
+  "s": "As used in the text, what does the word “allegiance” most nearly mean?",
+  "o": [
+   "Loyalty",
+   "A box of jars",
+   "Money",
+   "A secret name"
+  ],
+  "a": 0,
+  "y": "He was her father and he was her king."
+ },
+ {
+  "w": "potent",
+  "t": "Go easy on that sauce. It’s so ______ that one drop will make you cry.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "secluded",
+   "tentative",
+   "potent",
+   "negligible"
+  ],
+  "a": 2,
+  "y": "It’s very strong."
+ },
+ {
+  "w": "elicit",
+  "t": "The comedian tried joke after joke, and he couldn’t ______ one smile from the front row.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "subvert",
+   "incarcerate",
+   "deter",
+   "elicit"
+  ],
+  "a": 3,
+  "y": "He couldn’t draw a smile out of them."
+ },
+ {
+  "w": "subvert",
+  "t": "The guards were loyal at first. The prisoners made friends with them, one by one, until the whole place had been ______ from the inside.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "subverted",
+   "demarcated",
+   "synchronized",
+   "rejuvenated"
+  ],
+  "a": 0,
+  "y": "It was turned over from underneath."
+ },
+ {
+  "w": "circumspect",
+  "t": "“It’s a long story,” said Jason.<br>He was being <u>circumspect</u>. She noticed it.",
+  "s": "As used in the text, what does the word “circumspect” most nearly mean?",
+  "o": [
+   "Romantic",
+   "Cruel",
+   "Careful",
+   "Funny"
+  ],
+  "a": 2,
+  "y": "He knows that the story ends badly, and he’s watching what he says. This word came from an earlier story."
+ },
+ {
+  "w": "renege",
+  "t": "He said that it was a fine day’s work, and that they’d talk about the fleece in the morning. He was going to <u>renege</u>.",
+  "s": "As used in the text, what does the word “renege” most nearly mean?",
+  "o": [
+   "Tell the truth",
+   "Break his promise",
+   "Throw a party",
+   "Go to bed"
+  ],
+  "a": 1,
+  "y": "He was planning to burn the ship. This word came from an earlier story."
+ }
+];
+const KEY='vocab-medea-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','medea')}catch(e){}</script>
+</body>
+</html>
