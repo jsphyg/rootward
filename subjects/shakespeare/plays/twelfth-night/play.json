@@ -1,0 +1,280 @@
+{
+ "title": "Twelfth Night",
+ "slug": "twelfth-night",
+ "src": "twelfth-night",
+ "sp": [
+  [
+   "1.1",
+   7,
+   "Duke"
+  ],
+  [
+   "1.5",
+   18,
+   "Clown"
+  ],
+  [
+   "2.5",
+   9,
+   "Sir Toby"
+  ],
+  [
+   "3.1",
+   41,
+   "Viola"
+  ],
+  [
+   "3.4",
+   7,
+   "Olivia"
+  ],
+  [
+   "5.1",
+   62,
+   "Olivia"
+  ],
+  [
+   "5.1",
+   78,
+   "Sir Andrew"
+  ],
+  [
+   "5.1",
+   110,
+   "Olivia"
+  ]
+ ],
+ "fix": [
+  [
+   "1.2",
+   19,
+   9,
+   "Thou shall",
+   "Thou shalt"
+  ],
+  [
+   "2.4",
+   32,
+   2,
+   "a great a pang",
+   "as great a pang"
+  ],
+  [
+   "3.2",
+   16,
+   0,
+   "eloquent and fun of",
+   "eloquent and full of"
+  ],
+  [
+   "3.4",
+   85,
+   0,
+   "at the corner the orchard",
+   "at the corner of the orchard"
+  ],
+  [
+   "4.1",
+   22,
+   6,
+   "and thou unjust",
+   "and unjust"
+  ],
+  [
+   "4.2",
+   51,
+   0,
+   "that you were, sir",
+   "that you were, sir."
+  ]
+ ],
+ "names": [
+  "Orsino",
+  "Feste",
+  "Everyone",
+  "Song"
+ ],
+ "titles": {
+  "1.1": "If music be the food of love",
+  "1.2": "After the shipwreck",
+  "1.3": "The uncle and his rich friend",
+  "1.4": "A messenger of love",
+  "1.5": "The boy at the gate",
+  "2.1": "The other half",
+  "2.2": "The ring",
+  "2.3": "Too much noise at midnight",
+  "2.4": "The sad song",
+  "2.5": "The letter in the garden",
+  "3.1": "Say what you mean",
+  "3.2": "A brave letter",
+  "3.3": "A purse for a friend",
+  "3.4": "Yellow stockings",
+  "4.1": "The wrong man",
+  "4.2": "The dark room",
+  "4.3": "Is this a dream?",
+  "5.1": "One face, one voice"
+ },
+ "pitch": "After a shipwreck, a girl dresses as a boy, falls in love with a duke, and has to help him win somebody else. Meanwhile some drunks play a trick on a proud servant, and it goes too far.",
+ "ask": "Are you still laughing?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“Thou shalt present me” (1.2)",
+  "“as great a pang of heart” (2.4)",
+  "“full of invention” (3.2)",
+  "“the corner of the orchard” (3.4)",
+  "“uncivil and unjust” (4.1)",
+  "a missing full stop (4.2)"
+ ],
+ "words": [
+  [
+   "favour",
+   "face, or a kindness"
+  ],
+  [
+   "fancy",
+   "love"
+  ],
+  [
+   "suit",
+   "a request, or asking somebody to marry you"
+  ],
+  [
+   "a’, i’, o’",
+   "he, in, of"
+  ],
+  [
+   "an",
+   "if"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "troth",
+   "“honestly”"
+  ],
+  [
+   "knave, rogue",
+   "rascal"
+  ],
+  [
+   "gull",
+   "a fool, or to trick somebody"
+  ],
+  [
+   "coz, cousin",
+   "any relative"
+  ],
+  [
+   "sad",
+   "serious"
+  ],
+  [
+   "wit, wits",
+   "cleverness, or your right mind"
+  ],
+  [
+   "anon, presently",
+   "soon, right away"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "habit, weeds",
+   "clothes"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "device",
+   "trick"
+  ],
+  [
+   "orchard",
+   "garden"
+  ],
+  [
+   "Jove",
+   "the king of the Roman gods"
+  ],
+  [
+   "hither, whither, hence",
+   "here, where to, away"
+  ],
+  [
+   "methinks, methought",
+   "it seems to me, it seemed to me"
+  ],
+  [
+   "beseech, entreat",
+   "beg"
+  ]
+ ],
+ "who": [
+  [
+   "Viola",
+   "VY-uh-luh",
+   "She’s been shipwrecked. She dresses as a boy and calls herself Cesario."
+  ],
+  [
+   "Sebastian",
+   "",
+   "Her twin brother."
+  ],
+  [
+   "Orsino",
+   "or-SEE-noh",
+   "The duke of Illyria. He’s in love with being in love."
+  ],
+  [
+   "Olivia",
+   "",
+   "A rich countess. Her brother’s just died."
+  ],
+  [
+   "Malvolio",
+   "mal-VOH-lee-oh",
+   "He runs Olivia’s house. He doesn’t like fun."
+  ],
+  [
+   "Sir Toby Belch",
+   "",
+   "Olivia’s uncle. He likes nothing else."
+  ],
+  [
+   "Sir Andrew Aguecheek",
+   "AY-gyoo-cheek",
+   "Toby’s rich, silly friend."
+  ],
+  [
+   "Maria",
+   "muh-RY-uh or muh-REE-uh",
+   "Olivia’s maid. She’s tiny, and she’s very clever."
+  ],
+  [
+   "Feste",
+   "FESS-tee",
+   "Olivia’s fool, a paid joker. The play text calls him “Clown”."
+  ],
+  [
+   "Antonio",
+   "",
+   "A sailor who saved Sebastian from the sea."
+  ],
+  [
+   "Fabian",
+   "",
+   "Another of Olivia’s servants."
+  ],
+  [
+   "Valentine and Curio",
+   "",
+   "Orsino’s gentlemen."
+  ]
+ ]
+}

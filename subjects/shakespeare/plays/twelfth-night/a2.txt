@@ -1,0 +1,644 @@
+== 2.1
+WHERE|d|The sea-coast.
+WHO|Sebastian, and Antonio, a sailor who saved his life.
+WANT|Antonio wants to go with him. Sebastian wants to go alone.
+BEFORE|You've heard about this young man. He was last seen tied to a mast.
+@ 0-4
+> Antonio and Sebastian come in.
+> Antonio: Won't you stay any longer? And won't you let me go with you?
+> Sebastian: No, if you don't mind. My stars are shining darkly on me, and my bad luck might infect yours. So please let me carry my troubles alone. It'd be a poor way to pay you back for your love, if I put any of them on you.
+> Antonio: Then at least let me know where you're going.
+> Sebastian: No, really, sir. The trip that I've planned is just wandering. But I can see that you're so polite that you won't push me to tell you what I want to keep to myself. So good manners make me explain. You should know, then, Antonio, that my name's Sebastian. I told you that it was Roderigo. My father was the Sebastian of Messaline that I know you've heard of. He left behind him me and a sister, both born in the same hour. If it had pleased heaven, I wish that we'd died in the same hour too! But you changed that, sir. About an hour before you pulled me out of the surf, my sister was drowned.
+w|nor will you not that I go|"Don't you want me to go?" Two negatives just made it stronger.
+o|malignancy|Evil influence.
+o|distemper|Make sick.
+t|crave|Ask.
+o|recompense|Payment, reward.
+o|whither|Where.
+o|sooth|Truly.
+w|my determinate voyage is mere extravagancy|"The only journey I've planned is to wander."
+t|modesty|Good manners.
+o|extort|Force.
+b|Messaline|Nobody knows where it is. Shakespeare probably made it up.
+j|both born in an hour|Twins.
+o|breach of the sea|The breaking waves.
+?|What do you know that they don't?|Everything! His sister's alive, a few miles away, dressed as a boy. And if they look alike... well, you can see that there's going to be trouble. Shakespeare tells you now, so that you can enjoy waiting for it.
+@ 5-11
+> Antonio: How awful!
+> Sebastian: She was a lady, sir, whom a lot of people thought beautiful, though they said that she looked very like me. I can't go so far as to believe all that they said about her. But I'll go this far, and tell everyone: she had a mind that even envy would have to call beautiful. She's been drowned in salt water already, sir, and now I seem to be drowning her memory in more of it.
+> Antonio: I'm sorry, sir, that I couldn't look after you better.
+> Sebastian: Oh, good Antonio, I'm sorry that I've been so much trouble.
+> Antonio: If you don't want me to die of love, let me be your servant.
+> Sebastian: If you don't want to undo what you've done, and kill the man whom you saved, don't ask for that. Goodbye right now. My heart's full, and I'm still so like my mother that if one more thing happens, my eyes will give me away. I'm going to Count Orsino's court. Goodbye. (He goes.)
+> Antonio: May the kindness of all the gods go with you! I've got a lot of enemies at Orsino's court, or else I'd see you there very soon. But whatever happens, I love you so much that danger will seem like a game. I'll go. (He goes.)
+o|accounted|Thought to be.
+w|estimable wonder|"Admiration."
+t|publish her|Say about her in public.
+j|with more|He's crying, and he's embarrassed about it.
+t|entertainment|The way that a guest's looked after.
+w|If you will not murder me for my love|"It'll kill me if you leave me."
+t|recovered|Saved.
+w|so near the manners of my mother|"So like a woman." Men weren't supposed to cry.
+w|tell tales of me|"Give me away."
+o|bound to|Going to.
+j|danger shall seem sport|He's going to follow him into a town where people want to kill him.
+?|Does Antonio love him?|He says so: "I do adore thee so." He's ready to die for somebody whom he's known for three months. Some people see a close friendship here, and some see a man in love. The play lets you have either. He's one more person who's running after somebody.
+EXPLAIN|Viola's brother, Sebastian, isn't dead. A sailor called Antonio pulled him out of the sea. They're twins, they look alike, and he thinks that she drowned. He sets off alone for Orsino's court. Antonio's got enemies there, but he can't bear to let him go, so he follows him.
+== 2.2
+WHERE|e|A street.
+WHO|Viola, still dressed as Cesario, and Malvolio, who's been sent after her.
+WANT|He wants to be rid of a job that's beneath him.
+BEFORE|She's just left Olivia's house. She didn't leave any ring there.
+@ 0-5
+> Viola comes in, and Malvolio's following her.
+> Malvolio: Weren't you with Countess Olivia just now?
+> Viola: Just now, sir. I've only walked this far since then, and not very fast.
+> Malvolio: She's returning this ring to you, sir. You could have saved me the trouble if you'd taken it with you. She also says that you should make your lord completely certain that she doesn't want him. And one more thing: don't ever dare to come here on his business again, unless it's to tell her how he takes this. Take it on those terms.
+> Viola: She took the ring from me. I don't want it.
+> Malvolio: Come on, sir, you rudely threw it at her. And she wants it returned the same way. (He throws it down.) If it's worth bending down for, there it is, in front of you. If it isn't, whoever finds it can have it. (He goes.)
+o|even now|Just now.
+t|pains|Trouble.
+o|desperate assurance|Hopeless certainty.
+w|she will none of him|"She doesn't want him."
+o|hardy|Brave.
+j|She took the ring of me|She knows that it isn't true. But she's understood in one second that Olivia's in trouble, and she covers for her in front of the servant. It's kind, and very quick.
+o|peevishly|Rudely.
+w|in your eye|"In front of you."
+?|What do you think of Malvolio here?|Olivia said, "He left this ring behind him." By the time it gets to the street, it's "You threw it to her." So he throws it on the ground. He could have just handed it over. He enjoys making other people feel small.
+@ 6:0-9
+> Viola: I didn't leave any ring with her. What does this lady mean? Oh no, I hope that my looks haven't charmed her! She looked at me very hard. So hard that I thought her eyes had made her lose her tongue, because she talked in bits and pieces, as if she was somewhere else. She must be in love with me. She's so clever, and so much in love, that she's sent this rude messenger to invite me back. She doesn't want my lord's ring! Why, he didn't send her one. I'm the man. If that's how it is, and it is, poor lady, she'd be better off loving a dream.
+o|Fortune forbid|I hope to heaven that it isn't so.
+w|made good view of me|"Looked at me carefully."
+w|her eyes had lost her tongue|"She was looking so hard that she forgot how to talk."
+o|distractedly|As if her mind was somewhere else.
+t|cunning|Cleverness.
+o|churlish|Rude.
+j|I am the man|She isn't, though.
+?|How does she work it out?|Like a detective, one clue at a time. The ring, the staring, the broken sentences, the message. She has to say it out loud before she believes it. And her first feeling isn't "How funny." It's "Poor lady."
+@ 6:10-24
+> Viola: Disguise, I see that you're a wicked thing. The devil's full of tricks, and he can do a lot with you. How easy it is for handsome liars to press their shape into women's soft hearts, as if they were wax! It isn't our fault. It's our weakness, because we are what we're made of. How will this turn out? My master loves her dearly. And I, poor monster, am just as crazy about him. And she, by mistake, seems to be mad about me. What's going to come of this? Because I'm a man, there's no hope of my winning my master's love. Because I'm a woman, oh dear, what useless sighs poor Olivia's going to sigh! Oh, time, you'll have to untangle this, not me. It's too hard a knot for me to untie! (She goes.)
+t|pregnant|Full of ideas, resourceful.
+b|enemy|The devil.
+o|proper-false|Men who look good and tell lies.
+p|waxen hearts|You press a seal into soft wax, and it keeps the shape.
+o|frailty|Weakness.
+o|fadge|Turn out, work.
+j|poor monster|She's half man and half woman, like something at a fair.
+o|fond|Be crazy about.
+t|dote|Be madly in love.
+t|desperate|Hopeless.
+o|thriftless|Useless, wasted.
+j|O time! thou must untangle this|It's the second time. In 1.2 she said, "What else may hap to time I will commit."
+p|too hard a knot|A knot that three people have tied.
+?|Why doesn't she just tell them?|She's thought about it, and she can see that any answer's going to hurt somebody. If she tells the duke, she loses him. If she tells Olivia, she shames her. So she decides to wait. It may not be brave, but it's very human. And if she told them, the play would be over.
+EXPLAIN|Malvolio catches up with Viola and throws the ring at her feet. She never left a ring. She works out what it means: Olivia's fallen in love with her. So she loves the duke, the duke loves Olivia, and Olivia loves her. She decides that it's too hard for her to fix, and that time will have to do it.
+== 2.3
+WHERE|c|Olivia’s house.
+WHO|Toby and Andrew, drunk. Then Feste, Maria, and finally Malvolio in his nightshirt.
+WANT|They want to sing. Malvolio wants them to shut up.
+BEFORE|It's long after midnight, in a house that's in mourning.
+@ 0-7
+> Sir Toby and Sir Andrew come in.
+> Sir Toby: Come here, Sir Andrew. If you aren't in bed after midnight, you're up early. And "to rise at dawn", you know, is...
+> Sir Andrew: No, really, I don't know. But I do know that if you're up late, you're up late.
+> Sir Toby: That's wrong. I hate it like an empty beer mug. If you're up after midnight, and then you go to bed, that's early. So going to bed after midnight's going to bed early. Isn't our life made of the four elements?
+> Sir Andrew: Well, so they say. But I think that it's really made of eating and drinking.
+> Sir Toby: You're a scholar. So let's eat and drink. Marian, I say! A jug of wine!
+> Feste comes in.
+> Sir Andrew: Here comes the fool, I swear.
+t|betimes|Early.
+b|diluculo surgere|The start of a Latin saying that boys learned at school: "It's very healthy to get up at dawn."
+o|by my troth|Honestly.
+o|unfilled can|Empty mug.
+b|the four elements|People thought that everything was made of earth, water, air and fire.
+j|eating and drinking|It's the best idea that Andrew has in the whole play.
+o|stoup|Jug.
+j|Marian|He's being friendly to Maria, or he can't say her name.
+@ 8-17
+> Feste: How are you, my dears! Have you ever seen the picture called "We Three"?
+> Sir Toby: Welcome, ass. Now let's have a song.
+> Sir Andrew: Honestly, the fool's got an excellent chest. I'd give forty shillings to have a leg like his, and such a sweet voice to sing with. Really, you were very funny last night, when you talked about Pigrogromitus, and the Vapians crossing the equator of Queubus. It was very good. I sent you sixpence for your girlfriend. Did you get it?
+> Feste: I put your little tip in my pocket. Because Malvolio's nose isn't a whip handle, my lady's got a white hand, and the Myrmidons aren't beer houses.
+> Sir Andrew: Excellent! Why, that's the best kind of joking, when you think about it. Now, a song.
+> Sir Toby: Come on, there's sixpence for you. Let's have a song.
+> Sir Andrew: Here's sixpence from me too. If one knight gives a...
+> Feste: Would you like a love song, or a song about living well?
+> Sir Toby: A love song, a love song.
+> Sir Andrew: Yes, yes. I don't care about living well.
+j|we three|A joke picture of two fools or two donkeys. The person who was looking at it was the third.
+o|catch|A song for three people, who come in one after another, like "Row, row, row your boat".
+t|breast|Chest, so singing voice.
+j|Pigrogromitus|He's making up learned words. Andrew loved it, and didn't understand any of it.
+o|leman|Girlfriend.
+j|impeticos thy gratillity|Nonsense again: "I pocketed your little gratuity."
+b|Myrmidons|Soldiers in the story of Troy. It means nothing at all here.
+o|testril|A sixpence.
+t|good life|He means a good, moral life. Andrew thinks that it's a song about hymns, or he means that he isn't interested in being good.
+@ 18-24
+> Feste: (singing) "Oh, my sweetheart, where are you wandering? Oh, stay and listen. Your true love's coming, who can sing both high and low. Don't go any farther, pretty darling. Journeys end when lovers meet, as every wise man's son knows."
+> Sir Andrew: Excellent, really good.
+> Sir Toby: Good, good.
+> Feste: (singing) "What is love? It isn't in the future. If you're happy now, laugh now. What's coming is never certain. There's nothing to gain by waiting. So come and kiss me, sweet and twenty times. Youth's a thing that won't last."
+> Sir Andrew: A voice like honey, as I'm a true knight.
+> Sir Toby: Infectious breath.
+> Sir Andrew: Very sweet and infectious.
+o|O mistress mine|My darling.
+o|Trip|Go, walk lightly.
+o|sweeting|Darling.
+t|still|Always.
+o|mirth|Happiness, laughter.
+j|sweet and twenty|Kiss me sweetly, and twenty times more. Or perhaps "my sweet twenty-year-old".
+o|mellifluous|Like honey.
+j|contagious|It means "catching", like a disease or a catchy tune. A "contagious breath" is also bad breath.
+?|Why does he sing this to two old drunks?|They've asked for a love song, and they get one about how short life is. "Youth's a stuff will not endure." It's true for them, because theirs is gone. It's also true for Olivia, who's planning to spend hers behind a veil. For a minute the whole noisy scene goes quiet.
+@ 25-32
+> Sir Toby: If you hear it with your nose, it's a sweet disease. But shall we make the sky dance? Shall we wake up the night owl with a song that'll pull three souls out of one weaver? Shall we do that?
+> Sir Andrew: If you love me, let's do it. I'm a dog at a catch.
+> Feste: By Our Lady, sir, some dogs can catch well.
+> Sir Andrew: They certainly can. Let's sing "You rascal".
+> Feste: "Shut up, you rascal", knight? Then I'll have to call you a rascal, knight.
+> Sir Andrew: It isn't the first time I've made somebody call me a rascal. Start, fool. It starts "Shut up".
+> Feste: I'll never start if I shut up.
+> Sir Andrew: That's good, really. Come on, start. (They sing.)
+o|dulcet|Sweet.
+o|welkin|Sky.
+b|weaver|Weavers were supposed to sing hymns while they worked. Music was said to pull your soul out of your body. This song's going to pull out three.
+j|dog at a catch|He means "very good at". A dog's good at catching.
+j|Thou knave|In the song, each singer calls the next one a rascal.
+o|constrained|Forced.
+j|begins “Hold thy peace.”|"Hold thy peace" means "Be quiet". How can you start by being quiet?
+@ 33-40
+> Maria comes in.
+> Maria: What a howling you're making in here! If my lady hasn't called for her steward Malvolio, and told him to throw you out, never trust me again.
+> Sir Toby: My lady's a crook, we're politicians, Malvolio's an old bore, and (singing) "Three merry men are we". Aren't I her family? Aren't I her blood? Fiddlesticks! "Lady!" (singing) "There lived a man in Babylon, lady, lady!"
+> Feste: Curse me, the knight's in very good form.
+> Sir Andrew: Yes, he's good at it when he's in the mood, and so am I. He does it with more style, but I do it more like a natural.
+> Sir Toby: (singing) "Oh, the twelfth day of December..."
+> Maria: For the love of God, be quiet!
+> Malvolio comes in.
+o|caterwauling|The noise that cats make at night.
+o|steward|The man who runs a big house.
+b|Cataian|Somebody from China. In England then it was slang for a cheat. He's so drunk that it hardly means anything.
+b|Peg-a-Ramsey|The name of a song about a jealous man. It's an insult, but nobody's sure exactly what sort.
+o|consanguineous|Related by blood. Try saying it when you're drunk.
+o|Tillyvally|Nonsense!
+j|I do it more natural|A "natural" was an idiot. Maria made the same joke about him in 1.3.
+j|the twelfth day|Twelfth Night. He's got the month wrong.
+@ 41-46
+> Malvolio: My masters, are you mad? What's the matter with you? Haven't you got any sense, or manners, or decency, that you're babbling like tramps at this time of night? Are you turning my lady's house into a bar, screeching out your cobblers' songs without lowering your voices at all? Don't you have any respect for place, or people, or time?
+> Sir Toby: We did keep time, sir, in our songs. Go hang yourself!
+> Malvolio: Sir Toby, I have to be plain with you. My lady told me to tell you that though she lets you live here because you're her relative, she wants nothing to do with your bad behavior. If you can separate yourself from it, you're welcome in the house. If you can't, and you'd like to leave her, she'll be very happy to say goodbye.
+> Sir Toby: (singing) "Goodbye, dear heart, because I have to go."
+> Maria: No, good Sir Toby.
+> Feste: (singing) "You can see from his eyes that his days are almost done."
+t|honesty|Decency.
+o|tinkers|Traveling men who mended pots, and were known for drinking.
+o|coziers'|Cobblers'.
+o|mitigation or remorse|Softening. He uses three words where one would do.
+j|We did keep time|Malvolio means the time of night. Toby means the beat.
+o|Sneck up|Go hang yourself.
+t|round|Plain, blunt.
+o|harbours|Gives a room to.
+w|she's nothing allied to|"She has nothing to do with."
+o|misdemeanours|Bad behavior.
+o|kinsman|Relative.
+?|Is he wrong?|No! It's the middle of the night, and they're yelling, and the lady of the house is in mourning. Any reasonable person would be on his side. But look at how he does it. It's the joy in his voice when he says that she'll be glad to see the back of Toby.
+@ 47-59
+> Malvolio: Oh, is that how it is?
+> Sir Toby: (singing) "But I will never die."
+> Feste: Sir Toby, that's a lie.
+> Malvolio: You ought to be proud of yourselves.
+> Sir Toby: (singing) "Shall I tell him to go?"
+> Feste: (singing) "And what if you do?"
+> Sir Toby: (singing) "Shall I tell him to go, and not hold back?"
+> Feste: (singing) "Oh no, no, no, no, you don't dare."
+> Sir Toby: Out of tune, sir, you're lying. (to Malvolio) Are you anything more than a servant? Do you think that because you're so good, there aren't going to be any more cakes and beer?
+> Feste: Yes, by Saint Anne, and hot ginger in the mouth too.
+> Sir Toby: You're right. (to Malvolio) Go on, sir, polish your chain with crumbs. A jug of wine, Maria!
+> Malvolio: Miss Mary, if you cared about my lady's good opinion at all, you wouldn't help with this disgraceful behavior. She'll hear about it, I promise you. (He goes.)
+> Maria: Go and shake your ears.
+j|there you lie|Toby's probably lying on the floor.
+w|much credit to you|He's being sarcastic.
+j|cakes and ale|Food for church holidays, when people had fun. It's the most famous line in the play: "Just because you're good, does everybody else have to be miserable?"
+b|by Saint Anne|Puritans hated it when people swore by saints, so Feste does it on purpose.
+b|ginger|People put it in beer, and it was supposed to make you feel sexy.
+b|your chain|A steward wore a gold chain. "Remember that you're a servant."
+j|Go shake your ears|"You donkey." She says it after he's gone, or just before.
+o|uncivil|Rude, disorderly.
+j|Mistress Mary|She came to help him. She was telling them to be quiet! And now he blames her. It's the worst mistake that he makes all night.
+?|Whose side are you on?|This is the big fight in the play, and people still have it. Malvolio's right about the noise. Toby's right about life. Shakespeare's theater was always being attacked by people who thought that fun was wicked. So you can guess which one he likes better. But he doesn't make it easy.
+@ 60-68
+> Sir Andrew: It'd be as good as a drink when you're hungry, to challenge him to a fight, and then not turn up, and make a fool of him.
+> Sir Toby: Do it, knight. I'll write you a challenge. Or I'll tell him myself how angry you are.
+> Maria: Sweet Sir Toby, be patient tonight. Since the count's young man was with my lady today, she's been very upset. As for Mr. Malvolio, leave him to me. If I don't trick him till his name means "idiot", and everybody has a laugh at him, don't think that I've got enough brains to lie straight in my bed. I know that I can do it.
+> Sir Toby: Tell us, tell us. Tell us something about him.
+> Maria: Well, sir, sometimes he's a sort of puritan.
+> Sir Andrew: Oh, if I thought that, I'd beat him like a dog!
+> Sir Toby: What, for being a puritan? What's your fine reason, dear knight?
+> Sir Andrew: I haven't got a fine reason for it, but I've got a good enough reason.
+> Maria: The devil he's a puritan, or anything else for long, except a flatterer. He's an ass who puts on airs, and learns big speeches by heart, and spouts them by the yard. He's so pleased with himself, and so stuffed, he thinks, with wonderful qualities, that he firmly believes that everybody who looks at him loves him. That's the weakness that my revenge will work on.
+j|drink when a man's a-hungry|He's got the saying wrong. It ought to be "eat".
+j|break promise with him|Not turning up for a duel makes you the coward, not him.
+o|indignation|Anger.
+o|gull|Trick.
+o|nayword|A word that means "fool".
+t|common recreation|A joke for everybody.
+t|Possess us|Tell us.
+b|puritan|Puritans were very strict Protestants. They didn't like drinking, dancing, or theaters.
+o|exquisite|Very fine.
+o|time-pleaser|Somebody who flatters whoever's in power.
+o|affectioned|Full of airs.
+o|cons state without book|Learns important-sounding talk by heart.
+o|swarths|Great armfuls, like cut hay.
+j|all that look on him love him|It's exactly what Olivia said: "sick of self-love". Maria's just found the hook.
+@ 69-78
+> Sir Toby: What are you going to do?
+> Maria: I'm going to drop some mysterious love letters in his path. From the color of the beard, the shape of the leg, the way that he walks, and the look in his eye and on his forehead and his face, he'll recognize himself perfectly. My handwriting's very like my lady's, your niece's. If we find some old note, we can hardly tell which of us wrote it.
+> Sir Toby: Excellent! I smell a trick.
+> Sir Andrew: I've got it in my nose too.
+> Sir Toby: He'll think that the letters you drop come from my niece, and that she's in love with him.
+> Maria: My plan is certainly a horse of that color.
+> Sir Andrew: And your horse would now make him an ass.
+> Maria: Ass, I'm sure.
+> Sir Andrew: Oh, it'll be wonderful!
+> Maria: A royal game, I promise you. I know that my medicine will work on him. I'll hide you two, and the fool can make a third, where he'll find the letter. Watch what he makes of it. For tonight, go to bed and dream about it. Goodbye. (She goes.)
+o|obscure epistles|Mysterious letters.
+o|expressure|Expression.
+o|complexion|Looks, face.
+o|personated|Described.
+t|hands|Handwriting.
+j|a horse of that colour|We still say "a horse of a different color".
+j|Ass, I doubt not|She's saying "As" and "Ass" at once. She means Andrew.
+o|physic|Medicine.
+t|construction|The way that he understands it.
+t|the event|What happens, the result.
+?|Is it a kind joke?|It's meant as a cure: his vanity's a disease, and here comes the medicine. And he's asked for it. But remember that he's a servant with a job to lose, and that three people are going to hide and watch him. Keep an eye on whether you're still laughing.
+@ 79-87
+> Sir Toby: Good night, Queen of the Amazons.
+> Sir Andrew: I tell you, she's a good girl.
+> Sir Toby: She's a little hunting dog, a real purebred, and she adores me. What about that?
+> Sir Andrew: Somebody adored me once, too.
+> Sir Toby: Let's go to bed, knight. You'd better send for more money.
+> Sir Andrew: If I can't win your niece, I'll have lost a fortune.
+> Sir Toby: Send for money, knight. If you don't get her in the end, call me a horse with no tail.
+> Sir Andrew: If I don't, never trust me, take it how you like.
+> Sir Toby: Come on, come on, I'll go and warm up some wine. It's too late to go to bed now. Come on, knight, come on, knight. (They go.)
+b|Penthesilea|The queen of the Amazons, the women warriors of Greek stories. Maria's tiny, so it's a joke, and he means it as well.
+o|beagle|A small, clever hunting dog. It's a compliment.
+t|recover|Win.
+w|a foul way out|"In a terrible mess, out of pocket."
+o|cut|A horse with its tail cut off.
+o|burn some sack|Warm up some Spanish wine.
+j|'tis too late to go to bed now|He began the scene by proving that it was early.
+?|"I was adored once too"|Read that again. Andrew's a joke. He's stupid, he's a coward, he's being robbed, and nobody's ever told us one good thing about him. And then he says five words, and suddenly there's a whole life behind them. Who was she? Toby doesn't ask. He says, "Send for more money."
+EXPLAIN|Toby, Andrew and Feste are drinking and singing in the middle of the night. Malvolio comes down and tells them off, and he threatens to have them thrown out. Toby asks him whether he thinks that nobody's allowed to have fun, just because he's so good. When he's gone, Maria makes a plan. She'll write a love letter in Olivia's handwriting, and let him think that it's for him.
+== 2.4
+WHERE|a|The Duke’s palace.
+WHO|Orsino, "Cesario", and Feste, who's been lent to them for a song.
+WANT|Orsino wants to talk about love. Viola wants to tell him something, and she can't.
+BEFORE|It's the next day. He still hasn't taken no for an answer.
+@ 0-6
+> The Duke, Viola, Curio and others come in.
+> Orsino: Give me some music. Good morning, friends. Now, good Cesario, just that song, that old-fashioned song that we heard last night. I thought that it eased my feelings a lot, more than the light tunes and clever words that they write in these quick, silly times. Come on, just one verse.
+> Curio: The person who ought to sing it isn't here, my lord.
+> Orsino: Who was it?
+> Curio: Feste, the joker, my lord, a fool whom Lady Olivia's father was very fond of. He's somewhere in the house.
+> Orsino: Go and find him, and play the tune while we wait. (Curio goes. Music plays.) Come here, boy. If you ever fall in love, remember me when it hurts so sweetly. Because all true lovers are like me. They're restless and nervous about everything else, except the picture in their minds of the person they love. How do you like this tune?
+> Viola: It echoes in the very place where Love sits on his throne.
+o|antique|Old.
+t|airs|Tunes.
+o|recollected terms|Artificial, clever words.
+o|giddy-paced|Going around and around.
+o|jester|A fool.
+o|pangs|Pains.
+o|Unstaid and skittish|Restless and jumpy, like a young horse.
+t|motions|Feelings.
+j|Save in the constant image|He says that he's always changing, but he's faithful to the picture of her. A picture. Not to her.
+p|the seat|The heart.
+?|How does he know so little?|He's telling somebody who's desperately in love with him what love's like. "If you ever fall in love, boy, think of me." She certainly will.
+@ 7-16
+> Orsino: You talk like an expert. I'd bet my life that, young as you are, your eye's rested on some face that it loves. Hasn't it, boy?
+> Viola: A little, if you please.
+> Orsino: What kind of woman is she?
+> Viola: She looks like you.
+> Orsino: Then she isn't good enough for you. How old is she, really?
+> Viola: About your age, my lord.
+> Orsino: Too old, by heaven! A woman should always take a man who's older than she is. Then she'll fit him, like clothes that you've worn, and keep a steady place in his heart. Because, boy, however much we praise ourselves, our love's more changeable and shaky, more full of longing, and it wanders more, and it's sooner lost and worn out, than women's is.
+> Viola: I'm sure you're right, my lord.
+> Orsino: So let your love be younger than you, or your feelings won't hold. Because women are like roses. Once their lovely flower opens, it falls in the same hour.
+> Viola: And that's how they are. How sad that it's true! To die just when they become perfect!
+t|favour|Face. Then she uses it to mean "if you please", and also "like your face".
+o|stay'd|Rested.
+o|complexion|Looks, coloring, type.
+j|About your years, my lord|She's telling him, as plainly as she dares, and he's giving her advice about it.
+t|let still|"Always let."
+w|so wears she to him|"She gets to fit him, like a coat."
+t|sways|Rules, keeps balance.
+t|fancies|Loves.
+o|hold the bent|Stay strong, like a bow that's kept bent.
+o|display'd|Opened.
+j|than women's are|He says that women are more faithful than men. Remember it. He's going to say the opposite in about five minutes.
+@ 17-21
+> Curio comes back with Feste.
+> Orsino: Oh, fellow, come here, the song that we had last night. Listen to it, Cesario. It's old and simple. The women who spin and knit in the sun, and the carefree girls who make lace, sing it all the time. It tells the simple truth, and it plays with innocent love, like the good old days.
+> Feste: Are you ready, sir?
+> Orsino: Yes. Please sing. (Music.)
+> The song.
+o|spinsters|Women who spin thread.
+t|free|Carefree.
+b|weave their thread with bones|Lacemakers used little bobbins made of bone.
+t|silly sooth|Simple truth.
+o|dallies|Plays.
+o|chant|Sing.
+@ 22
+> Feste: (singing) "Come here, come here, death. Lay me in a coffin of sad cypress wood. Fly away, fly away, breath. I've been killed by a beautiful, cruel girl. Get my white shroud ready, all stuck with leaves of yew. No one so faithful ever died for love. Don't put one sweet flower on my black coffin. Don't let one friend come to greet my poor body, where they throw my bones. To save a thousand thousand sighs, bury me, oh, somewhere where no sad true lover will ever find my grave, to weep there!"
+b|cypress|A dark tree that grows in graveyards.
+o|shroud|The cloth that a dead body's wrapped in.
+b|yew|Another graveyard tree.
+o|slain|Killed.
+o|strown|Scattered.
+o|corpse|Dead body.
+j|fair cruel maid|Viola called Olivia "fair cruelty". This is how Orsino likes to see himself: murdered by love, and nobody at the funeral.
+?|Is Feste serious?|He sings it beautifully. But it's so gloomy that it's nearly a joke, and he may be teasing. "No flowers! No friends! Nobody must cry for me!" He's looked at Orsino, and he's sung him his own portrait.
+@ 23-28
+> Orsino: Here's something for your trouble.
+> Feste: It's no trouble, sir. I enjoy singing, sir.
+> Orsino: Then I'll pay you for your pleasure.
+> Feste: That's right, sir. You have to pay for pleasure, sooner or later.
+> Orsino: Now let me let you go.
+> Feste: May the god of sadness look after you! And may the tailor make your jacket out of silk that changes color, because your mind's a real opal. I'd like to send men as steady as you to sea, so that their business could be everywhere, and they could be going anywhere. That's how you make a good trip out of nothing. Goodbye. (He goes.)
+j|pains|"Trouble" and "hurts".
+o|taffeta|A thin silk that shines in different colors.
+o|opal|A stone that changes color when you move it.
+o|doublet|Jacket.
+j|men of such constancy|He's being sarcastic. He means "You change your mind every minute."
+j|leave to leave thee|"Allow me to tell you to go." It's very polite, for "Get out."
+?|What's Feste just done?|He's told a duke to his face that he can't stick to anything, and he's been paid for it. Then he's left before the duke works it out. Orsino's just spent ten minutes telling Cesario how constant he is.
+@ 29-31
+> Orsino: Everyone else can go. (Curio and the servants leave.) Cesario, go once more to that queen of cruelty. Tell her that my love's nobler than the whole world, and doesn't care how many acres of dirty land she's got. Tell her that I think as little of her riches and her rank as luck does, who gave them to her. What pulls my soul is the miracle, the queen of jewels, that nature's dressed her up in.
+> Viola: But what if she can't love you, sir?
+> Orsino: I won't take that for an answer.
+t|give place|Leave.
+o|sovereign cruelty|Queen of cruelty.
+t|parts|Gifts, like money and rank.
+o|giddily|Lightly.
+p|that miracle and queen of gems|Her beauty.
+o|pranks|Dresses up.
+@ 32-33
+> Viola: But you have to. Suppose that some lady, as there may be, has a pain in her heart for love of you that's as big as yours for Olivia. You can't love her. You tell her so. Doesn't she have to take that for an answer?
+> Orsino: No woman's body could stand the beating of a passion as strong as love gives my heart. No woman's heart's big enough to hold so much. They can't keep it in. Their love's only an appetite, not something deep down, just in the mouth. They get too full, and they feel sick, and they don't want it any more. But mine's as hungry as the sea, and it can swallow as much. Don't compare the love that a woman could have for me with what I feel for Olivia.
+o|pang|Sharp pain.
+o|bide|Stand, bear.
+o|retention|The power to hold something.
+o|motion of the liver|Real passion, from deep inside.
+o|palate|The taste in your mouth.
+o|surfeit, cloyment and revolt|Eating too much, getting sick of it, and throwing up.
+j|as hungry as the sea|In 1.1 he had some music, and he was tired of it in six lines.
+o|make no compare|Don't compare.
+?|Does he remember what he said?|A few minutes ago, men's love was "sooner lost and worn" than women's. Now women can't love at all. He isn't lying. He believes each thing while he says it. And the woman whose heart isn't big enough is standing right in front of him.
+@ 34-38
+> Viola: Yes, but I know...
+> Orsino: What do you know?
+> Viola: I know too well how much women can love men. Really, their hearts are as true as ours. My father had a daughter who loved a man, the way that perhaps, if I were a woman, I might love your lordship.
+> Orsino: And what's her story?
+> Viola: A blank, my lord. She never told her love. She let the secret eat at her pink cheeks, like a worm in a rosebud. She wasted away with thinking. And, pale and sick with sadness, she sat like a statue of Patience on a tomb, smiling at grief. Wasn't that really love? We men may say more, and swear more. But really we show more than we feel, because we always prove to be great at promises, and not much good at love.
+w|what love women to men may owe|"How much women can love men."
+o|damask|Pink, like a damask rose.
+p|a worm i' the bud|A worm that eats a rose from the inside, before it's opened.
+o|concealment|Keeping it secret.
+o|pined|Wasted away.
+b|green and yellow|The colors of somebody who's sick.
+p|like patience on a monument|A stone figure on a tomb, calm for ever.
+t|still|Always.
+j|Our shows are more than will|"We make a big show." She's looking right at him.
+?|Who's the daughter?|She's inventing a sister to tell him about herself. It's the most honest thing that anyone says in the play, and it's in disguise. And look at how different it is from his kind of love. No music, no flowers, no poems. A girl who says nothing, and smiles.
+@ 39-41
+> Orsino: But did your sister die of her love, my boy?
+> Viola: I'm all the daughters that my father's house has got, and all the brothers too. And yet I don't know. Sir, shall I go to this lady?
+> Orsino: Yes, that's what we were talking about. Go to her quickly. Give her this jewel. Say that my love can't step aside, or put up with a no. (They go.)
+j|all the brothers too|It's a riddle, and it's the exact truth, if Sebastian's dead. "And yet I know not": she's still hoping.
+t|the theme|The subject.
+o|denay|Denial, a no.
+?|Did something just happen?|He's stopped talking about himself. For the first time in the play he asks a question about somebody else, and he wants to know the answer: "But died thy sister?" She nearly gives it away, and she has to change the subject. And then he remembers Olivia. But something's moved.
+EXPLAIN|Orsino asks for a sad song, and gives "Cesario" advice about love. He says that no woman could love as much as he does. Viola tells him about her father's daughter, who loved a man and never told him. She's talking about herself, and he doesn't see it. But for once he's really listening. Then he sends her back to Olivia with a jewel.
+== 2.5
+WHERE|f|Olivia’s garden.
+WHO|Toby, Andrew and a servant called Fabian, who are hiding in a hedge. Malvolio, who thinks that he's alone.
+WANT|They want to see him fall for it.
+BEFORE|Maria's written the letter.
+@ 0-10
+> Sir Toby, Sir Andrew and Fabian come in.
+> Sir Toby: Come on, Signor Fabian.
+> Fabian: Don't worry, I'm coming. If I miss one crumb of this fun, boil me to death in sadness.
+> Sir Toby: Wouldn't you like to see that mean, nasty, sneaking dog publicly embarrassed?
+> Fabian: I'd be thrilled, man. You know that he got me into trouble with my lady about a bear fight here.
+> Sir Toby: To annoy him we'll have the bear again. And we'll make a fool of him till he's black and blue. Won't we, Sir Andrew?
+> Sir Andrew: If we don't, we don't deserve to live.
+> Sir Toby: Here comes the little villain.
+> Maria comes in.
+> Sir Toby: How are you, my Indian gold!
+> Maria: All three of you, get into the hedge! Malvolio's coming down this path. He's been over there in the sun for half an hour, practicing how to behave to his own shadow. Watch him, if you love a laugh, because I know that this letter's going to turn him into a staring idiot. Hide, for the joke's sake! (to the letter) You lie there. Here comes the trout, and we'll catch him by tickling. (She drops the letter and goes.)
+o|scruple|Tiny bit.
+o|melancholy|Sadness. It was supposed to be cold, so you couldn't boil in it.
+o|niggardly|Mean.
+o|sheep-biter|A dog that attacks sheep, so a sneak.
+o|exult|Be very happy.
+b|a bear-baiting|Dogs attacking a tied-up bear, for fun. Malvolio reported him. So everyone in this hedge has got a reason.
+b|metal of India|Gold.
+o|box-tree|A thick evergreen hedge.
+j|practising behaviour to his own shadow|He's bowing to his shadow. He doesn't need the letter. He's halfway there already.
+t|Close|Hide.
+b|caught with tickling|You really can catch a trout by putting your hand in the water and stroking its stomach.
+@ 11-23
+> Malvolio comes in.
+> Malvolio: It's only luck. Everything's luck. Maria once told me that my lady liked me. And I've heard her come close to saying it herself: that if she ever fell in love, it'd be with somebody like me. And besides, she treats me with more respect than anyone else who works for her. What should I think about that?
+> Sir Toby: What a conceited rascal!
+> Fabian: Oh, quiet! Thinking makes a fine turkey of him. Look at how he struts under his raised feathers!
+> Sir Andrew: By God, I could give that rascal such a beating!
+> Sir Toby: Quiet, I say.
+> Malvolio: To be Count Malvolio!
+> Sir Toby: Ah, rascal!
+> Sir Andrew: Shoot him, shoot him!
+> Sir Toby: Quiet, quiet!
+> Malvolio: It's happened before. The lady of the Strachy married the man who looked after the clothes.
+> Sir Andrew: Damn him, the Jezebel!
+> Fabian: Oh, quiet! Now he's deep in it. Look at how his imagination's puffing him up.
+o|affect|Like, love.
+t|fancy|Fall in love.
+t|uses|Treats.
+o|overweening|Conceited.
+p|turkey-cock|A male turkey spreads its tail and struts.
+o|jets|Struts.
+o|'Slight|By God's light, a swearword.
+j|To be Count Malvolio|There it is. He hasn't even seen the letter! Nobody's tricked him yet.
+b|the lady of the Strachy|unsure Some story about a grand lady who married a servant. Nobody knows who she was.
+j|Jezebel|A wicked queen in the Bible. Andrew's heard that it's a bad word, and he's got the wrong sex.
+t|blows him|Puffs him up.
+?|Who says "Peace"?|They take turns. One of them can't stand it and bursts out, and another one shushes him, and then he bursts out himself. On stage they're popping in and out of a hedge, right behind him. Count how many times he ought to have heard them.
+@ 24-35
+> Malvolio: After I've been married to her for three months, I'm sitting in my chair of state...
+> Sir Toby: Oh, give me a slingshot, to hit him in the eye!
+> Malvolio: Calling my officers around me, in my embroidered velvet robe. I've just come from a couch, where I've left Olivia sleeping...
+> Sir Toby: Fire and brimstone!
+> Fabian: Oh, quiet, quiet!
+> Malvolio: And then I put on a grand manner. I look around the room very seriously, and tell them that I know my place, and I wish that they knew theirs. I ask for my relative, Toby...
+> Sir Toby: Chains and handcuffs!
+> Fabian: Oh, quiet, quiet, quiet! Now, now.
+> Malvolio: Seven of my men jump up obediently, and go out to find him. I frown while I'm waiting. And perhaps I wind up my watch, or play with my... some expensive jewel. Toby comes up to me. He bows to me...
+> Sir Toby: Are we going to let this man live?
+> Fabian: Even if they use horses to drag a word out of us, quiet.
+> Malvolio: I hold out my hand to him like this, and I put out my friendly smile with a stern look of authority...
+t|state|A throne, a grand chair.
+o|stone-bow|A crossbow that shoots stones.
+o|branched|Embroidered with a pattern of branches.
+o|day-bed|A couch. He's just told us what he's been doing on it, in the daytime.
+w|the humour of state|"The mood of an important man."
+o|demure travel of regard|A serious look around the room.
+o|Bolts and shackles|Chains for prisoners.
+w|with an obedient start|"Jumping up to obey."
+b|my watch|Very few people had one. It's like saying "my private jet".
+j|play with my|He reaches for his steward's chain, and remembers that he won't be a steward any more.
+o|courtesies|Bows.
+w|drawn from us with cars|"Pulled out of us by horses and carts."
+o|austere|Stern.
+j|quenching my familiar smile|He's practicing not smiling.
+?|What does he dream about?|Not about Olivia. She's asleep in another room! He dreams about a robe, a chair, a watch, and seven servants. And most of all he dreams about Sir Toby having to bow to him. It's very funny, and it's very sad. He wants to be respected so badly.
+@ 36-46
+> Sir Toby: And doesn't Toby hit you in the mouth then?
+> Malvolio: Saying, "Cousin Toby, since my luck's given me your niece, let me have the right to say..."
+> Sir Toby: What, what?
+> Malvolio: "You must stop getting drunk."
+> Sir Toby: Get out, you scab!
+> Fabian: No, be patient, or we'll wreck our plan.
+> Malvolio: "And besides, you're wasting your precious time with a stupid knight..."
+> Sir Andrew: That's me, I promise you.
+> Malvolio: "Somebody called Sir Andrew..."
+> Sir Andrew: I knew that it was me. A lot of people call me stupid.
+> Malvolio: What have we got here? (He picks up the letter.)
+j|Cousin Toby|He's dropped the "Sir".
+o|prerogative|Special right.
+t|amend|Correct.
+o|sinews|Tendons, the strong parts that hold it together.
+j|I knew 'twas I|He's delighted that he got it right.
+?|Why does he pick it up?|It's just lying there on the path. He could have walked past. But five minutes of dreaming about being a count have got him ready for it. Maria knew that. She dropped the bait where he does his dreaming.
+@ 47-52
+> Fabian: Now the silly bird's near the trap.
+> Sir Toby: Oh, quiet! And may the spirit of moods tell him to read it out loud!
+> Malvolio: My God, this is my lady's handwriting. These are her very c's, her u's and her t's. And this is how she makes her big P's. It's her writing, without any question.
+> Sir Andrew: Her c's, her u's and her t's? Why's that?
+> Malvolio: (reading) "To the unknown man I love, this letter, and my good wishes." It's exactly how she talks! Excuse me, wax. Wait! And the picture on the seal's her Lucrece, which she always uses. It's my lady! Who can this be to?
+> Fabian: This'll get him, liver and all.
+o|gin|Trap.
+o|woodcock|A bird that's easy to catch, so a fool.
+j|her very c's, her u's and her t's|Say the letters out loud. "Cut" was slang for a woman's private parts, and then "makes her great P's". Malvolio has no idea what he's said.
+j|why that|Andrew asks, so that nobody in the audience can miss it.
+w|in contempt of question|"Without any question."
+j|By your leave, wax|He asks the seal for permission before he breaks it.
+b|her Lucrece|A Roman woman who stood for faithfulness. Olivia's got a picture of her on her ring.
+o|impressure|The picture pressed into the wax.
+@ 53-60
+> Malvolio: (reading) "Jove knows I love. But who? Lips, don't move. No man must know." "No man must know." What comes next? The rhythm's changed! "No man must know." What if this was you, Malvolio?
+> Sir Toby: Oh, go hang yourself, you badger!
+> Malvolio: (reading) "I can give orders to the one I adore. But silence, like the knife that Lucrece used, cuts my heart without drawing blood. M, O, A, I rules my life."
+> Fabian: What a fancy, silly puzzle!
+> Sir Toby: Excellent girl, I say.
+> Malvolio: "M, O, A, I rules my life." No, but first, let me see, let me see, let me see.
+> Fabian: What a dish of poison she's cooked for him!
+> Sir Toby: And look at how fast the hawk's flying after it!
+t|numbers|Rhythm of the poem.
+o|brock|Badger, a smelly animal.
+o|gore|Stab, or cover with blood.
+o|doth sway|Rules.
+o|fustian|Fancy and worthless, like cheap cloth.
+t|dressed|Prepared.
+o|staniel|A kind of small hawk, not a very good one.
+o|cheques|Turns to chase the wrong bird.
+@ 61-71:0
+> Malvolio: "I can give orders to the one I adore." Well, she can give me orders. I work for her. She's my lady. Why, that's clear to anyone with a normal brain. There's nothing in the way of that. And the end, what do those letters mean? If I could make them look like something about me! Slowly now... M, O, A, I...
+> Sir Toby: Oh, yes, work that out. He's lost the scent now.
+> Fabian: The old dog will bark when he finds it, all the same, even if it stinks like a fox.
+> Malvolio: M... Malvolio. M... why, that's how my name begins.
+> Fabian: Didn't I say that he'd work it out? This dog's excellent when the trail goes cold.
+> Malvolio: M... But then the next letter doesn't fit. It fails the test. A ought to follow, but O does.
+> Fabian: And "O!" is how it'll end, I hope.
+> Sir Toby: Yes, or I'll beat him with a stick till he shouts "O!"
+> Malvolio: And then "I" comes behind.
+> Fabian: Yes, and if you had any eye behind you, you might see more trouble at your heels than luck in front of you.
+> Malvolio: M, O, A, I. This puzzle isn't like the first one. And yet, if I squeezed it a little, it'd bend to me, because every one of these letters is in my name. Wait! Now there's some prose.
+w|any formal capacity|"Any normal brain."
+o|portend|Mean.
+p|a cold scent|Toby talks as if Malvolio were a hunting dog who's lost the smell.
+b|Sowter|A name for a clumsy hound.
+j|excellent at faults|A "fault" was a place where the trail broke. He's also excellent at making mistakes.
+w|no consonancy in the sequel|"What follows doesn't match."
+o|probation|Testing.
+o|cudgel|Beat with a stick.
+j|any eye behind you|"I" and "eye". And they're all right behind him.
+j|to crush this a little|He's going to make it fit, whatever it says. Does it remind you of anybody whom you know?
+w|M, O, A, I|unsure What does it mean? People have been trying to work it out for four hundred years, just like Malvolio. The best answer's probably that it doesn't mean anything. Maria just wanted to watch him sweat.
+@ 71:1-3
+> Malvolio: (reading) "If this falls into your hands, think. My birth puts me above you, but don't be afraid of greatness. Some people are born great, some achieve greatness, and some have greatness thrust upon them. Your fate's holding out its hands to you. Take it with your whole body and soul. And to get used to what you're likely to become, throw off your humble skin, and look like new. Argue with a relative. Be rude to the servants. Let your tongue ring with politics. Behave like nobody else. This is the advice of somebody who sighs for you. Remember who praised your yellow stockings, and wanted to see you always in crossed garters. Remember, I say. Go on, you're a made man, if you want to be. If not, let me see you still a steward, just one of the servants, and not good enough to touch Fortune's fingers. Goodbye. The one who'd like to change places with you, The Fortunate-Unhappy."
+t|revolve|Think about it. Some actors turn around on the spot.
+t|stars|Rank, the luck that you're born with.
+j|some have greatness thrust upon 'em|It's quoted everywhere as wise advice. It was written by a maid, as a joke, to make a fool of a butler.
+o|inure|Get used to.
+p|slough|The skin that a snake throws off.
+o|opposite|Hostile.
+o|surly|Rude.
+o|tang|Ring out.
+w|the trick of singularity|"The habit of being different."
+b|cross-gartered|Ribbons that went around your leg, crossed behind the knee, and tied in a bow. It was old-fashioned and silly.
+t|alter services|Change places: "I'd be your servant."
+?|Why's this letter so good?|It's written by somebody who knows him very well. It never says his name. It gives him a puzzle, so that he feels clever. And everything that it tells him to do is something that he wants to do already: be rude to Toby, look down on the servants, talk about politics. She's only giving him permission.
+@ 71:4-6
+> Malvolio: Daylight and open fields couldn't be clearer than this. It's plain. I'll be proud. I'll read books about politics. I'll put Sir Toby to shame. I'll get rid of my low friends. I'll be that man, down to the last detail. I'm not fooling myself, or letting my imagination run away with me, because everything points to this: my lady loves me. She did praise my yellow stockings lately. She did admire my leg in crossed garters. And here she shows that she loves me, and more or less orders me to dress the way that she likes. I thank my stars that I'm happy. I'll be cold and proud, in yellow stockings and crossed garters, as fast as I can put them on. Praise Jove and my stars! And there's a PS. (reading) "You must know who I am. If you accept my love, show it by smiling. Your smile looks so good on you. So whenever I'm there, always smile, my dear sweet, please." Jove, I thank you! I'll smile. I'll do everything that you want me to. (He goes.)
+o|champain|Open country.
+o|politic authors|Writers about politics.
+o|baffle|Put to shame.
+t|gross|Low, common.
+o|point-devise|Exactly, to the last detail.
+o|jade|Trick, run away with.
+o|excites to this|Points to this.
+o|injunction|Order.
+t|habits|Clothes.
+t|strange, stout|Cold and proud.
+o|postscript|A PS.
+t|entertainest|Accept.
+t|still smile|Always smile.
+j|I will smile|We've never seen him do it. In the theater he now tries, one muscle at a time, and it usually gets the biggest laugh of the night.
+t|I am happy|Lucky, fortunate.
+?|Did Olivia ever praise his stockings?|Maria's about to tell us. But look at how quickly he remembers it! The letter says that it happened, and so it did. We can all make ourselves remember something, if we want it badly enough.
+@ 72-88
+> Fabian: I wouldn't swap my share of this fun for a pension of thousands from the Shah of Persia.
+> Sir Toby: I could marry that girl for this trick.
+> Sir Andrew: So could I.
+> Sir Toby: And I wouldn't ask for any other dowry, except another joke like this one.
+> Sir Andrew: Nor would I.
+> Fabian: Here comes my noble fool-catcher.
+> Maria comes back.
+> Sir Toby: Do you want to put your foot on my neck?
+> Sir Andrew: Or on mine?
+> Sir Toby: Shall I bet my freedom at dice, and become your slave?
+> Sir Andrew: Yes, or shall I?
+> Sir Toby: Why, you've put him into such a dream that when it's over he's going to go mad.
+> Maria: But tell me the truth. Is it working on him?
+> Sir Toby: Like brandy on a midwife.
+> Maria: Then if you want to see how the joke turns out, watch what happens when he first goes up to my lady. He'll come to her in yellow stockings, and that's a color that she hates. And with crossed garters, a fashion that she can't stand. And he'll smile at her, which will fit her mood so badly now, when she's so given to sadness, that he's bound to make her despise him. If you want to see it, follow me.
+> Sir Toby: To the gates of hell, you brilliant devil of wit!
+> Sir Andrew: I'm coming too. (They go.)
+b|the Sophy|The Shah of Persia, who was famous for being rich.
+o|device|Trick.
+o|dowry|The money that a bride brings.
+o|gull-catcher|Fool-catcher.
+o|tray-trip|A dice game.
+o|bondslave|Slave.
+o|aqua-vitae|Strong alcohol, like brandy.
+o|midwife|A woman who helps at births. They were supposed to like a drink.
+o|abhors|Hates.
+o|detests|Hates.
+o|notable contempt|Something that everyone despises.
+b|Tartar|Tartarus, hell in Greek and Roman stories.
+j|So could I too|Andrew just repeats whatever Toby says. Read his lines in this part one after another.
+j|he must run mad|He says it as a joke. File it away.
+?|Are you still laughing?|Most people are, and you should be. It's one of the funniest scenes that Shakespeare ever wrote. But his mistake isn't really thinking that a lady could love a servant. She's in love with one right now. His mistake is thinking that it's him.
+EXPLAIN|Malvolio walks in the garden, dreaming out loud about being Count Malvolio and bossing Sir Toby around. Three people are hiding in the hedge, and they can hardly keep quiet. He finds Maria's letter. He thinks that Olivia wrote it, and that it's for him. It tells him to wear yellow stockings, be rude to everybody, and smile. Olivia hates yellow, and she's in mourning. He runs off to get dressed.
