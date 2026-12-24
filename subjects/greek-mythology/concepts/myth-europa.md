@@ -2,6 +2,7 @@
 id: myth-europa
 title: Europa and the white bull
 prereqs: [myth-zeus-hera]
+story: europa
 big: Zeus, disguised as a bull, carries a princess across the sea to Crete, where her son becomes a great king.
 recap: Zeus took the shape of a gentle white bull and carried the Phoenician princess Europa across the sea to Crete. Her sons included Minos, who became king there. The continent Europe shares her name.
 check:

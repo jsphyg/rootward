@@ -2,6 +2,7 @@
 id: myth-medea
 title: Medea wins the fleece
 prereqs: [myth-argo]
+story: medea
 big: Jason succeeds only because the king's daughter, a powerful sorceress, falls in love with him.
 recap: King Aeetes set Jason impossible tasks: plough with fire-breathing bulls and sow dragon's teeth. His daughter Medea gave Jason a protective ointment and advice, then put the guardian dragon to sleep so they could take the fleece and flee.
 check:

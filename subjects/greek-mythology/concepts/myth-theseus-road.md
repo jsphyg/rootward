@@ -2,6 +2,7 @@
 id: myth-theseus-road
 title: Theseus takes the dangerous road
 prereqs: [myth-hero]
+story: theseus-road
 big: On his way to claim his birthright, young Theseus beats a string of bandits at their own games.
 recap: Theseus lifted a rock to find his father's sword and sandals, then walked to Athens by land, defeating bandits including Procrustes, and was recognised by King Aegeus just in time to avoid being poisoned.
 check:

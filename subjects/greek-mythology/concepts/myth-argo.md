@@ -2,6 +2,7 @@
 id: myth-argo
 title: The voyage of the Argo
 prereqs: [myth-fleece]
+story: argo
 big: The Argonauts row past strange islands, rescue a tormented prophet and dash between crashing rocks.
 recap: On the way to Colchis the Argonauts lost Heracles, freed the prophet Phineus from the Harpies, and passed the Clashing Rocks by first sending a dove through.
 check:
