@@ -1,0 +1,162 @@
+== 1.1
+WHERE|a|Antechamber in Leontes’ palace.
+WHO|Two lords, being very polite. Camillo's from Sicilia, and Archidamus is from Bohemia.
+WANT|They're each trying to say something nicer than the other one.
+BEFORE|The King of Bohemia, Polixenes, has been staying with his oldest friend, Leontes, the King of Sicilia, for nine months.
+@ 0-4
+> Archidamus: Camillo, if you ever happen to visit Bohemia, for the same sort of reason that I'm here now, you'll see, like I've said, that there's a big difference between our Bohemia and your Sicilia.
+> Camillo: I think that the King of Sicilia means to visit Bohemia this coming summer. He owes him a visit.
+> Archidamus: We won't be able to entertain you as well, and we'll be embarrassed. But we'll make up for it by how much we love you. Because really...
+> Camillo: Oh, please...
+@ 5-7
+> Archidamus: Truly, I'm saying it because I know it. We can't be so magnificent... so rare... I don't know what to say. We'll give you something to drink that'll make you sleepy, so that you won't notice how bad we are at it. You may not be able to praise us, but at least you won't blame us.
+> Camillo: You're paying much too much for something that was given to you for free.
+> Archidamus: Believe me, I'm saying what I know, and what my honesty makes me say.
+@ 8-9
+> Camillo: Sicilia can't be too kind to Bohemia. They were brought up together when they were children, and a love took root between them then that's bound to put out branches now. Since they grew up, and became important, and had to be kings, and live apart, they haven't met themselves. But their messengers have, like kings, with gifts, and letters, and loving messages. So they've seemed to be together, though they were apart. They've shaken hands across a huge space, and hugged each other from opposite ends of the world. May heaven keep them loving each other!
+> Archidamus: I don't think that there's anything in the world, good or bad, that could change it. You've got such a comfort in your young prince, Mamillius. He's the most promising gentleman that I've ever noticed.
+@ 10-13
+> Camillo: I quite agree with you about what we can hope from him. He's a fine child. He really is like medicine for people, and he makes old hearts young. People who were on crutches before he was born still want to live, so that they can see him grow up.
+> Archidamus: Would they be happy to die otherwise?
+> Camillo: Yes, if they hadn't got any other excuse for wanting to live.
+> Archidamus: If the king didn't have a son, they'd want to live, on crutches, until he had one.
+== 1.2
+WHERE|a|A room of state in the same.
+WHO|King Leontes, his pregnant wife Hermione, their little boy Mamillius, and his best friend Polixenes. Camillo's there too.
+WANT|Polixenes wants to go home. Leontes wants him to stay.
+BEFORE|He's been there for nine months, and it's been lovely.
+@ 0-4
+> Polixenes: The moon's changed nine times since I left my throne empty. I could take as long as that again, my brother, to thank you, and I'd still go away in debt for ever. So I'm like a zero, that's worth a lot in the right place. I'll add one "thank you" to the end, and it'll multiply all the thousands that have gone before it.
+> Leontes: Don't thank me yet. Do it when you leave.
+> Polixenes: Sir, that's tomorrow. I'm worried about what might happen, or what might be growing, while I'm away. I hope that no nasty winds are blowing at home, to make me say, "I was right to worry." Besides, I've stayed long enough to tire you out.
+> Leontes: I'm tougher than anything that you can do to me, brother.
+@ 5-9
+> Polixenes: I can't stay any longer.
+> Leontes: One more week.
+> Polixenes: Really, tomorrow.
+> Leontes: Then let's split the difference, and I won't take no for an answer.
+> Polixenes: Please don't push me like that. There isn't anybody in the world, nobody, nobody, who could win me over as fast as you could. And you would now, if you needed it, even if I needed to say no. But my own business is really dragging me home. If you stopped me, because you love me, it'd be like a whip to me. And if I stay, I'm an expense to you, and a trouble. To save us both from that, goodbye, my brother.
+@ 10-15
+> Leontes: Can't you talk, my queen? Say something.
+> Hermione: Sir, I'd meant to keep quiet until you'd got him to swear that he wasn't staying. You're asking him too coldly, sir. Tell him that you're sure that all's well in Bohemia. We had good news from there yesterday. Say that to him, and you've knocked down his best defense.
+> Leontes: Well said, Hermione.
+> Hermione: If he said that he was longing to see his son, that'd be a strong reason. But let him say so, then, and let him go. Let him swear it, and he won't stay. We'll beat him out of here with our spinning sticks. (To Polixenes) But I'll take a chance, and borrow you for one more week. When you have my husband in Bohemia, I'll give him permission to stay a month longer than he planned. And yet, honestly, Leontes, I don't love you one tick of the clock less than any lady loves her husband. You'll stay?
+> Polixenes: No, madam.
+> Hermione: No, but you will?
+@ 16-19
+> Polixenes: I can't, truly.
+> Hermione: "Truly!" You're putting me off with floppy little oaths. But even if you swore hard enough to knock the stars out of the sky, I'd still say, "Sir, you're not going." Truly, you won't go. A lady's "truly" is as strong as a lord's. Do you still want to go? If you make me keep you as a prisoner, and not as a guest, you can pay your bill when you leave, and save your thank-yous. What do you say? Are you my prisoner, or my guest? By that terrible "truly" of yours, you'll be one or the other.
+> Polixenes: Your guest, then, madam. If I was your prisoner, it'd mean that I'd offended you, and it's harder for me to do that than it is for you to punish me.
+> Hermione: Then I'm not your jailer, but your kind hostess. Come on, I want to ask you about the tricks that my husband and you got up to when you were boys. You were pretty little lords then?
+@ 20-24
+> Polixenes: Lovely queen, we were two boys who thought that there was nothing ahead of us except another day tomorrow just like today, and that we'd be boys for ever.
+> Hermione: Wasn't my husband the naughtier one?
+> Polixenes: We were like twin lambs, jumping around in the sun, and bleating at each other. We swapped innocence for innocence. We didn't know how to do wrong, and we never dreamed that anybody did. If we'd gone on living like that, and our weak spirits had never been stirred up by stronger blood, we could have said to heaven, boldly, "Not guilty," except for the sin that everybody's born with.
+> Hermione: So I gather that you've slipped up since.
+> Polixenes: Oh, my most holy lady! Since then we've been tempted. Because in those days, before we had our feathers, my wife was a girl, and your precious self hadn't yet caught the eye of my young friend.
+@ 25-30
+> Hermione: Heaven help us! Don't finish that, or you'll be saying that your queen and I are devils. But go on. We'll answer for whatever wrong we've made you do, if you did it first with us, and kept on doing it with us, and never slipped up with anybody but us.
+> Leontes: Have you won him over yet?
+> Hermione: He'll stay, my lord.
+> Leontes: He wouldn't when I asked him. Hermione, my dearest, you've never said anything better.
+> Hermione: Never?
+> Leontes: Never, except once.
+@ 31-33
+> Hermione: What! Have I said something good twice? When was the last time? Please, tell me. Stuff us with praise, and make us as fat as pets. If one good deed dies, and nobody mentions it, it kills a thousand that were waiting to come after it. Praise is what we work for. You can ride us a hundred miles with one soft kiss, before you'd get us across a field with a spur. But to the point. My last good deed was getting him to stay. What was my first one? It's got an older sister, or I've misunderstood you. Oh, I hope that her name's Grace! But I said something good once before. When? No, tell me, I'm longing to know.
+> Leontes: Why, that was when three sour months had dragged themselves to death before I could make you open your white hand, and promise to be my love. Then you said, "I'm yours for ever."
+> Hermione: That really is grace. Why, look, I've said something good twice. The first one won me a royal husband for ever, and the other one won me a friend for a while. (She gives her hand to Polixenes.)
+@ 34
+> Leontes: (To himself) Too hot, too hot! If you mix friendship too far, you're mixing bodies. My heart's shaking. It's dancing, but not for joy, not joy. You can be friendly to a guest with an innocent face. It can be because you're warm, and generous, and good-hearted, and it can look good on you. It can, I admit. But to be stroking palms, and pinching fingers, like they are now, and smiling as if they'd practiced it in a mirror, and then sighing, like a horn when a deer's dying... Oh, that's a kind of friendliness that my heart doesn't like, and nor does my forehead! Mamillius, are you my boy?
+@ 35-38
+> Mamillius: Yes, my good lord.
+> Leontes: Really! Why, that's my fine fellow. What, have you got dirt on your nose? They say that it's a copy of mine. Come here, captain, we've got to be neat. Not neat, clean, captain. Because the bull, and the cow, and the calf are all called "neat". (Watching Hermione and Polixenes) Still playing the piano on his palm! Well, you naughty calf! Are you my calf?
+> Mamillius: Yes, if you want, my lord.
+> Leontes: You'd need a hairy head, and the horns that I've got, to be just like me. But they say that we're nearly as like each other as eggs. Women say so, and they'll say anything. But if they were as false as cloth that's been dyed too often, or as wind, or water, or as false as dice that a cheat wants, who can't tell what's mine from what's his, it'd still be true that this boy was like me. Come on, sir page, look at me with your sky-blue eye. Sweet rascal! Dearest! A bit of my own flesh! Can your mother...? Is it possible...? Passion, you stab right to the center! You make things possible that nobody thought were. You talk to dreams... How can this be? You work with what isn't real, and you're friends with nothing. So then it's very easy to believe that you could join up with something. And you do, and more than you should, and I can feel it, and it's poisoning my brain, and making my forehead hard.
+@ 39-45
+> Polixenes: What's the matter with Sicilia?
+> Hermione: He seems a bit upset.
+> Polixenes: What is it, my lord? Are you all right? How are you, dearest brother?
+> Hermione: You look as if you've got something terrible on your mind. Are you angry, my lord?
+> Leontes: No, honestly. Sometimes our nature lets everybody see how silly and soft it is, and people with harder hearts laugh at it! I was looking at my boy's face, and I thought that I'd gone back twenty-three years, and I saw myself before I had trousers, in my green velvet coat, with my dagger tied up in case it bit me, because a pretty thing can be dangerous. I thought how like this seed I was then, this pea pod, this gentleman. My honest friend, would you let somebody cheat you?
+> Mamillius: No, my lord, I'd fight.
+> Leontes: You would! Why, good luck to you! My brother, are you as fond of your young prince as we seem to be of ours?
+@ 46-49:2
+> Polixenes: When I'm at home, sir, he's all that I do, and laugh about, and think about. One minute he's my sworn friend, and the next he's my enemy. He's my hanger-on, my soldier, my politician, everything. He makes a day in July as short as one in December, and he's so childish, in so many ways, that he cures me of thoughts that would thicken my blood.
+> Leontes: This young man has got the same job with me. The two of us are going for a walk, my lord, and we'll leave you to more serious things. Hermione, show how much you love me in how you welcome our brother. Let the best things in Sicily be cheap for him. Next to you, and my young wanderer, he's the closest to my heart.
+> Hermione: If you want us, we'll be in the garden. Shall we wait for you there?
+> Leontes: Do whatever you like. I'll find you, as long as you're under the sky. (To himself) I'm fishing now, though you don't see how I'm letting out the line.
+@ 49:3-28
+> Leontes: Go on, go on! Look at how she holds her beak up to him! And takes his arm, as boldly as a wife with a husband who lets her! (They've gone out.) Gone already! Deep in it, up to the knees, up to the ears, I'm a man with horns! Go and play, boy, play. Your mother's playing, and I'm playing too, but it's such a shameful part that they'll hiss me into my grave. Contempt and shouting will be my funeral bell. Go and play, boy, play. There've been men whose wives cheated before now, unless I'm very wrong. And there's many a man, right now, while I'm saying this, who's holding his wife by the arm, and doesn't think that somebody's been in his pond while he was away, and fished in it, his next-door neighbor, Sir Smile. No, it's some comfort that other men have gates, and that those gates get opened, like mine, when they don't want it. If every man whose wife was unfaithful gave up hope, a tenth of the men in the world would hang themselves. There's no medicine for it. It's a dirty planet, and it strikes wherever it's in charge. And it's powerful, I'm sure of that, from east, west, north and south. So that's it, you can't put a wall around a belly. It'll let the enemy in and out, with all his bags. Thousands of us have got the disease, and can't feel it. Well, boy!
+@ 50-58
+> Mamillius: They say that I'm like you.
+> Leontes: Why, that's some comfort. Is that Camillo there?
+> Camillo: Yes, my good lord.
+> Leontes: Go and play, Mamillius. You're an honest man. (Mamillius goes.) Camillo, this great gentleman's going to stay longer.
+> Camillo: You had a lot of trouble to make his anchor hold. Whenever you threw it out, it came back up.
+> Leontes: Did you notice that?
+> Camillo: He wouldn't stay when you asked him. He said that his business was too important.
+> Leontes: You saw that? (To himself) They know about me already. They're whispering, and muttering, "The King of Sicilia's a you-know-what." It's gone a long way when I'm the last to taste it. (To Camillo) Why did he stay, Camillo?
+> Camillo: Because the good queen begged him.
+@ 59-65
+> Leontes: Because the queen did, all right. "Good" ought to be the word, but the way that it is, it isn't. Did anybody work it out except a clever head like yours? You soak things up. You take in more than ordinary blockheads do. It hasn't been noticed, has it, except by the sharper ones? By a few people with extraordinary brains? The lower tables are blind to it, perhaps? Tell me.
+> Camillo: To what, my lord? I think that most people understand that Bohemia's staying here longer.
+> Leontes: Ha!
+> Camillo: Staying here longer.
+> Leontes: Yes, but why?
+> Camillo: To satisfy your Highness, and because our kind lady begged him.
+> Leontes: Satisfy! What your lady begged for! Satisfy! That's enough. Camillo, I've trusted you with everything that's closest to my heart, as well as my private business. You've cleaned out my heart, like a priest, and I've gone away from you a better man. But we've been wrong about how honest you are. We've been wrong about what looks like honesty.
+@ 66-69
+> Camillo: God forbid, my lord!
+> Leontes: To put it plainly, you aren't honest. Or if you're inclined to be, you're a coward, who cuts honesty's legs from behind, so that it can't go where it ought to. Or else you're a servant that I've trusted completely, and you're careless about it. Or else you're a fool, who sees the game being played to the end, and the big money being won, and thinks that it's all a joke.
+> Camillo: My kind lord, I may be careless, and foolish, and frightened. No man's so free of any of those that his carelessness, and foolishness, and fear don't show themselves sometimes, among all the endless things that happen in the world. If I was ever careless on purpose in your business, my lord, it was because I was foolish. If I ever worked hard at playing the fool, it was because I was careless, and I hadn't thought about where it would end. If I was ever scared to do something, because I didn't know how it'd turn out, when it was crying out to be done, that's a fear that often gets into the wisest people. Those are the sort of weaknesses, my lord, that honest men are never free of. But please, your Grace, be plainer with me. Show me what I've done wrong, so that I can see its face. Then if I say that it isn't mine, it isn't.
+> Leontes: Haven't you seen, Camillo (but there's no doubt about it, you have, or your eye's thicker than a cheated husband's horn), or heard (because people can't keep quiet about something so plain to see), or thought (because if a man doesn't think it, he can't be thinking at all), that my wife's slippery? You'll have to admit it, or you'll have to say, without any shame, that you haven't got eyes, or ears, or a thought in your head. So say that my wife's a horse that anybody can ride, and that she deserves a name as dirty as any farm girl's who does it before she's married. Say it, and prove it.
+@ 70-71
+> Camillo: I wouldn't stand by and hear anybody blacken my lady the queen like that without paying him back right away. A curse on my heart, you never said anything that suited you less than this. To say it again would be a sin as deep as the one that you're talking about, even if it was true.
+> Leontes: Is whispering nothing? Is leaning cheek against cheek? Is touching noses? Is kissing with the inside of your lip? Is stopping in the middle of a laugh to sigh? (That's a sure sign that a woman's breaking her promise.) Is putting one foot on another? Hiding in corners? Wishing that clocks would go faster? That hours were minutes, and noon was midnight? That everybody's eyes were blind except theirs, only theirs, so that they could be wicked and nobody would see? Is that nothing? Why, then the world, and everything in it, is nothing. The sky that covers it is nothing. Bohemia's nothing. My wife's nothing. And there's nothing in any of these nothings, if this is nothing.
+@ 72-75
+> Camillo: My good lord, get yourself cured of this sick idea, and soon, because it's very dangerous.
+> Leontes: Say that it is. It's true.
+> Camillo: No, no, my lord.
+> Leontes: It is. You're lying, you're lying! I say that you're lying, Camillo, and I hate you! I say that you're a stupid lout, a slave with no brain, or else one of those people who hang around in the middle, and can see good and evil with the same eyes, and lean toward both. If my wife's liver was as sick as her life is, she wouldn't live for an hour.
+@ 76-79
+> Camillo: Who's made her sick?
+> Leontes: Why, the man who wears her like a medal around his neck, Bohemia. And if I had loyal servants around me, who kept as sharp an eye on my honor as they do on what they can get, they'd do something that'd stop it being done any more. Yes, and you're his wine waiter. I took you from a low bench, and lifted you up to be important, and you can see, as plainly as heaven sees earth, and earth sees heaven, how I'm being hurt. You could put some spice in a cup, that'd close my enemy's eyes for ever. That drink would be like medicine to me.
+> Camillo: Sir, my lord, I could do it, and not with some rushed poison, but with a slow little drink that wouldn't work as violently as poison does. But I can't believe that there's this crack in my great lady, who's so honorable. I've loved you...
+> Leontes: If you doubt it, go and rot! Do you think that I'm so muddled, and so upset, that I'd choose this torture for myself? That I'd dirty my own white sheets, that let me sleep when they're clean, and are all spikes, and thorns, and nettles, and wasps' stings when they're stained? That I'd bring shame on my son the prince's blood, who I do think is mine, and who I love as mine, without a good reason for it? Would I do that? Could anybody go so far wrong?
+@ 80-85
+> Camillo: I've got to believe you, sir. I do, and I'll finish off Bohemia for it. But only if, when he's gone, your Highness will take your queen back, just like she was at first, for your son's sake, if nothing else, and to stop people's tongues doing any harm in the courts and kingdoms that know you, and are your friends.
+> Leontes: You're telling me to do just what I'd already decided. I won't put any stain on her honor, none.
+> Camillo: Then go, my lord, and be with Bohemia, and your queen, with a face as clear as friendship wears at a party. I pour his wine. If I give him anything good to drink, don't call me your servant.
+> Leontes: That's everything. Do it, and you've got half my heart. If you don't, you'll split your own.
+> Camillo: I'll do it, my lord.
+> Leontes: I'll look friendly, like you've told me to.
+@ 86-91
+> Camillo: Oh, the poor lady! But what about me, what am I going to do? I've got to poison good Polixenes. And my reason for doing it is that I'm obeying a master who's at war with himself, and wants everybody who belongs to him to be at war too. If I do it, I'll be promoted. If I could find thousands of people who'd killed a holy king, and done well after it, I still wouldn't do it. But there isn't one, not on brass, or stone, or paper. So let even wickedness swear that it won't do it. I've got to leave the court. If I do it, or if I don't, I'm sure to break my neck. Lucky star, take charge now! Here comes Bohemia.
+> Polixenes: This is strange. I think that people are starting to go cold on me here. He won't speak? Good day, Camillo.
+> Camillo: Hello, most royal sir!
+> Polixenes: What's the news at court?
+> Camillo: Nothing special, my lord.
+@ 92-97
+> Polixenes: The king looks as if he's lost some part of his country that he loves like himself. I've just met him, and said the usual polite things. And he looked the other way, and turned down his lip as if he despised me, and hurried off. So I'm left wondering what's going on that's changed his manners like that.
+> Camillo: I don't dare to know, my lord.
+> Polixenes: What! You don't dare! You mean that you don't. Do you know, and you don't dare to tell me? Make me understand. It must be that. You've got to know what you know, and you can't say that you don't dare. Good Camillo, your face has changed, and it's like a mirror that shows me that mine's changed too. I must have something to do with this, if I'm changing with it.
+> Camillo: There's a sickness that's upsetting some of us, but I can't tell you what it's called. And we caught it from you, and you're still well.
+> Polixenes: What! Caught it from me! Don't say that I've got eyes like a monster's. I've looked at thousands of people who've done better because of it, and I've never killed anybody like that. Camillo, you're certainly a gentleman, and what's more, you've read a lot, and that does as much for a gentleman as his family's name does. I'm begging you, if you know anything that I ought to know, don't lock it up, and pretend that you don't.
+> Camillo: I can't answer.
+@ 98-106
+> Polixenes: A sickness that you've caught from me, and I'm well! I've got to have an answer. Do you hear me, Camillo? I'm ordering you, by everything that an honorable man owes, and this isn't the least of it, tell me what harm you think is creeping toward me. How far off is it, and how near? How can I stop it, if I can? If I can't, what's the best way to bear it?
+> Camillo: Sir, I'll tell you, because you're asking me on my honor, and I think that you're honorable. So listen to my advice, and you've got to follow it as fast as I can say it, or both of us can shout, "We're finished," and so good night!
+> Polixenes: Go on, good Camillo.
+> Camillo: He's chosen me to murder you.
+> Polixenes: Who has, Camillo?
+> Camillo: The king.
+> Polixenes: What for?
+> Camillo: He thinks, no, he swears, as sure as if he'd seen it, or pushed you into it himself, that you've touched his queen in a way that isn't allowed.
+> Polixenes: Oh, then let my best blood turn into poisoned jelly, and let my name be tied to the man's who betrayed Jesus! Let my good name turn into a stink that even the dullest nose will notice wherever I go, and let people run from me, and hate me worse than the worst sickness that anybody ever heard of, or read about!
+@ 107-109
+> Camillo: You can swear that he's wrong by every single star in heaven, and all their power. You might as well tell the sea not to obey the moon, as try to swear away, or argue away, this crazy building of his. It's standing on what he believes, and it'll stand for as long as his body does.
+> Polixenes: How could that have started?
+> Camillo: I don't know. But I'm sure that it's safer to get away from it than to ask how it was born. So if you dare to trust that I'm honest, and you'll have me with you to prove it, leave tonight! I'll whisper to your people, and I'll get them out of the city, two or three at a time, through different back gates. As for me, I'll put my life in your service. By telling you this I've lost what I had here. Don't wait. By my parents' honor, I've told you the truth. If you try to prove it, I don't dare to stay for that. And you won't be any safer than a man who's been sentenced by the king's own mouth, who's sworn that he'll be killed.
+@ 110-111
+> Polixenes: I do believe you. I saw his heart in his face. Give me your hand. Guide me, and you'll always have a place next to me. My ships are ready, and my people were expecting me to leave two days ago. He's jealous over someone precious. She's so rare that it's got to be great. He's so powerful that it's got to be violent. And he thinks that he's been shamed by a man who always said that he loved him, so his revenge is going to be even more bitter. Fear's hanging over me. Let speed be my friend, and comfort the kind queen, who's part of what he's thinking about, but hasn't got any part in what he wrongly suspects! Come on, Camillo. If you get my life out of here, I'll respect you like a father. Let's go.
+> Camillo: I'm in charge of the keys to all the back gates. Please, your Highness, use the time that we've got. Come on, sir, let's go.

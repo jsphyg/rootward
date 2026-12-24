@@ -1,0 +1,496 @@
+== 1.1
+WHERE|a|Antechamber in Leontes’ palace.
+WHO|Two lords, being very polite. Camillo's from Sicilia, and Archidamus is from Bohemia.
+WANT|They're each trying to say something nicer than the other one.
+BEFORE|The King of Bohemia, Polixenes, has been staying with his oldest friend, Leontes, the King of Sicilia, for nine months.
+@ 0-4
+> Archidamus: Camillo, if you ever happen to visit Bohemia, for the same sort of reason that I'm here now, you'll see, like I've said, that there's a big difference between our Bohemia and your Sicilia.
+> Camillo: I think that the King of Sicilia means to visit Bohemia this coming summer. He owes him a visit.
+> Archidamus: We won't be able to entertain you as well, and we'll be embarrassed. But we'll make up for it by how much we love you. Because really...
+> Camillo: Oh, please...
+o|like occasion|Same sort of reason.
+o|on foot|Going on.
+b|Bohemia|In real life it's in the middle of Europe, about where the Czech Republic is now. Sicilia's Sicily, the big island south of Italy.
+o|visitation|Visit.
+o|entertainment|Welcome.
+o|justified|Forgiven.
+@ 5-7
+> Archidamus: Truly, I'm saying it because I know it. We can't be so magnificent... so rare... I don't know what to say. We'll give you something to drink that'll make you sleepy, so that you won't notice how bad we are at it. You may not be able to praise us, but at least you won't blame us.
+> Camillo: You're paying much too much for something that was given to you for free.
+> Archidamus: Believe me, I'm saying what I know, and what my honesty makes me say.
+o|Verily|Truly.
+j|I know not what to say|He's trying so hard to be polite that he gets stuck in the middle of his own sentence.
+o|unintelligent|Not knowing about.
+o|dear|Much.
+o|utterance|Speaking.
+@ 8-9
+> Camillo: Sicilia can't be too kind to Bohemia. They were brought up together when they were children, and a love took root between them then that's bound to put out branches now. Since they grew up, and became important, and had to be kings, and live apart, they haven't met themselves. But their messengers have, like kings, with gifts, and letters, and loving messages. So they've seemed to be together, though they were apart. They've shaken hands across a huge space, and hugged each other from opposite ends of the world. May heaven keep them loving each other!
+> Archidamus: I don't think that there's anything in the world, good or bad, that could change it. You've got such a comfort in your young prince, Mamillius. He's the most promising gentleman that I've ever noticed.
+b|Sicilia|He means the king of it. Kings got called by the name of their country.
+p|rooted|Their friendship's like a tree. It started when they were little.
+j|branch|It means "grow". It can also mean "split into two". He only means the nice one.
+o|dignities|Important positions.
+o|society|Being together.
+o|attorneyed|Done by somebody else for them.
+o|interchange|Swapping.
+o|embassies|Messages.
+o|a vast|A huge space.
+o|malice|Hate.
+o|unspeakable|So good that you can't describe it.
+b|Mamillius|You say it "ma-MILL-ee-us". He's about seven.
+o|promise|Hope for the future.
+o|note|Notice.
+?|Why start with two polite men?|Nothing happens. They say how much the two kings love each other, and that nothing in the world could change it. When somebody in a play says that nothing can go wrong, you should hold on to your hat. It's like the first five minutes of a scary film, where everybody's having a picnic. Notice that they both talk about the little boy, too.
+@ 10-13
+> Camillo: I quite agree with you about what we can hope from him. He's a fine child. He really is like medicine for people, and he makes old hearts young. People who were on crutches before he was born still want to live, so that they can see him grow up.
+> Archidamus: Would they be happy to die otherwise?
+> Camillo: Yes, if they hadn't got any other excuse for wanting to live.
+> Archidamus: If the king didn't have a son, they'd want to live, on crutches, until he had one.
+o|gallant|Fine.
+p|physics the subject|He's like medicine for the people.
+o|crutches|Sticks for people who can't walk well.
+o|ere|Before.
+j|Would they else be content to die|"So the rest of them would be happy to drop dead?" He's caught him being a bit too grand.
+?|What's that about crutches?|He says that even old people with sticks want to stay alive, so that they can see the little prince grow up. And his friend says, "What if they hadn't got a prince?" "They'd want to live until they did." It's a silly little joke. But look at what they've told you. The whole country's hopes are on one small boy.
+EXPLAIN|Two lords tell each other how wonderful everything is. Their kings, Leontes and Polixenes, have been best friends since they were boys, and nothing could ever spoil it. And the little prince, Mamillius, makes everybody happy just by being there.
+== 1.2
+WHERE|a|A room of state in the same.
+WHO|King Leontes, his pregnant wife Hermione, their little boy Mamillius, and his best friend Polixenes. Camillo's there too.
+WANT|Polixenes wants to go home. Leontes wants him to stay.
+BEFORE|He's been there for nine months, and it's been lovely.
+@ 0-4
+> Polixenes: The moon's changed nine times since I left my throne empty. I could take as long as that again, my brother, to thank you, and I'd still go away in debt for ever. So I'm like a zero, that's worth a lot in the right place. I'll add one "thank you" to the end, and it'll multiply all the thousands that have gone before it.
+> Leontes: Don't thank me yet. Do it when you leave.
+> Polixenes: Sir, that's tomorrow. I'm worried about what might happen, or what might be growing, while I'm away. I hope that no nasty winds are blowing at home, to make me say, "I was right to worry." Besides, I've stayed long enough to tire you out.
+> Leontes: I'm tougher than anything that you can do to me, brother.
+p|the watery star|The moon. It pulls the tides. So he's saying nine months.
+b|Nine changes|He's been here for nine months. Hermione's about to have a baby. He says it quite innocently.
+o|burthen|Weight. Somebody sitting on it.
+o|perpetuity|For ever.
+o|cipher|Zero.
+o|moe|More.
+o|Stay|Wait.
+o|breed|Grow.
+o|sneaping|Biting, cold.
+w|This is put forth too truly|"I was right to be worried."
+o|put us to’t|Test me.
+?|What does he say that he shouldn't?|He says thank you, nicely. But listen to the words. Nine months. Burden. Filled up. Standing there next to him is a woman who's nine months pregnant. He doesn't notice. It's just bad luck. But if you were the sort of husband who was looking for something, it's all in his first line.
+@ 5-9
+> Polixenes: I can't stay any longer.
+> Leontes: One more week.
+> Polixenes: Really, tomorrow.
+> Leontes: Then let's split the difference, and I won't take no for an answer.
+> Polixenes: Please don't push me like that. There isn't anybody in the world, nobody, nobody, who could win me over as fast as you could. And you would now, if you needed it, even if I needed to say no. But my own business is really dragging me home. If you stopped me, because you love me, it'd be like a whip to me. And if I stay, I'm an expense to you, and a trouble. To save us both from that, goodbye, my brother.
+o|seven-night|Week.
+o|sooth|Truly.
+o|part the time|Split the difference.
+o|gainsaying|Arguing, saying no.
+o|Press|Push.
+o|needful|Necessary.
+o|charge|Expense.
+@ 10-15
+> Leontes: Can't you talk, my queen? Say something.
+> Hermione: Sir, I'd meant to keep quiet until you'd got him to swear that he wasn't staying. You're asking him too coldly, sir. Tell him that you're sure that all's well in Bohemia. We had good news from there yesterday. Say that to him, and you've knocked down his best defense.
+> Leontes: Well said, Hermione.
+> Hermione: If he said that he was longing to see his son, that'd be a strong reason. But let him say so, then, and let him go. Let him swear it, and he won't stay. We'll beat him out of here with our spinning sticks. (To Polixenes) But I'll take a chance, and borrow you for one more week. When you have my husband in Bohemia, I'll give him permission to stay a month longer than he planned. And yet, honestly, Leontes, I don't love you one tick of the clock less than any lady loves her husband. You'll stay?
+> Polixenes: No, madam.
+> Hermione: No, but you will?
+w|Tongue-tied, our queen|"Haven't you got anything to say?" He asks her to do it. Don't forget that.
+o|Charge him|Order him, beg him.
+o|satisfaction|Good news.
+o|ward|Way of defending yourself with a sword.
+o|thwack|Hit.
+o|distaffs|Sticks for spinning wool. It was women's work.
+o|adventure|Risk.
+o|commission|Permission.
+o|let him|Let him stay.
+o|gest|Date. It was a stop on a king's journey.
+o|Prefix’d|Fixed earlier.
+o|good deed|Truly.
+p|a jar o’ the clock|One tick.
+j|You’ll stay|She doesn't even stop for breath.
+?|Whose idea was this?|He's asked his friend to stay, and his friend's said no. So he turns to his wife. "Can't you say something?" She was sitting there quietly. He's told her to be charming. In about five minutes he's going to hate her for being charming. It's really important that you know that it was his idea.
+?|Who's she laughing at?|She says that if he misses his little boy, he should say so, and they'd let him go. They'd chase him home with their knitting. She's worked out that a man who's got a proper reason gives it straight away. He's only being polite. So she keeps knocking his excuses over until he hasn't got any left.
+?|What's she like?|She's quick, and she's funny, and she's completely sure of herself. She teases both of them. She says that she loves her husband, and she says it right in the middle, to him, so that nobody could get the wrong idea. This is a happy woman, who's about to have a baby, being nice to her husband's best friend, because he asked her to. Keep that picture.
+@ 16-19
+> Polixenes: I can't, truly.
+> Hermione: "Truly!" You're putting me off with floppy little oaths. But even if you swore hard enough to knock the stars out of the sky, I'd still say, "Sir, you're not going." Truly, you won't go. A lady's "truly" is as strong as a lord's. Do you still want to go? If you make me keep you as a prisoner, and not as a guest, you can pay your bill when you leave, and save your thank-yous. What do you say? Are you my prisoner, or my guest? By that terrible "truly" of yours, you'll be one or the other.
+> Polixenes: Your guest, then, madam. If I was your prisoner, it'd mean that I'd offended you, and it's harder for me to do that than it is for you to punish me.
+> Hermione: Then I'm not your jailer, but your kind hostess. Come on, I want to ask you about the tricks that my husband and you got up to when you were boys. You were pretty little lords then?
+o|limber|Floppy, weak.
+o|unsphere|Knock out of place.
+o|potent|Strong.
+o|fees|Prisoners had to pay the jailer when they were let out.
+o|dread|Terrible.
+o|import|Mean.
+o|gaoler|Jailer.
+o|lordings|Little lords.
+@ 20-24
+> Polixenes: Lovely queen, we were two boys who thought that there was nothing ahead of us except another day tomorrow just like today, and that we'd be boys for ever.
+> Hermione: Wasn't my husband the naughtier one?
+> Polixenes: We were like twin lambs, jumping around in the sun, and bleating at each other. We swapped innocence for innocence. We didn't know how to do wrong, and we never dreamed that anybody did. If we'd gone on living like that, and our weak spirits had never been stirred up by stronger blood, we could have said to heaven, boldly, "Not guilty," except for the sin that everybody's born with.
+> Hermione: So I gather that you've slipped up since.
+> Polixenes: Oh, my most holy lady! Since then we've been tempted. Because in those days, before we had our feathers, my wife was a girl, and your precious self hadn't yet caught the eye of my young friend.
+o|behind|Still to come.
+o|eternal|For ever.
+o|verier wag|Naughtier boy.
+o|frisk|Jump around.
+o|changed|Exchanged.
+o|doctrine|Lesson.
+o|rear’d|Raised.
+p|stronger blood|Growing up, and wanting girls.
+b|Hereditary ours|Christians believed that everybody's born with a bit of Adam and Eve's sin. He means that they'd have had only that.
+j|You have tripp’d since|"So what did you get up to?"
+o|unfledged|Without feathers yet, too young to fly.
+?|What were they like as boys?|"We were like twin lambs, jumping around in the sun. We didn't know that anybody ever did anything bad." It's a lovely picture. He says that if they'd stayed like that they'd have gone straight to heaven. But they grew up. It sounds as if he thinks that growing up is where it all went wrong. And growing up means women.
+@ 25-30
+> Hermione: Heaven help us! Don't finish that, or you'll be saying that your queen and I are devils. But go on. We'll answer for whatever wrong we've made you do, if you did it first with us, and kept on doing it with us, and never slipped up with anybody but us.
+> Leontes: Have you won him over yet?
+> Hermione: He'll stay, my lord.
+> Leontes: He wouldn't when I asked him. Hermione, my dearest, you've never said anything better.
+> Hermione: Never?
+> Leontes: Never, except once.
+o|Grace to boot|Heaven help us.
+o|slipp’d|Did wrong.
+o|to better purpose|With a better result.
+?|Does it sound like flirting?|It's a joke about husbands and wives. He says that they were angels until they met girls. She says, "So it's our fault?" She says that it's fine if you only sinned with your wife. Nobody could mind it. But her husband's been standing a little way off, and he comes back at the end of it. "If you first sinned with us, and kept on..." If that was the only bit that you'd heard, what would you think?
+@ 31-33
+> Hermione: What! Have I said something good twice? When was the last time? Please, tell me. Stuff us with praise, and make us as fat as pets. If one good deed dies, and nobody mentions it, it kills a thousand that were waiting to come after it. Praise is what we work for. You can ride us a hundred miles with one soft kiss, before you'd get us across a field with a spur. But to the point. My last good deed was getting him to stay. What was my first one? It's got an older sister, or I've misunderstood you. Oh, I hope that her name's Grace! But I said something good once before. When? No, tell me, I'm longing to know.
+> Leontes: Why, that was when three sour months had dragged themselves to death before I could make you open your white hand, and promise to be my love. Then you said, "I'm yours for ever."
+> Hermione: That really is grace. Why, look, I've said something good twice. The first one won me a royal husband for ever, and the other one won me a friend for a while. (She gives her hand to Polixenes.)
+o|cram|Stuff.
+p|dying tongueless|Dying because nobody says anything about it.
+o|furlongs|A furlong's about two hundred yards.
+o|entreat|Beg for.
+p|it has an elder sister|She means her other good deed.
+o|long|Really want to know.
+o|crabbed|Sour, bad-tempered.
+o|clap thyself my love|Shake hands on it.
+o|lo you|Look.
+?|How long did he have to wait for her?|Three months. She wouldn't say yes. He says that they were sour months. He's telling it as a sweet story, and it is one. But there's a little sting in it. She said yes to his friend in about two minutes.
+?|Do you see how close it is?|He tells her about the day that she said, "I'm yours for ever." It's lovely. She says that she's done two good things in her life. One got her a husband, and one got her a friend. And she holds out her hand to the friend. That's it. That's all that happens. She was talking about love, and she touched him, and she smiled. In the next line her husband's gone.
+@ 34
+> Leontes: (To himself) Too hot, too hot! If you mix friendship too far, you're mixing bodies. My heart's shaking. It's dancing, but not for joy, not joy. You can be friendly to a guest with an innocent face. It can be because you're warm, and generous, and good-hearted, and it can look good on you. It can, I admit. But to be stroking palms, and pinching fingers, like they are now, and smiling as if they'd practiced it in a mirror, and then sighing, like a horn when a deer's dying... Oh, that's a kind of friendliness that my heart doesn't like, and nor does my forehead! Mamillius, are you my boy?
+p|Too hot, too hot|He's been fine up to now. There's no warning at all. It comes like a fever.
+o|mingling bloods|Having sex.
+b|tremor cordis|A shaking heart. It's Latin, from the doctors.
+o|entertainment|Friendliness.
+o|derive a liberty|Take its freedom.
+o|bounty|Kindness.
+o|become the agent|Look good on the person who does it.
+o|paddling palms|Stroking hands.
+o|practised|Rehearsed.
+o|mort|The call on a hunting horn when a deer dies.
+j|my brows|People said that a man grew horns on his forehead when his wife cheated on him. It's a joke that's all over Shakespeare. He isn't laughing.
+?|Is there any reason for it?|There isn't one. In other plays somebody whispers, or there's a handkerchief. Here it's only a man, watching two people hold hands. He did it to himself. If you've ever been jealous, you may know how it goes. You see one thing. Then you look back at everything else, and it all fits. He even argues with himself. "It might be innocent. I grant it." And then he goes on.
+@ 35-38
+> Mamillius: Yes, my good lord.
+> Leontes: Really! Why, that's my fine fellow. What, have you got dirt on your nose? They say that it's a copy of mine. Come here, captain, we've got to be neat. Not neat, clean, captain. Because the bull, and the cow, and the calf are all called "neat". (Watching Hermione and Polixenes) Still playing the piano on his palm! Well, you naughty calf! Are you my calf?
+> Mamillius: Yes, if you want, my lord.
+> Leontes: You'd need a hairy head, and the horns that I've got, to be just like me. But they say that we're nearly as like each other as eggs. Women say so, and they'll say anything. But if they were as false as cloth that's been dyed too often, or as wind, or water, or as false as dice that a cheat wants, who can't tell what's mine from what's his, it'd still be true that this boy was like me. Come on, sir page, look at me with your sky-blue eye. Sweet rascal! Dearest! A bit of my own flesh! Can your mother...? Is it possible...? Passion, you stab right to the center! You make things possible that nobody thought were. You talk to dreams... How can this be? You work with what isn't real, and you're friends with nothing. So then it's very easy to believe that you could join up with something. And you do, and more than you should, and I can feel it, and it's poisoning my brain, and making my forehead hard.
+o|I’ fecks|In faith. It's a mild little oath.
+o|bawcock|Fine fellow.
+o|smutch’d|Dirtied.
+j|neat|It means "clean". It's also a word for cattle, that have horns. He can't get away from horns.
+o|steer|Young bull.
+o|heifer|Young cow.
+o|virginalling|Playing with her fingers, like on a small piano. It's got "virgin" in it too.
+o|wanton|Playful.
+o|pash|Head.
+j|the shoots that I have|Horns.
+j|almost as like as eggs|People keep saying that they look the same, and he keeps wondering.
+o|o’er-dyed blacks|Black cloth that's been dyed too often. The color runs.
+o|bourn|Limit, border.
+o|welkin|Sky-blue.
+o|collop|Slice of meat. He means "my own flesh".
+o|dam|Mother. It was used for animals.
+o|Affection|Strong feeling, passion.
+o|intention|Aim.
+o|coactive|Working together.
+o|fellow’st|Go along with.
+o|credent|Believable.
+o|co-join|Join up.
+o|commission|What's allowed.
+o|something|A bit.
+?|What's he doing with the boy's face?|He's wiping his nose. "They say that it's a copy of mine." He's holding his son's chin, and looking at it, and checking. The boy just thinks that he's got a dirty face. It's one of the worst things in the scene, and it looks so ordinary.
+?|Can you follow this speech?|Hardly anybody can. People have been arguing about it for four hundred years. That's probably the point. His sentences are breaking up. He says, roughly, "If jealousy can grow out of nothing, then it can certainly grow out of something." So it must be true. It isn't an argument. It only feels like one. You're listening to a clever man lose his mind, and he thinks that he's being logical.
+@ 39-45
+> Polixenes: What's the matter with Sicilia?
+> Hermione: He seems a bit upset.
+> Polixenes: What is it, my lord? Are you all right? How are you, dearest brother?
+> Hermione: You look as if you've got something terrible on your mind. Are you angry, my lord?
+> Leontes: No, honestly. Sometimes our nature lets everybody see how silly and soft it is, and people with harder hearts laugh at it! I was looking at my boy's face, and I thought that I'd gone back twenty-three years, and I saw myself before I had trousers, in my green velvet coat, with my dagger tied up in case it bit me, because a pretty thing can be dangerous. I thought how like this seed I was then, this pea pod, this gentleman. My honest friend, would you let somebody cheat you?
+> Mamillius: No, my lord, I'd fight.
+> Leontes: You would! Why, good luck to you! My brother, are you as fond of your young prince as we seem to be of ours?
+o|cheer|Mood.
+o|a brow of much distraction|A very upset look.
+o|moved|Angry.
+o|earnest|Truth.
+o|pastime|Joke.
+o|lines|Shape.
+o|recoil|Go back.
+o|unbreech’d|Not in trousers yet. Little boys wore dresses.
+o|muzzled|With a cover on.
+o|kernel|Seed.
+o|squash|Pea pod that isn't ripe.
+b|Will you take eggs for money|It's a saying. "Would you let somebody cheat you?"
+o|happy man be’s dole|Good luck to you.
+?|Is he feeling better?|He's lying. They've asked him what's wrong, and he says that he was remembering when he was a little boy in a dress, with a toy knife that didn't cut. It's a very good lie, because it's nearly true. He does wish that he was seven. He's looking at a time before he knew any women.
+?|Does the boy pass?|"Would you let somebody cheat you?" "No, my lord. I'd fight." And his father laughs. "Good for you." It's sweet, and it's sad, because he's really asking himself. Then he asks his friend if he loves his son too. Polixenes says that his boy's his whole world. They're just two dads talking. You could almost think that it was over.
+@ 46-49:2
+> Polixenes: When I'm at home, sir, he's all that I do, and laugh about, and think about. One minute he's my sworn friend, and the next he's my enemy. He's my hanger-on, my soldier, my politician, everything. He makes a day in July as short as one in December, and he's so childish, in so many ways, that he cures me of thoughts that would thicken my blood.
+> Leontes: This young man has got the same job with me. The two of us are going for a walk, my lord, and we'll leave you to more serious things. Hermione, show how much you love me in how you welcome our brother. Let the best things in Sicily be cheap for him. Next to you, and my young wanderer, he's the closest to my heart.
+> Hermione: If you want us, we'll be in the garden. Shall we wait for you there?
+> Leontes: Do whatever you like. I'll find you, as long as you're under the sky. (To himself) I'm fishing now, though you don't see how I'm letting out the line.
+o|matter|What I talk about.
+o|parasite|Somebody who lives off you.
+o|childness|Being a child.
+o|Officed|With the same job.
+o|graver|More serious.
+o|rover|Wanderer.
+o|Apparent|Closest, next in line.
+o|bents|Wishes.
+p|I am angling now|He's fishing. He's letting them think that they're free, to see what they do.
+?|What's he doing now?|He sends them off for a walk in the garden, on their own. Then he watches. "I'm fishing, though you can't see my line." It isn't enough for him to be jealous. He's got to have proof, so he's setting it up. She takes the friend's arm, because she's been told to look after him. And there it is.
+@ 49:3-28
+> Leontes: Go on, go on! Look at how she holds her beak up to him! And takes his arm, as boldly as a wife with a husband who lets her! (They've gone out.) Gone already! Deep in it, up to the knees, up to the ears, I'm a man with horns! Go and play, boy, play. Your mother's playing, and I'm playing too, but it's such a shameful part that they'll hiss me into my grave. Contempt and shouting will be my funeral bell. Go and play, boy, play. There've been men whose wives cheated before now, unless I'm very wrong. And there's many a man, right now, while I'm saying this, who's holding his wife by the arm, and doesn't think that somebody's been in his pond while he was away, and fished in it, his next-door neighbor, Sir Smile. No, it's some comfort that other men have gates, and that those gates get opened, like mine, when they don't want it. If every man whose wife was unfaithful gave up hope, a tenth of the men in the world would hang themselves. There's no medicine for it. It's a dirty planet, and it strikes wherever it's in charge. And it's powerful, I'm sure of that, from east, west, north and south. So that's it, you can't put a wall around a belly. It'll let the enemy in and out, with all his bags. Thousands of us have got the disease, and can't feel it. Well, boy!
+o|neb|Beak, mouth.
+o|allowing|Approving.
+j|a fork’d one|Horns again.
+j|Go, play, boy, play|"Play" means having fun, and sex, and acting. He uses it for all three of them.
+o|issue|End, or child.
+o|clamour|Shouting.
+o|knell|Funeral bell.
+o|cuckolds|Men whose wives cheat on them.
+p|sluiced|Drained and flooded, like a pond. It's a very ugly way to talk about somebody.
+j|Sir Smile|The nice, friendly man next door.
+o|revolted|Unfaithful.
+o|Physic|Medicine.
+o|bawdy|Dirty.
+o|predominant|In charge. People thought that planets ran our lives.
+o|barricado|Wall to keep the enemy out.
+j|many a man there is, even at this present|If you're at the theater with your wife, he's looking at you.
+o|on’s|Of us.
+?|What about the boy?|He's standing there, holding his father's hand. He's got a dirty nose. And his father's talking about ponds, and horns, and his mother. "Go, play, boy, play." He says it three times. How much does he understand? He says, "I'm like you, they say." It may be just something nice to say. Or he may have worked out exactly what the question is.
+@ 50-58
+> Mamillius: They say that I'm like you.
+> Leontes: Why, that's some comfort. Is that Camillo there?
+> Camillo: Yes, my good lord.
+> Leontes: Go and play, Mamillius. You're an honest man. (Mamillius goes.) Camillo, this great gentleman's going to stay longer.
+> Camillo: You had a lot of trouble to make his anchor hold. Whenever you threw it out, it came back up.
+> Leontes: Did you notice that?
+> Camillo: He wouldn't stay when you asked him. He said that his business was too important.
+> Leontes: You saw that? (To himself) They know about me already. They're whispering, and muttering, "The King of Sicilia's a you-know-what." It's gone a long way when I'm the last to taste it. (To Camillo) Why did he stay, Camillo?
+> Camillo: Because the good queen begged him.
+o|ado|Trouble.
+o|cast out|Threw it in.
+o|still came home|Kept coming back.
+o|petitions|Asking.
+o|material|Important.
+o|rounding|Whispering.
+o|so-forth|You-know-what. He can't say the word.
+o|gust|Taste, find out about.
+?|Is there any gossip?|There isn't. Nobody's whispering. He just thinks that they are. "They've noticed. They're saying that Sicilia's a you-know-what." Poor Camillo hasn't got a clue. When he says that the queen's good, the king jumps on it. "Good should be the word, but it isn't."
+@ 59-65
+> Leontes: Because the queen did, all right. "Good" ought to be the word, but the way that it is, it isn't. Did anybody work it out except a clever head like yours? You soak things up. You take in more than ordinary blockheads do. It hasn't been noticed, has it, except by the sharper ones? By a few people with extraordinary brains? The lower tables are blind to it, perhaps? Tell me.
+> Camillo: To what, my lord? I think that most people understand that Bohemia's staying here longer.
+> Leontes: Ha!
+> Camillo: Staying here longer.
+> Leontes: Yes, but why?
+> Camillo: To satisfy your Highness, and because our kind lady begged him.
+> Leontes: Satisfy! What your lady begged for! Satisfy! That's enough. Camillo, I've trusted you with everything that's closest to my heart, as well as my private business. You've cleaned out my heart, like a priest, and I've gone away from you a better man. But we've been wrong about how honest you are. We've been wrong about what looks like honesty.
+o|pertinent|Right.
+o|taken|Understood.
+o|pate|Head.
+o|conceit|Mind.
+o|blocks|Blockheads.
+o|severals|People.
+o|messes|Groups at dinner. He means less important people.
+o|purblind|Nearly blind.
+o|Satisfy|He's heard it as something dirty. Everything's dirty now.
+o|chamber-councils|Private matters.
+w|cleansed my bosom|He's told him all his secrets, like you'd tell a priest.
+o|penitent|Somebody who's sorry for his sins.
+o|integrity|Honesty.
+@ 66-69
+> Camillo: God forbid, my lord!
+> Leontes: To put it plainly, you aren't honest. Or if you're inclined to be, you're a coward, who cuts honesty's legs from behind, so that it can't go where it ought to. Or else you're a servant that I've trusted completely, and you're careless about it. Or else you're a fool, who sees the game being played to the end, and the big money being won, and thinks that it's all a joke.
+> Camillo: My kind lord, I may be careless, and foolish, and frightened. No man's so free of any of those that his carelessness, and foolishness, and fear don't show themselves sometimes, among all the endless things that happen in the world. If I was ever careless on purpose in your business, my lord, it was because I was foolish. If I ever worked hard at playing the fool, it was because I was careless, and I hadn't thought about where it would end. If I was ever scared to do something, because I didn't know how it'd turn out, when it was crying out to be done, that's a fear that often gets into the wisest people. Those are the sort of weaknesses, my lord, that honest men are never free of. But please, your Grace, be plainer with me. Show me what I've done wrong, so that I can see its face. Then if I say that it isn't mine, it isn't.
+> Leontes: Haven't you seen, Camillo (but there's no doubt about it, you have, or your eye's thicker than a cheated husband's horn), or heard (because people can't keep quiet about something so plain to see), or thought (because if a man doesn't think it, he can't be thinking at all), that my wife's slippery? You'll have to admit it, or you'll have to say, without any shame, that you haven't got eyes, or ears, or a thought in your head. So say that my wife's a horse that anybody can ride, and that she deserves a name as dirty as any farm girl's who does it before she's married. Say it, and prove it.
+o|bide|Insist.
+p|hoxes|Cuts the back of a horse's leg, so that it can't walk.
+o|grafted|Planted deep.
+o|home|To the end.
+o|stake|Prize money.
+o|infinite|Endless.
+o|puts forth|Shows itself.
+o|industriously|On purpose.
+o|infirmities|Weaknesses.
+o|trespass|Crime.
+o|visage|Face.
+o|eye-glass|The lens of your eye.
+o|rumour|Talk.
+o|mute|Silent.
+o|cogitation|Thinking.
+w|or thought|He puts it so that there's no way out. "You've seen it, or heard it, or thought it. If you haven't, you can't think."
+o|slippery|Unfaithful.
+o|impudently|Rudely.
+o|hobby-horse|A toy horse that anybody could ride. It meant a prostitute.
+o|rank|Smelly, dirty.
+o|flax-wench|Girl who works with flax, a plant for making cloth.
+o|troth-plight|Engagement.
+?|What does Camillo think that he's done?|He thinks that he's being told off for doing his job badly. So he says that he may have been careless, or stupid, or frightened, and everybody is, sometimes. He's been honest about everything that he can think of. He says, "Please, just tell me what it is." He's got no idea that it's this.
+@ 70-71
+> Camillo: I wouldn't stand by and hear anybody blacken my lady the queen like that without paying him back right away. A curse on my heart, you never said anything that suited you less than this. To say it again would be a sin as deep as the one that you're talking about, even if it was true.
+> Leontes: Is whispering nothing? Is leaning cheek against cheek? Is touching noses? Is kissing with the inside of your lip? Is stopping in the middle of a laugh to sigh? (That's a sure sign that a woman's breaking her promise.) Is putting one foot on another? Hiding in corners? Wishing that clocks would go faster? That hours were minutes, and noon was midnight? That everybody's eyes were blind except theirs, only theirs, so that they could be wicked and nobody would see? Is that nothing? Why, then the world, and everything in it, is nothing. The sky that covers it is nothing. Bohemia's nothing. My wife's nothing. And there's nothing in any of these nothings, if this is nothing.
+o|clouded|Blackened.
+o|present|Right now.
+o|reiterate|Repeat.
+o|career|Gallop.
+o|infallible|Certain.
+o|honesty|Being faithful.
+o|horsing|Putting one on top of the other.
+o|Skulking|Hiding.
+o|pin and web|An eye disease. We'd say a cataract.
+w|My wife is nothing|He goes from a whisper to the end of the world in twelve lines. Nobody's kissed anybody. He's making it up as he goes.
+?|What does Camillo do?|He's a servant, and this is his king. And he says, "I wouldn't let anybody talk about her like that. You've never said anything uglier." It's brave. It doesn't help. Leontes thinks that anybody who agrees with him's a friend, and anybody who doesn't is in on it. You can't get through to somebody like that. Everything that you say is proof.
+@ 72-75
+> Camillo: My good lord, get yourself cured of this sick idea, and soon, because it's very dangerous.
+> Leontes: Say that it is. It's true.
+> Camillo: No, no, my lord.
+> Leontes: It is. You're lying, you're lying! I say that you're lying, Camillo, and I hate you! I say that you're a stupid lout, a slave with no brain, or else one of those people who hang around in the middle, and can see good and evil with the same eyes, and lean toward both. If my wife's liver was as sick as her life is, she wouldn't live for an hour.
+o|betimes|Soon.
+o|gross lout|Stupid, clumsy man.
+o|hovering temporizer|Somebody who won't choose a side.
+b|liver|People thought that your love came from your liver.
+o|glass|Hourglass.
+@ 76-79
+> Camillo: Who's made her sick?
+> Leontes: Why, the man who wears her like a medal around his neck, Bohemia. And if I had loyal servants around me, who kept as sharp an eye on my honor as they do on what they can get, they'd do something that'd stop it being done any more. Yes, and you're his wine waiter. I took you from a low bench, and lifted you up to be important, and you can see, as plainly as heaven sees earth, and earth sees heaven, how I'm being hurt. You could put some spice in a cup, that'd close my enemy's eyes for ever. That drink would be like medicine to me.
+> Camillo: Sir, my lord, I could do it, and not with some rushed poison, but with a slow little drink that wouldn't work as violently as poison does. But I can't believe that there's this crack in my great lady, who's so honorable. I've loved you...
+> Leontes: If you doubt it, go and rot! Do you think that I'm so muddled, and so upset, that I'd choose this torture for myself? That I'd dirty my own white sheets, that let me sleep when they're clean, and are all spikes, and thorns, and nettles, and wasps' stings when they're stained? That I'd bring shame on my son the prince's blood, who I do think is mine, and who I love as mine, without a good reason for it? Would I do that? Could anybody go so far wrong?
+o|thrifts|Profits.
+o|cup-bearer|The man who pours his wine.
+o|meaner form|Lower bench.
+o|bench’d|Given a seat, a job.
+o|worship|Honor.
+o|galled|Hurt.
+o|bespice|Put spice in. He means poison.
+j|a lasting wink|A very long sleep.
+o|draught|Drink.
+o|cordial|Medicine for the heart.
+o|rash|Quick.
+o|lingering dram|Small, slow drink.
+o|crack|Fault.
+o|sovereignly|Perfectly.
+o|muddy|Confused.
+o|appoint myself in|Choose for myself.
+o|sully|Dirty.
+o|goads|Sharp sticks for driving cows.
+o|ripe moving|Good reason.
+o|blench|Go wrong.
+?|Why does he pick Camillo?|He pours the wine. That's all. It'd be easy. The king reminds him that he was nobody, sitting on the low bench, until the king moved him up. So he owes him. It's how it's done. First you say, "I trusted you with everything." Then you say, "Look what I did for you." And then you ask.
+@ 80-85
+> Camillo: I've got to believe you, sir. I do, and I'll finish off Bohemia for it. But only if, when he's gone, your Highness will take your queen back, just like she was at first, for your son's sake, if nothing else, and to stop people's tongues doing any harm in the courts and kingdoms that know you, and are your friends.
+> Leontes: You're telling me to do just what I'd already decided. I won't put any stain on her honor, none.
+> Camillo: Then go, my lord, and be with Bohemia, and your queen, with a face as clear as friendship wears at a party. I pour his wine. If I give him anything good to drink, don't call me your servant.
+> Leontes: That's everything. Do it, and you've got half my heart. If you don't, you'll split your own.
+> Camillo: I'll do it, my lord.
+> Leontes: I'll look friendly, like you've told me to.
+o|fetch off|Kill. It can also mean "rescue". He's being careful.
+j|I must believe you, sir|"I've got to say that I believe you."
+o|sealing|Closing.
+o|injury|Harm.
+o|blemish|Stain.
+o|countenance|Face.
+o|beverage|Drink.
+o|Account|Count.
+?|Has he said yes?|Look at his words. "I must believe you." "I'll fetch off Bohemia." "If he gets a good drink from me, I'm not your servant." It sounds like a promise to kill him. Every bit of it could mean something else. He's had about a minute to think, with a madman staring at him. When he's alone, you'll hear what he really meant.
+@ 86-91
+> Camillo: Oh, the poor lady! But what about me, what am I going to do? I've got to poison good Polixenes. And my reason for doing it is that I'm obeying a master who's at war with himself, and wants everybody who belongs to him to be at war too. If I do it, I'll be promoted. If I could find thousands of people who'd killed a holy king, and done well after it, I still wouldn't do it. But there isn't one, not on brass, or stone, or paper. So let even wickedness swear that it won't do it. I've got to leave the court. If I do it, or if I don't, I'm sure to break my neck. Lucky star, take charge now! Here comes Bohemia.
+> Polixenes: This is strange. I think that people are starting to go cold on me here. He won't speak? Good day, Camillo.
+> Camillo: Hello, most royal sir!
+> Polixenes: What's the news at court?
+> Camillo: Nothing special, my lord.
+o|ground|Reason.
+w|in rebellion with himself|He's fighting a war against himself, and he wants everybody to join in.
+o|struck|Killed.
+o|anointed|Made king, with holy oil.
+o|flourish’d|Done well.
+o|parchment|Animal skin that you write on.
+o|forswear|Swear not to do.
+o|Forsake|Leave.
+o|break-neck|Ruin.
+o|warp|Go wrong, like wood that bends.
+?|What decides him?|He says that he's been through all the history that he knows. He's looked for one single man who killed a king and did well out of it. He can't find one. And even if he could, he wouldn't do it. It's a good man's thought, and it's a careful man's thought too. He's got both in him.
+@ 92-97
+> Polixenes: The king looks as if he's lost some part of his country that he loves like himself. I've just met him, and said the usual polite things. And he looked the other way, and turned down his lip as if he despised me, and hurried off. So I'm left wondering what's going on that's changed his manners like that.
+> Camillo: I don't dare to know, my lord.
+> Polixenes: What! You don't dare! You mean that you don't. Do you know, and you don't dare to tell me? Make me understand. It must be that. You've got to know what you know, and you can't say that you don't dare. Good Camillo, your face has changed, and it's like a mirror that shows me that mine's changed too. I must have something to do with this, if I'm changing with it.
+> Camillo: There's a sickness that's upsetting some of us, but I can't tell you what it's called. And we caught it from you, and you're still well.
+> Polixenes: What! Caught it from me! Don't say that I've got eyes like a monster's. I've looked at thousands of people who've done better because of it, and I've never killed anybody like that. Camillo, you're certainly a gentleman, and what's more, you've read a lot, and that does as much for a gentleman as his family's name does. I'm begging you, if you know anything that I ought to know, don't lock it up, and pretend that you don't.
+> Camillo: I can't answer.
+o|region|Big piece of land.
+o|customary compliment|Usual polite words.
+p|Wafting his eyes to the contrary|Looking the other way.
+o|breeding|Growing.
+o|intelligent|Clear.
+o|complexions|Color in your face.
+o|party|Person who's involved.
+o|distemper|Illness.
+b|basilisk|A snake that could kill you by looking at you.
+o|sped|Done.
+o|regard|Look.
+o|thereto|Besides.
+o|Clerk-like experienced|Well read.
+o|gentry|Being a gentleman.
+o|success|Coming after them.
+o|behove|Help.
+?|Why won't he just tell him?|He says that there's an illness going round. And that he can't say what it is. And that Polixenes gave it to them. He's saying it in riddles, because he's scared, and it's treason. The king nearly has to shake it out of him. When it comes out, it's seven words long.
+@ 98-106
+> Polixenes: A sickness that you've caught from me, and I'm well! I've got to have an answer. Do you hear me, Camillo? I'm ordering you, by everything that an honorable man owes, and this isn't the least of it, tell me what harm you think is creeping toward me. How far off is it, and how near? How can I stop it, if I can? If I can't, what's the best way to bear it?
+> Camillo: Sir, I'll tell you, because you're asking me on my honor, and I think that you're honorable. So listen to my advice, and you've got to follow it as fast as I can say it, or both of us can shout, "We're finished," and so good night!
+> Polixenes: Go on, good Camillo.
+> Camillo: He's chosen me to murder you.
+> Polixenes: Who has, Camillo?
+> Camillo: The king.
+> Polixenes: What for?
+> Camillo: He thinks, no, he swears, as sure as if he'd seen it, or pushed you into it himself, that you've touched his queen in a way that isn't allowed.
+> Polixenes: Oh, then let my best blood turn into poisoned jelly, and let my name be tied to the man's who betrayed Jesus! Let my good name turn into a stink that even the dullest nose will notice wherever I go, and let people run from me, and hate me worse than the worst sickness that anybody ever heard of, or read about!
+o|conjure|Order, beg.
+o|suit|Request.
+o|incidency|Danger that's coming.
+o|counsel|Advice.
+o|utter|Say.
+w|I am appointed him to murder you|"He's chosen me to murder you." After all that, he says it in seven words.
+o|vice|Force, like with a clamp.
+b|betray the Best|Judas, who handed Jesus over to be killed.
+o|yoked|Tied.
+o|savour|Smell.
+o|shunn’d|Avoided.
+@ 107-109
+> Camillo: You can swear that he's wrong by every single star in heaven, and all their power. You might as well tell the sea not to obey the moon, as try to swear away, or argue away, this crazy building of his. It's standing on what he believes, and it'll stand for as long as his body does.
+> Polixenes: How could that have started?
+> Camillo: I don't know. But I'm sure that it's safer to get away from it than to ask how it was born. So if you dare to trust that I'm honest, and you'll have me with you to prove it, leave tonight! I'll whisper to your people, and I'll get them out of the city, two or three at a time, through different back gates. As for me, I'll put my life in your service. By telling you this I've lost what I had here. Don't wait. By my parents' honor, I've told you the truth. If you try to prove it, I don't dare to stay for that. And you won't be any safer than a man who's been sentenced by the king's own mouth, who's sworn that he'll be killed.
+o|influences|The power that stars were supposed to have.
+b|Forbid the sea for to obey the moon|The moon pulls the tides. You can't talk it out of it.
+o|fabric|Building.
+o|faith|Belief.
+p|Avoid what’s grown than question how ’tis born|It's in the house. Get out first, and ask how it got in later.
+o|trunk|Body.
+o|impawn’d|As a promise.
+o|posterns|Small back gates.
+o|discovery|Telling you.
+@ 110-111
+> Polixenes: I do believe you. I saw his heart in his face. Give me your hand. Guide me, and you'll always have a place next to me. My ships are ready, and my people were expecting me to leave two days ago. He's jealous over someone precious. She's so rare that it's got to be great. He's so powerful that it's got to be violent. And he thinks that he's been shamed by a man who always said that he loved him, so his revenge is going to be even more bitter. Fear's hanging over me. Let speed be my friend, and comfort the kind queen, who's part of what he's thinking about, but hasn't got any part in what he wrongly suspects! Come on, Camillo. If you get my life out of here, I'll respect you like a father. Let's go.
+> Camillo: I'm in charge of the keys to all the back gates. Please, your Highness, use the time that we've got. Come on, sir, let's go.
+o|pilot|Somebody who guides a ship.
+o|places|Positions.
+o|precious|Very valuable.
+o|Profess’d|Said that he was a friend.
+o|expedition|Speed.
+o|theme|What he's thinking about.
+o|ill-ta’en|Wrong.
+o|avoid|Leave.
+?|Is he right to run?|He says that Hermione's precious, and that it's terrible for her. And he hopes that she'll be all right. Then he goes. If he stayed, they'd kill him. But he knows what running will look like. He's known this woman for nine months, and she's about to have a baby, and he's leaving her with that man. Nobody thinks of warning her. Camillo says, "Oh, the poor lady," and then he talks about himself.
+EXPLAIN|King Leontes asks his best friend to stay a bit longer. The friend says no. Then Leontes asks his wife to try, and she's charming, and the friend says yes. Suddenly Leontes decides that they're having an affair. There's no reason for it at all. He tells his adviser, Camillo, to poison his friend. Camillo tells the friend instead, and the two of them run away in the night.
