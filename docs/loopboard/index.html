@@ -56,9 +56,9 @@ header .ic{width:44px;padding:0;flex:none;display:grid;place-items:center}
 #trace{width:64px;height:38px;flex:none}
 #tray{grid-area:tray;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 #tray button{height:56px;padding:2px 0 3px;display:grid;justify-items:center;align-content:center;gap:0;font-size:12.5px;letter-spacing:-.01em;line-height:1.2;touch-action:none;user-select:none;-webkit-user-select:none}
-#tray canvas{width:58px;height:32px;pointer-events:none}
+#tray canvas{width:58px;max-width:100%;height:32px;pointer-events:none}
 #tray button[aria-pressed=true]{background:#4a3a28;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
-#tray.six{grid-template-columns:repeat(6,minmax(0,1fr))}#tray.six button{font-size:11.5px;letter-spacing:-.03em}#tray.few{grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column}#tray.few canvas{width:84px}
+#tray.six{grid-template-columns:repeat(6,minmax(0,1fr))}#tray.six button{font-size:11.5px;letter-spacing:-.03em}#tray.six button canvas{width:100%}#tray.few{grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column}#tray.few canvas{width:84px}
 #tab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:6px}#tab[data-n="16"],#tab[data-n="8"]{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
 #tab button{min-height:36px;padding:0 2px;border-radius:9px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:5px;font-variant-numeric:tabular-nums}
 #tab[data-n="16"] button,#tab[data-n="8"] button{flex-direction:column;gap:0;font-size:13px;line-height:1.15;letter-spacing:-.02em}
@@ -79,12 +79,13 @@ header .ic{width:44px;padding:0;flex:none;display:grid;place-items:center}
 .vh{position:absolute;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(min-width:900px) and (min-height:560px){
  #app{max-width:1180px;padding:16px 24px 20px;column-gap:28px;grid-template:"board head" auto "board goal" auto "board say" auto "board read" auto "board tray" auto "board ." 1fr / minmax(0,1fr) 400px;gap:14px 28px}
- #goals,#say,#freenote{font-size:16.5px}#tray button{height:74px;font-size:14px}#tray canvas{width:74px;height:42px}
+ #goals,#say,#freenote{font-size:16.5px}#tray button{height:74px;font-size:14px}#tray canvas{width:74px;height:42px}#tray.six button{font-size:12px}
  #win{left:auto;right:max(24px,calc(50vw - 566px));bottom:24px;width:400px;border-radius:20px;border-bottom:1px solid var(--line)}
 }
 #count{margin-left:auto;align-self:center;padding-right:8px;font-size:14px;color:var(--muted)}
 @media(max-width:899px){#goals.busy li.later,#goals.busy li.done{display:none}}
 @media(min-width:900px){#count{display:none}}
+@media(max-width:390px){#tray.six button{font-size:11px;letter-spacing:-.05em}}
 @media(max-width:899px){#app.tall{height:auto}#app.tall #board{height:max(355px,calc(100dvh - 470px))}}
 @media(max-height:680px) and (max-width:899px){#app{height:auto}#board{height:clamp(270px,calc(100dvh - 330px),400px)}}
 </style>
