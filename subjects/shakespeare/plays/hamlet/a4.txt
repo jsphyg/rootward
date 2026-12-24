@@ -1,0 +1,633 @@
+== 4.1
+WHERE|b|A room in the castle.
+WHO|The king and queen, and Hamlet's two old friends.
+WANT|The king wants to know what happened. Then he wants to know how it'll look.
+BEFORE|It's the same night, a few minutes later. Polonius is dead.
+@ 0-4
+> The king, the queen, Rosencrantz and Guildenstern come in.
+> King: You're sighing and gasping, and it means something. You've got to explain. I ought to know about it. Where's your son?
+> Queen: Leave us alone here for a little while. (Rosencrantz and Guildenstern go.) Oh, my good lord, what I've seen tonight!
+> King: What, Gertrude? How's Hamlet?
+> Queen: As mad as the sea and the wind, when they're fighting over which is stronger. In one of his wild fits, he heard something move behind the curtain. He whips out his sword, and shouts, "A rat, a rat!" And with this crazy idea in his head, he kills the good old man, without seeing him.
+o|profound heaves|Deep breaths.
+o|translate|Explain.
+o|Bestow this place on us|"Leave us alone."
+o|contend|Fight.
+o|rapier|Sword.
+o|brainish apprehension|Crazy idea.
+j|Mad as the sea and wind|She's keeping her promise. She knows that he's only pretending, or she knows that he said so, and she tells the king that he's mad.
+?|What does she leave out?|Nearly everything. She doesn't say that he called the king a murderer. She doesn't say that he hoped it was him behind the curtain. She doesn't say that he's pretending. It's the first time that we've seen her lie to her husband, and she's doing it for her son.
+?|Is she still on the king's side?|He's asking her direct questions, and she's choosing her answers. She tells him about the rat, and the sword. She leaves out the word "king". Then she says that Hamlet cried. It's the first night of a different marriage.
+@ 5-9
+> King: Oh, that's terrible! It would've been me, if I'd been there! Letting him loose is dangerous for everybody, for you, for me, for all of us. Oh, how am I going to answer for this bloody thing? They'll blame me. I should have had the sense to keep this mad young man on a short chain, away from people. But I loved him so much that I wouldn't see what I ought to do. I was like somebody with a disgusting disease, who keeps it a secret, and lets it eat into his life. Where's he gone?
+> Queen: To take away the body of the man he killed. And even in his madness, there's something pure, like a bit of gold in a lump of cheap metal. He's crying about what he's done.
+> King: Oh, Gertrude, come on! The minute that the sun touches the mountains, I'll put him on a ship. And I'll have to use all my power and skill to explain and excuse this horrible thing. Hello, Guildenstern! (Rosencrantz and Guildenstern come back.) My friends, get some more help. Hamlet's killed Polonius in his madness, and he's dragged him out of his mother's room. Go and find him. Speak nicely to him, and bring the body into the chapel. Please, hurry. (Rosencrantz and Guildenstern go.) Come on, Gertrude. We'll call our wisest friends, and tell them what we're going to do, and what's gone wrong. Then maybe the gossip, that travels all around the world as straight as a cannon to its target, will miss my name, and only hit the air. Oh, come on! My soul's full of confusion and fear. (They go.)
+j|had we been there|His first thought isn't "Poor Polonius". It's "That was meant for me." He's right.
+o|providence|Sense, planning ahead.
+o|out of haunt|Away from people.
+o|divulging|Coming out.
+o|pith|Middle, the most important part.
+p|some ore|Gold in a lump of rock.
+j|he weeps|Did he? We saw him make jokes, and drag the body out. Maybe she's lying to protect him, or maybe it happened after we'd stopped looking.
+o|hence|Away.
+o|vile|Horrible.
+o|countenance|Accept.
+o|aid|Help.
+o|untimely|At a bad time.
+o|slander|Gossip.
+o|diameter|Width.
+o|blank|Target.
+o|Transports|Carries.
+o|discord|Confusion.
+o|dismay|Fear.
+?|What's he really worried about?|Count how many times he talks about how it'll look. "They'll blame me." "I'll have to explain." "Maybe the gossip will miss my name." His adviser's dead, and he never says that he's sorry. He asks his wife to come with him three times. She doesn't answer, and maybe she doesn't move.
+EXPLAIN|The queen tells the king that Hamlet's killed Polonius. She says that he's completely mad, and she doesn't tell him what Hamlet said. The king realizes that it could have been him. He's going to send Hamlet to England at sunrise, and he's worried about what people will say.
+== 4.2
+WHERE|c|Another room in the castle.
+WHO|Hamlet, and his two old friends.
+WANT|They want the body. He wants to annoy them.
+BEFORE|He's just hidden it.
+@ 0-9
+> Hamlet comes in.
+> Hamlet: Safely put away.
+> Rosencrantz and Guildenstern: (outside) Hamlet! Lord Hamlet!
+> Hamlet: But quiet, what's that noise? Who's calling Hamlet? Oh, here they come.
+> Rosencrantz and Guildenstern come in.
+> Rosencrantz: What have you done with the dead body, my lord?
+> Hamlet: Mixed it with dust. They're related.
+> Rosencrantz: Tell us where it is, so that we can take it to the chapel.
+> Hamlet: Don't believe it.
+> Rosencrantz: Believe what?
+o|stowed|Put away.
+o|Compounded|Mixed.
+j|whereto 'tis kin|"Dust you are, and to dust you'll go back." It's from the Bible.
+o|thence|From there.
+@ 10-18
+> Hamlet: That I can keep your secret, and not my own. Besides, being asked questions by a sponge! What should the son of a king answer?
+> Rosencrantz: Do you think that I'm a sponge, my lord?
+> Hamlet: Yes, sir, one that soaks up the king's smiles, and his rewards, and his power. But people like you are most useful to the king in the end. He keeps you in the corner of his mouth, like a monkey, the first thing that he puts in, and the last that he swallows. When he needs what you've picked up, he only has to squeeze you, and you'll be dry again, sponge.
+> Rosencrantz: I don't understand you, my lord.
+> Hamlet: I'm glad. A wicked joke goes to sleep in a fool's ear.
+> Rosencrantz: My lord, you've got to tell us where the body is, and come with us to the king.
+> Hamlet: The body's with the king, but the king isn't with the body. The king's a thing...
+> Guildenstern: A thing, my lord?
+> Hamlet: Of nothing. Take me to him. Hide, fox, and everybody after him! (They go.)
+j|keep your counsel and not mine own|He knows what they're up to, and he hasn't told anybody.
+o|replication|Answer.
+p|a sponge|It soaks up the king's favors, and then he squeezes it dry.
+o|countenance|Approval.
+o|gleaned|Picked up.
+j|it is but squeezing you|It's a real warning. They could still get out. He says, "I don't understand you."
+o|knavish|Wicked.
+b|The body is with the king|unsure It's a riddle, and nobody's sure of the answer. It might be: his father, who's the real king, is dead too, but this king isn't. Yet.
+b|Hide fox, and all after|A game like hide and seek. He probably runs off.
+j|Of nothing|He's called the king of Denmark a nothing, and he's said it to the king's own spies.
+t|demanded of|Questioned by.
+?|Why won't he tell them?|He's playing. He's killed somebody by mistake, and there are guards coming, and he's running around the castle like a kid. It's the wildest that we've seen him. But inside the jokes he's telling two old friends the exact truth about what's going to happen to them, and they don't hear it.
+EXPLAIN|Rosencrantz and Guildenstern ask Hamlet where the body is. He won't say. He tells them that they're sponges, that the king will use them and then squeeze them dry. Then he runs off.
+== 4.3
+WHERE|c|Another room in the castle.
+WHO|The king and Hamlet, face to face.
+WANT|The king wants the body, and he wants Hamlet on a ship.
+BEFORE|It's still the same night.
+@ 0-8
+> The king comes in, with some lords.
+> King: I've sent people to look for him, and to find the body. It's so dangerous to have this man loose! But I can't use the full force of the law on him. The crazy crowd loves him. They judge with their eyes, and not their brains. And then they look at how hard the punishment is, and never at the crime. To keep everything smooth, it's got to look as if I've thought about sending him away for a long time. Desperate diseases need desperate cures, or they never get better. (Rosencrantz comes in.) Well! What's happened?
+> Rosencrantz: My lord, we can't get him to tell us where he's put the dead body.
+> King: But where is he?
+> Rosencrantz: Outside, my lord, with a guard, waiting for your orders.
+> King: Bring him to me.
+> Rosencrantz: Hello, Guildenstern! Bring in my lord.
+o|distracted multitude|Crazy crowd.
+o|scourge|Punishment.
+o|Deliberate pause|Something that I've thought about carefully.
+p|desperate appliance|A very strong medicine.
+t|Without|Outside.
+j|must seem|There's that word again.
+o|befall’n|Happened.
+o|offence|Crime.
+?|Why doesn't the king just punish him?|He'd like to. But ordinary people love Hamlet, and his mother does too. So he's got to do it quietly, and far away, and make it look like something else. It's how he does everything. He never stabs anybody in front of witnesses.
+@ 9-21
+> Hamlet and Guildenstern come in.
+> King: Now, Hamlet, where's Polonius?
+> Hamlet: At dinner.
+> King: At dinner! Where?
+> Hamlet: Not where he's eating. Where he's being eaten. There's a meeting of clever worms, and they're at him right now. A worm's the emperor of eating. We fatten all the other animals to fatten ourselves, and we fatten ourselves for the maggots. A fat king and a thin beggar are just two different dishes on one table. That's how it ends.
+> King: Oh dear, oh dear!
+> Hamlet: A man can fish with a worm that's eaten a king, and then eat the fish that ate that worm.
+> King: What do you mean by that?
+> Hamlet: Only to show you how a king can go on a tour through a beggar's guts.
+> King: Where's Polonius?
+> Hamlet: In heaven. Send somebody there to look. If your messenger can't find him, go and look in the other place yourself. But really, if you don't find him this month, you'll smell him when you go up the stairs into the hall.
+> King: (to some servants) Go and look for him there.
+> Hamlet: He'll wait until you come. (The servants go.)
+o|convocation of politic worms|Meeting of clever worms. There was a famous church meeting at a German town called Worms, so it's a pun as well.
+j|your fat king and your lean beggar|He's telling the king, to his face, that he's meat.
+o|variable service|Different dishes.
+o|progress|A royal tour. Kings traveled around the country, with everybody bowing.
+j|seek him i' the other place yourself|"Go to hell."
+o|nose|Smell.
+j|He will stay till ye come|He isn't in a hurry.
+t|supper|It's evening, and he's asked where a dead man is. He says that he's at dinner.
+?|What's he saying under the jokes?|That death's fair. Kings and beggars get eaten by the same worms, and then the beggar might eat the king. It's disgusting, and it's funny, and it frightens the king. It's an idea that Hamlet's going to keep coming back to. He used to be horrified by death. He's starting to find it interesting.
+@ 22-29
+> King: Hamlet, for your own special safety, that I care about, just as I'm very sorry about what you've done, you've got to leave here as fast as fire. So get ready. The ship's waiting, and the wind's right, and your friends are there, and everything's set for England.
+> Hamlet: For England!
+> King: Yes, Hamlet.
+> Hamlet: Good.
+> King: It is, if you knew what I've got in mind.
+> Hamlet: I see an angel who sees it. But come on, for England! Goodbye, dear mother.
+> King: Your loving father, Hamlet.
+> Hamlet: My mother. Father and mother are man and wife. Man and wife are one flesh. And so, my mother. Come on, for England! (He goes.)
+o|tender|Care about.
+o|hence|Away.
+o|bark|Ship.
+j|I see a cherub that sees them|"I know what you're up to."
+j|dear mother|He won't call him "father". He's worked out a very logical reason for it.
+j|man and wife is one flesh|It's in the Bible. He's used the wedding service to insult him.
+@ 30
+> King: Follow him closely. Get him on board fast. Don't wait. I want him gone tonight. Go! Everything else to do with this is signed and finished. Please, hurry! (Rosencrantz and Guildenstern go.) And, king of England, if you care about my friendship at all, and my power ought to make you, because the scar that the Danish sword gave you still looks raw and red, and you're so afraid of us that you pay us without being asked, then you can't ignore my royal order. It says in full, in letters that all agree, that Hamlet's to be killed at once. Do it, England! He's like a fever burning in my blood, and you've got to cure me. Until I know that it's done, whatever happens to me, I'll never be happy. (He goes.)
+o|at foot|Closely.
+t|England|The king of England. He's talking to him as if he was there.
+o|aught|Anything.
+o|cicatrice|Scar.
+o|homage|What you pay to a lord.
+o|coldly set|Ignore.
+o|congruing|Agreeing.
+o|hectic|Fever.
+o|haps|Luck.
+j|The present death of Hamlet|There it is. It isn't about tribute, or fresh air. He's sending him to be killed, and he's sending two of his friends to carry the letter.
+o|awe|Fear and respect.
+t|process|Command.
+?|Do Rosencrantz and Guildenstern know?|The king waits until they've left the room before he says it. The letter's sealed. It looks as if they don't know what's in it. They may not have asked. If you were handed a sealed letter by a scared king, about a friend, and told to hurry, would you wonder?
+EXPLAIN|The king asks Hamlet where Polonius is, and Hamlet says that he's at dinner, being eaten by worms. The king tells him that he's got to leave for England tonight, for his own safety. Then, when he's alone, he tells us that the letter orders the king of England to kill him.
+== 4.4
+WHERE|d|A plain in Denmark.
+WHO|Fortinbras, with his army. Then Hamlet, on his way to the ship.
+WANT|Fortinbras wants to cross Denmark. Hamlet wants to understand him.
+BEFORE|This is the young prince whom everybody was worried about at the beginning.
+@ 0-16
+> Fortinbras comes in, marching, with a captain and soldiers.
+> Prince Fortinbras: Captain, go and say hello from me to the king of Denmark. Tell him that Fortinbras would like the safe passage through his kingdom that he promised. You know where to meet us. If his majesty wants anything from us, I'll come and pay my respects in person. Tell him that.
+> Captain: I will, my lord.
+> Prince Fortinbras: Go slowly. (Fortinbras and the soldiers go.)
+> Hamlet, Rosencrantz, Guildenstern and others come in.
+> Hamlet: Good sir, whose army is this?
+> Captain: Norway's, sir.
+> Hamlet: What's it for, sir, please?
+> Captain: To attack a part of Poland.
+> Hamlet: Who's in charge of it, sir?
+> Captain: The old king of Norway's nephew, Fortinbras.
+> Hamlet: Are you going against the main part of Poland, sir, or for some place on the border?
+> Captain: To tell the truth, and not make it sound better than it is, we're going to win a little bit of land that's worth nothing except its name. I wouldn't pay five gold coins to farm it. And Norway or Poland wouldn't get any more for it, if they sold it outright.
+> Hamlet: Why, then, the Polish will never defend it.
+> Captain: Yes, they've already got soldiers there.
+> Hamlet: Two thousand lives and twenty thousand gold coins won't settle this fight about a straw! It's like an abscess that comes from too much money and too much peace. It bursts inside, and nobody can see from the outside why the man died. Thank you very much, sir.
+> Captain: God be with you, sir. (He goes.)
+o|license|Permission.
+o|conveyance|Safe passage.
+o|rendezvous|Meeting place.
+o|softly|Slowly.
+o|powers|Army.
+o|frontier|Border place.
+o|addition|Making it sound better.
+o|ranker|Higher.
+o|sold in fee|Sold outright.
+o|garrison'd|Full of soldiers.
+p|this straw|Something worth nothing.
+o|imposthume|Abscess, a pocket of pus.
+o|inward breaks|Bursts inside.
+j|no profit but the name|The captain's the most honest man that he's met all week.
+?|What do you think of this war?|The captain tells him the truth, because he doesn't know who he is. "It isn't worth five coins." Hamlet hears that, and for a second he sees how sick it is. Then he talks himself into admiring it. It might be the only time in the play when you want to tell him to think a bit more.
+@ 17-18:15
+> Rosencrantz: Please, will you come, my lord?
+> Hamlet: I'll be right with you. Go ahead a little. (They all go, except Hamlet.) Everything that happens accuses me, and kicks my slow revenge to make it move! What's a man, if all that he does with his time is sleep and eat? He's an animal, no more. God made us with minds that can look back and look ahead. He can't have given us that godlike reason to go moldy because we don't use it. Now, whether it's because I'm as forgetful as an animal, or because I'm too scared, and I think too hard about what'll happen, and if you cut that thought into four, one part's wisdom, and three parts are cowardice, I don't know. I don't know why I'm still alive to say, "This has got to be done," when I've got the reason, and the will, and the strength, and the way to do it.
+o|occasions|Events.
+o|inform against|Accuse.
+p|spur my dull revenge|His revenge is a lazy horse.
+o|market|Profit.
+o|discourse|Power to think.
+o|fust|Go moldy.
+o|Bestial oblivion|Forgetting, like an animal.
+o|craven scruple|Cowardly worry.
+o|precisely|Carefully.
+t|event|Result.
+o|Sith|Since.
+j|strength and means|He says that he's got the way to do it. He's under guard, and he's on his way to a boat.
+j|I do not know|It's the most honest line in the speech. He's asked himself this for the whole play, and he still can't answer.
+@ 18:16-35
+> Hamlet: There are examples as big as the earth to push me on. Look at this huge, expensive army, led by a delicate young prince. He's so puffed up with great ambition that he makes faces at whatever might happen. He puts his life, that can't last and isn't safe, up against everything that luck, death and danger dare to do, and it's all for an eggshell! To be really great isn't to do nothing unless there's a great reason. It's to find a great reason to fight over a straw, when your honor's at stake. So how do I look, with a father who's been killed, and a mother who's been dirtied, and everything to stir up my mind and my blood, and I let it all sleep? And, to my shame, I can see twenty thousand men who are just about to die. They're going to their graves as if they were beds, for a dream, and a trick of fame. They're fighting for a bit of land that isn't even big enough for them all to fight on, or to bury the dead in. Oh, from now on, let my thoughts be bloody, or be worth nothing! (He goes.)
+o|charge|Cost.
+o|puff'd|Swollen.
+o|Makes mouths at|Pulls faces at, doesn't care about.
+o|mortal|That can die.
+p|for an egg-shell|For something empty and worthless.
+o|great argument|A good reason.
+o|excitements|Things that stir me up.
+o|imminent|Coming very soon.
+o|plot|Piece of land.
+o|continent|Container.
+j|My thoughts be bloody|His thoughts! He doesn't say "my hands".
+?|Is Fortinbras a good example?|Hamlet admires him. But listen to what he actually says. Twenty thousand men are going to die for an eggshell. Is that honor, or is it stupid? He seems to know that it's both. He's ashamed that he hasn't got what Fortinbras has. You could also be glad that he hasn't.
+EXPLAIN|On his way to the ship, Hamlet meets the army of Fortinbras, who's marching off to fight for a worthless bit of land. Hamlet's ashamed. All those men are ready to die for nothing, and he's got a real reason, and he's done nothing. He swears that from now on he'll only think about blood.
+== 4.5
+WHERE|b|Elsinore. A room in the castle.
+WHO|The queen and king. Ophelia, who's ill. Then her brother, Laertes, with a crowd behind him.
+WANT|Laertes wants to know who killed his father.
+BEFORE|Some time's gone by. Polonius was buried in a hurry, and Hamlet's gone to England.
+@ 0-7
+> The queen, Horatio and a gentleman come in.
+> Queen: I won't talk to her.
+> Gentleman: She keeps on asking. She's really out of her mind. You can't help feeling sorry for her.
+> Queen: What does she want?
+> Gentleman: She talks a lot about her father. She says that she hears there are tricks in the world. She coughs, and beats her chest. She gets angry over tiny things. She says things that only half make sense. It means nothing, but the mixed-up way that she says it makes people try to put it together. They guess at it, and patch up the words to fit what they already think. With the way that she winks, and nods, and moves her hands, it really would make you think that she might mean something. Nobody's sure what, but it's not good.
+> Horatio: It'd be a good idea to talk to her. She might put dangerous ideas into people's nasty minds.
+> Queen: Let her come in. (Horatio goes.) To my sick soul, and that's what sin's really like, every little thing seems to be the beginning of some great disaster. Guilt's so full of clumsy suspicion that it gives itself away because it's so afraid of being given away.
+o|importunate|Asking and asking.
+o|distract|Out of her mind.
+j|There's tricks i' the world|She isn't wrong.
+o|hems|Coughs.
+o|Spurns enviously at straws|Gets angry over tiny things.
+o|collection|Trying to make sense of it.
+o|botch|Patch clumsily.
+o|gestures|Hand movements.
+t|unhappily|Badly.
+o|strew|Scatter.
+o|conjectures|Guesses.
+t|toy|Little thing.
+o|amiss|Disaster.
+o|artless jealousy|Clumsy suspicion.
+?|Why won't the queen see her?|She tells us, when Horatio's gone: she feels guilty. Her son killed this girl's father, and she's helped to cover it up. She can't look at Ophelia without seeing what they've all done. Hamlet's "mirror" worked. She didn't use to talk like this.
+@ 8-20
+> Horatio comes back, with Ophelia.
+> Ophelia: Where's the beautiful queen of Denmark?
+> Queen: How are you, Ophelia?
+> Ophelia: (singing) "How would I know your true love from any other? By the shell on his hat, and his stick, and his sandals."
+> Queen: Oh, sweet lady, what does that song mean?
+> Ophelia: What did you say? No, please, listen. (singing) "He's dead and gone, lady, he's dead and gone. There's green grass at his head, and a stone at his feet."
+> Queen: No, but, Ophelia...
+> Ophelia: Please, listen. (singing) "His burial sheet's as white as mountain snow..."
+> The king comes in.
+> Queen: Oh, look at this, my lord.
+> Ophelia: (singing) "...covered with sweet flowers, that didn't go to the grave wet with true love's tears."
+> King: How are you, pretty lady?
+> Ophelia: Well, God bless you! They say that the owl was a baker's daughter. Lord, we know what we are, but we don't know what we might be. God be at your table!
+> King: She's thinking about her father.
+b|cockle hat and staff|A pilgrim, on a holy journey, wore a shell on his hat and carried a stick. Lovers were called pilgrims in songs.
+o|shoon|Shoes.
+o|turf|Grass.
+o|shroud|Burial sheet.
+o|Larded|Covered.
+j|Which bewept to the grave did go|Some old copies have "did not go". It spoils the rhythm of the song. She's thinking of her father, buried in a rush, with nobody crying.
+o|God 'ild you|"God bless you."
+b|the owl was a baker's daughter|An old story: she wouldn't give Jesus enough bread, and she was turned into an owl.
+j|we know what we are, but know not what we may be|It's one of the wisest lines in the play, and she says it when she's lost her mind.
+o|Conceit upon|She's thinking about.
+?|What are the songs about?|A lover who's gone away, and an old man in a grave. She's lost both, and one of them killed the other. She's mixing them up in one song. All through the play people told Ophelia to be quiet. Now she won't stop, and everybody has to stand there and listen, even a queen and a king.
+@ 21-25
+> Ophelia: Please, let's not talk about that. But if they ask you what it means, say this. (singing) "Tomorrow's Saint Valentine's Day, and early in the morning I'm a girl at your window, to be your Valentine. Then he got up, and put on his clothes, and opened the bedroom door. He let in the girl, and when she went out again, she wasn't a virgin any more."
+> King: Pretty Ophelia!
+> Ophelia: Really, I won't swear, and I'll finish it. (singing) "By Jesus, and by Holy Charity, oh dear, and shame on them! Young men will do it, if they get the chance. By God, it's their fault. She said, before you slept with me, you promised to marry me. (He answers.) I would have, I swear by the sun, if you hadn't come to my bed."
+> King: How long has she been like this?
+> Ophelia: I hope that everything will be all right. We've got to be patient. But I can't help crying, when I think of them putting him in the cold ground. My brother's going to hear about it. So thank you for your good advice. Come, my coach! Good night, ladies. Good night, sweet ladies. Good night, good night. (She goes.)
+b|Saint Valentine's day|The first person whom you saw that morning was supposed to be your true love.
+o|betime|Early.
+o|donn'd|Put on.
+o|dupp'd|Opened.
+o|chamber-door|Bedroom door.
+t|maid|Virgin.
+o|Gis|Jesus.
+o|Alack|"Oh dear."
+j|By cock|It's a soft way to say "by God", and it's also as rude as it sounds.
+o|Quoth she|She said.
+o|tumbled|Slept with.
+o|counsel|Advice.
+j|My brother shall know of it|It's the only thing that she says that scares the king.
+j|Come, my coach|She talks as if she was a princess. She might have been one.
+?|Did she sleep with Hamlet?|Nobody knows. The song's about exactly what her father and her brother warned her about: he promises, and he gets what he wants, and he goes. It could be her story. Or it could just be what they put in her head. They talked to her so much about her virginity, and now it's coming out in songs, in front of the whole court.
+?|Why is everyone so embarrassed?|She's a nice, quiet girl from a good family, and she's singing dirty songs to the king. Everybody told her to be modest, all her life. The lid's come off. The king keeps saying, "Pretty Ophelia," as if he could put it back on.
+@ 26-28
+> King: Follow her closely. Keep a good eye on her, please. (Horatio goes.) Oh, this is the poison of deep grief! It all comes from her father's death. Oh, Gertrude, Gertrude, when troubles come, they don't come one at a time, like spies. They come in armies. First, her father was killed. Next, your son left, and it was his own violence that got him sent away. People are confused, and they're whispering unhealthy things about good Polonius's death. It was stupid of me to bury him secretly, in a hurry. Then poor Ophelia's lost herself and her good sense, and without that we're only pictures, or animals. And last, and as bad as all the rest, her brother's come back from France in secret. He's wondering about it, and he won't show himself, and there are plenty of gossips to poison his ears with sick stories about his father's death. They haven't got any facts, so they've got to blame me, in one ear after another. Oh, my dear Gertrude, this is like a cannon full of nails. It kills me in lots of places at once. (There's a noise outside.)
+> Queen: Oh, what's that noise?
+> King: Where are my Swiss guards? Tell them to guard the door!
+p|single spies|One scout, coming alone.
+o|battalions|Armies.
+o|remove|Being sent away.
+p|the people muddied|Like water that's been stirred up.
+o|greenly|Foolishly.
+o|hugger-mugger|Secret and in a hurry.
+o|inter|Bury.
+o|buzzers|Gossips.
+p|infect his ear|Ears again. The king should know.
+o|pestilent|Poisonous.
+o|arraign|Accuse.
+b|murdering-piece|A small cannon that fired lots of bits of metal at once.
+o|superfluous|More than enough.
+b|Switzers|Swiss soldiers. Kings hired them as guards.
+o|necessity|Need.
+@ 29-41
+> Another gentleman comes in.
+> King: What's the matter?
+> Gentleman: Save yourself, my lord! When the ocean comes over its edge, it doesn't eat up the flat land any faster than young Laertes, with a gang of rebels, is beating back your officers! The mob's calling him lord! It's as if the world was only just beginning, and nobody remembered the old ways, that hold up everything we say! They're shouting, "Let's choose! Laertes for king!" They're throwing their hats up, and clapping, and yelling to the clouds, "Laertes for king! King Laertes!"
+> Queen: They're so happy, and they're barking up the wrong tree! Oh, you're going the wrong way, you disloyal Danish dogs!
+> King: The doors are broken. (There's a noise outside. Laertes comes in, armed, with a crowd behind him.)
+> Laertes: Where's this king? Sirs, all of you, stay outside.
+> Danes: No, let us come in!
+> Laertes: Please, leave me to it.
+> Danes: We will, we will. (They go back outside the door.)
+> Laertes: Thank you. Guard the door. Oh, you filthy king, give me back my father!
+> Queen: Calm down, good Laertes.
+> Laertes: If I had one drop of calm blood, it'd say that I'm a bastard. It'd say that my father's wife cheated on him, and it'd brand my good mother as a whore, right here, on her pure, clean forehead!
+o|overpeering of his list|Coming over its edge.
+o|impetuous|Violent.
+o|riotous head|Gang of rebels.
+o|O'erbears|Beats back.
+o|rabble|Mob.
+o|Antiquity|The old days.
+o|ratifiers and props|Things that hold it up.
+p|the false trail|They're hunting dogs, going the wrong way after a smell.
+o|counter|Backward.
+o|applaud|Clap.
+o|cuckold|A man whose wife cheats on him.
+o|harlot|Whore.
+o|unsmirched|Clean.
+j|Give me my father|That's how you do it. He heard that his father was dead, he came home, he got an army, and he kicked down the door. Hamlet's had months.
+?|Do you like Laertes?|He's what Hamlet keeps saying that he ought to be. He's fast, and he's brave, and he doesn't think about it. He's also just started a riot, against the wrong man, without asking a single question. Shakespeare's put another son with a murdered father next to Hamlet, so that you can compare.
+@ 42-54
+> King: What's the reason, Laertes, that you're making such a giant of a rebellion? Let him go, Gertrude. Don't be afraid for me. There's such a holy fence around a king that treason can only peep at what it'd like to do. It can't do much of it. Tell me, Laertes, why you're so furious. Let him go, Gertrude. Speak, man.
+> Laertes: Where's my father?
+> King: Dead.
+> Queen: But he didn't do it!
+> King: Let him ask as much as he likes.
+> Laertes: How did he die? I won't be fooled! To hell with loyalty! My promises can go to the blackest devil! Conscience and goodness can go to the deepest pit! I don't care if I'm damned! This is where I stand: I don't care about this world or the next, whatever happens. I'm only going to have complete revenge for my father!
+> King: Who's going to stop you?
+> Laertes: Only me, and not the whole world! And as for how I'll do it, I'll use what I've got so well that a little will go a long way!
+> King: Good Laertes, if you want to know the truth about how your dear father died, does your revenge say that you've got to sweep up everybody, friends and enemies, winners and losers?
+> Laertes: Only his enemies.
+> King: Do you want to know who they are, then?
+> Laertes: I'll open my arms this wide to his good friends, and feed them with my own blood, like the kind pelican!
+> King: Why, now you're talking like a good child and a real gentleman. I'm not guilty of your father's death, and I'm deeply sad about it. That'll be as clear to your mind as daylight is to your eyes.
+j|There's such divinity doth hedge a king|"God protects kings." He says it very bravely. He knows better than anybody that it isn't true. He killed one.
+o|treason|Fighting against your king.
+o|incensed|Furious.
+o|juggled with|Tricked.
+o|allegiance|Loyalty.
+o|profoundest|Deepest.
+j|I dare damnation|Hamlet worried about where souls go. Laertes says, "I'll go to hell, I don't care."
+t|husband|Use carefully.
+o|swoopstake|Sweeping up all the money on the table.
+b|life-rendering pelican|People believed that mother pelicans cut open their own chests, to feed their babies with their blood.
+o|Repast|Feed.
+t|sensible|Full of feeling.
+j|But not by him|She jumps in to protect her husband, and she's nearly told him who did it.
+?|How's the king doing this?|There's a man with a sword and a mob. He sits still, and he's polite, and he asks quiet questions. In about thirty lines he's turned the most dangerous person in Denmark into somebody who's listening to him. He's a murderer, and he's a coward in some ways, but you can see how he got to be king.
+@ 55-62
+> Danes: (outside) Let her come in!
+> Laertes: What is this? What's that noise? (Ophelia comes back.) Oh, let the heat dry up my brain! Let tears, seven times as salty, burn out my eyes! I swear by heaven, somebody will pay for your madness, until the scales tip over! Oh, rose of May! Dear girl, kind sister, sweet Ophelia! Oh, heavens! Can a young girl's mind die as easily as an old man's life? Love makes us delicate, and when it does, it sends some precious part of itself after the thing that it loves.
+> Ophelia: (singing) "They carried him with his face uncovered. Hey nonny, nonny. And lots of tears rained on his grave." Goodbye, my dove!
+> Laertes: If you had your mind, and you were begging me to take revenge, it couldn't move me like this.
+> Ophelia: (singing) "You've got to sing 'a-down, a-down,' and you call him 'a-down-a'." Oh, how well the chorus fits it! It was the wicked servant who stole his master's daughter.
+> Laertes: This nonsense means more than sense.
+o|virtue|Power.
+p|Till our scale turn the beam|Until our side of the scales is heavier.
+o|wits|Mind.
+o|moral|Likely to die. Most editors read "mortal".
+t|fine|Delicate, pure.
+o|instance|Proof, sample.
+o|bier|Stand for carrying a coffin.
+b|Hey non nonny|Nonsense words from songs, like "la la la".
+o|wheel|unsure Perhaps the chorus of a song, or a spinning wheel.
+o|becomes|Suits.
+o|steward|Head servant.
+j|This nothing's more than matter|She isn't making sense, and it's saying more than sense could.
+j|O rose of May|He left her with a speech about flowers that get eaten in the spring.
+@ 63-67
+> Ophelia: There's rosemary. That's for remembering. Please, love, remember. And there are pansies. They're for thoughts.
+> Laertes: There's a lesson in her madness. She's put thoughts and remembering together.
+> Ophelia: There's fennel for you, and columbines. There's rue for you, and here's some for me. We can call it the holy herb on Sundays. Oh, you've got to wear your rue for a different reason. There's a daisy. I'd give you some violets, but they all dried up when my father died. They say that he had a good end. (singing) "Because lovely sweet Robin's all my joy."
+> Laertes: She turns sadness and pain, and suffering, and hell itself, into something sweet and pretty.
+> Ophelia: (singing) "And won't he come back again? And won't he come back again? No, no, he's dead. Go to your deathbed. He'll never come back again. His beard was as white as snow, and his hair was all pale. He's gone, he's gone, and it's no use crying. God have mercy on his soul!" And on all Christian souls, I pray. God be with you. (She goes.)
+b|rosemary|People carried it at weddings and at funerals.
+b|pansies|It sounds like the French word for "thoughts".
+o|document|Lesson.
+b|fennel|It stood for flattery.
+b|columbines|They stood for cheating on your husband or wife.
+b|rue|A bitter herb. "To rue" also means "to be sorry".
+b|a daisy|It stood for love that's pretended.
+b|violets|They stood for being faithful. Laertes said that Hamlet's love was only a violet.
+o|withered|Dried up.
+o|affliction|Pain.
+o|flaxen|Very pale.
+o|poll|Head.
+o|cast away moan|Waste our crying.
+?|Who gets which flower?|The text doesn't say, so every production decides. Rosemary and pansies probably go to her brother. Fennel and columbines, for flattery and cheating, and rue, for being sorry, look as if they're for the king and queen. If that's right, she's handing out the truth to the whole room, one flower at a time. And there aren't any violets left.
+@ 68-71
+> Laertes: Do you see this, oh God?
+> King: Laertes, I've got a right to share your grief. Go away for a minute, and choose the wisest of your friends, anyone you like. They'll listen, and judge between you and me. If they find that I did it, or that I had any hand in it, I'll give you my kingdom, my crown, my life, and everything that I call mine, to make it up to you. But if not, please be patient with me. Then we'll work together until your soul gets what it wants.
+> Laertes: All right. The way that he died, and that dark little funeral, with no sword or coat of arms over his bones, and no proper service or ceremony, are shouting from heaven to earth, and I've got to ask why.
+> King: And you will. And let the great ax fall on the guilty man. Please, come with me. (They go.)
+o|commune|Share.
+o|collateral|Indirect.
+o|satisfaction|Payment for a wrong.
+o|jointly labour|Work together.
+o|obscure|Dark, secret.
+o|trophy|Memorial.
+o|hatchment|Coat of arms on a tomb.
+o|rite|Ceremony.
+o|ostentation|Show.
+j|where the offence is let the great axe fall|He's pointing at Hamlet. He should be careful with a line like that.
+?|What's the king offering?|He's telling the truth, for once. He didn't kill Polonius. So he can offer to give up his whole kingdom, if anyone can prove that he did it. It's a very safe bet. It works beautifully, because Laertes is asking about the wrong murder.
+EXPLAIN|Ophelia's lost her mind. She sings about death, and about a girl whose lover left her, and nobody knows what to say to her. Laertes breaks down the door with a mob, and wants to know who killed his father. The king calms him down. Then Laertes sees his sister, giving everybody flowers, and it breaks his heart. The king says that he can have his revenge.
+== 4.6
+WHERE|c|Another room in the castle.
+WHO|Horatio, and some sailors with a letter.
+WANT|They've got something to give him.
+BEFORE|Everybody thinks that Hamlet's in England by now.
+@ 0-8
+> Horatio and a servant come in.
+> Horatio: Who are the people who want to talk to me?
+> Servant: Sailors, sir. They say that they've got letters for you.
+> Horatio: Let them come in. (The servant goes.) I don't know who in the world would be writing to me, except Lord Hamlet.
+> Some sailors come in.
+> First Sailor: God bless you, sir.
+> Horatio: And you, too.
+> First Sailor: He will, sir, if he likes. There's a letter for you, sir. It's from the ambassador who was going to England, if your name's Horatio, as I've been told it is.
+> Horatio: (reading) "Horatio, when you've looked through this, help these fellows to get to the king. They've got letters for him. We'd been less than two days at sea when a pirate ship, armed for war, chased us. We saw that we were too slow, so we had to be brave. When the ships were hooked together, I jumped onto theirs. Just then they got free of our ship, so I was their only prisoner. They've treated me like kind thieves. But they knew what they were doing. I've got to do them a favor. Make sure that the king gets the letters I've sent, and come to me as fast as you'd run from death. I've got words to say in your ear that'll leave you speechless, and they're still much too small for how big the thing is. These good fellows will bring you to where I am. Rosencrantz and Guildenstern are still on their way to England. I've got a lot to tell you about them. Goodbye. The man you know is yours, Hamlet." Come on, I'll help you to deliver these letters. And be quick about it, so that you can take me to the man who gave them to you. (They go.)
+j|if not from Lord Hamlet|He hasn't got anybody else.
+o|an't|If it.
+t|overlooked|Read through.
+o|appointment|Equipment.
+o|compelled valour|Courage because we had to.
+o|grapple|Hooking the ships together.
+b|a pirate|Pirates! It's the most exciting thing that Hamlet does in the whole play, and it happens off the stage, in a letter.
+o|thieves of mercy|Kind robbers.
+o|repair|Come.
+p|too light for the bore|Too small for the gun. "I can't find words big enough."
+j|of them I have much to tell thee|He sounds different. He's quick, and he's cheerful, and he's got something up his sleeve.
+o|greeted|Written to.
+o|bound|Going.
+j|He that thou knowest thine|"Your friend." It's how he signs it, before he puts his name.
+o|dumb|Silent.
+t|means|A way to get in.
+o|warlike|Ready for war.
+o|direct|Take.
+?|Do you believe the pirates?|It's a huge piece of luck, and it's a bit silly. Shakespeare needs him back in Denmark. But notice who jumped onto the other ship first, by himself, without thinking about it. Something's happened to him at sea.
+?|What does the letter sound like?|It's quick, and it's clear, and it gets to the point. There's no wordplay, and no "Should I or shouldn't I?" He tells what happened, he gives Horatio three jobs, and he signs off. He's been out of Denmark for a couple of days, and he sounds like somebody else.
+EXPLAIN|Some sailors bring Horatio a letter from Hamlet. Pirates attacked his ship, and he ended up as their prisoner, and they've brought him back to Denmark. Rosencrantz and Guildenstern have gone on to England without him. He wants Horatio to come to him right away.
+== 4.7
+WHERE|c|Another room in the castle.
+WHO|The king and Laertes. Then the queen, with news.
+WANT|Laertes wants revenge. The king wants him to do the killing.
+BEFORE|The king's told him who killed his father.
+@ 0-5
+> The king and Laertes come in.
+> King: Now you've got to clear me in your heart, and think of me as your friend. You've heard, and you understand, that the man who killed your noble father was trying to kill me.
+> Laertes: It looks like it. But tell me why you didn't do something about these terrible crimes. For your own safety, and good sense, and everything else, you had every reason to.
+> King: Oh, for two special reasons. They may seem very weak to you, but they're strong for me. The queen, his mother, almost lives just to look at him. As for me, and maybe it's my strength or maybe it's my curse, she's so much a part of my life and my soul that I can't move without her, any more than a star can leave its place. The other reason why I couldn't take him to court is that ordinary people love him so much. They'd dip all his faults in their love, and turn his chains into something beautiful, like that spring that turns wood into stone. My arrows would've been too light for such a strong wind. They'd have blown back at me, and not gone where I'd aimed.
+> Laertes: And so I've lost a noble father, and my sister's been driven to this. If I can praise what she used to be, she was so perfect that there was nobody like her in the world. But my revenge will come!
+> King: Don't lose any sleep over that. You mustn't think that I'm so dull that I'd let danger pull my beard, and think it was a game. You'll hear more soon. I loved your father, and I love myself. And I hope that that'll help you to imagine...
+o|acquittance|Clearing of blame.
+o|feats|Acts.
+o|capital|That you can be put to death for.
+o|unsinew'd|Weak.
+j|She's so conjunctive to my life and soul|It's possible that he really does love her. It'd explain a lot.
+o|count|Trial.
+o|general gender|Ordinary people.
+b|the spring that turneth wood to stone|There are springs with so much lime in the water that things left in them get a coat of stone.
+o|gyves|Chains.
+o|graces|Good points.
+o|timber'd|Made of wood.
+o|reverted|Gone back.
+o|pastime|Game.
+j|You shortly shall hear more|He's waiting for a letter from England that says Hamlet's dead. He's about to get a different one.
+@ 6-16
+> A messenger comes in.
+> King: Well! What's the news?
+> Messenger: Letters, my lord, from Hamlet. This one's for your majesty. This one's for the queen.
+> King: From Hamlet! Who brought them?
+> Messenger: Sailors, my lord, they say. I didn't see them. Claudio gave them to me, and he got them from the man who brought them.
+> King: Laertes, you can hear them. Leave us. (The messenger goes.) (He reads.) "High and mighty, you should know that I've been put down naked in your kingdom. Tomorrow I'll ask permission to see your kingly eyes. Then, once I've said sorry, I'll tell you the reason for my sudden and even stranger return. Hamlet." What does this mean? Have the rest all come back? Or is it some trick, and it isn't true?
+> Laertes: Do you know the handwriting?
+> King: It's Hamlet's writing. "Naked!" And he's added a note here that says "alone". Can you help me?
+> Laertes: I'm lost, my lord. But let him come! It warms my sick heart that I'll live to tell him to his face, "You did this!"
+> King: If it's true, Laertes, and how can it be, and how can it not be, will you do what I tell you?
+> Laertes: Yes, my lord, as long as you don't tell me to make peace.
+j|High and mighty|He's making fun of him.
+t|naked|With nothing.
+o|thereunto|For that.
+o|recount|Tell.
+t|abuse|Trick.
+t|character|Handwriting.
+o|postscript|Bit added at the end.
+j|how otherwise?|It's the first time that we've seen the king really thrown. He thought that he'd be looking at a death certificate.
+@ 17-26
+> King: Only peace for yourself. If he's come back, and he's turned away from his trip, and won't go again, I'll get him to do something. I've got a plan that's just ripe, and he can't help falling into it. And nobody will breathe a word of blame about his death. Even his mother won't see a trick in it. She'll call it an accident.
+> Laertes: My lord, I'll do what you say. And I'd like it even more if you could plan it so that I'm the one who does it.
+> King: That fits. People have talked about you a lot since you went away, and Hamlet heard them, about something that they say you're brilliant at. All your other talents put together didn't make him as jealous as that one, and I think that it's the least important.
+> Laertes: What talent is that, my lord?
+> King: It's just a ribbon in a young man's hat, but he needs it. Light, careless clothes suit young people, just as well as furs and serious clothes suit old ones, to show that they're healthy and important. Two months ago there was a gentleman here from Normandy. I've seen the French, and I've fought them, and they're good on horseback. But this fellow was magic. He seemed to grow out of the saddle. He got his horse to do such amazing things, it was as if he was half horse himself. It was so far beyond what I'd have thought that I couldn't imagine tricks as good as the ones he did.
+> Laertes: Was he a Norman?
+> King: A Norman.
+> Laertes: I bet my life it was Lamond.
+> King: The very same.
+> Laertes: I know him well. He really is the jewel of the whole country.
+p|checking at|Turning away from, like a hawk that's seen something else.
+o|exploit|Adventure, act.
+o|device|Planning.
+o|uncharge the practice|Not suspect the trick.
+o|organ|Tool.
+o|sum of parts|All your talents.
+o|siege|Rank.
+o|riband|Ribbon.
+o|weeds|Clothes.
+o|Importing|Showing.
+o|gallant|Fine young man.
+o|incorpsed|Made into one body.
+o|demi-natured|Half of the same kind.
+o|forgery|Imagining.
+o|brooch|Jewel.
+j|what part is that|The king takes thirty lines to tell him. He's reeling him in like a fish.
+@ 27-32
+> King: He talked about you. He said that you were such a master of defending yourself, and most of all with a sword, that he shouted that it'd be a sight worth seeing, if anybody could match you. He swore that the fencers in his country had no speed, no guard and no eye, if you were fighting them. Sir, when Hamlet heard that, he was so poisoned with jealousy that he did nothing but wish and beg for you to come back soon, and have a match with him. Now, out of this...
+> Laertes: What about it, my lord?
+> King: Laertes, did you love your father? Or are you like a painting of sadness, a face without a heart?
+> Laertes: Why do you ask that?
+> King: It isn't that I think you didn't love your father. But I know that love's started by time, and I've seen proof that time cools its fire. There's a kind of burned wick, right in the flame of love, that makes it go dim. Nothing stays equally good for ever. Too much goodness chokes itself to death. What we want to do, we should do when we want to. That "want to" changes, and it gets weaker, and gets put off, as many times as there are tongues, and hands, and accidents. Then this "should" is like a sigh. It feels good, and it does you harm. But let's get to the sore point. Hamlet's coming back. What would you do to show that you're your father's son in what you do, and not only in words?
+> Laertes: Cut his throat in church!
+o|masterly|Expert.
+o|scrimers|Fencers, sword fighters.
+o|envenom|Poison.
+p|the painting of a sorrow|Somebody who only looks sad. It's the king's version of "seems".
+o|passages of proof|Things that I've seen.
+o|qualifies|Weakens.
+o|snuff|Burned end of a wick.
+o|abate|Weaken.
+o|plurisy|Too much of something.
+o|abatements|Weakenings.
+o|spendthrift sigh|People thought that every sigh cost you a drop of blood.
+p|the quick o' the ulcer|The sorest part.
+j|We should do when we would|The king's just explained Hamlet's whole problem, and he doesn't know it.
+j|To cut his throat i' the church|Hamlet had the king on his knees, praying, and he wouldn't do it. Laertes would.
+?|How does he hook him?|First he flatters him. Then he tells him that Hamlet's jealous. Then he stops, and says, "Did you really love your father?" It's a filthy question to ask somebody who's just lost him. And it works. Laertes will do anything now to prove it. You've probably seen somebody do that to a person: "If you really loved me..."
+@ 33-35
+> King: It's true that no place should protect a murderer. Revenge shouldn't have any limits. But, good Laertes, if you want this, stay in your room. When Hamlet comes back, he'll hear that you've come home. I'll get people to praise how good you are, and polish up what the Frenchman said about you. In the end I'll bring you together, and bet on the two of you. He's careless, and he's got a big heart, and he never plots anything, so he won't look at the swords. So you can easily, or with a bit of shuffling, choose a sword that hasn't been blunted, and with one sly thrust pay him back for your father.
+> Laertes: I'll do it. And I'll put something on my sword. I bought an ointment from a quack doctor. It's so deadly that if you just dip a knife in it, and it draws blood, there's no bandage in the world, made from every herb that's got any power, that could save somebody who was even scratched with it. I'll touch the point of my sword with this poison, and if I just graze him, it could kill him.
+> King: Let's think about this some more, and work out what time and what way will suit us best. If it fails, and somebody sees what we're up to because we do it badly, it'd be better not to have tried it. So this plan needs a backup, in case it blows up when we test it. Quiet! Let me see. I'll make a big bet on how well you both do. I've got it! When you're both hot and thirsty from moving around, and make your rounds wilder, to be sure of that, and he asks for a drink, I'll have a cup ready for him, specially. If he only sips it, and he's managed to escape your poisoned point, our plan will still work.
+o|sanctuarize|Protect. You were safe from being arrested in a church.
+o|bounds|Limits.
+o|close|Hidden.
+o|varnish|Shine.
+o|in fine|In the end.
+t|remiss|Careless.
+j|Most generous and free from all contriving|He's planning to kill him, and he says that he's too honest to suspect it. It's one of the best things that anybody says about Hamlet.
+o|peruse|Look closely at.
+o|foils|Fencing swords. For sport, the points were blunted.
+o|unbated|Not blunted.
+o|pass of practice|Sly thrust.
+o|Requite|Pay back.
+o|anoint|Put ointment on.
+o|unction|Ointment.
+o|mountebank|Quack doctor.
+o|cataplasm|Bandage with medicine in it.
+o|simples|Herbs.
+o|gall|Graze.
+o|drift|Plan.
+o|blast in proof|Blow up when it's tested.
+o|bouts|Rounds.
+o|chalice|Cup.
+o|for the nonce|For the purpose.
+o|venom'd stuck|Poisoned thrust.
+?|Why poison?|The king killed his brother with poison, quietly, and called it an accident. He's doing the same thing again. He's got three ways now to kill Hamlet: a sharp sword, a poisoned sword, and a poisoned cup. And Laertes, who came in shouting about honor, had poison in his bag already. Two minutes ago he was the brave one.
+@ 36-44
+> The queen comes in.
+> King: What is it, sweet queen?
+> Queen: One sadness steps on the heels of another, they come so fast. Your sister's drowned, Laertes.
+> Laertes: Drowned! Oh, where?
+> Queen: There's a willow tree that leans across a stream, and you can see its gray leaves in the glassy water. She came there with strange garlands of buttercups, nettles, daisies, and long purple flowers. Shepherds have got a rude name for them, but our innocent girls call them dead men's fingers. She was climbing out on the hanging branches, to put her crown of flowers on them, and a spiteful twig broke, and she and her flowers fell into the crying stream. Her clothes spread out wide, and for a while they held her up, like a mermaid. And she sang bits of old songs, as if she didn't understand that she was in trouble, or as if she'd been born in the water. But it couldn't last long. Her clothes got heavy, and they pulled the poor girl from her sweet song to a muddy death.
+> Laertes: Oh, so she's drowned?
+> Queen: Drowned, drowned.
+> Laertes: Poor Ophelia, you've already got too much water, so I won't let myself cry. But I can't help it. It's natural, whatever shame says. (He cries.) When these tears are gone, I'll be finished with being like a woman. Goodbye, my lord. I had a speech of fire, and it wanted to blaze, but these silly tears have put it out. (He goes.)
+> King: Let's follow him, Gertrude. I had to work so hard to calm him down! Now I'm afraid that this will start him off again. So let's follow him. (They go.)
+p|One woe doth tread upon another's heel|Troubles are walking in a line, so close that they bump into each other.
+b|a willow|It was the tree for people who'd been unhappy in love.
+o|aslant|Leaning across.
+o|hoar|Gray.
+o|garlands|Rings of flowers.
+o|crow-flowers|Buttercups, or something like them.
+t|liberal|Rude, free in what they say.
+o|grosser|Ruder.
+o|pendent boughs|Hanging branches.
+o|coronet weeds|Crown of wild flowers.
+o|envious sliver|Spiteful twig.
+o|chanted snatches|Sang bits.
+o|incapable|Not understanding.
+o|indued|Suited.
+o|garments|Clothes.
+o|melodious lay|Sweet song.
+t|trick|Way that we are.
+o|fain|Gladly.
+o|douts|Puts out.
+j|How much I had to do to calm his rage|A girl's dead. That's what he's worried about.
+?|How does the queen know all this?|It's an odd thing to think about. If somebody was near enough to hear her singing, why didn't they help? Shakespeare probably just wanted us to see it, and he couldn't put a river on the stage. The queen makes it as gentle as she can. She calls it an accident. Other people are going to say something different. Whatever happened, everyone had stopped looking after her.
+?|What does Laertes do with his sadness?|He turns it into anger, as fast as he can. He's ashamed of crying. He says that it's like a woman. Hamlet kept his sadness, and thought about it, and it made him sick. Laertes throws his at somebody. Neither of them's got anybody to just sit down with.
+EXPLAIN|The king tells Laertes that Hamlet killed his father. Then a letter comes: Hamlet's back. So the king makes a new plan. There'll be a friendly sword match, and Laertes will use a sharp sword with poison on it. If that doesn't work, there'll be a poisoned drink. While they're talking, the queen comes in and says that Ophelia's drowned.
