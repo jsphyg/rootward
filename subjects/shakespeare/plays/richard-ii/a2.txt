@@ -1,0 +1,562 @@
+== 2.1
+WHERE|c|Ely House.
+WHO|John of Gaunt, who's dying, and his brother the Duke of York. Then the king, the queen, and all the king's friends. Then three lords who stay behind.
+WANT|Gaunt wants to give the king some advice before he dies. The king wants Gaunt's money.
+BEFORE|The king's on his way to his uncle's sickbed. He's just been praying that he'd get there too late.
+@ 0-2
+> Gaunt: Will the king come, so that I can use my last breath to give some good advice to a wild young man?
+> York: Don't upset yourself, and don't waste your breath. Advice never gets into his ear.
+o|wholesome|Healthy, good.
+o|unstaid|Wild, not settled.
+o|Vex|Upset.
+o|counsel|Advice.
+@ 3
+> Gaunt: Oh, but they say that when a dying man talks, people have to listen, like they do to beautiful music. When somebody hasn't got many words left, he doesn't waste them. If it hurts you to speak, you tell the truth. People listen more to a man who'll never speak again than to young, comfortable ones who've learned to flatter. We notice how a man ends more than how he lived. The sun going down, and the last notes of the music, are like the last taste of something sweet. It's the sweetest, and we remember it more than what came long before. Richard wouldn't listen to my advice when I was alive. But maybe my sad words when I'm dying will open his ears.
+o|Enforce|Force people to give.
+o|ease|Comfort.
+o|glose|Flatter, talk smoothly.
+o|mark’d|Noticed.
+p|music at the close|The last notes of a tune.
+b|sweets|Sweet things at the end of a meal.
+o|undeaf|Open.
+@ 4
+> York: No, they're blocked up with flattering noises. Even wise people like the taste of praise. There are dirty songs, that young ears are always open to, and they're like poison. There's the latest news about fashions in proud Italy. Our slow country's always limping along behind them, copying them like an ape. If the world comes up with something silly, as long as it's new, nobody cares how nasty it is. It gets buzzed into his ears right away. When what you want is fighting against what's sensible, good advice always gets there too late. Don't try to guide a man who'll go his own way. You're short of breath, and you'll only lose what you've got.
+o|Lascivious metres|Dirty songs.
+b|proud Italy|Everybody in Shakespeare's day copied Italian fashions, and older people complained about it.
+o|tardy|Slow.
+o|apish|Copying, like an ape.
+o|vile|Nasty.
+o|mutiny|Rebel.
+w|wit’s regard|"What your sense tells you."
+j|’Tis breath thou lack’st|"Breath" is life, and "breath" is talk.
+@ 5:0-8
+> Gaunt: I feel like a prophet with a new message, and with my last breath I'll say what's going to happen to him. His wild blaze of parties can't last, because big fires burn themselves out quickly. Small showers last a long time, but sudden storms are short. If you ride too fast too early, you get tired early. If you eat too greedily, the food chokes you. Empty pride's like a hungry bird that's never full. When it's eaten up everything that it's got, it starts to eat itself.
+j|new inspired|"Inspired" means filled with breath. "Expiring" is breathing out for the last time.
+o|rash|Too quick.
+o|riot|Wild living.
+o|betimes|Early.
+o|insatiate|Never full.
+o|cormorant|A greedy seabird.
+@ 5:9-28
+> Gaunt: This royal throne of kings, this island with a scepter, this land of majesty, this home of the god of war, this other Eden, this half of heaven, this castle that Nature built for herself against disease and war, this lucky race of men, this little world, this precious jewel set in the silver sea, which is like a wall for it, or like a moat around a house, to keep out the envy of less lucky countries, this blessed piece of ground, this earth, this kingdom, this England, this nurse, this full womb of royal kings, who are feared for the family that they come from, and famous for being born in it, and known for what they've done for Christ and for true knighthood, as far from home as the grave, in stubborn Judea, of the man who paid for the whole world, blessed Mary's son: this land of such dear souls, this dear, dear land, dear for its good name all over the world, is now rented out. I'm dying as I say it. It's rented out like a cottage, or some miserable little farm.
+o|scepter’d|Holding a king's stick.
+b|seat of Mars|Home of the god of war.
+b|This other Eden|Another Garden of Eden.
+o|demi-paradise|Half of heaven.
+o|breed|Race.
+o|office|Job.
+o|moat|A ditch full of water around a castle.
+o|envy|Hate, jealousy.
+o|plot|Piece of ground.
+o|teeming|Full of babies.
+o|sepulchre|Grave.
+b|stubborn Jewry|He means the country where Jesus lived and was buried. "Stubborn" is a common insult of that time, for Jews who didn't become Christians.
+b|the world’s ransom|Jesus. A ransom's money that you pay to set a prisoner free.
+b|leased out|Rented.
+@ 5:29-37
+> Gaunt: England's tied up on every side by the proud sea, and its rocky coast beats back the jealous attacks of the sea god. Now it's tied up with shame, with ink stains and rotten bits of paper. England used to conquer other people, and now it's shamefully conquered itself. Oh, if this disgrace would disappear when I die, how happy I'd be to go!
+o|tenement|A rented house.
+o|pelting|Cheap, miserable.
+j|bound in|England's bound in by the sea, like a wall. Then it's "bound in" by legal papers.
+b|Neptune|The Roman god of the sea.
+b|inky blots and rotten parchment bonds|All those leases and blank forms.
+o|wont|Used.
+o|ensuing|Coming.
+?|Have you heard this before?|People put this speech on mugs and tea towels. It gets read out at football games and in wars. But they always stop before the end. It's one enormous sentence, and it builds, and builds: this land, this land, this dear, dear land. And then the verb comes, and it's "is now leased out". It isn't a love song. It's a complaint. He's so angry because he loves it.
+?|Is he being fair to the king?|He's a dying man, and he's lost his son, so he isn't neutral. He's got nothing good to say about anything that's new. He thinks that England used to be perfect, and it wasn't. But he's right about the money. Everybody's got an uncle who says that the country's gone to the dogs. Sometimes he's got a point.
+@ 6-9
+> York: The king's here. Be gentle with him, because he's young. If you make hot young horses angry, they only get wilder.
+> Queen: How's our noble uncle Lancaster?
+> King Richard: Cheer up, man! How's old Gaunt?
+o|raged|Made angry.
+j|how is’t with aged Gaunt|He's cheerful, and it's rude. The queen's polite.
+@ 10-11
+> Gaunt: Oh, how well that name suits me! I'm old Gaunt all right, and gaunt because I'm old. My sadness has been going without food, and who doesn't get gaunt if he doesn't eat? I've been sitting up a long time watching over England while it slept. Watching makes you thin, and thin's what gaunt is. Some fathers feed on the pleasure of seeing their children's faces. I have to go without that, and you're the one who's starved me of it, and made me gaunt. I'm gaunt enough for the grave, and as gaunt as a grave, that's got nothing in its empty stomach but bones.
+> King Richard: Can sick men play such clever games with their names?
+o|befits|Suits.
+o|composition|State, body.
+j|gaunt in being old|"Gaunt" is thin and hungry-looking. He'll make about seven jokes out of it.
+o|abstains|Goes without.
+t|meat|Food.
+o|watch’d|Stayed awake.
+w|inherits nought but bones|"Gets nothing but bones."
+o|nicely|Cleverly.
+?|Why's a dying man making puns?|The king asks the same thing. And Gaunt says, "It's misery, laughing at itself." You may have seen somebody make jokes in a hospital. It's something that you can still do. And they aren't nice jokes. Every one of them means "you did this". You took my son, so there'll be nobody left to carry my name.
+@ 12-17
+> Gaunt: No, it's misery, laughing at itself. You're trying to kill my name when you banish my son. So I'm making fun of my name, great king, to flatter you.
+> King Richard: Should dying men flatter the ones who are alive?
+> Gaunt: No, no. Living men flatter the ones who are dying.
+> King Richard: But you're dying, and you say that you're flattering me.
+> Gaunt: Oh, no! You're the one who's dying, though I'm the one who's sicker.
+> King Richard: I'm well, and I'm breathing, and I can see that you're ill.
+w|to kill my name in me|By sending his only heir away.
+o|flatter with|Flatter.
+@ 18
+> Gaunt: Well, God who made me knows that I can see you're ill. I'm ill, so I can't see well, and I can see something ill in you. Your deathbed's as big as your country, and your good name's lying sick in it. And you're such a careless patient that you've handed your holy body over to be cured by the doctors who hurt you in the first place. A thousand flatterers are sitting inside your crown. It's only as big around as your head, and yet they're locked up in that little space, wasting the whole country. Oh, if your grandfather had been a prophet, and he'd seen how his son's son would destroy his sons, he'd have put your shame out of your reach. He'd have taken the crown away before you ever had it, and now it looks as if you've got it just to take it away from yourself. Why, cousin, if you ruled the whole world, it'd be a shame to rent out this country. But this country's all the world that you've got. So isn't it worse than a shame to shame it like this? You're England's landlord now, not its king. You've made yourself a slave to the law like anybody else. And you...
+p|Thy death-bed is no lesser than thy land|The whole country's his sickbed.
+b|physicians that first wounded thee|His friends. They're the ones who are making him ill, and he asks them for the cure.
+o|compass|Size around.
+o|verge|Space. It was also the word for the area around the king's court.
+o|whit|Bit.
+b|thy grandsire|Edward III.
+j|Deposing thee before thou wert possess’d|To depose a king is to take his crown away. "Possessed" means that he owns it, and also that he's got a devil in him.
+o|regent|Ruler.
+b|Thy state of law is bondslave to the law|If the country's only something that he rents out, he's a landlord with a contract, like anybody else.
+?|What's the difference between a landlord and a king?|A landlord owns something, and he can squeeze as much out of it as he likes. A king's supposed to look after something that isn't his. It's for the people who came before him, and the ones who'll come after. That's what Gaunt can't forgive. He's saying, "You don't own England. You're only holding it."
+@ 19
+> King Richard: You're a crazy fool with no brains, and you think that you can get away with it because you've got a fever! How dare you make my face go pale with your ice-cold lecture, and chase the royal blood out of its home in a rage? I swear by my throne, if you weren't the brother of great Edward's son, the tongue that's running so freely in your head would have your head running off your rude shoulders.
+o|lean-witted|With no brains.
+o|ague’s privilege|What a sick man's allowed to get away with. An ague's a fever.
+o|admonition|Telling-off.
+b|chasing the royal blood|He's gone white.
+o|roundly|Freely, rudely.
+j|Should run thy head|His tongue runs on, so his head should run off.
+@ 20
+> Gaunt: Oh, don't spare me, my brother Edward's son, just because I was his father Edward's son. You've already tapped that blood like a barrel, and got drunk on it, like the young pelican does with its mother. My brother Gloucester, that plain, kind soul (I hope that he's happy in heaven), is a good example, and good proof, that you don't mind spilling Edward's blood. Help the sickness that I've got now. Let your unkindness be like bent old age with a scythe, and cut down a flower that withered too long ago. Live with your shame, but may it not die when you do! I hope that these words torture you from now on! Take me to my bed, and then to my grave. People who've got love and honor can love being alive.
+b|like the pelican|People thought that a mother pelican fed her babies with her own blood. This young one's drinking the family's.
+o|tapp’d out|Let out, like beer from a barrel.
+o|caroused|Drunk up.
+o|precedent|Example.
+p|crooked age|Old age, bent like the blade of a scythe.
+o|crop|Cut down.
+o|Convey|Carry.
+?|What does Gaunt say, now that he's dying?|He says it. "You killed my brother." In the first act, he told the widow that nobody can lift a hand against the king, and that she should complain to God. Now he's got an hour to live, and he shouts it to the king's face, in front of the whole court. It's amazing what you can say when nobody can do anything to you. It's a pity that he waited.
+@ 21-23
+> King Richard: And people who've got old age and bad moods can die. You've got both of them, and they both belong in a grave.
+> York: Please, your Majesty, he only said it because he's old and sick, and he can't help it. On my life, he loves you, as much as he would Harry, Duke of Hereford, if he was here.
+> King Richard: That's right, it's true. His love for me is just like Hereford's, and mine is just like theirs. So let everything be as it is.
+o|sullens|Bad moods.
+o|impute his words|Blame his words on.
+o|wayward|Bad-tempered.
+j|As Harry Duke of Hereford|Poor York means, "He loves you as much as he loves his own son." The king takes it as, "He loves you as much as Hereford does." So, not at all.
+@ 24-28
+> Northumberland: My lord, old Gaunt sends his respects to your Majesty.
+> King Richard: What does he say?
+> Northumberland: Nothing. It's all been said. His tongue's an instrument without strings now. Old Lancaster's used up his words, and his life, and everything.
+> York: I hope that I'm the next one to go broke like that! Death may be poor, but it puts an end to our sadness.
+o|commends him|Sends his good wishes.
+o|mortal woe|The sadness of being alive.
+b|Though death be poor|He dies offstage. Two people rhyme over him, and it's done.
+@ 29
+> King Richard: The ripest fruit falls first, and so does he. His time's all used up, and we've still got our journey to make. So that's that. Now for our Irish wars. We've got to get rid of those rough, shaggy soldiers, who live there like poison snakes, where no other poison's allowed to live. And because great things like that cost money, we're taking the silver, the coins, the income and the furniture that belonged to our uncle Gaunt, to help us.
+o|supplant|Get rid of.
+b|rug-headed kerns|Irish foot soldiers, with shaggy hair. It's ugly talk. English people of that time often spoke about the Irish as if they were animals.
+b|where no venom else|There aren't any snakes in Ireland. In the story, Saint Patrick drove them out.
+o|charge|Money.
+o|plate|Silver dishes.
+o|revenues|Income.
+o|moveables|Furniture, things that you can carry.
+?|How long did he wait?|About ten seconds. "He's dead. So much for that. Now, I need his silver." He's got every right to be king because his father's father was king. That's how things pass down in England. And he's just taken away another man's right to get what his father had. He can't see that it's the same rule.
+@ 30:0-20
+> York: How long will I be patient? Oh, how long will I put up with what's wrong, because I love my duty? Not Gloucester's death, or Hereford being banished, or how you talked to Gaunt, or the wrongs done to people all over England, or how you stopped poor Bolingbroke's marriage, or my own disgrace, has ever made me look sour, or give one frown at my king's face. I'm the last of noble Edward's sons. Your father, the Prince of Wales, was the first. There was never a lion who raged harder than that young prince did in war, or a gentle lamb who was softer in peace. You've got his face. He looked just like that when he was your age. But when he frowned, it was at the French, and not at his friends. What his noble hand spent, it had won first, and it didn't spend what his father's hand had won. There was no family blood on his hands. They were covered with the blood of his family's enemies.
+o|tender|Loving.
+o|suffer|Put up with.
+o|rebukes|Telling-off.
+b|the prevention of poor Bolingbroke|In exile he was going to marry a French duke's cousin, and the king stopped it.
+b|the last of noble Edward’s sons|There were seven, and he's the only one left.
+b|Prince of Wales|The Black Prince, a famous soldier. He died before he could be king.
+w|Accomplish’d with the number of thy hours|"When he was your age."
+o|kindred|Family.
+@ 30:21-32:2
+> York: Oh, Richard! I'm too full of sadness, or I'd never have compared the two of you.
+> King Richard: Why, uncle, what's the matter?
+> York: Oh, my lord, forgive me if you want to. If you don't, I'm happy not to be forgiven.
+@ 32:3-22
+> York: Are you going to grab everything that belongs by right to Hereford, while he's banished? Isn't Gaunt dead? And isn't Hereford alive? Wasn't Gaunt a fair man? Isn't Harry loyal? Didn't Gaunt deserve to have an heir? And isn't his heir a son who deserves it? If you take Hereford's rights away, take Time's rights away too. Don't let tomorrow come after today. Don't be who you are. How did you get to be king, except by a son following a father? Now I swear to God, and God forbid that it comes true, if you steal Hereford's rights, and take back the papers that let his lawyers claim his land for him, and say no when he offers to be your man, you're pulling a thousand dangers down on your head. You're losing a thousand hearts that wish you well. And you're pushing me, patient as I am, to think things that an honest, loyal man can't think.
+o|gripe|Grab.
+o|royalties|Rights that came from the king.
+o|charters|Written rights.
+o|customary|Usual.
+o|ensue|Follow.
+j|Be not thyself|You're only who you are because of who your father was.
+o|letters patent|Papers from the king that give you a right.
+w|to sue|"Go to law to get his father's lands."
+o|homage|A promise to be the king's man.
+o|allegiance|Loyalty to the king.
+?|What's York's argument?|It's the smartest thing that anybody says to the king. "How did you get to be king? Your grandfather had it, and it came down to you. That's the only reason. If you break that rule for him, you've broken it for yourself." Richard's sawing off the branch that he's sitting on. A nervous old man's just explained it to him, step by step. And he says, "Think what you like."
+?|What makes York finally speak?|He's put up with murder, and exile, and robbery, and he's got a list of all of it in his head. This is the thing that breaks him, and it isn't the worst thing on the list. People are like that. They'll take a lot, and then one day somebody takes the silver. And look at what he does when he's said it. He leaves the room.
+@ 33-34
+> King Richard: Think whatever you like. We're taking his silver, his things, his money and his lands.
+> York: I won't stay here and watch. Goodbye, my lord. Nobody can tell what'll come of this. But anybody can see that bad things never turn out well.
+o|events|Results.
+@ 35
+> King Richard: Go straight to the Earl of Wiltshire, Bushy. Tell him to come to us here at Ely House, to look after this business. We'll go to Ireland tomorrow, and I think that it's about time. While we're away, we're making our uncle York the governor of England, because he's fair, and he's always loved us. Come on, my queen, we have to say goodbye tomorrow. Be happy, because we haven't got long together.
+o|straight|Right away.
+o|repair|Come.
+o|I trow|I think.
+j|he is just and always loved us|York's just told him that he's a thief, and walked out. So he puts York in charge of England. He hasn't listened to a word.
+@ 36-39
+> Northumberland: Well, my lords, the Duke of Lancaster's dead.
+> Ross: And he's alive too. His son's the duke now.
+> Willoughby: Only in name. He hasn't got the money.
+> Northumberland: He'd have plenty of both, if there was any justice.
+j|And living too|The name goes on. When a duke dies, the son's the duke.
+@ 40-43
+> Ross: My heart's full. But it'll have to break, and say nothing, before I let it out by talking freely.
+> Northumberland: No, say what you think. And if anybody repeats what you say to hurt you, I hope that he never speaks again!
+> Willoughby: Is it about the Duke of Hereford? If it is, out with it, man, and don't be scared. I've got quick ears for anything that's good for him.
+> Ross: There's nothing good that I can do for him, unless you call it good to be sorry for him. He's been robbed of what his father left him.
+o|disburden’d|Unloaded.
+o|liberal|Free.
+o|Bereft|Robbed.
+o|gelded|Cut off from. It's a farm word, for castrating an animal.
+o|patrimony|What your father leaves you.
+@ 44-46
+> Northumberland: I swear to God, it's a shame that we're putting up with this. He's a royal prince, and it's happened to a lot of other nobles too, in this country that's going downhill. The king isn't himself. He's being led by flatterers, and it's shameful. If they hate one of us, they tell him something, and he comes down hard on us, and our lives, and our children, and our heirs.
+> Ross: He's stripped the ordinary people with terrible taxes, and he's lost their hearts. He's made the lords pay for old quarrels, and he's lost their hearts too.
+> Willoughby: And they think up new ways to take money every day. There are blank forms, and "gifts", and I don't know what. But where does it all go, for God's sake?
+o|moe|More.
+o|declining|Going downhill.
+o|basely|Shamefully.
+o|prosecute|Go after.
+o|commons|Ordinary people.
+o|pill’d|Stripped bare.
+o|exactions|Ways of taking money.
+o|benevolences|"Gifts" that you weren't allowed to say no to.
+o|wot|Know.
+@ 47-51
+> Northumberland: He hasn't used it up in wars, because he hasn't fought any. He made a shameful deal, and gave up what his noble family won by fighting. He's spent more in peace than they did in their wars.
+> Ross: The Earl of Wiltshire's renting the whole kingdom.
+> Willoughby: The king's gone broke, like a ruined shopkeeper.
+> Northumberland: Shame and ruin are hanging over him.
+> Ross: He's got no money for these Irish wars, in spite of all his heavy taxes, except by robbing the banished duke.
+o|compromise|Deal.
+o|in farm|Rented.
+o|dissolution|Ruin.
+o|burthenous|Heavy.
+o|notwithstanding|In spite of.
+@ 52-56
+> Northumberland: His own noble relative! What a rotten king! But, my lords, we can hear this terrible storm singing, and we aren't looking for any shelter. We can see the wind hitting our sails hard, and we don't take them in. We feel safe, and we're going to drown.
+> Ross: We can see the shipwreck that's coming to us, and we can't get out of it now, because we've put up for so long with what's caused it.
+> Northumberland: That's not true. I can see life looking out, even through the empty eyes of death. But I don't dare to say how close some good news is.
+> Willoughby: No, tell us what you're thinking, like we've told you.
+> Ross: You can speak, Northumberland. The three of us are one person. If you say it to us, it's no more than thinking it. So be brave.
+o|tempest|Storm.
+o|sore|Hard.
+t|strike|Take down our sails.
+t|securely|Without worrying enough.
+o|tidings|News.
+?|What are these three doing?|Watch them. Nobody wants to go first. "I'd better not say." "No, go on." "Is it about the duke?" "You can trust us." They creep closer and closer, and each of them waits until it's safe. If any of them told the king, the others would be dead. It's how people really plan things like this. Nobody ever says the word.
+@ 57:0-13
+> Northumberland: Then it's like this. I've had news from Port le Blanc, a bay in Brittany. Harry, Duke of Hereford, and Lord Cobham, and the man who's just escaped from the Duke of Exeter, and his brother, who used to be Archbishop of Canterbury, and Sir Thomas Erpingham, and four or five more knights, have all been well supplied by the Duke of Brittany, with eight big ships and three thousand soldiers. They're on their way here as fast as they can come, and they mean to land on our northern coast soon. They might have done it by now, but they're waiting for the king to leave for Ireland first.
+b|Port le Blanc|It's in the north-west of France.
+o|intelligence|News.
+t|late broke|Lately escaped.
+b|Lord Cobham|After this line there's a gap in the oldest copies. The next line's about somebody else, who'd escaped from the Duke of Exeter. The dots show where a line's been lost.
+o|men of war|Soldiers.
+o|expedience|Speed.
+o|stay|Wait for.
+@ 57:14-59:*
+> Northumberland: So if we want to stop being slaves, and mend our poor country's broken wing, and buy the dirty crown back from the pawnshop, and wipe off the dust that's hiding the gold on our scepter, and make a king look like a king again, come with me to Ravenspurgh as fast as you can. But if you're too scared, stay here, and keep it a secret, and I'll go on my own.
+> Ross: To our horses! Talk about doubts to people who are frightened.
+> Willoughby: If my horse can take it, I'll be there first.
+b|slavish yoke|A wooden bar across an ox's neck.
+p|Imp out|You mended a falcon's broken wing by fixing in new feathers. The country's the bird.
+p|broking pawn|The crown's been left at a pawnshop.
+j|sceptre’s gilt|Gilt's thin gold. It sounds just like "guilt".
+b|Ravenspurgh|A harbor in the north-east of England. The sea's washed it away since then.
+o|in post|Fast.
+o|faint|Are too weak.
+?|Did you notice the timing?|Go back and count. Gaunt's just died. The king took the land about five minutes ago. And there are already eight ships at sea. Bolingbroke must have left before he heard that his father was dead. So he can't have come back just for his land. Maybe Shakespeare was squeezing the story to fit. Or maybe he wanted you to notice.
+EXPLAIN|An old man's dying, and he gives a famous speech about how much he loves England, and how the king's ruined it. The king comes in, and gets told off to his face. The old man dies, and the king takes everything that he had, on the spot. His other uncle warns him that he's breaking the same rule that makes him king. He doesn't listen. As soon as he's gone, three lords start whispering. There's an army on its way.
+== 2.2
+WHERE|c|Windsor Castle.
+WHO|The queen, with two of the king's friends. Then a lot of people with bad news, and poor old York, who's in charge.
+WANT|The queen wants to know why she's so frightened. York wants somebody to tell him what to do.
+BEFORE|The king's gone to Ireland with the army. He's left the country to an uncle who's old, and tired, and upset with him.
+@ 0-2
+> Bushy: Madam, you're much too sad. When you said goodbye to the king, you promised to put away your sadness, because it isn't good for you, and to be cheerful.
+> Queen: I did it to please the king. I can't do it to please myself. And I don't know why I should welcome a guest like sadness, except that I've said goodbye to a guest as sweet as my sweet Richard. But I've got a feeling that some sorrow that hasn't been born yet, but that's nearly ready, is coming toward me. My soul's shaking inside me, and it's shaking at nothing. It's sad about something more than saying goodbye to my lord the king.
+o|heaviness|Sadness.
+o|disposition|Mood.
+o|Save|Except.
+p|ripe in fortune’s womb|The bad thing's like a baby that's nearly ready to be born.
+@ 3
+> Bushy: Every real sadness has got twenty shadows that look like sadness, but aren't. When your eyes are full of tears, they turn one thing into lots of things. It's like those trick pictures. If you look at them straight, they're only a mess, and if you look at them from the side, you can see what they are. So your sweet Majesty's looking at your husband leaving from the side, and you're seeing sad shapes that aren't really there. If you look at it as it is, they're nothing but shadows. So, dearest queen, don't cry about anything more than your husband going away. There isn't any more to see. If you can see it, it's because of your tears, and they're crying for things that you've imagined.
+o|substance|Real thing.
+o|entire|Whole.
+b|perspectives|Trick pictures. You had to stand to one side, and then the mess turned into a face or a skull.
+o|awry|From the side.
+o|wail|Cry over.
+o|nought|Nothing.
+o|thrice-gracious|Three times gracious.
+?|Is Bushy being helpful?|He's got a very clever answer. "You're crying, so you're seeing double. It isn't real." It's neat, and it's wrong. He's one of the king's flatterers, and it's his job to say that everything's all right. The queen's got no evidence at all, and she's the only person in the palace who knows that something's coming.
+@ 4-6
+> Queen: Maybe you're right. But something inside me tells me that it's different. Either way, I can't help being sad. I'm so sad that though I'm thinking about nothing, it's a heavy nothing, and it makes me weak and scared.
+> Bushy: It's only your imagination, my dear lady.
+> Queen: It's anything but that. Imagination always comes from some older sadness. Mine doesn't. Either nothing's given me this something that I'm sad about, or there's something in the nothing that I'm sad about. It's mine, but I haven't got it yet. I don't know what it is. I can't give it a name. I think that it's a sorrow with no name.
+o|conceit|Imagination.
+o|derived|Comes.
+o|begot|Made, been the father of.
+b|in reversion|Something that's yours, but that you haven't got yet.
+?|What's she trying to say?|"I'm frightened, and I don't know what of." It comes out all twisted, with nothing and something chasing each other around. Bushy tells her very politely that it's all in her head. If you've ever had that feeling in your stomach, and somebody's told you not to be silly, you'll know what she's going through. And then the door opens.
+@ 7-9
+> Green: God save your Majesty! And I'm glad to see you, gentlemen. I hope that the king hasn't sailed for Ireland yet.
+> Queen: Why do you hope that? It's better to hope that he has. His plans need speed, and there's hope if he's fast. So why do you hope that he hasn't sailed?
+o|designs|Plans.
+o|crave|Need.
+o|wherefore|Why.
+@ 10-13
+> Green: Because he's our hope, and he might have brought his army back, and destroyed the hopes of an enemy who's landed here in force. The banished Bolingbroke's called himself home. He's got weapons in his hands, and he's arrived safely at Ravenspurgh.
+> Queen: God in heaven forbid!
+> Green: Oh, madam, it's too true. And here's what's worse. Lord Northumberland, and his young son Henry Percy, and Lord Ross, and Lord Beaumond, and Lord Willoughby, with all their powerful friends, have run off to join him.
+> Bushy: Why haven't you announced that Northumberland and the rest of the rebels are traitors?
+o|retired his power|Brought his army back.
+j|repeals himself|Only the king's supposed to call him back. He's called himself.
+o|uplifted arms|Weapons in his hands.
+o|revolted faction|Rebel group.
+@ 14-17
+> Green: We have. And because of that the Earl of Worcester's broken his staff, and given up his job, and all the king's servants have run away with him to Bolingbroke.
+> Queen: So, Green, you're the midwife to my sorrow, and Bolingbroke's the horrible baby. Now my soul's had its monster. I'm like a mother who's just given birth, and I've got pain on top of pain, and sorrow on top of sorrow.
+> Bushy: Don't give up hope, madam.
+> Queen: Who's going to stop me? I'll give up hope. I'll be the enemy of hope, because it's a cheat. It's a flatterer, and a hanger-on, and it keeps death away. Death would gently untie the ropes of life, and false hope drags it out to the bitter end.
+b|broke his staff|The man who ran the king's house carried a white stick. If you broke it, you'd quit. He's Northumberland's brother.
+p|midwife|The person who helps a baby to be born. Her sorrow's arrived at last.
+o|prodigy|Monster.
+o|enmity|War, hate.
+o|cozening|Cheating.
+o|parasite|Somebody who lives off you.
+o|lingers in extremity|Drags out to the very end.
+@ 18-20
+> Green: Here's the Duke of York.
+> Queen: He's got his armor on around his old neck. Oh, he looks so worried! Uncle, for God's sake, say something to comfort us.
+b|signs of war|A piece of armor around his neck.
+t|careful business|Worry.
+@ 21
+> York: If I did, I'd be lying about what I think. Comfort's in heaven, and we're on the earth, where there's nothing but trouble, and worry, and sadness. Your husband's gone to save something a long way off, and other people have come here to make him lose what he's got at home. He's left me to hold up his country, and I'm so weak and old that I can't hold up myself. He's eaten too much, and now he's going to be sick for it. Now he'll find out about the friends who flattered him.
+o|belie|Lie about.
+o|crosses|Troubles.
+o|Whilst|While.
+o|underprop|Hold up.
+p|the sick hour that his surfeit made|He's eaten too much, and now he'll be sick.
+o|try|Test.
+@ 22-26
+> Servant: My lord, your son had gone before I got there.
+> York: Had he? Well, all right! Let it all go wherever it wants! The lords have run away, and the ordinary people don't care, and I'm afraid that they'll rebel, and take Hereford's side. You, go to Plashy, to my sister Gloucester. Ask her to send me a thousand pounds right away. Wait, take my ring.
+> Servant: My lord, I forgot to tell you, I stopped there today when I was going by. But it'll make you sad to hear the rest.
+> York: What is it, boy?
+o|Sirrah|"You", to a servant.
+o|sister|Sister-in-law. She's the widow from the second scene.
+b|take my ring|It'd prove that the message was really from him.
+o|knave|Boy.
+@ 27-28:9
+> Servant: An hour before I got there, the duchess died.
+> York: God have mercy! What a tide of sorrows is rushing in on this sad country, all at once! I don't know what to do. As long as I hadn't done anything disloyal, I wish to God that the king had cut off my head along with my brother's. Haven't any messengers been sent to Ireland? Where are we going to get the money for this war? Come, sister... cousin, I mean. Please, forgive me. You, go home, get some carts, and bring the armor that's there.
+b|the duchess died|She said that she'd go home and die, and she did. He was going to ask her for money.
+o|untruth|Disloyalty.
+o|posts dispatch’d|Messengers sent.
+?|Why does he call her "sister"?|He's talking to the queen, and out comes "sister". His head's still with the woman who's just died. Then he's embarrassed, and he says sorry. It's a tiny slip, in the middle of a war, and it tells you more about him than any speech could. He's an old man who's had too much bad news in one day.
+@ 28:10-24
+> York: Gentlemen, will you go and find some soldiers? If I know how to sort out all this mess that's been pushed into my hands, never believe me again. They're both my family. One of them's my king, and my oath and my duty both tell me to defend him. The other one's my relative too, and the king's done him wrong, and my conscience and my blood tell me to put it right. Well, we've got to do something. Come on, cousin, I'll find somewhere for you to go. Gentlemen, go and get your men together, and meet me soon at Berkeley. I ought to go to Plashy too, but there isn't time. Nothing's right, and everything's been left in a mess.
+o|muster|Gather.
+o|dispose of you|Find a place for you.
+b|Berkeley|A castle in the west of England.
+o|uneven|In a mess.
+b|at six and seven|In a mess. People still say "at sixes and sevens".
+?|Could you do any better than York?|He's been left with a country, and no army, no money and no orders. Both sides are his family. One of them's the king, and the other one's been robbed. He knows who's in charge, and he knows who's right, and they aren't the same person. He can't make up his mind. It's easy to laugh at him. But what's the right answer?
+@ 29-33
+> Bushy: The wind's right for news to go to Ireland, but none's coming back. It's quite impossible for us to raise an army as big as the enemy's.
+> Green: And besides, we're close to the king because he loves us, so we're close to the hate of everybody who doesn't love the king.
+> Bagot: And that means the ordinary people, who keep changing sides. Their love's in their purses. Whoever empties them fills their hearts with deadly hate.
+> Bushy: And they all blame the king for that.
+> Bagot: If they're the judges, they'll blame us too, because we've always been close to the king.
+w|The wind sits fair|"The wind's blowing the right way."
+o|levy power|Raise an army.
+o|Proportionable|Big enough.
+o|wavering|Always changing.
+w|If judgement lie in them|"If they're the ones who judge."
+@ 34-36
+> Green: Well, I'm going straight to Bristol castle, to be safe. The Earl of Wiltshire's already there.
+> Bushy: I'll go there with you. The people hate us, and they won't do much for us, except tear us to pieces like dogs. Will you come with us?
+> Bagot: No. I'm going to Ireland, to his Majesty. Goodbye. If my heart's telling me the truth, the three of us are parting here, and we'll never meet again.
+o|refuge|Safety.
+o|office|Help.
+o|curs|Dogs.
+o|presages|Feelings about the future.
+@ 37-40
+> Bushy: That depends on how well York does at beating back Bolingbroke.
+> Green: Oh, the poor duke! He's trying to count the sand, and drink the sea dry. For every man who fights on his side, thousands will run away. Goodbye, once and for all, forever.
+> Bushy: Well, we may meet again.
+> Bagot: I'm afraid that we never will.
+p|numbering sands|Counting every grain of sand. It can't be done.
+?|What do the king's friends do?|There's an enemy in the country, and the king's away. So one of them goes to hide in a castle, and another one goes with him, and the third one runs to the king. Not one of them says, "Let's go and help York." Gaunt said that they were only flatterers. It's taken about ten minutes to find out if he was right.
+EXPLAIN|The queen's got a horrible feeling, and everybody tells her that it's nothing. Then a man runs in and says that Bolingbroke's landed with an army. The lords are all running to join him. Old York's been left in charge. He's got no soldiers and no money, and he likes both sides. The king's friends look at each other, and run away.
+== 2.3
+WHERE|d|Wilds in Gloucestershire.
+WHO|Bolingbroke, back in England with an army, and Lord Northumberland, who can't stop being nice to him. Watch how the crowd around him gets bigger.
+WANT|Bolingbroke says that he's only come for his father's land. York wants to believe him.
+BEFORE|He was banished for six years. It's been a few weeks. The king's still in Ireland.
+@ 0-2
+> Bolingbroke: How far is it to Berkeley now, my lord?
+> Northumberland: Believe me, noble lord, I don't know Gloucestershire. These high, wild hills, and rough, bumpy roads, make every mile longer and more tiring. But your lovely conversation's been like sugar. It's made the hard road sweet. I was thinking what a tiring road it must be from Ravenspurgh to the Cotswolds for Ross and Willoughby, without your company. I promise you, it's made the journey fly by for me. But they've got the hope of having what I've got, and hoping for something nice is nearly as nice as having it. That'll make the road seem short to those tired lords, like seeing you has for me.
+o|discourse|Conversation.
+o|delectable|Delightful.
+o|bethink me|Think.
+o|wanting|Without.
+o|protest|Promise.
+o|beguiled|Made pass quickly.
+o|tediousness|Boredom.
+j|your noble company|They've been riding over hills in the rain, and he's going on like this. The old king was full of flatterers. Here's the new man, and he's got one already.
+@ 3-5
+> Bolingbroke: My company isn't worth nearly as much as your kind words. But who's this?
+> Northumberland: It's my son, young Harry Percy. My brother Worcester's sent him, from wherever he is. Harry, how's your uncle?
+o|whencesoever|From wherever he is.
+b|Harry Percy|He's better known as Hotspur, because he's always in a hurry.
+@ 6-10
+> Percy: I thought that you'd tell me how he is, my lord.
+> Northumberland: Why, isn't he with the queen?
+> Percy: No, my good lord. He's left the court, and broken the staff that he carried for his job, and sent the king's servants away.
+> Northumberland: What was his reason? He hadn't made up his mind to do that when we last talked.
+> Percy: Because they announced that you're a traitor. But he's gone to Ravenspurgh, my lord, to offer to serve the Duke of Hereford. And he sent me by way of Berkeley, to find out what army the Duke of York had raised there, and then go on to Ravenspurgh.
+o|dispersed|Broken up.
+o|resolved|Decided.
+w|proclaimed traitor|They read it out in public.
+o|repair|Go.
+@ 11-15
+> Northumberland: Have you forgotten the Duke of Hereford, boy?
+> Percy: No, my good lord. You can't forget what you never remembered. As far as I know, I've never seen him in my life.
+> Northumberland: Then get to know him now. This is the duke.
+> Percy: My gracious lord, I offer you my service, for what it's worth. I'm soft, and green, and young. When I'm older it'll be riper, and stronger, and worth more to you.
+> Bolingbroke: Thank you, good Percy. You can be sure that there's nothing that makes me happier than having a heart that remembers my good friends. As my luck gets riper, along with your love, it'll always pay you back for it. My heart makes you this promise, and my hand signs it.
+j|that is not forgot|He's got no time for nonsense. How can you forget a man that you've never met?
+t|tender|Offer. Then he uses it again to mean "soft".
+o|approved|Tested.
+o|desert|Worth.
+o|still|Always.
+o|recompense|Reward.
+o|covenant|Promise.
+?|How good is he at this?|He's very good. He shakes the boy's hand, and says that good friends are what makes him happiest. He's poor, but he'll pay everybody back later. He says it to everyone, one at a time, in nearly the same words. You could say that he's charming. You could also say that he's hiring. Listen to how often he talks about money.
+@ 16-19
+> Northumberland: How far is it to Berkeley? And what's good old York doing there with his soldiers?
+> Percy: There's the castle, by that clump of trees. I've heard that there are three hundred men in it. Lord York's inside, and Lord Berkeley, and Lord Seymour, and nobody else who's important.
+> Northumberland: Here come Lord Ross and Lord Willoughby. They've got blood on their spurs, and they're red in the face from hurrying.
+o|tuft|Clump.
+o|estimate|Importance.
+b|Bloody with spurring|They've kicked their horses so hard that there's blood on the spurs.
+@ 20-23
+> Bolingbroke: Welcome, my lords. I know that you've ridden after a banished traitor because you love him. All the money that I've got is thanks, and you can't put it in your pocket. When I'm richer, I'll pay you back for your love and your trouble.
+> Ross: Having you here makes us rich, most noble lord.
+> Willoughby: And it's worth much more than the trouble that we took to get it.
+> Bolingbroke: Thanks, always. That's what a poor man's got in the bank. Until my baby luck grows up, it'll have to do for a present. But who's this?
+o|unfelt|That you can't touch.
+o|surmounts|Is worth more than.
+o|exchequer|Bank.
+w|my infant fortune comes to years|"My baby luck grows up."
+o|bounty|Presents.
+@ 24-28
+> Northumberland: I think that it's Lord Berkeley.
+> Berkeley: My Lord of Hereford, I've got a message for you.
+> Bolingbroke: My lord, I only answer to "Lancaster". I've come to England to look for that name, and I've got to hear it in your mouth before I'll answer anything that you say.
+> Berkeley: Don't get me wrong, my lord. I don't mean to scratch out any title that you've got. I've come to you, my lord, lord of whatever you like, from the Duke of York, who's ruling this country, to find out what's made you take advantage while the king's away, and frighten our peaceful country with weapons that you've picked up yourself.
+j|to Lancaster|He won't answer to his old name. His father's dead, so he's the Duke of Lancaster now. The king's taken it, and he's taking it back.
+o|aught|Anything.
+o|raze|Scratch.
+j|what lord you will|"Lord Whatever-you-like." He isn't impressed.
+o|regent|The person who rules while the king's away.
+o|pricks you on|Pushes you.
+o|the absent time|The time when the king's away.
+o|native|Our own country's.
+o|self-born|Picked up for himself.
+?|Is he really humble?|He kneels, very politely, with an army behind him. His uncle sees it right away. "Show me your heart, not your knee." There's a lot of kneeling in this play. Every time, you've got to ask what the man standing next to him is holding.
+@ 29-32
+> Bolingbroke: I won't need you to carry my answer. Here he is himself. My noble uncle!
+> York: Show me that your heart's humble, not your knee. Your knee's lying.
+> Bolingbroke: My gracious uncle...
+o|deceiveable|Meant to fool people.
+@ 33:0-9
+> York: Tut, tut! Don't "gracious" me, and don't "uncle" me. I'm no traitor's uncle. And that word "gracious" is dirty in a mouth like yours. Why have those legs, that were banished and forbidden to come back, dared to touch one speck of England's ground? And there are more questions than that. Why have they dared to march so many miles across her peaceful chest, scaring her pale little villages with war, and showing off with weapons that everybody hates?
+j|Grace me no grace|He takes the word and throws it back. We still do it: "Don't 'darling' me!"
+o|profane|Dirty, wicked.
+o|dust|Speck.
+o|ostentation|Showing off.
+o|despised arms|Hated weapons.
+@ 33:10-19
+> York: Have you come because the king's away? Why, you silly boy, the king was left behind. His power's here in my loyal heart. If only I was as young and hot now as I was when your brave father Gaunt and I rescued the Black Prince, that young god of war, from the middle of thousands of Frenchmen! Oh, then this arm of mine would punish you fast enough. But now it's a prisoner, because it shakes.
+o|hence|Away.
+b|the Black Prince|The king's father. York's telling an old war story.
+o|palsy|A sickness that makes you shake.
+o|chastise|Punish.
+o|minister|Give.
+@ 34-35
+> Bolingbroke: My gracious uncle, tell me what I've done wrong. What have I broken?
+> York: The worst thing that you could. It's plain rebellion, and hateful treason. You're a banished man, and you've come back here before your time's up, waving weapons at your king.
+o|condition|Rule, or kind of behavior.
+o|gross|Plain.
+o|expiration|End.
+o|braving|Showing off, threatening.
+@ 36:0-15
+> Bolingbroke: When I was banished, I was banished as Hereford. I've come back as Lancaster. And, noble uncle, please look at what's been done to me with a fair eye. You're my father, because I think that I can see old Gaunt alive in you. Oh then, my father, will you let me stand here as a homeless tramp, with everything that's mine torn out of my arms, and given to wasters who came from nowhere? Why was I born? If my cousin's the King of England, then I'm the Duke of Lancaster. It's the same rule. You've got a son, Aumerle, my noble cousin. If you'd died first, and he'd been walked on like this, he'd have found a father in his uncle Gaunt, who'd have chased the people who'd wronged him until they were cornered.
+o|indifferent|Fair, not on either side.
+o|perforce|By force.
+o|unthrifts|People who waste money.
+b|If that my cousin king be King of England|It's York's own argument from before. If a son gets what his father had, it works for everybody.
+b|chase them to the bay|Hunt them until they're cornered and have to turn and fight.
+?|How does he get around his uncle?|Watch what he does. First he says, "You're my father." Then he says, "Imagine that it was your son." Then he asks for the law, and nobody loves the law more than York does. Every sentence is aimed at one old man's weak spots. It's all true, and it's all very clever. By the end York's shouting has stopped, and he's explaining himself to them.
+@ 36:16-23
+> Bolingbroke: They won't let me claim my land here, though I've got papers that say that I can. My father's things have all been taken and sold, and the money's all been badly spent. What do you want me to do? I'm a citizen, and I'm asking for the law. They won't let me have a lawyer. So I'm here myself, to claim what comes to me by right from my father.
+o|sue my livery|Claim my land at law.
+o|distrain’d|Taken.
+o|amiss|Wrongly.
+o|attorneys|Lawyers.
+o|of free descent|By being born to it.
+?|What's he asking for?|Only his father's land. He says it in plain, sad, sensible words, and everything that he says is true. He's been robbed, and nobody will let him near a court. You'd be on his side. But he's got three thousand soldiers with him. If you only want your house back, do you bring an army? And could he have got it any other way? That's why the play's so hard to judge.
+@ 37-39
+> Northumberland: The noble duke's been treated very badly.
+> Ross: It's up to your Grace to put it right.
+> Willoughby: Low men have got rich on what belongs to him.
+w|It stands your grace upon|"It's up to your Grace."
+o|endowments|Property.
+@ 40
+> York: My lords of England, let me tell you this. I felt it when my cousin was wronged, and I did everything that I could to put it right. But to come like this, waving weapons, and cut himself a slice, and get what's right by doing wrong, can't be allowed. And you who help him to do it are helping a rebellion, and you're all rebels.
+p|Be his own carver|You were supposed to wait for your slice of meat. He's helping himself.
+o|abet|Help.
+@ 41
+> Northumberland: The noble duke's sworn that he's only come for what's his. We've all sworn hard to help him to get it. And I hope that anybody who breaks that oath never has a happy day!
+@ 42
+> York: Well, well, I can see how this is going to end. I can't stop it, I have to admit, because my army's weak, and everything's been left in a bad way. But if I could, I swear by God who gave me life, I'd arrest you all, and make you kneel and beg the king for mercy. But I can't. So I want you to know that I'm not on either side. So goodbye. Unless you'd like to come into the castle, and rest there tonight.
+o|issue|End, result.
+o|ill left|Left in a bad way.
+o|attach|Arrest.
+t|stoop|Kneel.
+o|neuter|Not on either side.
+o|repose you|Rest.
+?|What's he just done?|He calls them rebels. He says that he'd arrest every one of them if he could. Then he says that he's neutral. Then he asks them in for the night. It's a funny line, and it's a terrible one. He was the last man who was standing in the way. He didn't decide to change sides. He just got tired. It's how a lot of history gets made.
+@ 43-44
+> Bolingbroke: We'll say yes to that, uncle. But we've got to persuade your Grace to come with us to Bristol castle. They say that Bushy and Bagot and their friends are holding it. They're caterpillars, eating up the country, and I've sworn to pick them off and throw them away.
+> York: Maybe I'll go with you. But I'll wait a bit, because I don't like breaking our country's laws. You aren't my friends, and you aren't my enemies, but you're welcome. If I can't cure it, I won't worry about it.
+o|complices|Partners in crime.
+p|caterpillars of the commonwealth|The country's a garden, and they're eating it.
+j|weed and pluck away|He said that he'd come for his land. Now he's got a job to do for the whole country.
+o|loath|Not willing.
+o|redress|Being put right.
+EXPLAIN|Bolingbroke's back, and more and more lords come and join him. He's got something nice to say to every one of them. His old uncle York shouts at him for breaking the law. Bolingbroke says that he only wants his father's land, and he makes a very good case. York says that he's a rebel, and that he can't stop him, and would he like to stay the night?
+== 2.4
+WHERE|d|A camp in Wales.
+WHO|Lord Salisbury, who's loyal to the king, and the captain of a Welsh army.
+WANT|Salisbury wants the Welsh to wait one more day. They've had enough.
+BEFORE|The king's due back from Ireland, and this is the only big army that he's got left in the country. They've been waiting for ten days.
+@ 0-2
+> Captain: My lord of Salisbury, we've waited ten days, and it's been hard to keep our men together. And we still haven't heard anything from the king. So we're all going home. Goodbye.
+> Salisbury: Wait one more day, you loyal Welshman. The king's putting all his trust in you.
+o|stay’d|Waited.
+o|hardly|With difficulty.
+o|tidings|News.
+o|disperse ourselves|Go home.
+o|trusty|Loyal.
+o|reposeth|Puts.
+@ 3
+> Captain: People think that the king's dead. We won't stay. All the bay trees in our country have dried up. Shooting stars are scaring the real ones. The pale moon looks bloody, and thin prophets are whispering that something terrible's going to change. Rich men look sad, and criminals dance and jump around. The rich are scared of losing what they've got, and the others hope to get it in a war. You see signs like these before a king dies, or falls. Goodbye. Our men have gone, because they're quite sure that Richard, their king, is dead.
+b|bay-trees|Bay leaves were for winners, and the tree's green all year. If it dried up, it was a bad sign.
+o|meteors|Shooting stars.
+b|fixed stars|The ones that never move. Everything that's supposed to stay still is moving.
+o|ruffians|Criminals.
+o|forerun|Come before.
+?|Do you believe in signs?|They've heard nothing for ten days, so they fill the silence. Trees, the moon, thin men whispering. Everybody's got a story. It isn't that the king's dead. It's that nobody's told them that he isn't. Look at the detail about who's sad and who's dancing, too. The rich are scared, and the people with nothing are having a party. That bit isn't magic at all.
+@ 4
+> Salisbury: Oh, Richard, my heart's heavy, and I can see your glory falling out of the sky to the low earth, like a shooting star. Your sun's going down in the west, crying. It means that there are storms on the way, and sadness, and trouble. Your friends have run away to serve your enemies, and all your luck's going against you.
+o|base|Low.
+o|firmament|Sky.
+p|Thy sun sets weeping|The sun was Richard's own badge. It's going down.
+o|Witnessing|Showing.
+o|crossly|Against.
+EXPLAIN|A Welsh army's been waiting ten days for the king to come back from Ireland. There's no news, and people are seeing bad signs everywhere, so they decide that he's dead and go home. It's the only big army that he had.
