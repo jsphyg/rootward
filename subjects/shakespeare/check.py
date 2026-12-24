@@ -42,6 +42,10 @@ def add(f,act):
         if not re.search('scene|prologue|epilogue|chorus',ty): continue
         i=sec.get('id') or '';m=re.search(r'scene-\d+-(\d+)$',i);SRC[f'{act}.'+(m[1] if m else 'E' if 'epilogue' in ty+i else 'P')]=words(sec)
 add('prologue.xhtml',1)
+if os.path.exists(os.path.join(R,'induction.xhtml')):
+    for sec in ET.parse(os.path.join(R,'induction.xhtml')).getroot().iter(X+'section'):
+        m=re.search(r'induction-scene-(\d+)$',sec.get('id') or '')
+        if m: SRC['1.I'+m[1]]=words(sec)
 for a in range(1,6): add(f'act-{a}.xhtml',a)
 add('epilogue.xhtml',5)
 FIX={}

@@ -23,8 +23,8 @@ SP={(a,int(b)):v for a,b,v in C.get('sp',[])}   # speeches that the source print
 PART=[int(x) for x in sys.argv[sys.argv.index('-a')+1].split(',')] if '-a' in sys.argv else None   # -a 1,2 checks only those acts
 SHOW=C.get('show',{});TITLE=C['titles'];WORD={1:'One',2:'Two',3:'Three',4:'Four',5:'Five'}
 NAMES='|'.join(re.escape(x) for x in sorted({r['who'] for s in S.values() for r in s['rows'] if r['who']}|set(SHOW.values())|set(C.get('names',[]))|set('First Second Third Fourth Both All Everyone Servant Messenger'.split()),key=lambda x:-len(x)))
-lab=lambda i:{'P':'Prologue','E':'Epilogue'}.get(i[2:],i)
-full=lambda i:{'P':f'Act {i[0]}, Prologue' if i!='1.P' else 'Prologue','E':'Epilogue'}.get(i[2:],f'Act {i[0]}, Scene {i[2:]}')
+lab=lambda i:{'P':'Prologue','E':'Epilogue','I1':'Induction 1','I2':'Induction 2'}.get(i[2:],i)
+full=lambda i:{'P':f'Act {i[0]}, Prologue' if i!='1.P' else 'Prologue','E':'Epilogue','I1':'Induction, Scene 1','I2':'Induction, Scene 2'}.get(i[2:],f'Act {i[0]}, Scene {i[2:]}')
 def parse(txt):
     out=[];cur=g=None
     for ln in txt.split('\n'):
@@ -36,7 +36,7 @@ def parse(txt):
         if f[0] in('WHO','WANT','BEFORE','EXPLAIN'): assert len(f)==2,ln;cur['meta'][f[0]]=sm(f[1])
         elif f[0]=='WHERE': cur['meta']['WHERE']={'text':f[2].replace("'",'’'),'n':f[3:]}
         elif f[0]=='?':
-            u=f[2].startswith('unsure ');g['ask'].append((sm(f[1]),sm(f[2][7:] if u else f[2])))
+            g['ask'].append((sm(f[1]),sm(f[2].replace('unsure ',''))))
         else:
             assert f[0] in 'otjpbw' and len(f) in(3,4),ln
             body=f[2].strip();uns=False
@@ -128,9 +128,9 @@ for x in MISS: print('MISS',*x)
 if MISS: sys.exit('phrases not found')
 if DROP: print('DROP',DROP);sys.exit(1)
 if PART: print(stats);print('notes',len(ALL));sys.exit()
-ACTS=''.join(f'<h2><a href="act-{a}.html">Act {a}</a></h2><ol>'+''.join(f'<li><a href="act-{a}.html#scene-{i[2:]}"><span>{ {"P":"Pro.","E":"Epi."}.get(i[2:],i)}</span><b>{E(sm(TITLE[i]))}</b></a></li>' for i in S if i[0]==str(a))+'</ol>' for a in range(1,6))
+ACTS=''.join(f'<h2><a href="act-{a}.html">Act {a}</a></h2><ol>'+''.join(f'<li><a href="act-{a}.html#scene-{i[2:]}"><span>{ {"P":"Pro.","E":"Epi.","I1":"Ind. 1","I2":"Ind. 2"}.get(i[2:],i)}</span><b>{E(sm(TITLE[i]))}</b></a></li>' for i in S if i[0]==str(a))+'</ol>' for a in range(1,6))
 fx=C.get('fixes',[]);N1=['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve']
-FX='' if not fx else f'<li>{N1[len(fx)]} small slip{"s" if len(fx)>1 else ""} in that file {"were" if len(fx)>1 else "was"} corrected from the {C.get("fixfrom","first complete printing of 1623")}: '+(', '.join(fx[:-1])+' and '+fx[-1] if len(fx)>1 else fx[0])+'. Nothing else in the play was changed.</li>'
+FX='' if not fx else f'<li>{"These small slips" if len(fx)>1 else "This small slip"} in that file {"were" if len(fx)>1 else "was"} corrected from the {C.get("fixfrom","first complete printing of 1623")}: '+(', '.join(fx[:-1])+' and '+fx[-1] if len(fx)>1 else fx[0])+'. Nothing else in the play was changed.</li>'
 I=tpl('index.html')
 for k,v in {'HERO':rd('hero.html'),'ACTS':ACTS,'NN':f'{len(ALL):,}','NQ':str(nask),'TITLE':C['title'],'SLUG':C['slug'],'PITCH':f'<p class="pitch">{E(sm(C["pitch"]))}</p>','ASK':E(sm(C['ask'])),'BASE':E(sm(C['base'])),'FIXES':FX.replace("'","’"),
  'WORDS':''.join(f'<dt>{E(sm(a))}</dt><dd>{E(sm(b))}</dd>' for a,b in C['words']),

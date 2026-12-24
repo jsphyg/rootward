@@ -1,0 +1,419 @@
+== 2.1
+WHERE|b|Padua. A room in Baptista’s house.
+WHO|Katharina and Bianca, then their father. Then everybody: Petruchio, Gremio, Hortensio dressed as a music teacher, Lucentio dressed as a Latin teacher, and Tranio dressed as Lucentio.
+WANT|Petruchio wants to win Katharina in one meeting. The others want him to succeed.
+BEFORE|The men have been drinking together. At home, Katharina's got her sister alone, and she's tied her hands.
+@ 0-3
+> Katharina and Bianca come in. Bianca's hands are tied.
+> Bianca: Good sister, don't hurt me, and don't shame yourself, by making me a servant and a slave. I hate that. But as for these other silly things, untie my hands and I'll pull them off myself, yes, all my clothes, down to my skirt. Or I'll do whatever you tell me, because I know very well what I owe to people who are older than me.
+> Katharina: Tell me, I order you. Out of all the men who want you, who do you love best? And don't lie.
+> Bianca: Believe me, sister, of all the men alive, I've never seen that special face that I could love more than any other.
+o|bondmaid|A slave girl.
+o|disdain|Hate, think is beneath me.
+o|gawds|Cheap jewelry and trinkets.
+o|raiment|Clothes.
+o|petticoat|A skirt worn under the dress.
+j|my duty to my elders|It sounds sweet. She's also telling her sister that she's old.
+o|charge|Order.
+o|dissemble|Lie, pretend.
+o|beheld|Seen.
+o|fancy|Love.
+@ 4-8
+> Katharina: You spoiled thing, you're lying. Isn't it Hortensio?
+> Bianca: If you like him, sister, I swear that I'll speak to him for you myself. You can have him.
+> Katharina: Oh, then maybe you like money better. You'll have Gremio, so that he can keep you in nice clothes.
+> Bianca: Is it because of him that you're so jealous of me? No, then you're joking. Now I can see that you've only been joking all this time. Please, sister Kate, untie my hands.
+> Katharina: If that's a joke, then so was all the rest. (She hits her.)
+o|Minion|Spoiled little pet.
+t|affect|Like.
+o|belike|Perhaps.
+o|keep you fair|Keep you in fine clothes.
+t|envy|Hate.
+o|jested|Joked.
+?|Is Bianca as sweet as she looks?|She's the one who's tied up, and she's the one who's been hit, so nobody can blame her. But read what she says. She calls Kate "older", and says "you can have him, if you want him". She does it so politely that nobody could prove that it's an insult. Kate can tell.
+@ 9-14
+> Baptista comes in.
+> Baptista: What's this, young lady? What's made you so rude? Bianca, come over here. Poor girl, she's crying. Go and do your sewing, and don't have anything to do with her. (To Katharina.) Shame on you, you nasty, devilish thing! Why do you hurt her, when she's never hurt you? When did she ever say one bitter word to you?
+> Katharina: She mocks me by saying nothing, and I'll get my revenge. (She runs at Bianca.)
+> Baptista: What, in front of me? Bianca, go inside. (Bianca leaves.)
+> Katharina: Oh, so you won't let me? No, now I see that she's your treasure. She's got to have a husband. I'll have to dance barefoot on her wedding day, and because you love her, I'll have to lead apes into hell. Don't talk to me. I'll go and sit and cry, until I can find a way to get my revenge. (She leaves.)
+> Baptista: Was any gentleman ever as unhappy as I am? But who's this coming?
+o|insolence|Rudeness.
+o|ply thy needle|Get on with your sewing.
+o|hilding|A worthless, vicious animal.
+o|cross thee|Annoy you.
+o|flouts|Mocks.
+w|suffer me|"Let me."
+b|dance bare-foot on her wedding day|An older sister who wasn't married was supposed to dance barefoot at the younger one's wedding. It was a way to shame her, or to bring her luck.
+b|lead apes in hell|People said that women who died without a husband had to lead apes around in hell, since they'd had no children to lead.
+o|occasion|Chance.
+?|Why's Kate so angry with her?|It's all in "she is your treasure". Her father comes in, sees one daughter crying, and comforts her. He calls the other one a devil. Maybe he's right to be angry. But nobody asks Kate anything. She says that she's going to go and cry. It's the first time that anybody could guess that she's unhappy, and he's too busy feeling sorry for himself to notice.
+@ 15-22
+> Gremio comes in, with Lucentio dressed as a poor man, Petruchio, Hortensio dressed as a musician, Tranio, and Biondello carrying a lute and books.
+> Gremio: Good morning, neighbor Baptista.
+> Baptista: Good morning, neighbor Gremio. God keep you, gentlemen!
+> Petruchio: And you, good sir! Please, haven't you got a daughter called Katharina, who's beautiful and good?
+> Baptista: I've got a daughter, sir, called Katharina.
+> Gremio: You're too blunt. Do it properly.
+> Petruchio: You're wrong, Signior Gremio. Let me talk. (To Baptista.) I'm a gentleman from Verona, sir. I've heard about her beauty and her cleverness, how friendly she is, how shy and modest, her wonderful qualities and her gentle ways. So I've been bold enough to come to your house as a pushy guest, to see with my own eyes what I've heard about so often. And to pay for my welcome, here's one of my men as a present. (He brings Hortensio forward.) He's good at music and math, and he can teach her everything about them, though I know that she knows some already. Take him, or you'll hurt my feelings. His name's Licio, and he was born in Mantua.
+> Baptista: You're welcome, sir, and so is he, for your sake. But as for my daughter Katharine, I know this much. She isn't right for you, and I'm sorry about it.
+o|Good morrow|Good morning.
+j|fair and virtuous|Baptista doesn't say yes to that part.
+j|I have a daughter, sir, called Katharina|He agrees that he's got a daughter. That's as far as he'll go.
+o|orderly|Properly.
+o|affability|Friendliness.
+o|bashful|Shy.
+j|mild behaviour|Everybody in the room is trying not to look at each other.
+t|forward|Pushy.
+o|entertainment|Welcome.
+o|Cunning|Skilled.
+o|Whereof|Of which.
+w|She is not for your turn|"She's not the right one for you."
+?|How does Petruchio get past everybody?|He's rude, but he's rude in a friendly way, and he never stops moving. He says that she's sweet and shy, and everybody knows that she isn't, and nobody dares to say it. He's giving them what they want, so they let him talk. People who are very sure of themselves can get away with a lot.
+@ 23-29
+> Petruchio: I see that you don't want to lose her, or else you don't like me.
+> Baptista: Don't get me wrong. I'm only telling you what I see. Where are you from, sir? What's your name?
+> Petruchio: My name's Petruchio. I'm the son of Antonio, who's well known all over Italy.
+> Baptista: I know him well. You're welcome, for his sake.
+> Gremio: Excuse me for interrupting your story, Petruchio, but please let us poor beggars talk too. Get back! You're amazingly pushy.
+> Petruchio: Oh, excuse me, Signior Gremio. I want to get on with it.
+> Gremio: I'm sure you do, sir. But you'll be sorry. Neighbor, this present of his is very nice, I'm sure. To show the same kindness, since you've been kinder to me than to anybody, I'm giving you this young scholar. (He brings Lucentio forward.) He's been studying for a long time in Rheims. He's as good at Greek, Latin and other languages as the other one is at music and math. His name's Cambio. Please let him work for you.
+o|Whence|Where from.
+o|Saving your tale|With all respect to your story.
+o|petitioners|People asking for something.
+j|Baccare|It's fake Latin for "get back!"
+w|I would fain be doing|"I want to get on with it." It's also got a rude meaning.
+o|grateful|Welcome, pleasing.
+b|Rheims|A city in France with a university.
+b|Cambio|It's Italian for "exchange". He's a man who's been swapped.
+@ 30-36
+> Baptista: A thousand thanks, Signior Gremio. Welcome, good Cambio. (To Tranio.) But kind sir, I think that you're a stranger here. Can I be so bold as to ask why you've come?
+> Tranio: Excuse me, sir, I'm the one who's being bold. I'm a stranger in this city, and I want to marry your daughter, the beautiful, good Bianca. I know that you've firmly decided to marry off the oldest sister first. All that I'm asking is this. When you know who my family is, let me be welcome with the others who are courting her, and let me see her and be liked as much as they are. And for your daughters' education, I'm giving you this simple instrument, and this small packet of Greek and Latin books. If you take them, that makes them worth a lot.
+> Baptista: Your name's Lucentio? Where are you from, please?
+> Tranio: From Pisa, sir. I'm Vincentio's son.
+> Baptista: He's a powerful man in Pisa. I've heard a lot about him. You're very welcome, sir. (To Hortensio and Lucentio.) You take the lute, and you take the books. You'll go and see your students right away. Hello in there! (A servant comes in.) You, take these gentlemen to my daughters. Tell them both that these are their teachers, and to treat them well. (They go off.) We'll go for a little walk in the garden, and then have dinner. You're all very welcome, and please believe it.
+o|methinks|I think.
+t|walk like a stranger|Stand apart, like somebody who doesn't know anybody.
+o|suitor|A man who wants to marry somebody.
+o|preferment of|Putting first.
+o|parentage|Family.
+o|bestow|Give.
+j|Lucentio is your name|He's read it in one of the books, probably. The real one's standing right there and doesn't say a word.
+o|presently|Right away.
+o|passing|Very.
+@ 37-41
+> Petruchio: Signior Baptista, I'm in a hurry. I can't come courting every day. You knew my father well, so you know me. He left me everything, all his land and property, and I've made it bigger, not smaller. So tell me, if I get your daughter's love, what dowry will I get with her?
+> Baptista: Half of my land when I die, and twenty thousand crowns right away.
+> Petruchio: And for that, I promise her that if I die first and she's a widow, she'll have all my land and everything that I rent out. So let's have the papers drawn up between us, so that both sides keep the deal.
+> Baptista: Yes, when you've got the one special thing, and that's her love. That's what it all comes down to.
+> Petruchio: Oh, that's nothing. I'm telling you, father, I'm as bossy as she is proud. When two raging fires meet, they burn up whatever's feeding them. A small fire gets bigger with a little wind, but huge gusts will blow the fire right out. That's what I'll be to her, and she'll give in to me, because I'm rough, and I don't court like a baby.
+j|every day I cannot come to woo|He's got other things to do.
+o|solely|Only.
+b|dowry|The money and land that a bride's family gave to the husband. In return, he promised her something to live on if he died first.
+o|in possession|Right away.
+b|widowhood|What she'd have if he died.
+o|specialties|Contracts.
+o|covenants|Promises.
+j|That is, her love; for that is all in all|He says that her love's what matters, right after they've settled the price.
+o|peremptory|Bossy, not taking no for an answer.
+p|two raging fires|His plan is to be a bigger fire than she is.
+o|extreme gusts|Huge blasts of wind.
+?|What are they agreeing on?|Half of the land, twenty thousand crowns, and what she'll get if he dies. It takes them about ten lines. It's done politely, between two gentlemen, and she's in the next room. Her father does say that she has to love him. But he says it after he's named the price.
+?|Does her father care what she wants?|He says it. "When you've got her love, because that's everything." It's the best line that he has. But he doesn't go and ask her.
+@ 42-49
+> Baptista: I hope that you court her well, and good luck! But be ready for some unpleasant words.
+> Petruchio: Yes, I've got my armor on. I'm like a mountain that doesn't shake, even if the winds blow forever.
+> Hortensio comes back in with his head cut.
+> Baptista: What's this, my friend? Why do you look so pale?
+> Hortensio: If I'm pale, I promise you that it's from fear.
+> Baptista: Well, will my daughter make a good musician?
+> Hortensio: I think that she'll make a better soldier. Iron might last with her, but lutes never will.
+> Baptista: So you can't break her in to the lute?
+o|happy be thy speed|Good luck.
+o|to the proof|In armor that's been tested.
+o|perpetually|Forever.
+j|if I look pale|He tried to teach her music. He's been gone for about a minute.
+j|Iron may hold with her|Swords would last. Lutes don't.
+j|break her to the lute|"Break" is what you do with a horse, to make it do what you want.
+@ 50-51
+> Hortensio: No, because she's broken the lute on me. I only told her that she'd got her frets wrong, and I bent her hand to show her where to put her fingers. Then, in a really impatient, devilish way, she said, "You call these frets? I'll fume with them!" And with that she hit me on the head, and my head went right through the instrument. I stood there for a while in shock, like a man in the pillory, looking out through the lute, while she called me a lousy fiddler and a twanging nobody, and twenty other horrible names, as if she'd studied how to insult me.
+> Petruchio: Now, honestly, that's a lively girl! I love her ten times more than I did before. Oh, I can't wait to have a chat with her!
+j|she hath broke the lute to me|She broke it over his head.
+t|frets|The bars across the neck of a lute that show you where to put your fingers. To fret also means to be angry.
+j|I’ll fume with them|"Fret and fume" went together. If he says that they're frets, she'll fume.
+o|quoth|Said.
+o|pate|Head.
+b|a pillory|A wooden frame with holes for your head and hands, where criminals had to stand in the street.
+o|twangling|Twanging.
+t|Jack|A low, common man.
+o|misuse|Insult.
+t|lusty|Lively.
+?|Is it all right to laugh at this?|Yes, it's a wonderful picture, a man with his head stuck through a lute. But listen to how it started. He took hold of her hand and bent her fingers. She's a woman who's being handed around by men all day, and somebody's grabbed her once too often.
+@ 52-53
+> Baptista: (To Hortensio.) Well, come with me, and don't be so upset. Go on with your lessons with my younger daughter. She learns fast, and she's grateful when people are good to her. Signior Petruchio, will you come with us, or should I send my daughter Kate to you?
+> Petruchio: Please do. (Everybody leaves except Petruchio.) I'll wait for her here, and I'll court her with some spirit when she comes. Say that she shouts at me. Then I'll tell her straight that she sings as sweetly as a nightingale. Say that she frowns. I'll say that she looks as bright as morning roses that have just been washed with dew. Say that she's silent and won't speak a word. Then I'll praise her for talking so easily, and say that her speeches cut me to the heart. If she tells me to get out, I'll thank her, as if she'd asked me to stay for a week. If she says no to marrying me, I'll ask her which day we should have it announced in church, and when we'll be married. But here she comes. Now, Petruchio, speak.
+o|discomfited|Upset.
+o|apt|Quick.
+o|rail|Shout insults.
+p|a nightingale|A bird that's famous for its lovely song.
+o|mute|Silent.
+o|commend her volubility|Praise her for talking so easily.
+o|uttereth|Speaks.
+o|bid me pack|Tells me to get out.
+o|crave|Ask for.
+b|the banns|The notice of a wedding, read out in church on three Sundays.
+?|Would it work on you?|If somebody answered every insult with a compliment, you'd either laugh or scream. It takes away the only weapon that she's got. Everybody else is scared of her temper, and that's how she keeps them off. He's decided not to be scared, whatever she does.
+?|What's his plan?|Whatever she does, he'll say that she did the opposite. If she shouts, he'll say "what a lovely song". It's clever and it's funny, and it's also a way of making somebody feel crazy. The lord did the same thing to Sly. "You're not a tinker, you're a lord." If you say it often enough, and nobody else argues, what can they do?
+@ 54-59
+> Katharina comes in.
+> Petruchio: Good morning, Kate. I hear that's your name.
+> Katharina: You've heard right, but you're a bit hard of hearing. People who talk about me call me Katharine.
+> Petruchio: No, that's a lie. They call you plain Kate, and pretty Kate, and sometimes bad-tempered Kate. But Kate, you're the prettiest Kate in the Christian world, Kate of Kate Hall, my super-sweet Kate, because sweets are all "cates", and so, Kate, let me tell you this, Kate who cheers me up. I heard your gentleness praised in every town, and your goodness talked about, and your beauty too, though not as much as you deserve. So I'm moved to ask you to be my wife.
+> Katharina: Moved! Fine, then whoever moved you here can move you away again. I knew right away that you were a piece of furniture.
+> Petruchio: Why, what do you mean, furniture?
+j|for that’s your name, I hear|He's shortened it without asking. She's called Katharina.
+j|something hard of hearing|"Heard" and "hard" sounded the same.
+o|bonny|Pretty.
+o|Christendom|The Christian world.
+j|dainties are all Kates|"Cates" were fancy little cakes and treats.
+o|consolation|Comfort.
+o|sounded|Talked about. It also means measuring how deep water is.
+j|Myself am moved|He means that his heart's moved.
+j|a moveable|A piece of furniture that you can move. She's turned his romantic word into a chair.
+@ 60-66
+> Katharina: A stool.
+> Petruchio: You've got it! Come and sit on me.
+> Katharina: Donkeys are made to carry things, and so are you.
+> Petruchio: Women are made to carry, and so are you.
+> Katharina: Not a worn-out horse like you, if you mean me.
+> Petruchio: Oh, good Kate, I won't put my weight on you! I know that you're only young and light...
+> Katharina: Too light for a country boy like you to catch. And I'm as heavy as I should be.
+b|join’d-stool|A cheap wooden stool. "I took you for a stool" was a joke way to say "I didn't notice you".
+j|come, sit on me|He's quick too.
+j|made to bear|She means carry loads. He means have children, and carry a man's weight.
+o|jade|A worn-out horse.
+o|burden|Lie heavily on.
+t|light|She's slim. It also means "easy", a girl who sleeps around.
+o|swain|Country boy.
+t|heavy as my weight should be|Coins had to be the right weight. She means that she's worth exactly what she ought to be.
+@ 67-78
+> Petruchio: Should be? Should... buzz!
+> Katharina: Good catch, for a buzzard.
+> Petruchio: Oh, you slow little dove! Will a buzzard catch you?
+> Katharina: Yes, if he thinks I'm a dove, he'll get a nasty mouthful.
+> Petruchio: Come on, you wasp. Really, you're too angry.
+> Katharina: If I'm like a wasp, you'd better watch out for my sting.
+> Petruchio: Then what I'll do is pull it out.
+> Katharina: Yes, if the fool could find where it is.
+> Petruchio: Who doesn't know where a wasp keeps its sting? In its tail.
+> Katharina: In his tongue.
+> Petruchio: Whose tongue?
+> Katharina: Yours, if you're talking about tails. So goodbye.
+j|should—buzz|"Be" sounds like "bee", so he buzzes.
+j|a buzzard|A useless hunting bird, and also a word for a fool. It buzzes, too.
+o|turtle|A turtledove, the bird of love.
+j|you wasp|He's gone from doves to wasps.
+o|waspish|Like a wasp, angry.
+j|In his tail|This gets rude very quickly, and both of them know it.
+j|if you talk of tails|"Tales" and "tails". He's telling stories.
+@ 79-86
+> Petruchio: What, with my tongue in your tail? No, come back, good Kate. I'm a gentleman.
+> Katharina: I'll test that. (She hits him.)
+> Petruchio: I swear that I'll slap you if you hit me again.
+> Katharina: Then you'd lose your arms. If you hit me, you're not a gentleman, and if you're not a gentleman, then you've got no coat of arms.
+> Petruchio: Do you keep the list of coats of arms, Kate? Oh, put me in your good books!
+> Katharina: What's on your crest? A fool's cap?
+> Petruchio: A rooster with no comb, if Kate will be my hen.
+> Katharina: No rooster of mine. You crow too much like a coward.
+j|my tongue in your tail|It was as dirty then as it is now. It's meant to shock her, and it does.
+o|cuff|Slap.
+j|lose your arms|She means his coat of arms, the badge that showed that your family were gentlemen. If he hits a woman, he isn't one.
+b|A herald|The man who kept the record of who was allowed to have a coat of arms.
+j|in thy books|"In your good books", and also in the herald's list.
+b|crest|The top part of a coat of arms. Roosters have crests too.
+j|a coxcomb|A fool's cap, with a red comb like a rooster's.
+o|craven|Coward, a rooster that won't fight.
+?|Who's winning?|They're even. Every word that he throws, she catches and throws back with a new meaning on it. For the first time in the play somebody's keeping up with her. You can play it as if she hates every second, or as if she's having more fun than she's had in years. The words are the same. It all depends on the actors.
+?|Why doesn't he hit her back?|He says that he will, and she stops him with a word. If he hits a woman, he's no gentleman. He laughs, and he changes the subject. In a time when husbands were allowed to beat their wives, it matters that he doesn't. It doesn't make him gentle. He's just going to do it another way.
+@ 87-100
+> Petruchio: No, come on, Kate, come on. Don't look so sour.
+> Katharina: I always do when I see a crab apple.
+> Petruchio: Well, there isn't one here, so don't look sour.
+> Katharina: There is, there is.
+> Petruchio: Then show it to me.
+> Katharina: I would, if I had a mirror.
+> Petruchio: What, you mean my face?
+> Katharina: Good guess, for such a young one.
+> Petruchio: By Saint George, I'm too young for you.
+> Katharina: But you're wrinkled.
+> Petruchio: That's from worries.
+> Katharina: I'm not worried.
+> Petruchio: No, listen, Kate. Really, you're not getting away like that.
+> Katharina: I'll make you angry if I stay. Let me go.
+t|a crab|A crab apple, a small, very sour one.
+o|glass|Mirror.
+j|I am too young for you|He means strong.
+o|wither’d|Wrinkled, dried up.
+o|scape|Escape.
+o|chafe|Annoy.
+o|tarry|Stay.
+@ 101
+> Petruchio: No, not a bit. I think that you're very gentle. They told me that you were rough and proud and sulky, and now I find that they're all liars, because you're pleasant, playful, and very polite. You don't say much, but you're as sweet as spring flowers. You can't frown, you can't look down your nose, or bite your lip like angry girls do, and you don't enjoy arguing. You welcome the men who court you with mildness, and with gentle, soft, friendly talk. Why does everybody say that Kate limps? Oh, what a world of liars! Kate's as straight and slim as a hazel twig, and as brown as hazelnuts, and sweeter than what's inside them. Oh, let me see you walk. You don't limp at all.
+j|I find you passing gentle|Now he starts his plan. She's just hit him.
+o|coy|Unfriendly.
+o|gamesome|Playful.
+j|slow in speech|She's hardly stopped for breath.
+o|askance|Sideways, down your nose.
+o|conference|Talk.
+j|Kate doth limp|Nobody's ever said that. He makes up an insult so that he can defend her from it.
+o|slanderous|Full of lies.
+p|the hazel-twig|A thin, straight branch.
+o|hue|Color.
+t|thou dost not halt|You don't limp.
+?|What's he doing when he calls her gentle?|He's holding up a mirror with the wrong face in it. She's just hit him, and he says that she's polite. You can hear it as teasing. You can hear it as a man who sees something in her that nobody else has looked for. Or you can hear it as a man who isn't interested in who she really is. It's the same speech.
+@ 102-108
+> Katharina: Go away, fool, and give orders to your servants.
+> Petruchio: Did Diana ever look as good in a forest as Kate does in this room, with her walk like a princess? Oh, you be Diana, and let her be Kate, and then Kate can be pure and Diana can be playful!
+> Katharina: Where did you learn this lovely speech?
+> Petruchio: I'm making it up as I go, out of my mother wit.
+> Katharina: She must be a witty mother, or her son would have no wit at all.
+> Petruchio: Aren't I smart?
+> Katharina: Yes, just enough to keep warm.
+w|whom thou keep’st command|"Order your servants about, not me."
+b|Dian|Diana, the goddess of hunting, who never slept with anybody.
+o|chaste|Pure.
+t|sportful|Playful, sexy.
+j|A witty mother|"She must have had all the brains, because you've got none."
+o|extempore|Made up on the spot.
+j|keep you warm|There was a saying that a wise man knows enough to keep himself warm.
+@ 109
+> Petruchio: Well, that's what I mean to do, sweet Katharine, in your bed. So let's drop all this chat, and I'll say it plainly. Your father's agreed that you'll be my wife. We've settled your dowry. And whether you like it or not, I'm going to marry you. Now, Kate, I'm the right husband for you. I swear by this light that shows me your beauty, and your beauty makes me like you very much, you mustn't marry any man except me. I'm the one who was born to tame you, Kate, and to change you from a wild Kate into a Kate who's as obedient as other house-Kates. Here comes your father. Don't ever say no. I must and I will have Katharina for my wife.
+o|consented|Agreed.
+w|will you, nill you|"Whether you like it or not." We get "willy-nilly" from it.
+t|for your turn|Right for you.
+j|bring you from a wild Kate|A wildcat. It's the same joke again, "wildcat" and "wild Kate".
+o|Conformable|Obedient.
+?|What do you do with a line like this?|"I'm going to marry you whether you like it or not." He's been funny up to now, and then he tells her that it's all been arranged without her. It isn't a joke, and he isn't wrong. By the rules of their world, her father can decide. It's hard to laugh here, and you don't have to.
+@ 110-114
+> Baptista, Gremio and Tranio come back in.
+> Baptista: Now, Signior Petruchio, how are you getting on with my daughter?
+> Petruchio: Very well, sir, how else? How else but very well? It would be impossible for me to do badly.
+> Baptista: Well, daughter Katharine? Are you feeling low?
+> Katharina: You call me your daughter? Now, I promise you, you've been a really loving father, wanting to marry me to a man who's half crazy, a wild thug, a swearing lout who thinks that he can bluff his way through with curses.
+o|how speed you|How are you getting on?
+o|amiss|Badly.
+o|in your dumps|Feeling low. We still say "down in the dumps".
+o|regard|Care.
+o|lunatic|Crazy.
+o|mad-cup|Wild.
+o|ruffian|Thug.
+w|face the matter out|"Bluff his way through."
+?|What would you do now?|She's said what she thinks to her father, in front of witnesses. "You're marrying me to a madman." It's as clear as it could be. And a second later, Petruchio says that she's only pretending. Now if she shouts, she's proving him right, and if she's quiet, she's agreeing. There isn't a way out of it.
+@ 115-118
+> Petruchio: Father, this is how it is. You and everybody else who's talked about her have got her wrong. If she's bad-tempered, she's doing it on purpose. She isn't stubborn, she's as modest as a dove. She isn't hot-headed, she's as mild as the morning. She'll turn out to be another Griselda for patience, and a Roman Lucrece for being pure. And to finish, we've got on so well together that Sunday's our wedding day.
+> Katharina: I'll see you hanged on Sunday first.
+> Gremio: Listen, Petruchio, she says that she'll see you hanged first.
+> Tranio: Is this how well you've done? Well then, good night to our plans!
+o|for policy|On purpose, for a reason.
+o|temperate|Mild.
+b|a second Grissel|Griselda was a wife in an old story. Her husband did terrible things to her to test her, and she never once complained.
+b|Roman Lucrece|A Roman wife who was famous for being faithful.
+o|chastity|Purity.
+j|I’ll see thee hang’d on Sunday first|That's a clear "no". Everybody hears it.
+j|Is this your speeding|"Is this what you call doing well?"
+@ 119
+> Petruchio: Be patient, gentlemen. I'm choosing her for myself. If she and I are happy, what's it got to do with you? When we were alone, the two of us made a deal that she'd go on being bad-tempered in company. I'm telling you, you wouldn't believe how much she loves me. Oh, the kindest Kate! She hung around my neck, and she gave me kiss after kiss so fast, with promise after promise, that she won me in the blink of an eye. Oh, you're beginners! It's amazing to see how a spineless coward can tame the worst shrew, when a man and a woman are alone. Give me your hand, Kate. I'm going to Venice to buy clothes for the wedding day. Get the party ready, father, and invite the guests. I'll make sure that my Katharine looks good.
+o|twain|Two.
+j|still be curst in company|This is his masterpiece. He says that they've agreed that she'll pretend to hate him. So the more she says no, the more it proves that he's right.
+o|vied|Bet higher and higher, like at cards.
+o|protesting|Swearing.
+o|in a twink|In the blink of an eye.
+o|novices|Beginners.
+o|meacock wretch|Spineless coward.
+b|shrew|A small animal that people thought was fierce. It meant a woman who scolds.
+o|apparel ’gainst|Clothes for.
+t|bid|Invite.
+?|Why doesn't Kate say anything else?|She's just been told that nothing she says will count. After "I'll see thee hanged" she doesn't have another word in this scene. Her father takes her hand and gives it away. Is she stunned? Is she furious? Does a bit of her want to go? Shakespeare doesn't say. It's one of the biggest silences that he ever gave an actor.
+@ 120-122
+> Baptista: I don't know what to say. But give me your hands. God make you happy, Petruchio! It's a deal.
+> Gremio and Tranio: Amen, we say. We'll be the witnesses.
+> Petruchio: Father, and wife, and gentlemen, goodbye. I'm off to Venice. Sunday will soon be here. We'll have rings, and things, and fine clothes. And kiss me, Kate, we'll be married on Sunday. (Petruchio and Katharina leave by different doors.)
+b|’tis a match|If two people held hands and said yes in front of witnesses, it was almost a wedding. Kate hasn't said yes.
+o|apace|Fast.
+o|array|Clothes.
+@ 123-132
+> Gremio: Was a marriage ever slapped together so fast?
+> Baptista: Honestly, gentlemen, now I'm acting like a merchant, and taking a wild chance on a risky market.
+> Tranio: She was goods that were going bad on your shelf. Now she'll bring you a profit, or be lost at sea.
+> Baptista: The only profit that I want is some peace.
+> Gremio: Oh, he's caught a quiet one, no doubt about it. But now, Baptista, to your younger daughter. This is the day that we've been waiting for. I'm your neighbor, and I asked first.
+> Tranio: And I love Bianca more than words can say, or than you can guess.
+> Gremio: Little boy, you can't love as dearly as I do.
+> Tranio: Graybeard, your love's frozen.
+> Gremio: But yours is burned. Get back, jumper! It's age that feeds a wife.
+> Tranio: But it's youth that looks good to ladies.
+o|clapp’d up|Put together in a hurry.
+p|venture madly on a desperate mart|He's a merchant who's taking a big risk.
+j|a commodity lay fretting by you|She's goods that were going bad in the shop. "Fretting" means being angry, too.
+o|Youngling|Little boy.
+j|Graybeard, thy love doth freeze|They're bidding on a girl, and insulting each other while they do it.
+o|Skipper|Somebody who jumps about.
+o|nourisheth|Feeds.
+o|flourisheth|Does well.
+?|How do the men talk about it afterward?|Like shopkeepers. She was old stock that was going bad on the shelf, and now she's sold, and it's a risky deal. Baptista calls himself a merchant. Then, without stopping for breath, they start on the next one.
+@ 133-134
+> Baptista: Calm down, gentlemen. I'll settle this fight. What wins the prize is what you do. Whichever of you two can promise my daughter the most money if she's left a widow will have Bianca's love. Tell me, Signior Gremio, what can you promise her?
+> Gremio: First, as you know, my house in town is full of silver and gold, and bowls and jugs for her to wash her pretty hands in. My wall hangings are all purple tapestry. I've stuffed my money into ivory boxes. In my cypress wood chests I've got embroidered bedspreads, expensive clothes, bed curtains and canopies, fine linen, Turkish cushions covered with pearls, gold needlework from Venice, pewter and brass, and everything else that a house needs. Then at my farm I've got a hundred milk cows, a hundred and twenty fat oxen in my stalls, and everything else to match. I'm old, I have to admit. If I die tomorrow, all this is hers, if she'll be only mine while I'm alive.
+o|compound this strife|Settle this fight.
+j|Shall have my Bianca’s love|He says that whoever's got the most money will get her love.
+t|dower|What a widow got to live on.
+o|plate|Silver dishes.
+o|ewers to lave|Jugs to wash.
+b|Tyrian tapestry|Purple cloth from Tyre. It was the most expensive color in the world.
+o|coffers|Boxes.
+o|arras counterpoints|Bedspreads with pictures woven in.
+o|boss’d|Decorated.
+o|Valance|Short curtains around a bed.
+o|milch-kine|Milk cows.
+o|Sixscore|A hundred and twenty.
+o|answerable|To match.
+o|struck in years|Old.
+j|if I die to-morrow, this is hers|He offers it as if it's a good point. She gets it all, and she might not have to wait very long.
+?|What's Bianca worth?|She's worth a house full of silver, a hundred cows, and a hundred and twenty oxen, or else three houses and some ships. She isn't in the room. Her father likes her best, he says, and he's putting her up for sale. Kate was sold cheap, and Bianca's going for a better price. That's about the only difference.
+@ 135-139
+> Tranio: "Only" was a good word to use. Sir, listen to me. I'm my father's heir, and his only son. If I can have your daughter as my wife, I'll leave her three or four houses inside the walls of rich Pisa, as good as any that old Signior Gremio's got in Padua, and two thousand ducats a year from good land, and all of it will be hers. (To Gremio.) What, have I pinched you, Signior Gremio?
+> Gremio: Two thousand ducats a year from land! My land isn't worth that much altogether. (To Baptista.) But she can have it, and a big merchant ship too, that's sitting in the harbor at Marseilles. (To Tranio.) What, have I choked you with a ship?
+> Tranio: Gremio, everybody knows that my father's got at least three big ships, as well as two large galleys and twelve sound small ones. I'll promise her these, and twice as much as whatever you offer next.
+> Gremio: No, I've offered everything. I haven't got any more, and she can't have more than all I've got. If you like me, she can have me and mine.
+> Tranio: Well then, the girl's mine and nobody else's, by your own firm promise. Gremio's been outbid.
+j|That “only” came well in|He's making fun of him. "Only mine" might be hard for an old man to manage.
+b|ducats|Gold coins.
+o|jointure|Money or land set aside for a wife.
+o|argosy|A big merchant ship.
+o|road|Harbor.
+j|have I choked you|They're having a wonderful time.
+o|galliases|Big, heavy ships with oars.
+o|tight|Not leaking.
+j|twice as much, whate’er thou offer’st next|It's easy to be generous. None of it's his. He's a servant, and he's making up ships.
+o|out-vied|Outbid.
+?|What's this scene like to watch?|It's an auction. Two men shout out houses, cows and ships, and the one who shouts the biggest number gets the girl. It's very funny, and one of them's lying about all of it. And it lets you see something. Petruchio said that he was marrying for money, and everybody was shocked. Is this any different?
+@ 140-143
+> Baptista: I've got to admit that your offer's the best. If your father will guarantee it, she's yours. If he won't, you'll have to excuse me. If you died before him, where would her money be?
+> Tranio: That's only a small point. He's old, and I'm young.
+> Gremio: And can't young men die as well as old ones?
+> Baptista: Well, gentlemen, this is what I've decided. You know that next Sunday my daughter Katharine's getting married. Now, on the Sunday after that, Bianca will marry you, if you give me this guarantee. If not, she'll marry Signior Gremio. So I'll say goodbye, and thank you both.
+o|cavil|A small, picky point.
+o|assurance|Guarantee.
+@ 144-145
+> Gremio: Goodbye, good neighbor. (Baptista leaves.) Now I'm not afraid of you. Young man, you gambler, your father would be a fool to give you everything, and to live off you when he's old. Nonsense, that's a joke! An old Italian fox isn't that kind, my boy. (He leaves.)
+> Tranio: Curse your crafty, wrinkled old skin! But I bluffed him with only a ten. I've got an idea that'll help my master. I can't see any other way. The fake Lucentio has to get a father, a "fake Vincentio". And that's a strange thing. Usually fathers make their children. But in this courting, a child's going to make a father, if my cleverness doesn't let me down.
+o|gamester|Gambler.
+w|Set foot under thy table|"Live off you, at your table."
+o|tut, a toy|Nonsense.
+p|old Italian fox|He means himself. He's too cunning to be caught.
+o|vengeance|Curse.
+j|faced it with a card of ten|He's bluffed, like a man at cards who bets big and only has a ten.
+j|Must get a father|He needs somebody to pretend to be his master's father. "Get" also means to have a child.
+o|sire|Father.
+?|What's Tranio's problem now?|He's won, and he's won with ships that don't exist. Now Baptista wants the father to sign for it, and the father doesn't know anything about it. So Tranio's got to find somebody to play him. One lie always needs another one to hold it up.
+EXPLAIN|Kate ties up her sister and hits her, and their father takes her sister's side. Then Petruchio comes in and says "I hear that your daughter's lovely, how much does she come with?" They agree on a price. When Kate and he meet, it's a fight with words, and she's as fast as he is. She hits him. She says that she'd rather see him hanged. And he tells everybody that she's crazy about him, but she's shy, and that they're getting married on Sunday. Nobody listens to her. Then her father sells her sister to whoever's got the most ships.

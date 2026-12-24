@@ -52,6 +52,10 @@ def add(f,act):
             assert k not in S,k
             S[k]=scene(sec)
 if os.path.exists(os.path.join(R,'prologue.xhtml')): add('prologue.xhtml',1)
+if os.path.exists(os.path.join(R,'induction.xhtml')):
+    for sec in ET.parse(os.path.join(R,'induction.xhtml')).getroot().iter(X+'section'):
+        m=re.search(r'induction-scene-(\d+)$',sec.get('id') or '')
+        if m: S['1.I'+m[1]]=scene(sec)
 for a in range(1,6): add(f'act-{a}.xhtml',a)
 if os.path.exists(os.path.join(R,'epilogue.xhtml')): add('epilogue.xhtml',5)
 for k,r,i,a,b in cfg.get('fix',[]):
