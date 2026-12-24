@@ -2,6 +2,7 @@
 id: myth-sphinx
 title: Oedipus and the Sphinx
 prereqs: [myth-cadmus]
+story: sphinx
 big: Running from a terrible prophecy, Oedipus solves a riddle and becomes king of Thebes.
 recap: Oedipus, abandoned as a baby and raised in Corinth, fled to avoid a prophecy that he would kill his father and marry his mother. On the road he killed a stranger, then solved the Sphinx's riddle (the answer is a human being) and married the widowed queen of Thebes.
 check:

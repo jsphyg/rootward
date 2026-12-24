@@ -2,6 +2,7 @@
 id: myth-cadmus
 title: Cadmus and the dragon's teeth
 prereqs: [myth-europa]
+story: cadmus
 big: Looking for his lost sister, Cadmus follows a cow, kills a dragon and plants an army that founds Thebes.
 recap: Cadmus, Europa's brother, was told by Delphi to follow a cow and build where she lay down. He killed a dragon sacred to Ares, sowed its teeth, and the surviving warriors helped him found Thebes.
 check:

@@ -2,6 +2,7 @@
 id: nm-brynhild
 title: Brynhild and the ring of fire
 prereqs: [nm-sigurd]
+story: brynhild
 big: Sigurd and the Valkyrie Brynhild promise themselves to each other, and a magic drink wrecks it.
 recap: Sigurd woke Brynhild and they pledged their love. A drink made him forget her and marry Gudrun. He then won Brynhild for Gudrun's brother in disguise, and when the truth came out she had him killed.
 check:

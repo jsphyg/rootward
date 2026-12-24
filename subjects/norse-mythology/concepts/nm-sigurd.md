@@ -2,6 +2,7 @@
 id: nm-sigurd
 title: Sigurd and the dragon
 prereqs: [nm-sword, nm-otter]
+story: sigurd
 big: Sigurd reforges his father's sword, kills the dragon and learns to understand birds.
 recap: Regin raised Sigurd and forged the sword Gram from the broken pieces. Sigurd stabbed Fafnir from a pit. Tasting the dragon's heart, he understood birds, who warned him that Regin meant to kill him.
 check:

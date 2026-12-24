@@ -2,6 +2,7 @@
 id: nm-otter
 title: The otter and the cursed ring
 prereqs: [nm-loki]
+story: otter
 big: The gods pay for a dead otter with a dwarf's gold, and the dwarf curses it.
 recap: Loki killed an otter who was really a farmer's son. To pay for him the gods had to cover the skin with gold. Loki took it from the dwarf Andvari, who cursed his ring and hoard.
 check:

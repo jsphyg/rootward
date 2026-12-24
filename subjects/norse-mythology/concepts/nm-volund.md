@@ -2,6 +2,7 @@
 id: nm-volund
 title: Volund the smith
 prereqs: [nm-sources]
+story: volund
 big: A captured master smith takes a fierce revenge and escapes by flying away.
 recap: King Nidud seized Volund, crippled him and forced him to make treasures on an island. Volund avenged himself on the king's family and then flew off.
 check:

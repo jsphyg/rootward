@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One Whisker · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of the otter and the cursed ring. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The shape of an otter standing on its hind legs, covered in heaped gold, with one dark whisker still sticking out, while an old man on his knees holds up a candle to it"><rect width="1000" height="430" fill="#2a1b14"/><circle cx="500" cy="260" r="300" fill="#8a5a24" opacity=".45"/><circle cx="500" cy="260" r="190" fill="#c08a34" opacity=".35"/><path d="M0 396H1000V430H0Z" fill="#3a261a"/><g fill="#35221a"><path d="M80 0h26v396H80zM894 0h26v396h-26zM0 40h1000v22H0z"/></g>
+ <path d="M440 120q-20-36 8-34 14 4 16 22zM572 120q20-36-8-34-14 4-16 22z" fill="#dcae3f"/><path d="M606 380q80 20 120-20 10-14 0-20-50 20-120-10z" fill="#dcae3f"/><path d="M420 270q-40 10-46 40 12 12 24 4 10-14 34-14zM592 270q40 10 46 40-12 12-24 4-10-14-34-14z" fill="#e8c050"/><circle cx="478" cy="120" r="15" fill="#e8c050"/><circle cx="478" cy="120" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="120" r="15" fill="#e8c050"/><circle cx="500" cy="120" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="120" r="15" fill="#f2cf63"/><circle cx="522" cy="120" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="140" r="15" fill="#dcae3f"/><circle cx="467" cy="140" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="140" r="15" fill="#dcae3f"/><circle cx="489" cy="140" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="140" r="15" fill="#f2cf63"/><circle cx="511" cy="140" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="140" r="15" fill="#dcae3f"/><circle cx="533" cy="140" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="160" r="15" fill="#e8c050"/><circle cx="478" cy="160" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="160" r="15" fill="#f2cf63"/><circle cx="500" cy="160" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="160" r="15" fill="#e8c050"/><circle cx="522" cy="160" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="160" r="15" fill="#e8c050"/><circle cx="544" cy="160" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="180" r="15" fill="#dcae3f"/><circle cx="467" cy="180" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="180" r="15" fill="#f2cf63"/><circle cx="489" cy="180" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="180" r="15" fill="#dcae3f"/><circle cx="511" cy="180" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="180" r="15" fill="#dcae3f"/><circle cx="533" cy="180" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="200" r="15" fill="#e8c050"/><circle cx="456" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="200" r="15" fill="#f2cf63"/><circle cx="478" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="200" r="15" fill="#e8c050"/><circle cx="500" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="200" r="15" fill="#e8c050"/><circle cx="522" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="200" r="15" fill="#f2cf63"/><circle cx="544" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="200" r="15" fill="#e8c050"/><circle cx="566" cy="200" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="445" cy="220" r="15" fill="#dcae3f"/><circle cx="445" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="220" r="15" fill="#f2cf63"/><circle cx="467" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="220" r="15" fill="#dcae3f"/><circle cx="489" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="220" r="15" fill="#dcae3f"/><circle cx="511" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="220" r="15" fill="#f2cf63"/><circle cx="533" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="555" cy="220" r="15" fill="#dcae3f"/><circle cx="555" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="577" cy="220" r="15" fill="#dcae3f"/><circle cx="577" cy="220" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="434" cy="240" r="15" fill="#e8c050"/><circle cx="434" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="240" r="15" fill="#f2cf63"/><circle cx="456" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="240" r="15" fill="#e8c050"/><circle cx="478" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="240" r="15" fill="#e8c050"/><circle cx="500" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="240" r="15" fill="#f2cf63"/><circle cx="522" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="240" r="15" fill="#e8c050"/><circle cx="544" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="240" r="15" fill="#e8c050"/><circle cx="566" cy="240" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="445" cy="260" r="15" fill="#f2cf63"/><circle cx="445" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="260" r="15" fill="#dcae3f"/><circle cx="467" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="260" r="15" fill="#dcae3f"/><circle cx="489" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="260" r="15" fill="#f2cf63"/><circle cx="511" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="260" r="15" fill="#dcae3f"/><circle cx="533" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="555" cy="260" r="15" fill="#dcae3f"/><circle cx="555" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="577" cy="260" r="15" fill="#f2cf63"/><circle cx="577" cy="260" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="434" cy="280" r="15" fill="#f2cf63"/><circle cx="434" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="280" r="15" fill="#e8c050"/><circle cx="456" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="280" r="15" fill="#e8c050"/><circle cx="478" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="280" r="15" fill="#f2cf63"/><circle cx="500" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="280" r="15" fill="#e8c050"/><circle cx="522" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="280" r="15" fill="#e8c050"/><circle cx="544" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="280" r="15" fill="#f2cf63"/><circle cx="566" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="588" cy="280" r="15" fill="#e8c050"/><circle cx="588" cy="280" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="423" cy="300" r="15" fill="#f2cf63"/><circle cx="423" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="445" cy="300" r="15" fill="#dcae3f"/><circle cx="445" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="300" r="15" fill="#dcae3f"/><circle cx="467" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="300" r="15" fill="#f2cf63"/><circle cx="489" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="300" r="15" fill="#dcae3f"/><circle cx="511" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="300" r="15" fill="#dcae3f"/><circle cx="533" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="555" cy="300" r="15" fill="#f2cf63"/><circle cx="555" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="577" cy="300" r="15" fill="#dcae3f"/><circle cx="577" cy="300" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="434" cy="320" r="15" fill="#e8c050"/><circle cx="434" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="320" r="15" fill="#e8c050"/><circle cx="456" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="320" r="15" fill="#f2cf63"/><circle cx="478" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="320" r="15" fill="#e8c050"/><circle cx="500" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="320" r="15" fill="#e8c050"/><circle cx="522" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="320" r="15" fill="#f2cf63"/><circle cx="544" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="320" r="15" fill="#e8c050"/><circle cx="566" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="588" cy="320" r="15" fill="#e8c050"/><circle cx="588" cy="320" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="423" cy="340" r="15" fill="#dcae3f"/><circle cx="423" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="445" cy="340" r="15" fill="#dcae3f"/><circle cx="445" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="340" r="15" fill="#f2cf63"/><circle cx="467" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="340" r="15" fill="#dcae3f"/><circle cx="489" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="340" r="15" fill="#dcae3f"/><circle cx="511" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="340" r="15" fill="#f2cf63"/><circle cx="533" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="555" cy="340" r="15" fill="#dcae3f"/><circle cx="555" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="577" cy="340" r="15" fill="#dcae3f"/><circle cx="577" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="599" cy="340" r="15" fill="#f2cf63"/><circle cx="599" cy="340" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="412" cy="360" r="15" fill="#e8c050"/><circle cx="412" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="434" cy="360" r="15" fill="#e8c050"/><circle cx="434" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="360" r="15" fill="#f2cf63"/><circle cx="456" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="360" r="15" fill="#e8c050"/><circle cx="478" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="360" r="15" fill="#e8c050"/><circle cx="500" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="360" r="15" fill="#f2cf63"/><circle cx="522" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="360" r="15" fill="#e8c050"/><circle cx="544" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="360" r="15" fill="#e8c050"/><circle cx="566" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="588" cy="360" r="15" fill="#f2cf63"/><circle cx="588" cy="360" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="423" cy="380" r="15" fill="#dcae3f"/><circle cx="423" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="445" cy="380" r="15" fill="#f2cf63"/><circle cx="445" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="467" cy="380" r="15" fill="#dcae3f"/><circle cx="467" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="489" cy="380" r="15" fill="#dcae3f"/><circle cx="489" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="511" cy="380" r="15" fill="#f2cf63"/><circle cx="511" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="533" cy="380" r="15" fill="#dcae3f"/><circle cx="533" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="555" cy="380" r="15" fill="#dcae3f"/><circle cx="555" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="577" cy="380" r="15" fill="#f2cf63"/><circle cx="577" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="599" cy="380" r="15" fill="#dcae3f"/><circle cx="599" cy="380" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="412" cy="400" r="15" fill="#e8c050"/><circle cx="412" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="434" cy="400" r="15" fill="#f2cf63"/><circle cx="434" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="456" cy="400" r="15" fill="#e8c050"/><circle cx="456" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="478" cy="400" r="15" fill="#e8c050"/><circle cx="478" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="500" cy="400" r="15" fill="#f2cf63"/><circle cx="500" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="522" cy="400" r="15" fill="#e8c050"/><circle cx="522" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="544" cy="400" r="15" fill="#e8c050"/><circle cx="544" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="566" cy="400" r="15" fill="#f2cf63"/><circle cx="566" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><circle cx="588" cy="400" r="15" fill="#e8c050"/><circle cx="588" cy="400" r="9" fill="none" stroke="#b88a2c" stroke-width="2"/><ellipse cx="300" cy="414" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="383" cy="405.313" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="466" cy="403.392" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="549" cy="411.263" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="632" cy="403.392" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="715" cy="414" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="378" cy="411.688" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="461" cy="390.897" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="544" cy="397.068" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="627" cy="409.767" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="710" cy="414" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="373" cy="406.503" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="456" cy="404.072" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="539" cy="411.093" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="622" cy="402.032" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="705" cy="413.575" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="368" cy="412.028" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="451" cy="392.427" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="534" cy="396.048" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="617" cy="409.257" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="700" cy="414" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="363" cy="407.693" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="446" cy="404.752" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="529" cy="410.923" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="612" cy="400.672" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="695" cy="412.725" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="358" cy="412.368" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="441" cy="393.957" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="524" cy="395.028" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="607" cy="408.747" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="690" cy="414" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="353" cy="408.883" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="436" cy="405.432" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="519" cy="410.753" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="602" cy="399.312" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="685" cy="411.875" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="348" cy="412.708" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="431" cy="395.487" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="514" cy="394.008" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="597" cy="408.237" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="680" cy="414" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="343" cy="410.073" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="426" cy="406.112" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="509" cy="410.617" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="592" cy="397.952" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="675" cy="411.025" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="338" cy="413.048" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="421" cy="397.017" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="504" cy="394.212" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="587" cy="407.727" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="670" cy="414" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="333" cy="411.263" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="416" cy="406.792" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="499" cy="410.787" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="582" cy="396.592" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="665" cy="410.175" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="328" cy="413.388" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="411" cy="398.547" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="494" cy="395.23199999999997" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="577" cy="407.217" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="660" cy="414" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="323" cy="412.453" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="406" cy="407.472" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="489" cy="410.957" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="572" cy="395.23199999999997" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="655" cy="409.325" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="318" cy="413.728" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="401" cy="400.077" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="484" cy="396.252" rx="15" ry="8" fill="#dcae3f" stroke="#b88a2c" stroke-width="1.500"/><ellipse cx="567" cy="406.707" rx="15" ry="8" fill="#f2cf63" stroke="#b88a2c" stroke-width="1.500"/>
+ <circle cx="484" cy="138" r="4" fill="#7a5414"/><circle cx="530" cy="138" r="4" fill="#7a5414"/><ellipse cx="507" cy="160" rx="10" ry="7" fill="#b88a2c"/><path d="M476 164q-34-2-60 14" stroke="#1a100b" stroke-width="4.500" fill="none" stroke-linecap="round"/>
+ <g transform="translate(300 410) scale(1.18 1.18)"><path d="M-66 0q-4-30 26-34l50 4 6 30z" fill="#4c5a6a"/><path d="M-52-30q-6-54 30-72 30 0 34 20l-10 58z" fill="#5d6d80"/><path d="M-4-88q24-20 52-58" stroke="#5d6d80" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="50" cy="-150" r="7" fill="#c9966c"/><path d="M46-184h9v30h-9z" fill="#f4efe0"/><path d="M50-206q10 12 0 22-10-10 0-22z" fill="#f8d777"/><path d="M-6-70l28 40" stroke="#5d6d80" stroke-width="12" stroke-linecap="round"/><circle cx="24" cy="-28" r="6.500" fill="#c9966c"/><circle cx="2" cy="-118" r="16" fill="#c9966c"/><path d="M-14-112q-8-24 12-24 12 0 14 6-12 2-16 10z" fill="#e6e0d2"/><path d="M-2-108q16 8 20-2 6 24-8 38-14-8-12-36z" fill="#e6e0d2"/><circle cx="11" cy="-121" r="2.300" fill="#241811"/></g><circle cx="359" cy="184" r="54" fill="#f8d777" opacity=".18"/>
+ <g transform="translate(800 400) scale(-1.05 1.05)"><path d="M-24-130q24-14 48 0l16 130h-80z" fill="#2f4a6a"/><path d="M-24-130q-22 70-16 130h22z" fill="#263c57"/><circle cy="-146" r="16" fill="#c9966c"/><path d="M-10-138q14 10 25-2 2 34-10 44-16-12-15-42z" fill="#b9b2a4"/><path d="M-40-150q40-16 82 2-14 6-24 4 0-28-20-28-18 0-20 24-8 2-18-2z" fill="#1d2a3a"/><circle cx="8" cy="-146" r="2.300" fill="#241811"/></g></svg>
+<figcaption>“It’s inadequate,” said my father.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 74 of 78, the Norse myth of the otter and the cursed ring</p>
+<h1>One Whisker</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Two older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="volsung.html">Story 73: The Blue Blanket</a><a href="sigurd.html">Story 75: Dig More Than One</a></nav>
+<article id="story">
+<p>My father was a very <button class="term" data-w="scrupulous">scrupulous</button> man. I want to begin with that, because of what people say about him.</p>
+<p>If you bought a cow from him, he told you which leg was the bad one. If you gave him a coin too much, he’d walk ten miles to bring it back. We were three brothers. Fafnir was the biggest. I’m Regin, and I was good with my hands. And then there was Otter, who was the one that everybody liked.</p>
+<p>He really was an otter, most of the time. He could turn into one, and he liked it better. He’d be in the river all day long. He used to eat his fish on the bank with his eyes shut, so that he wouldn’t have to see it getting smaller.</p>
+<p>He was doing that when Loki hit him with a stone.</p>
+<h3>The guests</h3>
+<p>They were three gods, out for a walk. That was Odin, and Hoenir, who never says anything, and Loki. Loki was delighted. He’d got an otter and a salmon with one stone. They skinned the otter. In the evening they saw the light from our house, and they came and knocked, and asked if they could stay the night. They’d brought their own dinner. Loki held it up to show us.</p>
+<p>I was the one who was holding the lamp.</p>
+<p>My father looked at the skin for a long time. There was a little white patch under the chin. Then he said, quite quietly, “Fafnir, shut the door. Regin, get the rope.”</p>
+<p>I don’t know how many people have ever tied up Odin. I did his feet. He’d left his spear in the porch, you see, to be polite.</p>
+<h3>The price</h3>
+<p>Fafnir wanted to kill them. My father wouldn’t have it.</p>
+<p>“There’s a law,” he said. “If a man kills somebody’s son, he has a <button class="term" data-w="liability">liability</button> to the family. He pays. Then it’s finished, and nobody has to kill anybody.” His hands were shaking, but his voice was all right. “I’ll have what I’m owed. I don’t want one ounce more than that.”</p>
+<p>He put the skin down on the floor.</p>
+<p>“Fill it,” said my father. “Stand it up on its feet, and cover it. I want gold, on the inside and the outside, until I can’t see him.”</p>
+<p>I think now that it was the last sensible thing that anybody said in our house. It was a <button class="term" data-w="legitimate">legitimate</button> price. I’ve been over it many times, and there wasn’t anything wrong with it.</p>
+<p>They untied Loki, so that he could go and get it. They kept the other two.</p>
+<h3>The dwarf</h3>
+<p>I got this part from Loki himself, later on, when he was enjoying it.</p>
+<p>There was a dwarf called Andvari, who lived behind a waterfall. He’d been there forever. He had the shape of a pike, and he swam up and down in the dark water, and under the rock he kept a <button class="term" data-w="hoard">hoard</button>. It was all of the gold that had ever come down that river.</p>
+<p>Loki caught him in a net. He held him up by the tail until he turned back into a small, wet, gray person, and he told him what it would cost to be let go.</p>
+<p>Andvari brought it out in sacks. It took him most of the day. He put down the last one, and he moved his hand a little, so that it was under his arm.</p>
+<p>“What’s that?” said Loki.</p>
+<p>It was a ring. It was quite plain. “Leave me this one,” said the dwarf. “I can make more, if I’ve got this. It’d take me a hundred years, but I could do it. Please. It’s nothing to you.”</p>
+<p>It <em>was</em> nothing to him. That’s what I can’t get over. He’d already got enough. He only had to say yes. But Loki is <button class="term" data-w="callous">callous</button>, and he never could leave the last one on the plate. He pulled it off his finger.</p>
+<p>The dwarf went back to the edge of the water. He didn’t shout.</p>
+<p>“Then I’ll tell you what you’ve got there,” said Andvari. “It’ll be the death of whoever has it. All of them, one after the other. Take it. It’s yours.”</p>
+<p>And Loki said that this was fine with him, since he was about to give it away.</p>
+<h3>The whisker</h3>
+<p>They stuffed the skin until the seams creaked. They stood it up on its four feet, in the middle of our floor, and they heaped the gold up around it, higher and higher. It took all three of them. I’d never seen a color like that. It lit up the ceiling. I remember thinking that he’d have hated it. It didn’t smell of anything.</p>
+<p>At last Odin stepped back. He had put the ring on his own finger. He had been looking at it. “There,” he said. “We’re even.”</p>
+<p>My father got a candle.</p>
+<p>He went around it on his hands and knees. He was so <button class="term" data-w="scrupulous">scrupulous</button>. He looked at the paws, and the tail, and behind the ears. It must have taken him an hour. And then he stopped, close up to the face, and he said, “There’s one here.”</p>
+<p>It was a whisker. It was sticking out through the coins, on the left side, about as long as the top of my thumb.</p>
+<p>“It’s <button class="term" data-w="inadequate">inadequate</button>,” said my father. “I said that I didn’t want to see him. I can see him.”</p>
+<p>It was one hair. If he had only blown the candle out! We would have been rich, and sad, and that’s all. We would have got over it in the end, the way that people do. But that was the agreement, and he’d never let anyone off a penny in his life, or himself either.</p>
+<p>Odin looked at him with that one eye. I’ve always wondered whether he knew. He took the ring off, slowly, and he hung it on the whisker, and you couldn’t see my brother any more.</p>
+<p>“Now it’s paid,” said Loki in the doorway. He’d got his shoes on. He looked at the gold, and at my father, and he looked at us. “It used to belong to somebody. He asked me to tell you something about it.”</p>
+<p>And he told us. He was laughing. I didn’t pay any attention. I was looking at the gold.</p>
+<h3>Afterward</h3>
+<p>You’d think that there would be plenty for three. There was enough there for three hundred. But I’ve noticed that it doesn’t work like that. When we had nothing, there was a <button class="term" data-w="paucity">paucity</button> of everything in our house except for company. We used to share one good coat. Now each of us had begun to count.</p>
+<p>I asked my father for my part of it. I only mentioned it. So did Fafnir. My father said that there wasn’t any “part.” It was the price of his son, he said, and you don’t cut up a son. He’d started sleeping beside it.</p>
+<p>One night Fafnir went in there while he was asleep. I heard it through the wall.</p>
+<p>I’m not going to say any more about that. In the morning he’d got our father’s helmet on, the one that frightens people, and he’d moved the whole <button class="term" data-w="hoard">hoard</button> out onto the heath. I stood in the yard, and I asked him for my half.</p>
+<p>“You should be running,” said my brother.</p>
+<p>I used to think that something <button class="term" data-w="malevolent">malevolent</button> had got into him, out of the ring. That’s what people like to say. He lay down on top of it, so that nobody could take it. He didn’t get up to eat. He got longer, and he got heavier, and his skin went hard, and after a year or two there wasn’t any Fafnir there. There’s a dragon. He goes down to the river to drink, and then he comes back and lies down on it again. He can’t spend it. He’s never bought so much as a loaf of bread.</p>
+<p>I went away. I had a <button class="term" data-w="paucity">paucity</button> of friends, and one set of tools. I walked until I came to a king who needed a smith.</p>
+<h3>What I'd like</h3>
+<p>So that’s how it was. You asked me why I never laugh.</p>
+<p>It was the wrong price. I can see that now. No, it was the right price, and it should have been <button class="term" data-w="inadequate">inadequate</button>. My father thought that there was some amount that would cover him up. He should have left that whisker showing. He ought to have looked at it every day.</p>
+<p>I tell people that the ring did it. A <button class="term" data-w="malevolent">malevolent</button> little ring, and a curse, and none of it was anybody’s fault. But I was there. The dwarf didn’t make us count.</p>
+<p>Well. You’re a big boy now, Sigurd, and you’re stronger than anyone I ever saw. I’ve taught you to read, and swim, and play chess, and I’ve never asked for anything, have I? It’s been a pleasure. But there’s a <button class="term" data-w="liability">liability</button> there still. My brother owes me half, and somebody ought to go and get it from him.</p>
+<p>I don’t want much. I’d only want what’s fair. It isn’t about the gold.</p>
+<p>You told me that you had some pieces of a sword, in a blanket. Why don’t you go and get them? I’ll light the fire.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li><a href="fleece.html">What Do You Do?</a><small>Jason and the one sandal, putting the crew together</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li><a href="medea.html">Remember My Name</a><small>Medea and the Golden Fleece, forbidden help, and what it costs</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><h3 class="sh">Set 8: cursed families, cursed gold</h3><ol class="set" start="69"><li><a href="cadmus.html">The Cow Decides</a><small>Cadmus and the dragon’s teeth, how a city got started</small></li><li><a href="sphinx.html">What Goes on Two Feet</a><small>Oedipus and the Sphinx, a riddle, with teeth</small></li><li><a href="oedipus.html">The Last Question</a><small>Oedipus learns the truth, a detective story</small></li><li><a href="antigone.html">The Short Straw</a><small>Antigone says no, told by one of the guards</small></li><li><a href="volsung.html">The Blue Blanket</a><small>The sword in the tree, a saga, told by a fire</small></li><li aria-current="page">One Whisker<small>you are here</small></li><li><a href="sigurd.html">Dig More Than One</a><small>Sigurd and the dragon, a dragon tale</small></li><li><a href="brynhild.html">Somebody Else’s Face</a><small>Brynhild and the ring of fire, a love story that goes wrong</small></li><li><a href="snakepit.html">Where Is the Gold?</a><small>The snake pit, a grim one, in few words</small></li><li><a href="volund.html">Seven Hundred Rings</a><small>Volund the smith, a prison escape</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 435 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The otter with his eyes shut, the stone, the three gods tied up in the house, the skin stuffed and covered with gold, the dwarf in the shape of a pike, the ring that he begged to keep, and the whisker are all in Snorri Sturluson’s book and in <em>The Saga of the Volsungs</em>. Regin does tell it to Sigurd himself, and he does have a reason.</p>
+<p class="note">In the old story paying a family for a death was the law, and it was meant to stop people from killing one another forever. Made up here: how careful the father was, who held the lamp, and Regin’s idea that the wrong thing was to cover the whisker at all. The dwarf’s name for the ring, <em>Andvaranaut</em>, means Andvari’s gift. Your next story starts where this one stops.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "scrupulous": [ "SKROO-pyuh-lus", "adjective", "Very careful to be honest and to get every detail right.", [ "He was careful to be honest, down to the last coin.", "He checked every tiny detail." ], "A <em>scruple</em> was a small sharp stone, the kind that bothers you in your shoe."
+ ],
+ "liability": [ "ly-uh-BIL-ih-tee", "noun", "Something you owe or have to answer for by law. It can also be a person or thing that causes you trouble.", [ "By law, he owes them something.", "He says that there’s still a debt." ], "If you’re <em>liable</em>, you’ll have to pay."
+ ],
+ "hoard": [ "HORD", "noun", "A large store of something that somebody keeps hidden or won’t share.", [ "It was a hidden pile of treasure.", "He took all of the gold away and kept it for himself." ], "Don’t mix it up with <em>horde</em>, which is a crowd."
+ ],
+ "inadequate": [ "in-AD-ih-kwit", "adjective", "Not enough, or not good enough.", [ "One hair was showing, so it wasn’t enough.", "No price should ever have been enough." ], "Latin <em>aequus</em>, equal. It isn’t <em>equal</em> to the job."
+ ],
+ "paucity": [ "PAW-sih-tee", "noun", "Not nearly enough of something.", [ "They had hardly any of anything.", "He had very few friends." ], "Latin <em>paucus</em>, few."
+ ],
+ "malevolent": [ "muh-LEV-uh-lunt", "adjective", "Wanting to do harm.", [ "He used to say that something evil had got in.", "He blames a wicked ring." ], "Latin <em>male</em>, badly, and <em>velle</em>, to wish. The opposite is <em>benevolent</em>."
+ ],
+ "legitimate": [ "lih-JIT-uh-mit", "adjective", "Allowed by the law or the rules, or fair and reasonable.", [ "By the law of the time, it was fair." ], "Latin <em>lex</em>, law, as in <em>legal</em>."
+ ],
+ "callous": [ "KAL-us", "adjective", "Not caring that other people are hurt.", [ "He doesn’t care who he hurts." ], "From the hard skin on a hand, a <em>callus</em>. Nothing gets through it."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"legitimate":"The Other Way Was by Sea","callous":"We Regret to Inform You"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "scrupulous",
+  "t": "He was so <u>scrupulous</u>. He looked at the paws, and the tail, and behind the ears.",
+  "s": "As used in the text, what does the word “scrupulous” most nearly mean?",
+  "o": [
+   "Careful about every detail",
+   "Slow to get up",
+   "Afraid of the dark",
+   "Sad"
+  ],
+  "a": 0,
+  "y": "It took him an hour, on his hands and knees."
+ },
+ {
+  "w": "paucity",
+  "t": "There’s a ______ of evidence. All that the detective has is half a button.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "consensus",
+   "hoard",
+   "paucity",
+   "plethora"
+  ],
+  "a": 2,
+  "y": "There isn’t nearly enough."
+ },
+ {
+  "w": "liability",
+  "t": "“If a man kills somebody’s son, he has a <u>liability</u> to the family. He pays.”",
+  "s": "As used in the text, what does the word “liability” most nearly mean?",
+  "o": [
+   "Visit to make",
+   "Debt that the law makes him pay",
+   "Reason to be proud",
+   "Letter to write"
+  ],
+  "a": 1,
+  "y": "He’s done them harm, and he has to answer for it."
+ },
+ {
+  "w": "hoard",
+  "t": "When the old man died they found a ______ of canned peaches in his cellar. There were nine thousand cans.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "sequence",
+   "faction",
+   "paucity",
+   "hoard"
+  ],
+  "a": 3,
+  "y": "He’d been storing them up."
+ },
+ {
+  "w": "malevolent",
+  "t": "The cat gave me a ______ look, and then, very slowly, pushed my glass off the table.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "docile",
+   "malevolent",
+   "benevolent",
+   "scrupulous"
+  ],
+  "a": 1,
+  "y": "It wished me harm."
+ },
+ {
+  "w": "inadequate",
+  "t": "“It’s <u>inadequate</u>,” said my father. “I said that I didn’t want to see him. I can see him.”",
+  "s": "As used in the text, what does the word “inadequate” most nearly mean?",
+  "o": [
+   "Beautiful",
+   "Stolen",
+   "Too heavy",
+   "Not enough"
+  ],
+  "a": 3,
+  "y": "There’s one whisker showing."
+ },
+ {
+  "w": "callous",
+  "t": "But Loki is <u>callous</u>, and he never could leave the last one on the plate.",
+  "s": "As used in the text, what does the word “callous” most nearly mean?",
+  "o": [
+   "Without feeling for others",
+   "Hard to catch",
+   "Very old",
+   "Always hungry"
+  ],
+  "a": 0,
+  "y": "The dwarf begged him, and he took it anyway. This word came from an earlier story."
+ },
+ {
+  "w": "legitimate",
+  "t": "It was a <u>legitimate</u> price. I’ve been over it many times, and there wasn’t anything wrong with it.",
+  "s": "As used in the text, what does the word “legitimate” most nearly mean?",
+  "o": [
+   "Surprising",
+   "Low",
+   "Fair and lawful",
+   "Secret"
+  ],
+  "a": 2,
+  "y": "The law said that he could ask for it. This word came from an earlier story."
+ }
+];
+const KEY='vocab-otter-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','otter')}catch(e){}</script>
+</body>
+</html>
