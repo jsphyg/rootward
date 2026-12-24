@@ -1,0 +1,493 @@
+== 4.1
+WHERE|d|A public place.
+WHO|A merchant who's owed money; Angelo the goldsmith; an officer; Antipholus of Ephesus and his Dromio; and later the other Dromio.
+WANT|The merchant wants to be paid by Angelo. Angelo wants to be paid by Antipholus. Antipholus wants his necklace.
+BEFORE|Angelo's just given the necklace to the wrong twin. The right one's been having dinner at the Porcupine, waiting for it.
+@ 0-2
+> Second Merchant: You know that this money's been owing since Pentecost, and I haven't bothered you much about it since. I wouldn't now, but I'm off to Persia, and I need cash for the trip. So pay me right now, or I'll have this officer arrest you.
+> Angelo: Antipholus owes me exactly the same amount that I owe you. Just before I met you I gave him a necklace, and I'll get the money for it at five o'clock. If you'll walk down to his house with me, I'll pay my debt, and thank you too.
+b|Pentecost|A Christian holiday, seven weeks after Easter.
+o|importuned|Bothered, kept asking.
+o|guilders|Coins.
+o|satisfaction|Payment.
+o|attach|Arrest.
+w|Is growing to me|"Is owed to me."
+o|discharge my bond|Pay my debt.
+@ 3-6
+> Officer: You can save yourself the trouble. Look, he's coming.
+> Antipholus of Ephesus: While I go to the goldsmith's house, you go and buy a bit of rope. I'll use it on my wife and her gang, for locking me out of my own house in the daytime. But wait, I see the goldsmith. Off you go. Buy a rope, and bring it home to me.
+> Dromio of Ephesus: I'm buying a thousand pounds a year! I'm buying a rope!
+o|bestow|Use, give.
+o|confederates|People who are in a plot together.
+j|a thousand pound a year|Nobody's quite sure what he means. He seems to be saying that a rope's going to bring in plenty of beatings.
+@ 7-8
+> Antipholus of Ephesus: A man who trusts you gets a lot of help! I said that you'd come, and the necklace too. But I didn't get the necklace or the goldsmith. I suppose that you thought that our friendship would last too long if it was chained together, and that's why you didn't come.
+> Angelo: That's very funny, but here's the bill. It says how much your necklace weighs, to the last carat, and how fine the gold is, and how much the fancy work cost. It comes to about three ducats more than I owe this gentleman. Please pay him right away. He's going to sea, and this is the only thing that's keeping him.
+o|holp up|Helped. He's being sarcastic.
+o|Belike|I suppose.
+j|chain’d together|A chain between friends. He thinks that Angelo kept the necklace on purpose.
+o|Saving|"With respect to."
+o|note|Bill.
+o|utmost carat|The very last little bit of weight.
+o|chargeful fashion|Expensive work.
+o|ducats|Gold coins.
+w|see him presently discharged|"Pay him right away."
+@ 9-14
+> Antipholus of Ephesus: I haven't got the money on me. And I've got some business in town. Good sir, take this stranger to my house, and take the necklace with you, and tell my wife to pay you when she gets it. I might be there as soon as you are.
+> Angelo: So you'll bring her the necklace yourself?
+> Antipholus of Ephesus: No, you take it, in case I'm late.
+> Angelo: Well, sir, I will. Have you got the necklace on you?
+> Antipholus of Ephesus: If I haven't, sir, I hope that you have. Or else you can go home without your money.
+> Angelo: No, come on, please, sir, give me the necklace. The wind and the tide are waiting for this gentleman, and it's my fault that he's been kept here too long.
+o|furnish’d|Supplied.
+b|the stranger|The merchant. He's a foreigner.
+o|Disburse|Pay out.
+j|Have you the chain about you|He's asking in all innocence. The other man thinks that he's asking for a joke.
+@ 15-19
+> Antipholus of Ephesus: Good Lord! You're only messing around to cover up that you broke your promise, and didn't come to the Porcupine. I ought to have told you off for not bringing it, and you start shouting first, like a bad-tempered wife.
+> Second Merchant: It's getting late. Please hurry up, sir.
+> Angelo: You can hear how he's pushing me. The necklace!
+> Antipholus of Ephesus: Why, give it to my wife, and get your money.
+> Angelo: Come on, come on, you know that I gave it to you just now. Send the necklace, or give me something to show her.
+o|dalliance|Messing around.
+o|breach|Breaking.
+o|chid|Told off.
+o|brawl|Shout, quarrel.
+o|dispatch|Hurry.
+o|token|Something to prove that he sent me.
+?|How does it get so bad so fast?|Look at what each of them wants. Angelo's got a merchant breathing down his neck. The merchant's got a ship waiting. Antipholus has been shut out of his own house. Nobody's got time to be patient. If any of them had said, "Tell me exactly where you gave it to me," they'd have found out. But they're all in a hurry, and hurrying makes you deaf.
+@ 20-26
+> Antipholus of Ephesus: Bah, now you've run this joke right out of breath. Come on, where's the necklace? Please, let me see it.
+> Second Merchant: I haven't got time for this nonsense. Good sir, tell me if you'll pay me or not. If you won't, I'll hand him over to the officer.
+> Antipholus of Ephesus: Pay you! What would I pay you for?
+> Angelo: The money that you owe me for the necklace.
+> Antipholus of Ephesus: I don't owe you any until I get the necklace.
+> Angelo: You know that I gave it to you half an hour ago.
+> Antipholus of Ephesus: You didn't give me anything. It's very wrong of you to say so.
+w|run this humour out of breath|"Made this joke go on too long."
+o|brook|Put up with.
+w|answer me|"Pay me." Antipholus takes it as "give me an answer".
+@ 27-31
+> Angelo: It's worse of you to say that I didn't, sir. Think about what it does to my good name.
+> Second Merchant: Well, officer, arrest him for what he owes me.
+> Officer: I will. In the Duke's name, I order you to come with me.
+> Angelo: This hurts my reputation. Either agree to pay this money for me, or I'll have this officer arrest you.
+> Antipholus of Ephesus: Agree to pay for something that I never got! Arrest me, you stupid man, if you dare.
+w|how it stands upon my credit|"What this does to my good name."
+w|at my suit|"On my charge."
+?|Whose fault is it?|Try to blame somebody. Angelo gave the chain to a man with the right face, who answered to the right name. The merchant only wants what he's owed. Antipholus never touched the thing. Everybody's telling the truth, and everybody's furious because they think that somebody's lying. It takes about three minutes to go from friends to prison.
+@ 32-35
+> Angelo: Here's your fee. Arrest him, officer. I wouldn't let my own brother off, if he sneered at me as openly as this.
+> Officer: I'm arresting you, sir. You heard what it's for.
+> Antipholus of Ephesus: I'll come with you until I can get you bail. But you, sir, are going to pay as dearly for this game as all the gold in your shop.
+> Angelo: Sir, sir, I'll have the law on you in Ephesus, and everybody will know how you should be ashamed. I'm sure of it.
+o|apparently|Openly.
+o|bail|Money that lets you out of prison for now.
+o|sirrah|"You", to somebody that you're cross with.
+o|notorious|Known by everybody.
+?|What does Angelo lose?|It isn't only the money. He's a goldsmith, and he lives on being trusted. His best customer's just called him a liar in the street, in front of a man that he owes. This was his friend, half an hour ago. That's what a mistake like this does. It doesn't only cost you a necklace.
+@ 36-41
+> Dromio of Syracuse: Master, there's a ship from Epidamnum. She's only waiting for her owner to come on board, and then she's off, sir. I've put our luggage on board, sir, and I've bought the oil, the ointment and the brandy. The ship's all ready, and there's a merry wind blowing from the land. All that they're waiting for is their owner, and you, master.
+> Antipholus of Ephesus: What's this! He's mad! Why, you silly sheep, what ship from Epidamnum's waiting for me?
+> Dromio of Syracuse: The ship that you sent me to, to get us a ride.
+> Antipholus of Ephesus: You drunken slave, I sent you for a rope, and I told you what it was for, and whose end it was for.
+> Dromio of Syracuse: You might as well have sent me to be hanged. You sent me to the harbor, sir, for a ship.
+j|there’s a bark of Epidamnum|The wrong Dromio's run up with good news about a ship that the wrong Antipholus never asked for.
+o|stays|Waits.
+o|fraughtage|Luggage.
+o|balsamum|Healing ointment.
+o|aqua-vitae|Strong drink, like brandy.
+o|in her trim|Ready to sail.
+o|peevish|Silly.
+j|sheep|"Sheep" and "ship" sounded almost the same. So did "ship of Epidamnum".
+o|waftage|A trip by sea.
+j|a rope’s end|To be hanged. He's saying "you might as well have".
+@ 42-43
+> Antipholus of Ephesus: I'll talk about this when I've got more time, and I'll teach your ears to listen better. Hurry straight to Adriana, you villain. Give her this key, and tell her that in the desk with the Turkish cloth on it there's a purse of ducats. She's got to send it. Tell her that I've been arrested in the street, and it'll be my bail. Hurry, you slave, get going! Come on, officer, to prison until it comes.
+> Dromio of Syracuse: To Adriana! That's where we had dinner, and that big girl said that I was her husband. I hope that she's too big for me to get my arms around. I've got to go there, though I don't want to. Servants have to do what their masters want.
+o|list|Listen to.
+o|heed|Attention.
+o|tapestry|Thick cloth with a picture woven in it.
+j|Dowsabel|It's a pretty girl's name, from the French for "sweet and beautiful". He's being rude about the kitchen maid.
+j|compass|Win, and also "get my arms around".
+?|Who's having the worst day?|You could make a case for this Antipholus. He's been locked out, laughed at, accused of stealing, and arrested, and now his servant's talking about a boat. His brother's been given a dinner, a necklace and a compliment from every man in the street. They've got the same face. One of them's getting all the good luck, and the other one's getting the bill.
+EXPLAIN|One man says that he handed over a necklace, and the other says that he never got it. They're both right. The husband's arrested for not paying for it. Then the wrong servant runs up to tell him that his ship's ready, and gets sent home to his wife for the bail money.
+== 4.2
+WHERE|c|The house of Antipholus of Ephesus.
+WHO|Adriana and Luciana; then Dromio of Syracuse.
+WANT|Adriana wants to know every word that he said to her sister.
+BEFORE|Luciana's told her that her "husband" has been making love to her.
+@ 0-3
+> Adriana: Ah, Luciana, did he really tempt you like that? Could you tell from his eyes, looking hard, if he was serious? Yes or no? Did he look red or pale, or sad or cheerful? What did you notice about the feelings that were fighting it out on his face?
+> Luciana: First he said that you had no right to him.
+> Adriana: He meant that he hasn't treated me right. That makes it worse.
+o|austerely|Strictly, looking hard.
+w|plead in earnest|"Beg you seriously."
+p|heart’s meteors tilting in his face|Feelings like shooting stars, charging at each other like knights. She means that he went red and white.
+j|He meant he did me none|He said that she had no right in him. She turns it into "he does me no right".
+@ 4-10
+> Luciana: Then he swore that he was a stranger here.
+> Adriana: And that's true, though he was lying when he swore it.
+> Luciana: Then I begged for you.
+> Adriana: And what did he say?
+> Luciana: I begged him to love you, and he begged me to love him.
+> Adriana: What did he say to try and win you?
+> Luciana: Words that might've worked, if it was honest. First he said how beautiful I was, and then how well I talked.
+o|forsworn|Swearing something that isn't true.
+j|true he swore|She thinks that he's a stranger to her now, so it's true in a way.
+o|suit|Asking somebody to love you.
+?|What does Adriana do with bad news?|She answers every line with a twist. "He said that you had no right." "He meant that he does me no right." She's quick, and she's hurting herself with it. She's so sure that she knows what he means that she doesn't notice how odd it is. A man who's been married to her for years says that he's a stranger in town.
+@ 11-15
+> Adriana: Did you talk nicely to him?
+> Luciana: Please, be patient.
+> Adriana: I can't, and I won't keep quiet. My tongue's going to have its way, even if my heart doesn't. He's twisted, and crooked, and old, and dried up. He's got an ugly face and a worse body, and no shape anywhere. He's nasty, rude, foolish, dull and unkind. He was made badly, and his mind's worse.
+> Luciana: Who'd be jealous over somebody like that? You don't cry when you lose a bad thing.
+> Adriana: Ah, but I think that he's better than I'm saying. I only wish that other people's eyes saw him worse. The lapwing cries when she's a long way from her nest. My heart's praying for him, though my tongue's cursing.
+w|speak him fair|"Speak nicely to him." She means, did you lead him on?
+w|shall have his will|"Is going to get what it wants."
+o|sere|Dried up.
+o|Vicious|Bad.
+o|Stigmatical in making|Marked with ugliness when he was made.
+j|No evil lost is wail’d|"If he's that bad, you won't miss him, will you?"
+w|would herein others’ eyes were worse|"I wish that he looked worse to other people." Then nobody else would want him.
+b|the lapwing|A bird that runs away from her nest, crying, so that you'll follow her and not find the eggs.
+?|What's really going on with her?|She's just spent five lines calling him every ugly thing that she can think of. Then her sister agrees, and straight away she takes it back. You're allowed to say it about your own husband, but nobody else is. It's a very true little moment. She's hurt, and she still loves him, and her mouth and her heart are going in opposite directions.
+@ 16-20
+> Dromio of Syracuse: Here! Go on, the desk, the purse! Sweet lady, hurry.
+> Luciana: How did you lose your breath?
+> Dromio of Syracuse: By running fast.
+> Adriana: Where's your master, Dromio? Is he well?
+@ 21-22
+> Dromio of Syracuse: No, he's in a prison that's worse than hell. A devil in clothes that never wear out has got him. His hard heart's buttoned up with steel. He's a fiend, a goblin, rough and without pity. He's a wolf, or no, worse, he's a man all in leather. He's a false friend, a shoulder-tapper, somebody who stops you going down alleys and paths and narrow lanes. He's a dog that runs the wrong way, and still follows a cold trail very well. He's somebody who carries poor souls to hell before Judgment Day.
+> Adriana: Why, man, what's the matter?
+b|Tartar limbo|Limbo was on the edge of hell, and it was slang for prison. Tartar comes from Tartarus, the worst part of the Greek underworld.
+j|an everlasting garment|"Everlasting" was a tough cloth that officers wore.
+o|fiend|Devil.
+o|fury|A goddess of revenge.
+o|buff|Thick leather, that police officers wore.
+o|back-friend|A false friend. He also comes up behind your back.
+o|shoulder-clapper|Somebody who arrests you by tapping your shoulder.
+o|countermands|Stops you using.
+j|runs counter|A dog that follows the trail the wrong way. The Counter was also the name of a prison.
+o|draws dry-foot|Follows by the smell of your feet.
+j|before the judgment carries poor souls to hell|"Hell" was a name for the worst part of a debtors' prison. He gets you there before your trial.
+@ 23-25
+> Dromio of Syracuse: I don't know what's the matter. He's been arrested on the case.
+> Adriana: What, he's been arrested? Tell me who's suing him.
+> Dromio of Syracuse: I don't really know whose suit it is. But the man who arrested him's in a leather suit, I can tell you that. Mistress, will you send him something to save him, the money in his desk?
+o|’rested on the case|A kind of legal charge.
+j|a suit of buff|She asks whose lawsuit it is. He tells her what the man's wearing.
+o|redemption|Saving, buying back.
+@ 26-30
+> Adriana: Go and get it, sister. This is strange. He's in debt, and I didn't know. Tell me, was he arrested over a bond?
+> Dromio of Syracuse: Not a band, it was something stronger. A chain, a chain! Can't you hear it ring?
+> Adriana: What, the chain?
+> Dromio of Syracuse: No, no, the bell. It's time that I was gone. It was two o'clock when I left him, and now the clock's striking one.
+> Adriana: The hours are going backward! I've never heard of that.
+j|on a band|A bond was a promise to pay. A band was also a collar. So he says no, it was a chain.
+j|the clock strikes one|He says that it was two and now it's one.
+o|ere|Before.
+@ 31-33
+> Dromio of Syracuse: Oh, yes. If any hour meets an officer, it turns back because it's scared.
+> Adriana: As if Time was in debt! What silly things you say!
+> Dromio of Syracuse: Time's completely bankrupt. He owes more than he's got. No, and he's a thief too. Haven't you heard people say that Time steals up on you night and day? If Time's in debt, and he's a thief, and there's an officer in the way, hasn't he got a good reason to turn back an hour a day?
+o|a’|He.
+o|fondly|Foolishly.
+j|to season|He's pretending that Time owes something to every season. "Season" sounds a bit like "seizin", a lawyer's word for owning things.
+j|Time comes stealing on|Time creeps up on you. So he must be a thief.
+@ 34-35
+> Adriana: Go, Dromio. There's the money. Take it straight away, and bring your master home right now. Come on, sister. My imagination's weighing me down. It comforts me, and it hurts me.
+o|conceit|Imagination.
+?|What's she so sad about?|She's just found out that he's been arrested, and she doesn't waste a second. She sends the money. She was calling him ugly two minutes ago. She says that her imagination comforts her and hurts her. She keeps making up pictures of what he's doing. Sometimes they're nice, and mostly they aren't, and she can't stop.
+?|Why's he joking at a time like this?|His master's in prison, and he's got to get the money, and he's making puns about clocks. It drives Adriana mad, and it's meant to drive you a bit mad as well. But notice what he's doing. He's a stranger in a town that he thinks is full of witches, and he's just run into the house where one of them wants to marry him. Some people talk when they're scared.
+EXPLAIN|Luciana tells her sister that her husband's been trying to win her. Adriana calls him every name that she can think of, and then she admits that she loves him. The servant runs in for the bail money. She gives it to him straight away. It's the wrong servant, so it's going to the wrong man.
+== 4.3
+WHERE|d|A public place.
+WHO|Antipholus of Syracuse and his Dromio; and the woman from the Porcupine.
+WANT|They want to get on a ship. She wants her ring back.
+BEFORE|The other Antipholus had dinner with this woman. He borrowed a diamond ring from her, and promised her the necklace in return.
+@ 0-1
+> Antipholus of Syracuse: Every man that I meet says hello, as if I was a good friend of his. And they all call me by my name. Some of them offer me money. Some invite me. Some thank me for being kind to them. Some offer me things to buy. Just now a tailor called me into his shop, and showed me some silk that he'd bought for me, and measured me for it. These must be tricks of my imagination, and the town's full of wizards from Lapland.
+o|salute|Greet.
+o|tender|Offer.
+o|commodities|Things for sale.
+o|therewithal|With that.
+o|imaginary wiles|Tricks of the mind.
+b|Lapland sorcerers|Lapland's in the far north of Europe. It was famous for wizards.
+?|What does it feel like to be somebody else?|He's living in his brother's life, and it's a nice life. People like him. They thank him, they lend him money, and they measure him for silk. He's wanted to belong somewhere since he was a child. And it scares him to death. It isn't his, and he can tell, and he doesn't know whose it is.
+@ 2-5
+> Dromio of Syracuse: Master, here's the gold that you sent me for. What, have you got old Adam a new set of clothes?
+> Antipholus of Syracuse: What gold's this? What Adam do you mean?
+> Dromio of Syracuse: Not the Adam who looked after Paradise, the Adam who looks after the prison. The one who wears the skin of the calf that they killed for the prodigal son. The one who came up behind you, sir, like a bad angel, and told you to give up your freedom.
+j|picture of old Adam new-apparelled|The officer wore leather. In the Bible, Adam wore animal skins. Dromio's asking what's happened to the officer.
+b|the calf’s skin that was killed for the Prodigal|In a Bible story, a father kills a calf for a feast, because his son's come home. He's still talking about leather.
+j|forsake your liberty|Good angels tell you to give up sin. This one told him to give up being free.
+@ 6-9
+> Antipholus of Syracuse: I don't understand you.
+> Dromio of Syracuse: No? Why, it's a plain case. The man who went around in a leather case, like a double bass. The man, sir, who gives tired gentlemen a rest, by arresting them. The man, sir, who's sorry for ruined people, and gives them suits that last for years. The man who's betting that he can do more brave things with his club than a soldier with a pike.
+> Antipholus of Syracuse: What, do you mean an officer?
+> Dromio of Syracuse: Yes, sir, the sergeant of the band. He makes you answer for it if you break your bond. He thinks that everybody's always on the way to bed, and says, "God give you a good rest!"
+j|a plain case|A clear matter, and also a leather case for a musical instrument.
+o|bass-viol|An instrument like a cello.
+j|gives them a sob and ’rests them|A "sob" was a rest that you gave a horse so that it could get its breath. And "'rests" is short for "arrests".
+o|decayed|Ruined.
+j|suits of durance|"Durance" was a tough cloth that lasted a long time. It also means prison. So he gives you a suit that'll last for years.
+j|sets up his rest|A term from a card game, for betting everything. It's "arrest" again.
+o|exploits|Brave deeds.
+o|mace|An officer's club.
+o|morris-pike|A long spear.
+j|the band|His band of men, and the bond that you signed.
+?|Do you have to get every joke here?|No. Nobody in the audience does. He's packed about seven puns on "arrest" and "leather" into one breath, and his master's lost as well. "I understand thee not," he says, and he speaks for all of us. The joke's that somebody can talk so much, and say so little, when he's got something important to tell you.
+@ 10-12
+> Antipholus of Syracuse: Well, sir, let your jokes rest there. Is there any ship leaving tonight? Can we go?
+> Dromio of Syracuse: Why, sir, I told you an hour ago that the ship Expedition's leaving tonight. And then the sergeant kept you back, to wait for the little boat Delay. Here are the angels that you sent for, to set you free.
+> Antipholus of Syracuse: He's mad, and so am I, and we're wandering around here in a dream. Some holy power, get us out of here!
+o|foolery|Joking.
+j|Expedition|It means speed. The ship's called Speed, and he got stuck with the boat called Delay.
+o|tarry|Wait.
+o|hoy|A small, slow boat.
+j|the angels|Gold coins with a picture of an angel on them.
+o|distract|Mad.
+o|illusions|Things that aren't real.
+@ 13-17
+> Courtesan: It's good to see you, good to see you, Mr. Antipholus. I see that you've found the goldsmith now, sir. Is that the necklace that you promised me today?
+> Antipholus of Syracuse: Satan, get away! I order you, don't tempt me.
+> Dromio of Syracuse: Master, is this Mrs. Satan?
+> Antipholus of Syracuse: It's the devil.
+b|Well met, well met|She's a courtesan, a woman who's paid for company, and probably for sex.
+b|Satan, avoid|It's what Jesus says to the devil in the Bible.
+@ 18
+> Dromio of Syracuse: No, she's worse, she's the devil's mother. And she's come here dressed as a loose woman. That's why girls say "God damn me", which is the same as "God make me a loose woman". The Bible says that they come to men looking like angels of light. Light comes from fire, and fire burns. So light women burn. Don't go near her.
+o|the devil’s dam|The devil's mother.
+o|habit|Clothes.
+j|light wench|"Light" means loose. It also means bright.
+b|angels of light|The Bible says that the devil can make himself look like an angel of light.
+o|ergo|"Therefore", in Latin. He's pretending to prove it like a professor.
+j|will burn|They'll burn in hell. And they'll give you a disease that burns.
+@ 19-23
+> Courtesan: You and your servant are amazingly cheerful, sir. Will you come with me? Shall we have some more to eat?
+> Dromio of Syracuse: Master, if you do, expect it to be soup, and ask for a long spoon.
+> Antipholus of Syracuse: Why, Dromio?
+> Dromio of Syracuse: Well, you need a long spoon if you're eating with the devil.
+> Antipholus of Syracuse: Get away, then, you fiend! Why are you talking to me about supper? You're a witch, like all of you. I order you to leave me, and go away.
+o|marvellous|Amazingly.
+o|mend our dinner|Have a bit more dinner.
+o|spoon-meat|Soup, or anything that you eat with a spoon.
+o|bespeak|Order.
+j|a long spoon|It's a saying. If you eat with the devil, don't sit too close.
+o|Avoid|Go away.
+o|sorceress|Witch.
+o|conjure|Order, by holy magic.
+?|Are they being cruel to her?|They're terrified, so they're rude. She's only asked for her own ring back. She's polite, and she calls them "sir", and they shout "Satan!" at her. You can see why she decides that he's mad. From her side it's the only thing that makes sense. In this play everybody's got a very good reason for being wrong.
+@ 24-26
+> Courtesan: Give me back my ring that you had at dinner, or give me the necklace that you promised me for my diamond. Then I'll go, sir, and not bother you.
+> Dromio of Syracuse: Some devils only ask for a bit of your fingernail, or a straw, a hair, a drop of blood, a pin, a nut, a cherry stone. But she's greedier, and she wants a chain. Master, be careful. If you give it to her, the devil will rattle her chain and scare us with it.
+> Courtesan: Please, sir, my ring, or else the necklace. I hope that you don't mean to cheat me like this.
+o|parings|Little cut-off bits.
+o|covetous|Greedy.
+b|a drop of blood|Witches were supposed to need something from your body to put a spell on you.
+@ 27-28
+> Antipholus of Syracuse: Get away, you witch! Come on, Dromio, let's go.
+> Dromio of Syracuse: "Don't be proud," says the peacock. You know that one, mistress.
+o|Avaunt|Go away!
+j|says the peacock|The peacock's the proudest bird there is, and he's telling people not to be proud. Dromio thinks that she's cheating them, and she's called him a cheat.
+@ 29
+> Courtesan: Now there's no doubt about it, Antipholus is mad. He'd never behave like this if he wasn't. He's got a ring of mine that's worth forty ducats, and he promised me a necklace for it. Now he says that he hasn't got either. The other reason that I think he's mad, apart from this rage that he's in, is a mad story that he told at dinner today, about his own doors being shut on him. I expect that his wife knows about his fits, and shut the doors on purpose. What I'll do now is hurry to his house, and tell his wife that he's gone mad, and rushed into my house and took my ring by force. That's the best thing to do. Forty ducats is too much to lose.
+o|demean|Behave.
+o|instance|Example.
+o|fits|Attacks of madness.
+o|lunatic|Mad.
+o|perforce|By force.
+?|What does she do with the truth?|She's got a real problem. Somebody's got her diamond, and it cost a lot. But she could just tell the wife what happened. She decides to say that he burst in and grabbed it. It's a small lie, and it saves her some embarrassment. It's also the first real lie that anybody's told all day, and look what it's going to do.
+EXPLAIN|The visitor's getting nervous. Strangers keep giving him things. His servant hands him a bag of gold that he never asked for. Then a woman asks him for a necklace and a ring, and he decides that she must be the devil. She decides that he must be mad, and she goes off to tell his "wife".
+== 4.4
+WHERE|d|A street.
+WHO|Antipholus of Ephesus and the officer; his Dromio; Adriana, Luciana and the Courtesan; and Doctor Pinch, who says that he can drive out devils.
+WANT|Antipholus wants to get out of prison. Everybody else wants him tied up.
+BEFORE|He sent a Dromio home for money, and it was the wrong Dromio. The right one was sent for a rope, and he's got one.
+@ 0-1
+> Antipholus of Ephesus: Don't worry, man, I won't run away. Before I leave you I'll give you as much money as I was arrested for. My wife's in a difficult mood today, and she won't easily believe the messenger. I tell you, she won't like hearing that I've been arrested in Ephesus.
+o|break away|Run away.
+o|ere|Before.
+o|warrant|Guarantee.
+o|wayward|Difficult.
+w|will not lightly trust|"Won't easily believe."
+o|attach’d|Arrested.
+@ 2-8
+> Antipholus of Ephesus: Here comes my servant. I think that he's got the money. Well, sir! Have you got what I sent you for?
+> Dromio of Ephesus: I've got something here that'll pay them all, I promise you.
+> Antipholus of Ephesus: But where's the money?
+> Dromio of Ephesus: Why, sir, I gave the money for the rope.
+> Antipholus of Ephesus: Five hundred ducats for a rope, you villain?
+> Dromio of Ephesus: I'll get you five hundred ropes for that, sir.
+j|will pay them all|"This'll pay them back." It's a rope.
+j|five hundred at the rate|He could buy five hundred ropes with that.
+?|What did he think the rope was for?|This is the right Dromio at last, and he's done exactly what he was told. He was sent for a rope an hour ago, and here it is. He's quite proud. His master's forgotten about the rope, because he's thinking about bail. It's the first time in the play that the right servant's come back to the right master, and he gets beaten for it.
+@ 9-15
+> Antipholus of Ephesus: What end did I send you home for?
+> Dromio of Ephesus: For a rope's end, sir, and to that end I've come back.
+> Antipholus of Ephesus: And to that end, sir, I'll welcome you.
+> Officer: Good sir, be patient.
+> Dromio of Ephesus: No, I'm the one who's got to be patient. I'm the one in trouble.
+> Officer: Come on, hold your tongue.
+> Dromio of Ephesus: No, get him to hold his hands.
+j|To what end|"What for?" But a rope's got an end too.
+o|hie|Hurry.
+j|’tis for me to be patient|The Bible says that you've got to be patient in adversity, which means in trouble.
+o|adversity|Trouble.
+@ 16-18
+> Antipholus of Ephesus: You bastard, you senseless villain!
+> Dromio of Ephesus: I wish that I was senseless, sir, so that I couldn't feel you hitting me.
+> Antipholus of Ephesus: You've got no sense except when you're hit, like a donkey.
+o|whoreson|Bastard.
+j|senseless|It means "stupid", and it also means "not able to feel anything".
+o|sensible|Able to feel.
+@ 19
+> Dromio of Ephesus: I am a donkey. You can tell from my long ears. I've served him from the hour that I was born until this minute, and all that I've ever had from his hands for it is blows. When I'm cold, he heats me up with a beating. When I'm warm, he cools me down with a beating. He wakes me with it when I'm asleep, and gets me up with it when I'm sitting. He drives me out of the door with it when I leave home, and welcomes me with it when I come back. I carry it on my shoulders, the way that a beggar carries her baby. And I think that when he's crippled me, I'll be begging with it from door to door.
+j|long ears|A donkey's ears. But "ears" also sounds like "years". He's been with him a long time.
+o|nativity|Birth.
+w|as a beggar wont her brat|"The way that a beggar woman carries her child."
+o|lamed|Crippled.
+?|Is that speech funny or sad?|He's found eight different ways to say it, and it comes out like a song, so people laugh. But listen to the facts. He's worked for this man since the hour that he was born. He's never been paid with anything but beatings. And he's never known anything else. Shakespeare lets the clown tell the truth, and he doesn't let anybody answer it.
+@ 20-23
+> Antipholus of Ephesus: Come on, let's go. My wife's coming over there.
+> Dromio of Ephesus: Mistress, "respice finem", think about your end. Or do what the parrot says, "Watch out for the rope's end."
+> Antipholus of Ephesus: Are you still talking?
+b|respice finem|Latin for "think of your end". It sounded nearly the same as "respice funem", which is "think of the rope".
+b|like the parrot|People taught parrots to shout "rope!" at passers-by, meaning that they'd be hanged.
+@ 24-29
+> Courtesan: Now what do you say? Isn't your husband mad?
+> Adriana: He's so rude that he must be. Good Doctor Pinch, you know how to drive out spirits. Bring him back to his right mind, and I'll pay you whatever you ask.
+> Luciana: Oh dear, how fierce and angry he looks!
+> Courtesan: See how he's shaking in his fit!
+> Pinch: Give me your hand, and let me feel your pulse.
+> Antipholus of Ephesus: Here's my hand, and it can feel your ear.
+o|incivility|Rudeness.
+b|conjurer|Somebody who could talk to spirits. They were usually schoolmasters, because they knew Latin.
+o|Establish|Set.
+o|ecstasy|Madness, a fit.
+@ 30-34
+> Pinch: Satan, you're living inside this man. I order you to give him up to my holy prayers, and hurry straight back to your dark home. I command you, by all the saints in heaven!
+> Antipholus of Ephesus: Quiet, you silly old wizard, quiet! I'm not mad.
+> Adriana: Oh, I wish that you weren't, you poor, troubled soul!
+> Antipholus of Ephesus: You hussy, are these your customers? Is this yellow-faced fellow the one who was partying and feasting at my house today, when the guilty doors were shut on me, and I wasn't allowed into my own home?
+> Adriana: Oh, husband, God knows that you had dinner at home. I wish that you'd stayed there until now, and been safe from these insults and this public shame!
+b|housed within this man|People thought that mad people had a devil living in them.
+o|yield possession|Give him up.
+o|doting|Silly, soft in the head.
+o|distressed|Troubled.
+o|minion|Hussy.
+j|your customers|He's calling his wife a prostitute.
+t|companion|Low fellow.
+o|saffron|Yellow. Saffron's a yellow spice.
+o|Revel|Party.
+o|slanders|False insults.
+?|Is there anything true in what he says?|He says that she had a man in the house, and locked him out. She says that he had dinner at home. They're both right. She did have dinner with a man, and she did think that it was him. If you only listened to one of them, you'd be certain. This is a very silly scene, and it's a good lesson about arguments.
+@ 35-40
+> Antipholus of Ephesus: Had dinner at home! You villain, what do you say?
+> Dromio of Ephesus: Sir, to tell the truth, you didn't have dinner at home.
+> Antipholus of Ephesus: Weren't my doors locked, and me shut out?
+> Dromio of Ephesus: By God, your doors were locked, and you were shut out.
+> Antipholus of Ephesus: And didn't she insult me there herself?
+> Dromio of Ephesus: No lie, she insulted you there herself.
+o|sooth to say|"To tell the truth."
+o|Perdie|"By God", from French.
+o|revile|Insult.
+b|Sans fable|"Without a lie", in French.
+@ 41-46
+> Antipholus of Ephesus: Didn't her kitchen maid shout at me, and mock me, and sneer at me?
+> Dromio of Ephesus: She certainly did. The kitchen goddess sneered at you.
+> Antipholus of Ephesus: And didn't I go away from there in a rage?
+> Dromio of Ephesus: It's the truth, you did. My bones can swear to it. They've felt how strong his rage was since then.
+> Adriana: Is it a good idea to agree with him when he's talking nonsense?
+> Pinch: It doesn't do any harm. The man knows what mood he's in. He's giving in to him, and it's good for his madness.
+o|rail|Shout insults.
+o|Certes|Certainly.
+j|kitchen-vestal|The Vestal Virgins kept a holy fire burning in Rome. The kitchen maid keeps the cooking fire going.
+o|In verity|In truth.
+j|my bones bear witness|He got hit.
+w|soothe him in these contraries|"Agree with him when he's talking nonsense."
+o|humours|Goes along with.
+o|frenzy|Madness.
+@ 47-53
+> Antipholus of Ephesus: You got the goldsmith to arrest me.
+> Adriana: Oh dear, I sent you the money to set you free, by Dromio here, who came rushing for it.
+> Dromio of Ephesus: Money, by me? You might've sent your heart and your good wishes. But honestly, master, not a scrap of money.
+> Antipholus of Ephesus: Didn't you go to her for a purse of ducats?
+> Adriana: He came to me, and I gave it to him.
+> Luciana: And I can swear that she did.
+> Dromio of Ephesus: God and the rope maker can swear that all I was sent for was a rope!
+o|suborn’d|Bribed, got somebody to do wrong.
+o|redeem|Buy free.
+w|heart and good-will you might|"You might have sent your love."
+@ 54-58
+> Pinch: Mistress, the man and his master have both got devils in them. I can tell from how pale and deathly they look. They've got to be tied up, and put in some dark room.
+> Antipholus of Ephesus: Tell me, why did you lock me out today? And why are you saying that you never got the bag of gold?
+> Adriana: I didn't lock you out, dear husband.
+> Dromio of Ephesus: And I didn't get any gold, dear master. But I do say, sir, that we were locked out.
+> Adriana: You lying villain, neither of those is true.
+b|bound and laid in some dark room|That's really how they treated people who were mentally ill.
+o|wherefore|Why.
+o|Dissembling|Lying.
+?|How do you prove that you aren't mad?|He's telling the truth, he's angry, and his servant backs him up. So they decide that the servant's mad too. The angrier he gets, the madder he looks. If he stays calm, they'll say that he's hiding it. It's a joke here. For a lot of people in history it wasn't one.
+@ 59-63
+> Antipholus of Ephesus: You lying whore, nothing that you say's true. You're in league with a damned gang to make me into a disgusting joke. But I'll pull out those false eyes with these nails, if they want to watch me be shamed for fun.
+> Adriana: Oh, tie him up, tie him up! Don't let him come near me.
+> Pinch: More people! The devil's strong in him.
+> Luciana: Oh dear, poor man, how pale and sick he looks!
+o|harlot|Whore.
+o|confederate|In a plot.
+o|loathsome abject scorn|A disgusting, low joke.
+o|wan|Pale and ill.
+@ 64-69
+> Antipholus of Ephesus: What, are you going to murder me? You, jailer, I'm your prisoner. Will you let them take me from you?
+> Officer: Sirs, let him go. He's my prisoner, and you can't have him.
+> Pinch: Go and tie up this one too. He's mad as well.
+> Adriana: What are you doing, you silly officer? Do you like watching a poor man hurt himself?
+> Officer: He's my prisoner. If I let him go, they'll make me pay what he owes.
+> Adriana: I'll pay it off before I leave you. Take me to the man that he owes right now, and when I know what the debt's for, I'll pay it. Good doctor, see that he's taken safely home to my house. Oh, what a miserable day!
+o|make a rescue|Take a prisoner away by force.
+o|do outrage and displeasure|Do harm.
+o|discharge|Pay off.
+o|forthwith|Right away.
+o|creditor|Somebody that you owe money to.
+@ 70-74
+> Antipholus of Ephesus: Oh, what a miserable whore!
+> Dromio of Ephesus: Master, I'm all tied up in this for you.
+> Antipholus of Ephesus: Get away from me, you villain! Why are you driving me mad?
+> Dromio of Ephesus: Do you want to be tied up for nothing? Then be mad, good master. Shout, "The devil!"
+> Luciana: God help them, poor souls, what nonsense they're talking!
+o|strumpet|Whore.
+j|entered in bond|He's signed up as a guarantee, and he's also tied up with him.
+o|mad me|Make me mad.
+o|idly|Without any sense.
+?|Why does Dromio keep joking?|They're tying him up. He hasn't done anything, and he's told them the truth. But he can't fight, and he can't leave, and nobody believes him. So he makes a pun. It's all that he's got. And then he says to his master, "You might as well be mad, since you're being tied up for it."
+@ 75-83
+> Adriana: Go and take him away. Sister, you come with me. Now tell me, who had him arrested?
+> Officer: Angelo, a goldsmith. Do you know him?
+> Adriana: I know the man. How much does he owe?
+> Officer: Two hundred ducats.
+> Adriana: Tell me, what's it for?
+> Officer: For a necklace that your husband had from him.
+> Adriana: He did order a necklace for me, but he never got it.
+> Courtesan: Your husband came to my house in a rage today, and took my ring. I saw it on his finger just now. And straight after that I met him wearing a necklace.
+> Adriana: Maybe so, but I've never seen it. Come on, jailer, take me to the goldsmith. I'm longing to hear the whole truth about this.
+o|bespeak|Order.
+o|at large|In full.
+@ 84-88
+> Luciana: God, have mercy! They're loose again.
+> Adriana: And they've got their swords out. Let's call for more help, and have them tied up again.
+> Officer: Run! They'll kill us.
+> Antipholus of Syracuse: I see that these witches are afraid of swords.
+j|they are loose again|These are the other two. They've just come around the corner.
+b|naked swords|Swords that are out of their covers.
+@ 89-92
+> Dromio of Syracuse: The one who wants to be your wife's just run away from you.
+> Antipholus of Syracuse: Come to the Centaur, and get our things. I can't wait to be safe and sound on board.
+> Dromio of Syracuse: Honestly, stay here tonight. I'm sure that they won't hurt us. You saw how they talk nicely to us, and give us gold. I think that they're such a kind people that, if it wasn't for that mountain of mad flesh who wants to marry me, I wouldn't mind staying here forever and turning into a witch.
+> Antipholus of Syracuse: I wouldn't stay here tonight for the whole town. So come on, let's get our things on board.
+o|methinks|I think.
+j|mountain of mad flesh|The kitchen maid.
+w|but for|"If it wasn't for."
+o|still|Always, forever.
+EXPLAIN|The husband sent for bail money, and gets a piece of rope. He loses his temper. His wife comes with a doctor who thinks that he's got a devil in him, and the more he says that he isn't mad, the madder he sounds. They tie him up and carry him home. A minute later the other pair come in with their swords out, and everybody runs.

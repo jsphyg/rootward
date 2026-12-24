@@ -1,0 +1,192 @@
+== 5.1
+WHERE|d|A street before a Priory.
+WHO|Nearly everybody. Watch for the Abbess, who's in charge of the priory, a house of holy women; and for old Aegeon, who's on his way to be killed.
+WANT|They all want somebody to explain what's going on.
+BEFORE|It's nearly five o'clock, and the old man dies at sunset. The visiting Antipholus is walking around with the necklace on. The local one's tied up in a cellar.
+@ 0-4
+> Angelo: I'm sorry that I've held you up, sir. But I swear that he had the necklace from me, though he's so dishonest that he says he didn't.
+> Second Merchant: What do people think of the man in this city?
+> Angelo: He's very well respected, sir. Everybody would trust him with money, and people love him. There's nobody in the city who's better. I'd have lent him all that I've got, on his word, at any time.
+> Second Merchant: Keep your voice down. I think that's him walking over there.
+@ 5-7
+> Angelo: It is. And he's got that very same necklace around his neck, that he swore so horribly that he'd never had. Good sir, stay close to me, and I'll talk to him. Mr. Antipholus, I'm amazed that you'd shame me and trouble me like this, and make yourself look bad too, by swearing all those oaths that you never had this necklace, when you're wearing it now in front of everybody. Apart from the cost, the shame and the prison, you've done harm to my honest friend here. If he hadn't been waiting for us to stop arguing, he'd have put up his sails and gone to sea today. You had this necklace from me. Can you say that you didn't?
+> Antipholus of Syracuse: I think that I did. I never said that I didn't.
+@ 8-12
+> Second Merchant: Yes you did, sir, and you swore to it too.
+> Antipholus of Syracuse: Who heard me say it, or swear it?
+> Second Merchant: I heard you with these ears, and you know it. Shame on you, you wretch! It's a pity that you're alive to walk around where honest people go.
+> Antipholus of Syracuse: You're a villain to say that about me. I'll prove my honor and my honesty against you right now, if you dare to fight.
+> Second Merchant: I dare, and I say that you're a villain.
+@ 13-15
+> Adriana: Stop, don't hurt him, for God's sake! He's mad. Some of you get in close, and take his sword away. Tie Dromio up too, and take them to my house.
+> Dromio of Syracuse: Run, master, run! For God's sake, get into a house! This is some kind of priory. In, or we're finished!
+@ 16-20
+> Abbess: Be quiet, people. Why are you all crowding in here?
+> Adriana: To get my poor mad husband. Let us in, so that we can tie him up tight and take him home to get better.
+> Angelo: I knew that he wasn't right in the head.
+> Second Merchant: I'm sorry now that I pulled out my sword on him.
+@ 21-24
+> Abbess: How long has he been like this?
+> Adriana: He's been gloomy, and bad-tempered, and sad all this week, and not at all like the man that he used to be. But until this afternoon it never broke out into a real rage.
+> Abbess: Has he lost a lot of money in a shipwreck? Or buried a dear friend? Or have his eyes wandered off to somebody that he isn't allowed to love? Young men do that a lot. They let their eyes stare wherever they like. Which of these troubles has he got?
+> Adriana: None of them, unless it's the last one. I mean somebody that he loves, who's often taken him away from home.
+@ 25-31
+> Abbess: You should've told him off for that.
+> Adriana: Why, I did.
+> Abbess: Yes, but not hard enough.
+> Adriana: As hard as a decent woman could.
+> Abbess: Maybe only in private.
+> Adriana: And in front of people too.
+> Abbess: Yes, but not enough.
+@ 32
+> Adriana: It was all that we ever talked about. In bed he couldn't sleep, because I kept bringing it up. At the table he couldn't eat, because I kept bringing it up. When we were alone, it was my subject. When we had company, I hinted at it. I was always telling him how low and bad it was.
+@ 33
+> Abbess: And that's why he went mad. The poisonous screaming of a jealous woman's deadlier than a mad dog's bite. It sounds as if your scolding stopped him sleeping, and that's why he's light-headed. You say that you put your telling-off all over his food like a sauce. If you're upset when you eat, you can't digest it, and that's where a raging fever comes from. And what's a fever but a fit of madness? You say that your shouting spoiled his fun. If you shut out nice games, what do you get but dull, moody sadness? That's a cousin of grim, hopeless despair, and behind it comes a big crowd of pale diseases that hate life. If you're disturbed when you're eating, and playing, and sleeping, it'd drive any man or beast mad. So it's your jealous fits that have scared your husband out of his mind.
+@ 34-39
+> Luciana: She only ever told him off gently, when he was being rough, and rude, and wild. Why do you let her say this, and not answer her?
+> Adriana: She tricked me into telling myself off. Good people, go in, and get hold of him.
+> Abbess: No, not one living soul's coming into my house.
+> Adriana: Then have your servants bring my husband out.
+> Abbess: Not that either. He came here to be safe, and it'll keep him safe from you, until I've brought him back to his right mind, or wasted my time trying.
+> Adriana: I'll look after my husband. I'll be his nurse, and feed him when he's sick, because it's my job, and I won't let anybody do it for me. So let me take him home.
+@ 40-42
+> Abbess: Be patient. I won't let him go until I've used everything that I know works, healthy syrups, and medicines, and holy prayers, to make him a proper man again. It's part of the promise that I made, and a kind duty of my order. So go away, and leave him here with me.
+> Adriana: I won't go away and leave my husband here. It isn't right for somebody holy like you to come between a husband and his wife.
+> Abbess: Be quiet and go away. You can't have him.
+@ 43-49
+> Luciana: Complain to the Duke about this insult.
+> Adriana: Come on, let's go. I'll throw myself down at his feet, and I won't get up until I've got him to come here himself, by crying and begging, and take my husband from the Abbess by force.
+> Second Merchant: I think that the clock's pointing to five by now. I'm sure that the Duke's coming this way himself soon, to the sad valley where they put people to death, behind the ditches of the abbey here.
+> Angelo: What for?
+> Second Merchant: To see an old merchant from Syracuse have his head cut off in public. He was unlucky enough to land in this bay, and it's against the laws of the town.
+> Angelo: Look, they're coming. We'll watch him die.
+> Luciana: Kneel to the Duke before he gets past the abbey.
+@ 50-53
+> Duke: Announce it to everybody one more time. If any friend will pay the money for him, he won't die. That's how much we care about him.
+> Adriana: Justice, holy Duke, against the Abbess!
+> Duke: She's a good lady, and everybody respects her. She can't have done you any wrong.
+@ 54:0-11
+> Adriana: Please, your Grace, you wrote me strong letters telling me to marry my husband Antipholus, and I made him lord of me and of everything that I had. On this awful day a terrible fit of madness took hold of him. He ran wildly through the street, with his servant, who's as mad as he is, and upset people by rushing into their houses, and carrying off rings, and jewels, and anything that he felt like. I got him tied up once and sent him home, while I went to sort out all the damage that he'd done here and there.
+@ 54:12-24
+> Adriana: Soon after that he got away from the people who were guarding him. I don't know how he was strong enough. He and his mad servant met us again, both in a furious rage, with their swords out. They came at us like madmen, and chased us away. We got more help, and came back to tie them up. Then they ran into this abbey, and we ran after them. And here the Abbess is shutting the gates on us. She won't let us go in and get him, and she won't send him out so that we can take him away. So, most gracious Duke, order somebody to bring him out, so that he can be taken home and helped.
+@ 55
+> Duke: Your husband served me in my wars a long time ago. When you made him the master of your bed, I gave you a prince's promise to be as kind and good to him as I could. Go, some of you, knock on the abbey gate, and tell the Lady Abbess to come to me. I'll sort this out before I go anywhere.
+@ 56-57
+> Servant: Oh, mistress, mistress, get out of here and save yourself! My master and his servant have both broken loose. They've beaten the maids, one after another, and tied up the doctor. They've burned his beard off with bits of burning wood, and when it blazed up they threw big buckets of muddy water on him to put his hair out. My master's preaching patience to him, and while he does it his man's cutting his hair with scissors, so that he looks like a fool. If you don't send help right now, I'm sure that they'll kill that magician between them.
+@ 58-61
+> Adriana: Quiet, you fool! Your master and his man are here. What you're telling us isn't true.
+> Servant: On my life, mistress, I'm telling you the truth. I've hardly breathed since I saw it. He's shouting for you, and he swears that if he catches you he'll burn your face and spoil your looks. Listen, listen! I can hear him, mistress. Run, get away!
+> Duke: Come on, stand next to me. Don't be scared. Guard her with your axes!
+> Adriana: Oh no, it's my husband! You can all see that he moves around invisibly. We chased him into the abbey here just now, and now he's there. No human being could understand it.
+@ 62-65
+> Antipholus of Ephesus: Justice, most gracious Duke, oh, give me justice! Do it for how I served you long ago, when I stood over you in the wars, and got deep scars to save your life. Do it for the blood that I lost for you then. Give me justice now.
+> Aegeon: Unless I'm so afraid of dying that I'm losing my mind, that's my son Antipholus, and Dromio.
+> Antipholus of Ephesus: Justice, sweet prince, against that woman there! You gave her to me to be my wife, and she's insulted me and shamed me as badly as anybody could! You can't imagine how shamelessly she's treated me today.
+@ 66-71
+> Duke: Tell me how, and you'll find that I'm fair.
+> Antipholus of Ephesus: Today, great Duke, she shut the doors on me, while she had a feast with crooks in my house.
+> Duke: That's a terrible thing to do! Tell me, woman, did you?
+> Adriana: No, my good lord. He and I and my sister had dinner together today. I swear on my soul that what he's saying about me is false!
+> Luciana: May I never see the daylight again, or sleep at night, if she isn't telling your Highness the simple truth!
+> Angelo: Oh, you lying woman! They're both swearing to something false. The madman's right about this.
+@ 72:0-9
+> Antipholus of Ephesus: My lord, I know what I'm saying. I'm not drunk, and I'm not talking wildly because I'm in a rage, though what's been done to me would make a wiser man mad. This woman locked me out from my dinner today. That goldsmith there could swear to it, if he wasn't in it with her, because he was with me. He left me to go and get a necklace, and promised to bring it to the Porcupine, where Balthazar and I had dinner together.
+@ 72:10-20
+> Antipholus of Ephesus: When we'd finished dinner, and he hadn't come, I went to look for him. I met him in the street, and that gentleman was with him. That lying goldsmith swore to my face that he'd given me the necklace today, and God knows that I never saw it. He had an officer arrest me for it. I went with him, and sent my servant home for some money. He came back with none. Then I asked the officer politely to come to my house with me himself.
+@ 72:21-31
+> Antipholus of Ephesus: On the way we met my wife, her sister, and a whole crowd of their nasty friends. They brought along somebody called Pinch, a hungry, thin-faced villain. He's just a skeleton, a fake doctor, a shabby juggler and a fortune-teller, a poor, hollow-eyed, sharp-faced wretch, a living dead man. This horrible slave, if you please, made out that he could talk to spirits. He looked into my eyes, and felt my pulse, and stared me in the face, when he's got hardly any face himself.
+@ 72:32-40
+> Antipholus of Ephesus: He shouted that I had a devil in me. Then all of them jumped on me, and tied me up, and carried me off, and left me and my servant in a dark, damp cellar at home, tied up together. I chewed through the ropes with my teeth, and got free, and ran straight here to your Grace. And I'm begging you to make it up to me properly, for being so deeply shamed and insulted.
+@ 73-77
+> Angelo: My lord, honestly, I can swear to this much for him. He didn't have dinner at home. He was locked out.
+> Duke: But did he have that necklace from you or not?
+> Angelo: He did, my lord. And when he ran in here, these people saw it around his neck.
+> Second Merchant: And I'll swear that I heard you, with these ears, say that you did have the necklace from him, after you'd sworn in the market square that you didn't. That's why I pulled out my sword on you. And then you ran into this abbey here, and I think that it's a miracle that you've got out.
+> Antipholus of Ephesus: I've never been inside this abbey. You never pulled out your sword on me. I've never seen the necklace, so help me heaven! And what you're saying about me is false.
+@ 78-83
+> Duke: Why, what a tangled accusation this is! I think that you've all been drinking from Circe's cup. If you'd chased him in here, he'd still be here. If he was mad, he wouldn't be talking so calmly. You say that he had dinner at home, and the goldsmith here says that he didn't. You, what do you say?
+> Dromio of Ephesus: Sir, he had dinner with her there, at the Porcupine.
+> Courtesan: He did, and he snatched that ring off my finger.
+> Antipholus of Ephesus: That's true, my lord. I had this ring from her.
+> Duke: Did you see him go into the abbey here?
+> Courtesan: As surely as I can see your Grace, my lord.
+@ 84-88
+> Duke: Why, this is strange. Go and call the Abbess here. I think that you're all confused, or stark mad.
+> Aegeon: Most mighty Duke, let me say a word. Maybe I can see a friend who'll save my life, and pay the money to set me free.
+> Duke: Say whatever you like, Syracusan.
+> Aegeon: Sir, isn't your name Antipholus? And isn't that your bound servant, Dromio?
+> Dromio of Ephesus: I was his bound servant until an hour ago, sir. But, thank you to him, he chewed through my ropes. Now I'm Dromio, his servant, and I'm not bound.
+@ 89-93
+> Aegeon: I'm sure that you both remember me.
+> Dromio of Ephesus: You remind us of ourselves, sir. We were tied up a little while ago, like you are now. You aren't one of Pinch's patients, are you, sir?
+> Aegeon: Why are you looking at me like a stranger? You know me well.
+> Antipholus of Ephesus: I've never seen you in my life until now.
+> Aegeon: Oh, sorrow's changed me since the last time that you saw me. Worrying hours, and time's ugly hand, have written strange wrinkles on my face. But tell me, don't you still know my voice?
+@ 94-98
+> Antipholus of Ephesus: No, not that either.
+> Aegeon: Dromio, don't you?
+> Dromio of Ephesus: No, believe me, sir, nor do I.
+> Aegeon: I'm sure that you do.
+> Dromio of Ephesus: Yes, sir, but I'm sure that I don't. And when a man says no, you're bound to believe him right now.
+@ 99
+> Aegeon: You don't know my voice! Oh, cruel time, have you cracked and split my poor tongue so badly in seven short years that my only son doesn't know the weak, untuned sound of my worries? My lined face may be hidden now under winter's snow, and all the pipes of my blood may be frozen up. But in the night of my life I've still got some memory. My dying lamps have got a little light left, and my dull deaf ears can hear a bit. All these old witnesses tell me that you're my son Antipholus, and I can't be wrong.
+@ 100-103
+> Antipholus of Ephesus: I never saw my father in my life.
+> Aegeon: But it's only seven years since we said goodbye in Syracuse, boy, and you know it. But maybe you're ashamed to say that you know me, my son, when I'm so miserable.
+> Antipholus of Ephesus: The Duke, and everybody who knows me in the city, can swear with me that it isn't true. I've never seen Syracuse in my life.
+> Duke: I tell you, Syracusan, I've looked after Antipholus for twenty years, and in all that time he's never seen Syracuse. I can see that you're old, and in danger, and it's making you lose your mind.
+@ 104-107
+> Abbess: Most mighty Duke, here's a man who's been treated very badly.
+> Adriana: I can see two husbands, or my eyes are playing tricks on me.
+> Duke: One of these men's the other one's spirit. And it's the same with these two. Which one's the real man, and which one's the spirit? Who can tell them apart?
+@ 108-111
+> Dromio of Syracuse: I'm Dromio, sir. Send him away.
+> Dromio of Ephesus: I'm Dromio, sir. Please, let me stay.
+> Antipholus of Syracuse: Aren't you Aegeon? Or are you his ghost?
+> Dromio of Syracuse: Oh, my old master! Who's tied him up here?
+@ 112-114
+> Abbess: Whoever tied him up, I'll untie him, and get a husband by setting him free. Speak, old Aegeon, if you're the man who once had a wife called Aemilia, who had two lovely sons at one birth. Oh, if you're that same Aegeon, speak, and speak to that same Aemilia!
+> Aegeon: If I'm not dreaming, you're Aemilia. If you're her, tell me, where's the son who floated away with you on that deadly raft?
+> Abbess: Some men from Epidamnum picked us all up, him and me and the twin Dromio. But soon after that some rough fishermen from Corinth took Dromio and my son from them by force, and left me with the men from Epidamnum. I can't tell you what happened to them then. What happened to me is what you can see.
+@ 115-120
+> Duke: Why, now his story from this morning's starting to come out right. These two Antipholuses, these two who look so alike, and these two Dromios, who look like one person. And there's what she says about being shipwrecked. These are the parents of these children, and they've met by accident. Antipholus, you came from Corinth first?
+> Antipholus of Syracuse: No, sir, not me. I came from Syracuse.
+> Duke: Wait, stand apart. I don't know which one's which.
+> Antipholus of Ephesus: I came from Corinth, my most gracious lord...
+> Dromio of Ephesus: And me with him.
+> Antipholus of Ephesus: That very famous soldier brought us to this town, Duke Menaphon, your famous uncle.
+@ 121-125
+> Adriana: Which of you two had dinner with me today?
+> Antipholus of Syracuse: I did, dear lady.
+> Adriana: And aren't you my husband?
+> Antipholus of Ephesus: No, I say no to that.
+> Antipholus of Syracuse: And so do I. But she called me that. And this lovely lady, her sister here, called me brother. (To Luciana) What I told you then, I hope that I'll have time to prove, if what I'm seeing and hearing isn't a dream.
+@ 126-133
+> Angelo: That's the necklace that you had from me, sir.
+> Antipholus of Syracuse: I think that it is, sir. I'm not saying that it isn't.
+> Antipholus of Ephesus: And you had me arrested for this necklace, sir.
+> Angelo: I think that I did, sir. I'm not saying that I didn't.
+> Adriana: I sent you money for your bail, sir, by Dromio. But I don't think that he brought it.
+> Dromio of Ephesus: No, not by me.
+> Antipholus of Syracuse: I got this purse of ducats from you, and my man Dromio brought it to me. I see that we kept on meeting each other's servant. People thought that I was him, and that he was me, and that's how all these mistakes started.
+> Antipholus of Ephesus: I'll use these ducats to pay for my father here.
+@ 134-136
+> Duke: You don't have to. Your father can live.
+> Courtesan: Sir, I need that diamond back from you.
+> Antipholus of Ephesus: There, take it. And thank you very much for the good food.
+@ 137-138
+> Abbess: Famous Duke, please take the trouble to come into the abbey with us, and hear the whole story of what's happened to us. And everybody who's here, and who's been hurt by one day's mistake that we've all shared, come and keep us company, and we'll make it all up to you. I've been in labor with you for thirty-three years, my sons, and I wasn't delivered of my heavy load until this minute. Duke, and my husband, and both my children, and you two, who are the calendars of when they were born, come to a christening party, and be happy with me. After such a long sorrow, what a celebration!
+> Duke: With all my heart, I'll be a godfather at this party.
+@ 139-142
+> Dromio of Syracuse: Master, should I get your things off the ship?
+> Antipholus of Ephesus: Dromio, what things of mine have you put on a ship?
+> Dromio of Syracuse: Your things that were at the inn, sir, at the Centaur.
+> Antipholus of Syracuse: He's talking to me. I'm your master, Dromio. Come on, go with us. We'll see to that soon. Hug your brother there, and be happy with him.
+@ 143-144
+> Dromio of Syracuse: There's a fat friend at your master's house, who fed me in the kitchen at dinner today, because she thought that I was you. Now she'll be my sister, and not my wife.
+> Dromio of Ephesus: I think that you're my mirror, and not my brother. I can see from you that I'm a good-looking young man. Are you coming in to see their party?
+@ 145-148
+> Dromio of Syracuse: Not me first, sir. You're the older one.
+> Dromio of Ephesus: That's a question. How can we find out?
+> Dromio of Syracuse: We'll draw straws for who's the older one. Until then, you go first.
+> Dromio of Ephesus: No, then, let's do it like this. We came into the world like brother and brother, and now let's go in hand in hand, and not one in front of the other.

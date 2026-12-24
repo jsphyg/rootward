@@ -1,0 +1,174 @@
+== 3.1
+WHERE|d|Before the house of Antipholus of Ephesus.
+WHO|Antipholus of Ephesus and his Dromio; Angelo, a goldsmith; and Balthazar, a merchant. Inside the house: the other Dromio, a kitchen maid called Luce, and Adriana.
+WANT|Antipholus of Ephesus wants his dinner. He's brought two friends home.
+BEFORE|This is the real husband, and it's the first time that we see him. Upstairs his wife's already having dinner with his twin.
+@ 0-1
+> Antipholus of Ephesus: Good Mr. Angelo, you've got to make excuses for all of us. My wife's bad-tempered when I'm late. Say that I stayed at your shop with you, to watch her necklace being made, and that you'll bring it home tomorrow. But here's a villain who tells me to my face that he met me in the market square, and that I hit him, and said that he had a thousand marks of mine in gold, and that I said that I hadn't got a wife or a house. You drunkard, what did you mean by it?
+@ 2-4
+> Dromio of Ephesus: Say what you like, sir, but I know what I know. You hit me in the market square, and I've got your hand to show for it. If my skin was paper and your blows were ink, your own handwriting would tell you what I think.
+> Antipholus of Ephesus: I think that you're a donkey.
+> Dromio of Ephesus: Well, it looks like it, from how badly I'm treated, and how much I get hit. I ought to kick when I'm kicked. And then you'd keep away from my heels, and be careful of a donkey.
+@ 5-10
+> Antipholus of Ephesus: You look serious, Mr. Balthazar. I hope to God that our food's as good as my good wishes and your good welcome.
+> Balthazar: I don't care much about your fancy food, sir. It's your welcome that I value.
+> Antipholus of Ephesus: Oh, Mr. Balthazar, a table full of welcome doesn't make one good dish of meat or fish.
+> Balthazar: Good meat's ordinary, sir. Any peasant can give you that.
+> Antipholus of Ephesus: And welcome's more ordinary, because it's only words.
+> Balthazar: A little food and a big welcome make a happy feast.
+@ 11-12
+> Antipholus of Ephesus: Yes, for a mean host and a guest who eats less. But even if my food's plain, take it kindly. You might get better food, but you won't get it from a better heart. But wait! My door's locked. Go and tell them to let us in.
+> Dromio of Ephesus: Maud, Bridget, Marian, Cicely, Gillian, Ginn!
+@ 13-15
+> Dromio of Syracuse: (From inside) Blockhead, carthorse, chicken, fool, idiot, clown! Either get away from the door or sit down outside it. Are you calling up girls by magic, asking for so many, when one's one too many? Go on, get away from the door.
+> Dromio of Ephesus: What clown have they made our doorman? My master's standing in the street.
+> Dromio of Syracuse: (From inside) Then he can walk back where he came from, so that his feet don't catch cold.
+@ 16-21
+> Antipholus of Ephesus: Who's that talking in there? Hey, open the door!
+> Dromio of Syracuse: (From inside) Right, sir. I'll tell you when, if you'll tell me what for.
+> Antipholus of Ephesus: What for? For my dinner. I haven't eaten today.
+> Dromio of Syracuse: (From inside) And you won't eat here today. Come back when you're allowed.
+> Antipholus of Ephesus: Who are you, to keep me out of the house that I own?
+> Dromio of Syracuse: (From inside) I'm the doorman for now, sir, and my name's Dromio.
+@ 22
+> Dromio of Ephesus: Oh, you villain! You've stolen my job and my name. One never got me any credit, and the other's got me a lot of blame. If you'd been Dromio today, in my place, you'd have swapped your face for another name, or your name for a donkey's.
+@ 23-28
+> Luce: (From inside) What's all this noise, Dromio? Who's that at the gate?
+> Dromio of Ephesus: Let my master in, Luce.
+> Luce: (From inside) No, he's come too late. You can tell your master that.
+> Dromio of Ephesus: Oh Lord, that's a laugh! Here's a saying for you: shall I make myself at home?
+> Luce: (From inside) Here's another one for you: when pigs fly.
+> Dromio of Syracuse: (From inside) If your name's Luce, then Luce, you've given him a good answer.
+@ 29-34
+> Antipholus of Ephesus: Do you hear me, you hussy? You're going to let us in, I hope?
+> Luce: (From inside) I was going to ask you that.
+> Dromio of Syracuse: (From inside) And you said no.
+> Dromio of Ephesus: Go on, help, well hit! That was blow for blow.
+> Antipholus of Ephesus: You worthless girl, let me in.
+> Luce: (From inside) Can you tell me who for?
+@ 35-41
+> Dromio of Ephesus: Knock hard on the door, master.
+> Luce: (From inside) Let him knock until it hurts.
+> Antipholus of Ephesus: You'll cry for this, hussy, if I beat the door down.
+> Luce: (From inside) Why bother, when there's a pair of stocks in the town?
+> Adriana: (From inside) Who's that making all that noise at the door?
+> Dromio of Syracuse: (From inside) I swear, you've got a lot of rowdy boys in this town.
+> Antipholus of Ephesus: Is that you, wife? You could've come sooner.
+@ 42-47
+> Adriana: (From inside) Your wife, you rascal! Get away from the door.
+> Dromio of Ephesus: If you felt pain when you went in, master, this "rascal" would come out sore.
+> Angelo: There's no food here, sir, and no welcome. We'd be glad of either.
+> Balthazar: We argued about which was best, and we're going away with neither.
+> Dromio of Ephesus: They're standing at the door, master. Tell them that they're welcome.
+> Antipholus of Ephesus: There's something in the wind, if we can't get in.
+@ 48-50
+> Dromio of Ephesus: You'd know about the wind, master, if your clothes were thin. Your cake's warm in there, and you're standing here in the cold. It'd make anybody mad as a buck to be tricked like this.
+> Antipholus of Ephesus: Go and get me something. I'll break the gate open.
+> Dromio of Syracuse: (From inside) You break anything here, and I'll break your rascal's head.
+@ 51-54
+> Dromio of Ephesus: A man can break a word with you, sir, and words are only wind. Yes, and he can break it in your face, as long as he doesn't break it behind.
+> Dromio of Syracuse: (From inside) It sounds as if you need breaking. Get lost, you peasant!
+> Dromio of Ephesus: There's too much "get lost" around here. Please, let me in.
+> Dromio of Syracuse: (From inside) Yes, when birds have no feathers and fish have no fins.
+@ 55-57
+> Antipholus of Ephesus: Well, I'll break in. Go and borrow me a crow.
+> Dromio of Ephesus: A crow without any feathers? Is that what you mean, master? He's got a fish without a fin, and you've got a bird without a feather. If a crow helps us in, you in there, we'll have a crow to pluck with you.
+> Antipholus of Ephesus: Go on, get going. Fetch me an iron crowbar.
+@ 58:0-8
+> Balthazar: Be patient, sir. Oh, don't do it! You're fighting against your own good name, and you'll make people suspicious of your wife, when nobody's ever questioned her honor. It's just this once. You've known for a long time how wise she is, how good, how grown-up and how modest. She must have some reason that you don't know about. And don't worry, sir, she'll be able to explain why the doors are shut on you right now.
+@ 58:9-21
+> Balthazar: Listen to me. Go away quietly, and let's all go to the Tiger for dinner. This evening, come back on your own and find out the reason for it. If you try to break in by force now, in the busiest part of the day, there'll be nasty gossip about it. The crowd will guess things, and your good name's never been hurt yet, but it'll get in there, and it'll still be sitting on your grave when you're dead. Lies about people get handed down. Once they've moved into a house, they stay forever.
+@ 59:0-7
+> Antipholus of Ephesus: You've won. I'll go away quietly, and I'm going to be cheerful, even though I don't feel like it. I know a woman who's very good company. She's pretty and witty, and she's wild, but she's kind too. We'll have dinner there. My wife's often told me off about this woman, though I swear that I didn't deserve it. We'll go to her for dinner.
+@ 59:8-61
+> Antipholus of Ephesus: (To Angelo) You go home and get the necklace. I know that it's finished by now. Please bring it to the Porcupine. That's the house. I'll give that necklace to the lady there, even if it's only to annoy my wife. Good sir, be quick. Since my own doors won't let me in, I'll knock somewhere else, and see if they'll turn me away.
+> Angelo: I'll meet you there in about an hour.
+> Antipholus of Ephesus: Do. This joke's going to cost me a bit of money.
+== 3.2
+WHERE|d|The same.
+WHO|Luciana and Antipholus of Syracuse; then his Dromio; then Angelo, with the necklace.
+WANT|Luciana wants him to be nicer to her sister. He wants Luciana.
+BEFORE|They've had dinner. The visiting Antipholus has been very odd to his "wife" all through it.
+@ 0-1:8
+> Luciana: Have you really forgotten how a husband's supposed to behave? Antipholus, should your love rot when it's only just come into bud? Should a love that you're still building fall into ruins already? If you married my sister for her money, then be kinder to her for the sake of her money. Or if you like somebody else, do it secretly. Wrap up your cheating so that nobody sees it. Don't let my sister read it in your eyes.
+@ 1:9-19
+> Luciana: Don't let your own tongue make speeches about what you should be ashamed of. Look sweet, talk nicely, and make being unfaithful look good. Dress up your sin as if it's goodness coming. Put on a good face, even if your heart's rotten. Teach your sin to walk like a holy saint. Cheat in secret. Why does she have to know? What thief's stupid enough to boast about what he's done? It's twice as bad to skip your own bed, and then let her read it in your face at the table. If you handle shame well, it can still get a good name of a sort. A bad thing's twice as bad when you say it out loud.
+@ 1:20-27
+> Luciana: Oh, poor women! Just let us believe that you love us. We're so ready to believe it. If other women get the arm, show us the sleeve. We go around you, and you can turn us however you like. So go back in, dear brother. Comfort my sister, cheer her up, call her your wife. It's a holy sort of game to tell a few lies, when the sweet breath of flattery can end a quarrel.
+@ 2:0-11
+> Antipholus of Syracuse: Sweet lady, I don't know what else to call you, and I don't know by what miracle you know my name. You're as wise and as lovely as the wonder of this world, and more like something from heaven. Teach me how to think and speak, you dear creature. My mind's dull and earthly, and smothered in mistakes. It's feeble, and shallow, and weak. Show me what's folded up inside your puzzling words. Why are you working so hard to make my true soul wander off into some strange field? Are you a god? Do you want to make me into somebody new? Then change me, and I'll give in to your power.
+@ 2:12-23
+> Antipholus of Syracuse: But if I'm still me, then I know very well that your crying sister's no wife of mine, and I don't owe her bed anything. It's you that I'm leaning toward, much, much more. Oh, sweet mermaid, don't lure me with your singing, to drown me in your sister's flood of tears. Sing for yourself, siren, and I'll adore you. Spread your golden hair over the silver waves, and I'll use it as a bed, and lie there. And while I'm dreaming that glorious dream I'll think that anybody who can die like that is lucky. Love's light. If she sinks, let her drown!
+@ 3-8
+> Luciana: What, are you mad, to talk like that?
+> Antipholus of Syracuse: Not mad, just stunned. I don't know how.
+> Luciana: There's something wrong with your eyes.
+> Antipholus of Syracuse: It's from looking at your sunshine too close up, my lovely sun.
+> Luciana: Look where you ought to look, and that'll clear your sight.
+> Antipholus of Syracuse: I might as well shut my eyes, sweet love, as look at the night.
+@ 9-14
+> Luciana: Why are you calling me love? Call my sister that.
+> Antipholus of Syracuse: Your sister's sister.
+> Luciana: That's my sister.
+> Antipholus of Syracuse: No, it's you. You're the better part of me. You're the clear sight of my eyes, and the dearer heart in my dear heart. You're my food, my luck, and what my sweet hopes are aiming for. You're my only heaven on earth, and all that I ask of heaven.
+> Luciana: My sister's all of that, or she should be.
+> Antipholus of Syracuse: Then call yourself your sister, sweet, because I'm aiming at you. I'll love you, and spend my life with you. You haven't got a husband yet, and I haven't got a wife. Give me your hand.
+@ 15-19
+> Luciana: Oh, wait, sir! Stay right there. I'll go and get my sister, and ask if it's all right with her.
+> Antipholus of Syracuse: Why, what's this, Dromio! Where are you running so fast?
+> Dromio of Syracuse: Do you know me, sir? Am I Dromio? Am I your servant? Am I myself?
+> Antipholus of Syracuse: You're Dromio, you're my servant, you're yourself.
+@ 20-26
+> Dromio of Syracuse: I'm a donkey, I'm a woman's man, and I'm beside myself.
+> Antipholus of Syracuse: What woman's man? And how are you beside yourself?
+> Dromio of Syracuse: Well, sir, besides belonging to myself, I belong to a woman. One who claims me, one who haunts me, one who's going to have me.
+> Antipholus of Syracuse: What claim's she got on you?
+> Dromio of Syracuse: Well, sir, the same claim that you'd have on your horse. She wants me as a beast. Not that I'm a beast and she wants me, but she's a very beastly creature, and she says that I'm hers.
+> Antipholus of Syracuse: What's she like?
+> Dromio of Syracuse: A very respectable body. Yes, the kind that you can't mention without saying "excuse me" first. I've had thin luck in this match, though it's a wonderfully fat marriage.
+@ 27-32
+> Antipholus of Syracuse: What do you mean, a fat marriage?
+> Dromio of Syracuse: Well, sir, she's the kitchen maid, and she's all grease. I don't know what to use her for, except to make her into a lamp, and run away from her by her own light. I promise you, the fat in her rags would burn all through a Polish winter. If she lives until the end of the world, she'll burn for a week longer than everybody else.
+> Antipholus of Syracuse: What color's her skin?
+> Dromio of Syracuse: Dark, like my shoe, but her face isn't kept as clean as that. Do you know why? She sweats. You'd be over your shoes in the dirt of it.
+> Antipholus of Syracuse: Water would fix that.
+> Dromio of Syracuse: No, sir, it's in the grain. Noah's flood couldn't do it.
+@ 33-38
+> Antipholus of Syracuse: What's her name?
+> Dromio of Syracuse: Nell, sir. But her name and three quarters, that's an ell and three quarters, wouldn't measure her from one hip to the other.
+> Antipholus of Syracuse: So she's a bit wide?
+> Dromio of Syracuse: She's no longer from head to foot than she is from hip to hip. She's round, like a globe. I could find countries on her.
+> Antipholus of Syracuse: What part of her body's Ireland in?
+> Dromio of Syracuse: Well, sir, in her bottom. I found it by the bogs.
+@ 39-44
+> Antipholus of Syracuse: Where's Scotland?
+> Dromio of Syracuse: I found it by how dry it was, hard, in the palm of her hand.
+> Antipholus of Syracuse: Where's France?
+> Dromio of Syracuse: In her forehead, armed and rebelling, and fighting a war against her hair.
+> Antipholus of Syracuse: Where's England?
+> Dromio of Syracuse: I looked for the white cliffs, but I couldn't find anything white. But I guess that it was in her chin, because of the salty water that ran between France and it.
+@ 45-49
+> Antipholus of Syracuse: Where's Spain?
+> Dromio of Syracuse: I didn't see it, honestly, but I felt it, hot, in her breath.
+> Antipholus of Syracuse: Where's America, and the Indies?
+> Dromio of Syracuse: Oh, sir, on her nose. It's decorated all over with rubies, and red jewels, and sapphires, and they're all leaning toward the hot breath of Spain. And Spain's sending whole fleets of ships to be loaded up at her nose.
+> Antipholus of Syracuse: Where's Belgium, and the Low Countries?
+@ 50
+> Dromio of Syracuse: Oh, sir, I didn't look that low. To finish, this kitchen maid, or witch, said that I was hers. She called me Dromio, and swore that I was engaged to her. She told me what private marks I've got on me, like the mark on my shoulder, the mole on my neck, and the big wart on my left arm. I was so amazed that I ran away from her as if she was a witch. And I think that if my chest hadn't been full of faith, and my heart hadn't been made of steel, she'd have turned me into a dog with no tail, and made me run in the wheel.
+@ 51-52
+> Antipholus of Syracuse: Go right now, hurry down to the harbor. If there's any wind blowing away from the shore, I won't stay in this town tonight. If there's a ship going out, come to the market square. I'll walk around there until you come back to me. If everybody knows us, and we don't know anybody, I think that it's time to get going, and pack, and leave.
+> Dromio of Syracuse: You'd run for your life if a bear was after you. That's how I'm running from the woman who wants to be my wife.
+@ 53
+> Antipholus of Syracuse: There's nobody but witches living here, so it's high time that I got away. The one who calls me husband, I'd hate to have for a wife, from the bottom of my soul. But her beautiful sister's got such a gentle, queenly grace, and it's so magical to be with her and talk to her, that she's nearly made me a traitor to myself. But I don't want to do myself any harm, so I'll put my fingers in my ears against that mermaid's song.
+@ 54-61
+> Angelo: Mr. Antipholus...
+> Antipholus of Syracuse: Yes, that's my name.
+> Angelo: I know that very well, sir. Look, here's the necklace. I thought that I'd catch you at the Porcupine. It wasn't finished, and that's what kept me.
+> Antipholus of Syracuse: What do you want me to do with this?
+> Angelo: Whatever you like, sir. I made it for you.
+> Antipholus of Syracuse: Made it for me, sir! I didn't order it.
+> Angelo: You did, and not once or twice, but twenty times. Go home with it, and please your wife with it. I'll visit you around supper time, and then you can pay me for it.
+@ 62-64
+> Antipholus of Syracuse: Please, sir, take the money now, in case you never see the necklace or the money again.
+> Angelo: You're a funny man, sir. Goodbye.
+> Antipholus of Syracuse: I don't know what to think of this. But I do think that nobody would be silly enough to turn down such a beautiful present. I can see that a man doesn't have to live by his wits here, when people give him golden presents in the street. I'll go to the market square, and wait there for Dromio. If any ship's going out, then we're off right away.
