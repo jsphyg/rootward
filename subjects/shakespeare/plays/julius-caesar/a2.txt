@@ -1,0 +1,556 @@
+== 2.1
+WHERE|a|Rome. Brutus’s orchard.|t|orchard|Garden.
+WHO|Brutus, his young servant Lucius, the plotters, and Portia, his wife.
+WANT|Brutus wants a good enough reason. Portia wants the truth.
+BEFORE|It's the middle of the night, after the storm. Cassius and the others are on their way.
+@ 0-5
+> Brutus comes in.
+> Brutus: Lucius, hey! I can't tell from the stars how close it is to morning. Lucius, I'm calling you! I wish that sleeping too well were my problem. Lucius, come on! Wake up! Lucius!
+> Lucius comes in.
+> Lucius: Did you call me, my lord?
+> Brutus: Put a candle in my study, Lucius. When it's lit, come and call me here.
+> Lucius: I will, my lord. (He goes.)
+b|progress of the stars|There are no clocks to look at, so he's trying to tell the time by the sky.
+w|I would it were my fault|"I wish it were my problem."
+o|taper|Candle.
+?|Why does Shakespeare give Brutus a sleepy boy?|So that you can see what he's lost. Lucius sleeps like a stone, because he's got nothing on his mind. Brutus hasn't slept for a month. He's always gentle with the boy, too, and that tells you something about him on the night when he plans a murder.
+@ 6:0-10
+> Brutus: It has to be by his death. As for me, I don't have any personal reason to attack him. It's only for the good of everyone. He wants to be crowned. How that might change him, that's the question. It's a bright day that brings out the snake, and then you have to walk carefully. Crown him? If we do that, I admit, we give him a poisonous sting, and he can do harm with it whenever he likes. Power goes wrong when it stops feeling pity. And to tell the truth about Caesar, I've never known his feelings to be stronger than his good sense.
+j|It must be by his death|He starts at the end. He's already decided. The rest of the speech is him looking for the reason.
+o|spurn at|Kick at, attack.
+t|the general|Everybody, the public.
+o|adder|A poisonous snake. It comes out when the sun's warm.
+o|craves|Needs.
+o|wary|Careful.
+w|put a sting in him|"Give him a sting."
+o|disjoins|Separates.
+t|Remorse|Pity, mercy.
+t|affections|Feelings.
+o|sway'd|Ruled.
+@ 6:11-24
+> But everyone knows that a young man on the way up acts humble. Being humble is a ladder. While he's climbing, he keeps his face turned to it. But once he gets to the top rung, he turns his back on the ladder, looks up at the clouds, and despises the lower steps that he climbed up by. Caesar may do that. So, in case he does, stop him. And since we can't accuse him of anything that he is now, put it like this: if he gets any bigger, he'd do this and that terrible thing. So think of him as a snake's egg, which would grow dangerous if it hatched, like all snakes, and kill him in the shell.
+w|a common proof|"Something that everyone has seen."
+o|lowliness|Being humble.
+p|young ambition's ladder|He uses people's love to climb, and then he looks down on them.
+o|Whereto|To which.
+o|upmost round|Highest rung.
+t|base degrees|Low steps.
+w|Then, lest he may, prevent|"So stop him, in case he does."
+t|quarrel|Complaint, case against him.
+w|Will bear no colour|"Won't look right."
+o|augmented|Made bigger.
+o|extremities|Extreme, cruel acts.
+w|as his kind|"As all snakes do."
+t|mischievous|Dangerous.
+p|serpent's egg|You can't blame an egg for biting. You're killing it for what it might become.
+?|Is this a good argument?|Look what he admits. Caesar hasn't done anything wrong. He's always been sensible. He might change if he were king. So let's kill him now. Brutus is an honest man, and you can hear him being honest and talking himself into it anyway. "Fashion it thus" means "let's put it this way".
+@ 7:0-13:6
+> Lucius comes back.
+> Lucius: The candle's burning in your study, sir. When I was looking on the windowsill for a flint, I found this paper, sealed up like this. I'm sure that it wasn't there when I went to bed. (He gives him the letter.)
+> Brutus: Go back to bed. It isn't day yet. Isn't tomorrow the fifteenth of March, boy?
+> Lucius: I don't know, sir.
+> Brutus: Look at the calendar and tell me.
+> Lucius: I will, sir. (He goes.)
+> Brutus: The shooting stars are giving so much light that I can read by them. (He opens the letter and reads.) "Brutus, you're asleep. Wake up, and see yourself. Will Rome, and so on. Speak, strike, put it right! Brutus, you're asleep. Wake up!" People have often dropped messages like this where I'd pick them up.
+o|flint|A stone that you hit to make a spark.
+t|closet|Private room, study.
+b|exhalations|Shooting stars, or strange lights. People thought that they were gases from the earth that had caught fire.
+o|redress|Put things right.
+o|instigations|Messages that push you to do something.
+?|Who wrote the letter?|Cassius. We watched him plan it. Brutus thinks that ordinary Romans are begging him for help, and you may want to shout at the stage. Notice that he never asks himself who sent it.
+@ 13:7-14
+> "Will Rome, and so on." I have to finish it for myself, like this: will Rome stand in fear of one man? What, Rome? My ancestors drove Tarquin out of the streets of Rome when he was called a king. "Speak, strike, put it right!" Are they begging me to speak and strike? Oh, Rome, I promise you, if it'll really put things right, you'll get everything that you ask for from the hand of Brutus!
+t|piece it out|Fill in the gaps.
+w|under one man's awe|"In fear of one man."
+b|The Tarquin|The last king of Rome, a cruel man. The first Brutus threw him out.
+o|entreated|Begged.
+o|petition|Request.
+j|Shall Rome|The letter's mostly blank, and he writes the rest of it himself. That's how clever Cassius is. The best trick is the one that you play on yourself.
+@ 14-16
+> Lucius comes back.
+> Lucius: Sir, fourteen days of March have gone. (Somebody knocks.)
+> Brutus: Good. Go to the gate, somebody's knocking. (Lucius goes.) I haven't slept since Cassius first sharpened me up against Caesar. Between the first idea of doing a terrible thing and doing it, all the time in between is like a nightmare. A man's spirit and his body hold a meeting, and the whole man's like a small kingdom with a civil war inside it.
+t|wasted|Used up, gone.
+p|whet|Sharpen, as you sharpen a knife.
+t|motion|Idea, first thought.
+o|interim|Time in between.
+o|phantasma|Bad dream.
+o|hideous|Horrible.
+b|The Genius and the mortal instruments|"Genius" is the spirit that guides a man. The "mortal instruments" are his body and feelings, which do the work.
+o|insurrection|Rebellion.
+p|a little kingdom|Rome's about to have a war. He's having it already, inside.
+?|Have you ever been in the "in between"?|You've decided something, and you haven't done it yet. That's the worst part, and nobody has ever described it better. If you've read Macbeth, you'll hear that Shakespeare came back to this speech a few years later.
+@ 17-22
+> Lucius comes back.
+> Lucius: Sir, it's your brother-in-law, Cassius, at the door. He wants to see you.
+> Brutus: Is he alone?
+> Lucius: No, sir, there are more people with him.
+> Brutus: Do you know them?
+> Lucius: No, sir. Their hats are pulled down over their ears, and half their faces are buried in their cloaks, so I can't tell who they are from anything that I can see.
+b|your brother Cassius|Cassius is married to Brutus's sister.
+o|moe|More.
+t|discover|Recognize.
+w|mark of favour|"Sign from their faces."
+j|their hats are pluck'd|Roman men with hats and cloaks. Shakespeare's actors wore the clothes of their own time.
+@ 23
+> Brutus: Let them in. (Lucius goes.) They're the plotters. Oh, conspiracy, are you ashamed to show your dangerous face even at night, when evil things are most free? Then where will you find a cave dark enough in the daytime to hide your monstrous face? Don't look for one, conspiracy. Hide it behind smiles and friendliness. If you walk around with your real face on, hell itself wouldn't be dark enough to hide you from being stopped.
+o|faction|Secret group.
+o|conspiracy|A secret plan by a group to do something wrong. He talks to it as if it were a person.
+o|visage|Face.
+o|affability|Friendliness.
+o|path|Walk along.
+w|thy native semblance on|"With your real face showing."
+b|Erebus|A dark place in the underworld, on the way to hell.
+o|prevention|Being found out and stopped.
+?|How does he feel about his new friends?|Ashamed. He calls the plot monstrous before they've even come in. He believes that he's doing right, and everything about it feels wrong: the dark, the cloaks, the lying. He'll go on noticing that, and he'll go on with it.
+@ 24-32
+> The plotters come in: Cassius, Casca, Decius, Cinna, Metellus Cimber and Trebonius.
+> Cassius: I'm afraid that we're disturbing your rest. Good morning, Brutus. Are we troubling you?
+> Brutus: I've been up for an hour, and awake all night. Do I know these men who've come with you?
+> Cassius: Yes, every one of them, and there's nobody here who doesn't respect you. Every one of them wishes that you thought as well of yourself as every noble Roman does. This is Trebonius.
+> Brutus: He's welcome here.
+> Cassius: This is Decius Brutus.
+> Brutus: He's welcome too.
+> Cassius: This is Casca, this is Cinna, and this is Metellus Cimber.
+> Brutus: They're all welcome. What worries are keeping you from your sleep?
+w|too bold upon your rest|"Rude to disturb your sleep."
+o|morrow|Morning.
+t|bears of you|Has of you.
+b|Decius Brutus|A different Brutus, and one of Caesar's closest friends. In the play he's just called Decius.
+w|watchful cares|"Worries that keep you awake."
+o|interpose|Come between.
+o|Betwixt|Between.
+@ 33-37
+> Cassius: Can I have a word? (Brutus and Cassius whisper.)
+> Decius: This way's east. Isn't that where the day's breaking?
+> Casca: No.
+> Cinna: Oh, excuse me, sir, it is. Those gray lines that streak the clouds are bringing the day.
+> Casca: You'll have to admit that you're both wrong. The sun rises here, where I'm pointing my sword. It's a good way toward the south, because it's still early in the year. In about two months he'll come up further to the north. Due east is just here, where the Capitol is.
+o|yon|Those.
+o|fret|Decorate with crossing lines.
+w|Weighing the youthful season|"When you remember that it's early in the year."
+t|high east|Exact east.
+?|Why are murderers talking about the sunrise?|Because they're nervous, and they're waiting. Brutus and Cassius are whispering about whether to kill a man, and the rest have to say something. It's just what people do. And look what Casca uses to point at the sun, and what it ends up pointing at: his sword, and the Capitol.
+@ 38:0-40:14
+> Brutus: Give me your hands, all of you, one by one.
+> Cassius: And let's swear to do it.
+> Brutus: No, no oath. If the sad looks on men's faces, our own suffering and the wrongs of these times aren't strong enough reasons, let's stop right now, and every man can go back to his lazy bed. Then the proud tyrant can go on hunting, until each of us dies when our number comes up. But if these reasons have enough fire to light up cowards, and to make steel out of soft women's hearts, and I'm sure they do, then, fellow Romans, what else do we need to push us on, except our own cause? What other promise do we need than the word of Romans who can keep a secret, and who won't cheat? What other oath, than one honest man giving his word to another that we'll do this, or die for it?
+o|resolution|Decision.
+t|face of men|The look on men's faces.
+o|sufferance|Suffering.
+o|betimes|Early, now.
+p|high-sighted|Looking down from a great height, like a hawk.
+p|drop by lottery|Die by chance, whenever the tyrant feels like it.
+p|to steel with valour|"To make them as hard as steel."
+p|spur|A sharp thing on a rider's heel, to make a horse go faster.
+o|prick|Push, urge.
+o|bond|Promise, contract.
+o|palter|Cheat, play tricks with words.
+o|engaged|Pledged.
+@ 40:15-26
+> Leave swearing to priests and cowards and tricky men, to weak old half-dead people, and to patient souls who welcome being hurt. Let people whom nobody trusts swear to bad causes. But don't stain the pure goodness of what we're doing, or our strong spirit, by thinking that our cause or our work needs an oath. Every drop of blood in every Roman's body isn't truly his, if he breaks the tiniest piece of any promise that he's made.
+o|cautelous|Crafty, not to be trusted.
+o|carrions|Living corpses.
+t|doubt|Don't trust.
+t|even|Pure, steady.
+o|insuppressive|That can't be held down.
+o|mettle|Spirit.
+w|or our cause or|"Either our cause or."
+w|a several bastardy|"Not a true Roman, drop by drop." A bastard is a child whose parents weren't married.
+o|particle|Tiny piece.
+?|Who's the boss now?|He's been in the plot for five minutes, and he's already overruled Cassius. It's a noble speech. It's also the first of several times tonight that Cassius suggests something practical and Brutus says no. Keep count.
+@ 41-47
+> Cassius: But what about Cicero? Shall we find out what he thinks? I think he'll be strongly with us.
+> Casca: Let's not leave him out.
+> Cinna: No, definitely not.
+> Metellus: Oh, let's have him. His silver hair will buy us a good name, and get people to praise what we do. They'll say that his good sense guided our hands. Nobody will notice how young and wild we are. It'll all be hidden behind his seriousness.
+> Brutus: Oh, don't mention him. Let's not tell him. He'll never follow anything that other people start.
+> Cassius: Then leave him out.
+> Casca: You're right, he isn't suitable.
+p|sound him|Test how deep he is, the way sailors test the water.
+j|his silver hairs|Silver hair will "purchase" and "buy". They want him for his looks.
+o|commend|Praise.
+o|no whit|Not a bit.
+o|gravity|Seriousness.
+w|break with him|"Tell him about it." It didn't mean "fall out with him".
+j|Indeed he is not fit|Ten seconds ago Casca was all for him. Watch how quickly they turn when Brutus speaks.
+@ 48-49
+> Decius: Is nobody else to be touched, only Caesar?
+> Cassius: Good point, Decius. I don't think it's right that Mark Antony, whom Caesar loves so much, should outlive him. We'll find that he's a clever planner. And you know that if he uses what he's got, he could hurt us all. To stop that, let Antony and Caesar die together.
+t|touch'd|Hurt, killed.
+o|well urged|Well said.
+t|shrewd|Dangerous, sharp.
+o|contriver|Plotter.
+o|improve them|Make good use of them.
+t|annoy|Harm.
+@ 50:0-12
+> Brutus: It'll look too bloody, Caius Cassius, if we cut off the head and then hack off the arms and legs. It'd look as if we'd killed in anger and then gone on out of spite. Antony's only one of Caesar's arms. Let's be men who make a sacrifice, Caius, and not butchers. We're all standing up against the spirit of Caesar, and there's no blood in a man's spirit. Oh, I wish that we could get at Caesar's spirit without cutting Caesar's body! But, sadly, Caesar has to bleed for it. And, good friends, let's kill him bravely, but not angrily. Let's carve him like a dish that's fit for the gods, and not chop him up like meat for dogs.
+t|course|Plan of action.
+t|envy|Hatred, spite.
+o|sacrificers|Priests who kill an animal for the gods.
+o|wrathfully|Angrily.
+p|the spirit of Caesar|What he stands for, not the man. Brutus wants to kill an idea. You can only stab a man.
+o|dismember|Cut into pieces.
+o|hew|Chop.
+o|carcass|Dead body of an animal.
+?|Who's right about Antony?|Cassius thinks like a politician: Antony's dangerous, so kill him too. Brutus thinks like a good man: we're not murderers, so kill only the one we have to. Which of them would you rather know? And which would you rather have in charge of a murder? You'll find out who was right.
+@ 50:13-21
+> Let our hearts behave like clever masters, who stir up their servants to do something violent, and then pretend to scold them for it. That'll make what we do look necessary, and not spiteful. When ordinary people see it like that, they'll call us doctors, not murderers. As for Mark Antony, don't think about him. He can't do any more than Caesar's arm can do when Caesar's head is off.
+t|subtle|Clever, sly.
+o|purgers|Healers who clean out the body.
+j|seem to chide 'em|Stop and look at this. The honest man's saying: let's get our hands to do it, and then act shocked.
+p|When Caesar's head is off|He thinks that Antony will be useless without Caesar.
+@ 51-56
+> Cassius: I'm still afraid of him, because of the deep-rooted love that he has for Caesar...
+> Brutus: Oh, good Cassius, don't think about him. If he loves Caesar, the only person he can hurt is himself. He can get depressed and die for Caesar. And that'd be a lot to expect, because he loves games and wild parties and lots of company.
+> Trebonius: There's nothing to be afraid of in him. Don't kill him. He'll live, and laugh about this afterward. (A clock strikes.)
+> Brutus: Quiet! Count the clock.
+> Cassius: It struck three.
+> Trebonius: It's time to go.
+o|ingrafted|Deeply rooted, like a branch joined to a tree.
+w|take thought|"Get depressed, worry."
+w|that were much he should|"That would be more than you'd expect from him."
+t|no fear in him|Nothing in him to be afraid of.
+b|Peace! count the clock|There weren't any striking clocks in ancient Rome. It's the most famous mistake in the play, and it doesn't matter at all. That clock makes the back of your neck go cold.
+@ 57-59
+> Cassius: But we can't be sure that Caesar will come out today. He's become superstitious lately. He used to have a very different opinion about imagination and dreams and signs. These strange things that have happened, the terrors of tonight, and what his priests tell him, may keep him away from the Capitol today.
+> Decius: Don't worry about that. If he decides that, I can talk him round. He loves to hear how you can trap a unicorn with a tree, a bear with a mirror, an elephant with a pit, a lion with a net, and a man with a flatterer. But when I tell him that he hates flatterers, he says that he does, and that's when he's being flattered most. Leave it to me. I know how to bend his mood the right way, and I'll bring him to the Capitol.
+> Cassius: No, we'll all be there to fetch him.
+o|superstitious|Believing in signs and bad luck.
+w|Quite from the main opinion|"Very different from the strong opinion."
+t|fantasy|Imagination.
+t|ceremonies|Signs, omens.
+o|augurers|Priests who told the future, by looking at birds or inside dead animals.
+o|o'ersway|Talk him round.
+b|unicorns may be betray'd|In the stories, the hunter stood in front of a tree and jumped aside, and the unicorn got its horn stuck in the wood.
+b|bears with glasses|You put down a mirror, and the bear stopped to look at itself.
+o|toils|Nets.
+j|men with flatterers|He's just compared Caesar with four animals in a trap.
+w|give his humour the true bent|"Push his mood in the right direction."
+?|How do you flatter someone who hates flattery?|You tell him how much he hates flattery. It's one of the cleverest jokes in the play, and it's exactly how Cassius caught Brutus, too: "you don't know how noble you are". Everyone in Rome can be flattered. You only need to find out what they're proud of.
+@ 60-63
+> Brutus: By eight o'clock. Is that the latest?
+> Cinna: Let's say that's the latest, and don't fail.
+> Metellus: Caius Ligarius hates Caesar, who shouted at him for saying something good about Pompey. I'm surprised that none of you thought of him.
+> Brutus: Then go by his house, good Metellus. He's very fond of me, and I've given him reason to be. Just send him here, and I'll talk him into it.
+t|uttermost|The latest.
+w|doth bear Caesar hard|"Has a grudge against Caesar."
+t|rated|Scolded.
+t|fashion|Shape, persuade.
+@ 64-65
+> Cassius: Morning's coming. We'll leave you, Brutus. Friends, split up. But all of you remember what you've said, and show that you're true Romans.
+> Brutus: Good gentlemen, look fresh and cheerful. Don't let our faces show what we're going to do. Carry it off like our Roman actors, with lively spirits and steady dignity. So good morning to every one of you. (They all go except Brutus.) Boy! Lucius! Fast asleep? It doesn't matter. Enjoy your sleep, heavy and sweet as honey. You don't have the shapes and fantasies that worry draws in people's brains, and so you sleep soundly.
+o|disperse|Go different ways.
+w|put on our purposes|"Show what we mean to do."
+t|bear it|Carry it off.
+t|formal constancy|Calm, steady behavior.
+j|as our Roman actors do|An actor's telling other actors to act like actors.
+p|honey-heavy dew|Sleep that's sweet, thick and slow. It's a line to say out loud.
+t|figures|Shapes, pictures in the mind.
+@ 66:0-69:9
+> Portia comes in.
+> Portia: Brutus, my lord!
+> Brutus: Portia, what are you doing? Why are you up? It isn't good for your health to bring your weak body out into the cold, raw morning.
+> Portia: It isn't good for yours either. You crept out of my bed, Brutus, and it wasn't kind. Last night at supper you suddenly got up and walked around, thinking and sighing, with your arms folded. When I asked you what was wrong, you stared at me coldly. I asked you again, and you scratched your head, and stamped your foot because you were so impatient. I kept on, and you still didn't answer. You waved your hand angrily and told me to leave you.
+t|condition|Health.
+o|ungently|Unkindly.
+o|yesternight|Last night.
+o|Musing|Thinking.
+w|with your arms across|"With your arms folded." On the stage it meant that you were sad.
+t|urged|Pushed, asked.
+o|wafture|Wave.
+?|What's Portia like?|She's watched everything. She doesn't cry or complain. She gives evidence, like a good lawyer: supper, the pacing, the look, the foot, the hand. He started by telling her that she's too weak to be out in the cold. By the end of this scene he'll wish he hadn't.
+@ 69:10-73:6
+> So I did. I was afraid that I'd make you more impatient, and you seemed too worked up already. And I hoped that it was only a mood, which everyone has sometimes. It won't let you eat or talk or sleep. If it changed your body as much as it's changed your nature, I wouldn't recognize you, Brutus. My dear lord, tell me why you're unhappy.
+> Brutus: I'm not well, that's all.
+> Portia: Brutus is sensible. If he weren't well, he'd do what he had to do to get better.
+> Brutus: Well, I am doing it. Good Portia, go to bed.
+> Portia: Is Brutus ill? Is it healthy to walk around with your jacket open, and breathe in the damp morning air? What, is Brutus ill, and does he creep out of his healthy bed to face the dirty night air, and make his sickness worse?
+o|enkindled|Lit, on fire.
+o|withal|Also.
+o|humour|Mood.
+t|condition|State of mind.
+o|physical|Healthy, good for you.
+o|unbraced|With your clothes undone.
+t|humours|Damp mists.
+o|dank|Wet and cold.
+b|vile contagion of the night|People thought that night air carried disease.
+o|rheumy|Damp, the sort that gives you a cold.
+o|unpurged|Not cleaned by the sun.
+j|he would embrace the means|"If you were really ill, you'd go to a doctor." She doesn't believe him for a second.
+@ 73:7-74:*
+> No, my Brutus. You've got something sick and harmful in your mind, and as your wife, I've got the right to know about it. On my knees I beg you, by my beauty, which you once praised, by all your promises of love, and by the great promise that made us one person: tell me, your other self, your other half, why you're so sad, and what men came to see you tonight. There were six or seven of them, and they hid their faces even from the dark.
+> Brutus: Don't kneel, good Portia.
+t|sick offence|Harmful sickness.
+t|virtue|Power, right.
+o|charm|Beg.
+w|once-commended|"That you used to praise."
+o|incorporate|Join into one body.
+o|unfold|Tell.
+t|heavy|Sad.
+o|resort|Visit.
+@ 75-76
+> Portia: I wouldn't need to, if you were a kind Brutus. In our marriage contract, Brutus, does it say that there are secrets about you I'm not supposed to know? Am I a part of you only up to a point? To keep you company at meals, and in bed, and chat to you sometimes? Do I live only on the edge of your heart? If it's no more than that, then Portia is Brutus's whore, and not his wife.
+> Brutus: You're my true and honorable wife, as dear to me as the red drops of blood that come to my sad heart.
+w|Is it excepted|"Does it say, as an exception."
+o|appertain|Belong.
+w|in sort or limitation|"In a way, or up to a point." It's lawyers' language.
+p|Dwell I but in the suburbs|"Do I live only on the outskirts?" In London the suburbs were where the brothels were, and that leads her to the next word.
+o|harlot|Whore, prostitute.
+o|ruddy|Red.
+p|visit my sad heart|It sounds as if he knew that blood flows around through the heart. Doctors proved it about thirty years later.
+?|Why is this so strong?|She's asking what a marriage is. Is a wife somebody who eats with you and sleeps with you, or somebody who knows you? In those days most husbands would have said the first. She makes him choose, and she uses the ugliest word she can find.
+@ 77-78
+> Portia: If that were true, I'd know this secret. I admit that I'm a woman, but I'm the woman whom Lord Brutus chose to marry. I admit that I'm a woman, but I'm a woman with a good name, and Cato's daughter. Do you think I'm no stronger than other women, with a father like that and a husband like that? Tell me your secret. I won't tell anyone. I've given strong proof of how firm I am. I gave myself a wound, on purpose, here in my thigh. Can I bear that patiently, and not my husband's secrets?
+> Brutus: Oh, you gods, make me good enough for this noble wife! (Somebody knocks.) Listen, somebody's knocking. Portia, go in for a while. Soon you'll share the secrets of my heart. I'll explain to you everything that I've promised to do, and everything that's written in my sad face. Go quickly. (Portia goes.) Lucius, who's that knocking?
+b|Cato's daughter|Cato was famous for being honest and stubborn. He fought against Caesar, and he killed himself when Caesar won.
+t|counsels|Secrets.
+o|disclose|Tell.
+o|constancy|Firmness, strength of mind.
+o|voluntary|That I did on purpose.
+o|Render|Make.
+t|by and by|Soon.
+o|partake|Share.
+o|charactery|Writing.
+o|construe|Explain.
+?|Why did she hurt herself?|To prove that she could keep quiet about pain, because she knew that he'd say women can't keep secrets. It's shocking, and he's shocked. The play admires her courage, and you can also see how sad it is that she thought she had to. She's got the same Roman idea as the men: you prove yourself with blood.
+@ 79-85
+> Lucius comes back with Ligarius.
+> Lucius: Here's a sick man who wants to talk to you.
+> Brutus: It's Caius Ligarius, whom Metellus told us about. Boy, go away. Caius Ligarius! How are you?
+> Ligarius: Please accept a good morning from a weak voice.
+> Brutus: Oh, what a time you've picked, brave Caius, to be ill with a scarf around your head! I wish that you weren't sick!
+> Ligarius: I'm not sick, if Brutus has got something to do that deserves to be called honorable.
+> Brutus: I've got something like that to do, Ligarius, if you were well enough to hear about it.
+o|spake|Spoke.
+o|Vouchsafe|Please accept.
+o|kerchief|A cloth that sick people wore around their heads.
+t|brave|Fine, noble.
+o|exploit|Brave act.
+@ 86-91
+> Ligarius: By all the gods that Romans bow to, I'm throwing off my sickness! (He pulls off his scarf.) Soul of Rome! Brave son of a noble family! You're like a magician, and you've called up my dead spirit. Tell me to run, and I'll fight with impossible things. Yes, and beat them. What do we have to do?
+> Brutus: A piece of work that'll make sick men well.
+> Ligarius: But aren't there some well men whom we have to make sick?
+> Brutus: We have to do that too. I'll tell you what it is, my Caius, as we walk to the man it has to be done to.
+> Ligarius: Lead the way. My heart's on fire again, and I'll follow you, though I don't know what for. It's enough that Brutus is leading me.
+> Brutus: Follow me, then. (They go.)
+t|discard|Throw away.
+w|derived from honourable loins|"Born from a noble family."
+o|exorcist|Magician who can call up spirits.
+o|mortified|Dead.
+t|whole|Healthy.
+w|Set on your foot|"Start walking."
+o|sufficeth|Is enough.
+j|make sick|A polite way to talk about murder.
+?|Is this inspiring, or frightening?|He gets out of bed, and he promises to do whatever it is without asking. That's how much people trust Brutus. It's just what Cassius wanted him for. And it's worth thinking about what can happen when people follow a good man and stop asking questions.
+EXPLAIN|Brutus has been awake all night, talking himself into killing Caesar. Caesar hasn't done anything wrong yet, but he might, if he were king. Cassius brings the others, and Brutus takes charge. He says no oath, no Cicero, and no killing Antony. When they've gone, his wife, Portia, tells him that she knows something's wrong, and that a real wife should be told. He promises to explain, and then the sick Ligarius gets up and joins the plot without asking what it is.
+== 2.2
+WHERE|c|Caesar's house.
+WHO|Caesar, his wife Calpurnia, and then the men who've come to fetch him.
+WANT|Calpurnia wants him to stay at home. Decius has promised to bring him out.
+BEFORE|It's early in the morning on March 15.
+@ 0-5
+> Thunder and lightning. Caesar comes in, in his dressing gown.
+> Caesar: There's been no peace in heaven or on earth tonight. Calpurnia cried out three times in her sleep: "Help! They're murdering Caesar!" Who's there?
+> A servant comes in.
+> Servant: My lord?
+> Caesar: Tell the priests to make a sacrifice right away, and to let me know what it says about how things will go.
+> Servant: I will, my lord. (He goes.)
+o|night-gown|Dressing gown.
+o|Thrice|Three times.
+t|success|How things will turn out, good or bad.
+b|do present sacrifice|The priests killed an animal and looked at its insides, to see what the gods wanted.
+@ 6-9
+> Calpurnia comes in.
+> Calpurnia: What do you mean, Caesar? Do you think you're going out? You're not taking one step out of this house today.
+> Caesar: Caesar will go out. The things that threatened me have only ever seen my back. When they see Caesar's face, they'll vanish.
+> Calpurnia: Caesar, I've never paid much attention to signs, but now they frighten me. There's a man inside who tells us about horrible things that the guards have seen, besides what we've seen and heard ourselves. A lioness had cubs in the street. Graves opened, and gave up their dead. Fierce, fiery warriors fought in the clouds, in rows and squares like a real army, and blood dripped from them onto the Capitol. The noise of battle crashed in the air, horses neighed, dying men groaned, and ghosts shrieked and squealed in the streets. Oh, Caesar, these things aren't normal, and I'm afraid of them.
+w|stood on ceremonies|"Cared about signs." We say "don't stand on ceremony" now, and mean "be relaxed".
+t|the watch|The night guards.
+o|whelped|Had babies.
+p|graves have yawn'd|The graves opened like mouths.
+o|squadrons|Groups of soldiers.
+o|hurtled|Crashed.
+w|beyond all use|"Not normal at all."
+?|How do they talk to each other?|She gives him an order: "You shall not stir out of your house." There's nobody else in Rome who'd dare. He answers with a line about Caesar's face. He's talking to his own wife, in his dressing gown, as if there were a crowd.
+@ 10-12
+> Caesar: What can we avoid, if the mighty gods have decided it? Caesar's still going out. These warnings are for everyone, and not only for Caesar.
+> Calpurnia: When beggars die, nobody sees any comets. The sky lights up only for the death of princes.
+> Caesar: Cowards die many times before they really die. Brave men taste death only once. Of all the strange things that I've ever heard of, the strangest is that people should be afraid. Death has to come in the end, and it'll come when it comes.
+w|Whose end is purposed|"If its end has been planned."
+b|comets|A comet was a sign that something terrible would happen to a king.
+p|Cowards die many times|Every time that you're afraid of dying, you go through it. If you aren't afraid, you only do it once.
+o|valiant|Brave.
+?|Is he really not afraid?|It's a wonderful speech, and people have quoted it ever since. But he sent for the priests before she came in. He's afraid like anybody else. What he can't stand is anybody seeing it.
+@ 13-16
+> The servant comes back.
+> Caesar: What do the priests say?
+> Servant: They don't want you to go out today. When they pulled out the insides of the animal, they couldn't find a heart in it.
+> Caesar: The gods are doing this to make cowards ashamed. Caesar would be an animal without a heart if he stayed at home today out of fear. No, Caesar won't. Danger knows very well that Caesar's more dangerous than he is. We're two lions born on the same day, and I'm the older one, and the more terrible. Caesar will go out.
+o|entrails|Insides, guts.
+o|an offering|An animal killed for the gods.
+w|in shame of cowardice|"To make cowards feel ashamed."
+o|litter'd|Born.
+j|danger knows full well|He's saying that he and Danger are twin lions, and that he's the big brother. When you have to say things like that about yourself, something's wrong.
+@ 17-19
+> Calpurnia: Oh, my lord, you're so sure of yourself that you've lost all your good sense. Don't go out today. Say that it's my fear that's keeping you at home, and not yours. We'll send Mark Antony to the Senate, and he'll say that you aren't well today. I'm begging you on my knees, do this for me.
+> Caesar: Mark Antony can say that I'm not well. For your sake, I'll stay at home.
+> Decius comes in.
+w|consumed in confidence|"Eaten up by being too sure of yourself."
+o|prevail|Win.
+o|humour|Mood, wish.
+j|call it my fear|She's a good wife, and a clever one. She offers to be the coward, so that he doesn't have to be. It works.
+@ 20-24
+> Caesar: Here's Decius Brutus. He can tell them.
+> Decius: Greetings, Caesar! Good morning, great Caesar. I've come to take you to the Senate.
+> Caesar: You've come at just the right time, to take my greetings to the senators and tell them that I won't come today. To say that I can't is false, and to say that I don't dare is even falser. I won't come today. Tell them that, Decius.
+> Calpurnia: Say that he's sick.
+> Caesar: Is Caesar going to send a lie? Have I conquered so much of the world, and then I'm afraid to tell some old graybeards the truth? Decius, go and tell them that Caesar won't come.
+w|in very happy time|"At just the right moment." It's the worst possible moment.
+w|Cannot, is false|"It isn't true that I can't."
+p|stretch'd mine arm so far|"Reached out and taken so many countries."
+o|graybeards|Old men. He means the Senate.
+?|Why won't he say that he's sick?|A minute ago he agreed to say just that. The only thing that's changed is that Decius is in the room. As soon as there's somebody watching, he has to be Caesar again. She could have saved him if they'd been alone.
+@ 25-26
+> Decius: Most mighty Caesar, tell me some reason, so that they don't laugh at me when I say it.
+> Caesar: The reason's that I want it. I won't come. That's enough for the Senate. But just for you, because I'm fond of you, I'll tell you. My wife, Calpurnia, is keeping me at home. She dreamed last night that she saw my statue pouring out pure blood, like a fountain with a hundred spouts. And lots of strong Romans came, smiling, and washed their hands in it. She thinks that these are warnings and signs of something evil that's coming, and she begged me on her knees to stay at home today.
+o|Lest|In case.
+t|will|Wish. "Because I say so."
+t|stays|Keeps.
+t|to-night|Last night.
+o|statua|Statue. Say it in three beats.
+t|lusty|Strong, cheerful.
+o|portents|Signs that something bad's coming.
+o|imminent|About to happen.
+w|does she apply for|"She takes as."
+@ 27-28
+> Decius: This dream's been explained all wrong. It was a good, lucky dream. Your statue was spouting blood from many pipes, and many smiling Romans washed in it. That means that great Rome will drink new life from you, and great men will crowd around to get a stain or a keepsake or a badge from you. That's what Calpurnia's dream means.
+> Caesar: And that's a very good way of explaining it.
+o|amiss|Wrongly.
+o|interpreted|Explained.
+o|Signifies|Means.
+o|Reviving|Bringing back to life.
+b|tinctures, stains, relics|When a holy person was killed, people dipped cloths in the blood and kept them. So even his nice version is about a dead man.
+o|cognizance|A badge that shows whom you serve.
+o|expounded|Explained.
+?|How good is Decius?|He had no warning. He hears a dream about a murder that he's planning, and in three seconds he turns it into a compliment. It's horrible, and it's brilliant. And look, he's hardly lying: they really will all be washing their hands.
+@ 29-30
+> Decius: You'll see how good when you've heard the rest. Listen: the Senate have decided to give mighty Caesar a crown today. If you send word that you won't come, they may change their minds. Besides, somebody's bound to make a joke of it, and say, "Close the Senate until Caesar's wife has better dreams." If Caesar hides, won't they whisper, "Look, Caesar's afraid"? Forgive me, Caesar. It's because I love you, and want to see you get on, that I tell you this. My good sense has to give way to my love.
+> Caesar: How silly your fears seem now, Calpurnia! I'm ashamed that I gave in to them. Give me my robe. I'm going.
+t|concluded|Decided.
+w|it were a mock|"It'd be a good joke."
+w|Apt to be render'd|"That somebody's likely to make."
+t|proceeding|Getting on in life, career.
+w|reason to my love is liable|"My love's stronger than my good sense."
+j|Lo, Caesar is afraid|"Lo" means "look". That's the one that does it. First the crown, then the laughing, then the word "afraid". Three hooks, and the last one goes in.
+?|What finally makes him go?|Not the crown. It's the thought of people laughing at him. He told us that he isn't afraid of death, and perhaps that's true. He's afraid of looking afraid.
+@ 31-36
+> Publius, Brutus, Ligarius, Metellus, Casca, Trebonius and Cinna come in.
+> Caesar: And look, here's Publius, who's come to fetch me.
+> Publius: Good morning, Caesar.
+> Caesar: Welcome, Publius. What, Brutus, are you up so early too? Good morning, Casca. Caius Ligarius, Caesar was never as much your enemy as that fever that's made you so thin. What time is it?
+> Brutus: Caesar, it's struck eight.
+> Caesar: Thank you all for your trouble and your good manners.
+o|stirr'd|Up and about.
+o|ague|Fever.
+t|for your pains|For your trouble.
+?|How does Caesar treat them?|He's charming. He knows everyone's name, he jokes with Ligarius, whom he once shouted at, and he thanks them all. It's the nicest that we ever see him. Shakespeare has saved it for now, with seven men smiling at him.
+@ 37-43
+> Antony comes in.
+> Caesar: Look! Even Antony, who parties all night, is up. Good morning, Antony.
+> Antony: And to you, most noble Caesar.
+> Caesar: Tell them to get ready inside. It's my fault that you're all waiting. Now, Cinna. Now, Metellus. What, Trebonius! I've got an hour's talk saved up for you. Remember to come and see me today. Stay near me, so that I remember.
+> Trebonius: Caesar, I will. (To himself) And I'll be so near that your best friends will wish I'd been further away.
+> Caesar: Good friends, come in and have some wine with me. Then we'll all go together, like friends.
+> Brutus: (to himself) Not everyone who's like a friend is a friend, oh, Caesar. It makes Brutus's heart ache to think of it! (They go.)
+o|revels|Parties.
+o|notwithstanding|All the same.
+o|prepare within|Get things ready indoors.
+w|I am to blame|"It's my fault."
+j|so near will I be|The first murderer who makes a joke about it.
+w|every like is not the same|"Being like a friend isn't the same as being one."
+t|yearns|Grieves, aches.
+?|Why wine?|Drinking together was a promise of friendship. He's opening his house and pouring them a drink, and he uses the word "friends" twice. Brutus hears it. He's the only one who does, and he goes in and drinks it.
+EXPLAIN|Caesar's wife has had a dream about his statue pouring blood, and the priests can't find a heart in the animal that they've killed. She begs him to stay at home, and he agrees. Then Decius, who's one of the plotters, tells him that the dream's a good one, that the Senate wants to give him a crown, and that people will laugh if he stays at home because of his wife. So he goes. They all have a drink together first.
+== 2.3
+WHERE|d|A street near the Capitol.
+WHO|Artemidorus, a teacher who's found out about the plot. We don't know how.
+WANT|He wants to get a letter to Caesar in time.
+BEFORE|Caesar's leaving his house with the men who mean to kill him.
+@ 0-1
+> Artemidorus comes in, reading a paper.
+> Artemidorus: "Caesar, watch out for Brutus. Pay attention to Cassius. Don't go near Casca. Keep an eye on Cinna. Don't trust Trebonius. Look closely at Metellus Cimber. Decius Brutus doesn't love you. You've hurt Caius Ligarius. All these men have got one idea, and it's aimed against Caesar. If you aren't a god who can't die, look around you. If you feel too safe, you leave the way open for a plot. May the mighty gods protect you! Your friend, Artemidorus."
+o|heed|Notice, care.
+w|have an eye to|"Keep an eye on."
+o|bent|Aimed.
+w|If thou beest not immortal|"Unless you're going to live for ever."
+t|security|Feeling too safe, being careless.
+t|lover|Friend.
+@ 2
+> I'll stand here until Caesar comes by, and give him this as if I were asking him for a favor. It makes my heart sad that good men can't live out of reach of the teeth of envy. If you read this, oh, Caesar, you may live. If you don't, the Fates are on the side of the traitors. (He goes.)
+o|suitor|Somebody who asks for a favor.
+o|laments|Is sad.
+p|the teeth of emulation|Envy's an animal that bites. "Emulation" means jealousy here.
+b|the Fates|The three goddesses who decided how long you'd live.
+o|contrive|Plot.
+?|Will he read it?|Shakespeare puts a letter with every name on it into a man's hand, and stands him on the very street where Caesar's going to walk. You know how it ended in history, and you still find yourself hoping. That's what this tiny scene is for.
+EXPLAIN|A man called Artemidorus has found out everything. He's written it all down in a letter, with every name, and he's waiting in the street to give it to Caesar.
+== 2.4
+WHERE|e|Another part of the same street, before the house of Brutus.
+WHO|Portia, the boy Lucius, and the fortune-teller.
+WANT|Portia wants news, and she can't say why.
+BEFORE|Brutus has told her the secret, as he promised.
+@ 0-4
+> Portia and Lucius come in.
+> Portia: Please, boy, run to the Senate house. Don't stop to answer me, just go! Why are you still here?
+> Lucius: To find out what you want me to do, madam.
+> Portia: I'd like you to be there and back before I could tell you what to do there. Oh, strength, stay with me! Put a huge mountain between my heart and my tongue! I've got a man's mind, but only a woman's strength. How hard it is for women to keep a secret! Are you still here?
+> Lucius: Madam, what should I do? Run to the Capitol, and nothing else? And come back to you, and nothing else?
+o|prithee|Please.
+t|Stay not|Don't wait.
+o|errand|Job, message.
+o|constancy|Firmness.
+w|keep counsel|"Keep a secret."
+o|might|Strength.
+j|and nothing else|The poor boy's doing his best. It's nearly funny.
+?|What's happened to the strong Portia?|She knows now. In 2.1 she said that she could carry his secret, and she can: she never tells. But look what it does to her. It was easier to bear a knife in the leg.
+@ 5-8
+> Portia: Yes. Tell me, boy, whether your master looks well, because he was sick when he left. And watch carefully what Caesar does, and who comes up to him to ask for something. Listen, boy! What's that noise?
+> Lucius: I don't hear anything, madam.
+> Portia: Please, listen well. I heard a sound like a fight, and the wind's bringing it from the Capitol.
+> Lucius: Truly, madam, I don't hear anything.
+o|forth|Out.
+w|what suitors press to him|"Which people crowd up to him with requests."
+t|rumour|Noise.
+o|fray|Fight.
+o|Sooth|Truly.
+j|I hear none|There's nothing to hear. She's so frightened that she's hearing it before it's happened.
+@ 9-18
+> The fortune-teller comes in.
+> Portia: Come here, you. Where have you been?
+> Soothsayer: At my own house, good lady.
+> Portia: What time is it?
+> Soothsayer: About nine, lady.
+> Portia: Has Caesar gone to the Capitol yet?
+> Soothsayer: Not yet, madam. I'm going to find a place to stand, to see him go by.
+> Portia: You want to ask Caesar for something, don't you?
+> Soothsayer: Yes, I do, lady. If Caesar will be good enough to himself to listen to me, I'll beg him to be his own friend.
+> Portia: Why, do you know that somebody means to hurt him?
+w|take my stand|"Find a place to stand."
+t|suit|Request.
+o|beseech|Beg.
+w|befriend himself|"Be a friend to himself."
+@ 19-20
+> Soothsayer: Not that I know for sure, but I'm afraid of a lot that might happen. Good morning to you. The street's narrow here. The crowd that follows at Caesar's heels, with senators and judges and ordinary people who want something, will nearly crush a weak man to death. I'll find an emptier place, and speak to great Caesar there as he comes along. (He goes.)
+> Portia: I have to go in. Oh, what a weak thing a woman's heart is! Oh, Brutus, may heaven help you in what you're doing! (To herself) The boy must have heard me. (Aloud) Brutus has asked for something that Caesar won't give him. Oh, I feel faint. Run, Lucius, and give my love to my husband. Say that I'm cheerful. Then come back, and tell me what he says to you. (They go different ways.)
+t|chance|Happen.
+o|throng|Crowd.
+b|praetors|Judges. Brutus is one.
+t|void|Empty.
+o|speed thee|Help you.
+o|enterprise|Plan, project.
+w|commend me to|"Give my love to."
+o|severally|In different directions.
+j|Say I am merry|She can hardly stand up.
+?|What does this scene do?|Nothing happens. It just makes you wait. There's a letter, a fortune-teller, and a woman who knows, all within a few yards of each other, and none of them can stop it. It's like the slow music in a film before the door opens.
+EXPLAIN|Brutus has told Portia the plan, and she's nearly going mad with worry. She sends the boy to the Capitol, and she can't tell him why. She thinks that she can hear fighting. The fortune-teller comes past, on his way to warn Caesar one more time.

@@ -1,0 +1,309 @@
+{
+ "title": "Julius Caesar",
+ "slug": "julius-caesar",
+ "src": "julius-caesar",
+ "sp": [
+  [
+   "1.3",
+   30,
+   "Cassius"
+  ],
+  [
+   "2.2",
+   14,
+   "Caesar"
+  ],
+  [
+   "2.2",
+   20,
+   "Caesar"
+  ],
+  [
+   "2.2",
+   32,
+   "Caesar"
+  ],
+  [
+   "2.2",
+   38,
+   "Caesar"
+  ],
+  [
+   "2.3",
+   2,
+   "Artemidorus"
+  ],
+  [
+   "3.1",
+   69,
+   "Brutus"
+  ],
+  [
+   "3.1",
+   90,
+   "Antony"
+  ],
+  [
+   "3.2",
+   10,
+   "Brutus"
+  ],
+  [
+   "3.2",
+   90,
+   "Antony"
+  ],
+  [
+   "4.3",
+   79,
+   "Brutus"
+  ],
+  [
+   "4.3",
+   117,
+   "Brutus"
+  ],
+  [
+   "4.3",
+   135,
+   "Brutus"
+  ],
+  [
+   "5.3",
+   15,
+   "Cassius"
+  ],
+  [
+   "5.4",
+   11,
+   "First Soldier"
+  ]
+ ],
+ "fix": [
+  [
+   "3.2",
+   44,
+   3,
+   "bearing the will",
+   "hearing the will"
+  ],
+  [
+   "3.1",
+   74,
+   14,
+   "Anthony",
+   "Antony"
+  ]
+ ],
+ "names": [],
+ "titles": {
+  "1.1": "A holiday for Caesar",
+  "1.2": "Beware the ides of March",
+  "1.3": "A night of fire",
+  "2.1": "Brutus can’t sleep",
+  "2.2": "Calpurnia’s dream",
+  "2.3": "A letter for Caesar",
+  "2.4": "Portia waits",
+  "3.1": "The ides of March",
+  "3.2": "Friends, Romans, countrymen",
+  "3.3": "The wrong man",
+  "4.1": "A list of names",
+  "4.2": "A cold welcome",
+  "4.3": "The quarrel in the tent",
+  "5.1": "Words before the battle",
+  "5.2": "An order to attack",
+  "5.3": "The hill",
+  "5.4": "Who is Brutus?",
+  "5.5": "The noblest Roman"
+ },
+ "pitch": "Some men are afraid that Caesar will make himself king, so they decide to kill him. The real story is about Brutus, a good man who talks himself into it, and what happens to Rome afterward.",
+ "ask": "Why does Brutus let Antony speak?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“hearing the will of Caesar” (3.2)",
+  "the spelling of Antony’s name (3.1)"
+ ],
+ "words": [
+  [
+   "wherefore",
+   "why (not “where”)"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "stay",
+   "wait, or stop somebody"
+  ],
+  [
+   "fond",
+   "foolish"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "honour, honourable",
+   "count how often you hear it, and who says it"
+  ],
+  [
+   "noble",
+   "of good family, and good"
+  ],
+  [
+   "ambition",
+   "wanting power. In Rome it was a crime"
+  ],
+  [
+   "constant, constancy",
+   "firm, never changing"
+  ],
+  [
+   "lover",
+   "friend"
+  ],
+  [
+   "griefs",
+   "complaints, wrongs"
+  ],
+  [
+   "power, powers",
+   "an army"
+  ],
+  [
+   "battle",
+   "an army, as well as a fight"
+  ],
+  [
+   "ides",
+   "the middle of the month"
+  ],
+  [
+   "Capitol",
+   "the hill where Shakespeare puts the Senate"
+  ],
+  [
+   "mark",
+   "notice, pay attention to"
+  ],
+  [
+   "aught",
+   "anything"
+  ],
+  [
+   "durst",
+   "dared"
+  ],
+  [
+   "doth, hath",
+   "does, has"
+  ],
+  [
+   "hence, thither",
+   "from here, to there"
+  ]
+ ],
+ "who": [
+  [
+   "Julius Caesar",
+   "SEE-zer",
+   "The most powerful man in Rome. He’s a great general, and he’s getting old."
+  ],
+  [
+   "Brutus",
+   "BROO-tus",
+   "Caesar’s friend. Everyone knows that he’s honest."
+  ],
+  [
+   "Cassius",
+   "KASS-ee-us",
+   "Clever, thin and jealous. The plot’s his idea. He’s married to Brutus’s sister."
+  ],
+  [
+   "Mark Antony",
+   "AN-tuh-nee",
+   "Caesar’s closest friend. He loves parties, and people don’t take him seriously."
+  ],
+  [
+   "Octavius",
+   "ock-TAY-vee-us",
+   "Caesar’s great-nephew and heir. He’s very young and very cool."
+  ],
+  [
+   "Portia",
+   "POR-shuh",
+   "Brutus’s wife. She’s brave, and she notices everything."
+  ],
+  [
+   "Calpurnia",
+   "kal-PER-nee-uh",
+   "Caesar’s wife."
+  ],
+  [
+   "Casca",
+   "KASS-kuh",
+   "One of the plotters. He’s rude and funny."
+  ],
+  [
+   "Decius Brutus",
+   "DEE-shus",
+   "One of the plotters. He’s good at flattering Caesar."
+  ],
+  [
+   "Cinna, Metellus Cimber, Trebonius and Ligarius",
+   "SIN-uh, meh-TELL-us, treh-BOH-nee-us, lih-GAIR-ee-us",
+   "The other plotters."
+  ],
+  [
+   "Cicero",
+   "SIS-uh-roh",
+   "An old senator, famous for his speeches."
+  ],
+  [
+   "Lepidus",
+   "LEP-ih-dus",
+   "He rules with Antony and Octavius. They don’t respect him."
+  ],
+  [
+   "Flavius and Marullus",
+   "FLAY-vee-us, muh-RULL-us",
+   "Two officials who don’t like Caesar."
+  ],
+  [
+   "The soothsayer",
+   "",
+   "A fortune-teller."
+  ],
+  [
+   "Artemidorus",
+   "ar-teh-mih-DOR-us",
+   "A teacher who finds out about the plot."
+  ],
+  [
+   "Cinna the poet",
+   "",
+   "He isn’t one of the plotters. He’s only got the same name."
+  ],
+  [
+   "Lucius",
+   "LOO-shus",
+   "Brutus’s young servant."
+  ],
+  [
+   "Titinius, Messala and Lucilius",
+   "tih-TIN-ee-us, meh-SAH-luh, loo-SIL-ee-us",
+   "Officers in Brutus and Cassius’s army."
+  ],
+  [
+   "Pindarus and Strato",
+   "PIN-duh-rus, STRAY-toh",
+   "Pindarus is Cassius’s slave. Strato is Brutus’s servant."
+  ]
+ ]
+}
