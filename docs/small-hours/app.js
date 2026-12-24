@@ -47,16 +47,16 @@ const App = { size: [1, 1], css: [1, 1], dpr: 1, still: false, pace: 1 };
   cv.addEventListener('pointerdown', e => { if (!at || z < .6 || e.button > 0) return; Sound.start(); if (!awake) stayAwake(); if (finger !== null && at !== 'pond') return; finger = e.pointerId; try { cv.setPointerCapture(e.pointerId); } catch (x) { } Places[at].down(...pos(e)); });
   cv.addEventListener('pointermove', e => { if (!at || e.pointerId !== finger) return; for (const c of (e.getCoalescedEvents?.() || []).concat(e).slice(-12)) Places[at].move(...pos(c)); });
   const lift = e => { if (e && e.pointerId !== finger) return; finger = null; if (at) Places[at].up(); };
-  cv.addEventListener('pointerup', lift); cv.addEventListener('pointercancel', lift); addEventListener('blur', () => lift());
+  cv.addEventListener('pointerup', lift); cv.addEventListener('pointercancel', lift); addEventListener('blur', () => letGo());
 
   // ---- keys
-  let keyed = false;
+  let keyed = false; const letGo = () => { lift(); if (keyed) { keyed = false; if (at) { Places[at].keyed = false; Places[at].up(); } } }; // looking away counts as letting go
   addEventListener('keydown', e => { if (!at) return; if (e.key === 'Escape') { home(); return; } if (document.activeElement && document.activeElement !== cv && document.activeElement !== body) return;
     const [W, H] = App.size; if (e.key === ' ') { e.preventDefault(); if (e.repeat || keyed) return; Sound.start(); const hk = Places[at].holdKey; if (hk) { keyed = true; if (Array.isArray(hk)) Places[at].down(W * hk[0], H * hk[1]); else Places[at].keyed = true; } else if (at === 'pond') { const n = T * .21; Places.pond.down(W * (.5 + .3 * Math.sin(n * 2.3)), H * (.5 + .3 * Math.cos(n * 1.7))); } else Places[at].key(' '); }
     else if (at === 'sand' && e.key.startsWith('Arrow')) { e.preventDefault(); Sound.start(); Places.sand.key(e.key); } });
-  addEventListener('keyup', e => { if (e.key === ' ' && keyed) { keyed = false; if (at) { Places[at].keyed = false; Places[at].up(); } } });
+  addEventListener('keyup', e => { if (e.key === ' ') letGo(); });
 
-  document.addEventListener('visibilitychange', () => { Sound.hide(document.hidden); if (document.hidden) { lift(); } else { lastT = 0; if (at) stayAwake(); } });
+  document.addEventListener('visibilitychange', () => { Sound.hide(document.hidden); if (document.hidden) { letGo(); } else { lastT = 0; if (at) stayAwake(); } });
   cv.addEventListener('webglcontextlost', e => { e.preventDefault(); progs = {}; }); cv.addEventListener('webglcontextrestored', () => { GLH.init(cv); for (const p of order) Places[p].lost?.(); });
 
   // ---- one frame
