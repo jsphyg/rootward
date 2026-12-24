@@ -2,6 +2,7 @@
 id: nm-freyr
 title: Freyr gives up his sword
 prereqs: [nm-vanirwar]
+story: freyr
 big: The god Freyr falls so deeply in love that he trades away the sword he will one day need.
 recap: From Odin's high seat Freyr saw the giant woman Gerd. His servant Skirnir rode to win her, taking Freyr's horse and sword. Gerd agreed to meet him after nine nights.
 check:

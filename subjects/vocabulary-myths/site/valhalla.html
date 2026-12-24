@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frequently Asked Questions · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Valhalla. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A huge hall at dawn roofed with golden shields, with rows of glowing doors, a goat on the roof and small figures walking out into a yard"><rect width="1000" height="430" fill="#f0b98a"/><path d="M0 0H1000V120H0Z" fill="#e58f6a"/><path d="M0 0H1000V50H0Z" fill="#c96f63"/><path d="M0 60Q200 40 420 66T820 54 1000 70V84Q760 72 560 86T0 78Z" fill="#f6d0a0" opacity=".7"/><path d="M0 300L120 220 210 290 0 330ZM1000 290L890 210 780 290 1000 330Z" fill="#a8645c"/><path d="M0 330H1000V430H0Z" fill="#b98a4a"/><path d="M0 330H1000V340H0Z" fill="#8a5a38"/>
+ <path d="M104 262h792v76H104z" fill="#6b4329"/><path d="M80 262L330 92H670L920 262Z" fill="#7c4a28"/><circle cx="109" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="109" cy="236" r="6" fill="#7c4a28"/><circle cx="155" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="155" cy="236" r="6" fill="#7c4a28"/><circle cx="201" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="201" cy="236" r="6" fill="#7c4a28"/><circle cx="247" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="247" cy="236" r="6" fill="#7c4a28"/><circle cx="293" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="293" cy="236" r="6" fill="#7c4a28"/><circle cx="339" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="236" r="6" fill="#7c4a28"/><circle cx="385" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="236" r="6" fill="#7c4a28"/><circle cx="431" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="236" r="6" fill="#7c4a28"/><circle cx="477" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="236" r="6" fill="#7c4a28"/><circle cx="523" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="236" r="6" fill="#7c4a28"/><circle cx="569" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="236" r="6" fill="#7c4a28"/><circle cx="615" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="236" r="6" fill="#7c4a28"/><circle cx="661" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="236" r="6" fill="#7c4a28"/><circle cx="707" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="707" cy="236" r="6" fill="#7c4a28"/><circle cx="753" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="753" cy="236" r="6" fill="#7c4a28"/><circle cx="799" cy="236" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="799" cy="236" r="6" fill="#7c4a28"/><circle cx="845" cy="236" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="845" cy="236" r="6" fill="#7c4a28"/><circle cx="891" cy="236" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="891" cy="236" r="6" fill="#7c4a28"/><circle cx="155" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="155" cy="209" r="6" fill="#7c4a28"/><circle cx="201" cy="209" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="201" cy="209" r="6" fill="#7c4a28"/><circle cx="247" cy="209" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="247" cy="209" r="6" fill="#7c4a28"/><circle cx="293" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="293" cy="209" r="6" fill="#7c4a28"/><circle cx="339" cy="209" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="209" r="6" fill="#7c4a28"/><circle cx="385" cy="209" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="209" r="6" fill="#7c4a28"/><circle cx="431" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="209" r="6" fill="#7c4a28"/><circle cx="477" cy="209" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="209" r="6" fill="#7c4a28"/><circle cx="523" cy="209" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="209" r="6" fill="#7c4a28"/><circle cx="569" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="209" r="6" fill="#7c4a28"/><circle cx="615" cy="209" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="209" r="6" fill="#7c4a28"/><circle cx="661" cy="209" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="209" r="6" fill="#7c4a28"/><circle cx="707" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="707" cy="209" r="6" fill="#7c4a28"/><circle cx="753" cy="209" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="753" cy="209" r="6" fill="#7c4a28"/><circle cx="799" cy="209" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="799" cy="209" r="6" fill="#7c4a28"/><circle cx="845" cy="209" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="845" cy="209" r="6" fill="#7c4a28"/><circle cx="201" cy="182" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="201" cy="182" r="6" fill="#7c4a28"/><circle cx="247" cy="182" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="247" cy="182" r="6" fill="#7c4a28"/><circle cx="293" cy="182" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="293" cy="182" r="6" fill="#7c4a28"/><circle cx="339" cy="182" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="182" r="6" fill="#7c4a28"/><circle cx="385" cy="182" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="182" r="6" fill="#7c4a28"/><circle cx="431" cy="182" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="182" r="6" fill="#7c4a28"/><circle cx="477" cy="182" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="182" r="6" fill="#7c4a28"/><circle cx="523" cy="182" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="182" r="6" fill="#7c4a28"/><circle cx="569" cy="182" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="182" r="6" fill="#7c4a28"/><circle cx="615" cy="182" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="182" r="6" fill="#7c4a28"/><circle cx="661" cy="182" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="182" r="6" fill="#7c4a28"/><circle cx="707" cy="182" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="707" cy="182" r="6" fill="#7c4a28"/><circle cx="753" cy="182" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="753" cy="182" r="6" fill="#7c4a28"/><circle cx="799" cy="182" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="799" cy="182" r="6" fill="#7c4a28"/><circle cx="247" cy="155" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="247" cy="155" r="6" fill="#7c4a28"/><circle cx="293" cy="155" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="293" cy="155" r="6" fill="#7c4a28"/><circle cx="339" cy="155" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="155" r="6" fill="#7c4a28"/><circle cx="385" cy="155" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="155" r="6" fill="#7c4a28"/><circle cx="431" cy="155" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="155" r="6" fill="#7c4a28"/><circle cx="477" cy="155" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="155" r="6" fill="#7c4a28"/><circle cx="523" cy="155" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="155" r="6" fill="#7c4a28"/><circle cx="569" cy="155" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="155" r="6" fill="#7c4a28"/><circle cx="615" cy="155" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="155" r="6" fill="#7c4a28"/><circle cx="661" cy="155" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="155" r="6" fill="#7c4a28"/><circle cx="707" cy="155" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="707" cy="155" r="6" fill="#7c4a28"/><circle cx="753" cy="155" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="753" cy="155" r="6" fill="#7c4a28"/><circle cx="293" cy="128" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="293" cy="128" r="6" fill="#7c4a28"/><circle cx="339" cy="128" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="128" r="6" fill="#7c4a28"/><circle cx="385" cy="128" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="128" r="6" fill="#7c4a28"/><circle cx="431" cy="128" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="128" r="6" fill="#7c4a28"/><circle cx="477" cy="128" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="128" r="6" fill="#7c4a28"/><circle cx="523" cy="128" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="128" r="6" fill="#7c4a28"/><circle cx="569" cy="128" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="128" r="6" fill="#7c4a28"/><circle cx="615" cy="128" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="128" r="6" fill="#7c4a28"/><circle cx="661" cy="128" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="128" r="6" fill="#7c4a28"/><circle cx="707" cy="128" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="707" cy="128" r="6" fill="#7c4a28"/><circle cx="339" cy="101" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="339" cy="101" r="6" fill="#7c4a28"/><circle cx="385" cy="101" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="385" cy="101" r="6" fill="#7c4a28"/><circle cx="431" cy="101" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="431" cy="101" r="6" fill="#7c4a28"/><circle cx="477" cy="101" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="477" cy="101" r="6" fill="#7c4a28"/><circle cx="523" cy="101" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="523" cy="101" r="6" fill="#7c4a28"/><circle cx="569" cy="101" r="25" fill="#c98a3a" stroke="#7c4a28" stroke-width="3"/><circle cx="569" cy="101" r="6" fill="#7c4a28"/><circle cx="615" cy="101" r="25" fill="#e8bd5e" stroke="#7c4a28" stroke-width="3"/><circle cx="615" cy="101" r="6" fill="#7c4a28"/><circle cx="661" cy="101" r="25" fill="#d9a441" stroke="#7c4a28" stroke-width="3"/><circle cx="661" cy="101" r="6" fill="#7c4a28"/><path d="M136 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M144 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M193 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M201 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M250 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M258 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M307 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M315 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M364 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M372 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M421 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M429 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M478 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M486 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M535 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M543 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M592 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M600 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M649 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M657 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M706 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M714 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M763 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M771 336v-52q9-15 18 0v52z" fill="#fff1b8"/><path d="M820 336v-58q17-26 34 0v58z" fill="#f6b04a"/><path d="M828 336v-52q9-15 18 0v52z" fill="#fff1b8"/>
+ <g transform="translate(500 88)"><path d="M-46-6q0-28 30-28h46q24 0 24 24l-4 10h-88z" fill="#f4ecd6"/><path d="M-36 0v28M-22 0v28M30 0v28M42 0v28" stroke="#f4ecd6" stroke-width="8"/><path d="M46-20l18-32 22 6 6 12-20 6-8 22z" fill="#f4ecd6"/><path d="M66-50q-6-20-24-20M74-48q-2-20-18-26" stroke="#8a7a66" stroke-width="5" fill="none"/><path d="M84-34l4 14" stroke="#cfcabd" stroke-width="5"/><circle cx="76" cy="-42" r="2.6" fill="#241811"/><ellipse cx="6" cy="4" rx="12" ry="9" fill="#e8b8a0"/><path d="M-46-14l-12-8" stroke="#f4ecd6" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(60 356) scale(0.70)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(271 393) scale(1.16)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(482 378) scale(0.97)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(693 363) scale(0.79)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(904 400) scale(1.25)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(235 385) scale(1.06)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(446 370) scale(0.88)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(657 407) scale(1.34)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(868 392) scale(1.15)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(199 377) scale(0.96)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(410 362) scale(0.77)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(621 399) scale(1.24)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(832 384) scale(1.05)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(163 369) scale(0.86)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(374 406) scale(1.32)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(585 391) scale(1.14)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(796 376) scale(0.95)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(127 361) scale(0.76)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(338 398) scale(1.23)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(549 383) scale(1.04)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(760 368) scale(0.85)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(91 405) scale(1.31)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(302 390) scale(1.13)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(513 375) scale(0.94)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(724 360) scale(0.75)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(935 397) scale(1.21)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(266 382) scale(1.02)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(477 367) scale(0.84)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(688 404) scale(1.30)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(899 389) scale(1.11)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(230 374) scale(0.92)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(441 359) scale(0.74)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(652 396) scale(1.20)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(863 381) scale(1.01)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(194 366) scale(0.82)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(405 403) scale(1.29)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(616 388) scale(1.10)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(827 373) scale(0.91)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(158 358) scale(0.72)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(369 395) scale(1.19)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(580 380) scale(1.00)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(791 365) scale(0.81)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(122 402) scale(1.27)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g><g transform="translate(333 387) scale(1.09)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#86c9bd"/></g><g transform="translate(544 372) scale(0.90)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#d9a441"/></g><g transform="translate(755 357) scale(0.71)"><path d="M-7 0v-18q7-9 14 0V0z" fill="#241811"/><circle cy="-26" r="6" fill="#241811"/><path d="M9 2V-40" stroke="#241811" stroke-width="2.4"/><circle cx="-8" cy="-10" r="7" fill="#c8471f"/></g></svg>
+<figcaption>Learn which one is yours. It matters later.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 48 of 51, the Norse myth of Valhalla</p>
+<h1>Frequently Asked Questions</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="guest.html">Story 47: The Last Good Question</a><a href="freyja.html">Story 49: At Home with Freyja</a></nav>
+<article id="story">
+<p><em>Welcome to Valhalla. Please read this before you ask anybody anything. The staff are carrying trays.</em></p>
+<p><b>Am I dead?</b><br>
+Yes.</p>
+<p><b>Are you sure?</b><br>
+Look down. It’ll close up by dinnertime.</p>
+<p><b>I think there’s been a mistake. I was hiding behind a cart.</b><br>
+You were hiding behind a cart, and then you ran back for your brother. We were watching. <button class="term" data-w="valor">Valor</button> isn’t the same as not being scared.</p>
+<p><b>Is he here?</b><br>
+No. He lived. Well done.</p>
+<p><b>Where do I sleep?</b><br>
+Take any bench. The roof is made of shields, so it’s loud when it rains. There are five hundred and forty doors. Learn which one is yours. It matters later.</p>
+<p><b>Can you <button class="term" data-w="accommodate">accommodate</button> my horse?</b><br>
+If he was buried with you, he’s already in the stable, and he’s settled in better than you have.</p>
+<p><b>What’s the daily <button class="term" data-w="regimen">regimen</button>?</b><br>
+Get up at dawn. Put on your armor. Go out into the yard and kill each other. Lunch.</p>
+<p><b>Sorry?</b><br>
+It’s practice. Everybody who falls gets up again at noon, and you all walk in to eat together. Try not to take it personally.</p>
+<p><b>Is it always a big battle?</b><br>
+No. Some days it’s only a <button class="term" data-w="skirmish">skirmish</button> by the well. New people should start with those.</p>
+<p><b>Does it hurt?</b><br>
+Yes. We used to <button class="term" data-w="simulate">simulate</button> it, with wooden swords. Everybody got lazy.</p>
+<p><b>What’s for lunch?</b><br>
+Pork.</p>
+<p><b>What’s for dinner?</b><br>
+Pork. It’s the same pig. His name is Saehrimnir. He’s boiled every day, and by evening he’s whole again. He’s very good about it. Please say thank you.</p>
+<p><b>Is there anything to drink besides water?</b><br>
+There’s mead. It comes from the goat. She stands on the roof and eats the tree. Please don’t ask the goat questions.</p>
+<p><b>The man on the bench beside me is the man who killed me.</b><br>
+That happens a lot. Pass him the salt. We find that people who’ve killed each other four or five times get along very well.</p>
+<p><b>Why doesn’t Odin eat anything?</b><br>
+He gives his share to the wolves. He says that wine is enough for him. Don’t stare. He’s counting.</p>
+<p><b>What’s he counting?</b><br>
+You.</p>
+<p><b>My father talked about this place all his life. He’d have given anything to get in. He died in bed.</b><br>
+We know. It’s the most <button class="term" data-w="coveted">coveted</button> bench in the nine worlds. Sick men have asked a friend to put a spear in them, so that it would count. If it were up to us, we’d have taken your father for what he did for the neighbors, in the bad winter. It isn’t up to us.</p>
+<p><b>Where is he?</b><br>
+Somewhere quieter. It’s cold there, but he has company. He asked after you.</p>
+<p><b>How long have I been here?</b><br>
+How long does it feel like?</p>
+<p><b>A week.</b><br>
+It’s been ninety years. The days are all alike. That’s what a <button class="term" data-w="regimen">regimen</button> is for.</p>
+<p><b>Then my brother’s dead.</b><br>
+Yes. He was old. He had six grandchildren, and he told them about the cart. We’re sorry. There wasn’t a good place to put that.</p>
+<p><b>I’m the best man in the yard now. Nobody’s killed me since the spring. Do I still have to practice?</b><br>
+We had somebody who got <button class="term" data-w="complacent">complacent</button> like that. He’d won sixty days in a row, and he’d started to wave. Then a boy came in from the turnip country, on his first morning, and got him with a shovel. Don’t get <button class="term" data-w="complacent">complacent</button>.</p>
+<p><b>What are we practicing for?</b><br>
+Turn over.</p>
+<h3>The other side of the page</h3>
+<p><em>Not everybody asks for this side. That’s all right. Some people like the yard, and the pork, and we leave them alone.</em></p>
+<p><b>What are we practicing for?</b><br>
+One morning a rooster will crow, and it won’t be for lunch. You’ll go out through all of the doors at once, eight hundred men through every door. There’s a wolf.</p>
+<p><b>How big a wolf?</b><br>
+His bottom jaw is on the ground, and his top jaw is against the sky. He’d open it wider if there were room.</p>
+<p><b>And we’ve been getting ready for that by hitting each other in a yard.</b><br>
+Nothing that we have can <button class="term" data-w="simulate">simulate</button> it.</p>
+<p><b>Are there enough of us?</b><br>
+There are never enough. He says so himself. That’s why some of you are here early.</p>
+<p><b>What does that mean, early?</b><br>
+Your side was winning, that day with the cart. You may have noticed. Then it wasn’t. He needed people, and he sent us down to change it.</p>
+<p><b>He had me killed.</b><br>
+Yes.</p>
+<p><b>That’s murder. That’s <button class="term" data-w="premeditated">premeditated</button>.</b><br>
+Yes. We carried the message. You can hate us, if it helps. A lot of people do, for the first hundred years. There are only about ten left to go.</p>
+<p><b>I thought that it was an honor.</b><br>
+It is. It’s also that. We’ve never found a way to say it that isn’t both. You had the thing that men beg their friends for with a spear, the <button class="term" data-w="coveted">coveted</button> bench, and you’d have traded it for a wet walk home with your brother. We know. We were watching.</p>
+<p><b>Do we win?</b></p>
+<p><em>(There isn’t anything written here. Somebody has rubbed it out, more than once.)</em></p>
+<p><b>You’ve left that one blank. Do we win?</b><br>
+No.</p>
+<p><b>Does Odin know that?</b><br>
+He’s always known. He gave an eye to find out.</p>
+<p><b>Then why are we doing it?</b><br>
+We asked him that once. He said that if you only fight when you know you’ll win, it isn’t <button class="term" data-w="valor">valor</button>. It’s arithmetic.</p>
+<p>We believe that there’s another reason, and that he doesn’t say so because it sounds soft. There’s a wood. Two people are going to hide in it until everything’s over, and they’re the only two who’ll come through. After that, everybody there ever is will come from them. But they have to get to the wood first, and they’ll be on foot. Somebody has to keep the wolf busy.</p>
+<p><b>For how long?</b><br>
+We don’t know. It might be about as long as it takes eight hundred men to come out of a door, and another eight hundred, and another.</p>
+<p><b>Who are they, the two people?</b><br>
+They haven’t been born yet. They’ll be somebody’s great-great-grandchildren, with a great many more greats than that. We aren’t allowed to tell you whose.</p>
+<p>You ran back for your brother. We were watching.</p>
+<p><b>What time did you say we start?</b><br>
+Dawn.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li aria-current="page">Frequently Asked Questions<small>you are here</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The roof of shields, the five hundred and forty doors, the fight every day and the feast every evening, the pig who’s whole again by night, the goat who gives mead, the wolves who get Odin’s dinner, and the eight hundred men through each door are in the <em>Prose Edda</em> and the poem <em>Grimnismal</em>. In another old poem Odin is asked why he let a good king die. He says that nobody knows when the wolf will come.</p>
+<p class="note">The two people who hide in a wood are Lif and Lifthrasir. Made up here: the recruit, his brother, the staff who answer the questions, and the idea that the battle buys time for those two. The old poems never say why Odin fights when he knows how it ends.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "valor": [ "VAL-er", "noun", "Great courage, especially in a battle.", [ "You can be brave and scared at the same time.", "Odin’s word for fighting when you know you’ll lose." ], "From Latin <em>valere</em>, to be strong. <em>Value</em> is a cousin."
+ ],
+ "regimen": [ "REJ-uh-mun", "noun", "A regular daily plan for things like exercise, food or medicine.", [ "It’s the plan for every day.", "The same plan every day makes you lose count." ], "From Latin for ruling. A <em>regime</em> rules a country, and a regimen rules your day."
+ ],
+ "simulate": [ "SIM-yuh-layt", "verb", "To copy what something is like, often for practice.", [ "They used to pretend, with wooden swords.", "Practice can’t copy a wolf that size." ], "From Latin <em>similis</em>, like. <em>Similar</em> is a cousin."
+ ],
+ "coveted": [ "KUV-ih-tid", "adjective", "Wanted very much by a lot of people.", [ "Everybody wants to sit there.", "It’s what other men begged for." ], "To <em>covet</em> something is to long for it, usually when it’s somebody else’s."
+ ],
+ "complacent": [ "kum-PLAY-sunt", "adjective", "So pleased with how things are that you’ve stopped being careful.", [ "He’d stopped being careful.", "You’re being told not to do the same." ], "From Latin for pleasing. You’re a little too <em>pleased</em>."
+ ],
+ "accommodate": [ "uh-KOM-uh-dayt", "verb", "To make room for somebody, or to change something to suit them.", [ "Is there room for the horse?" ], "Two <em>c</em>’s and two <em>m</em>’s. The word makes room for everybody."
+ ],
+ "skirmish": [ "SKUR-mish", "noun", "A small, short fight, often part of a bigger war.", [ "It’s a small fight, for beginners." ], "From an old word for defending. <em>Scrimmage</em> is a relative."
+ ],
+ "premeditated": [ "pree-MED-ih-tay-tid", "adjective", "Planned ahead of time, usually said of something bad.", [ "Odin planned it." ], "<em>Pre</em>, before, and <em>meditate</em>, to think about."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"accommodate":"The Handsome One","skirmish":"The Handsome One","premeditated":"We Regret to Inform You"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "complacent",
+  "t": "After three easy wins, the team grew ______. They skipped practice, and on Saturday they lost to the worst side in the league.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "vigilant",
+   "stoic",
+   "complacent",
+   "erudite"
+  ],
+  "a": 2,
+  "y": "They were so pleased with themselves that they stopped trying."
+ },
+ {
+  "w": "regimen",
+  "t": "“What’s the daily <u>regimen</u>?”<br>“Get up at dawn. Put on your armor. Go out into the yard and kill each other. Lunch.”",
+  "s": "As used in the text, what does the word “regimen” most nearly mean?",
+  "o": [
+   "Regular plan",
+   "Battle cry",
+   "Set of rules for guests",
+   "Special meal"
+  ],
+  "a": 0,
+  "y": "The answer is a list of what happens every day."
+ },
+ {
+  "w": "simulate",
+  "t": "Before they ever fly with passengers, new pilots spend weeks in a machine that can ______ storms, engine trouble and fog.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "renounce",
+   "disseminate",
+   "ratify",
+   "simulate"
+  ],
+  "a": 3,
+  "y": "It copies them, so that the pilots can practice."
+ },
+ {
+  "w": "coveted",
+  "t": "“It’s the most <u>coveted</u> bench in the nine worlds. Sick men have asked a friend to put a spear in them, so that it would count.”",
+  "s": "As used in the text, what does the word “coveted” most nearly mean?",
+  "o": [
+   "Old and valuable",
+   "Wanted by a lot of people",
+   "Hard to sit on",
+   "Carefully hidden"
+  ],
+  "a": 1,
+  "y": "The next line shows how badly they want it."
+ },
+ {
+  "w": "valor",
+  "t": "He said that if you only fight when you know you’ll win, it isn’t <u>valor</u>. It’s arithmetic.",
+  "s": "As used in the text, what does the word “valor” most nearly mean?",
+  "o": [
+   "Courage",
+   "Cheating",
+   "Luck",
+   "Good planning"
+  ],
+  "a": 0,
+  "y": "Being brave means that you might lose."
+ },
+ {
+  "w": "valor",
+  "t": "The medal was given to the nurse for ______, because she had gone back into the burning ward three times.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "subterfuge",
+   "disparity",
+   "valor",
+   "attrition"
+  ],
+  "a": 2,
+  "y": "It took great courage."
+ },
+ {
+  "w": "premeditated",
+  "t": "“That’s murder. That’s <u>premeditated</u>.”",
+  "s": "As used in the text, what does the word “premeditated” most nearly mean?",
+  "o": [
+   "Bad luck",
+   "Planned ahead",
+   "A great honor",
+   "Very unusual"
+  ],
+  "a": 1,
+  "y": "Odin sent somebody down on purpose. You met this one a few stories ago."
+ },
+ {
+  "w": "skirmish",
+  "t": "“Some days it’s only a <u>skirmish</u> by the well. New people should start with those.”",
+  "s": "As used in the text, what does the word “skirmish” most nearly mean?",
+  "o": [
+   "A long wait",
+   "A swimming lesson",
+   "A sad story",
+   "A small fight"
+  ],
+  "a": 3,
+  "y": "“Only” tells you that it’s smaller than a battle. You met this one a few stories ago."
+ }
+];
+const KEY='vocab-valhalla-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','valhalla')}catch(e){}</script>
+</body>
+</html>

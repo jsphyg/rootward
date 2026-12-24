@@ -2,6 +2,7 @@
 id: nm-guest
 title: The riddle contest
 prereqs: [nm-odin]
+story: guest
 big: Odin visits a very wise giant in disguise and wins a deadly quiz with a question only he can answer.
 recap: In the poem Vafthrudnismal, Odin calls himself Gagnrad and trades questions with the giant Vafthrudnir. He wins by asking what Odin whispered to his dead son Baldr.
 check:

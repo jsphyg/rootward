@@ -2,6 +2,7 @@
 id: nm-freyja
 title: Freyja
 prereqs: [nm-vanirwar]
+story: freyja
 big: Freyja is the goddess of love and magic, and also claims half of those who fall in battle.
 recap: Freyja rides in a cart drawn by cats, owns a falcon cloak and the necklace Brisingamen, weeps tears of red gold for her missing husband Od, and knows the magic called seidr.
 check:

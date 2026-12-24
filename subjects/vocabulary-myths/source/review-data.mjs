@@ -1,6 +1,7 @@
-import fs from 'fs';import {W} from './data.js';import {W2} from './data2.js';import {W3} from './data3.js';import {W4} from './data4.js';import {W5} from './data5.js';
-const A={...W,...W2,...W3,...W4,...W5};const lines=JSON.parse(fs.readFileSync('lines.json')),F=Object.fromEntries(fs.readFileSync('review-questions.txt','utf8').trim().split('\n').map(l=>{const[w,t,o,y,x]=l.split('|');return[w,{t,o:o.split(','),y,x}]}));
+import fs from 'fs';import {W} from './data.js';import {W2} from './data2.js';import {W3} from './data3.js';import {W4} from './data4.js';import {W5} from './data5.js';import {W6} from './data6.js';
+const A={...W,...W2,...W3,...W4,...W5,...W6};const lines=JSON.parse(fs.readFileSync('lines.json')),F=Object.fromEntries(fs.readFileSync('review-questions.txt','utf8').trim().split('\n').map(l=>{const[w,t,o,y,x]=l.split('|');return[w,{t,o:o.split(','),y,x}]}));
 const OWN={inadvertent:'And my mother said that it must have been [inadvertent], sir. It was an accident. The boy would never.',incompatible:'The word is [incompatible]. I don’t care for it. It sounds as if somebody must have done something wrong. But I’ve been thinking of the swans and the wolves.',indispensable:'“What’s [indispensable]?” said Idunn. “The apples?” I said no.',moderation:'Rules. One: [moderation]. Not high, not low.',ruse:'“It’s a [ruse], Thor. Nobody laughs at a ruse. They admire it.”',disparage:'She spoke of Leto the way that people [disparage] a neighbor.',exorbitant:'It was so [exorbitant] that at first nobody was even angry. They would have laughed, if he had been laughing.'};Object.assign(OWN,{"dismantle": "We [dismantle] him, and we use every part. Nothing is wasted. It’s respectful.", "encompass": "It should go all the way around the outside. It will [encompass] the land like a ring, and it’ll be too wide for anybody to cross.", "resourceful": "“My cousin says you made us out of maggots.” “We were being [resourceful].”", "calibrate": "We need to [calibrate] them. Every light gets its own road and its own speed, so it’s back where it should be exactly when it should be.", "demarcate": "The border’s [demarcated]. I used white stones, so nobody can say that they didn’t see it.", "fortify": "Wall’s up. I [fortified] the east side twice. I kept thinking about her pointing.", "repercussion": "“Actions have [repercussions],” said Hermes. “Yes,” said Prometheus. “I’d noticed.”", "trajectory": "My [trajectory] is fixed. I go up from the east, over the top and down into the west, and I can’t stop.", "inanimate": "They were [inanimate]. A wave could roll one over, and it would lie the new way up until the next wave.", "solace": "Then he sits down next to you in the dirt. He holds your hand. It’s not much [solace], but it’s all there is."});OWN.anomaly='But the frost has gone on dripping, and it has produced an [anomaly]. It’s a cow. We have checked. There’s no grass.';OWN.harbinger='My mother says that I’m a [harbinger]. She means that when people see me, they know that something terrible is on its way.';delete OWN.disparage;
+Object.assign(OWN,{"attrition": "I went to Odin and explained [attrition] to him. “You wear each other down, a little every day, until one side has nothing left.”", "exhaustive": "The giant’s answers were [exhaustive]. He gave the whole answer, and then he gave the exceptions.", "persuasive": "“I was extremely [persuasive].” “What did he say?” “He said no.” “Then you weren’t.”", "subterfuge": "“Is that what you call subterfuge?” “It’s one kind. The name was [subterfuge], and so was the snake.”", "regimen": "“What’s the daily [regimen]?” “Get up at dawn. Put on your armor. Go out into the yard and kill each other. Lunch.”", "simulate": "“Does it hurt?” “Yes. We used to [simulate] it, with wooden swords. Everybody got lazy.”", "coveted": "“It’s the most [coveted] bench in the nine worlds. Sick men have asked a friend to put a spear in them, so that it would count.”", "complacent": "“Nobody’s killed me since the spring. Do I still have to practice?” “We had somebody who got [complacent] like that.”", "wistful": "I’ve seen [wistful]. It’s what people’s faces do when they’ve more or less got over something.", "impetuous": "And while I was still talking, he took it off and held it out to me. I’ve called him [impetuous] for years, and he’s always laughed.", "renounce": "I [renounce] it here, in front of all of you, so that it has no hold on anybody.", "rudimentary": "Everything is [rudimentary]. There’s a fire in the middle of the floor and a hole in the roof, and the smoke makes up its own mind.", "valor": "“You were hiding behind a cart, and then you ran back for your brother. We were watching. [Valor] isn’t the same as not being scared.”", "hierarchy": "It’s called a [hierarchy]. The girl says that it’s like a ladder, only everybody has to stay on his own rung.", "vulnerable": "“You’ll be standing in front of him, completely [vulnerable], with nothing in your hand.”"});
 export const NEAR=`negligible insignificant superficial tenuous
 inexplicable inconceivable preposterous incongruous
 tenacious resolve
@@ -118,7 +119,53 @@ elude evade outstrip thwart evasive
 impending imminent ominous inevitable
 harbinger predecessor
 excruciating arduous formidable
-distinctive incongruous`.split('\n').map(l=>l.split(' '));
+distinctive incongruous
+reciprocal equitable
+ratify stipulate
+accommodate indulge placate reconcile
+infiltrate sabotage permeate
+erudite sophisticated ingenious eloquent adept
+premeditated contrived meticulous
+callous vindictive misanthropic indifferent aloof
+disseminate divulge perpetuate
+extort coerce exploit
+covert clandestine discreet latent evasive
+persuasive eloquent plausible
+subterfuge ruse illusion loophole sabotage
+abscond elude evade
+monopolize exploit withhold
+profound intricate excruciating
+intangible tenuous latent
+discerning adept meticulous prudent
+irreversible irrevocable inevitable perpetual
+solemn ominous
+austere frugal desolate
+ordeal affliction cataclysm
+transcend outstrip elude
+arcane esoteric inexplicable ambiguous intricate
+decipher scrutinize
+stoic reticent resilient aloof tenacious indifferent composure
+allude evoke divulge surmise
+exhaustive meticulous
+rhetorical figurative
+confound stymie thwart
+surmise speculate
+valor resolve
+complacent oblivious
+simulate mimic feign fabricate
+flamboyant ostentatious exuberant opulent ornamental
+wistful inconsolable
+indifferent impartial impervious oblivious
+infatuated gullible
+impetuous spontaneous audacious abrupt volatile
+languish diminish
+renounce relinquish rescind recant renege concede
+vulnerable precarious gullible
+shortsighted oblivious impetuous
+rudimentary superficial primordial
+egalitarian equitable impartial
+lineage progeny predecessor
+acute excruciating`.split('\n').map(l=>l.split(' '));
 export const D=lines.map(({w,id,l})=>{l=(OWN[w]?.replace('[','\u0001').replace(']','\u0002'))??l.replace(/^(Kleo|Dromas): /,'').replace(/^[A-Z’]+: /,'').replace(/^\([^)]*\) /,'');
  l=l.replace(/ ?(Kleo|Dromas|LOKI|THOR|THRYM|SISTER): /g,' ');
  if(l.indexOf('”')>=0&&(l.indexOf('“')<0||l.indexOf('”')<l.indexOf('“')))l='“'+l;if(l.lastIndexOf('“')>l.lastIndexOf('”'))l+='”';

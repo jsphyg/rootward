@@ -2,6 +2,7 @@
 id: nm-hang
 title: Nine nights on the tree
 prereqs: [nm-eye]
+story: hang
 big: Odin hung on a windy tree for nine nights to win the secret of the runes.
 recap: In the poem Havamal, Odin hangs wounded by a spear for nine nights without food or drink, offered to himself. At the end he sees the runes and takes them up.
 check:

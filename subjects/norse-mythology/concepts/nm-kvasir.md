@@ -2,6 +2,7 @@
 id: nm-kvasir
 title: The wisest man and a terrible recipe
 prereqs: [nm-vanirwar]
+story: kvasir
 big: A wise being named Kvasir was killed and his blood was brewed into the mead of poetry.
 recap: To seal their peace the gods all spat into a vat, and from it they made Kvasir. Two dwarfs killed him and mixed his blood with honey. The giant Suttung later took this mead.
 check:

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Handsome One · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of the first war. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A bearded head on a shelf between a lit lamp and a bowl of apples, wrapped in green herbs, looking out of a window at night"><rect width="1000" height="430" fill="#33221a"/><path d="M0 0H1000V356H0Z" fill="#3b281d"/><g stroke="#33221a" stroke-width="4"><path d="M0 70H1000"/><path d="M0 146H1000"/><path d="M0 222H1000"/><path d="M0 298H1000"/></g>
+ <path d="M700 40h210v236H700z" fill="#1a2036"/><g transform="translate(700 40)"><circle cx="5" cy="8" r="1.4" fill="#f4e7b8"/><circle cx="72" cy="49" r="1.9" fill="#f4e7b8"/><circle cx="139" cy="90" r="2.4" fill="#f4e7b8"/><circle cx="6" cy="131" r="1.4" fill="#f4e7b8"/><circle cx="73" cy="22" r="1.9" fill="#f4e7b8"/><circle cx="140" cy="63" r="2.4" fill="#f4e7b8"/><circle cx="7" cy="104" r="1.4" fill="#f4e7b8"/><circle cx="74" cy="145" r="1.9" fill="#f4e7b8"/><circle cx="141" cy="36" r="2.4" fill="#f4e7b8"/><circle cx="8" cy="77" r="1.4" fill="#f4e7b8"/><circle cx="75" cy="118" r="1.9" fill="#f4e7b8"/><circle cx="142" cy="9" r="2.4" fill="#f4e7b8"/><circle cx="9" cy="50" r="1.4" fill="#f4e7b8"/><circle cx="76" cy="91" r="1.9" fill="#f4e7b8"/><circle cx="143" cy="132" r="2.4" fill="#f4e7b8"/><circle cx="10" cy="23" r="1.4" fill="#f4e7b8"/><path d="M0 190q60-46 110-10t100-20v76H0z" fill="#0f1322"/></g><path d="M700 40h210v236H700zM805 40v236M700 158h210" fill="none" stroke="#7c5233" stroke-width="13"/>
+ <path d="M0 356H1000V384H0Z" fill="#8a5a38"/><path d="M0 384H1000V430H0Z" fill="#241811"/><path d="M0 356H1000V362H0Z" fill="#a87247"/>
+ <circle cx="236" cy="254" r="130" fill="#f6b04a" opacity=".13"/><circle cx="236" cy="254" r="70" fill="#f6b04a" opacity=".16"/><path d="M196 356h80l-10-22h-60z" fill="#b98a4a"/><path d="M206 334h60l10-74q-40-22-80 0z" fill="#fff1b8" opacity=".75"/><path d="M236 326q24-30 0-66q-24 36 0 66z" fill="#eda25e"/><path d="M236 322q11-16 0-36q-11 20 0 36z" fill="#fff1b8"/><path d="M200 262q36-26 72 0l-10-22h-52z" fill="#b98a4a"/><path d="M236 240v-14" stroke="#b98a4a" stroke-width="7"/>
+ <path d="M420 250q-30 80 26 104h108q56-24 26-104z" fill="#cfcabd"/><path d="M430 178q0-82 72-82t72 82q4 62-14 96-24 40-58 40t-58-40q-18-34-14-96z" fill="#d6a37c"/><path d="M428 210q-22-122 74-124 96 2 74 124-4-54-30-78-46 18-88 0-26 24-30 78z" fill="#e8e2d2"/><path d="M434 236q8 100 68 106 60-6 68-106-14 26-42 30-26-14-52 0-28-4-42-30z" fill="#e8e2d2"/>
+ <path d="M452 186q18-13 36 0M516 186q18-13 36 0" stroke="#b9b2a0" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M455 206q16-13 32 0-16 11-32 0zM519 206q16-13 32 0-16 11-32 0z" fill="#fff8e2"/><circle cx="477" cy="205" r="6" fill="#241811"/><circle cx="541" cy="205" r="6" fill="#241811"/><path d="M501 206q-9 30-6 38 8 6 16 0" stroke="#a8764f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M482 270q22 8 42-4" stroke="#8a4a35" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="408" cy="346" rx="19" ry="8" fill="#7fb07a" transform="rotate(-60 408 346)"/><ellipse cx="409" cy="342" rx="19" ry="8" fill="#55946d" transform="rotate(-13 409 342)"/><ellipse cx="410" cy="338" rx="19" ry="8" fill="#7fb07a" transform="rotate(34 410 338)"/><ellipse cx="413" cy="349" rx="19" ry="8" fill="#55946d" transform="rotate(-39 413 349)"/><ellipse cx="417" cy="344" rx="19" ry="8" fill="#7fb07a" transform="rotate(8 417 344)"/><ellipse cx="421" cy="340" rx="19" ry="8" fill="#55946d" transform="rotate(55 421 340)"/><ellipse cx="427" cy="351" rx="19" ry="8" fill="#7fb07a" transform="rotate(-18 427 351)"/><ellipse cx="433" cy="347" rx="19" ry="8" fill="#55946d" transform="rotate(29 433 347)"/><ellipse cx="440" cy="342" rx="19" ry="8" fill="#7fb07a" transform="rotate(-44 440 342)"/><ellipse cx="448" cy="353" rx="19" ry="8" fill="#55946d" transform="rotate(3 448 353)"/><ellipse cx="457" cy="348" rx="19" ry="8" fill="#7fb07a" transform="rotate(50 457 348)"/><ellipse cx="466" cy="343" rx="19" ry="8" fill="#55946d" transform="rotate(-23 466 343)"/><ellipse cx="475" cy="354" rx="19" ry="8" fill="#7fb07a" transform="rotate(24 475 354)"/><ellipse cx="485" cy="349" rx="19" ry="8" fill="#55946d" transform="rotate(-49 485 349)"/><ellipse cx="495" cy="344" rx="19" ry="8" fill="#7fb07a" transform="rotate(-2 495 344)"/><ellipse cx="505" cy="354" rx="19" ry="8" fill="#55946d" transform="rotate(45 505 354)"/><ellipse cx="515" cy="349" rx="19" ry="8" fill="#7fb07a" transform="rotate(-28 515 349)"/><ellipse cx="525" cy="344" rx="19" ry="8" fill="#55946d" transform="rotate(19 525 344)"/><ellipse cx="534" cy="353" rx="19" ry="8" fill="#7fb07a" transform="rotate(-54 534 353)"/><ellipse cx="543" cy="348" rx="19" ry="8" fill="#55946d" transform="rotate(-7 543 348)"/><ellipse cx="552" cy="343" rx="19" ry="8" fill="#7fb07a" transform="rotate(40 552 343)"/><ellipse cx="560" cy="352" rx="19" ry="8" fill="#55946d" transform="rotate(-33 560 352)"/><ellipse cx="567" cy="347" rx="19" ry="8" fill="#7fb07a" transform="rotate(14 567 347)"/><ellipse cx="573" cy="341" rx="19" ry="8" fill="#55946d" transform="rotate(-59 573 341)"/><ellipse cx="579" cy="350" rx="19" ry="8" fill="#7fb07a" transform="rotate(-12 579 350)"/><ellipse cx="583" cy="344" rx="19" ry="8" fill="#55946d" transform="rotate(35 583 344)"/><ellipse cx="587" cy="339" rx="19" ry="8" fill="#7fb07a" transform="rotate(-38 587 339)"/><ellipse cx="590" cy="348" rx="19" ry="8" fill="#55946d" transform="rotate(9 590 348)"/><ellipse cx="591" cy="342" rx="19" ry="8" fill="#7fb07a" transform="rotate(56 591 342)"/><ellipse cx="592" cy="336" rx="19" ry="8" fill="#55946d" transform="rotate(-17 592 336)"/>
+ <g><circle cx="664" cy="318" r="19" fill="#c8471f"/><circle cx="700" cy="314" r="20" fill="#d9622f"/><circle cx="736" cy="319" r="19" fill="#c8471f"/><circle cx="682" cy="300" r="18" fill="#e07a3a"/><circle cx="719" cy="299" r="18" fill="#c8471f"/><path d="M682 283q2-9 9-11M719 282q2-9 9-11" stroke="#4a2a1c" stroke-width="4" fill="none"/><path d="M628 320h144q-10 36-46 36h-52q-36 0-46-36z" fill="#86c9bd"/><path d="M628 320h144l-3 9H631z" fill="#a9ddd3"/></g></svg>
+<figcaption>They bring him fresh herbs.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 42 of 51, the Norse myth of the first war</p>
+<h1>The Handsome One</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="sunmoon.html">Story 41: Closer</a><a href="kvasir.html">Story 43: We Regret to Inform You</a></nav>
+<article id="story">
+<p>People are very polite to me now. They bring me fresh herbs. They talk louder than they need to, as if the trouble were my ears.</p>
+<p>I’m a head. I’d like to get that out of the way. I live on a shelf in Odin’s hall, between a lamp and a bowl of apples. I’m the wisest person you’ll ever meet, and I can’t scratch my own nose. You’ll want to know how it happened. It happened because of a very good-looking man.</p>
+<h3>The war</h3>
+<p>There used to be two families of gods, and each had a <button class="term" data-w="grievance">grievance</button> against the other. Ours, the Aesir, had taken against a visitor of theirs and thrown her on the fire. We did it three times, and three times she walked out again looking cross. Theirs, the Vanir, wanted us to pay for it. Odin threw his spear over the top of their army, which is how he says hello, and that was the first war there ever was.</p>
+<p>Nobody knew how to have one. They knocked down our wall with magic. We burned their barley. There’d be a <button class="term" data-w="skirmish">skirmish</button> on Monday in somebody’s bean field, forty men on each side and a great deal of shouting, and on Wednesday there’d be another <button class="term" data-w="skirmish">skirmish</button> in the same field, with fewer men and no beans.</p>
+<p>After some years of this, I went to Odin and explained <button class="term" data-w="attrition">attrition</button> to him.</p>
+<p>“Nobody wins,” I said. “You wear each other down, a little every day, until one side has nothing left.”</p>
+<p>“Which side?” he said.</p>
+<p>“It’s going to be close,” I said.</p>
+<p>Neither side could <button class="term" data-w="prevail">prevail</button>. So in the end they did something that nobody had ever tried. They sat down.</p>
+<h3>The deal</h3>
+<p>It had to be <button class="term" data-w="reciprocal">reciprocal</button>. That was my word, and I was proud of it. Whatever one side gave, the other side gave back. They’d send some of their best people to live with us forever, and we’d send some of ours to live with them. Nobody burns down a house with his own uncle in it.</p>
+<p>They sent us Njord, who could calm the sea, and his son Freyr, who made things grow. They were magnificent. We had strawberries in March.</p>
+<p>Then it was our turn.</p>
+<p>“We’re sending Hoenir,” said Odin.</p>
+<p>I looked at Hoenir. Everybody always looked at Hoenir. He was tall, with long legs and a jaw, and he had a way of gazing at the horizon as if the horizon had asked him for advice. He looked more like a king than any king I’ve ever met.</p>
+<p>“He’s an idiot,” I said.</p>
+<p>“Yes,” said Odin. “That’s why you’re going with him.”</p>
+<p>Both sides met to <button class="term" data-w="ratify">ratify</button> the peace. They all spat in a tub, one after another, with great dignity. That was how you <button class="term" data-w="ratify">ratified</button> a thing before there was ink. What they did with the tub afterward is a different story, and a nastier one.</p>
+<h3>The ear</h3>
+<p>For a year it went beautifully. The Vanir made Hoenir a chief the moment they saw him. People came from three valleys away to bring him their quarrels. He would sit in the big chair, with the light on his face, and I would stand at his left shoulder and talk without moving my lips.</p>
+<p>“Two brothers, one farm,” I’d murmur. “Ask which of them has been feeding the cows.”</p>
+<p>“Which of you,” Hoenir would say, in that voice, “has been feeding the cows?”</p>
+<p>And the whole hall would sigh.</p>
+<p>I won’t pretend that I minded. I’d been clever for a thousand years, and people had always listened to me as if they were waiting for the rain to stop. When the same words came out of Hoenir, they wrote them down. So we <button class="term" data-w="accommodate">accommodated</button> each other. I did the thinking, and he did the sitting.</p>
+<p>Then I caught a cold.</p>
+<p>It was only four days. On the first, a woman came to court about a boundary stone. Hoenir looked to his left. Then he looked at the horizon.</p>
+<p>“Let others decide,” he said.</p>
+<p>They thought that he was being modest. On the second day there was a matter of some poisoned goats.</p>
+<p>“Let others decide,” said Hoenir.</p>
+<p>On the third day a small boy asked him whether it was going to rain.</p>
+<p>By the fourth day nobody was sighing.</p>
+<h3>What they worked out</h3>
+<p>I got up too soon. I walked into the hall with a scarf around my neck, which seems funny now, and it was quiet in the wrong way.</p>
+<p>The Vanir aren’t stupid. They’d gone back over it. They had given up a god of the sea and a god of the harvest, and what they’d been given was a jaw. And if the jaw couldn’t think, then who had been running their country for a year?</p>
+<p>“A small man that nobody looks at,” said their captain, “who whispers.”</p>
+<p>“I can explain that,” I said.</p>
+<p>“You were sent to <button class="term" data-w="infiltrate">infiltrate</button> us.”</p>
+<p>“I was sent to help him! If I’d wanted to <button class="term" data-w="infiltrate">infiltrate</button> you, I’d hardly have come with <em>him</em>. Everybody looks at him.”</p>
+<p>“Yes,” she said. “That’s what he’s for.”</p>
+<p>It was a very good point. I remember being annoyed that I hadn’t made it.</p>
+<p>So I told them the truth. I said that Odin had known what Hoenir was, and I had known it too, and we’d both thought that it was rather funny. That was the wise thing to do. People will nearly always forgive the truth if you give it to them early enough. A year is not early enough.</p>
+<p>“They took us for <button class="term" data-w="gullible">gullible</button> farmers,” said somebody at the back.</p>
+<p>“What does the treaty say about this?” said the captain.</p>
+<p>“It’s <button class="term" data-w="reciprocal">reciprocal</button>,” I said. “I wrote it myself. If one side cheats the other, then the other side may...”</p>
+<p>And I stopped, because I’d seen where the sentence was going.</p>
+<p>She turned to Hoenir. He was still in the big chair. I looked at him and he looked at me, and I’d like you to know that he wanted to say something. I could see him hunting for it. But I had been in his ear for a year. Every word he’d ever said in that hall was mine, and when he needed one of his own, there was nothing there.</p>
+<p>“Let others decide,” he said.</p>
+<p>So they did.</p>
+<h3>The shelf</h3>
+<p>They sent my head home in a bag, and they kept the peace. I’ve always admired that. They’d had their fill of <button class="term" data-w="attrition">attrition</button>, and so had we, so nobody on either side ever mentioned it.</p>
+<p>Odin took me out of the bag. He packed me in herbs, so that I wouldn’t spoil, and he sang over me for a night and a day. It was an old song with a great many verses. In the end I opened my eyes, because it was the only way to make him stop.</p>
+<p>He’s never said that he’s sorry. What he does is ask me things. He comes in every evening and turns me to face the window, to <button class="term" data-w="accommodate">accommodate</button> me, since he knows that I like the view. Then he sits down and says, “What should I do about the wolf?” And I tell him, and he listens. He’s the only one who ever did that without needing a handsome man to say it for me.</p>
+<p>Hoenir’s still over there. They let him keep the chair. I hear that he’s very much loved, and has never once decided anything, and that the country runs well.</p>
+<p>Last night I asked Odin whether he’d known what would happen to me when he sent me. He knows a good many things. He looked out at the dark for some time, and then he asked me about the wolf.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li aria-current="page">The Handsome One<small>you are here</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The war, the swap, handsome Hoenir who says “let others decide,” the beheading, and Odin’s herbs and songs come from the <em>Ynglinga Saga</em>, written in Iceland in the 1200s. The poem <em>Voluspa</em> has the woman who is burned three times and lives, and the spear thrown over the army. In the saga she isn’t mentioned, and the peace also trades away Kvasir, who has the next story.</p>
+<p class="note">Made up here: the beans, the cold in the head, the captain, and everything the head thinks about it. In the old story the head gives good advice and never complains.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "skirmish": [ "SKUR-mish", "noun", "A small, short fight, often part of a bigger war.", [ "Forty men a side, in a bean field.", "The same small fight, two days later." ], "From an old word for defending. <em>Scrimmage</em> is a relative."
+ ],
+ "attrition": [ "uh-TRISH-un", "noun", "A slow wearing down, a little at a time, until there is almost nothing left.", [ "He explains it to Odin: you wear each other down.", "Nobody wanted more of that slow wearing down." ], "From Latin for rubbing against something."
+ ],
+ "reciprocal": [ "rih-SIP-ruh-kul", "adjective", "Done or given by both sides, each to the other.", [ "Whatever one side gave, the other gave back.", "If one side cheats, the other may do the same." ], "From Latin for going back and forth. When you <em>reciprocate</em>, you do the same in return."
+ ],
+ "ratify": [ "RAT-ih-fy", "verb", "To make an agreement official by formally approving it.", [ "They met to make the peace official.", "Spitting in a tub was how you signed." ], "From Latin <em>ratus</em>, settled. A treaty means nothing until it is ratified."
+ ],
+ "accommodate": [ "uh-KOM-uh-dayt", "verb", "To make room for somebody, or to change something to suit them.", [ "Each of them made room for what the other couldn’t do.", "He’s turned to face the view that he likes." ], "Two <em>c</em>’s and two <em>m</em>’s. The word makes room for everybody."
+ ],
+ "infiltrate": [ "IN-fil-trayt", "verb", "To get inside a group or a place secretly, a little at a time.", [ "She thinks that he was sent in as a spy.", "He says that a spy wouldn’t bring Hoenir." ], "Think of water going through a <em>filter</em>."
+ ],
+ "grievance": [ "GREE-vuns", "noun", "A complaint about being treated unfairly, or the wrong itself.", [ "Each side thought the other had wronged it." ], "A cousin of <em>grief</em> and <em>grave</em>. Something weighs on you."
+ ],
+ "prevail": [ "prih-VAYL", "verb", "To win in the end, or to be the stronger.", [ "Neither side could win." ], "From Latin <em>valere</em>, to be strong, as in <em>valiant</em>."
+ ],
+ "gullible": [ "GUL-uh-bul", "adjective", "Too ready to believe things, so easily tricked.", [ "They think that Odin took them for easy fools." ], "To <em>gull</em> somebody is an old word for fooling them."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"grievance":"Nine Nights and Nine Nights","prevail":"Ten Years on the Plain","gullible":"If the Baby Cries, Make a Louder Noise"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "attrition",
+  "t": "“Nobody wins,” I said. “You wear each other down, a little every day, until one side has nothing left.”<br>The narrator is explaining ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "sanctuary",
+   "attrition",
+   "subterfuge",
+   "consensus"
+  ],
+  "a": 1,
+  "y": "Wearing down, little by little, is what the word means."
+ },
+ {
+  "w": "reciprocal",
+  "t": "“It’s <u>reciprocal</u>,” I said. “I wrote it myself. If one side cheats the other, then the other side may...”",
+  "s": "As used in the text, what does the word “reciprocal” most nearly mean?",
+  "o": [
+   "Easy to break",
+   "Kept secret from the gods",
+   "Written in ink",
+   "Working the same way in both directions"
+  ],
+  "a": 3,
+  "y": "Whatever one side does, the other side can do back."
+ },
+ {
+  "w": "ratify",
+  "t": "The two countries agreed on the wording in March, but the treaty had no force until both parliaments voted to ______ it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "ratify",
+   "recant",
+   "monopolize",
+   "infiltrate"
+  ],
+  "a": 0,
+  "y": "They made it official by approving it."
+ },
+ {
+  "w": "skirmish",
+  "t": "There were no great battles that year. There was only an occasional ______ on the border, when two patrols ran into each other in the fog.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "regimen",
+   "lineage",
+   "skirmish",
+   "ultimatum"
+  ],
+  "a": 2,
+  "y": "It’s small and short, and the passage tells you there were no big ones."
+ },
+ {
+  "w": "infiltrate",
+  "t": "“You were sent to <u>infiltrate</u> us.”",
+  "s": "As used in the text, what does the word “infiltrate” most nearly mean?",
+  "o": [
+   "Teach a lesson to",
+   "Ask for help from",
+   "Make peace with",
+   "Get inside secretly"
+  ],
+  "a": 3,
+  "y": "She has just worked out who was whispering in the chair."
+ },
+ {
+  "w": "accommodate",
+  "t": "The old theater added a ramp and took out one row of seats to ______ people who use wheelchairs.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "accommodate",
+   "elude",
+   "extort",
+   "disparage"
+  ],
+  "a": 0,
+  "y": "It changed itself to make room for them."
+ },
+ {
+  "w": "prevail",
+  "t": "Neither side could <u>prevail</u>. So in the end they did something that nobody had ever tried.",
+  "s": "As used in the text, what does the word “prevail” most nearly mean?",
+  "o": [
+   "Begin",
+   "Rest",
+   "Win",
+   "Apologize"
+  ],
+  "a": 2,
+  "y": "They had been fighting for years, and nobody had won. This word came from an earlier story."
+ },
+ {
+  "w": "gullible",
+  "t": "“They took us for <u>gullible</u> farmers,” said somebody at the back.",
+  "s": "As used in the text, what does the word “gullible” most nearly mean?",
+  "o": [
+   "Very rich",
+   "Easily fooled",
+   "Badly dressed",
+   "Hard to please"
+  ],
+  "a": 1,
+  "y": "They were sent a jaw, and for a year they believed in it. This word came from an earlier story."
+ }
+];
+const KEY='vocab-vanirwar-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','vanirwar')}catch(e){}</script>
+</body>
+</html>

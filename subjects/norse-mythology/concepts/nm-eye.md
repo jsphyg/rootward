@@ -2,6 +2,7 @@
 id: nm-eye
 title: An eye for a drink
 prereqs: [nm-odin]
+story: eye
 big: Odin gave one of his eyes for a drink from the well of wisdom.
 recap: Mimir guards a well full of wisdom under one root of the world tree. Odin asked for a drink, and the price was an eye, which now lies in the well.
 check:

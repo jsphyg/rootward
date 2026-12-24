@@ -2,6 +2,7 @@
 id: nm-mead
 title: Odin steals the mead
 prereqs: [nm-kvasir]
+story: mead
 big: Odin used disguise, tricks and a pair of eagle wings to steal the mead of poetry.
 recap: Odin worked for Suttung's brother under a false name, slipped into the mountain as a snake, spent three nights with Gunnlod and drank all the mead in three gulps. He flew home as an eagle.
 check:

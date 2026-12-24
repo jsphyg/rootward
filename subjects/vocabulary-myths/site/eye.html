@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Depth · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Odin’s eye. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A stone well under huge roots in the dark, with one pale eye shining at the bottom of the water"><rect width="1000" height="430" fill="#141a22"/><circle cx="500" cy="300" r="330" fill="#234c5a" opacity=".28"/><path d="M0 60C160 60 220 130 330 150S420 120 452 176" stroke="#4a3324" stroke-width="46" fill="none" stroke-linecap="round"/><path d="M0 60C160 60 220 130 330 150S420 120 452 176" stroke="#6b4a33" stroke-width="16.099999999999998" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M1000 40C860 60 780 150 690 150S590 130 556 178" stroke="#4a3324" stroke-width="50" fill="none" stroke-linecap="round"/><path d="M1000 40C860 60 780 150 690 150S590 130 556 178" stroke="#6b4a33" stroke-width="17.5" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M300 0C330 70 390 70 430 130" stroke="#4a3324" stroke-width="34" fill="none" stroke-linecap="round"/><path d="M300 0C330 70 390 70 430 130" stroke="#6b4a33" stroke-width="11.899999999999999" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M700 0C680 60 620 70 590 128" stroke="#4a3324" stroke-width="36" fill="none" stroke-linecap="round"/><path d="M700 0C680 60 620 70 590 128" stroke="#6b4a33" stroke-width="12.6" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M500 0C520 50 480 80 500 124" stroke="#4a3324" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M500 0C520 50 480 80 500 124" stroke="#6b4a33" stroke-width="9.1" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M0 210C90 190 190 210 260 260" stroke="#4a3324" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M0 210C90 190 190 210 260 260" stroke="#6b4a33" stroke-width="10.5" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M1000 200C900 190 830 220 756 262" stroke="#4a3324" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M1000 200C900 190 830 220 756 262" stroke="#6b4a33" stroke-width="10.5" fill="none" stroke-linecap="round" transform="translate(-4 -5)"/><path d="M0 330Q240 290 500 330T1000 320V430H0Z" fill="#1c2a2c"/><ellipse cx="500" cy="304" rx="214" ry="90" fill="#0c1a24"/><ellipse cx="500" cy="310" rx="180" ry="70" fill="#123646"/><ellipse cx="500" cy="314" rx="140" ry="50" fill="#1d566a"/><ellipse cx="500" cy="316" rx="100" ry="33" fill="#2f7f92"/>
+ <path d="M424 316q76-58 152 0-76 54-152 0z" fill="#fff8e2"/><circle cx="500" cy="315" r="27" fill="#5a8fb0"/><circle cx="500" cy="315" r="27" fill="none" stroke="#2b4f68" stroke-width="5"/><circle cx="500" cy="315" r="12" fill="#0c1016"/><circle cx="509" cy="305" r="6" fill="#fff"/><g fill="none" stroke="#86c9bd" stroke-width="3" opacity=".55"><ellipse cx="500" cy="312" rx="122" ry="44"/><ellipse cx="500" cy="310" rx="164" ry="62"/></g><ellipse cx="714" cy="304" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="705" cy="329" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="680" cy="353" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="640" cy="372" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="589" cy="386" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="530" cy="393" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="470" cy="393" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="411" cy="386" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="360" cy="372" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="320" cy="353" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="295" cy="329" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="286" cy="304" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="295" cy="279" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="320" cy="255" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="360" cy="236" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="411" cy="222" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="470" cy="215" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="530" cy="215" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="589" cy="222" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/><ellipse cx="640" cy="236" rx="36" ry="22" fill="#7b8685" stroke="#33404a" stroke-width="4"/><ellipse cx="680" cy="255" rx="36" ry="22" fill="#a3adab" stroke="#33404a" stroke-width="4"/><ellipse cx="705" cy="279" rx="36" ry="22" fill="#8f9a99" stroke="#33404a" stroke-width="4"/>
+ <g><path d="M784 330h64l-8 62h-48z" fill="#8a5a38"/><path d="M788 346h56M790 372h52" stroke="#4a3324" stroke-width="5"/><ellipse cx="816" cy="330" rx="32" ry="8" fill="#1d566a"/><path d="M784 330q32-60 64 0" stroke="#b9a988" stroke-width="5" fill="none"/></g><g transform="translate(196 356)"><path d="M0 0C30 40 80 30 98-18 82 4 50 6 34-16Z" fill="#e8dcc0"/><ellipse cx="17" cy="-8" rx="19" ry="8" transform="rotate(-26 17 -8)" fill="#b98a4a"/></g></svg>
+<figcaption>It was at the bottom of the well, looking up.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 45 of 51, the Norse myth of Odin’s eye</p>
+<h1>Depth</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. One older word comes back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="mead.html">Story 44: Expenses</a><a href="hang.html">Story 46: Myself, to Myself</a></nav>
+<article id="story">
+<p>The well was at the bottom of the longest root of the great tree, in the country where the frost used to be, and it took Odin most of a year to walk there.</p>
+<p>He had thought that there would be more to see. There was a ring of gray stones, with a bucket. A very old man was sitting beside it with a drinking horn on his knee.</p>
+<p>“You’ll be wanting a drink,” said the old man.</p>
+<p>“They tell me that it’s wisdom.”</p>
+<p>“It’s water,” said the old man. “But it’s been down there since before anything happened, so everything that’s happened has run into it.” He moved over to make room. His name was Mimir. He drank from the well every morning, and he had never found anybody to talk to about it. “What have you brought?”</p>
+<p>Odin had brought a good deal. He took off his gold arm ring, the one that drops eight more just like it every ninth night, and laid it on the stones.</p>
+<p>“You’ll have another by next week,” said Mimir.</p>
+<p>He laid down his spear, which never misses.</p>
+<p>“The dwarfs would make you a new one.”</p>
+<p>He offered him a hall in Asgard, with a silver roof, and a chair beside his own.</p>
+<p>“I have a chair,” said Mimir. It was a stump.</p>
+<p>“Then name the price.”</p>
+<p>“I don’t set it,” said Mimir. “It’s only that it has to be fair. If you drink this, you’ll know things, and you can’t ever stop knowing them. It’s <button class="term" data-w="irreversible">irreversible</button>. It wouldn’t be right to let you pay with something that you could get back.”</p>
+<p>A long way off, in the dark, a drop fell.</p>
+<p>“I have sons,” said Odin.</p>
+<p>“Those aren’t yours,” said Mimir, quite sharply. “Try again.”</p>
+<h3>The rest of the day</h3>
+<p>So Odin sat on the edge of the well and thought, and the old man mended the bucket rope and didn’t hurry him.</p>
+<p>He was proud of being <button class="term" data-w="discerning">discerning</button>. He could look at a sword and tell you who had made it. He could look at a man across a field and tell you whether he was lying. He could tell good cloth from bad, and a true friend from a hungry one, and he had never once been wrong about a horse. He asked himself how he did it. What did he have that was truly <button class="term" data-w="indispensable">indispensable</button>? He thought about that for some time.</p>
+<p>“Oh,” he said.</p>
+<p>“Yes,” said Mimir. “I’m afraid so.”</p>
+<p>“Does it have to be that?”</p>
+<p>“You’ve come here to learn to see,” said Mimir. “What else would it be?”</p>
+<p>He had expected something <button class="term" data-w="solemn">solemn</button>. He’d thought that there might be words to say, or a knife with a name. Mimir asked him whether he was left-handed or right-handed. Then he gave him a clean cloth to hold.</p>
+<p>It didn’t take long. There was a small sound, like a stone going into water. After that it was at the bottom of the well, looking up.</p>
+<h3>The drink</h3>
+<p>Mimir filled the horn to the brim. He put it into Odin’s hands, and folded his fingers around it, and waited until he was sure that he had hold of it.</p>
+<p>Odin drank all of it.</p>
+<p>It was very cold, and it tasted of stones. At first that was all. Then the drop fell again, a long way off, and he found that he knew where it had come from. It had been rain, once. He knew what year it had fallen, and on whose roof. He knew the name of the old man’s mother. He knew what the tree had been before it was a tree. It wasn’t like being told. It was like walking through your own house in the dark with one hand on the wall.</p>
+<p>He saw all the <button class="term" data-w="intangible">intangible</button> things, as plainly as if they were tables. He could see a promise. He could see a grudge, and the exact shape of the reason why two old friends didn’t speak. He could see that these were what held everything up, and that walls and swords only stood where they were allowed to. He understood why the giants hated him. In their place, he’d have hated him too.</p>
+<p>“Is it what you wanted?” said Mimir.</p>
+<p>“It’s all joined together,” said Odin.</p>
+<p>Then he looked the other way, forward, which was the way he’d come for.</p>
+<p>He saw a crowd in a bright yard, and everybody was laughing. He saw a blind man with his arm drawn back. In the middle there was a young man whom he knew, and he was laughing too, with his arms held out wide, as if nothing in the world could hurt him. He saw what came after that. He saw the wolf.</p>
+<p>He bent over the stones. Mimir took the horn from him so that it wouldn’t fall.</p>
+<p>“How do I stop it?” said Odin.</p>
+<p>“You asked me to let you <em>know</em>,” said Mimir. He said it kindly. “The other thing is a different well. I’ve looked for it all my life.”</p>
+<h3>The way home</h3>
+<p>It took him most of a year to walk back.</p>
+<p>He’d thought that he would feel taller. He had gone down there as a man who wanted to know everything, and he was coming home as a man who did, and what he mostly felt was tired. When he passed people on the road, he knew how it would come out for them. He learned to talk about the weather.</p>
+<p>There was one thing that the water hadn’t told him, or else he hadn’t thought to look. If you have only one eye, you can’t tell how far away anything is. He put his foot down on steps that weren’t there. He reached out for a gate, and his hand closed on the air in front of it. He had the most <button class="term" data-w="profound">profound</button> mind in the nine worlds. It went down past the roots of everything. And he walked into a cow.</p>
+<p>His wife was standing at the door.</p>
+<p>Frigg looked at his face for a long moment. She didn’t ask him what he’d paid, because she could see that. She didn’t ask what he’d bought. She took his cloak, and sat him down, and put some bread in front of him, and she poured him a cup of wine.</p>
+<p>“Will you tell me about it?” she said.</p>
+<p>He thought of the bright yard, and the young man with his arms held out. He was her son too.</p>
+<p>“No,” he said.</p>
+<p>“No,” said Frigg. “All right.”</p>
+<p>She said it so evenly that he turned his head to look at her, with all that he had left to look with. It wasn’t <button class="term" data-w="intangible">intangible</button> at all, once you knew how to see it. It was sitting on her like a sack of wet sand. She knew. She’d always known, without any well, and she had never told a soul. She had carried it by herself, year after year, at this table, and passed him the salt.</p>
+<p>He had been married to her all that time. He had thought of himself as <button class="term" data-w="discerning">discerning</button>.</p>
+<p>He couldn’t think of a single thing to say that was <button class="term" data-w="solemn">solemn</button> enough, or <button class="term" data-w="profound">profound</button> enough, and it was too late to un-know it. That was <button class="term" data-w="irreversible">irreversible</button> too. So he put out his hand for the cup, and he missed it.</p>
+<p>She moved it an inch to the left. After that, she always did.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li aria-current="page">Depth<small>you are here</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The well, its keeper Mimir, the morning drink and the eye left in the water are in the <em>Prose Edda</em> and the poem <em>Voluspa</em>. Neither one describes the bargaining, or says which eye. That Frigg knows everybody’s fate and never tells is in the poem <em>Lokasenna</em>. The young man in the yard is their son Baldr, who has a story later on.</p>
+<p class="note">Made up here: the offers, the conversation, what Odin sees, and the walk home. If you want to know how he felt, close one eye and try to touch two fingertips together. In the first story of this set Mimir is a head on a shelf. The old sources never explain how he can be both.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "irreversible": [ "ir-ih-VUR-suh-bul", "adjective", "Impossible to undo.", [ "Once you know a thing, you can’t stop knowing it.", "Seeing her face is one more thing he can’t undo." ], "You can’t put it in <em>reverse</em>."
+ ],
+ "discerning": [ "dih-SUR-ning", "adjective", "Good at seeing small differences and judging what is good or true.", [ "He was good at judging swords, men and horses.", "He’d never noticed what his own wife was carrying." ], "To <em>discern</em> something is to make it out."
+ ],
+ "solemn": [ "SOL-um", "adjective", "Very serious and formal.", [ "He thought that there would be a ceremony.", "No words seem serious enough." ], "You don’t say the <em>n</em>. You do in <em>solemnity</em>."
+ ],
+ "intangible": [ "in-TAN-juh-bul", "adjective", "Real, but impossible to touch.", [ "A promise and a grudge can’t be touched.", "He can see her grief as plainly as a sack." ], "Latin <em>tangere</em>, to touch. <em>Contact</em> comes from it too."
+ ],
+ "profound": [ "pruh-FOWND", "adjective", "Very deep, in thought or in feeling.", [ "His mind goes deeper than anybody’s.", "No words seem deep enough." ], "Latin <em>pro</em>, forward, and <em>fundus</em>, bottom. It goes all the way down."
+ ],
+ "indispensable": [ "in-dih-SPEN-suh-bul", "adjective", "So necessary that you can’t do without it.", [ "He’s looking for the thing that he can’t do without." ], "If you can <em>dispense</em> with something, you can let it go. This you can’t."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"indispensable":"The Word for It"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "irreversible",
+  "t": "Once the clay has been fired, the change is ______. You can break the bowl, but you can never turn it back into mud.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "tentative",
+   "covert",
+   "intangible",
+   "irreversible"
+  ],
+  "a": 3,
+  "y": "It can’t be undone."
+ },
+ {
+  "w": "intangible",
+  "t": "He saw all the <u>intangible</u> things, as plainly as if they were tables. He could see a promise.",
+  "s": "As used in the text, what does the word “intangible” most nearly mean?",
+  "o": [
+   "Made of wood",
+   "Real but impossible to touch",
+   "Lost a long time ago",
+   "Small and unimportant"
+  ],
+  "a": 1,
+  "y": "You can’t pick up a promise or a grudge."
+ },
+ {
+  "w": "discerning",
+  "t": "She was a ______ buyer. She could pick the one good chair out of a barn full of junk, and she never paid for a fake.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "shortsighted",
+   "flamboyant",
+   "discerning",
+   "callous"
+  ],
+  "a": 2,
+  "y": "She could see the differences that other people missed."
+ },
+ {
+  "w": "solemn",
+  "t": "He had expected something <u>solemn</u>. He’d thought that there might be words to say, or a knife with a name.",
+  "s": "As used in the text, what does the word “solemn” most nearly mean?",
+  "o": [
+   "Serious and formal",
+   "Loud and cheerful",
+   "Quick and painless",
+   "Cheap and easy"
+  ],
+  "a": 0,
+  "y": "He got a clean cloth and a practical question instead."
+ },
+ {
+  "w": "profound",
+  "t": "The book is only ninety pages long and uses very simple words, but its effect on me was ______. I have thought about it every day since.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "superficial",
+   "rudimentary",
+   "profound",
+   "reciprocal"
+  ],
+  "a": 2,
+  "y": "It went deep, and it stayed."
+ },
+ {
+  "w": "irreversible",
+  "t": "“You can’t ever stop knowing them. It’s <u>irreversible</u>.”",
+  "s": "As used in the text, what does the word “irreversible” most nearly mean?",
+  "o": [
+   "Against the rules",
+   "Impossible to undo",
+   "Easy to forget",
+   "Hard to explain"
+  ],
+  "a": 1,
+  "y": "He says it both ways, one after the other."
+ },
+ {
+  "w": "profound",
+  "t": "He had the most <u>profound</u> mind in the nine worlds. It went down past the roots of everything.",
+  "s": "As used in the text, what does the word “profound” most nearly mean?",
+  "o": [
+   "Restless",
+   "Cheerful",
+   "Suspicious",
+   "Deep"
+  ],
+  "a": 3,
+  "y": "The next sentence draws you the picture."
+ },
+ {
+  "w": "indispensable",
+  "t": "What did he have that was truly <u>indispensable</u>? He thought about that for some time.",
+  "s": "As used in the text, what does the word “indispensable” most nearly mean?",
+  "o": [
+   "Impossible to do without",
+   "Made of gold",
+   "Easy to replace",
+   "Worth talking about"
+  ],
+  "a": 0,
+  "y": "Mimir has refused everything that could be replaced. This word came from an earlier story."
+ }
+];
+const KEY='vocab-eye-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','eye')}catch(e){}</script>
+</body>
+</html>

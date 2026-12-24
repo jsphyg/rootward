@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>At Home with Freyja · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Freyja and Od. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A golden room with two large gray cats, a chair by a window that faces an empty road, and a row of gold drops along its arm"><rect width="1000" height="430" fill="#c98a2e"/><path d="M0 0H1000V350H0Z" fill="#d9a441"/><path d="M0 0H1000V34H0Z" fill="#f0c65e"/><g fill="#c98a2e"><path d="M20 34h10v316h-10z"/><path d="M138 34h10v316h-10z"/><path d="M256 34h10v316h-10z"/><path d="M374 34h10v316h-10z"/><path d="M492 34h10v316h-10z"/><path d="M610 34h10v316h-10z"/><path d="M728 34h10v316h-10z"/><path d="M846 34h10v316h-10z"/><path d="M964 34h10v316h-10z"/></g><path d="M0 350H1000V430H0Z" fill="#8a4a35"/><path d="M0 350H1000V358H0Z" fill="#b5673f"/>
+ <path d="M676 60q124-60 248 0v214H676z" fill="#a9c9d6"/><path d="M676 200q60-30 124-10t124-14v98H676z" fill="#7fa86f"/><path d="M784 274Q800 240 812 220T800 190" stroke="#e8d6a8" stroke-width="13" fill="none"/><path d="M676 60q124-60 248 0v214H676zM800 34v240" fill="none" stroke="#fbe6a2" stroke-width="13"/><path d="M660 270h280v15H660z" fill="#fbe6a2"/><path d="M700 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M730 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M760 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M790 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M820 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M850 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M880 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/><path d="M910 258q7 10 0 15q-7-5 0-15z" fill="#ffe07a"/>
+ <path d="M520 240h196v26H520z" fill="#a83f36"/><path d="M500 150q0-28 30-28 24 0 24 28v196h-54z" fill="#c4544a"/><path d="M540 262h180v62H540z" fill="#c4544a"/><path d="M548 240q0-14 12-14h148q16 0 16 14t-16 14H560q-12 0-12-14z" fill="#e07a62"/><path d="M540 318h180v14H540z" fill="#8f342d"/><path d="M548 332v34M708 332v34" stroke="#6b3f28" stroke-width="13"/><path d="M566 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M583 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M600 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M617 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M634 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M651 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M668 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M685 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/><path d="M702 226q7 10 0 15q-7-5 0-15z" fill="#fff1b8"/>
+ <g transform="translate(190 398) scale(1.16 1.16)"><path d="M60-6q70 10 64-44" stroke="#7f8790" stroke-width="17" fill="none" stroke-linecap="round"/><path d="M-50 0q-14-100 36-116h22q62 24 58 116z" fill="#7f8790"/><path d="M-52-120q-6-44 34-46 42 0 38 46-2 34-36 34t-36-34z" fill="#7f8790"/><path d="M-50-142l-6-36 28 18zM-2-160l26-20-2 38z" fill="#7f8790"/><path d="M-34-124q7-8 14 0-7 8-14 0zM-8-124q7-8 14 0-7 8-14 0z" fill="#f6c667"/><path d="M-27-129v10M-1-129v10" stroke="#241811" stroke-width="3"/><path d="M-20-108l6 5 6-5z" fill="#d98a7a"/><g stroke="#e8e2d2" stroke-width="1.8"><path d="M-28-104l-34-6M-28-100l-34 4M0-104l34-6M0-100l34 4"/></g><path d="M-30 0v-46M-6 0v-40" stroke="#69717a" stroke-width="5"/><path d="M34-80q14 10 14 26M38-50q12 8 10 24" stroke="#69717a" stroke-width="6" fill="none"/></g><g transform="translate(372 404) scale(-1.04 1.04)"><path d="M60-6q70 10 64-44" stroke="#979fa7" stroke-width="17" fill="none" stroke-linecap="round"/><path d="M-50 0q-14-100 36-116h22q62 24 58 116z" fill="#979fa7"/><path d="M-52-120q-6-44 34-46 42 0 38 46-2 34-36 34t-36-34z" fill="#979fa7"/><path d="M-50-142l-6-36 28 18zM-2-160l26-20-2 38z" fill="#979fa7"/><path d="M-34-124q7-8 14 0-7 8-14 0zM-8-124q7-8 14 0-7 8-14 0z" fill="#f6c667"/><path d="M-27-129v10M-1-129v10" stroke="#241811" stroke-width="3"/><path d="M-20-108l6 5 6-5z" fill="#d98a7a"/><g stroke="#e8e2d2" stroke-width="1.8"><path d="M-28-104l-34-6M-28-100l-34 4M0-104l34-6M0-100l34 4"/></g><path d="M-30 0v-46M-6 0v-40" stroke="#7f8790" stroke-width="5"/><path d="M34-80q14 10 14 26M38-50q12 8 10 24" stroke="#7f8790" stroke-width="6" fill="none"/></g></svg>
+<figcaption>I took it for some kind of style.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 49 of 51, the Norse myth of Freyja and Od</p>
+<h1>At Home with Freyja</h1>
+<p class="lead">Four new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="valhalla.html">Story 48: Frequently Asked Questions</a><a href="freyr.html">Story 50: A Few Words from the Best Man</a></nav>
+<article id="story">
+<p>You meet the cats first. There are two of them, gray, and about as big as calves. They pull her chariot, when they feel like it. They looked at my shoes, and then they looked at each other.</p>
+<p>“You’re late,” said Freyja. “Good. So am I.”</p>
+<p>She was wearing feathers, all the way to the floor. She had the necklace on, the famous one, at ten in the morning, to feed the cats. Everybody had told me that she was <button class="term" data-w="flamboyant">flamboyant</button>, and I’d written the word on my pad ahead of time, to save trouble. I looked at it now, and it seemed a bit small.</p>
+<p>My editor wanted twelve hundred words and a description of the sofa.</p>
+<p>“Ask me about the necklace,” she said. “They all do.”</p>
+<p>I asked her about the necklace.</p>
+<p>“Four dwarfs made it. I’m not going to tell you what I paid for it. You can put ‘she laughed.’”</p>
+<p>She hadn’t laughed. I put it.</p>
+<h3>The house</h3>
+<p>The house is called Many Seats, and it needs them. When men die in battle, half of them go to Odin. The other half come here. What people don’t always know is that she gets the first pick.</p>
+<p>“Odin likes them big,” she said. “I’m more <button class="term" data-w="discerning">discerning</button>. I like them to be able to hold a conversation.”</p>
+<p>Several of them were doing the dishes. They seemed very happy.</p>
+<p>It’s an <button class="term" data-w="opulent">opulent</button> house. Everything that could be gold was gold. I said so, and for the first time she looked at me as if I’d surprised her.</p>
+<p>“Yes,” she said. “There is a good deal of it.”</p>
+<p>It turned up in odd places, too. There were little drops of it on the windowsills, and along the edge of the bath. There was a whole row of them on the arm of a chair that faced the road. I took it for some kind of style.</p>
+<p>She showed me the feather cloak that turns you into a falcon. She lends it to Loki, and it comes back smelling of smoke. She taught Odin magic, and she says that he’s the only student she’s ever had who took notes. At least three giants have tried to get her for a wife. One of them wanted the sun and the moon thrown in.</p>
+<p>“Doesn’t it bother you?” I asked.</p>
+<p>“I’m completely <button class="term" data-w="indifferent">indifferent</button> to giants,” she said. “Put that. They hate it.”</p>
+<p>She really was very good at this. Every answer came out ready to print. By lunchtime I had eleven hundred words, and I’d seen the sofa.</p>
+<h3>The question</h3>
+<p>There’s always one question that you save for the end, so that if they throw you out, you’ve got the rest.</p>
+<p>“People <button class="term" data-w="speculate">speculate</button> about your husband,” I said.</p>
+<p>“Do they?”</p>
+<p>“They say that he’s traveling.”</p>
+<p>“He is traveling.”</p>
+<p>“They say that it’s been a long time.”</p>
+<p>One of the cats got up, and came and sat down between us.</p>
+<p>“What else do they say?” said Freyja. “Go on. I collect them.”</p>
+<p>I looked at my pad. I read her the list. Some people say that he got tired of all the gold. Some say that he’s dead, and that she knows it. Some say that there was a quarrel. Some say that there never was any husband, and it’s only a story she tells to keep the giants off.</p>
+<p>“I hadn’t heard that last one,” she said. “That’s quite good.” She turned one of her rings around. Then she said, “His name is Od. It’s a nice short name. It’s easy to call out of a window.”</p>
+<h3>What she said</h3>
+<p>I have all of this written down, so I’ll give it the way that she said it.</p>
+<p>“He went out one morning. He didn’t take a bag. I was doing my hair, and he said that he was going out, and I said ‘Mm.’ I’ve had a long time to go over it, and that’s all there was. I said ‘Mm.’</p>
+<p>“I gave him until dinner. Then I gave him a week, because I have my pride. Then I got the cats out.</p>
+<p>“I went to every country there is. You can’t travel as Freyja, because people want you to bless things. So I used other names. In one place I was Horn. I was Gefn for a while, and I was Mardoll down on the coast. I was Syr, which only means ‘sow.’ I was tired by then. I asked at every door. And everywhere I went, they’d never heard of him.</p>
+<p>“It was years before I thought of it. I was sitting on a wall somewhere. I thought, what if he’s lost, and he’s looking for me? What if he’s been to all these same doors, asking if they’ve seen Freyja? And they’ve told him no. They’ve told him that there’s nobody here but some woman called Horn.”</p>
+<p>She wasn’t talking to me. She was looking out at the road.</p>
+<p>She didn’t look <button class="term" data-w="flamboyant">flamboyant</button> just then. She looked like anybody’s neighbor. I’d have liked to call it a <button class="term" data-w="wistful">wistful</button> look, because that’s a word that my editor enjoys, but it wasn’t. I’ve seen <button class="term" data-w="wistful">wistful</button>. It’s what people’s faces do when they’ve more or less got over something.</p>
+<p>She was crying, and I’m not sure that she had noticed. The tears ran down, and dropped onto the arm of the chair, and each one made a small tap. They were gold. She brushed them off with the side of her hand, the way you’d brush away crumbs.</p>
+<p>I looked at the arm of the chair. I looked at the windowsills, and at the stairs. Then I looked up at the ceiling, which was gold from one end to the other, and I tried to work out how long that would take.</p>
+<h3>What I wrote</h3>
+<p>“You’ll want to put something about that,” she said, after a while.</p>
+<p>“I don’t have to,” I said.</p>
+<p>“You can put that I’m <button class="term" data-w="indifferent">indifferent</button>,” said Freyja. “They’ll like that.” Then she did laugh, a little, and she asked me if I’d eaten.</p>
+<p>So I put it. My editor was delighted. The piece says that she lives in splendor, with two cats, and that she laughed. He took out the row of drops on the arm of the chair, because he said that it was <button class="term" data-w="ostentatious">ostentatious</button>. He asked me whether I’d got anything about the husband, and whether I’d care to <button class="term" data-w="speculate">speculate</button>. I said that I’d asked, and she’d been charming.</p>
+<p>That was some years ago. I travel for my work. I’ve got into a habit, when I come to a new town, of stopping at the inn and asking whether anybody’s ever met a man called Od. Nobody has.</p>
+<p>But I always leave a name with them before I go. I spell it out, and I make them say it back to me. It isn’t Horn, and it isn’t Gefn. It’s her own. I tell them that if a man ever comes in here, asking, they’re to say yes, they’ve heard of her, and she’s at home.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The four new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li aria-current="page">At Home with Freyja<small>you are here</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The cats, the hall called Many Seats, the falcon cloak, the first pick of the dead, the missing husband Od, the tears of red gold, and the other names that she used while she looked for him are in the <em>Prose Edda</em>. The four dwarfs who made the necklace come from a later Icelandic tale. The giant who wanted her with the sun and the moon built the wall in an earlier story.</p>
+<p class="note">Made up here: the magazine, the writer, the word “Mm,” and the idea that the two of them might have missed each other because of the names. Nobody knows where Od went, or whether he ever came home.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "flamboyant": [ "flam-BOY-unt", "adjective", "Bold, showy and hard not to look at.", [ "Everybody says that she’s showy and bold.", "The show has stopped for a moment." ], "From French for flaming."
+ ],
+ "indifferent": [ "in-DIF-er-unt", "adjective", "Not caring one way or the other.", [ "She says that she doesn’t care about giants at all.", "She’s telling him to print that she doesn’t care." ], "It makes no <em>difference</em> to you."
+ ],
+ "speculate": [ "SPEK-yuh-layt", "verb", "To guess about something without knowing the facts.", [ "People guess about him.", "The editor wants a guess, if there aren’t any facts." ], "Latin <em>specere</em>, to look. You look around for an answer."
+ ],
+ "wistful": [ "WIST-ful", "adjective", "A little sad, and longing for something in the past or out of reach.", [ "It would be a gentle sort of sadness.", "He says that it’s for people who are nearly over it." ], "It sounds like <em>wishful</em>, and that’s a good way to remember it."
+ ],
+ "discerning": [ "dih-SUR-ning", "adjective", "Good at seeing small differences and judging what is good or true.", [ "She’s good at picking the best." ], "To <em>discern</em> something is to make it out."
+ ],
+ "opulent": [ "OP-yuh-lunt", "adjective", "Rich and luxurious, in a way that shows off money.", [ "It’s rich, and full of gold." ], "From Latin <em>ops</em>, wealth."
+ ],
+ "ostentatious": [ "os-tun-TAY-shus", "adjective", "Showy, meant to impress people with how rich or grand it is.", [ "The editor thought it was showing off." ], "From Latin for stretching something out so that everyone can see."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"discerning":"Depth","opulent":"The King Who Got His Wish","ostentatious":"A Chair for My Mother"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "flamboyant",
+  "t": "The conductor was famous for his ______ style. He wore red velvet, he leaped into the air at the loud parts, and nobody in the back row ever fell asleep.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "flamboyant",
+   "austere",
+   "stoic",
+   "covert"
+  ],
+  "a": 0,
+  "y": "It was bold, and hard not to look at."
+ },
+ {
+  "w": "speculate",
+  "t": "“People <u>speculate</u> about your husband,” I said.",
+  "s": "As used in the text, what does the word “speculate” most nearly mean?",
+  "o": [
+   "Tell the truth",
+   "Worry a great deal",
+   "Guess without knowing",
+   "Write songs"
+  ],
+  "a": 2,
+  "y": "Then he reads her a list of guesses, and they can’t all be right."
+ },
+ {
+  "w": "indifferent",
+  "t": "“I’m completely <u>indifferent</u> to giants,” she said. “Put that. They hate it.”",
+  "s": "As used in the text, what does the word “indifferent” most nearly mean?",
+  "o": [
+   "Often mistaken",
+   "Not interested either way",
+   "Kind and helpful",
+   "Secretly afraid"
+  ],
+  "a": 1,
+  "y": "They’d like it better if she were angry."
+ },
+ {
+  "w": "wistful",
+  "t": "He found his old school sweater in a box and held it for a moment with a ______ smile. Then he folded it and put it back.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "callous",
+   "vindictive",
+   "complacent",
+   "wistful"
+  ],
+  "a": 3,
+  "y": "He’s a little sad, and he’s remembering."
+ },
+ {
+  "w": "speculate",
+  "t": "Until the investigators finish their report, it would be a mistake to ______ about what caused the fire.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "accommodate",
+   "speculate",
+   "languish",
+   "decipher"
+  ],
+  "a": 1,
+  "y": "They don’t have the facts, so it would only be a guess."
+ },
+ {
+  "w": "wistful",
+  "t": "I’ve seen <u>wistful</u>. It’s what people’s faces do when they’ve more or less got over something.",
+  "s": "As used in the text, what does the word “wistful” most nearly mean?",
+  "o": [
+   "Proud",
+   "Bored and sleepy",
+   "Very angry",
+   "Gently sad and longing"
+  ],
+  "a": 3,
+  "y": "He says that her face isn’t like that, because she isn’t over it."
+ },
+ {
+  "w": "ostentatious",
+  "t": "He took out the row of drops on the arm of the chair, because he said that it was <u>ostentatious</u>.",
+  "s": "As used in the text, what does the word “ostentatious” most nearly mean?",
+  "o": [
+   "Showing off",
+   "Hard to believe",
+   "Too private",
+   "Spelled wrong"
+  ],
+  "a": 0,
+  "y": "He thought that the gold was only there to impress people. This word came from an earlier story."
+ },
+ {
+  "w": "discerning",
+  "t": "“I’m more <u>discerning</u>. I like them to be able to hold a conversation.”",
+  "s": "As used in the text, what does the word “discerning” most nearly mean?",
+  "o": [
+   "Quick to anger",
+   "Fond of cats",
+   "Careful in choosing",
+   "Easily pleased"
+  ],
+  "a": 2,
+  "y": "She picks for more than size. You met this one a few stories ago."
+ }
+];
+const KEY='vocab-freyja-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','freyja')}catch(e){}</script>
+</body>
+</html>
