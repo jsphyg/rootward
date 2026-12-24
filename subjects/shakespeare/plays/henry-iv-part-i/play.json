@@ -1,0 +1,424 @@
+{
+ "title": "Henry IV, Part 1",
+ "slug": "henry-iv-part-i",
+ "src": "henry-iv-part-i",
+ "sp": [
+  [
+   "1.2",
+   35,
+   "Falstaff"
+  ],
+  [
+   "2.3",
+   3,
+   "Hotspur"
+  ],
+  [
+   "2.3",
+   7,
+   "Hotspur"
+  ],
+  [
+   "2.4",
+   45,
+   "Prince"
+  ],
+  [
+   "2.4",
+   134,
+   "Prince"
+  ],
+  [
+   "2.4",
+   193,
+   "Prince"
+  ],
+  [
+   "3.2",
+   9,
+   "King"
+  ],
+  [
+   "3.3",
+   11,
+   "Falstaff"
+  ],
+  [
+   "3.3",
+   25,
+   "Falstaff"
+  ],
+  [
+   "4.1",
+   5,
+   "Hotspur"
+  ],
+  [
+   "5.1",
+   5,
+   "King"
+  ]
+ ],
+ "fix": [
+  [
+   "1.3",
+   5,
+   5,
+   "misprison",
+   "misprision"
+  ],
+  [
+   "1.3",
+   23,
+   18,
+   "An plant",
+   "And plant"
+  ],
+  [
+   "2.1",
+   11,
+   0,
+   "razors of ginger",
+   "razes of ginger"
+  ],
+  [
+   "3.3",
+   21,
+   0,
+   "mine case in",
+   "mine ease in"
+  ],
+  [
+   "2.4",
+   149,
+   0,
+   "thou wert be horribly",
+   "thou wilt be horribly"
+  ],
+  [
+   "3.1",
+   22,
+   16,
+   "Not shall we",
+   "Nor shall we"
+  ],
+  [
+   "3.1",
+   51,
+   0,
+   "mad.[The",
+   "mad. [The"
+  ],
+  [
+   "3.1",
+   54,
+   1,
+   "be drawn",
+   "be drawn."
+  ],
+  [
+   "3.1",
+   57,
+   0,
+   "goose.[The",
+   "goose. [The"
+  ],
+  [
+   "3.2",
+   2,
+   6,
+   "which oft",
+   "Which oft"
+  ],
+  [
+   "3.2",
+   3,
+   57,
+   "thou has lost",
+   "thou hast lost"
+  ],
+  [
+   "3.3",
+   1,
+   0,
+   "like an like an old",
+   "like an old"
+  ],
+  [
+   "3.3",
+   3,
+   0,
+   "three of four times",
+   "three or four times"
+  ],
+  [
+   "3.3",
+   21,
+   0,
+   "Ill not pay",
+   "I’ll not pay"
+  ],
+  [
+   "3.3",
+   24,
+   0,
+   "like a life",
+   "like a fife"
+  ],
+  [
+   "3.3",
+   52,
+   0,
+   "pound, Ha!",
+   "pound, Hal!"
+  ],
+  [
+   "3.3",
+   61,
+   0,
+   "stand to if",
+   "stand to it"
+  ],
+  [
+   "4.2",
+   19,
+   0,
+   "No I’ll be sworn",
+   "No, I’ll be sworn"
+  ],
+  [
+   "4.3",
+   15,
+   0,
+   "it nay not",
+   "it may not"
+  ],
+  [
+   "5.1",
+   5,
+   7,
+   "curlish knot",
+   "churlish knot"
+  ],
+  [
+   "5.2",
+   14,
+   0,
+   "ReenterDouglas",
+   "Reenter Douglas"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "Two Harrys",
+  "1.2": "The plan at the pub",
+  "1.3": "The prisoners",
+  "2.1": "Up before the sun",
+  "2.2": "The thieves get robbed",
+  "2.3": "What's in the letter?",
+  "2.4": "A play in a pub",
+  "3.1": "Cutting up the map",
+  "3.2": "A father and a son",
+  "3.3": "Who picked my pocket?",
+  "4.1": "Bad news, one piece at a time",
+  "4.2": "A shirt and a half",
+  "4.3": "A long answer",
+  "4.4": "The man who can count",
+  "5.1": "What is honor?",
+  "5.2": "The offer that he hid",
+  "5.3": "Which one's the king?",
+  "5.4": "Two stars",
+  "5.5": "Who gets the prisoner?"
+ },
+ "pitch": "A prince spends his days in a pub with thieves, and his best friend's the funniest man that Shakespeare ever wrote. His father thinks that he's a disgrace. Then a war comes, and he's got to choose. It's half comedy and half history, and it's about growing up.",
+ "ask": "What is honor?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“misprision”, “And plant” (1.3)",
+  "“razes of ginger” (2.1)",
+  "“thou wilt be horribly” (2.4)",
+  "“Nor shall we”, a full stop and two spaces (3.1)",
+  "“thou hast lost” and a capital letter (3.2)",
+  "“like an old”, “three or four times”, “mine ease”, “I’ll not pay” (3.3)",
+  "“like a fife”, “Hal!”, “stand to it” (3.3)",
+  "a comma after “No” (4.2)",
+  "“it may not be” (4.3)",
+  "“churlish” (5.1)",
+  "a space in a stage direction (5.2)"
+ ],
+ "words": [
+  [
+   "sack",
+   "strong, sweet wine"
+  ],
+  [
+   "liege",
+   "lord, king"
+  ],
+  [
+   "power, head",
+   "an army"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "sirrah",
+   "a word for calling a servant or a boy"
+  ],
+  [
+   "marry",
+   "well, or yes"
+  ],
+  [
+   "an, an if",
+   "if"
+  ],
+  [
+   "buckram",
+   "rough, stiff cloth"
+  ],
+  [
+   "withal",
+   "with, or as well"
+  ],
+  [
+   "wherefore",
+   "why"
+  ],
+  [
+   "durst",
+   "dared"
+  ],
+  [
+   "troth",
+   "truth, promise"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "wench",
+   "girl"
+  ],
+  [
+   "knave, varlet",
+   "a rascal"
+  ],
+  [
+   "reckoning",
+   "the bill"
+  ],
+  [
+   "counterfeit",
+   "a fake, or to fake"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "methinks",
+   "I think"
+  ],
+  [
+   "’zounds, ’sblood",
+   "swear words: “by God's wounds”, “by God's blood”"
+  ],
+  [
+   "thou, thee, thy",
+   "you, you, your, to a friend or to a servant"
+  ]
+ ],
+ "who": [
+  [
+   "King Henry the Fourth",
+   "",
+   "He took the crown from Richard the Second, and he's never been happy since. He used to be called Bolingbroke."
+  ],
+  [
+   "Prince Henry",
+   "",
+   "His oldest son. Everybody calls him Hal, or Harry."
+  ],
+  [
+   "Sir John Falstaff",
+   "FAWL-staff",
+   "A fat old knight, who drinks, steals and lies. He's the prince's best friend."
+  ],
+  [
+   "Harry Percy",
+   "",
+   "Everybody calls him Hotspur, because he's always in a hurry. He's the best soldier in England."
+  ],
+  [
+   "The Earl of Worcester",
+   "WUSS-ter",
+   "Hotspur's uncle. He does the planning."
+  ],
+  [
+   "The Earl of Northumberland",
+   "north-UM-ber-lund",
+   "Hotspur's father."
+  ],
+  [
+   "Lady Percy",
+   "",
+   "Hotspur's wife. He calls her Kate."
+  ],
+  [
+   "Owen Glendower",
+   "GLEN-dow-er",
+   "He leads the Welsh, and he says that he can do magic."
+  ],
+  [
+   "Edmund Mortimer",
+   "",
+   "He's got a claim to the crown. He's married to Glendower's daughter."
+  ],
+  [
+   "The Earl of Douglas",
+   "",
+   "A Scot. He's a fierce fighter."
+  ],
+  [
+   "Lord John of Lancaster",
+   "LANG-kiss-ter",
+   "The prince's younger brother."
+  ],
+  [
+   "Westmoreland and Sir Walter Blunt",
+   "WEST-mer-lund",
+   "The king's friends."
+  ],
+  [
+   "Ned Poins",
+   "poynz",
+   "The prince's friend. He thinks up the tricks."
+  ],
+  [
+   "Bardolph, Peto and Gadshill",
+   "BAR-dolf, PEE-toh",
+   "Falstaff's gang. Bardolph's got a very red nose."
+  ],
+  [
+   "Mistress Quickly",
+   "",
+   "She runs the pub. She gets her words wrong."
+  ],
+  [
+   "Sir Richard Vernon",
+   "",
+   "A knight on Hotspur's side."
+  ]
+ ]
+}

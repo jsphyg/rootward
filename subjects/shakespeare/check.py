@@ -27,8 +27,9 @@ def words(sec):
                 if i: e[i-1].tail=(e[i-1].tail or '')+tail
                 else: e.text=(e.text or '')+tail
                 e.remove(ch)
-    rows=[]
+    rows=[];nested={id(x) for td in sec.iter(X+'td') for x in td.iter(X+'tr')}
     for tr in sec.iter(X+'tr'):
+        if id(tr) in nested: continue
         td=tr.findall(X+'td')
         if len(td)==1: rows.append(('',''.join(td[0].itertext())))
         elif td: rows.append((re.sub(r'\s+',' ',''.join(td[0].itertext())).strip(),''.join(td[1].itertext())))
