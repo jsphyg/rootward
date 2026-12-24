@@ -123,7 +123,7 @@ These links change no prerequisites, levels or saved progress. The list of cours
 ## Links from a myth to its short story
 
 A Greek or Norse page header may add `story: arachne`, the name of a page in `subjects/vocabulary-myths/site/`.
-The page then shows a link to that short story at its foot. The checker tests that the story exists.
+The page then shows a link to that short story at its foot. For more than one, write `story: [homecoming, penelope]`. The checker tests that the story exists.
 
 ## Splitting a subject
 

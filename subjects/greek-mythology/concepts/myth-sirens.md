@@ -2,6 +2,7 @@
 id: myth-sirens
 title: Sirens, Scylla and the Sun's cattle
 prereqs: [myth-ghosts]
+story: sirens
 big: Odysseus gets past deadly singers and two sea horrors, then loses everyone to hunger.
 recap: Odysseus heard the Sirens while tied to the mast, with wax in his crew's ears. He chose to pass Scylla rather than Charybdis and lost six men. The starving crew ate the Sun's cattle, and Zeus destroyed the ship. Only Odysseus survived.
 check:

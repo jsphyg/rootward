@@ -2,6 +2,7 @@
 id: myth-ghosts
 title: Speaking with the dead
 prereqs: [myth-circe, myth-underworld]
+story: ghosts
 big: To learn the way home, Odysseus sails to the edge of the world and talks with ghosts.
 recap: Following Circe's advice, Odysseus sailed to the edge of Ocean to ask the dead prophet Tiresias the way home. Tiresias warned him not to harm the Sun's cattle. He also met his mother and Achilles.
 check:
