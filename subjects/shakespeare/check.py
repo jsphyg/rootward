@@ -62,3 +62,4 @@ for a in range(1,6):
         if not(same and sub): print(sid,'text',same,'speakers',sub)
 assert sorted(seen)==sorted(SRC),set(SRC)^set(seen)
 print(C['title'],ok,'of',tot,'scenes match the source;',nf,'listed corrections')
+raise SystemExit(0 if ok==tot else 1)
