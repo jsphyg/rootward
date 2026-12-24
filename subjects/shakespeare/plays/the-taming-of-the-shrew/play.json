@@ -1,0 +1,484 @@
+{
+ "title": "The Taming of the Shrew",
+ "slug": "the-taming-of-the-shrew",
+ "src": "the-taming-of-the-shrew",
+ "sp": [
+  [
+   "1.I1",
+   22,
+   "Lord"
+  ],
+  [
+   "1.I1",
+   26,
+   "Lord"
+  ],
+  [
+   "1.1",
+   56,
+   "Lucentio"
+  ],
+  [
+   "1.2",
+   33,
+   "Grumio"
+  ],
+  [
+   "2.1",
+   36,
+   "Baptista"
+  ],
+  [
+   "2.1",
+   55,
+   "Petruchio"
+  ],
+  [
+   "3.2",
+   49,
+   "Tranio"
+  ],
+  [
+   "4.1",
+   59,
+   "Petruchio"
+  ],
+  [
+   "4.1",
+   61,
+   "Petruchio"
+  ],
+  [
+   "4.3",
+   26,
+   "Petruchio"
+  ],
+  [
+   "4.3",
+   28,
+   "Petruchio"
+  ],
+  [
+   "4.4",
+   6,
+   "Pedant"
+  ],
+  [
+   "4.4",
+   13,
+   "Tranio"
+  ],
+  [
+   "4.5",
+   15,
+   "Petruchio"
+  ],
+  [
+   "5.1",
+   46,
+   "Tranio"
+  ],
+  [
+   "5.2",
+   55,
+   "Lucentio"
+  ],
+  [
+   "5.2",
+   64,
+   "Hortensio"
+  ],
+  [
+   "5.2",
+   83,
+   "Petruchio"
+  ]
+ ],
+ "fix": [
+  [
+   "1.I2",
+   42,
+   0,
+   "heating your",
+   "hearing your"
+  ],
+  [
+   "1.I2",
+   22,
+   2,
+   "and did John",
+   "and old John"
+  ],
+  [
+   "1.1",
+   18,
+   3,
+   "to took",
+   "to look"
+  ],
+  [
+   "1.1",
+   25,
+   0,
+   "Bianco’s",
+   "Bianca’s"
+  ],
+  [
+   "1.2",
+   2,
+   0,
+   "is there man",
+   "is there any man"
+  ],
+  [
+   "1.2",
+   13,
+   0,
+   "signormio",
+   "signor mio"
+  ],
+  [
+   "1.2",
+   14,
+   0,
+   "hisservice",
+   "his service"
+  ],
+  [
+   "2.1",
+   127,
+   1,
+   "Baptists,",
+   "Baptista,"
+  ],
+  [
+   "2.1",
+   143,
+   4,
+   "if you this",
+   "if you make this"
+  ],
+  [
+   "3.2",
+   1,
+   0,
+   "’pointed day.",
+   "’pointed day"
+  ],
+  [
+   "3.2",
+   17,
+   0,
+   "wingdalls",
+   "windgalls"
+  ],
+  [
+   "3.2",
+   17,
+   0,
+   "sheeps leather",
+   "sheep’s leather"
+  ],
+  [
+   "3.2",
+   17,
+   0,
+   "six time pieced",
+   "six times pieced"
+  ],
+  [
+   "3.2",
+   37,
+   0,
+   "And tells us",
+   "And tell us"
+  ],
+  [
+   "3.2",
+   45,
+   2,
+   "unparted",
+   "imparted"
+  ],
+  [
+   "4.1",
+   67,
+   4,
+   "Theretake",
+   "There, take"
+  ],
+  [
+   "4.2",
+   9,
+   1,
+   "swear at your",
+   "swear that your"
+  ],
+  [
+   "4.2",
+   30,
+   1,
+   "format in",
+   "formal in"
+  ],
+  [
+   "4.2",
+   49,
+   2,
+   "of an your",
+   "of all your"
+  ],
+  [
+   "4.3",
+   2,
+   3,
+   "present aims",
+   "present alms"
+  ],
+  [
+   "4.3",
+   31,
+   1,
+   "caps as these",
+   "caps as these."
+  ],
+  [
+   "4.3",
+   53,
+   0,
+   "to testify",
+   "to testify."
+  ],
+  [
+   "4.3",
+   77,
+   17,
+   "on foot",
+   "on foot."
+  ],
+  [
+   "5.1",
+   24,
+   0,
+   "Hope I may",
+   "I hope I may"
+  ],
+  [
+   "5.2",
+   17,
+   2,
+   "my meaning,",
+   "my meaning."
+  ]
+ ],
+ "show": {
+  "Hortensia": "Hortensio",
+  "KATARINA": "Katharina",
+  "Gremio Tranio": "Gremio and Tranio",
+  "Grumio Biondello": "Grumio and Biondello"
+ },
+ "names": [
+  "Everyone",
+  "Gremio and Tranio",
+  "Grumio and Biondello"
+ ],
+ "titles": {
+  "1.I1": "A drunk in the road",
+  "1.I2": "Am I a lord?",
+  "1.1": "No husband, no Bianca",
+  "1.2": "Knock me here",
+  "2.1": "Sunday's the wedding day",
+  "3.1": "The Latin lesson",
+  "3.2": "What the groom wore",
+  "4.1": "The cold house",
+  "4.2": "Two men give up",
+  "4.3": "The hat and the dress",
+  "4.4": "The wrong father",
+  "4.5": "The sun and the moon",
+  "5.1": "The right father",
+  "5.2": "The bet"
+ },
+ "pitch": "An angry woman's father won't let her sweet sister marry until she does. So the sister's admirers find a man who'll marry anybody for money, and he sets out to tame her. It's quick, it's funny, and it's hard to swallow.",
+ "ask": "Does she mean it?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“hearing your amendment” and “old John Naps” (Induction 2)",
+  "“On them to look” and “Bianca’s love” (1.1)",
+  "“any man has rebused”, “signor mio” and “his service” (1.2)",
+  "“Baptista” and “if you make this assurance” (2.1)",
+  "“windgalls”, “sheep’s leather”, “six times” and “tell us” (3.2)",
+  "“As I before imparted” (3.2)",
+  "“There, take it to you” (4.1)",
+  "“swear that”, “formal in apparel” and “all your fortunes” (4.2)",
+  "“a present alms” (4.3)",
+  "“I hope I may choose” (5.1)",
+  "five wrong or missing full stops (3.2, 4.3, 5.2)"
+ ],
+ "words": [
+  [
+   "shrew",
+   "a woman who scolds and won't obey"
+  ],
+  [
+   "shrewd, curst",
+   "bad-tempered"
+  ],
+  [
+   "froward",
+   "stubborn, not doing what she's told"
+  ],
+  [
+   "haggard",
+   "a wild hawk"
+  ],
+  [
+   "fair",
+   "beautiful"
+  ],
+  [
+   "fancy, affect",
+   "love, like"
+  ],
+  [
+   "suitor",
+   "a man who wants to marry somebody"
+  ],
+  [
+   "dowry",
+   "money and land that a bride's family gave to the husband"
+  ],
+  [
+   "dower, jointure",
+   "what a wife was promised if her husband died"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "sirrah",
+   "“you”, said to a servant"
+  ],
+  [
+   "knave",
+   "rascal, or servant"
+  ],
+  [
+   "jade",
+   "a worn-out horse"
+  ],
+  [
+   "passing",
+   "very"
+  ],
+  [
+   "mean",
+   "poor, or low"
+  ],
+  [
+   "habit, apparel, array",
+   "clothes"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "an",
+   "if"
+  ],
+  [
+   "withal",
+   "with it, as well"
+  ],
+  [
+   "cozen, beguile",
+   "cheat, trick"
+  ],
+  [
+   "marry",
+   "“well” or “indeed”"
+  ],
+  [
+   "countenance",
+   "face, name, or good opinion"
+  ]
+ ],
+ "who": [
+  [
+   "Katharina",
+   "kat-uh-REE-nuh",
+   "Baptista's older daughter. She's angry, and she's quick. Petruchio calls her Kate."
+  ],
+  [
+   "Petruchio",
+   "puh-TROO-kee-oh",
+   "A gentleman from Verona who's looking for a rich wife."
+  ],
+  [
+   "Bianca",
+   "bee-AHN-kuh",
+   "The younger daughter. Everybody thinks that she's perfect."
+  ],
+  [
+   "Baptista Minola",
+   "bap-TEES-tuh MIN-uh-luh",
+   "Their father, a rich man in Padua."
+  ],
+  [
+   "Lucentio",
+   "loo-CHEN-see-oh",
+   "A student who falls for Bianca. He pretends to be a teacher called Cambio."
+  ],
+  [
+   "Tranio",
+   "TRAH-nee-oh",
+   "His clever servant, who pretends to be him."
+  ],
+  [
+   "Hortensio",
+   "hor-TEN-see-oh",
+   "Petruchio's friend. He pretends to be a music teacher called Licio."
+  ],
+  [
+   "Gremio",
+   "GREE-mee-oh",
+   "A rich old man who wants Bianca."
+  ],
+  [
+   "Grumio",
+   "GROO-mee-oh",
+   "Petruchio's servant. Don't mix him up with Gremio."
+  ],
+  [
+   "Biondello",
+   "bee-on-DEL-oh",
+   "Lucentio's other servant, a boy with a big mouth."
+  ],
+  [
+   "Vincentio",
+   "vin-CHEN-see-oh",
+   "Lucentio's father."
+  ],
+  [
+   "The Pedant",
+   "PED-unt",
+   "A traveling teacher who gets talked into playing Vincentio."
+  ],
+  [
+   "Curtis",
+   "",
+   "A servant at Petruchio's house."
+  ],
+  [
+   "A widow",
+   "",
+   "She likes Hortensio."
+  ],
+  [
+   "Christopher Sly",
+   "",
+   "A drunk who mends pots. The whole play's put on for him."
+  ]
+ ]
+}

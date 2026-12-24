@@ -1,0 +1,364 @@
+== 3.1
+WHERE|b|Padua. Baptista’s house.
+WHO|Bianca and her two teachers. Lucentio's pretending to be Cambio, who teaches Latin. Hortensio's pretending to be Licio, who teaches music.
+WANT|Both of them want her alone.
+BEFORE|Kate's wedding is tomorrow. Neither teacher knows who the other one really is.
+@ 0-4
+> Lucentio, Hortensio and Bianca come in.
+> Lucentio: Stop it, fiddler. You're getting too pushy, sir. Have you forgotten so soon how her sister Katharine welcomed you?
+> Hortensio: But, you quarrelsome teacher, this lady's the queen of heavenly music. So let me go first. When we've spent an hour on music, you can have just as long for your lesson.
+> Lucentio: You backward donkey, you never read enough to know why music was invented! Wasn't it to rest a man's mind after his studies, or his normal work? So let me read philosophy, and when I stop, you can bring in your music.
+> Hortensio: You, I won't put up with these insults of yours.
+o|forbear|Stop.
+o|forward|Pushy.
+j|the entertainment|He means the lute over his head.
+o|wrangling pedant|Quarrelsome teacher.
+o|patroness|Queen, protector.
+o|prerogative|The right to go first.
+o|lecture|Lesson.
+t|Preposterous|Backward. The word means that the back's been put at the front.
+o|ordain’d|Invented.
+t|pain|Hard work.
+o|braves|Insults.
+@ 5-8
+> Bianca: Well, gentlemen, you're both insulting me, fighting over something that I get to choose. I'm not a schoolboy who gets whipped. I won't be tied down to hours, or fixed times. I'll learn my lessons when I like. And to end this fight, let's sit down here. (To Hortensio.) You take your instrument and play for now. His lesson will be over before you've tuned it.
+> Hortensio: Will you stop his lesson when I'm in tune?
+> Lucentio: That'll be never. Tune your instrument.
+> Bianca: Where did we stop last time?
+o|strive|Fight.
+o|resteth in my choice|Is up to me.
+b|breeching scholar|A schoolboy who still got whipped.
+o|’pointed times|Set times.
+j|But learn my lessons as I please myself|This is the quiet, obedient daughter. When her father isn't in the room, she runs it.
+j|ere you have tuned|Lutes were famous for taking forever to tune.
+j|That will be never|He means that he'll never be in tune.
+?|Is this the Bianca that we met?|Not quite. In front of her father she says "I'll humbly do what you want". Here she tells two grown men that she'll do what she likes, and they both sit down. She's got her own way every time that we've seen her. She just doesn't shout about it. It makes you look again at who's really the difficult one.
+@ 9-14
+> Lucentio: Here, madam. "Here ran the river Simois, here is the land of Troy, here stood the high palace of old Priam."
+> Bianca: Translate it.
+> Lucentio: "Here ran," as I told you before, "Simois," I'm Lucentio, "here is," son of Vincentio of Pisa, "the land of Troy," disguised like this to win your love, "here stood," and the Lucentio who's come to court you, "Priam," is my servant Tranio, "the palace," who's pretending to be me, "high, of the old man," so that we could fool the silly old man.
+> Hortensio: Madam, my instrument's in tune.
+> Bianca: Let's hear it. Oh no! The high string's off.
+> Lucentio: Spit in the hole, man, and tune it again.
+b|Hic ibat Simois|It's from Ovid, in a letter from a wife whose husband's been away at war for years. "Here was the river, here was the city, here was the king's palace."
+o|Construe|Translate, word by word.
+j|I am Lucentio|He's slipping his real message in between the Latin words. The other teacher's sitting ten feet away.
+o|bearing my port|Acting my part.
+o|beguile|Fool.
+b|the old pantaloon|The silly old man in Italian comedies. He means Gremio.
+o|treble jars|High string's out of tune.
+b|Spit in the hole|You wet a wooden peg to make it grip. It's what people said for "try harder".
+@ 15-21
+> Bianca: Now let me see if I can translate it. "Here ran the Simois," I don't know you, "here is the land of Troy," I don't trust you, "here stood Priam," be careful that he doesn't hear us, "the palace," don't be too sure of yourself, "high, of the old man," don't give up hope.
+> Hortensio: Madam, it's in tune now.
+> Lucentio: All but the bass.
+> Hortensio: The bass is fine. It's the base rascal that's out of tune. (To himself.) How hot and pushy our teacher is! I bet my life that the rascal's courting my love. Little teacher, I'm going to watch you more closely.
+> Bianca: (To Lucentio.) I may believe you in time, but I don't trust you yet.
+> Lucentio: Don't doubt it, because, for sure, Aeacides was Ajax. He got that name from his grandfather.
+> Bianca: I have to believe my teacher. If I didn't, I promise you, I'd still be arguing about that. But leave it. Now, Licio, it's your turn. Good teachers, please don't be hurt that I've been joking like this with you both.
+j|I know you not|She's answered him in the same way, and hidden it just as well. She's as clever as he is.
+o|presume not|Don't be too sure.
+w|despair not|"Don't give up." That's the bit that he'll remember.
+j|All but the base|A "bass" string and a "base" man, somebody low.
+o|knave|Rascal.
+j|Pedascule|"Little teacher." He's made up a Latin insult.
+o|mistrust|Don't trust it.
+b|Aeacides|A name for the Greek hero Ajax. He's gone back to the lesson, very suddenly, because Hortensio's listening.
+o|pleasant|Joking.
+?|Why is this better than a love speech?|They can't say anything out loud, so every word has to count. He tells her who he is, she tells him that she doesn't trust him yet, and all that Hortensio hears is a Latin lesson. It's quick, and it's clever, and they're both enjoying it. Kate and Petruchio fight in plain sight. These two hide.
+@ 22-27
+> Hortensio: (To Lucentio.) You can go for a walk, and leave us alone for a while. My lessons don't make music for three voices.
+> Lucentio: Are you so proper, sir? Well, I have to wait. (To himself.) And watch too, because unless I'm wrong, our fine musician's falling in love.
+> Hortensio: Madam, before you touch the instrument, to learn where I put my fingers, I have to start with the basics of the art. I'll teach you the scale in a shorter way, nicer, neater, and more useful than anybody else in my job ever taught it. And here it is in writing, beautifully set out.
+> Bianca: Why, I learned my scales a long time ago.
+> Hortensio: But read Hortensio's scale.
+> Bianca: (She reads.) "'Do', I am the scale, the start of all harmony. 'Re', to plead for Hortensio's love. 'Mi', Bianca, take him as your husband. 'Fa', who loves you with all his heart. 'Sol', I've got one clef and two notes. 'La', take pity on me, or I'll die." You call this a scale? No, I don't like it. The old ways please me best. I'm not so fussy that I'd swap real rules for strange inventions.
+j|music in three parts|"Two's company."
+o|formal|Proper.
+o|but I be deceived|Unless I'm wrong.
+o|amorous|In love.
+o|rudiments|Basics.
+t|gamut|The musical scale. We still say "to run the gamut".
+o|briefer sort|Shorter way.
+o|pithy and effectual|Neat and useful.
+j|Yet read the gamut of Hortensio|He's just told her his real name, in case she doesn't notice.
+o|ground of all accord|Beginning of all harmony.
+b|A re|The notes of the scale had these names then. He's written a love note on each one. He's had the same idea as Lucentio, and he's done it much worse.
+o|affection|Love.
+j|one clef, two notes have I|He's got one love and two identities. Probably.
+o|nice|Fussy.
+j|Call you this gamut|She's said no, and she's made it sound like a complaint about music.
+@ 28-32
+> A servant comes in.
+> Servant: Miss, your father asks you to leave your books, and help to decorate your sister's room. You know that the wedding's tomorrow.
+> Bianca: Goodbye, both of you, sweet teachers. I've got to go. (Bianca and the servant leave.)
+> Lucentio: Well then, miss, I've got no reason to stay. (He leaves.)
+> Hortensio: But I've got a reason to look into this teacher. I think that he looks like he's in love. But Bianca, if your thoughts are so low that you'll throw your wandering eyes at every cheap bait, then anybody who wants you can have you. If I ever find you straying, Hortensio will get even with you by finding somebody else.
+o|dress|Decorate.
+o|pry into|Look into.
+o|humble|Low.
+p|stale|A bait, like a fake bird that's used to catch a hawk.
+w|Seize thee that list|"Anybody who wants you can have you."
+o|ranging|Straying, like a hawk that flies off.
+o|be quit with|Get even with.
+?|How deep is Hortensio's love?|He said that she was the jewel of his life. Now he thinks that she might like a teacher, and he's ready to find somebody else. He isn't angry that she's in love. He's angry that it's with somebody poor.
+EXPLAIN|Two men are pretending to be teachers so that they can be near Bianca. One of them hides his love message in a Latin lesson, and she hides her answer in the same way. It means "I don't trust you, but don't give up". The other one writes his on a music scale, and she tells him that she likes the old kind better. She's got them both doing exactly what she wants.
+== 3.2
+WHERE|d|Padua. Before Baptista’s house.
+WHO|The whole family, all the guests, and Katharina, dressed for her wedding. Later, the groom.
+WANT|They want Petruchio to turn up. Then they rather wish that he hadn't.
+BEFORE|It's Sunday. The priest's waiting, the guests are here, and nobody's seen Petruchio.
+@ 0-2
+> Baptista, Gremio, Tranio, Katharina, Bianca, Lucentio and others come in, with servants.
+> Baptista: (To Tranio.) Signior Lucentio, this is the day that Katharine and Petruchio were supposed to get married, and we haven't heard anything of our son-in-law. What will people say? How they'll laugh at us, if there's no groom when the priest's here to do the wedding! What do you say, Lucentio, about how we've been shamed?
+> Katharina: Nobody's been shamed but me. Oh yes, I have to be forced to give my hand, against my heart, to a crazy, rude lout who's full of wild moods, who courted me in a hurry and plans to marry me when he gets around to it. I told you, I did, that he was a crazy fool who hides his cruel jokes behind plain talk. To get a name for being funny, he'll court a thousand girls, set the wedding day, have parties, invite friends, and have it announced in church. But he never plans to marry the girls that he's courted. Now everybody's going to point at poor Katharine and say, "Look, there's crazy Petruchio's wife, if he ever felt like coming and marrying her!"
+o|’pointed|Set.
+o|To want|Not to have.
+o|attends|Is waiting.
+o|ceremonial rites|Service.
+j|What says Lucentio to this shame of ours|He's worried about what the neighbors will think.
+j|No shame but mine|She's the one who's been left standing there.
+o|forsooth|Oh, yes, really.
+o|opposed against|Against.
+o|rudesby|Rude man.
+t|full of spleen|Full of wild moods.
+o|at leisure|When he gets around to it.
+o|frantic|Crazy.
+o|to be noted for|To be known as.
+o|’point|Set.
+o|banns|The notice of a wedding, read out in church.
+o|Lo|Look.
+?|Whose side are you on now?|She didn't want this wedding. She said that she'd rather see him hanged. But being left at the church in front of the whole town is worse. Before, they called her bad-tempered. Now they'll laugh at her too. She's right about how it looks, and for once her father says so.
+@ 3-5
+> Tranio: Be patient, good Katharine, and you too, Baptista. I swear on my life that Petruchio means well, whatever bad luck's keeping him from his promise. He's blunt, but I know that he's very wise. He jokes, but he's honest too.
+> Katharina: Even so, I wish that I'd never seen him! (She leaves, crying. Bianca and others follow her.)
+> Baptista: Go, girl. I can't blame you for crying now. An insult like that would upset a saint, and even more a hot-tempered scold like you.
+o|stays|Keeps.
+o|passing wise|Very wise.
+o|withal|Also.
+j|Would Katharine had never seen him|She's crying. It's the first time that we see her break in front of other people.
+o|vex|Upset.
+o|impatient humour|Hot temper.
+@ 6-16
+> Biondello comes in.
+> Biondello: Master, master! News, old news, and the kind of news that you've never heard!
+> Baptista: Is it new and old too? How can that be?
+> Biondello: Well, isn't it news to hear that Petruchio's coming?
+> Baptista: Has he come?
+> Biondello: Why, no, sir.
+> Baptista: What then?
+> Biondello: He's coming.
+> Baptista: When will he be here?
+> Biondello: When he's standing where I am and can see you there.
+> Tranio: But tell us, what about your old news?
+j|news, old news|He's enjoying himself, and he's going to make them wait.
+j|When he stands where I am|It's quite true, and no help at all.
+@ 17
+> Biondello: Well, Petruchio's coming in a new hat and an old jacket. He's got an old pair of trousers that have been turned inside out three times, and a pair of boots that have been used for storing candles, one with a buckle and one with laces. He's got a rusty old sword that he's taken from the town's weapon store, with a broken handle and no tip on the case, and two broken laces. His horse has got a bad hip, a moth-eaten old saddle, and stirrups that don't match. On top of that it's got a runny nose and it's rotting in the backbone. It's got sores in its mouth, lumps on its skin, swellings on its legs, and bad joints. It's streaked with jaundice, it can't be cured of the glands in its neck, it's ruined by the staggers, and it's been chewed up by worms. Its back sags, its shoulder's out, and its front legs knock together. It's got a loose bit, and a sheepskin bridle that's been pulled so often to stop the horse from falling that it's broken and been tied back together with knots. One strap's been mended six times, and there's a lady's velvet strap under the tail, with the two letters of her name nicely marked in studs, and it's patched here and there with string.
+o|jerkin|Jacket.
+o|breeches thrice turned|Trousers that have been turned inside out three times, to hide how worn they are.
+o|candle-cases|Boots too old to wear, used for keeping candles in.
+o|chapeless|With no metal tip on the case.
+t|points|Laces that held your clothes up.
+o|hipped|With a bad hip.
+o|of no kindred|That don't match.
+j|possessed with the glanders|This starts a list of nearly every sickness that a horse can get. You don't need to know them. The joke is that it goes on and on, and the horse is still walking.
+o|mose in the chine|Rot in the backbone.
+o|lampass|Swelling in the mouth.
+o|fashions|Lumps on the skin.
+o|windgalls|Swellings on the legs.
+o|spavins|Bad joints.
+o|rayed with yellows|Streaked with jaundice.
+o|the fives|Swollen glands.
+o|staggers|A sickness that makes a horse fall about.
+o|begnawn with the bots|Chewed up by worms.
+o|swayed|Sagging.
+o|shoulder-shotten|With its shoulder out.
+o|half-checked bit|A badly fitted metal piece for the horse's mouth.
+o|head-stall|Bridle.
+o|girth|Strap that goes under a horse.
+o|crupper of velure|A velvet strap that goes under the tail. It's from a lady's saddle.
+o|pack-thread|String.
+?|Why would he dress like that?|There are lots of answers. Maybe he's showing her what it's like when somebody else behaves badly. Maybe he's saying "you're marrying me, not my clothes". Maybe he likes the attention. But everybody's looking at him, and she's the one who's being shamed. Whatever he means by it, she pays.
+@ 18-21
+> Baptista: Who's coming with him?
+> Biondello: Oh, sir, his servant, who's dressed up just like the horse. He's got a linen stocking on one leg and a rough wool one on the other, tied up with a red and blue strip of cloth. He's got an old hat, with "The Mood of Forty Fancies" stuck in it instead of a feather. He's a monster, a real monster in those clothes, and nothing like a decent servant, or a gentleman's man.
+> Tranio: Some strange mood's made him do this. But he does often go around in shabby clothes.
+> Baptista: I'm glad that he's come, however he comes.
+o|lackey|Servant.
+j|caparisoned like the horse|Dressed up like the horse, and just as badly.
+o|linen stock|Linen stocking.
+o|kersey boot-hose|Rough wool stocking.
+o|red and blue list|Strip of cheap cloth.
+b|the humour of forty fancies|It was probably a song sheet, or something silly, stuck in his hat instead of a feather. Nobody's sure.
+o|pricked|Pinned.
+j|a very monster in apparel|"He looks awful."
+t|pricks|Pushes.
+o|mean-apparell’d|In poor clothes.
+o|howsoe’er|However.
+?|What's Biondello's joke for?|Everybody's upset, and he's stretching it out. "He's coming. Well, he isn't coming. His horse is coming." It's a comedian's trick. It makes them wait, and it makes us wait, so that when Petruchio does walk in, he gets the biggest laugh that there is.
+@ 22-28
+> Biondello: Well, sir, he isn't coming.
+> Baptista: Didn't you say that he's coming?
+> Biondello: Who? That Petruchio came?
+> Baptista: Yes, that Petruchio came.
+> Biondello: No, sir. I'm saying that his horse is coming, with him on its back.
+> Baptista: Well, that's the same thing.
+> Biondello: No, by Saint Jamie, I'll bet you a penny, a horse and a man are more than one, and yet they're not many.
+j|he comes not|He's starting again.
+o|all one|The same thing.
+b|I hold you a penny|It's probably from an old song that we've lost.
+@ 29-35
+> Petruchio and Grumio come in.
+> Petruchio: Come on, where are these fine people? Who's at home?
+> Baptista: You're welcome, sir.
+> Petruchio: And yet I haven't come well.
+> Baptista: You're not limping, though.
+> Tranio: Not as well dressed as I wish that you were.
+> Petruchio: If my clothes were better, I'd still rush in like this. But where's Kate? Where's my lovely bride? How is my father? Friends, I think that you're frowning. Why is this fine company staring, as if they'd seen some amazing sign, some comet, or something strange and unnatural?
+o|gallants|Fine people.
+j|I come not well|He sees that they're not happy.
+t|halt not|Aren't limping. He takes "come well" to mean "walk well".
+o|wherefore|Why.
+o|monument|Strange sign.
+o|prodigy|Something unnatural. People thought that comets meant that something bad was coming.
+@ 36-41
+> Baptista: Why, sir, you know that this is your wedding day. First we were sad because we were afraid that you wouldn't come. Now we're sadder, because you've come so badly prepared. For shame, take off these clothes! They're a disgrace to a man in your position, and an ugly sight at our wedding.
+> Tranio: And tell us, what important thing has kept you away from your wife for so long, and sent you here looking so unlike yourself?
+> Petruchio: It'd be boring to tell and rough to listen to. It's enough that I've come to keep my word, even though I've been forced to change it a bit. When there's more time I'll explain it so well that you'll be completely happy with it. But where's Kate? I've been away from her for too long. The morning's going by, and we ought to be at church.
+> Tranio: Don't see your bride in these disrespectful clothes. Go to my room and put on something of mine.
+> Petruchio: Not me, believe me. I'll see her like this.
+> Baptista: But you won't marry her like this, I hope.
+j|you know this is your wedding-day|He says it slowly, as if to a small child.
+o|unprovided|Badly prepared.
+o|doff this habit|Take off these clothes.
+o|estate|Position.
+o|of import|Important.
+o|detain’d|Kept.
+o|Tedious|Boring.
+o|digress|Change from what I promised.
+o|wears|Is going by.
+o|unreverent|Disrespectful.
+@ 42-44
+> Petruchio: Honestly, yes, just like this. So stop talking. She's marrying me, not my clothes. If I could mend what she's going to wear out in me as easily as I can change these poor clothes, it'd be good for Kate and better for me. But what a fool I am to stand here chatting with you, when I should be saying good morning to my bride, and sealing the deal with a loving kiss! (Petruchio and Grumio leave.)
+> Tranio: He means something by those crazy clothes. If we can, we'll talk him into putting on better ones before he goes to church.
+> Baptista: I'll go after him, and see how this turns out. (Baptista, Gremio and the servants leave.)
+j|To me she’s married, not unto my clothes|It's a good line, and there's truth in it. It's also exactly what you'd say if you wanted to win an argument that you'd started.
+j|what she will wear in me|She'll wear him out.
+o|accoutrements|Clothes.
+o|title|Legal right, as if she's a piece of land.
+o|event|Result.
+?|Has he got a point about the clothes?|Yes. People ought to care about who they're marrying, and not about the jacket. If he'd said it on any other day, you'd cheer. But he's picked the one morning that she can't get back, and she never agreed to be part of the lesson.
+@ 45-47
+> Tranio: (To Lucentio.) But as well as her love, we need her father to like the idea. And to make that happen, as I told your worship before, I've got to find a man. It doesn't matter much who he is, we'll make him do. He'll be Vincentio of Pisa, and he'll promise even bigger sums here in Padua than I did. Then you can quietly have what you're hoping for, and marry sweet Bianca with her father's blessing.
+> Lucentio: If the other teacher wasn't watching every step that Bianca takes, I think that it'd be good to get married in secret. Once it's done, the whole world can say no. I'll keep what's mine in spite of the whole world.
+> Tranio: We'll look into that bit by bit, and watch for our chance. We'll get the better of old Gremio, and the nosy father, Minola, and the clever, lovesick musician, Licio, and all for my master, Lucentio.
+o|concerneth us|It's important for us.
+o|It skills not much|It doesn't matter much.
+o|make assurance|Promise.
+o|narrowly|Closely.
+w|steal our marriage|"Get married in secret."
+o|vantage|Chance.
+o|over-reach|Trick.
+o|quaint|Clever.
+@ 48-55
+> Gremio comes back in.
+> Tranio: Signior Gremio, have you come from the church?
+> Gremio: As happily as I ever came home from school.
+> Tranio: And are the bride and the bridegroom coming home?
+> Gremio: A bridegroom, you say? He's a groom all right, a rough stable groom, and the girl's going to find that out.
+> Tranio: Is he worse-tempered than she is? Why, that's impossible.
+> Gremio: Why, he's a devil, a devil, a real fiend.
+> Tranio: Why, she's a devil, a devil, the devil's mother.
+j|As willingly as e’er I came from school|He couldn't get out of there fast enough.
+j|a groom indeed|A bridegroom, and also a stable boy.
+@ 56-57
+> Gremio: Nonsense. She's a lamb, a dove, a baby next to him! I'll tell you, Sir Lucentio. When the priest asked if he'd take Katharine as his wife, "Yes, by God's wounds," he said, and he swore so loudly that the shocked priest dropped the book. When he bent down to pick it up, this crazy bridegroom hit him so hard that down went priest and book, and book and priest. "Now pick them up," he said, "if anybody wants to."
+> Tranio: What did the girl say when he got up again?
+o|a fool to him|Harmless next to him.
+o|gogs-wouns|God's wounds. It was very strong swearing, and he said it in church.
+j|down fell priest and book|We don't see any of this. Gremio tells it, and it gets worse with every line.
+w|if any list|"If anybody feels like it."
+o|wench|Girl.
+@ 58
+> Gremio: She trembled and shook, because he stamped and swore as if the priest was trying to cheat him. But after they'd got through a lot of the service, he called for wine. "Cheers!" he said, as if he was on a ship, drinking with his friends after a storm. He gulped down the sweet wine, and threw the wet cake from the bottom of the cup right in the church helper's face. The only reason was that the man's beard was thin and hungry-looking, and seemed to be asking him for the cake while he was drinking. After that, he grabbed the bride around the neck, and kissed her on the lips with such a loud smack that the whole church echoed when they came apart. When I saw this, I left, because I was so ashamed. And I know that the crowd's coming right behind me. There was never such a crazy wedding before. Listen! I can hear the musicians playing.
+w|Trembled and shook|He says it as part of the fun. But she was the loudest person in Padua, and now she's shaking.
+o|vicar|Priest.
+o|cozen|Cheat.
+o|carousing|Drinking noisily.
+b|the muscadel|Sweet wine with cake in it. Everybody at a wedding shared it.
+o|sops|Pieces of wet cake.
+b|the sexton|The man who looks after the church.
+o|hungerly|Hungry-looking.
+o|clamorous|Noisy.
+o|rout|Crowd.
+o|minstrels|Musicians.
+?|What does this tell us about her?|Everything that she's done until now was loud. She's hit people, thrown things, and answered back faster than anybody. But that was at home, where she knew what would happen next. In the church nobody's in charge of this man, not even the priest. For the first time she's with somebody that she can't predict.
+?|Why does Gremio tell it, and not show it?|If you saw it, you might not laugh. A man hits a priest, and frightens a girl at the altar. When an old man tells you about it, out of breath and delighted, it turns into a story. Shakespeare does this on purpose. He gives you the one line that isn't funny, and he hides it in the middle.
+@ 59-68
+> Petruchio, Katharina, Bianca, Baptista, Hortensio, Grumio and the others come back in.
+> Petruchio: Gentlemen and friends, thank you for your trouble. I know that you're expecting to have dinner with me today, and that you've got a big wedding feast ready. But it happens that I'm in a hurry and I've got to leave, so I'm going to say goodbye here.
+> Baptista: Is it possible that you'll leave tonight?
+> Petruchio: I've got to leave today, before night comes. Don't be surprised. If you knew my business, you'd beg me to go, not to stay. Honest friends, I thank you all for watching me give myself away to this very patient, sweet, good wife. Have dinner with my father and drink to my health, because I've got to go. Goodbye to all of you.
+> Tranio: Let us beg you to stay until after dinner.
+> Petruchio: I can't.
+> Gremio: Let me beg you.
+> Petruchio: It's not possible.
+> Katharina: Let me beg you.
+> Petruchio: I'm happy.
+o|great store of wedding cheer|A big wedding feast.
+o|entreat|Beg.
+j|this most patient, sweet and virtuous wife|He says it to her face, in front of everybody who knows her.
+j|I am content|"I'm happy." She thinks that he means "to stay".
+?|What just happened here?|She said "let me beg you". Kate said please. He says "I'm happy", and she thinks that she's won. Then he says that he's happy that she asked, and he's going anyway. If he'd wanted her to learn that being gentle works, this was the moment. He's teaching her something else.
+@ 69-74
+> Katharina: Are you happy to stay?
+> Petruchio: I'm happy that you're begging me to stay. But I'm not staying, however much you beg.
+> Katharina: Now, if you love me, stay.
+> Petruchio: Grumio, my horse.
+> Grumio: Yes, sir, they're ready. The oats have eaten the horses.
+> Katharina: All right, then. Do whatever you like, I'm not going today. No, and not tomorrow either, not until I feel like it. The door's open, sir, and there's your way out. You can jog along while your boots are fresh. As for me, I won't go until I feel like it. You're going to be a fine, rude, bad-tempered husband, if you act like this so freely on the first day.
+j|entreat me how you can|She's said please, maybe for the first time in the play. He's made her ask, and then he's said no.
+j|the oats have eaten the horses|He's got it the wrong way around, on purpose or not. They've had so many oats that they're ready.
+p|jogging whiles your boots are green|"Get going while your boots are new."
+o|jolly|Bossy.
+o|surly|Rude.
+o|roundly|Freely, without holding back.
+@ 75-78
+> Petruchio: Oh, Kate, calm down. Please, don't be angry.
+> Katharina: I will be angry. What's it got to do with you? Father, be quiet. He's going to wait until I'm ready.
+> Gremio: Oh yes, sir, now it's starting.
+> Katharina: Gentlemen, go in to the wedding dinner. I can see that people can make a fool of a woman, if she hasn't got the spirit to stand up to them.
+o|stay my leisure|Wait until I'm ready.
+j|now it begins to work|He's waiting for the explosion.
+w|a woman may be made a fool|"People can make a fool out of a woman, if she doesn't stand up for herself." It's one of the truest things that anybody says in this play.
+@ 79
+> Petruchio: They will go in, Kate, because you've ordered it. Do what the bride says, all of you who came with her. Go to the feast, enjoy yourselves, live like lords, and drink big cups to her last night as a maiden. Be wild and happy, or go hang yourselves. But my pretty Kate's got to come with me. (To the others.) No, don't act tough, don't stamp, don't stare, don't fuss. I'll be the master of what's mine. She's my goods, my property. She's my house, my furniture, my field, my barn, my horse, my ox, my donkey, my anything. And here she stands. Touch her, anybody who dares. I'll take the proudest man in Padua to court if he stops me. Grumio, get your sword out, there are thieves all around us. Save your mistress, if you're a man. Don't be afraid, sweet girl, they won't touch you, Kate. I'll be your shield against a million of them. (Petruchio, Katharina and Grumio leave.)
+o|revel and domineer|Party, and live like lords.
+o|to her maidenhead|To her last hours as a virgin.
+o|look not big|Don't act tough.
+o|chattels|Property.
+b|She is my goods|It's close to what the law said. When a woman got married, nearly everything that she had was her husband's. The list with the ox and the donkey comes from the Bible, where it says that you mustn't want what belongs to your neighbor.
+o|bring mine action|Take to court.
+j|beset with thieves|Nobody's moving. He's pretending that the guests are robbers, and that he's saving her.
+o|buckler|Shield.
+?|Is he joking when he says that she's his property?|He's acting. He's playing a madman with a sword, saving a lady from a crowd of wedding guests. But the words aren't made up. In the law of that time she really did belong to him. So people have always argued about this speech. Is he making fun of husbands who think like that, or is he one? It can be both. She's gone from her own wedding dinner without a bite to eat.
+@ 80-88
+> Baptista: No, let them go, that quiet couple.
+> Gremio: If they hadn't gone fast, I'd have died laughing.
+> Tranio: Of all the crazy marriages, there was never one like this.
+> Lucentio: Miss, what do you think about your sister?
+> Bianca: That she's crazy herself, and she's got a crazy match.
+> Gremio: I promise you, Petruchio's been Kated.
+> Baptista: Neighbors and friends, the bride and the groom aren't here to fill their places at the table, but you know that there's no shortage of good things to eat. Lucentio, you'll sit in the bridegroom's place, and Bianca can take her sister's.
+> Tranio: Will sweet Bianca practice being a bride?
+> Baptista: She will, Lucentio. Come on, gentlemen, let's go.
+j|a couple of quiet ones|He's worn out.
+j|she’s madly mated|She's crazy, and she's got a crazy mate.
+j|Petruchio is Kated|"He's caught a bad case of Kate."
+o|wants|Are missing.
+o|junkets|Sweet things to eat.
+o|supply|Fill.
+j|bride it|Act like a bride. Bianca's got her sister's chair, her sister's dinner, and everybody's smiles.
+?|Why does nobody stop him?|He's got a sword out, but nobody even tries. Her father says "let them go". They laugh, they shrug, and then they sit down and eat. They wanted her married, and she's married. How it goes from here is her problem.
+EXPLAIN|It's Kate's wedding day, and the groom doesn't come. She cries in front of everybody. When he does turn up, he's in rags on a dying horse. He swears in church, hits the priest, and throws cake at a man's face. She asks him nicely to stay for the dinner, and he says no. She puts her foot down, and everybody holds their breath. So he pulls out his sword, says that she belongs to him like his horse and his barn, and carries her off.
