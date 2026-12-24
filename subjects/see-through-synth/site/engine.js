@@ -98,7 +98,11 @@ class Synth {
     go(v.f[1].Q, Q2 + MAP.edge(P.edge)); go(v.kick.gain, MAP.kick(P.kick));
     go(v.a.detune, -th / 2); go(v.b.detune, th / 2); go(v.mixB.gain, mixB(P)); go(v.pre.gain, level(P));
     const s = MAP.sustain(P.sustain), tau = MAP.decay(P.decay) / 3, last = v.env.segs[v.env.segs.length - 1];
-    if (v.env.end === Infinity && (last.to !== s || last.tau !== tau) && t > last.t) { // knob moved under a held note
+    if (v.env.end !== Infinity || (last.to === s && last.tau === tau)) return;
+    if (t <= last.t) { // knob moved while the note is still fading in: keep the fade, change what follows it
+      const a = Math.max(t, v.t0), val = v.env.at(a); last.to = s; last.tau = tau;
+      v.src.offset.cancelScheduledValues(a); v.src.offset.setValueAtTime(val, a); v.src.offset.linearRampToValueAtTime(1, last.t); v.src.offset.setTargetAtTime(s, last.t, tau);
+    } else { // knob moved under a held note
       const val = v.env.bend(t, s, tau); v.src.offset.cancelScheduledValues(t); v.src.offset.setValueAtTime(val, t); v.src.offset.setTargetAtTime(s, t, tau);
     }
   }
@@ -117,14 +121,23 @@ class Synth {
     this.voices.set(id, v); this.last = v; return v;
   }
   off(id, t = this.ctx.currentTime) {
-    const v = this.voices.get(id); if (!v) return; this.voices.delete(id);
+    const v = this.voices.get(id); if (!v) return; this.voices.delete(id); this.dying.add(v); this.fade(v, t);
+    v.src.onended = () => this.drop(v);
+  }
+  fade(v, t) {
     const [val, tau] = v.env.release(t); v.src.offset.cancelScheduledValues(t);
     t < v.t0 + v.env.A ? v.src.offset.linearRampToValueAtTime(val, t) : v.src.offset.setValueAtTime(val, t); // let go during the fade in: stop part way up
     v.src.offset.setTargetAtTime(0, t, tau);
-    this.dying.add(v); for (const o of [v.a, v.b, v.src]) o.stop(v.env.end);
-    v.src.onended = () => { this.dying.delete(v); for (const n of [this.toPitch]) for (const o of [v.a, v.b]) try { n.disconnect(o.detune); } catch { } for (const f of v.f) try { this.toCut.disconnect(f.detune); } catch { } v.amp.disconnect(); };
+    for (const o of [v.a, v.b, v.src]) o.stop(v.env.end);
   }
-  allOff() { for (const id of [...this.voices.keys()]) this.off(id); }
+  drop(v) { if (!this.dying.delete(v)) return; for (const o of [v.a, v.b]) try { this.toPitch.disconnect(o.detune); } catch { } for (const f of v.f) try { this.toCut.disconnect(f.detune); } catch { } v.amp.disconnect(); }
+  allOff() { // stops what is sounding and also what is only queued up
+    const t = this.ctx.currentTime; for (const id of [...this.voices.keys()]) this.off(id);
+    for (const v of [...this.dying]) {
+      if (v.t0 > t) { v.env.end = 0; this.drop(v); for (const o of [v.a, v.b, v.src]) o.stop(t); }
+      else if (v.env.segs[v.env.segs.length - 1].t > t) this.fade(v, t);
+    }
+  }
   tail(t) { const S = this.S; if (this.voices.size || this.dying.size) this.busy = t; return t - (this.busy ?? -99) < .3 + (S.mix > .02 ? MAP.gap(S.gap) * (1 + 40 * S.repeats ** 3) : 0); }
 }
 const mixB = P => Math.min(1, P.thick * 8);
