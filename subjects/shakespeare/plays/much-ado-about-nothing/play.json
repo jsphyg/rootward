@@ -1,0 +1,234 @@
+{
+ "title": "Much Ado About Nothing",
+ "slug": "much-ado-about-nothing",
+ "src": "much-ado-about-nothing",
+ "sp": [
+  [
+   "1.3",
+   12,
+   "Don John"
+  ],
+  [
+   "3.1",
+   5,
+   "Hero"
+  ],
+  [
+   "5.2",
+   13,
+   "Benedick"
+  ],
+  [
+   "5.3",
+   4,
+   "Claudio"
+  ],
+  [
+   "5.3",
+   5,
+   "Claudio"
+  ],
+  [
+   "5.3",
+   7,
+   "The song"
+  ],
+  [
+   "5.4",
+   26,
+   "Claudio"
+  ]
+ ],
+ "fix": [],
+ "names": [],
+ "titles": {
+  "1.1": "A merry war",
+  "1.2": "Half a story",
+  "1.3": "The unhappy brother",
+  "2.1": "The masked party",
+  "2.2": "A plan to ruin a wedding",
+  "2.3": "Benedick in the bushes",
+  "3.1": "Beatrice in the bushes",
+  "3.2": "Benedick has a toothache",
+  "3.3": "The worst policemen in the world",
+  "3.4": "The morning of the wedding",
+  "3.5": "No time to listen",
+  "4.1": "The wedding",
+  "4.2": "The trial",
+  "5.1": "A challenge",
+  "5.2": "Bad at poetry",
+  "5.3": "At the tomb",
+  "5.4": "One more surprise"
+ },
+ "pitch": "Beatrice and Benedick can’t stand each other, and all their friends can see that they’re in love. It’s a romantic comedy about two people who won’t stop arguing.",
+ "ask": "Who won?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [],
+ "words": [
+  [
+   "ado",
+   "fuss, trouble"
+  ],
+  [
+   "noting",
+   "noticing, watching, overhearing. It sounded like “nothing”"
+  ],
+  [
+   "wit",
+   "cleverness, being funny"
+  ],
+  [
+   "sad",
+   "serious"
+  ],
+  [
+   "troth, faith",
+   "“honestly”, “I promise”"
+  ],
+  [
+   "cuckold, horns",
+   "a man whose wife is unfaithful, and the joke about him"
+  ],
+  [
+   "maid",
+   "an unmarried girl, or a virgin"
+  ],
+  [
+   "a’",
+   "he"
+  ],
+  [
+   "an",
+   "if"
+  ],
+  [
+   "fain",
+   "gladly"
+  ],
+  [
+   "warrant",
+   "promise, guarantee"
+  ],
+  [
+   "presently",
+   "right away"
+  ],
+  [
+   "stay",
+   "wait"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "fashion",
+   "style, or to shape"
+  ],
+  [
+   "orchard",
+   "garden"
+  ],
+  [
+   "proper",
+   "handsome, fine"
+  ],
+  [
+   "slander",
+   "a lie that ruins somebody’s name"
+  ],
+  [
+   "blood",
+   "passion, desire, or a blush"
+  ],
+  [
+   "hither, thither, hence",
+   "here, there, away"
+  ],
+  [
+   "break with",
+   "tell, bring up a subject"
+  ],
+  [
+   "knave",
+   "rascal, villain"
+  ]
+ ],
+ "who": [
+  [
+   "Beatrice",
+   "BEE-uh-triss",
+   "Leonato’s niece. She’s funnier than everybody, and she’ll never marry."
+  ],
+  [
+   "Benedick",
+   "BEN-uh-dick",
+   "A soldier from Padua. He’s funnier than everybody, and he’ll never marry."
+  ],
+  [
+   "Hero",
+   "HEER-oh",
+   "Leonato’s daughter. She’s quiet when men are around."
+  ],
+  [
+   "Claudio",
+   "KLAW-dee-oh",
+   "A brave young count. He falls in love, and he’s easily fooled."
+  ],
+  [
+   "Don Pedro",
+   "PAY-droh",
+   "A prince. He’s the friend and commander of the other two."
+  ],
+  [
+   "Don John",
+   "",
+   "His half brother. He’s miserable, and he wants company."
+  ],
+  [
+   "Leonato",
+   "lee-uh-NAH-toh",
+   "The governor of Messina. Everyone’s staying at his house."
+  ],
+  [
+   "Antonio",
+   "",
+   "His old brother."
+  ],
+  [
+   "Borachio and Conrade",
+   "bor-AH-chee-oh, KON-rad",
+   "Don John’s men."
+  ],
+  [
+   "Margaret and Ursula",
+   "UR-suh-luh",
+   "Hero’s maids."
+  ],
+  [
+   "Dogberry",
+   "",
+   "He’s in charge of the night guard. He loves long words, and he gets them all wrong."
+  ],
+  [
+   "Verges",
+   "VUR-jiss",
+   "Dogberry’s old partner."
+  ],
+  [
+   "Friar Francis",
+   "",
+   "A priest."
+  ],
+  [
+   "Balthasar",
+   "BAL-thuh-zar",
+   "A singer."
+  ],
+  [
+   "The Sexton",
+   "",
+   "A church clerk who knows how to ask a question."
+  ]
+ ]
+}

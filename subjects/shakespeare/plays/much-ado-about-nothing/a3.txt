@@ -1,0 +1,592 @@
+== 3.1
+WHERE|a|Leonato’s garden.
+WHO|Hero, her two maids, Margaret and Ursula, and Beatrice, hiding.
+WANT|It's Beatrice's turn to be tricked.
+BEFORE|The trick worked on Benedick. Now the women do their half of it.
+@ 0-2
+> Hero, Margaret and Ursula come in.
+> Hero: Good Margaret, run to the sitting room. You'll find my cousin Beatrice there, talking to the prince and Claudio. Whisper in her ear that Ursula and I are walking in the garden, and that we're talking about nothing but her. Say that you overheard us. Tell her to creep into that shelter of leaves, where the honeysuckle, which the sun made grow, won't let the sun in. It's like a king's favorites, who get proud because of him, and then use their pride against him. She'll hide there to listen to us. That's your job. Do it well, and leave us alone.
+> Margaret: I'll make her come right away, I promise. (She goes.)
+o|parlour|Sitting room.
+o|Proposing|Talking.
+o|discourse|Conversation.
+o|pleached bower|A shelter made of branches twisted together.
+p|like favourites|The sun made the plant grow, and now it shuts the sun out. Shakespeare had a real lord in mind, perhaps: some of Queen Elizabeth's favorites turned against her.
+o|propose|Conversation.
+t|office|Job.
+?|Is this the same Hero?|She's giving orders, she's got a plan, and she makes a clever comparison about politics. When it's just women in the garden, she's funny and sharp. Remember this Hero, because you won't see much of her when the men come back.
+@ 3-6
+> Hero: Now, Ursula, when Beatrice comes, we'll walk up and down this path, and we must talk only about Benedick. When I say his name, you praise him more than any man ever deserved. I'll talk about how Benedick's sick with love for Beatrice. That's what clever little Cupid's arrow is made of. It can hurt you just by what you hear.
+> Beatrice comes in behind them.
+> Hero: Start now. Look, Beatrice is running along close to the ground, like a bird, to hear what we say.
+> Ursula: The best part of fishing is to see the fish cut through the silver water with its golden fins, and greedily swallow the hook. That's how we're fishing for Beatrice, who's hidden right now in the honeysuckle. Don't worry about my part of the conversation.
+o|trace|Walk along.
+o|alley|Garden path.
+o|merit|Deserve.
+p|wounds by hearsay|You don't have to see somebody to fall in love. You only have to hear something. "Hearsay" is what other people say.
+o|lapwing|A bird that runs along the ground with its head down.
+o|angling|Fishing. Claudio said the same about Benedick: "this fish will bite".
+p|golden oars|The fish's fins.
+o|treacherous bait|Food that's really a trap.
+o|couched|Hidden, lying down.
+o|woodbine coverture|Shelter of honeysuckle.
+@ 7:0-13:3
+> Hero: Then let's go near her, so that she doesn't miss a word of the sweet lies that we're putting out for her. (They walk up to the shelter. Aloud) No, really, Ursula, she's too scornful. I know that she's as shy and wild as a hawk on a cliff.
+> Ursula: But are you sure that Benedick loves Beatrice so much?
+> Hero: The prince says so, and so does my fiancé.
+> Ursula: And did they ask you to tell her about it, madam?
+> Hero: They begged me to let her know. But I persuaded them, if they loved Benedick, to tell him to fight against his feelings, and never let Beatrice know.
+> Ursula: Why did you do that? Doesn't the gentleman deserve as lucky a marriage as Beatrice could ever give him?
+> Hero: Oh, god of love! I know that he deserves everything that a man could be given. But Nature never made a woman's heart out of prouder stuff than Beatrice's.
+t|coy|Shy, hard to approach.
+o|haggards|Wild hawks that nobody has tamed.
+o|new-trothed|Newly engaged.
+o|entreat|Beg.
+o|acquaint|Tell.
+w|wrestle with affection|"Fight against his love."
+w|as full as fortunate a bed|"As good a marriage."
+o|yielded to|Given to.
+t|fram'd|Made.
+@ 13:4-15:3
+> Scorn sparkles in her eyes, and despises everything that they look at. She thinks so much of her own wit that nothing else seems to matter to her. She can't love, or even imagine what it's like, because she's so in love with herself.
+> Ursula: I think so too. So it certainly wouldn't be good for her to know that he loves her, in case she makes fun of it.
+> Hero: Yes, that's true. I've never seen a man yet, however clever, or noble, or young, or handsome, whom she couldn't turn inside out. If he had a fair face, she'd swear that the gentleman ought to be her sister.
+p|ride sparkling|Scorn's like a rider in her eyes.
+o|Misprising|Despising.
+w|All matter else seems weak|"Everything else seems stupid."
+o|self-endeared|In love with herself.
+t|sport|Fun.
+t|rarely featured|Unusually handsome.
+p|spell him backward|Witches were supposed to say prayers backward. She turns everything good about him into something bad.
+@ 15:4-16:*
+> If he was dark, then Nature was trying to draw a clown, and made an ugly blot. If he was tall, he was a spear with a bad point. If he was short, he was a tiny carving, badly done. If he talked, he was a weathervane that turned in every wind. If he was silent, he was a block of wood that no wind could move. So she turns every man's wrong side out, and never gives truth and goodness what they've earned by being simple and real.
+> Ursula: Yes, yes, that sort of nagging isn't nice.
+t|black|Dark-haired, dark-skinned.
+t|an antique|An "antic", a silly, ugly figure. It could be a clown.
+o|foul blot|Ugly spot of ink.
+o|lance ill-headed|A spear with a bad point.
+t|low|Short.
+o|agate|A small stone with a figure cut into it, for a ring.
+o|vane|A pointer on a roof that shows which way the wind's blowing.
+o|simpleness|Honesty.
+o|merit purchaseth|Goodness earns.
+o|carping|Finding fault.
+?|Is this true about Beatrice?|Completely. It's exactly what she did in 2.1 with the beards and the bachelors. The women's trick is different from the men's. The men told Benedick how much he was loved. The women tell Beatrice what's wrong with her. And she has to sit in a bush, and she can't answer.
+@ 17-20
+> Hero: No, being so odd, and so different from everyone, as Beatrice is, can't be nice. But who'd dare to tell her? If I said anything, she'd mock me into thin air. Oh, she'd laugh me out of my skin, and crush me to death with her jokes. So let Benedick burn away in sighs, like a covered fire, and waste away inside. It's a better death than being mocked to death. That's as bad as being tickled to death.
+> Ursula: Tell her about it anyway, and hear what she says.
+> Hero: No, I'd rather go to Benedick, and advise him to fight his feelings. And I'll make up some harmless lies to spoil my cousin's name. You don't know how much a bad word can poison somebody's love.
+> Ursula: Oh, don't do your cousin such a wrong! Somebody who's supposed to be so quick and clever can't have so little sense as to refuse a gentleman as wonderful as Benedick.
+w|from all fashions|"Unlike everybody else."
+b|press me to death|A real punishment. Heavy stones were piled on a prisoner until he spoke or died.
+p|cover'd fire|A fire that's been covered burns hot underneath.
+o|counsel|Advise.
+o|honest slanders|Harmless lies.
+o|prized|Thought.
+j|How much an ill word may empoison liking|She says it for fun. Tomorrow somebody's going to do it to her.
+@ 21-27
+> Hero: He's the best man in Italy, always excepting my dear Claudio.
+> Ursula: Please don't be angry with me, madam, for saying what I think. For looks, for style, for conversation and for courage, Benedick is number one in all of Italy.
+> Hero: He certainly has an excellent reputation.
+> Ursula: He'd earned it by being excellent before he had it. When are you getting married, madam?
+> Hero: Why, tomorrow, and then every day after that. Come on, let's go in. I'll show you some clothes, and you can tell me which is best for tomorrow.
+> Ursula: (quietly) She's caught, I promise you. We've got her, madam.
+> Hero: (quietly) If that's so, then love happens by accident. Cupid kills some people with arrows, and some with traps. (Hero and Ursula go.)
+t|my fancy|What I think.
+t|argument|Conversation.
+o|foremost in report|First in people's opinion.
+j|every day, tomorrow|"From tomorrow I'll be married every day."
+o|attires|Clothes, or headdresses.
+t|furnish|Dress.
+p|limed|Caught like a bird. People spread a sticky stuff called lime on branches.
+o|haps|Chance, accident.
+?|How do you persuade somebody who's too clever to be persuaded?|You don't talk to her at all. You let her listen. First they say that he's dying for her, then that she's cruel, then that he's the best man in Italy. By the end, saying no would feel like a crime.
+@ 28
+> Beatrice: (coming out) Why are my ears burning? Can this be true? Do they really blame me so much for being proud and scornful? Goodbye, contempt! And goodbye, girlish pride! Nobody says anything good about people like that behind their backs. And Benedick, go on loving me. I'll love you back, and tame my wild heart to your loving hand. If you do love me, my kindness will lead you to tie our love together with a wedding ring. Other people say that you deserve it, and I believe it, and not only because they say so. (She goes.)
+p|What fire is in mine ears|We still say that your ears burn when people are talking about you.
+o|Contempt|Scorn.
+o|adieu|Goodbye, in French.
+w|No glory lives behind the back|"People like that don't get praised behind their backs."
+o|requite|Pay back, love in return.
+p|Taming my wild heart|Hero called her a wild hawk. She's heard it, and she's going to come to his hand.
+o|incite|Encourage.
+w|better than reportingly|"Not only because people say so."
+?|Why does she suddenly speak in rhyme?|She's talked in quick, joking prose all through the play. Now she has ten lines on her own, and they're verse, and they rhyme. It's almost a sonnet, and there isn't one joke in it. Benedick argued with himself for a page. She's hurt, and she's honest, and she changes in a minute.
+EXPLAIN|Now the women do the same to Beatrice. Hero and her maid talk loudly in the garden, knowing that she's hiding there. They say that Benedick's madly in love with her, and that nobody dares to tell her, because she's so proud that she'd only laugh at him. It hurts, because it's true. When they've gone, she makes up her mind to stop being proud and love him back.
+== 3.2
+WHERE|b|A room in Leonato’s house.
+WHO|Benedick and his friends. And then Don John.
+WANT|His friends want to tease him about being in love. Don John wants to break Claudio's heart.
+BEFORE|It's the day before the wedding.
+@ 0-7
+> Don Pedro, Claudio, Benedick and Leonato come in.
+> Don Pedro: I'm only staying until you're married, and then I'm going home to Aragon.
+> Claudio: I'll go with you, my lord, if you'll let me.
+> Don Pedro: No, that would spoil the shine on your marriage. It'd be like showing a child his new coat and not letting him wear it. I'll just ask Benedick to come with me. From the top of his head to the soles of his feet, he's nothing but fun. He's cut Cupid's bowstring two or three times, and the little killer doesn't dare to shoot at him. His heart's as sound as a bell, and his tongue's the clapper, because whatever his heart thinks, his tongue says.
+> Benedick: Gentlemen, I'm not the man I was.
+> Leonato: That's what I say. I think you're more serious.
+> Claudio: I hope he's in love.
+> Don Pedro: Hang him, the rascal! There isn't a drop of blood in him that love could really touch. If he's sad, he needs money.
+o|consummate|Completed.
+o|thither|There.
+o|vouchsafe|Allow.
+p|soil in the new gloss|"A stain on the new shine."
+o|crown|Top.
+j|the little hangman|Cupid's a rascal who kills people for a living.
+o|clapper|The part inside a bell that hits it.
+o|Gallants|Fine gentlemen.
+o|truant|Rascal, somebody who's missing his duty.
+t|sad|Serious.
+w|he wants money|"He's short of money."
+@ 8-15
+> Benedick: I've got a toothache.
+> Don Pedro: Pull it out.
+> Benedick: Hang it!
+> Claudio: You have to hang it first, and pull it out afterward.
+> Don Pedro: What, sighing about a toothache?
+> Leonato: It's only a bit of fluid, or a worm.
+> Benedick: Well, everybody can handle a pain, except the one who's got it.
+> Claudio: I still say that he's in love.
+b|toothache|People said that lovers got toothache. He's picked the worst possible excuse.
+j|hang it first, and draw it afterwards|"Draw" means pull out a tooth. It also means pull out a man's insides, which they did to traitors after they'd hanged them.
+b|a humour or a worm|People thought that toothache was caused by bad fluid, or by a tiny worm in the tooth.
+j|everyone can master a grief|He's right, and it's a good line. It's easy to be brave about somebody else's pain.
+?|Why does he say that it's a toothache?|He's shaved, so he's holding his face, and he has to say something. And he can't say "I'm in love", because he's spent years laughing at people who say that. So he stands there, with everybody laughing, and takes his medicine.
+@ 16-20
+> Don Pedro: There's no sign of love in him, unless he loves wearing strange clothes. He's a Dutchman today, and a Frenchman tomorrow, or two countries at once: a German from the waist down, all baggy pants, and a Spaniard from the hip up, with no jacket. He does seem to be in love with that silliness, but he's no fool for love, though you'd like to think so.
+> Claudio: If he isn't in love with some woman, you can't trust the old signs any more. He brushes his hat every morning. What do you think that means?
+> Don Pedro: Has anyone seen him at the barber's?
+> Claudio: No, but somebody's seen the barber's man with him, and the hair that used to be on his cheeks has already been used to stuff tennis balls.
+> Leonato: He does look younger, without his beard.
+t|fancy|Love, and then "a liking for something odd".
+o|slops|Wide, baggy pants.
+o|foolery|Silliness.
+o|bode|Mean, be a sign of.
+o|a'|He.
+b|stuffed tennis balls|Tennis balls really were stuffed with hair.
+j|by the loss of a beard|He's shaved it off! In 2.1 Beatrice said that she couldn't stand a husband with a beard.
+@ 21-27
+> Don Pedro: And he's rubbing himself with perfume. Can you sniff him out by that?
+> Claudio: That's as good as saying that the sweet boy's in love.
+> Don Pedro: The best sign of it is how sad he is.
+> Claudio: And when did he ever wash his face before?
+> Don Pedro: Yes, or put makeup on? I've heard what they say about that.
+> Claudio: And what about his funny spirit? It's crept into a guitar string, and now other people play on it.
+> Don Pedro: Yes, that says a lot. In conclusion, in conclusion, he's in love.
+o|civet|Perfume made from a wild cat.
+t|smell him out|Two meanings: work out his secret, and smell him.
+o|wont|In the habit.
+t|paint himself|Wear makeup.
+w|crept into a lute-string|Lovers sang sad songs to the lute.
+o|stops|The places where you press the strings.
+o|melancholy|Sadness.
+?|Why doesn't he fight back?|The old Benedick would have had them on the floor. Now he stands there, shaved, washed and perfumed, and says that he's got a toothache. That's how you can tell that it's real. He can't make a joke of it any more.
+@ 28-34
+> Claudio: And I know who loves him.
+> Don Pedro: I'd like to know that too. I bet that it's somebody who doesn't know him.
+> Claudio: Yes, she does, and all his bad habits too. And in spite of everything, she's dying for him.
+> Don Pedro: She'll be buried face up.
+> Benedick: None of this is a cure for toothache. Old sir, come for a walk with me. I've thought of eight or nine wise words to say to you, and these clowns mustn't hear them. (Benedick and Leonato go.)
+> Don Pedro: I'd bet my life that he's going to talk to him about Beatrice.
+> Claudio: That's it. By now Hero and Margaret have played their parts with Beatrice, and then the two bears won't bite each other when they meet.
+o|warrant|Bet, promise.
+o|ill conditions|Bad habits.
+j|dies for him|"To die" also meant to have sex. So does "buried with her face upwards".
+o|charm|Cure, magic.
+o|hobby-horses|Clowns. A hobby horse was a man dressed as a horse in a village dance.
+t|break with him|Talk to him.
+@ 35-45
+> Don John comes in.
+> Don John: My lord and brother, God save you!
+> Don Pedro: Good evening, brother.
+> Don John: If you've got time, I'd like to speak to you.
+> Don Pedro: Alone?
+> Don John: If you like. But Count Claudio can hear it, because it's about him.
+> Don Pedro: What's the matter?
+> Don John: (to Claudio) Does your lordship mean to get married tomorrow?
+> Don Pedro: You know he does.
+> Don John: I don't know that, when he knows what I know.
+> Claudio: If there's any reason why I shouldn't, please tell me.
+o|Good den|Good evening.
+o|impediment|Reason against it.
+t|discover|Tell.
+j|when he knows what I know|He makes them pull it out of him. People believe a thing more if they've had to ask for it.
+@ 46-52
+> Don John: You may think that I don't like you. Wait and see, and judge me better by what I'm going to show you now. As for my brother, I think that he's very fond of you, and out of love he's helped to arrange your marriage. What a waste of courting, and what a waste of trouble!
+> Don Pedro: Why, what's the matter?
+> Don John: I came here to tell you. To cut it short, because we've been talking about her too long, the lady's unfaithful.
+> Claudio: Who, Hero?
+> Don John: Yes, her. Leonato's Hero, your Hero, every man's Hero.
+> Claudio: Unfaithful?
+> Don John: That word's too good to describe how wicked she is. I could say that she's worse. Think of a worse name, and I'll fit it to her. Don't be amazed until you've got more proof. Just come with me tonight, and you'll see somebody climb in at her bedroom window, on the very night before her wedding day. If you still love her then, marry her tomorrow. But it would be better for your honor to change your mind.
+o|hereafter|Later.
+o|manifest|Show.
+o|holp to effect|Helped to arrange.
+o|ensuing|Coming.
+o|suit ill spent|Wasted courting.
+t|circumstances shortened|"To cut a long story short."
+t|disloyal|Unfaithful.
+w|every man's Hero|"Anybody can have her." It's one of the cruelest lines in the play, and it takes two seconds.
+t|warrant|Proof.
+?|How does he do it?|"I know that you don't trust me." "I don't want to say it." "Don't believe me, come and see." It's perfect. And he keeps using the word "honour". He knows that with these two, that's the button to press.
+@ 53-61
+> Claudio: Can this be true?
+> Don Pedro: I won't believe it.
+> Don John: If you don't dare to trust your own eyes, then don't say that you know anything. If you follow me, I'll show you enough, and when you've seen more and heard more, do whatever you think is right.
+> Claudio: If I see anything tonight to stop me marrying her tomorrow, I'll shame her there in the church, in front of everyone, where I was going to marry her.
+> Don Pedro: And as I courted her for you, I'll help you to disgrace her.
+> Don John: I won't say anything more against her until you've seen it for yourselves. Stay calm until midnight, and let it speak for itself.
+> Don Pedro: Oh, what an awful turn this day has taken!
+> Claudio: Oh, what a strange, cruel blow!
+> Don John: Oh, what a disaster, stopped just in time! That's what you'll say when you've seen the rest. (They go.)
+o|congregation|The people in church.
+o|disparage|Say bad things about.
+w|bear it coldly|"Stay calm."
+o|untowardly|Badly.
+o|thwarting|Blocking, spoiling.
+o|sequel|What comes next.
+j|O plague right well prevented|All three lines match, like people singing together. He's got them speaking his tune.
+?|What has Claudio already decided?|He hasn't seen a thing. All he's got is the word of a man who fought a war against him, and lied to him last week. And he's already planning how to hurt her, in public, in the church. He doesn't say "I'll ask her". He doesn't even say "I hope that it isn't true".
+EXPLAIN|Benedick has shaved off his beard, and he says that he's got a toothache, so his friends know that he's in love. While they're laughing at him, Don John comes in and tells Claudio that Hero has another man, and that he can prove it tonight. And Claudio, who hasn't seen anything yet, promises to shame her in front of everybody at the wedding.
+== 3.3
+WHERE|c|A street.
+WHO|Dogberry, who's in charge of the town's night guard, his old partner, Verges, and the guards. Then Borachio and Conrade.
+WANT|Dogberry wants to give his men their orders. They'd like to sleep.
+BEFORE|It's the night before the wedding. The trick at the window has just happened, and we didn't see it.
+@ 0-7
+> Dogberry and Verges come in with the guards.
+> Dogberry: Are you good, honest men?
+> Verges: Yes, or it'd be a pity if they didn't suffer salvation, body and soul.
+> Dogberry: No, that'd be too good a punishment for them, if they had any loyalty in them, when they've been chosen for the prince's guard.
+> Verges: Well, give them their orders, neighbor Dogberry.
+> Dogberry: First, who do you think is the most undeserving man to be constable?
+> First Watch: Hugh Oatcake, sir, or George Seacole, because they can read and write.
+> Dogberry: Come here, neighbor Seacole. God's blessed you with a good name. Good looks are a matter of luck, but reading and writing come by nature.
+b|the Watch|Ordinary men who took turns to walk the streets at night. There weren't any police.
+j|suffer salvation|He means "damnation". "Salvation" is going to heaven.
+j|allegiance|"Loyalty." He means the opposite.
+t|charge|Orders.
+j|desartless|He means "deserving". He's just asked who's the worst man for the job.
+o|constable|Officer, policeman.
+b|Seacole|Good coal that came by sea, so it's a fine name to have.
+t|well-favoured|Good-looking.
+j|to write and read comes by nature|He's got it exactly the wrong way around.
+?|What's so funny about the way he talks?|Dogberry loves big words, and he never gets one right. It usually comes out as the opposite of what he means. So listen for the word that he's trying to say. The real joke's that he's completely sure of himself.
+@ 8-14
+> Second Watch: And both of those, master constable...
+> Dogberry: You've got. I knew that you'd say that. Well, for your looks, sir, thank God, and don't boast about it. And as for your reading and writing, show it when nobody needs that sort of showing off. People here think that you're the most senseless and suitable man to be constable of the guard, so you carry the lantern. These are your orders: you'll comprehend all vagrants. You'll tell any man to stop, in the prince's name.
+> Second Watch: What if he won't stop?
+> Dogberry: Well, then, take no notice of him, and let him go. Then call the rest of the guard together, and thank God that you've got rid of a villain.
+> Verges: If he won't stop when he's told to, he isn't one of the prince's subjects.
+> Dogberry: True, and they mustn't meddle with anybody but the prince's subjects. And you mustn't make any noise in the streets, because for the guard to chat and talk is most tolerable, and nobody could stand it.
+> Watch: We'd rather sleep than talk. We know what a guard ought to do.
+j|senseless|He means "sensible".
+j|comprehend all vagrom men|He means "apprehend all vagrants", arrest all tramps. "Comprehend" is "understand".
+o|bid any man stand|Tell any man to stop.
+o|knave|Villain, rascal.
+o|babble|Chatter.
+j|most tolerable|He means "intolerable". "Tolerable" is "not too bad".
+j|let him go|This is his advice for every kind of criminal. If he won't stop, let him.
+@ 15-20
+> Dogberry: Why, you talk like an old and very quiet guard. I can't see that sleeping could hurt anybody. Just be careful that nobody steals your weapons. Well, you must call at all the pubs, and tell the people who are drunk to go to bed.
+> Watch: What if they won't?
+> Dogberry: Well, then, leave them alone until they're sober. If they don't give you a better answer then, you can say that they aren't the men you took them for.
+> Watch: All right, sir.
+> Dogberry: If you meet a thief, your job allows you to suspect that he isn't an honest man. And with men like that, the less you have to do with them, the better it is for your honesty.
+> Watch: If we know that he's a thief, shouldn't we grab him?
+o|ancient|Old, experienced.
+o|bills|Long poles with a blade on the end.
+o|ale-houses|Pubs.
+o|sober|Not drunk any more.
+o|by virtue of your office|Because of your job.
+t|true man|Honest man.
+o|meddle or make|Have anything to do.
+?|Would you feel safe in Messina at night?|Not from thieves. But there's something nice about it, too. Dogberry's guards never hurt anyone. All the harm in this play is done by gentlemen.
+@ 21-27
+> Dogberry: Well, your job does allow you to. But I think that if you touch tar, you get dirty. If you do catch a thief, the most peaceful thing is to let him show you what he is, and steal away.
+> Verges: People have always called you a merciful man, partner.
+> Dogberry: It's true, I wouldn't choose to hang a dog, and far more a man who's got any honesty in him.
+> Verges: If you hear a child crying in the night, you must call the nurse, and tell her to quiet it.
+> Watch: What if the nurse is asleep, and won't hear us?
+> Dogberry: Well, then, go away in peace, and let the child wake her up with its crying. A sheep that won't listen to her own lamb when it baas will never answer a calf when it bleats.
+> Verges: That's very true.
+p|they that touch pitch will be defiled|It's from the Bible. Pitch is black, sticky tar.
+j|steal out of your company|It's a good joke, if he knows that he's made one. He probably doesn't.
+j|much more a man|He means "much less".
+o|still|Quiet.
+o|ewe|Female sheep.
+o|baes|Baas.
+@ 28-34
+> Dogberry: That's the end of your orders. You, constable, represent the prince himself. If you meet the prince at night, you can stop him.
+> Verges: No, by Our Lady, I don't think that he can.
+> Dogberry: I'll bet five shillings to one, with anyone who knows the law, that he can stop him. Well, not unless the prince wants him to, because the guard shouldn't offend anyone, and it's an offense to stop a man against his will.
+> Verges: By Our Lady, I think you're right.
+> Dogberry: Ha, ha, ha! Well, friends, good night. If anything important happens, call me. Keep each other's secrets, and your own. Good night. Come on, neighbor.
+> Watch: Well, friends, we've heard our orders. Let's go and sit here on the church bench until two, and then all go to bed.
+> Dogberry: One more word, honest neighbors. Please watch Leonato's door, because the wedding's there tomorrow, and there's a lot of fuss tonight. Goodbye. Be vigitant, I beg you. (Dogberry and Verges go.)
+t|present|Represent.
+t|stay|Stop.
+o|by'r lady|By Our Lady, the Virgin Mary.
+o|statutes|Laws.
+t|chances|Happens.
+t|weight|Importance.
+o|counsels|Secrets.
+o|coil|Fuss, bustle.
+j|vigitant|He means "vigilant", watchful.
+?|Is he a fool?|Yes. But look at what he's told them: don't bother anybody, keep quiet, stay out of trouble, sit on a bench. And because they're sitting quietly on a bench, they're about to hear something that nobody else in the play has managed to notice.
+@ 35-42
+> Borachio and Conrade come in.
+> Borachio: Hey, Conrade!
+> Watch: (quietly) Shh! Don't move.
+> Borachio: Conrade, I said!
+> Conrade: I'm here, man, right at your elbow.
+> Borachio: That's why my elbow was itching. I thought that I was going to get a scab.
+> Conrade: I'll pay you back for that. Now go on with your story.
+> Borachio: Then stand close, under this roof, because it's drizzling, and I'll tell you everything, like a proper drunk.
+o|Mass|By the Mass, an oath.
+j|a scab|Two meanings: a crust on your skin, and a nasty person.
+o|penthouse|A sloping roof that sticks out from a wall.
+j|like a true drunkard|His name means "drunk", and there's a saying that drunk people tell the truth.
+@ 43-48
+> Watch: (quietly) It's some treason, friends. Stay hidden.
+> Borachio: Well, then, I've earned a thousand gold coins from Don John.
+> Conrade: Is it possible for a crime to be that expensive?
+> Borachio: You ought to ask whether it's possible for a criminal to be that rich. When rich villains need poor ones, the poor ones can ask any price they like.
+> Conrade: I'm amazed.
+> Borachio: That shows that you're new at this. You know that the fashion of a jacket or a hat or a cloak doesn't tell you anything about a man.
+o|treason|A crime against your ruler.
+t|close|Hidden.
+t|dear|Expensive.
+o|villainy|Crime, wickedness.
+w|unconfirmed|"Without experience."
+t|nothing to a man|"Doesn't make the man."
+?|What kind of man is Borachio?|He's clever, he's proud of his work, and he's very well paid. He's also got a conscience in there somewhere, though he hasn't noticed it yet. Remember the thousand gold coins. When he finds out what they really bought, he'll wish that he'd never seen them.
+@ 49-55
+> Conrade: Yes, it's clothes.
+> Borachio: I mean the fashion.
+> Conrade: Yes, fashion's fashion.
+> Borachio: Tut! I might as well say that a fool's a fool. But don't you see what an ugly thief this fashion is?
+> Watch: (quietly) I know that Deformed. He's been a nasty thief for seven years. He goes around like a gentleman. I remember his name.
+> Borachio: Did you hear somebody?
+> Conrade: No, it was the weathervane on the house.
+o|apparel|Clothes.
+t|deformed thief|"Fashion makes people look ugly, and it steals their money."
+j|I know that Deformed|The guard thinks that "Deformed" is somebody's name. From now on they'll be hunting for a thief who doesn't exist.
+o|vane|Weathervane.
+@ 56-57
+> Borachio: Don't you see, I said, what an ugly thief this fashion is? How it spins all the young men between fourteen and thirty-five around until they're dizzy? Sometimes it dresses them like Pharaoh's soldiers in some dirty old painting, sometimes like the priests of the god Bel in the old church window, and sometimes like Hercules without his beard, in that filthy, moth-eaten curtain, where the front of his pants looks as big as his club.
+> Conrade: I see all that, and I see that fashion wears out more clothes than people do. But aren't you dizzy with fashion yourself, if you've slipped out of your story to tell me about it?
+o|giddily|In a dizzy way.
+o|hot bloods|Lively young men.
+b|Pharaoh's soldiers|The Egyptians who chased Moses into the Red Sea, in the Bible.
+o|reechy|Dirty with smoke.
+b|god Bel's priests|From another Bible story. They tricked a king.
+o|smirched|Stained, dirty.
+b|codpiece|A padded pouch that men wore at the front of their pants.
+o|massy|Big, heavy.
+?|Why's he rambling about clothes?|He's drunk. But he's saying something, too. Clothes don't tell you who a person is, and people are fooled by them. Tonight he's put Margaret in Hero's clothes, and two clever men have been fooled.
+@ 58-61
+> Borachio: No, I'm not. But you should know that tonight I've been making love to Margaret, Lady Hero's maid, and calling her Hero. She leaned out of her mistress's bedroom window, and said good night to me a thousand times. I'm telling this badly. I should have told you first how my master, Don John, put the prince and Claudio in place, and filled their heads with it, and how they watched this loving meeting from far off in the garden.
+> Conrade: And they thought that Margaret was Hero?
+> Borachio: Two of them did, the prince and Claudio. But that devil, my master, knew that she was Margaret. It was partly his oaths, which took hold of them first, and partly the dark night, which tricked them, but mostly it was my wickedness, which proved every lie that Don John had told. Off went Claudio, in a rage. He swore that he'd meet her at church the next morning, as they'd arranged, and there, in front of everybody, shame her with what he'd seen that night, and send her home again without a husband.
+> First Watch: In the prince's name, stop!
+t|wooed|Courted.
+o|possessed|Filled with ideas, as if by a devil.
+o|amiable encounter|Loving meeting.
+o|oaths|Promises that it's true.
+o|slander|Lie that ruins somebody's name.
+w|as he was appointed|"As they'd arranged."
+o|o'er night|During the night.
+?|Why didn't Shakespeare show us the window scene?|It's the most important thing in the plot, and he only lets a drunk tell us about it. If you'd seen it, you might have half believed it yourself. This way you know from the start that it was a lie, and you're never in doubt about Hero.
+@ 62-69
+> Second Watch: Call the right master constable! We've recovered the most dangerous piece of lechery that this country has ever known.
+> First Watch: And somebody called Deformed is one of them. I know him. He's got a long curl.
+> Conrade: Friends, friends...
+> Second Watch: You'll have to produce Deformed, I promise you.
+> Conrade: Friends...
+> First Watch: Don't talk. We order you, let us obey you to come with us.
+> Borachio: We'll make a fine bit of merchandise, picked up on these men's bills.
+> Conrade: Merchandise that's going to court, I bet. Come on, we'll obey you. (They go.)
+j|recovered|He means "discovered".
+j|lechery|He means "treachery". Lechery is lust. He's accidentally right.
+o|the commonwealth|The country.
+o|a lock|A long curl of hair, worn over the shoulder.
+j|let us obey you|He means "make you obey us".
+j|a goodly commodity|A string of business jokes. "Bills" were contracts, and the guards' weapons.
+?|What do you know that nobody else knows?|Everything. The guards have caught the villains, and they've heard the whole story. It's all going to be all right, as long as somebody tells Leonato before the wedding. All they have to do is explain it clearly. And they work for Dogberry.
+EXPLAIN|Dogberry, who runs the night guard, gets every big word wrong, and tells his men not to bother any criminals. They sit down on a bench. Then Borachio comes along, drunk, and boasts that he's been paid a thousand gold coins. He got Margaret to stand at Hero's window, and Claudio and the prince saw it and thought that it was Hero. The guards hear it all, and arrest him.
+== 3.4
+WHERE|d|Hero’s apartment.
+WHO|Hero, Margaret, Ursula and Beatrice.
+WANT|Hero has to get dressed. Margaret wants to tease Beatrice.
+BEFORE|It's five in the morning on the wedding day. Hero has no idea what happened last night.
+@ 0-11
+> Hero, Margaret and Ursula come in.
+> Hero: Good Ursula, wake my cousin Beatrice, and ask her to get up.
+> Ursula: I will, lady.
+> Hero: And tell her to come here.
+> Ursula: All right. (She goes.)
+> Margaret: Honestly, I think your other collar would be better.
+> Hero: No, please, good Meg, I'm going to wear this one.
+> Margaret: Honestly, it isn't as good. I'm sure that your cousin will say so.
+> Hero: My cousin's a fool, and you're another one. I won't wear anything but this.
+> Margaret: I like the new headdress in there very much, if only the hair were a bit browner. And your gown's really wonderful, it is. I saw the Duchess of Milan's gown, the one that they praise so much.
+> Hero: Oh, they say that it's the best of all.
+> Margaret: Honestly, it's only a dressing gown next to yours. Gold cloth, with cuts in it, and silver lace, sewn with pearls, with sleeves down to here, and hanging sleeves, and a skirt with shiny blue stuff underneath. But for a fine, elegant, graceful, excellent style, yours is worth ten of it.
+o|rebato|A stiff collar.
+o|tire|Headdress, sometimes with false hair in it.
+t|rare|Wonderful.
+o|nightgown|Dressing gown.
+b|cuts|Slits, so that you could see the cloth underneath.
+o|side sleeves|Long open sleeves that hung down.
+o|tinsel|Shiny cloth with metal thread.
+t|quaint|Elegant.
+?|Why's this scene here?|It's five in the morning, and girls are fussing about a collar and a dress. It's sweet, and it's ordinary. Shakespeare gives you the happiest little scene that he can, because you know what's waiting at the church.
+@ 12-15
+> Hero: I hope that God gives me joy in wearing it, because my heart's very heavy.
+> Margaret: It'll soon be heavier, with the weight of a man.
+> Hero: Shame on you! Aren't you embarrassed?
+> Margaret: About what, lady? About talking honorably? Isn't marriage honorable, even for a beggar? Isn't your lord honorable, even without marriage? I think you'd like me to say, "Excuse the expression, a husband." If dirty minds don't twist honest words, I won't offend anybody. Is there any harm in "heavier because of a husband"? No, I think not, if it's the right husband and the right wife. Otherwise it's light, and not heavy. Ask my Lady Beatrice, here she comes.
+j|the weight of a man|You can work this one out. Hero does.
+o|Fie|Shame.
+w|saving your reverence|"Excuse me for saying so." People said it before a rude word.
+o|wrest|Twist.
+j|'tis light, and not heavy|"Light" also means unfaithful.
+w|my heart is exceeding heavy|She doesn't know why. It's an old belief that your heart can feel bad news coming.
+?|Why's Hero so shocked?|She's young, and she's about to get married, and she's embarrassed by the smallest joke about bed. Shakespeare wants you to see it, a few minutes before she's called what she's going to be called.
+@ 16-23
+> Beatrice comes in.
+> Hero: Good morning, cousin.
+> Beatrice: Good morning, sweet Hero.
+> Hero: Why, what's this? Are you talking in a sick voice?
+> Beatrice: I think it's the only tune I've got left.
+> Margaret: Strike up "Light o' Love", then. It doesn't need a man to sing the low part. You sing it, and I'll dance it.
+> Beatrice: You're light with your heels, all right! Then if your husband has enough stables, you'll make sure that he isn't short of barns.
+> Margaret: Oh, what a dirty way to twist it! I kick that away with my heels.
+o|coz|Cousin.
+t|tune|Mood, and also music.
+b|Light o' love|A popular song about a girl who changes her mind a lot.
+j|burden|The low part of a song, sung by men. It's also the weight of a man again.
+j|no barns|"Barns" sounded like "bairns", which means babies.
+o|illegitimate construction|A wrong meaning. "Illegitimate" is also a baby born outside marriage.
+@ 24-30
+> Beatrice: It's nearly five o'clock, cousin. It's time you were ready. Honestly, I'm really ill. Oh, dear!
+> Margaret: Is that sigh for a hawk, a horse or a husband?
+> Beatrice: For the letter that they all begin with, H.
+> Margaret: Well, if you haven't changed your religion, nobody can trust the north star any more.
+> Beatrice: What does the fool mean, I wonder?
+> Margaret: Me? Nothing. But God send everybody what their heart wants!
+> Hero: The count sent me these gloves. They smell wonderful.
+b|heigh-ho|A sigh. In 2.1 she joked about sitting in a corner and crying "heigh-ho for a husband".
+j|the letter that begins them all, H|"H" was said like "ache" then. So she's saying "I've got an ache."
+b|turned Turk|Changed your religion. She used to believe in never marrying.
+b|sailing by the star|Sailors steered by the north star, because it never moves.
+o|trow|I wonder.
+?|What's the matter with Beatrice?|She's got a cold, or she says that she has. Yesterday Benedick had a toothache. Both of them have gone strange, both of them have lost their jokes, and both of them say that they're ill. They're made for each other.
+@ 31-38
+> Beatrice: I'm stuffed up, cousin. I can't smell.
+> Margaret: A virgin, and stuffed! That's a fine way to catch a cold.
+> Beatrice: Oh, God help me, God help me! How long have you been a comedian?
+> Margaret: Ever since you stopped. Doesn't it suit me wonderfully?
+> Beatrice: People don't see enough of it. You ought to wear it on your hat. Honestly, I'm sick.
+> Margaret: Get some of this medicine, Carduus Benedictus, and put it on your heart. It's the only thing for a sudden sickness.
+> Hero: You've pricked her with a thistle there.
+> Beatrice: Benedictus! Why Benedictus? You mean something by this Benedictus.
+j|A maid, and stuffed|"Stuffed" also meant pregnant.
+w|professed apprehension|"Claimed to be witty."
+t|become me rarely|"Suit me wonderfully."
+b|Carduus Benedictus|A plant called holy thistle, which people used for everything. Listen to the second word.
+o|distilled|Made into a strong liquid.
+o|qualm|Sudden sickness.
+j|prickest her with a thistle|She's found the sore spot.
+o|moral|Hidden meaning.
+@ 39~Moral! no
+> Margaret: Mean something? No, honestly, I don't mean anything by it. I meant plain holy thistle. Maybe you think that I think you're in love. No, by Our Lady, I'm not such a fool as to think what I like, and I don't like to think what I can. And really I can't think, even if I thought until my heart ran out of thinking, that you're in love, or that you'll ever be in love, or that you could be in love. But Benedick was just the same, and now he's become a man. He swore that he'd never marry, and now, in spite of himself, he eats what's put in front of him and doesn't grumble. How you could be changed, I don't know. But I think that you look with your eyes, the way other women do.
+o|perchance|Perhaps.
+o|list|Like, want.
+w|such another|"Just the same."
+o|in despite of|In spite of.
+w|eats his meat without grudging|"Takes what he's given, and doesn't complain."
+o|converted|Changed, like somebody who's changed religion.
+j|look with your eyes as other women do|"You notice men, like everybody else."
+@ 40-44
+> Beatrice: What speed's your tongue going at?
+> Margaret: Not a fake gallop.
+> Ursula comes back.
+> Ursula: Madam, come in. The prince, the count, Benedick, Don John, and all the fine gentlemen in town have come to take you to church.
+> Hero: Help me dress, good cousin, good Meg, good Ursula. (They go.)
+o|pace|Speed.
+j|a false gallop|A slow, artificial run. "I mean every word."
+o|gallants|Fine gentlemen.
+?|Does Margaret know?|She stood at that window last night in Hero's place. Now she's joking about it being the right husband and the right wife. Did she understand what she was part of? The play says later that she didn't. She was playing a game with her boyfriend. But she'll have a chance to speak up, and you can watch for whether she does.
+EXPLAIN|It's early on the wedding morning. The girls talk about clothes, and Margaret makes rude jokes. Beatrice has a cold and can't keep up, and they tease her about a medicine whose name sounds like "Benedick". Hero's heart feels heavy, and she doesn't know why.
+== 3.5
+WHERE|e|Another room in Leonato’s house.
+WHO|Leonato, who's in a hurry, and Dogberry and Verges, who aren't.
+WANT|Dogberry has news that could save Hero. Leonato wants him to get to the point.
+BEFORE|The wedding's about to start.
+@ 0-8
+> Leonato comes in with Dogberry and Verges.
+> Leonato: What do you want with me, honest neighbor?
+> Dogberry: Well, sir, I'd like to have a confidence with you that decerns you closely.
+> Leonato: Quickly, please. You can see that I'm busy.
+> Dogberry: Well, it's this, sir.
+> Verges: Yes, it really is, sir.
+> Leonato: What is it, my good friends?
+> Dogberry: Master Verges, sir, wanders off the point a little. He's an old man, sir, and his mind isn't as blunt as, God help us, I'd like it to be. But really, he's as honest as the skin between his eyebrows.
+> Verges: Yes, I thank God that I'm as honest as any man alive who's an old man and no more honest than I am.
+j|confidence|He means "conference", a talk.
+j|decerns|He means "concerns".
+o|nearly|Closely.
+o|Goodman|Mr., for an ordinary man.
+j|not so blunt|He means "not so sharp".
+j|speaks a little off the matter|Dogberry says that somebody else wanders off the point.
+w|honest as the skin between his brows|A proverb. It's as strange as it sounds.
+@ 9-15
+> Dogberry: Comparisons are odorous. Few words, neighbor Verges.
+> Leonato: Neighbors, you're tedious.
+> Dogberry: Your worship's kind to say so, but we're only the poor duke's officers. But really, as for me, if I were as tedious as a king, I'd be glad to give it all to your worship.
+> Leonato: All your tediousness to me, eh?
+> Dogberry: Yes, if it were a thousand pounds more than it is. I hear people exclaim about your worship as much as about anyone in the city, and though I'm only a poor man, I'm glad to hear it.
+> Verges: So am I.
+> Leonato: I'd really like to know what you've got to say.
+j|odorous|He means "odious", hateful. "Odorous" means smelly.
+o|palabras|"Words" in Spanish. He means "few words".
+j|tedious|It means "boring". Dogberry thinks that it's a compliment, and that it means something like "rich".
+j|poor duke's officers|He means "the duke's poor officers".
+o|bestow|Give.
+j|exclamation|He means "acclamation", praise. "Exclamation" is a complaint.
+o|fain|Gladly.
+?|Are you laughing, or screaming?|Both, and that's the idea. They've got the one piece of news that would stop the wedding. All it needs is one sentence. Every second that Dogberry's being funny, it's getting later.
+@ 16-20
+> Verges: Well, sir, last night our guards, excepting your worship's presence, caught a couple of the worst villains in Messina.
+> Dogberry: He's a good old man, sir. He will talk. As they say, when age comes in, wit goes out. God help us, it's a wonder to see! Well said, really, neighbor Verges. Well, God's a good man. If two men ride a horse, one of them has to sit at the back. He's an honest soul, really, sir, as good as any who ever ate bread. But God should be worshipped, and all men aren't the same, sadly, good neighbor!
+> Leonato: You're right, neighbor, he isn't up to your standard.
+> Dogberry: God gives us gifts.
+> Leonato: I have to go.
+w|excepting your worship's presence|"If you'll excuse me." It sounds as if Leonato's one of the villains.
+o|arrant knaves|Complete villains.
+j|when the age is in, the wit is out|The saying is "when the ale is in, the wit is out". Beer, not age.
+w|a world to see|"A wonder to see."
+j|Gifts that God gives|He's modest about it.
+j|he will be talking|Verges had just said it! He'd got the words out: "a couple of villains". And Dogberry talks right over him.
+@ 21-30
+> Dogberry: One word, sir. Our guards, sir, have really comprehended two aspicious persons, and we'd like to have them examined this morning in front of your worship.
+> Leonato: Examine them yourself, and bring me the report. I'm in a great hurry now, as you can see.
+> Dogberry: That'll be suffigance.
+> Leonato: Have some wine before you go. Goodbye.
+> A messenger comes in.
+> Messenger: My lord, they're waiting for you to give your daughter to her husband.
+> Leonato: I'm coming. I'm ready. (Leonato and the messenger go.)
+> Dogberry: Go, good partner, go to Francis Seacole. Tell him to bring his pen and his ink to the jail. We've got to examination these men now.
+> Verges: And we have to do it wisely.
+> Dogberry: We won't spare any brains, I promise you. I've got something up here that'll drive some of them out of their wits. Just get the educated writer to write down our excommunication, and meet me at the jail. (They go.)
+j|comprehended two aspicious persons|He means "apprehended two suspicious persons".
+j|suffigance|He means "sufficient", enough.
+t|stay|Wait.
+o|inkhorn|A pot for ink, made of horn.
+o|gaol|Jail. It's said just like "jail".
+j|noncome|From Latin, "non compos mentis", out of your mind. He may mean "nonplus", confused.
+j|excommunication|He means "examination" or "communication". Excommunication is being thrown out of the church.
+?|Whose fault is it?|Dogberry's hopeless. But Leonato's a busy, important man who's bored by a stupid, unimportant one, and he sends him off with a glass of wine. If he'd given him one more minute, there'd have been no tragedy. Shakespeare loves this: the clever people miss it, and the fools have got it.
+EXPLAIN|Dogberry and Verges have caught the villains, and they come to tell Leonato just before the wedding. But they talk so much nonsense that he never finds out what it's about. He's in a hurry, so he tells them to deal with it themselves, and he goes off to the church.
