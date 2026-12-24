@@ -1,0 +1,535 @@
+== 2.1
+WHERE|c|Another part of the island.
+WHO|The king's party. Alonso the King, old Gonzalo, and the two who sneer, Sebastian and Antonio.
+WANT|Gonzalo wants to cheer up the king. Antonio's got other ideas.
+BEFORE|They've all come out of the sea without a scratch, and their clothes are dry. But Prince Ferdinand's missing, and his father's sure that he's dead.
+@ 0-5
+> Alonso, Sebastian, Antonio, Gonzalo, Adrian and Francisco come in, with others.
+> Gonzalo: Please, sir, cheer up. You've got a reason to be happy, and so have all of us. The fact that we're alive is worth much more than what we've lost. Our kind of trouble's common. Every day some sailor's wife, or some ship's captain, or some merchant, has got the same thing to be sad about. But as for the miracle, I mean that we were saved, there aren't many people in a million who could say what we can. So be wise, good sir, and weigh our sorrow against our comfort.
+> Alonso: Please, be quiet.
+> Sebastian: He likes being comforted about as much as cold soup.
+> Antonio: The man who visits the sick won't give up on him that easily.
+> Sebastian: Look, he's winding up the watch of his brains. It'll strike in a minute.
+o|Beseech|"I beg."
+o|hint|Occasion, reason.
+o|woe|Sorrow.
+o|theme|Subject.
+o|preservation|Being saved.
+j|cold porridge|"Peace" sounds like "pease", and pease porridge was pea soup. So "Peace!" makes him think of soup.
+b|The visitor|Somebody from the church who called on sick people to cheer them up.
+j|the watch of his wit|His brain's an old clock. It takes a lot of winding, and then it goes "bong".
+?|What are Sebastian and Antonio doing?|They're standing at the back, making fun of a kind old man who's trying to help somebody. Some of the jokes are good. But a father's just lost his son, and nobody else on the beach is laughing. Watch what they do when they've run out of jokes.
+@ 6-16
+> Gonzalo: Sir...
+> Sebastian: One. Start counting.
+> Gonzalo: When a man takes in every sadness that's offered to him, what comes to the man who takes it in...
+> Sebastian: A dollar.
+> Gonzalo: Dolor, yes, sadness comes to him. That's truer than you meant it to be.
+> Sebastian: You've taken it more wisely than I meant you to.
+> Gonzalo: So, my lord...
+> Antonio: Goodness, how he wastes his tongue!
+> Alonso: Please, stop.
+> Gonzalo: Well, I've finished. But still...
+> Sebastian: He's got to keep talking.
+j|One: tell|The clock's struck one. "Tell" means "count".
+t|entertain'd|Taken in, like a guest.
+j|A dollar|An "entertainer" gets paid, so he shouts, "A dollar!" Gonzalo turns it around: "Dolour", which means sadness.
+o|Dolour|Sadness.
+o|purposed|Meant.
+o|spendthrift|Somebody who wastes money.
+o|spare|Stop.
+@ 17-28
+> Antonio: Which of them, him or Adrian, will crow first? Let's have a good bet.
+> Sebastian: The old rooster.
+> Antonio: The young one.
+> Sebastian: Done. What's the bet?
+> Antonio: A laugh.
+> Sebastian: You're on!
+> Adrian: Though this island seems to be deserted...
+> Sebastian: Ha, ha, ha! So, you've been paid.
+> Adrian: Nobody can live here, and you can hardly get to it...
+> Sebastian: Yet...
+> Adrian: Yet...
+> Antonio: He couldn't miss it.
+o|wager|Bet.
+p|The old cock|Gonzalo. The cockerel, a young rooster, is Adrian.
+j|A laughter|Whoever wins gets to laugh at the other one.
+t|desert|Empty of people.
+o|inaccessible|Hard to get to.
+j|Yet—|Sebastian says it first, because he knows exactly what kind of sentence it's going to be.
+@ 29-42
+> Adrian: It must have a soft, gentle, delicate climate.
+> Antonio: Temperance was a delicate girl, too.
+> Sebastian: Yes, and a sly one, as he's so wisely told us.
+> Adrian: The air breathes on us very sweetly here.
+> Sebastian: As if it had lungs, and rotten ones.
+> Antonio: Or as if a swamp was its perfume.
+> Gonzalo: Here's everything that you need to live.
+> Antonio: True, except anything to live on.
+> Sebastian: There's none of that, or not much.
+> Gonzalo: How thick and healthy the grass looks! How green!
+> Antonio: The ground's brown, really.
+> Sebastian: With a tiny spot of green in it.
+> Antonio: He doesn't miss much.
+> Sebastian: No. He just gets the truth completely wrong.
+t|subtle|Gentle. Then Sebastian uses it to mean "sly".
+o|temperance|Mild weather.
+j|Temperance was a delicate wench|It was also a girl's name.
+o|fen|Swamp.
+o|advantageous|Useful.
+o|lush|Thick and juicy.
+o|tawny|Yellow-brown.
+o|an eye|A spot.
+?|What does the island really look like?|You'll never find out! Gonzalo sees green grass, and Antonio sees brown dirt. They're standing on the same beach. Maybe it's magic, and it shows people what they are. Or maybe that's just how the world works.
+@ 43-50
+> Gonzalo: But the strange thing about it, and it's really almost impossible to believe...
+> Sebastian: Like a lot of strange things that people swear to.
+> Gonzalo: is that our clothes were soaked in the sea, and yet they're fresh and shiny. They look newly dyed, not stained with salt water.
+> Antonio: If one of his pockets could talk, wouldn't it say that he's lying?
+> Sebastian: Yes, or else it'd be hiding the truth in there.
+> Gonzalo: I think that our clothes are as fresh now as when we first put them on in Africa, when the king's beautiful daughter Claribel married the King of Tunis.
+> Sebastian: It was a lovely wedding, and we're having such a lovely trip home.
+> Adrian: Tunis never had such a perfect woman for its queen before.
+o|rarity|Strange thing.
+o|credit|Belief.
+o|vouched|Sworn to.
+o|notwithstanding|All the same.
+o|glosses|Shine.
+b|Tunis|A city in North Africa. That's where they were sailing home from.
+j|we prosper well in our return|He's being sarcastic. They've been shipwrecked.
+o|graced|Honored.
+o|paragon|Perfect example.
+@ 51-63
+> Gonzalo: Not since the time of widow Dido.
+> Antonio: Widow! To hell with that! Where did that widow come from? Widow Dido!
+> Sebastian: What if he'd said "widower Aeneas" too? Good Lord, you do take on about it!
+> Adrian: "Widow Dido", did you say? That makes me think. She was from Carthage, not Tunis.
+> Gonzalo: Tunis used to be Carthage, sir.
+> Adrian: Carthage?
+> Gonzalo: I promise you, Carthage.
+> Sebastian: His word's stronger than the magic harp. He's built the wall, and the houses too.
+> Antonio: What impossible thing will he make easy next?
+> Sebastian: I think that he'll carry this island home in his pocket, and give it to his son for an apple.
+> Antonio: And plant the seeds in the sea, and grow some more islands.
+> Gonzalo: Yes.
+> Antonio: About time too.
+b|widow Dido|Dido was the queen of Carthage in an old story. She fell in love with Aeneas, and he left her. Nobody thinks of her as a widow, so they find it hilarious. Nobody's ever quite worked out why they go on about it so much.
+b|the miraculous harp|In a Greek story, a man played so well that the stones moved by themselves and built a city wall. Gonzalo's just built a whole city, by mixing up two of them.
+o|kernels|Seeds.
+j|bring forth more islands|It's meant as a sneer. It's actually rather a lovely idea.
+?|What's so funny about Dido?|Honestly, not much. Scholars are still arguing about why they laugh so hard. The point isn't the joke. It's that a king's lost his son, and two of his lords are behind him, giggling. You know everything about them that you need to know.
+@ 64-71
+> Gonzalo: Sir, we were just saying that our clothes seem as fresh now as when we were in Tunis, at the wedding of your daughter, who's the queen now.
+> Antonio: And the best that they ever had there.
+> Sebastian: Except for widow Dido, please.
+> Antonio: Oh, widow Dido! Yes, widow Dido.
+> Gonzalo: Isn't my jacket as fresh, sir, as on the first day that I wore it? I mean, in a way.
+> Antonio: He had to fish around for that "way".
+> Gonzalo: When I wore it at your daughter's wedding?
+> Alonso: You're stuffing these words into my ears when I haven't got the stomach for them! I wish that I'd never let my daughter get married there! Because, coming back from it, I've lost my son. And I think that I've lost her too. She's so far away from Italy that I'll never see her again. Oh, my heir, who should have had Naples and Milan, what strange fish has made a meal of you?
+o|Bate|Except.
+o|doublet|Jacket.
+p|cram these words|Like forcing food into somebody who isn't hungry.
+t|rate|Opinion.
+o|coming thence|Coming from there.
+j|what strange fish|He's been silent for sixty lines. This is what he was thinking about.
+@ 72-77
+> Francisco: Sir, he may be alive. I saw him beating down the waves, and riding on their backs. He kicked the water away, though it was fighting him, and he met the biggest waves with his chest. He kept his brave head above the angry sea, and he rowed himself along with his strong arms, stroke after stroke, to the shore. And the shore seemed to be bending down over the waves to help him. I'm sure that he got to land alive.
+> Alonso: No, no, he's gone.
+> Sebastian: Sir, you can thank yourself for this great loss. You wouldn't bless Europe with your daughter. You'd rather lose her to an African. At least she's banished from your eyes, that have got good reason to cry about it.
+> Alonso: Please, be quiet.
+> Sebastian: We all knelt down and begged you not to. The poor girl herself was torn between hating it and obeying you, and didn't know which side of the scales should go down. We've lost your son for ever, I'm afraid. There are more widows in Milan and Naples because of this than we're bringing men home to comfort them. It's your own fault.
+> Alonso: And so's the worst of the loss.
+o|surges|Waves.
+o|enmity|Hatred.
+o|breasted|Met with his chest.
+o|contentious|Quarreling.
+p|with his good arms|His arms were the oars, and he was the boat.
+o|basis|The foot of the cliff.
+j|lose her to an African|It's a nasty, racist remark. And the point of it's to hurt a man who's already grieving, on the day that his son died.
+o|importuned|Begged.
+o|loathness|Not wanting to.
+p|which end o' the beam|A pair of scales. Which side's heavier?
+t|dear'st|Worst, most costly.
+?|Does he need to be told?|No. Alonso knows that it's his fault. "So is the dear'st o' the loss." He's got a feeling that something's being paid back, and he doesn't yet know how right he is. Remember what he did to Prospero's child.
+?|What does Sebastian do here?|He tells a father, an hour after his son drowned, that it's his own fault. It might even be true. Gonzalo says that he's rubbing the sore when he should bring the bandage. There's a time for the truth, and Sebastian's enjoying it too much.
+@ 78-88
+> Gonzalo: My Lord Sebastian, what you're saying is true, but it isn't kind, and this isn't the time for it. You're rubbing the sore place, when you ought to be putting a bandage on it.
+> Sebastian: Very good.
+> Antonio: And just like a doctor.
+> Gonzalo: It's bad weather for all of us, good sir, when you're cloudy.
+> Sebastian: Bad weather?
+> Antonio: Very bad.
+> Gonzalo: If I could settle this island, my lord...
+> Antonio: He'd plant it with nettles.
+> Sebastian: Or weeds.
+> Gonzalo: And if I was the king of it, what would I do?
+> Sebastian: He wouldn't get drunk, because there's no wine.
+o|chirurgeonly|Like a surgeon.
+p|foul weather|If the king's sad, it's raining on everybody.
+t|plantation|He means settling people there, as they were doing in America. Antonio pretends that he means gardening.
+o|docks|Weeds with big leaves.
+o|mallows|Wild flowers.
+j|for want of wine|"Because there isn't any."
+?|Why does it get funny again?|They've been caught standing over a sleeping king with their swords out. So they make up a noise. It was bulls! No, it was lions! It was a whole herd of lions! And the king believes them, because he can't imagine anything else.
+@ 89-97
+> Gonzalo: In my country, I'd do everything the opposite way. I wouldn't let anybody buy or sell. There wouldn't be any judges. Nobody would know how to read. There'd be no rich and no poor, and no servants. No contracts, no inheritance, no fences, no borders, no plowed fields, no vineyards, none. No metal, corn, wine or oil. No jobs. All the men would be idle, all of them. And the women too, but innocent and pure. No kings...
+> Sebastian: But he'd be king of it.
+> Antonio: The end of his country's forgotten its beginning.
+> Gonzalo: Nature would make everything for everybody, without any sweat or work. I'd have no treason, no crime, no swords, no spears, no knives, no guns, no need for any weapons. Nature would bring out plenty of everything, all by itself, to feed my innocent people.
+> Sebastian: And nobody would get married?
+> Antonio: No, man, they'd all be idle, whores and crooks.
+> Gonzalo: I'd rule so perfectly, sir, that it'd be better than the golden age.
+> Sebastian: God save his majesty!
+> Antonio: Long live Gonzalo!
+o|commonwealth|Country.
+o|by contraries|The opposite way from usual.
+o|traffic|Trade.
+o|magistrate|Judge.
+o|Letters|Reading and writing.
+o|succession|Inheriting things.
+o|Bourn|Border.
+o|tilth|Plowed land.
+o|sovereignty|Kings, rulers.
+j|Yet he would be king on't|It's a fair point! He's just abolished kings, and he started by saying "If I was the king."
+o|endeavour|Work.
+o|felony|Crime.
+o|engine|Weapon.
+o|foison|Plenty.
+b|the golden age|In old stories, the first people on earth lived without work, war or winter.
+b|nature should bring forth|Shakespeare got a lot of this from an essay by the French writer Montaigne, about the people of Brazil. Montaigne thought that they might be happier than Europeans.
+?|Is Gonzalo a fool?|He's a dreamer, and they've found the hole in his dream in about one second. But compare what the three of them would do with a new world. He'd feed everybody. They're going to try to kill the king for it, before the end of the scene.
+@ 98-105
+> Gonzalo: And... are you listening to me, sir?
+> Alonso: Please, no more. You're saying nothing to me.
+> Gonzalo: I'm sure that's right, your highness. I did it to give these gentlemen a chance. They've got such sensitive and lively lungs that they're always laughing at nothing.
+> Antonio: It was you that we were laughing at.
+> Gonzalo: And at this kind of silliness, I'm nothing next to you. So you can carry on, and laugh at nothing.
+> Antonio: What a blow that was!
+> Sebastian: It would have been, if he hadn't hit us with the flat side.
+> Gonzalo: You're brave gentlemen. You'd lift the moon out of its place, if it'd stay there for five weeks without changing.
+o|minister occasion|Give a chance.
+o|sensible|Sensitive.
+o|nimble|Quick.
+j|laugh at nothing|"I'm nothing? All right. Then you've been laughing at nothing all this time." He gets them, and he's perfectly polite.
+p|flat-long|With the flat side of the sword, so it doesn't cut.
+b|her sphere|People thought that the moon was stuck in a big glass ball that turned around the earth.
+j|five weeks without changing|The moon changes in four. He means, "You talk big about things that'll never happen."
+@ 106-114
+> Ariel comes in, invisible, playing slow music.
+> Sebastian: Yes, we would, and then use it to go catching birds in the dark.
+> Antonio: No, my good lord, don't be angry.
+> Gonzalo: No, I promise you. I wouldn't risk my good sense over something so small. Will you laugh me to sleep? I'm very tired.
+> Antonio: Go to sleep, and listen to us. (Everybody falls asleep except Alonso, Sebastian and Antonio.)
+> Alonso: What, are they all asleep already? I wish that my eyes would close, and shut my thoughts up with them. I think that they want to.
+> Sebastian: Please, sir, don't say no to it. Sleep doesn't often come to people who are sad. When it does, it's a comfort.
+> Antonio: We two, my lord, will guard you while you rest, and keep you safe.
+> Alonso: Thank you. I'm so strangely tired. (Alonso falls asleep. Ariel goes.)
+b|bat-fowling|Catching birds at night, with a light and a stick. They'd use the moon for a lantern.
+o|adventure my discretion|Risk my good sense.
+t|heavy|Sleepy.
+o|omit|Turn down.
+j|Will guard your person|"We'll keep you safe." He says it so nicely.
+o|Wondrous|Strangely.
+@ 115-122
+> Sebastian: What a strange sleepiness has got hold of them!
+> Antonio: It must be the climate.
+> Sebastian: Then why doesn't it make our eyelids drop? I don't feel sleepy at all.
+> Antonio: Nor do I. I'm wide awake. They all went down together, as if they'd agreed on it. They dropped as if they'd been hit by lightning. What might happen, good Sebastian? Oh, what might happen? I won't say any more. But I think that I can see it in your face, what you ought to be. This is your chance, and it's calling you. I've got a strong imagination, and I can see a crown dropping on your head.
+> Sebastian: What, are you awake?
+> Antonio: Can't you hear me talking?
+> Sebastian: I can. But it's sleepy talk, and you're talking in your sleep. What was it that you said? It's a strange kind of rest, to be asleep with your eyes wide open. You're standing, talking, moving, and you're fast asleep.
+> Antonio: Noble Sebastian, you're letting your luck sleep. No, die. You've got your eyes shut, and you're awake.
+o|drowsiness|Sleepiness.
+o|possesses|Takes hold of.
+o|climate|Weather, air.
+o|disposed|Ready.
+o|the occasion speaks thee|Your chance is calling you.
+j|O, what might?—No more|He starts a sentence, and he stops. If you've read Othello, you've met this trick.
+o|repose|Rest.
+t|wink'st|Have your eyes shut.
+@ 123-129
+> Sebastian: You're snoring very clearly. Your snores mean something.
+> Antonio: I'm more serious than usual. You've got to be, too, if you listen to me. And if you do, you'll be three times as big.
+> Sebastian: Well, I'm standing water.
+> Antonio: I'll teach you how to flow.
+> Sebastian: Please do. I was born lazy, and it's taught me how to go out with the tide.
+> Antonio: Oh, if you only knew how much you like the idea, while you're making fun of it! The more you strip it down, the better you dress it up! Men who are going out with the tide usually end up at the bottom, because they're scared or lazy.
+> Sebastian: Please, go on. The look in your eyes and your face tells me that there's something in you that wants to come out, and it's giving you a lot of pain to have this baby.
+j|There's meaning in thy snores|He knows exactly what's being said. He wants Antonio to say it first.
+o|heed|Listen to.
+o|Trebles thee o'er|Makes you three times as big.
+p|standing water|Not going in, and not going out. He hasn't decided.
+o|ebb|Go out, like the tide.
+o|Hereditary sloth|The laziness that I was born with. He's a younger brother, so he's never had anything to do.
+o|invest|Dress up.
+o|proclaim|Announce.
+p|a birth indeed|The plan's a baby, and Antonio's having trouble getting it out.
+o|throes|Hurts.
+?|How do two people start planning a murder?|Very carefully. Nobody says the word. They make jokes about snoring, and water, and having a baby. Each of them wants to find out if the other one means it, before he's said something that he can't take back. Antonio's done it before, so he's better at it.
+@ 130-136
+> Antonio: This is it, sir. This lord here with the weak memory, who'll soon be forgotten himself when he's buried, has almost persuaded the king that his son's alive. That's all that he's any good at, persuading. But it's as impossible that he isn't drowned as that this man who's asleep here is swimming.
+> Sebastian: I've got no hope that he isn't drowned.
+> Antonio: Oh, what a great hope you've got out of that "no hope"! No hope that way means such a high hope the other way, that ambition itself can't see any higher. Will you agree with me that Ferdinand's drowned?
+> Sebastian: He's gone.
+> Antonio: Then tell me, who's next in line for Naples?
+> Sebastian: Claribel.
+> Antonio: The one who's Queen of Tunis. The one who lives thirty miles past the end of the world. The one who can't get a letter from Naples, unless the sun brings it, because the man in the moon's too slow, until babies who are born today are old enough to shave. The one we were coming from, when the sea swallowed us all up. But it spat some of us out again, and that was fate, so that we could put on a play. Everything that's happened up to now is just the introduction. What comes next is up to you and me.
+o|remembrance|Memory.
+o|earth'd|Buried.
+o|Professes|Works at.
+w|a wink beyond|"One bit farther."
+o|leagues|A league's about three miles.
+o|note|Information.
+o|post|The messenger.
+o|razorable|Ready to shave.
+o|cast|Thrown up on shore. It's also the actors in a play.
+j|what's past is prologue|He means, "All that was just the introduction. Our play starts now." People carve it on buildings, as if it was something wise about history. It's a murderer talking a friend into it.
+o|discharge|Job to do.
+?|Is he right?|"Everything before now was only the introduction. The rest's up to us." It sounds inspiring, and people carve it on buildings. But it's a murderer talking a man into killing his brother. Sometimes great lines come out of terrible mouths.
+@ 137-142
+> Sebastian: What's all this stuff? What are you saying? It's true that my brother's daughter is Queen of Tunis, and that she's next in line for Naples too. And there's some distance between the two.
+> Antonio: A distance where every foot of it seems to shout, "How's that Claribel ever going to walk back over us to Naples? Stay in Tunis, and let Sebastian wake up!" Say that it was death that had hold of these people. Why, they wouldn't be any worse off than they are now. There's somebody who could rule Naples as well as the one who's asleep. There are lords who can chatter as long and as pointlessly as this Gonzalo. I could teach a crow to talk as wisely. Oh, if you only thought the way I do! What a lot of good this sleep could do you! Do you understand me?
+> Sebastian: I think I do.
+> Antonio: And how do you like the look of your own good luck?
+> Sebastian: I remember that you pushed out your brother Prospero.
+> Antonio: True. And look how well my clothes suit me! They fit much better than before. My brother's servants used to be my equals. Now they're my men.
+o|'twixt|Between.
+o|cubit|About a foot and a half.
+o|Measure us back|Travel back over us.
+o|prate|Chatter.
+o|amply|Fully.
+o|chough|A bird like a crow, that could be taught to speak.
+o|Tender|Feel about, value.
+o|supplant|Push out, and take the place of.
+o|feater|More neatly.
+j|look how well my garments sit upon me|Gonzalo's been talking about clothes all morning. It turns out that these are stolen.
+@ 143-147
+> Sebastian: But what about your conscience?
+> Antonio: Yes, sir, where's that kept? If it was a blister on my heel, I'd have to wear slippers. But I don't feel this god in my chest. If there were twenty consciences standing between me and Milan, they could turn to candy and melt before they'd bother me! Here's your brother, lying here, no better than the earth that he's lying on, if he was what he looks like now, dead. With this obedient sword, three inches of it, I can put him to bed for ever. And you could do the same, and shut the eyes for good on this old piece of meat, this Sir Sensible, so that he can't tell us off. As for the rest, they'll take our word for it, like a cat lapping up milk. They'll tell us that it's whatever time we say it is.
+> Sebastian: Your story, dear friend, will be my example. As you got Milan, I'll get Naples. Pull out your sword. One stroke will free you from the money that you have to pay every year. And I, the king, will love you.
+> Antonio: Let's pull them out together. When I lift my hand, you do the same, and bring it down on Gonzalo.
+> Sebastian: Oh, just one more thing. (They talk quietly.)
+o|kibe|A sore on your heel.
+j|This deity in my bosom|"Conscience? Where's that? Is it like a blister?" He's had twelve years to feel sorry, and he hasn't.
+o|candied|Turned to sugar.
+o|molest|Bother.
+o|perpetual wink|Sleep that never ends.
+o|for aye|For ever.
+p|ancient morsel|Old scrap of food. He means Gonzalo.
+o|upbraid|Tell off, blame.
+t|suggestion|Temptation.
+w|They'll tell the clock|"They'll say it's any time we want."
+o|precedent|Example.
+b|the tribute|The money that Milan pays to Naples every year. It was Antonio's own deal.
+o|rear|Lift.
+?|Have we seen this before?|Yes. It's the story that Prospero just told. A brother, a sleeping ruler, a dirty deal. It's happening all over again, on a beach, between two men with wet hair and no way home. There's nothing here to be king of! They haven't got a ship. That's how strong the habit is.
+?|What's happened to Antonio's conscience?|He makes a joke. "Where is it? If it was a sore toe, it'd make me limp." He's saying that he's looked inside himself, and there's nothing there. He isn't pretending. It's what makes him the coldest person in the play.
+@ 148-153
+> Ariel comes back, invisible.
+> Ariel: My master's seen by his magic that you're in danger, his friend. He's sent me to keep them all alive, or his plan's dead. (He sings in Gonzalo's ear.)
+> Ariel: "While you're lying here snoring, a plot with its eyes wide open is seizing its chance. If you care about your life, shake off your sleep, and watch out. Wake up, wake up!"
+> Antonio: Let's be quick, then.
+> Gonzalo: Now, good angels keep the king safe! (They wake up.)
+> Alonso: Why, what's this? Hey, wake up! Why have you got your swords out? Why do you look so terrible?
+o|foresees|Sees in advance.
+t|project|Plan. It's a word that an alchemist used, for the big moment in an experiment.
+o|conspiracy|A secret plot.
+o|Preserve|Keep safe.
+o|ghastly|Horrible.
+j|Why are you drawn|Imagine them, standing there with their swords in the air. "Er..."
+@ 154-163
+> Gonzalo: What's the matter?
+> Sebastian: While we were standing here, guarding you as you slept, just now, we heard a big burst of roaring, like bulls, or no, like lions. Didn't it wake you up? It sounded horrible to me.
+> Alonso: I didn't hear anything.
+> Antonio: Oh, it was a noise to scare a monster's ear, or make an earthquake! It must have been the roar of a whole herd of lions!
+> Alonso: Did you hear it, Gonzalo?
+> Gonzalo: On my honor, sir, I heard a humming, and it was a strange one too, and it woke me up. I shook you, sir, and shouted. As my eyes opened, I saw their swords out. There was a noise, that's true. We'd better be on our guard, or leave this place. Let's get our weapons out.
+> Alonso: Let's get away from here, and go on looking for my poor son.
+> Gonzalo: God keep him safe from these animals! I'm sure that he's on the island.
+> Alonso: Lead the way.
+> Ariel: Prospero, my lord, will hear what I've done. So, king, go safely, and look for your son. (They go.)
+o|securing your repose|Guarding your sleep.
+j|Like bulls, or rather lions|They're making it up as they go along. Bulls! No, lions! No, a herd of them!
+o|din|Noise.
+o|verily|True.
+o|quit|Leave.
+j|I saw their weapons drawn|Gonzalo tells the king exactly what he saw. And he doesn't draw the conclusion. Is he being kind, or careful, or slow?
+EXPLAIN|The king thinks that his son's drowned. Gonzalo tries to cheer him up, and the other two make fun of him. Then Ariel puts everyone to sleep except Antonio and Sebastian. Antonio talks Sebastian into killing the king, his own brother, so that he can have the crown. It's just what Antonio did to Prospero. Ariel wakes Gonzalo up in time, and the two of them say that they heard lions.
+== 2.2
+WHERE|c|Another part of the island.
+WHO|Caliban, with some wood. Trinculo, the king's jester. Stephano, the king's butler, who's very drunk.
+WANT|Caliban wants a new master. Stephano wants another drink.
+BEFORE|It's thundering again. This is the silliest scene in the play, and it needs to be seen with your eyes. Picture it.
+@ 0-3
+> Caliban comes in, carrying wood. There's a noise of thunder.
+> Caliban: I hope that all the diseases that the sun sucks up out of swamps, bogs and mud fall on Prospero, and make him sick, inch by inch! His spirits can hear me, but I've got to curse. They won't pinch me, or scare me with goblins, or throw me in the mud, or lead me out of my way in the dark like a torch, unless he tells them to. But he sets them on me for every little thing. Sometimes they're like apes, that make faces and chatter at me, and then bite me. Sometimes they're like hedgehogs, that lie rolled up in my way when I'm barefoot, and stick up their spikes when I step on them. Sometimes there are snakes wound all around me, hissing with their split tongues until I go crazy.
+> Trinculo comes in.
+> Caliban: Look, look! Here comes one of his spirits, to torture me for being slow with the wood. I'll lie down flat. Maybe he won't notice me.
+o|bogs, fens, flats|Swamps and marshes.
+o|By inch-meal|Inch by inch.
+o|urchin-shows|Visions of goblins.
+o|mire|Mud.
+b|firebrand|A burning stick. He means the strange lights that you see over swamps, that lead people off the path.
+o|trifle|Little thing.
+o|mow|Make faces.
+o|pricks|Spikes.
+o|adders|Poisonous snakes.
+o|cloven|Split.
+j|yet I needs must curse|"He'll punish me for it, and I'm going to do it anyway." It's the one bit of freedom that he's got.
+o|Perchance|Perhaps.
+t|mind|Notice.
+o|torment|Torture.
+?|What's his life like?|Every little mistake, something bites him. He can't see it coming, and he can't fight it. Prospero told us that Caliban's a monster, and maybe he is. But this is what it's like from the inside, and it's horrible.
+@ 4~Here's neither bush
+> Trinculo: There isn't a bush or a shrub here to keep off the weather, and there's another storm coming. I can hear it singing in the wind. That black cloud over there, that huge one, looks like a filthy big wine jug that's about to spill. If it thunders the way that it did before, I don't know where to hide. That cloud can't help coming down by the bucket. What have we got here? A man or a fish? Dead or alive? A fish. He smells like a fish. A very old, fishy sort of smell, like dried cod that's past its best. A strange fish! If I was in England now, as I once was, and I just had this fish painted on a sign, every fool on his day off would give me a silver coin. That monster would make a man rich there. Any strange animal makes a man rich there.
+o|brewing|Coming.
+o|yond|That, over there.
+o|bombard|Big leather wine jug.
+o|shed his liquor|Spill his drink.
+b|Poor-John|Cheap dried fish.
+b|painted|Shows at fairs had a painted sign outside, to get people to pay.
+j|Were I in England now|The people watching were English. He's making fun of them to their faces.
+t|make a man|Make a man's fortune. It could also mean "pass for a man".
+o|bear off|Keep off.
+p|by pailfuls|"It's going to rain buckets."
+?|Who's the joke on?|The English. Trinculo says that they won't give a coin to a beggar, but they'll pay ten to look at a dead Indian. It really happened: people were brought to London from America and put on show. For one second the clown's the most serious man on the stage.
+@ 4~when they will not give a doit
+> Trinculo: They won't give a penny to help a lame beggar, but they'll pay out ten to see a dead Indian. He's got legs like a man! And his fins are like arms! He's warm, I swear! I'll change my mind now, and I won't hang on to it any longer. This isn't a fish. It's somebody from the island, who's just been hit by lightning. (Thunder.) Oh, no, the storm's back! The best thing to do is creep in under his coat. There's no other shelter around here. Trouble gives a man some strange people to share a bed with. I'll wrap myself up in here until the last drops of the storm are over.
+o|doit|A tiny coin.
+b|a dead Indian|It really happened. People from America were brought to London and shown for money, and when they died, their bodies were shown too. It's a joke, and it isn't at all funny.
+o|gaberdine|Long, loose coat.
+j|strange bed-fellows|He's getting in under Caliban's coat, with his head at one end and his feet sticking out at the other. We still say "strange bedfellows", and it comes from here.
+o|shroud|Shelter.
+o|dregs|The last drops in the bottle.
+@ 5-9
+> Stephano comes in, singing, with a bottle in his hand.
+> Stephano: "I won't go to sea any more, to sea. I'm going to die here on land..."
+> Stephano: This is a rotten song to sing at a man's funeral. Well, here's my comfort. (He drinks.)
+> Stephano: (singing) "The captain, the deck cleaner, the bosun and me, the gunner and his mate, loved Moll, Meg, Marian and Margery, but none of us liked Kate. She had a sharp tongue, and she'd shout at a sailor, 'Go hang yourself!' She didn't like the smell of tar, but a tailor could scratch her wherever she itched. So off to sea, boys, and let her go hang!"
+> Stephano: This is a rotten song too. But here's my comfort. (He drinks.)
+o|ashore|On land.
+o|scurvy|Rotten.
+j|here's my comfort|His bottle. Think of Gonzalo, trying to comfort the king. Stephano's found something that works faster.
+o|swabber|The man who washes the deck.
+o|tang|Sting.
+o|savour|Smell.
+j|scratch her where'er she did itch|You can guess.
+@ 10-16
+> Caliban: Don't torture me! Oh!
+> Stephano: What's the matter? Have we got devils here? Are you playing tricks on us with savages and Indians, eh? I haven't escaped drowning just to be scared of your four legs. It's been said, "The best man who ever walked on four legs can't make him back off." And people will say it again, while Stephano's breathing through his nose.
+> Caliban: The spirit's torturing me! Oh!
+> Stephano: This is some monster from the island with four legs, and I think that he's got a fever. Where the devil did he learn our language? I'll help him, just for that. If I can make him better, and tame him, and get to Naples with him, he's a present for any emperor who ever wore leather shoes.
+> Caliban: Don't torture me, please. I'll bring my wood home faster.
+> Stephano: He's having a fit now, and he isn't talking very sensibly. He can have some of my bottle. If he's never drunk wine before, it'll just about cure him. If I can make him better, and tame him, I won't ask too much for him. But whoever gets him will pay, and pay well.
+> Caliban: You're not hurting me much yet. You will soon. I can tell because you're shaking. Prospero's working on you.
+b|men of Ind|People from India, or from America.
+j|as ever went on four legs|The saying's "on two legs". He's looking at four.
+o|ague|A fever that makes you shake.
+o|recover|Cure.
+o|neat's-leather|Cow leather, for shoes.
+j|he's a present for any emperor|Trinculo saw him, and thought, "I could make money out of that." Stephano sees him, and thinks the same thing. Everybody who meets Caliban wants to own him.
+j|I know it by thy trembling|It's Trinculo who's shaking, under there with him.
+b|As proper a man|The usual saying was "as good a man as ever went on two legs". He's counted, and changed it.
+o|give ground|Back away.
+j|he shall pay for him|He's already working out the price.
+o|soundly|Properly, thoroughly.
+o|anon|Soon.
+@ 17-25
+> Stephano: Come on, open your mouth. Here's something that'll make you talk, kitty. Open your mouth. This'll shake your shaking, I can tell you, and shake it well. You don't know who your friends are. Open your jaws again.
+> Trinculo: I ought to know that voice. It must be... but he's drowned, and these are devils. Oh, God help me!
+> Stephano: Four legs and two voices! What an amazing monster! His front voice says nice things about his friends, and his back voice says rude things and runs people down. If all the wine in my bottle will cure him, I'll help his fever. Come on. Amen! I'll pour some in your other mouth.
+> Trinculo: Stephano!
+> Stephano: Is your other mouth calling me? Mercy, mercy! It's a devil, and not a monster. I'll leave him. I haven't got a long spoon.
+> Trinculo: Stephano! If you're Stephano, touch me and talk to me, because I'm Trinculo, don't be scared, your good friend Trinculo.
+> Stephano: If you're Trinculo, come out. I'll pull you by the smaller legs. If any of them are Trinculo's legs, these are. It really is Trinculo! How did you come to be this monster's droppings? Can he poop Trinculos?
+> Trinculo: I thought that he'd been killed by lightning. But aren't you drowned, Stephano? I hope now that you're not drowned. Has the storm blown over? I hid under the dead monster's coat, because I was scared of the storm. And are you alive, Stephano? Oh, Stephano, two men from Naples have escaped!
+> Stephano: Please, don't spin me around. My stomach's not steady.
+b|cat|There's a saying: "Good drink will make a cat speak."
+o|chaps|Jaws.
+o|detract|Run people down.
+b|no long spoon|"If you eat with the devil, you need a long spoon."
+o|siege|Droppings, poop.
+o|moon-calf|A monster, born wrong because of the moon.
+j|can he vent Trinculos|He's just pulled his friend out of the back end of a monster.
+o|overblown|Blown over.
+o|constant|Steady.
+t|delicate|Clever, wonderful.
+j|his backward voice|There are two heads, one at each end. He thinks that the back one's where the rude noises come from.
+o|the lesser legs|The smaller legs.
+o|thunder-stroke|Lightning.
+?|Why's this so funny on stage?|Four legs are sticking out from under one coat, and there's a head at each end. A drunk man's trying to give it medicine at both. Everybody in the scene is terrified of everybody else, and nobody's dangerous. Meanwhile, somewhere else on the island, two gentlemen with nice manners have just tried to murder their friends.
+?|How would you act it?|Stephano's got to be drunk enough to believe in a monster with four legs and two mouths, and kind enough to give it a drink at both ends. It's best when nobody winks at the audience. He's solving a puzzle, very carefully, and he's getting it wrong.
+@ 26-38
+> Caliban: (to himself) These are fine things, if they're not spirits. That's a brave god, and he's got a drink from heaven. I'll kneel to him.
+> Stephano: How did you escape? How did you get here? Swear on this bottle how you got here. I got away on a barrel of wine, that the sailors threw overboard, I swear by this bottle! I made it out of tree bark with my own hands, since I was thrown up on shore.
+> Caliban: I'll swear on that bottle to be your true servant, because that drink isn't from this earth.
+> Stephano: Here. Swear, then, how you got away.
+> Trinculo: I swam ashore, man, like a duck. I can swim like a duck, I swear it.
+> Stephano: Here, kiss the Bible. You can swim like a duck, but you're built like a goose.
+> Trinculo: Oh, Stephano, have you got any more of this?
+> Stephano: The whole barrel, man. My cellar's in a rock by the sea, where I've hidden my wine. Hello, monster! How's your fever?
+> Caliban: Haven't you dropped from heaven?
+> Stephano: Out of the moon, I promise you. I was the man in the moon, once upon a time.
+> Caliban: I've seen you in it, and I worship you! My lady showed me you, and your dog, and your bush.
+> Stephano: Come on, swear to that. Kiss the Bible. I'll fill it up again soon. Swear.
+> Trinculo: I swear by this light, this is a very stupid monster! Me, scared of him! A very weak monster! The man in the moon! A poor monster, who'll believe anything! That was a good, long drink, monster, I must say!
+o|celestial|From heaven.
+o|butt of sack|Barrel of white wine.
+o|heaved|Threw.
+j|kiss the book|You swear an oath by kissing the Bible. He's using a bottle.
+j|made like a goose|"You look like an idiot."
+b|the man i' the moon|People said that the marks on the moon were a man with a dog and a bundle of sticks.
+b|My mistress|He means Miranda. So she used to look at the moon with him, and tell him stories. It's the only happy thing that he remembers about her.
+o|credulous|Ready to believe anything.
+t|Well drawn|He's taken a big gulp.
+o|sooth|Truth.
+o|sprites|Spirits.
+t|brave god|Splendid god.
+j|the liquor is not earthly|He's never tasted wine. He thinks that it's magic.
+t|shallow|Stupid.
+@ 39-49
+> Caliban: I'll show you every good inch of the island. And I'll kiss your foot. Please, be my god!
+> Trinculo: I swear, this is a very sly, drunken monster! When his god's asleep, he'll steal his bottle.
+> Caliban: I'll kiss your foot. I'll swear that I'm your servant.
+> Stephano: Come on, then. Get down and swear.
+> Trinculo: I'm going to laugh myself to death at this puppy-headed monster. What a rotten monster! I'd really like to hit him...
+> Stephano: Come on, kiss it.
+> Trinculo: except that the poor monster's drunk. What a horrible monster!
+> Caliban: I'll show you the best springs. I'll pick berries for you. I'll fish for you, and get you plenty of wood. A plague on the tyrant whom I work for! I won't carry any more sticks for him. I'll follow you, you wonderful man.
+> Trinculo: What a ridiculous monster, to think that a poor drunk's something wonderful!
+> Caliban: Please, let me take you to where the crab apples grow. I'll dig up pignuts for you with my long nails, and show you a jay's nest, and teach you how to trap the quick little monkey. I'll take you to where the hazelnuts grow in bunches, and sometimes I'll get you young seabirds from the rocks. Will you go with me?
+> Stephano: Please, lead the way now, and stop talking. Trinculo, the king and all the rest of us have drowned, so this place belongs to us. Here, carry my bottle. Trinculo, my friend, we'll fill him up again soon.
+j|I'll show thee every fertile inch|He's done this once before, for Prospero, and look how that turned out. He's doing it all over again, with the same words.
+o|perfidious|Treacherous.
+o|abominable|Horrible.
+o|tyrant|Cruel ruler.
+t|crabs|Crab apples, small sour ones.
+o|pignuts|Little nutty roots.
+o|jay's|A jay's a bright blue bird.
+o|marmoset|Small monkey.
+o|filberts|Hazelnuts.
+b|scamels|unsure Nobody knows what these are! It may be a seabird, or a shellfish, or a printer's mistake.
+j|we will inherit here|It's taken him about an hour to decide that he's the king.
+j|puppy-headed monster|He's jealous. This morning Stephano was his friend, and now he's somebody's god.
+t|in drink|Drunk.
+o|pluck|Pick.
+o|nimble|Quick.
+o|snare|Trap.
+?|What's beautiful about this speech?|Listen to it out loud. "I'll show thee the best springs; I'll pluck thee berries." He knows every nut and nest on the island, and he loves it. The other two are talking about making money and filling bottles. The monster's the only poet in the scene, and he's giving it all away to a drunk.
+?|Why is this sad?|He does everything for Stephano that he once did for Prospero: he shows him the springs, and the berries, and the best places. He's already been through this once, and it ended in a cave. He hasn't learned that the trouble's the kneeling, and not the master.
+@ 50-54
+> Caliban: (singing drunkenly) Goodbye, master! Goodbye, goodbye!
+> Trinculo: A howling monster! A drunken monster!
+> Caliban: (singing) "I won't build any more dams for fish, or bring in firewood when I'm told to, or scrub the plates, or wash the dishes. 'Ban, 'Ban, Cacaliban's got a new master! Get yourself a new man!"
+> Caliban: Freedom, hooray! Hooray, freedom! Freedom, hooray, freedom!
+> Stephano: Oh, fine monster! Lead the way. (They go.)
+b|dams|Little walls across a stream, to catch fish.
+o|firing|Firewood.
+o|requiring|Order.
+b|trencher|A wooden plate.
+j|a new master|He's shouting "Freedom!" and he's just kissed somebody's foot. He's swapped a magician for a bottle.
+o|hey-day|"Hooray!"
+j|O brave monster|He's got a kingdom, a servant and a barrel. It's the best day of his life.
+?|Is Caliban free?|He thinks that he is. He's never had a choice before, and this is the first one that he's made. It's a terrible one. But listen to how much he wants it. Ariel asked for his freedom politely, and Caliban's yelling for it. They're the only two people who were on the island before Prospero came.
+EXPLAIN|Caliban sees Trinculo coming, and thinks that he's one of Prospero's spirits. So he hides under his coat. Then Trinculo gets under it too, to get out of the rain. The butler, Stephano, comes along drunk, and thinks that it's a monster with four legs. He gives Caliban wine. Caliban's never tasted it before, and he decides that Stephano's a god. He promises to be his servant, and goes off singing about freedom.

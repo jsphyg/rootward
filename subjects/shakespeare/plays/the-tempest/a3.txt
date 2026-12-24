@@ -1,0 +1,387 @@
+== 3.1
+WHERE|b|Before Prospero’s cell.
+WHO|Ferdinand, who's carrying logs. Miranda. Prospero's watching, and they don't know it.
+WANT|Ferdinand wants to finish the logs. Miranda wants him to sit down and talk to her.
+BEFORE|Prospero's making the prince do Caliban's job.
+@ 0-1
+> Ferdinand comes in, carrying a log.
+> Ferdinand: Some games hurt, and it's the hard work that makes them fun. You can do some low jobs in a noble way, and very poor things can lead to rich ones. This dirty job would be as hateful to me as it's hard. But the lady I'm doing it for brings dead things to life, and makes my work a pleasure. Oh, she's ten times kinder than her father is grumpy, and he's made of nothing but harshness! I've got to move a few thousand of these logs, and pile them up. Those are strict orders. My sweet lady cries when she sees me working, and says that nobody like me ever had such a low job. I'm forgetting what I'm doing. But these sweet thoughts even make the work feel fresh. I'm busiest with them when I'm working.
+t|painful|Hard work.
+o|sets off|Makes look better.
+t|baseness|Low work.
+o|undergone|Put up with.
+o|mean|Low.
+o|odious|Hateful.
+t|quickens|Brings to life.
+o|crabbed|Bad-tempered.
+o|composed of harshness|Made of nothing but harshness.
+o|sore injunction|Strict order.
+o|executor|Person to do it.
+b|Most busy lest|unsure Nobody's sure how this line should read. It means something like, "The busier I am, the more I think about her."
+?|Who else has been carrying wood?|Caliban came in with some at the start of the last scene, cursing. Now it's a prince, and he's smiling. It's exactly the same job. One of them's a slave, and the other one's in love, and he knows that it's going to end. Does that make the work different? Shakespeare puts them side by side, so that you'll ask.
+@ 2-9
+> Miranda comes in. Prospero's a little way off, and they can't see him.
+> Miranda: Oh, please, don't work so hard! I wish that the lightning had burned up those logs that you've been told to pile! Please, put it down, and have a rest. When this one burns, it'll cry because it made you tired. My father's busy with his books. Please, rest now. We're safe from him for the next three hours.
+> Ferdinand: Oh, dearest lady, the sun will go down before I can finish what I've got to do.
+> Miranda: If you'll sit down, I'll carry your logs for a while. Please, give me that one. I'll take it to the pile.
+> Ferdinand: No, you precious thing! I'd rather crack my muscles, and break my back, than let you do something so shameful, while I sit around and watch.
+> Miranda: It'd suit me as well as it suits you. And I'd find it much easier, because I want to do it, and you don't.
+> Prospero: (to himself) Poor little thing, you've caught it! This visit shows that you have.
+> Miranda: You look tired.
+o|enjoin'd|Ordered.
+p|'Twill weep|Wet logs drip when they burn. She says that they're crying for him.
+j|safe for these three hours|He's standing right behind them.
+t|discharge|Finish.
+o|strive|Work hard.
+o|the while|Meanwhile.
+o|sinews|Muscles.
+t|become|Suit.
+j|I'll bear your logs|She offers to do it herself. She doesn't know that a lady isn't supposed to.
+t|Poor worm|He says it lovingly, "poor little thing".
+p|infected|Love's a disease, and she's caught it.
+o|visitation|Visit. It was also a word for the plague.
+@ 10-13
+> Ferdinand: No, noble lady. When you're here at night, it's fresh morning to me. Please, mainly so that I can put it in my prayers, what's your name?
+> Miranda: Miranda. Oh, father, I've broken your orders by telling him!
+> Ferdinand: Admired Miranda! You really are the most wonderful thing there is! You're worth whatever's dearest in the world! I've looked at a lot of ladies with great pleasure, and very often the music of their voices has made a prisoner of my ear, that was listening too hard. I've liked different women for different good things. But there was never one whom I liked with my whole heart. There was always some fault in her that fought with the best thing that she had, and beat it. But you, oh, you, so perfect, with nobody to match you, you've been made out of the best of every creature!
+> Miranda: I don't know any other girl. I can't remember any woman's face, except my own, in my mirror. And I haven't seen anybody whom I could call a man, except you, good friend, and my dear father. I don't know what people look like in the rest of the world. But I swear by my modesty, which is the jewel that I'll bring to my husband, that I don't want any friend in the world but you. And I can't imagine anybody else whom I could like. But I'm chattering too wildly, and I'm forgetting what my father taught me.
+o|hest|Order.
+j|Admired Miranda|"Miranda" means "somebody to be admired". Without knowing it, he's saying her name twice.
+o|bondage|Slavery.
+o|diligent|Hardworking, eager.
+t|several|Different.
+o|defect|Fault.
+t|owed|Owned.
+o|put it to the foil|Beat it.
+o|peerless|With nobody to match her.
+o|glass|Mirror.
+o|features are abroad|What people look like elsewhere.
+o|skilless of|Ignorant of.
+o|dower|What a bride brings to her husband.
+o|prattle|Chatter.
+o|precepts|Rules.
+j|Full many a lady|"I've had lots of girlfriends, but you're the best!" It isn't the smartest thing that he could say. She doesn't mind.
+?|How do the two of them talk?|He's been to court. He knows how this is done, and he uses a lot of fine words. She's never talked to a boy in her life, so she says exactly what she means. "I don't know anybody else, and I don't want to." It makes his speech look a little silly, and he falls for her even harder.
+@ 14-18
+> Ferdinand: I'm a prince by birth, Miranda. I think that I'm a king. I wish that I wasn't! And I'd no more put up with this wooden slavery than I'd let a fly lay eggs in my mouth. Listen to my soul talking. The very moment that I saw you, my heart flew off to serve you. It's living with you, and it's made me your slave. It's for you that I'm this patient log man.
+> Miranda: Do you love me?
+> Ferdinand: Oh, heaven, oh, earth, be my witnesses, and give what I say a happy ending if I'm telling the truth! If I'm lying, turn all the good things that are coming to me into bad ones! I love you, I value you, I honor you, more than anything else in the world!
+> Miranda: I'm a fool, to cry about something that makes me happy.
+> Prospero: (to himself) What a lovely meeting of two very rare loves! I hope that heaven rains blessings on what's growing between them!
+o|condition|Rank.
+j|I would, not so|If he's the king, then his father's dead.
+p|The flesh-fly blow my mouth|Flies lay their eggs in meat. Ugh.
+o|resides|Lives.
+j|Do you love me?|Four small words. She just asks.
+o|profess|Swear.
+o|event|Result.
+o|hollowly|Falsely.
+o|boded|Promised.
+j|I am a fool|She doesn't understand why she's crying. She's never been this happy.
+?|What would a clever girl have said?|Something charming, probably, and she'd have waited. Miranda asks the question. She hasn't been taught how to play the game, so she doesn't know that there is one. It takes three more speeches, and they're engaged.
+@ 19-27
+> Ferdinand: Why are you crying?
+> Miranda: Because I'm not good enough. I don't dare to offer what I want to give, and even less to take what I'll die without. But this is silly. The more I try to hide it, the bigger it looks. Go away, shyness and tricks! Help me, plain and holy innocence! I'm your wife, if you'll marry me. If you won't, I'll die a virgin, and your servant. You can refuse to have me as your partner, but I'll be your servant whether you want it or not.
+> Ferdinand: You're my lady, dearest. And I'm on my knees to you like this for ever.
+> Miranda: You're my husband, then?
+> Ferdinand: Yes, as gladly as a slave ever wanted to be free. Here's my hand.
+> Miranda: And here's mine, with my heart in it. And now goodbye, for half an hour.
+> Ferdinand: A thousand, thousand goodbyes! (Ferdinand and Miranda go, different ways.)
+> Prospero: I can't be as glad about this as they are. It's all a surprise to them. But nothing could make me gladder. I'll go back to my book, because I've got a lot to do before supper time. (He goes.)
+o|trifling|Silly.
+p|The bigger bulk it shows|Some people think that she means like a baby that's growing under a dress.
+o|bashful cunning|Shyness that's only a trick.
+o|prompt|Help me find the words.
+t|maid|Servant, and also virgin.
+t|fellow|Partner, equal.
+j|I am your wife, if you will marry me|She proposes! She's fifteen, she's known him since lunch, and she's done it in one line.
+t|want|Be without.
+o|bondage|Slavery.
+j|with my heart in't|That's it. In those days, taking hands and saying so was very nearly a wedding.
+o|withal|By it.
+o|appertaining|That goes with this.
+?|What does "free" mean here?|He says that he wants to be hers as much as a slave wants to be free. She says that she'll be his servant. Everybody else in this play wants to get away from their master. These two have found one whom they'd choose.
+?|How does Prospero feel?|He's got what he wanted. They're in love, and it was partly his idea. But he can't be as happy as they are. For them it's a miracle. For him it's a plan that worked, and it means that she's going to leave.
+EXPLAIN|Ferdinand's carrying logs, and he doesn't mind, because of Miranda. She comes and offers to carry them for him. They tell each other that they're in love, and she asks him to marry her. He says yes. Prospero's been watching the whole time, and he's happy, though he pretends that he's against it.
+== 3.2
+WHERE|c|Another part of the island.
+WHO|Caliban, Stephano and Trinculo, all drunk. Then Ariel, whom they can't see.
+WANT|Caliban's got a plan. The other two can hardly stand up.
+BEFORE|They've been at the barrel for a while.
+@ 0-9
+> Caliban, Stephano and Trinculo come in.
+> Stephano: Don't tell me that. When the barrel's empty, we'll drink water, and not a drop before. So get it down you. Servant-monster, drink to me.
+> Trinculo: Servant-monster! What a crazy island! They say that there are only five people on it. We're three of them. If the other two have got brains like ours, the country's falling over.
+> Stephano: Drink, servant-monster, when I tell you to. Your eyes are nearly set in your head.
+> Trinculo: Where else would they be set? He'd be a fine monster if they were set in his tail.
+> Stephano: My man-monster's drowned his tongue in wine. As for me, the sea can't drown me. I swam thirty-five leagues, off and on, before I got to shore. I swear, you'll be my lieutenant, monster, or my flag carrier.
+> Trinculo: Your lieutenant, if you like. He can't carry anything. He can't stand.
+> Stephano: We won't run away, Monsieur Monster.
+> Trinculo: Or walk either. You'll lie down like dogs, and not say anything.
+> Stephano: Moon-calf, say something for once in your life, if you're a good moon-calf.
+p|bear up, and board 'em|What you shout when you attack a ship. He means "drink up".
+o|the state totters|The country's about to fall over.
+j|if th' other two be brained like us|He's right. It's the most sensible thing that anybody says in this scene.
+j|set in thy head|Your eyes "set" when you're dead drunk. Trinculo thinks that he means where they've been put.
+o|sack|White wine.
+b|five and thirty leagues|About a hundred miles! He came ashore on a barrel.
+o|standard|Flag carrier.
+j|he's no standard|He can't stand up.
+t|go|Walk.
+j|lie like dogs|Lie down, and tell lies.
+?|Why do we keep coming back to these three?|The lords want to steal a kingdom, and it's frightening. The drunks want to steal one, and it's silly. It's the same crime. Shakespeare's making fun of the first lot by showing you the second.
+@ 10-17
+> Caliban: How are you, your honor? Let me lick your shoe. I won't work for him. He isn't brave.
+> Trinculo: That's a lie, you stupid monster! I'm in the mood to push a policeman around! Why, you drunken fish, was there ever a coward who drank as much wine as I've had today? Are you going to tell a monstrous lie, when you're only half a fish and half a monster?
+> Caliban: Look how he's making fun of me! Will you let him, my lord?
+> Trinculo: "Lord", he says! What an idiot this monster is!
+> Caliban: Look, look, he's doing it again! Bite him to death, please!
+> Stephano: Trinculo, watch your tongue. If you start a mutiny, it's the next tree! The poor monster's my subject, and nobody's going to insult him.
+> Caliban: Thank you, my noble lord. Would you please listen again to what I asked you for?
+> Stephano: Yes, sure, I will. Kneel down and say it again. I'll stand, and so will Trinculo.
+o|valiant|Brave.
+w|I am in case|"I'm in a fit state."
+o|justle|Push.
+o|deboshed|Drunken.
+j|being but half a fish and half a monster|"You're only half a monster, so you can't tell a whole monstrous lie."
+o|quoth|Says.
+t|natural|Idiot. It's odd, because monsters aren't natural.
+j|the next tree|"I'll hang you from it." He's been king for an hour, and he's already hanging people.
+o|mutineer|Somebody who fights against his captain.
+o|indignity|Insult.
+o|hearken|Listen.
+j|I will stand, and so shall Trinculo|It'd be a real achievement.
+?|Why doesn't Ariel just stop them?|He could. He'd rather have some fun. He sets them against each other, with two words, and then he does it again. Antonio broke up a country in the same way: a word here, a word there. In Ariel's hands it's only a slap.
+@ 18-27
+> Ariel comes in, invisible.
+> Caliban: As I told you before, I work for a tyrant, a magician, who tricked me and cheated me out of the island.
+> Ariel: You're lying.
+> Caliban: (to Trinculo) You're the liar, you silly monkey, you! I wish that my brave master would destroy you! I'm not lying.
+> Stephano: Trinculo, if you bother him any more while he's telling his story, I swear by this hand, I'll knock some of your teeth out.
+> Trinculo: Why, I didn't say anything!
+> Stephano: Shush, then, and no more of it. Go on.
+> Caliban: I say that he got this island by magic. He got it from me. If your greatness will take revenge on him for it, and I know that you dare to, and this thing here doesn't...
+> Stephano: That's for sure.
+> Caliban: You'll be the lord of it, and I'll be your servant.
+o|sorcerer|Magician.
+o|cunning|Cleverness, magic.
+j|Thou liest|Ariel can copy anybody's voice. Everyone thinks that it was Trinculo.
+o|supplant|Knock out. It's the word they used for what Antonio did to Prospero.
+o|Mum|"Quiet!"
+?|Doesn't this remind you of something?|Somebody was cheated out of his country, and he wants it back. That's Prospero's story. Now it's Caliban's, and he's telling it on his knees to a drunk. Antonio stole Milan, Sebastian wants Naples, and Stephano wants the island. It's the same play three times, and each time it's sillier.
+@ 28-39
+> Stephano: Now, how do we do it? Can you take me to the man?
+> Caliban: Yes, yes, my lord. I'll hand him over to you when he's asleep, and you can knock a nail into his head.
+> Ariel: You're lying. You can't.
+> Caliban: What a fool in motley this is! You rotten clown! Please, your greatness, hit him, and take his bottle away from him. When that's gone, he'll drink nothing but salt water, because I won't show him where the fresh springs are.
+> Stephano: Trinculo, don't get yourself into any more trouble. Interrupt the monster with one more word, and I swear by this hand, I'll throw my mercy out of the door, and beat you flat like a dried cod.
+> Trinculo: Why, what did I do? I didn't do anything! I'll go and stand farther off.
+> Stephano: Didn't you say that he was lying?
+> Ariel: You're lying.
+> Stephano: Am I? Take that, then! (He beats Trinculo.) If you like that, call me a liar again.
+> Trinculo: I didn't call you a liar! Have you lost your mind, and your hearing too? To hell with your bottle! That's what wine and drinking do. A plague on your monster, and the devil take your fingers!
+> Caliban: Ha, ha, ha!
+> Stephano: Now, go on with your story. (to Trinculo) Please, stand farther off.
+o|compassed|Done.
+t|the party|The person.
+o|yield|Hand over.
+b|pied ninny|Jesters wore clothes in patches of different colors.
+o|patch|Fool, clown.
+o|nought but brine|Nothing but salt water.
+o|quick freshes|Springs of running water.
+b|stock-fish|Dried cod. You had to beat it with a stick before you could cook it.
+o|murrain|Plague.
+t|give the lie|Call somebody a liar.
+j|I did nothing|He really didn't. It's a very old routine: somebody invisible gets the innocent man hit. It always works.
+@ 40-46
+> Caliban: Beat him some more. In a while I'll beat him too.
+> Stephano: Stand farther off. Come on, tell me.
+> Caliban: Why, as I told you, he's got a habit of sleeping in the afternoon. You can smash his head then, if you've got his books first. Or bash in his skull with a log, or stick a stake in his belly, or cut his throat with your knife. Remember to get his books first. Without them he's just a fool, as I am, and he hasn't got one spirit to give orders to. They all hate him as deeply as I do. Just burn his books. He's got some fine things, that's what he calls them, that he'll decorate his house with, when he's got one. And what you've got to think about most is how beautiful his daughter is. He says himself that there's nobody like her. I've never seen any women except my mother, Sycorax, and her. But she's as far above Sycorax as the greatest thing is above the smallest.
+> Stephano: Is she such a fine girl?
+> Caliban: Yes, my lord. She'll suit your bed, I promise you, and give you fine children.
+> Stephano: Monster, I'll kill this man. His daughter and I will be king and queen, God save us! And Trinculo and you will be our governors. Do you like the plan, Trinculo?
+> Trinculo: Excellent.
+o|paunch|Stab in the belly.
+o|wezand|Windpipe.
+o|sot|Fool.
+o|rootedly|Deeply.
+j|Burn but his books|He knows where Prospero's power is. It's in the library. Without it, he's an old man on a rock.
+j|they all do hate him|It's what Caliban thinks. Is it true about Ariel?
+o|utensils|Household things.
+o|deck|Decorate.
+o|nonpareil|Somebody with no equal.
+o|surpasseth|Is better than.
+o|brood|Children.
+o|viceroys|Governors, standing in for a king.
+j|she will become thy bed|He's offering Miranda to a drunk, as if she was another spring or a nut tree. It should make you shiver.
+?|Is this dangerous, or is it a joke?|It's both. Look at the list: a nail, a log, a stake, a knife. He's thought about this for a very long time. But his general can't walk in a straight line. If he'd chosen anybody else, Prospero might have been in real trouble.
+@ 47-54
+> Stephano: Give me your hand. I'm sorry that I hit you. But while you're alive, watch your tongue.
+> Caliban: He'll be asleep in half an hour. Will you destroy him then?
+> Stephano: Yes, on my honor.
+> Ariel: (to himself) I'll tell my master about this.
+> Caliban: You're making me happy. I'm full of joy. Let's have some fun! Will you sing that song that you were teaching me just now?
+> Stephano: If you ask me to, monster, I'll do anything, anything within reason. Come on, Trinculo, let's sing. (He sings.)
+> Stephano: "Mock them and mess with them, and mess with them and mock them. Thought is free!"
+> Caliban: That isn't the tune. (Ariel plays the tune on a little drum and pipe.)
+o|jocund|Merry.
+b|troll the catch|Sing the round. A catch is a song where people come in one after another.
+o|while-ere|Just now.
+o|Flout|Mock.
+o|scout|Make fun of.
+j|Thought is free|It's a big idea, in a very silly song. Nobody on this island's free, except inside their heads.
+b|tabor|A little drum, that you play with one hand while you play a pipe with the other.
+j|That's not the tune|They're too drunk to sing it, and the monster's got a better ear than they have.
+@ 55-61
+> Stephano: What's that?
+> Trinculo: It's the tune of our song, played by Mr. Nobody.
+> Stephano: If you're a man, show yourself as you are! If you're a devil, do what you like!
+> Trinculo: Oh, God, forgive me my sins!
+> Stephano: When you die, you've paid all your debts. I'm not afraid of you! God have mercy on us!
+> Caliban: Are you scared?
+> Stephano: No, monster, not me.
+b|the picture of Nobody|There was a well-known drawing of a man who was all head, arms and legs, with "no body".
+w|take't as thou list|"Take it however you like."
+j|I defy thee. Mercy upon us|Very brave, for about one second.
+o|afeard|Scared.
+@ 62
+> Caliban: Don't be scared. The island's full of noises, sounds, and sweet tunes that make you happy, and don't hurt you. Sometimes a thousand humming instruments buzz around my ears. And sometimes there are voices, and if I'd just woken up after a long sleep, they'd make me fall asleep again. And then, when I was dreaming, I thought that the clouds would open, and show me treasures that were about to drop down on me. And when I woke up, I cried because I wanted to dream it again.
+t|airs|Tunes.
+p|twangling|The sound of plucked strings. You can hear it in the word.
+p|The clouds methought would open|The sky opens up, and it's full of wonderful things, and they're nearly his. Then he wakes up.
+j|I cried to dream again|It's one of the saddest and loveliest lines in Shakespeare.
+?|Who says this?|The monster. Not the duke, or the prince, or the good old man. He's planning a murder, he's drunk, and he's lying in the dirt with two idiots. And he says the most beautiful thing that anybody says about the island, or about being poor, or about waking up. Prospero says that no goodness ever leaves a mark on him. Do you believe that now?
+@ 63-68
+> Stephano: This is going to be a great kingdom for me. I'll get my music for nothing.
+> Caliban: When Prospero's destroyed.
+> Stephano: That'll be soon. I remember the story.
+> Trinculo: The sound's going away. Let's follow it, and do our job after that.
+> Stephano: Lead the way, monster. We'll follow. I wish that I could see this drummer. He's really going at it.
+> Trinculo: Are you coming? I'll follow, Stephano. (They go.)
+j|music for nothing|Caliban's just opened up his heart, and all that Stephano heard was "free music".
+o|tabourer|Drummer.
+j|let's follow it|They're going to walk after the music, wherever it goes. Remember how Ferdinand did the same thing. He got a princess.
+EXPLAIN|The three of them are very drunk. Caliban asks Stephano to kill Prospero in his sleep, and says that he can have the island and Miranda. Ariel keeps shouting "You're lying!" and Trinculo gets hit for it. Then Ariel plays a tune, and it scares the two men. Caliban tells them not to be afraid, and describes the island's music, and it's beautiful. They all follow the sound.
+== 3.3
+WHERE|c|Another part of the island.
+WHO|The king's party again. Prospero's watching from above. Then Ariel, in a very frightening costume.
+WANT|They want something to eat. Prospero wants them to remember.
+BEFORE|They've been walking all afternoon, and they've found nobody.
+@ 0-6
+> Alonso, Sebastian, Antonio, Gonzalo, Adrian and Francisco come in, with others.
+> Gonzalo: By Our Lady, I can't go any farther, sir. My old bones ache. We've been walking in a maze, with straight bits and twisty bits! If you don't mind, I've got to rest.
+> Alonso: Old lord, I can't blame you. I'm so tired myself that it's knocked the spirit out of me. Sit down, and rest. I'm going to give up hope right here, and stop letting it flatter me. The boy we're wandering around to find has drowned, and the sea's laughing at us for looking on land. Well, let him go.
+> Antonio: (quietly, to Sebastian) I'm very glad that he's given up hope. Don't drop the plan that you decided on, just because it went wrong once.
+> Sebastian: (quietly, to Antonio) We'll take the very next chance.
+> Antonio: (quietly, to Sebastian) Let it be tonight. They're worn out with walking, and they won't be as careful as they are when they're fresh. They can't be.
+> Sebastian: (quietly, to Antonio) Tonight, I say. No more. (Strange, slow music.)
+o|By'r lakin|"By Our Lady," a mild oath.
+o|forth-rights and meanders|Straight paths and twisting ones.
+o|attach'd|Seized.
+p|for my flatterer|Hope's been telling him nice lies.
+o|frustrate|Useless.
+o|repulse|Failure.
+o|forego|Give up.
+o|throughly|Completely.
+o|vigilance|Care.
+j|I say, to-night|The king's saying goodbye to his dead son, and those two are standing behind him, picking a time.
+@ 7-13
+> Alonso: What's that music? My good friends, listen!
+> Gonzalo: Wonderful, sweet music!
+> Prospero comes in above, invisible. Some strange shapes come in, carrying a feast. They dance around it, bowing kindly, and invite the king and the others to eat. Then they go.
+> Alonso: God send us good angels! What were those?
+> Sebastian: A live puppet show! Now I'll believe that there are unicorns. I'll believe that there's a tree in Arabia that's the throne of the phoenix, and that there's a phoenix ruling there right now.
+> Antonio: I'll believe in both. And anything else that nobody believes, let it come to me, and I'll swear that it's true. Travelers never lied, though the fools who stay at home say that they do.
+> Gonzalo: If I told them about this in Naples now, would they believe me? If I said that I'd seen islanders like that... because surely these must be the people of the island... who've got monstrous shapes, but see, their manners are gentler and kinder than you'll find in a lot of human beings, or almost any.
+o|drollery|Puppet show.
+b|phoenix|A bird in old stories. There's only ever one, and it burns itself and comes back to life.
+o|want credit|Isn't believed.
+o|certes|Certainly.
+o|generation|Race.
+j|Their manners are more gentle-kind|Gonzalo looks at monsters, and notices that they're polite. He really does see the best in everybody.
+?|What do the lords learn from the spirits?|That they've been wrong about what's possible. An hour ago they were laughing at Gonzalo for believing in things. Now they'd believe in unicorns. It gets them ready for the next bit, when they'll have to believe in something about themselves.
+@ 14-21
+> Prospero: (to himself) You honest lord, you're right. Some of you there are worse than devils.
+> Alonso: I can't get over it. Those shapes, those movements, and that sound! They haven't got words, but they said it all, without speaking.
+> Prospero: (to himself) Don't praise it till it's over.
+> Francisco: They vanished very strangely.
+> Sebastian: Never mind, since they've left the food behind, and we're hungry. Will you please try some of what's here?
+> Alonso: Not me.
+> Gonzalo: Really, sir, you don't need to be scared. When we were boys, who'd have believed that there were people in the mountains with throats like bulls, and bags of flesh hanging from them? Or that there were men whose heads grew in their chests? And now every traveler who bets on getting home safely will swear that it's true.
+> Alonso: I'll go up to it and eat, even if it's my last meal. It doesn't matter, because I feel that the best part of my life's over. Brother, my lord the duke, come up, and do the same.
+t|muse|Wonder at.
+o|want|Lack.
+o|dumb discourse|Talking without words.
+w|Praise in departing|"Don't praise it until you've seen the end." It's an old saying.
+o|viands|Food.
+o|stomachs|Appetites.
+o|Dew-lapp'd|With loose skin hanging at the throat.
+b|Whose heads stood in their breasts|Othello said that he'd met them, too. They were in all the travel books.
+b|putter-out of five for one|If you went on a dangerous trip, you could leave a sum of money at home. If you came back, you got five times as much.
+j|the best is past|He's lost his son and his daughter. He doesn't care if it's poisoned.
+@ 22-23:15
+> Thunder and lightning. Ariel comes in, looking like a harpy. He claps his wings on the table, and by a clever trick the feast vanishes.
+> Ariel: You're three sinful men! Destiny, that uses this lower world, and everything in it, as its tool, has made the sea, that's never full, burp you up! And onto this island, where nobody lives, because you're the least fit to live of all men. I've driven you mad. And that kind of mad courage makes men destroy themselves. (Alonso, Sebastian and the others pull out their swords.) You fools! I and my friends are servants of Fate. Your swords are made of earth and fire. You could just as well stab the loud wind, or laugh at yourselves by trying to kill the water, that closes up again every time, as hurt one feather of my wing. My friends can't be hurt either. And if you could hurt us, your swords are too heavy for you now, and you can't lift them. But remember,
+b|harpy|A monster in Greek stories, with a woman's face and a vulture's wings and claws. It snatched away people's food before they could eat it.
+b|a quaint device|A clever stage trick. The table probably had a false top that flipped over.
+j|You are three men of sin|He doesn't say which three. They know. So do we: Alonso, Antonio, and Sebastian.
+o|to instrument|As its tool.
+o|never-surfeited|Never full.
+p|belch up you|Even the sea couldn't keep them down.
+o|inhabit|Live.
+o|ministers|Servants.
+o|temper'd|Made hard.
+o|bemock'd-at|Laughed at.
+o|still-closing|Always closing up again.
+o|diminish|Hurt, make smaller.
+o|dowle|Tiny feather.
+o|plume|Feathers.
+o|invulnerable|Impossible to hurt.
+o|massy|Heavy.
+?|Why food?|They're starving, and somebody lays out a huge dinner, and then it's gone before anybody gets a bite. That's what they've spent their lives doing: grabbing what isn't theirs. Now they find out what it's like to have it snatched away.
+@ 23:16-29
+> Ariel: because that's what I'm here to tell you, that you three pushed good Prospero out of Milan, and put him out to sea, him and his innocent child. And the sea's paid you back for it. For that filthy deed, the powers that wait, but don't forget, have made the seas and the shores, yes, and all living things, angry with you. They've taken your son from you, Alonso. And through me they're telling you that a slow, long ruin, worse than any quick death, will follow you step by step wherever you go. It's going to fall on your heads, here on this most lonely island. Only one thing can save you from their anger: being truly sorry in your hearts, and living a clean life from now on.
+o|supplant|Push out.
+o|requit|Paid back.
+j|delaying, not forgetting|It's taken twelve years. They thought that they'd got away with it.
+o|Incensed|Made furious.
+o|bereft|Robbed.
+o|Lingering perdition|Slow ruin.
+o|wraths|Anger.
+o|desolate|Lonely, empty.
+j|heart-sorrow|There's a way out! He isn't only punishing them. He's telling them that they can be sorry, and change.
+o|ensuing|From now on.
+?|What does Prospero want?|He could have drowned them. He could have poisoned that dinner. Instead he's put on a show, with wings and thunder, and at the end of it he says, "Be sorry." It turns out that revenge might not be the point. Or else he hasn't quite decided.
+@ 24-25
+> He vanishes in thunder. Then there's soft music, and the shapes come in again, and dance, making faces, and carry out the table.
+> Prospero: You played that harpy beautifully, my Ariel. It was graceful, even when it was eating everything up. You didn't leave out anything that I'd told you to say. And my smaller spirits have played their parts too, wonderfully, and just like life. My great spells are working. These enemies of mine are all tied up in their madness, and they're in my power. I'll leave them like that, while I go and see young Ferdinand, whom they think has drowned, and the darling whom he and I both love. (He goes.)
+o|mocks and mows|Rude faces.
+o|bated|Left out.
+w|with good life|"Just like the real thing."
+o|observation strange|Wonderful care.
+o|meaner|Lower in rank.
+o|several kinds|Different parts.
+p|knit up|Tied in a knot.
+o|distractions|Madness.
+j|Bravely the figure of this harpy|He's talking like a theater director after the show. "Lovely work, darling. You remembered all your lines." He always does.
+?|Is he enjoying this too much?|He's very pleased with himself. He's got them exactly where he wants them, and he's giving out compliments to his actors. He hasn't said yet what he's going to do. It's worth being a little bit nervous about him.
+@ 26-31
+> Gonzalo: In the name of something holy, sir, why are you standing there staring like that?
+> Alonso: Oh, it's monstrous, monstrous! I thought that the waves spoke, and told me about it. The winds sang it to me. And the thunder, that deep, terrible organ pipe, said Prospero's name. It sang my sin in a deep bass voice. That's why my son's got the mud for a bed. I'll look for him, deeper than any weight on a rope ever went, and lie down there with him in the mud. (He goes.)
+> Sebastian: One devil at a time, and I'll fight whole armies of them!
+> Antonio: I'll back you up. (Sebastian and Antonio go.)
+> Gonzalo: All three of them are desperate. Their great guilt's like a poison that takes a long time to work, and now it's starting to bite. Please, those of you who've got younger legs, run after them, and stop them from doing whatever this madness may drive them to.
+> Adrian: Follow me, please. (They go.)
+o|billows|Waves.
+p|organ-pipe|The biggest pipe on a church organ makes a sound so low that you can feel it.
+p|bass my trespass|Sing the bass part of my sin.
+o|ooze|Mud.
+b|plummet|A lead weight on a rope, for measuring how deep the sea is.
+o|fiend|Devil.
+o|legions|Armies.
+j|I'll be thy second|Look how differently they take it. Alonso hears "Prospero", and it breaks his heart. The other two hear it, and they draw their swords.
+p|Like poison given to work|It was slow poison. It's taken twelve years.
+o|suppler joints|Younger knees.
+t|ecstasy|Madness.
+?|Did Gonzalo hear it?|He heard the music, and he saw the king's face. But he doesn't seem to have heard the words. Ariel was only talking to three people. When you've done something, you're the one who hears about it in the wind.
+EXPLAIN|The king gives up hope. Then some strange, gentle spirits bring in a wonderful dinner. Just as they're about to eat, Ariel swoops down with huge wings, and it vanishes. He tells the three guilty men that they're being punished for what they did to Prospero, and that they've got to be sorry. Alonso's horrified, and he runs off to look for his son's body. The other two run off to fight the devils.

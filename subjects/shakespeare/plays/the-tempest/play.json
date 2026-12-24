@@ -1,0 +1,373 @@
+{
+ "title": "The Tempest",
+ "slug": "the-tempest",
+ "src": "the-tempest",
+ "sp": [
+  [
+   "1.1",
+   19,
+   "Boatswain"
+  ],
+  [
+   "1.1",
+   32,
+   "Voices"
+  ],
+  [
+   "1.2",
+   89,
+   "Prospero"
+  ],
+  [
+   "1.2",
+   105,
+   "Ariel"
+  ],
+  [
+   "1.2",
+   109,
+   "Ariel"
+  ],
+  [
+   "2.1",
+   150,
+   "Ariel"
+  ],
+  [
+   "2.2",
+   3,
+   "Caliban"
+  ],
+  [
+   "2.2",
+   7,
+   "Stephano"
+  ],
+  [
+   "2.2",
+   9,
+   "Stephano"
+  ],
+  [
+   "2.2",
+   53,
+   "Caliban"
+  ],
+  [
+   "3.2",
+   53,
+   "Stephano"
+  ],
+  [
+   "4.1",
+   35,
+   "Iris"
+  ],
+  [
+   "4.1",
+   53,
+   "Prospero"
+  ],
+  [
+   "5.1",
+   11,
+   "Prospero"
+  ],
+  [
+   "5.1",
+   13,
+   "Ariel"
+  ],
+  [
+   "5.1",
+   52,
+   "Gonzalo"
+  ],
+  [
+   "2.2",
+   8,
+   "Stephano"
+  ]
+ ],
+ "fix": [
+  [
+   "2.1",
+   5,
+   0,
+   "Look he’s",
+   "Look, he’s"
+  ],
+  [
+   "2.1",
+   47,
+   0,
+   "pocket up his report",
+   "pocket up his report."
+  ],
+  [
+   "2.1",
+   53,
+   0,
+   "widower Aenea”",
+   "widower Aeneas”"
+  ],
+  [
+   "3.1",
+   12,
+   7,
+   "so fun soul",
+   "so full soul"
+  ],
+  [
+   "4.1",
+   48,
+   1,
+   "So fun of valour",
+   "So full of valour"
+  ],
+  [
+   "3.3",
+   9,
+   0,
+   "Enter Prospero above, invisible.",
+   "[Enter Prospero above, invisible."
+  ],
+  [
+   "3.3",
+   9,
+   0,
+   "to eat, they depart.",
+   "to eat, they depart.]"
+  ],
+  [
+   "4.1",
+   12,
+   0,
+   "Dearly my delicate",
+   "Dearly, my delicate"
+  ],
+  [
+   "4.1",
+   15,
+   0,
+   "I warrant you sir;",
+   "I warrant you, sir;"
+  ],
+  [
+   "4.1",
+   23,
+   6,
+   "but vain;",
+   "but in vain;"
+  ],
+  [
+   "4.1",
+   29,
+   1,
+   "Harmoniously charmingly",
+   "Harmonious charmingly"
+  ],
+  [
+   "5.1",
+   11,
+   16,
+   "pinch’d fort now",
+   "pinch’d for’t now"
+  ],
+  [
+   "5.1",
+   18,
+   0,
+   "thou best he",
+   "thou be’st he"
+  ]
+ ],
+ "names": [
+  "Voices",
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "We split, we split!",
+  "1.2": "Who we were before the island",
+  "2.1": "Two swords and a sleeping king",
+  "2.2": "Four legs and two voices",
+  "3.1": "Carrying logs for love",
+  "3.2": "A very bad plot",
+  "3.3": "The dinner that vanished",
+  "4.1": "Such stuff as dreams are made on",
+  "5.1": "The rarer action",
+  "5.E": "Set me free"
+ },
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "pitch": "A magician lives on an island with his daughter. One day all the people who ruined his life sail past, and he whips up a storm.",
+ "ask": "If you had them all in your power, what would you do?",
+ "fixes": [
+  "“widower Aeneas” (2.1)",
+  "“so full soul” (3.1)",
+  "“but in vain” (4.1)",
+  "“Harmonious charmingly” (4.1)",
+  "“full of valour” (4.1)",
+  "“pinch’d for’t” (5.1)",
+  "“Whether thou be’st he” (5.1)",
+  "a missing full stop and a missing comma (2.1)",
+  "the brackets around a stage direction (3.3)",
+  "two missing commas (4.1)"
+ ],
+ "words": [
+  [
+   "art",
+   "magic"
+  ],
+  [
+   "brave",
+   "fine, splendid"
+  ],
+  [
+   "presently",
+   "right now"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "admire",
+   "wonder at"
+  ],
+  [
+   "amazement",
+   "terror, or wild confusion"
+  ],
+  [
+   "fancy",
+   "imagination"
+  ],
+  [
+   "strange, strangely",
+   "wonderful, or wonderfully"
+  ],
+  [
+   "want",
+   "to lack, or not have"
+  ],
+  [
+   "line",
+   "a lime tree, or a clothesline"
+  ],
+  [
+   "sinews",
+   "muscles"
+  ],
+  [
+   "issue",
+   "children"
+  ],
+  [
+   "perforce",
+   "by force, or whether you like it or not"
+  ],
+  [
+   "moon-calf",
+   "a monster, born badly shaped"
+  ],
+  [
+   "requite",
+   "to pay back"
+  ],
+  [
+   "distracted",
+   "out of their minds"
+  ],
+  [
+   "sack",
+   "white wine"
+  ],
+  [
+   "charge",
+   "an order, or a job"
+  ],
+  [
+   "yare",
+   "ready, quick"
+  ],
+  [
+   "hest",
+   "an order"
+  ],
+  [
+   "thou, thee, thy",
+   "you and your, said to a child, a friend, a servant or God"
+  ],
+  [
+   "cell",
+   "a small, simple place to live"
+  ]
+ ],
+ "who": [
+  [
+   "Prospero",
+   "PROSS-per-oh",
+   "He used to be Duke of Milan. He’s a magician now, and he’s got a temper."
+  ],
+  [
+   "Miranda",
+   "",
+   "His daughter. She’s about fifteen, and she’s never met anybody else."
+  ],
+  [
+   "Ariel",
+   "AIR-ee-ul",
+   "A spirit of the air. Prospero’s promised to set him free."
+  ],
+  [
+   "Caliban",
+   "KAL-ih-ban",
+   "He was born on the island, and he says that it’s his. Prospero’s made him a slave."
+  ],
+  [
+   "Alonso",
+   "",
+   "King of Naples. He helped to ruin Prospero."
+  ],
+  [
+   "Ferdinand",
+   "",
+   "His son, the prince."
+  ],
+  [
+   "Sebastian",
+   "",
+   "The king’s brother."
+  ],
+  [
+   "Antonio",
+   "",
+   "Prospero’s brother. He stole Milan."
+  ],
+  [
+   "Gonzalo",
+   "",
+   "A kind old lord who talks a lot. He saved Prospero’s life."
+  ],
+  [
+   "Stephano",
+   "STEFF-uh-noh",
+   "The king’s butler. He’s drunk from start to finish."
+  ],
+  [
+   "Trinculo",
+   "TRINK-you-loh",
+   "The king’s jester."
+  ],
+  [
+   "Adrian and Francisco",
+   "",
+   "Two lords who are with the king."
+  ],
+  [
+   "The Boatswain",
+   "BOH-sun",
+   "He runs the ship’s crew, and he’s busy."
+  ]
+ ]
+}
