@@ -2,6 +2,7 @@
 id: myth-perseus
 title: Perseus and Medusa
 prereqs: [myth-hero]
+story: perseus
 big: With borrowed gifts and a mirror-bright shield, Perseus takes the head of a monster nobody can look at.
 recap: King Polydectes sent Perseus to fetch the head of Medusa, whose look turned people to stone. With Athena's and Hermes' help, winged sandals and a cap of invisibility, he watched her reflection in his shield and succeeded.
 check:

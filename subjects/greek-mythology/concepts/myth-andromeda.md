@@ -2,6 +2,7 @@
 id: myth-andromeda
 title: Andromeda and the sea monster
 prereqs: [myth-perseus]
+story: andromeda
 big: On the way home Perseus rescues a princess, then finishes his business with the kings who wronged him.
 recap: Queen Cassiopeia's boast led to Princess Andromeda being chained for a sea monster. Perseus killed it and married her. Later a discus he threw at some games killed his grandfather, fulfilling the prophecy.
 check:

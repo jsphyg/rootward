@@ -8,7 +8,7 @@ const html=`<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>Word review · Vocabulary Myths · Atlas</title>
-<meta name="description" content="A quiz that mixes all 288 words from the 51 Vocabulary Myths and brings back the ones you miss.">
+<meta name="description" content="A quiz that mixes all 338 words from the 60 Vocabulary Myths and brings back the ones you miss.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
 <style>
@@ -66,14 +66,14 @@ dl{margin:0 0 20px}dt{font-weight:600;margin-top:16px}dt small{font-weight:400;c
 <main>
 <section id="home">
 <h1>Word review</h1>
-<p class="muted">288 words from the 51 stories, ten at a time. Each word is a star, and it gets brighter as you learn it.</p>
+<p class="muted">338 words from the 60 stories, ten at a time. Each word is a star, and it gets brighter as you learn it.</p>
 <ul class="nums" id="nums"></ul>
 <button class="go" id="start"></button>
 <div class="row"><button class="link" id="missed"></button></div>
 <p class="muted small" id="next" style="margin-top:14px"></p>
 <details id="pickbox"><summary><span id="picksum"></span></summary>
 <p class="muted small">Tick only the stories you’ve read, and the quiz stays inside them.</p>
-<div class="row"><button class="link" data-all="0,51">All 51</button><button class="link" data-all="0,11">Set 1 only</button><button class="link" data-all="11,21">Set 2 only</button><button class="link" data-all="21,34">Set 3 only</button><button class="link" data-all="34,41">Set 4 only</button><button class="link" data-all="41,51">Set 5 only</button><button class="link" data-all="0,0">None</button></div>
+<div class="row"><button class="link" data-all="0,60">All 60</button><button class="link" data-all="0,11">Set 1 only</button><button class="link" data-all="11,21">Set 2 only</button><button class="link" data-all="21,34">Set 3 only</button><button class="link" data-all="34,41">Set 4 only</button><button class="link" data-all="41,51">Set 5 only</button><button class="link" data-all="51,60">Set 6 only</button><button class="link" data-all="0,0">None</button></div>
 <div id="picks"></div></details>
 <details><summary>How it works</summary>
 <p>New words come in a sentence that isn’t from the stories, with one word missing. That is how the SAT asks.</p>
@@ -126,8 +126,8 @@ function home(){R=null;show('home');sky();const P=pool(),c=[0,1,2,3].map(k=>P.fi
   $('#missed').hidden=!m;$('#missed').textContent=m===1?'Only the word I missed':'Only the words I missed ('+m+')';
   const soon=P.filter(w=>s.w[w]&&s.w[w].d>today()).map(w=>s.w[w].d-today()).sort((a,b)=>a-b)[0];
   $('#next').textContent=!P.length?'Tick at least one story below to begin.':d?d+(d===1?' word is':' words are')+' due today.'+(f?' New words fill the rest of the round.':''):!f&&soon?'Nothing is due today. The next words come back '+day(soon)+'.':'';
-  $('#picksum').textContent=s.p.length===ST.length?'Stories: all 51':'Stories: '+s.p.length+' of 51';
-  $('#picks').innerHTML=ST.map((x,i)=>(i===0?'<h3>Set 1: wishes, boasts and bad bets</h3>':i===11?'<h3>Set 2: Thor and Loki get into trouble</h3>':i===21?'<h3>Set 3: how the Greek gods took over</h3>':i===34?'<h3>Set 4: how the world and people began</h3>':i===41?'<h3>Set 5: what Odin pays for wisdom</h3>':'')+'<label for="p'+i+'"><input type="checkbox" id="p'+i+'" data-p="'+i+'"'+(s.p.includes(i)?' checked':'')+'>'+x[0]+'</label>').join('');
+  $('#picksum').textContent=s.p.length===ST.length?'Stories: all 60':'Stories: '+s.p.length+' of 60';
+  $('#picks').innerHTML=ST.map((x,i)=>(i===0?'<h3>Set 1: wishes, boasts and bad bets</h3>':i===11?'<h3>Set 2: Thor and Loki get into trouble</h3>':i===21?'<h3>Set 3: how the Greek gods took over</h3>':i===34?'<h3>Set 4: how the world and people began</h3>':i===41?'<h3>Set 5: what Odin pays for wisdom</h3>':i===51?'<h3>Set 6: monster hunters</h3>':'')+'<label for="p'+i+'"><input type="checkbox" id="p'+i+'" data-p="'+i+'"'+(s.p.includes(i)?' checked':'')+'>'+x[0]+'</label>').join('');
   $('#all').innerHTML=[...D].sort((a,b)=>a[0]<b[0]?-1:1).map(r=>entry(r)).join('');$('#resetbox').hidden=!Object.keys(s.w).length;$('#resetbox').innerHTML='<button class="link small" id="reset">Start over from zero</button>';drawWhere()}
 const entry=r=>'<dt>'+r[0]+'<small class="s'+state(r[0])+'">'+NAME[state(r[0])]+'</small></dt><dd>'+r[4]+'</dd><dd class="muted">'+r[2]+', '+r[3]+'. From <a href="'+ST[r[1]][1]+'">'+ST[r[1]][0]+'</a>.</dd>';
 

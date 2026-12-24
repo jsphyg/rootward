@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Picture in the Shield · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Greek myth of Perseus and Medusa. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A round bronze shield held up in the dark, with a sleeping woman reflected in it whose hair is green snakes, one of them awake"><rect width="1000" height="430" fill="#1b1820"/><path d="M0 0H1000V430H0Z" fill="#221c22"/><path d="M0 356Q250 326 500 350T1000 340V430H0Z" fill="#2d2b2a"/>
+ <g fill="#6f6a66" opacity=".55"><path d="M96 356q-4-70 8-96a16 16 0 1 1 24 0q14 30 8 96z"/><path d="M134 270l48-34 5 8-46 42z"/><path d="M206 352q-2-50 6-74a13 13 0 1 1 20 0q10 26 6 74z"/><path d="M852 350q-4-70 8-96a16 16 0 1 1 24 0q14 30 8 96z"/><path d="M858 272l-44 26 5 8 44-22zM888 270l38 36-7 7-40-30z"/><path d="M776 350q0-30 14-30t16 30zM784 324q-6-26 0-32 6 10 4 32zM794 324q4-26 10-30 2 14-4 34z"/></g>
+ <circle cx="500" cy="218" r="206" fill="#7c5233"/><circle cx="500" cy="218" r="196" fill="#d9a04c"/><circle cx="500" cy="218" r="178" fill="#a8742f"/><circle cx="500" cy="218" r="172" fill="#c99143"/><path d="M500 46a172 172 0 0 1 150 88Q520 70 360 118A172 172 0 0 1 500 46z" fill="#f0c875" opacity=".5"/>
+ <clipPath id="ps"><circle cx="500" cy="218" r="172"/></clipPath><g clip-path="url(#ps)"><path d="M320 330q180-46 360 0v80H320z" fill="#8a6a34"/><path d="M590 330q40-70 100-60v90H560z" fill="#e6c98a"/><path d="M452 176q-60-30-84 6t-50 2" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M452 176q-60-30-84 6t-50 2" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/><path d="M448 196q-70 0-86 34t-46 22" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M448 196q-70 0-86 34t-46 22" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/><path d="M470 156q-40-50-90-40t-46-20" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M470 156q-40-50-90-40t-46-20" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/><path d="M500 146q-20-56-66-64" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M500 146q-20-56-66-64" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/><path d="M528 148q6-54-24-82" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M528 148q6-54-24-82" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/><path d="M556 158q44-40 34-84" stroke="#3f7a5c" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M556 158q44-40 34-84" stroke="#6fae83" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="3 10"/>
+ <path d="M452 200q4-62 62-60 56 6 54 70-4 58-54 70-60-6-62-80z" fill="#e2b98c"/><path d="M454 190q14-54 66-52 40 6 48 50-20-26-50-26-40 0-64 28z" fill="#3f7a5c"/><path d="M470 206q14 11 29 1M524 209q14 10 28-1" stroke="#6b4329" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M510 208q-8 24-4 30 6 5 13 1" stroke="#b98058" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M496 256q14 8 28 0" stroke="#a5492f" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M440 292q70-34 150 0 30 14 90 20v60H420q-10-50 20-80z" fill="#b5651f" opacity=".7"/><path d="M478 284q42 22 88-4l6 22q-50 20-98 2z" fill="#e2b98c"/></g>
+ <path d="M572 166q50-10 58-50t-18-46" stroke="#55946d" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M622 74q-26-26-44-12-8 14 10 22 20 8 34-10z" fill="#6fae83"/><circle cx="592" cy="70" r="4.5" fill="#241811"/><circle cx="593" cy="69" r="1.6" fill="#fff"/><path d="M576 76l-15 5M561 81l-8-3M561 81l-5 7" stroke="#c8471f" stroke-width="3" stroke-linecap="round"/></svg>
+<figcaption>One of them was more inquisitive than the rest.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 52 of 60, the Greek myth of Perseus and Medusa</p>
+<h1>The Picture in the Shield</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="heimdall.html">Story 51: Would Stay Again</a><a href="andromeda.html">Story 53: What Her Mother Said</a></nav>
+<article id="story">
+<p>Perseus was nineteen, and he had just said something stupid at a party.</p>
+<p>King Polydectes had asked every man on the island to give him a horse. It was for a wedding present, he said. Everybody promised one. Perseus didn’t have a horse. He lived in a fisherman’s house with his mother, and he didn’t have much of anything, and people were starting to look at him.</p>
+<p>“I’d sooner bring you the Gorgon’s head,” he said.</p>
+<p>It was only a way of talking. But the king put down his cup.</p>
+<p>“I’ll take that,” he said. “Thank you.”</p>
+<p>Perseus thought about it all the way home. The king had been after his mother for years. She kept saying no, and Perseus kept standing next to her while she said it. There was no wedding. There had never been a wedding. The king had set the table, and poured the wine, and waited for a boy who talked too much. It was so <button class="term" data-w="insidious">insidious</button> that Perseus almost admired it. Nobody had pushed him. He’d walked in by himself.</p>
+<p>His mother had once spent days on the open sea in a wooden box, with him in her arms, and she wasn’t easily frightened. She was frightened now.</p>
+<p>“You could just not go,” she said.</p>
+<p>“I said it in front of everyone.”</p>
+<h3>Three sisters and one eye</h3>
+<p>He had help. The god Hermes lent him a curved blade. Athena lent him a shield, and it was polished like a mirror.</p>
+<p>“It’s very shiny,” said Perseus.</p>
+<p>“Yes,” said Athena. “Think about that on the way.” Then she gave him the only other advice she had. “Everybody who walked straight up to her is still there. Find an <button class="term" data-w="oblique">oblique</button> way.”</p>
+<p>First he had to learn where to go, and only the Gray Sisters knew. They lived in a place where neither the sun nor the moon came. There were three of them, and they had one eye. They passed it from hand to hand, so that each could have a turn at seeing.</p>
+<p>Perseus sat behind a rock and watched them do it for most of an hour. There’s a moment, when an eye is being handed over, when nobody has it.</p>
+<p>He put out his hand.</p>
+<p>“Well?” said the first sister. “What can you see?”</p>
+<p>“I haven’t got it,” said the second. “You’ve got it.”</p>
+<p>“I gave it to you.”</p>
+<p>“I’ve got it,” said Perseus.</p>
+<p>It was <button class="term" data-w="shortsighted">shortsighted</button> to make enemies of three witches, and he knew that. But they told him the way, and he gave it back. They sent him to some nymphs, who kept useful things. The nymphs gave him sandals with wings on them, and a cap that made him invisible, and a thick bag with a string.</p>
+<p>“What’s the bag for?” he said.</p>
+<p>“What do you think it’s for?” they said.</p>
+<h3>The garden</h3>
+<p>He flew west until there wasn’t any more land. Then there was one last island, with a crowd of people standing on it.</p>
+<p>They were very still. He came down among them, and they were stone.</p>
+<p>There were hundreds. Some of them had their swords half out. One was laughing. One had stepped in front of another, with his arms spread, and it hadn’t helped. There was moss on their shoulders. There was a stone hare, sitting up, with its ears forward. None of them looked hurt. They only looked surprised.</p>
+<p>He’d always known that she could <button class="term" data-w="petrify">petrify</button> you with one look. He had thought of it as a thing that might happen to a person. Here were all the times that it <em>had</em> happened, standing about in the grass.</p>
+<p>He had meant to be brave. The place was too <button class="term" data-w="daunting">daunting</button> for that, so he decided to be careful. He put on the cap. He turned his back on the way he wanted to go, and lifted up the shield, and walked backward, with his eyes on the picture in the bronze. Everything in it was small and yellow. He felt for each step with his heel. He had never been <button class="term" data-w="circumspect">circumspect</button> in his life, and he found that he could do it perfectly well if he was frightened enough. Twice something moved at the edge of his sight. Twice he <button class="term" data-w="avert">averted</button> his eyes, and looked at his own thumb on the rim of the shield, until his heart slowed down.</p>
+<p>There were three Gorgons, asleep in the sun, with their gold wings folded. Two of them could never die. He was looking for the one in the middle.</p>
+<p>He’d expected a monster. In the shield there was a woman lying on her side, with one hand under her cheek. The snakes in her hair were asleep too, all but one, a little green one that was more <button class="term" data-w="inquisitive">inquisitive</button> than the rest. It had put up its head, and it was looking at the back of his.</p>
+<p>His mother had told him once that Medusa used to be a beautiful girl. She said that a god had hurt her, and that she was the one who was punished for it. His mother knew something about that. He hadn’t thought of it in years. He thought of it now, and it was a bad time.</p>
+<p>He wanted very much to turn around. That was the really <button class="term" data-w="insidious">insidious</button> thing about the island. It didn’t feel like danger. It felt like good manners. If you’re going to do something terrible to a person, you feel that you ought to look at them. He wondered how many of the men in the grass had only wanted to see her face.</p>
+<p>“I’m sorry,” he said, to the shield.</p>
+<p>It’s hard to hit a thing behind you when you’re steering by a picture. He brought the blade round in one long <button class="term" data-w="oblique">oblique</button> swing, and at the last moment he felt a cool hand close over his wrist and move it an inch.</p>
+<h3>Out</h3>
+<p>Something stood up out of the place where she’d been lying. It was a horse. It was white, and wet, and it had wings, and it shook them out as if it had been shut in somewhere for a very long time. Then it jumped into the sky. He had no idea what to think about that, so he didn’t.</p>
+<p>He did the bag by feel, with his eyes shut. It took three tries to tie the string. And behind him the other two woke up.</p>
+<p>They were <button class="term" data-w="relentless">relentless</button>. They went up and down that beach on their gold wings, so low that he felt the wind of them in his hair, and they couldn’t see him, and they didn’t stop. He’d been ready for the claws. He wasn’t ready for what they were shouting. It was her name.</p>
+<p>He ran between the stone men, and jumped, and flew.</p>
+<p>It was a long time before he couldn’t hear them. When it was quiet at last, he noticed that he was still holding up the shield, and still looking into it. He’d been steering by it for an hour. He put it on his back and looked at the world with his own eyes. There was only the sea. It was nearly as <button class="term" data-w="daunting">daunting</button> as the island, and he was glad to see it.</p>
+<p>The bag bumped against his leg. She was dead, and it made no difference. Anybody who saw what was in there would <button class="term" data-w="petrify">petrify</button>, today, or in ten years, or in a hundred. He was going to have to be <button class="term" data-w="circumspect">circumspect</button> about where he put it down.</p>
+<p>He could have dropped it in the water, then and there. He thought about that. He thought about the party, and the king smiling, and his mother at home by herself. It was too late to <button class="term" data-w="avert">avert</button> what had been done on the island. But the king had asked for this, in front of everyone.</p>
+<p>So he would bring it to him, in front of everyone.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li aria-current="page">The Picture in the Shield<small>you are here</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 338 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The dare at the party, the Gray Sisters and their eye, the nymphs, the winged sandals, the cap, the bag and the look in the shield are all in Apollodorus. So is Athena guiding his hand, and so is Pegasus. The Roman poet Ovid says that Medusa was once a beautiful girl, that a god assaulted her, and that Athena punished her for it. Ovid also describes people and animals turned to stone around her home.</p>
+<p class="note">Made up here: what Perseus thinks and says, the green snake, and the sisters calling her name. That last one has an old root, though. The poet Pindar says that Athena made up a tune for the flute to copy the way they wept.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "insidious": [ "in-SID-ee-us", "adjective", "Harmful in a slow, hidden way, so that you don’t notice until it’s too late.", [ "The king set a trap that didn’t look like one.", "The danger of the island feels like good manners." ], "From Latin for an ambush. The danger is already <em>inside</em>."
+ ],
+ "oblique": [ "oh-BLEEK", "adjective", "Slanting or indirect. Not coming straight at something.", [ "Don’t come at her straight on.", "The blade comes round at a slant, from behind him." ], "From Latin for slanting. The opposite is <em>direct</em>."
+ ],
+ "petrify": [ "PET-rih-fy", "verb", "To turn to stone, or to frighten somebody so much that they can’t move.", [ "One look turns you to stone.", "Her head still turns people to stone." ], "Greek <em>petra</em>, rock. <em>Petroleum</em> is rock oil."
+ ],
+ "daunting": [ "DAWN-ting", "adjective", "So big or difficult that it makes you feel afraid to start.", [ "The garden is too frightening for him to feel brave.", "The sea is so big that it scares him a little." ], "If nothing scares you, you’re <em>undaunted</em>."
+ ],
+ "circumspect": [ "SUR-kum-spekt", "adjective", "Careful to look at every side of something before you act.", [ "He checks every step before he takes it.", "He’ll have to think hard about where he leaves the bag." ], "Latin <em>circum</em>, around, and <em>specere</em>, to look. You look all around."
+ ],
+ "avert": [ "uh-VURT", "verb", "To turn away, such as your eyes, or to stop something bad before it happens.", [ "He turned his eyes away.", "He can’t stop what has already happened." ], "Latin <em>vertere</em>, to turn. Turn your eyes away, or turn the trouble away."
+ ],
+ "shortsighted": [ "SHORT-SY-tid", "adjective", "Not thinking about what will happen later.", [ "He may be sorry for it later." ], "It’s what it sounds like. You can only see what’s right in front of you."
+ ],
+ "inquisitive": [ "in-KWIZ-ih-tiv", "adjective", "Curious, and always asking questions.", [ "This snake wants to know who he is." ], "A cousin of <em>inquire</em> and <em>question</em>."
+ ],
+ "relentless": [ "rih-LENT-lis", "adjective", "Never stopping and never easing up.", [ "The two sisters won’t give up." ], "To <em>relent</em> is to soften. This never does."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"shortsighted":"A Few Words from the Best Man","inquisitive":"Do Not Open","relentless":"Previously, on Olympus"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "insidious",
+  "t": "It was so <u>insidious</u> that Perseus almost admired it. Nobody had pushed him. He’d walked in by himself.",
+  "s": "As used in the text, what does the word “insidious” most nearly mean?",
+  "o": [
+   "Loud and angry",
+   "Harmful in a hidden way",
+   "Generous",
+   "Badly planned"
+  ],
+  "a": 1,
+  "y": "It was a trap, and it looked like a party."
+ },
+ {
+  "w": "oblique",
+  "t": "She never asked him straight out if he was leaving. She made ______ remarks about how quiet the house would be in the spring.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "relentless",
+   "abrupt",
+   "prodigious",
+   "oblique"
+  ],
+  "a": 3,
+  "y": "She came at it sideways."
+ },
+ {
+  "w": "circumspect",
+  "t": "He felt for each step with his heel. He had never been <u>circumspect</u> in his life.",
+  "s": "As used in the text, what does the word “circumspect” most nearly mean?",
+  "o": [
+   "Careful",
+   "Popular",
+   "Lonely",
+   "Angry"
+  ],
+  "a": 0,
+  "y": "He’s testing every step before he puts his weight on it."
+ },
+ {
+  "w": "avert",
+  "t": "The driver saw the truck in time and turned the wheel, and a terrible accident was ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "provoked",
+   "petrified",
+   "averted",
+   "disseminated"
+  ],
+  "a": 2,
+  "y": "She stopped it from happening."
+ },
+ {
+  "w": "daunting",
+  "t": "He had meant to be brave. The place was too <u>daunting</u> for that, so he decided to be careful.",
+  "s": "As used in the text, what does the word “daunting” most nearly mean?",
+  "o": [
+   "Small",
+   "Noisy",
+   "Beautiful",
+   "Frightening"
+  ],
+  "a": 3,
+  "y": "It scared the bravery right out of him."
+ },
+ {
+  "w": "petrify",
+  "t": "I don’t mind talking to one or two people. A big audience ______ me. I stand there like a rock with my mouth open.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "petrifies",
+   "bestows",
+   "rejuvenates",
+   "accommodates"
+  ],
+  "a": 0,
+  "y": "It frightens you so much that you can’t move, like stone."
+ },
+ {
+  "w": "relentless",
+  "t": "They were <u>relentless</u>. They went up and down that beach on their gold wings, so low that he felt the wind of them in his hair, and they couldn’t see him, and they didn’t stop.",
+  "s": "As used in the text, what does the word “relentless” most nearly mean?",
+  "o": [
+   "Easily fooled",
+   "Half asleep",
+   "Refusing to give up",
+   "Very beautiful"
+  ],
+  "a": 2,
+  "y": "The last four words say it. This word came from an earlier story."
+ },
+ {
+  "w": "shortsighted",
+  "t": "It was <u>shortsighted</u> to make enemies of three witches, and he knew that.",
+  "s": "As used in the text, what does the word “shortsighted” most nearly mean?",
+  "o": [
+   "Against the law",
+   "Not wise in the long run",
+   "Hard to do",
+   "Very brave"
+  ],
+  "a": 1,
+  "y": "He might need them again one day. This word came from an earlier story."
+ }
+];
+const KEY='vocab-perseus-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','perseus')}catch(e){}</script>
+</body>
+</html>

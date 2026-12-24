@@ -2,6 +2,7 @@
 id: myth-calydon
 title: The Calydonian boar hunt
 prereqs: [myth-hero]
+story: calydon
 big: A forgotten goddess sends a monster boar, and the hunt to kill it tears a family apart.
 recap: King Oeneus forgot Artemis at a harvest offering, so she sent a huge boar. His son Meleager led heroes against it, including Atalanta, who wounded it first. A quarrel over her prize led to Meleager's death.
 check:

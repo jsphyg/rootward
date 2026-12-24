@@ -2,6 +2,7 @@
 id: myth-labors-ends
 title: Labors 9 to 12: the ends of the earth
 prereqs: [myth-labors-far]
+story: labors-ends
 big: The last labors send Heracles to the edges of the world and down among the dead.
 recap: The last four labors were the belt of the Amazon queen Hippolyta, the cattle of three-bodied Geryon, the golden apples of the Hesperides, where he briefly held up the sky, and capturing Cerberus from the Underworld.
 check:

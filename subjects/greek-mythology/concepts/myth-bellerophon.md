@@ -2,6 +2,7 @@
 id: myth-bellerophon
 title: Bellerophon and Pegasus
 prereqs: [myth-hero]
+story: bellerophon
 big: A hero tames the flying horse, beats the Chimera and then tries to fly too high.
 recap: Bellerophon tamed Pegasus with a golden bridle from Athena and killed the fire-breathing Chimera. Later, proud of his success, he tried to fly to Olympus and was thrown down.
 check:

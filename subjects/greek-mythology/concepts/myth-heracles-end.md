@@ -2,6 +2,7 @@
 id: myth-heracles-end
 title: Heracles becomes a god
 prereqs: [myth-labors-ends]
+story: heracles-end
 big: A poisoned shirt ends Heracles's mortal life, and Olympus takes him in.
 recap: Heracles' wife Deianira, tricked by the dying centaur Nessus, gave him a shirt soaked in poisoned blood. His mortal part was burned away and he became a god, making peace with Hera and marrying Hebe.
 check:

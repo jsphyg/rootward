@@ -2,6 +2,7 @@
 id: myth-labors-beasts
 title: Labors 1 to 4: the beasts
 prereqs: [myth-heracles-birth]
+story: labors-beasts
 big: Heracles starts by beating a lion, a many-headed serpent, a golden deer and a wild boar.
 recap: The first four labors were the Nemean lion, whose skin no weapon could pierce; the Hydra, which grew new heads; the golden-horned deer of Artemis; and the Erymanthian boar.
 check:
