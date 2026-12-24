@@ -1,6 +1,6 @@
 # Vocabulary Myths
 
-41 Greek and Norse myths retold as short stories that teach 233 SAT-level words, with tap definitions, a quiz after each story and one review quiz for all the words. One page per story, plus a contents page and `review.html`.
+51 Greek and Norse myths retold as short stories that teach 288 SAT-level words, with tap definitions, a quiz after each story and one review quiz for all the words. One page per story, plus a contents page and `review.html`.
 
 - `site/`: the built pages, copied to `docs/vocabulary-myths/` during publication. Don't edit by hand.
 - `source/stories/`: the text of each story. `[[word]]` or `[[word|form]]` marks a vocabulary word. Story 1 lives in `page.html`, which is also the template for the rest.

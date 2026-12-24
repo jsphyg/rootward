@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Expenses · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Odin and the mead of poetry. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The dark inside of a mountain with three pots, a stool in a coin of daylight from a small hole, and a snake sliding out of the rock"><rect width="1000" height="430" fill="#120d12"/><path d="M0 0H1000V430H0Z" fill="#1e171c"/><path d="M0 0H1000V74Q900 40 820 92T640 70 460 104 260 62 120 108 0 70Z" fill="#0f0a0e"/><path d="M0 330Q240 306 500 326T1000 316V430H0Z" fill="#33272c"/>
+ <path d="M786 96L560 372H716L806 108Z" fill="#fff1b8" opacity=".2"/><path d="M790 98L600 372H690L802 106Z" fill="#fff1b8" opacity=".2"/><ellipse cx="642" cy="374" rx="84" ry="17" fill="#fff1b8" opacity=".5"/><circle cx="797" cy="98" r="13" fill="#fff8dc"/><circle cx="797" cy="98" r="30" fill="#fff1b8" opacity=".25"/>
+ <g><path d="M598 316h88v12h-88z" fill="#b98a4a"/><path d="M606 328l-12 46M678 328l12 46M642 328v50" stroke="#8a5a38" stroke-width="9" stroke-linecap="round"/><ellipse cx="642" cy="317" rx="45" ry="8" fill="#d6a868"/></g><g transform="translate(170 366) scale(1.1)"><path d="M-46-96h92q36 56-10 96h-72q-46-40-10-96z" fill="#a5672f"/><path d="M-46-96h30q-38 56 0 96h-20q-46-40-10-96z" fill="#7c4a28"/><ellipse cy="-96" rx="46" ry="11" fill="#c98a4e"/><ellipse cy="-96" rx="37" ry="7" fill="#f6c667"/><path d="M-60-50q60 20 120 0" stroke="#f4e7b8" stroke-width="4" fill="none" stroke-dasharray="7 7"/></g><g transform="translate(300 378) scale(1.24)"><path d="M-46-96h92q36 56-10 96h-72q-46-40-10-96z" fill="#a5672f"/><path d="M-46-96h30q-38 56 0 96h-20q-46-40-10-96z" fill="#7c4a28"/><ellipse cy="-96" rx="46" ry="11" fill="#c98a4e"/><ellipse cy="-96" rx="37" ry="7" fill="#f6c667"/><path d="M-60-50q60 20 120 0" stroke="#f4e7b8" stroke-width="4" fill="none" stroke-dasharray="7 7"/></g><g transform="translate(436 366) scale(1.05)"><path d="M-46-96h92q36 56-10 96h-72q-46-40-10-96z" fill="#a5672f"/><path d="M-46-96h30q-38 56 0 96h-20q-46-40-10-96z" fill="#7c4a28"/><ellipse cy="-96" rx="46" ry="11" fill="#c98a4e"/><ellipse cy="-96" rx="37" ry="7" fill="#f6c667"/><path d="M-60-50q60 20 120 0" stroke="#f4e7b8" stroke-width="4" fill="none" stroke-dasharray="7 7"/></g>
+ <path d="M804 102C860 120 900 140 896 176S820 206 830 246 908 286 890 330 800 352 772 346" stroke="#3f7a5c" stroke-width="21" fill="none" stroke-linecap="round"/><path d="M804 102C860 120 900 140 896 176S820 206 830 246 908 286 890 330 800 352 772 346" stroke="#86c9bd" stroke-width="7" fill="none" stroke-dasharray="4 15" stroke-linecap="round"/><path d="M786 332q-40-8-58 10 14 22 52 18 16-14 6-28z" fill="#55946d"/><circle cx="748" cy="342" r="4.6" fill="#f6c667"/><path d="M728 344l-22 4M706 348l-9-6M706 348l-8 7" stroke="#c8471f" stroke-width="3"/></svg>
+<figcaption>It moves across the floor, and she moves the stool.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 44 of 51, the Norse myth of Odin and the mead of poetry</p>
+<h1>Expenses</h1>
+<p class="lead">Five new SAT-level words are in this story, twice each. Two older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="kvasir.html">Story 43: We Regret to Inform You</a><a href="eye.html">Story 45: Depth</a></nav>
+<article id="story">
+<p><b>Expense claim</b><br>
+<b>Name:</b> Bolverk<br>
+<b>Journey:</b> Giantland and back<br>
+<b>Reason:</b> A drink</p>
+<p><em>Returned by Accounts. We don’t have anybody called Bolverk. I know your handwriting. Please fill in the form properly and list each item. Fulla.</em></p>
+<h3>Item 1. One whetstone</h3>
+<p>I had to get into Giantland as a farmhand. Suttung keeps the mead of poetry inside a mountain, and his brother Baugi has a farm next door, with nine men cutting hay. I offered to sharpen their scythes. They had never felt an edge like it. All nine of them wanted to buy the stone, so I threw it up in the air for whoever could catch it.</p>
+<p><em>Who caught it? F.</em></p>
+<p>They all turned around at once. They were holding scythes.</p>
+<p><em>All nine of them? F.</em></p>
+<p>It’s a very good whetstone. I’d like another one.</p>
+<h3>Item 2. One summer</h3>
+<p>Baugi was now short of nine men. I told him that I could do the work of nine, and all I wanted for it was one drink of his brother’s mead. I didn’t say who I was. This is what’s known as a <button class="term" data-w="covert">covert</button> operation.</p>
+<p><em>You told him that your name was Bolverk. It means “worker of evil.” F.</em></p>
+<p>He thought that it was a family name.</p>
+<p><em>I can’t pay you wages for farm work if you were only pretending to be a farmhand. F.</em></p>
+<p>I wasn’t pretending to cut the hay. I cut all of it. I’d like my back to be noted.</p>
+<p><em>Your back is noted. F.</em></p>
+<h3>Item 3. One drill</h3>
+<p>In the fall we went to Suttung and asked for my drink. You should know what he’s like. He doesn’t drink the mead, and he doesn’t sell it. He likes to be the only one who has any. He has managed to <button class="term" data-w="monopolize">monopolize</button> poetry, Fulla. There hasn’t been a decent song between here and the sea for years. Somebody had to do something.</p>
+<p>I was extremely <button class="term" data-w="persuasive">persuasive</button>.</p>
+<p><em>What did he say? F.</em></p>
+<p>He said no.</p>
+<p><em>Then you weren’t. F.</em></p>
+<p>I was <button class="term" data-w="persuasive">persuasive</button> with Baugi. I gave him the drill and asked him to make me a hole in the mountain. After a while he said that he was through. I blew into the hole, and the chips flew back in my face, so he wasn’t through. He was hoping that I’d go away. The second time, the chips blew inward.</p>
+<p><em>Where is the drill now? F.</em></p>
+<p>He’s still got it. That’s why I’m claiming for it.</p>
+<h3>Item 4. One snake</h3>
+<p><em>Did you buy a snake? F.</em></p>
+<p>I <em>was</em> the snake. The hole was no wider than my thumb. Baugi stabbed at me with the drill as I went in, so I don’t feel that I owe him anything.</p>
+<p><em>There’s no charge for being a snake. F.</em></p>
+<p>There’s wear and tear.</p>
+<p><em>No. F.</em></p>
+<h3>Item 5. One ring</h3>
+<p><em>You’ve written down the item, and nothing else. F.</em></p>
+<p>It’s a ring. It’s gold.</p>
+<p><em>That’s <button class="term" data-w="evasive">evasive</button>. What was it for? F.</em></p>
+<p>Suttung has a daughter. Her name’s Gunnlod. He put her inside the mountain, to sit in front of the mead and guard it. It’s dark in there. She has a stool.</p>
+<p><em>Go on. F.</em></p>
+<p>I was <button class="term" data-w="persuasive">persuasive</button>.</p>
+<p><em>For how long? F.</em></p>
+<p>Three nights.</p>
+<p><em>Did she know who you were? F.</em></p>
+<p>She knew that somebody had come through solid rock to talk to her. Nobody had come in by the door for a long time. She gave me the stool. She wanted to know what color the leaves were by now, and I told her. I told her about the hay, and how it smells on the second day. She said that I could have three drinks of the mead, one from each pot.</p>
+<p>I said that I’d stay with her. You swear on the ring when you say a thing like that. So I’m claiming for the ring.</p>
+<h3>Item 6. Three drinks</h3>
+<p>I emptied the first pot in one swallow, and then the second pot, and then the third. She’d said three drinks. She hadn’t said how big.</p>
+<p><em>Is that what you call <button class="term" data-w="subterfuge">subterfuge</button>? F.</em></p>
+<p>It’s one kind. The name was <button class="term" data-w="subterfuge">subterfuge</button>, and so was the snake. That part was mostly thirst.</p>
+<p>After that I had to <button class="term" data-w="abscond">abscond</button> with all the poetry in the world in my mouth, which is why I wasn’t able to say goodbye.</p>
+<p><em>Is that the reason? F.</em></p>
+<p>It’s the reason I’m giving.</p>
+<h3>Item 7. Spillage</h3>
+<p>I came home as an eagle. Suttung came after me as another eagle, and he’s quick for his size. You’ll remember that everybody ran out into the yard with pots and pans. I got nearly all of it into them. But he was right behind me at the wall, and some of it went out the other way.</p>
+<p><em>I was in the yard. I’d just done my hair. F.</em></p>
+<p>Nobody owns that part. Anybody can have it. It’s where bad poets come from.</p>
+<p><em>I’d often wondered. And the good mead? F.</em></p>
+<p>I plan to <button class="term" data-w="disseminate">disseminate</button> it. A drop here, a drop there, to anybody I think would do well with it.</p>
+<p><em>To anybody you choose. F.</em></p>
+<p>Yes.</p>
+<p><em>So now you’re the one who <button class="term" data-w="monopolize">monopolizes</button> it. F.</em></p>
+<p>I’m not claiming for that.</p>
+<h3>Decision</h3>
+<p><em>Allowed: one whetstone, one drill.</em></p>
+<p><em>Not allowed: one summer, one snake, three drinks, spillage.</em></p>
+<p><em>I’ve held on to your form for a month, because of Item 5. In the end I went out there myself. I took a tray of brushes and said that I was selling them. That was a <button class="term" data-w="covert">covert</button> operation too, and you can have it for nothing.</em></p>
+<p><em>The hole is still in the mountain. It lets in a spot of daylight about the size of a coin, and it moves across the floor. She moves the stool, so that she can sit in it.</em></p>
+<p><em>You’ll want me to say that she isn’t angry. She’s furious. She said that you told her you’d stay, and she believed you, because nobody would swear on a ring and then <button class="term" data-w="abscond">abscond</button> the same night. Her father hasn’t spoken to her since. She asked me whether you truly knew about the hay, or whether you’d only made it up to be nice.</em></p>
+<p><em>I said that you had cut it yourself.</em></p>
+<p><em>She was quiet for a bit. Then she said that it was the worst thing about it. All the lies were useful for something, and that one bit was real, and you’d put it in with the rest.</em></p>
+<p><em>You left a little in the bottom of the third pot. I don’t suppose that you noticed. She’s been drinking it. She makes poems now, in there, out loud, and I sat and listened to them until it got dark. They’re a great deal better than yours. None of them are about you.</em></p>
+<p><em>I’ve given her the brushes, and a rope, and the name of a woman I know with a spare room by the sea. It’s up to her now.</em></p>
+<p><em>As for the ring, I can’t pay you for it. I could give you the price of the gold. But you didn’t leave gold there. You left your word, and it’s not worth anything now, there or here, and I’ve no idea what to put in the box.</em></p>
+<p><em>I need a real name at the top before I can close this. F.</em></p>
+<p><b>Name:</b> Odin</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The five new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li aria-current="page">Expenses<small>you are here</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The whetstone, the nine men, the false name (it does mean “worker of evil”), the drill, the snake, the three nights with Gunnlod, the three swallows, the eagles and the spilled share for bad poets are in the <em>Prose Edda</em>. The broken promise comes from another old poem, <em>Havamal</em>. In it Odin admits that he swore an oath on a ring and left her crying, and asks how anybody can trust his word.</p>
+<p class="note">Fulla is in the old sources too. She’s a goddess who looks after Frigg’s jewelry box and knows her secrets. Made up here: her job in Accounts, her trip to the mountain, and what Gunnlod does next. The old poem never tells us what happened to her.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "covert": [ "KOH-vurt", "adjective", "Secret, or done so that nobody notices.", [ "He was there in secret.", "She went in disguise as well." ], "It’s nearly the word <em>covered</em>. The opposite is <em>overt</em>."
+ ],
+ "monopolize": [ "muh-NOP-uh-lyz", "verb", "To keep all of something for yourself, so that nobody else can have any.", [ "Suttung keeps all of it for himself.", "Now Odin is the one who decides who gets any." ], "Greek <em>monos</em>, one, and <em>polein</em>, to sell. Think of the board game."
+ ],
+ "persuasive": [ "per-SWAY-siv", "adjective", "Good at getting people to agree or to do something.", [ "He says that he argued well. It didn’t work.", "It worked on Baugi, for a while.", "This time it worked, and it wasn’t a joke." ], "From the verb <em>persuade</em>."
+ ],
+ "subterfuge": [ "SUB-ter-fyooj", "noun", "A trick or a disguise used to hide what you’re up to.", [ "She’s asking if that was one of his tricks.", "The false name was a trick." ], "Latin for escaping underneath. <em>Fugitive</em> is a cousin."
+ ],
+ "abscond": [ "ab-SKOND", "verb", "To leave quickly and secretly, often with something that isn’t yours.", [ "He left in a hurry with something that wasn’t his.", "She never thought that he’d slip away." ], "Latin <em>abs</em>, away, and <em>condere</em>, to hide."
+ ],
+ "evasive": [ "ih-VAY-siv", "adjective", "Avoiding a straight answer, or avoiding being caught.", [ "She can tell he’s avoiding the question." ], "From <em>evade</em>. An evasive person looks at the ceiling."
+ ],
+ "disseminate": [ "dih-SEM-ih-nayt", "verb", "To spread something widely, especially information.", [ "He says that he’ll spread it around." ], "From Latin for sowing seed. You scatter it, like a farmer. <em>Seminar</em> is a cousin."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"evasive":"Previously, on Olympus","disseminate":"We Regret to Inform You"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "covert",
+  "t": "For ten years the baker on the corner had been passing messages to the other side. When his ______ work came out, nobody on the street could believe it.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "covert",
+   "wistful",
+   "reciprocal",
+   "austere"
+  ],
+  "a": 0,
+  "y": "It was secret, and that’s why nobody knew."
+ },
+ {
+  "w": "monopolize",
+  "t": "He likes to be the only one who has any. He has managed to <u>monopolize</u> poetry, Fulla.",
+  "s": "As used in the text, what does the word “monopolize” most nearly mean?",
+  "o": [
+   "Forget it completely",
+   "Make it more popular",
+   "Keep all of it for himself",
+   "Write it down badly"
+  ],
+  "a": 2,
+  "y": "The sentence just before it tells you."
+ },
+ {
+  "w": "subterfuge",
+  "t": "“The name was <u>subterfuge</u>, and so was the snake.”",
+  "s": "As used in the text, what does the word “subterfuge” most nearly mean?",
+  "o": [
+   "A waste of money",
+   "A trick to hide the truth",
+   "A family joke",
+   "An honest mistake"
+  ],
+  "a": 1,
+  "y": "Both of them were disguises."
+ },
+ {
+  "w": "abscond",
+  "t": "The treasurer ______ with the club’s savings on a Tuesday, and by the time anybody opened the safe he was in another country.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "alluded",
+   "skirmished",
+   "languished",
+   "absconded"
+  ],
+  "a": 3,
+  "y": "He left fast, in secret, with money that wasn’t his."
+ },
+ {
+  "w": "persuasive",
+  "t": "I was extremely <u>persuasive</u>.<br>What did he say?<br>He said no.<br>Then you weren’t.",
+  "s": "As used in the text, what does the word “persuasive” most nearly mean?",
+  "o": [
+   "Badly behaved",
+   "Good at talking people into things",
+   "Polite and quiet",
+   "Quick on my feet"
+  ],
+  "a": 1,
+  "y": "If the answer was no, it hadn’t worked. That’s Fulla’s point."
+ },
+ {
+  "w": "abscond",
+  "t": "She believed you, because nobody would swear on a ring and then <u>abscond</u> the same night.",
+  "s": "As used in the text, what does the word “abscond” most nearly mean?",
+  "o": [
+   "Fall asleep",
+   "Tell her the truth",
+   "Ask for more",
+   "Slip away secretly"
+  ],
+  "a": 3,
+  "y": "He was gone, and he hadn’t said goodbye."
+ },
+ {
+  "w": "evasive",
+  "t": "“That’s <u>evasive</u>. What was it for?”",
+  "s": "As used in the text, what does the word “evasive” most nearly mean?",
+  "o": [
+   "Avoiding the question",
+   "Badly spelled",
+   "Too expensive",
+   "Very generous"
+  ],
+  "a": 0,
+  "y": "He’d told her that it was gold, and nothing else. This word came from an earlier story."
+ },
+ {
+  "w": "disseminate",
+  "t": "I plan to <u>disseminate</u> it. A drop here, a drop there, to anybody I think would do well with it.",
+  "s": "As used in the text, what does the word “disseminate” most nearly mean?",
+  "o": [
+   "Drink it myself",
+   "Lock it up",
+   "Spread it around",
+   "Water it down"
+  ],
+  "a": 2,
+  "y": "You met this one in the story before. It’s what Kvasir wanted."
+ }
+];
+const KEY='vocab-mead-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','mead')}catch(e){}</script>
+</body>
+</html>

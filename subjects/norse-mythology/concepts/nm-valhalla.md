@@ -2,6 +2,7 @@
 id: nm-valhalla
 title: Valhalla and the Valkyries
 prereqs: [nm-odin]
+story: valhalla
 big: Odin gathers fallen warriors in Valhalla to build an army for the last battle.
 recap: Valkyries choose who dies in battle and bring many to Valhalla. These warriors fight by day and feast by night, preparing for Ragnarok. Freyja takes half of the slain to her own field.
 check:

@@ -2,6 +2,7 @@
 id: nm-heimdall
 title: Heimdall, the watchman
 prereqs: [nm-gods]
+story: heimdall
 big: Heimdall guards the rainbow bridge and will blow his horn when the end begins.
 recap: Heimdall needs less sleep than a bird, sees very far and hears grass grow. In one poem he travels as Rig and becomes the ancestor of the three classes of people.
 check:

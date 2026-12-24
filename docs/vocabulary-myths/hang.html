@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Myself, to Myself · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Odin on the tree. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A huge bare tree against a pale night sky with a raven on a branch, a spear leaning on the trunk and small carved marks glowing at the roots"><rect width="1000" height="430" fill="#cfcabd"/><path d="M0 0H1000V300H0Z" fill="#c3c4bb"/><circle cx="760" cy="112" r="62" fill="#fff8e2"/><circle cx="760" cy="112" r="96" fill="#fff8e2" opacity=".3"/><path d="M0 350Q250 320 500 340T1000 336V430H0Z" fill="#2b2622"/>
+ <g stroke="#2b2622" fill="none" stroke-linecap="round"><path d="M470 352C486 280 470 220 480 160S470 70 478 0" stroke-width="62"/><path d="M482 200C430 160 350 170 292 122S214 60 170 62" stroke-width="26"/><path d="M484 150C560 120 610 130 660 84S720 30 768 22" stroke-width="26"/><path d="M300 126C290 90 300 50 280 18M236 84C200 100 160 100 128 128M352 154C330 180 300 190 276 220" stroke-width="12"/><path d="M640 104C680 120 730 116 768 146M596 122C610 90 600 50 622 12M700 50C740 60 780 54 820 70" stroke-width="12"/><path d="M128 128l-34-6M128 128l-20 26M276 220l-34 6M276 220l2 34M768 146l36-6M768 146l20 28M820 70l32-14M820 70l28 18M170 62l-42-16M170 62l-36 14" stroke-width="6"/></g>
+ <path d="M452 340Q380 356 300 352 400 372 470 366T640 372Q720 372 780 356 650 352 512 336Z" fill="#2b2622"/><path d="M566 356L640 70" stroke="#7c5233" stroke-width="9" stroke-linecap="round"/><path d="M640 70l-16 20 8-46 24 40z" fill="#8f9a99"/>
+ <g transform="translate(372 140)"><path d="M-40 8Q-10-34 34-22 46-40 62-30 74-26 84-14 72-14 66-10 60 22 20 26-14 28-66 40-50 22-40 8Z" fill="#141014"/><circle cx="62" cy="-20" r="3.6" fill="#f6c667"/><path d="M10 26l-4 12M24 24l0 12" stroke="#141014" stroke-width="4"/></g>
+ <g stroke="#f6b04a" stroke-width="7" fill="none" stroke-linecap="round"><path d="M0 0V44M0 6L20-8M0 22L20 8" transform="translate(150 372) rotate(-8)"/><path d="M0 0V44M0 10L16 20 0 30" transform="translate(236 366) rotate(6)"/><path d="M0 0L26 44M26 0L0 44" transform="translate(330 372) rotate(-3)"/><path d="M0 0V44M0 0L20 12M0 14L20 26" transform="translate(642 366) rotate(9)"/><path d="M0 0V44M20 0V44M0 0L20 44M20 0L0 44" transform="translate(726 372) rotate(-6)"/><path d="M0 0V44M0 14L20 28" transform="translate(820 366) rotate(4)"/></g></svg>
+<figcaption>Underneath the things there are, there are marks.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 46 of 51, the Norse myth of Odin on the tree</p>
+<h1>Myself, to Myself</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Three older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="eye.html">Story 45: Depth</a><a href="guest.html">Story 47: The Last Good Question</a></nav>
+<article id="story">
+<h3>The first night</h3>
+<p>This is a trade.<br>
+I want that understood.<br>
+I picked the tree. I brought the spear.</p>
+<p>I’ve had things offered up to me before.<br>
+Horses. Gold. Men.<br>
+This one is to Odin, from Odin.<br>
+Myself, to myself.<br>
+I couldn’t think of anybody else who’d ask so much,<br>
+or anybody else who’d pay it.</p>
+<h3>The second night</h3>
+<p>Wind.</p>
+<p>They call the tree a horse, because hanged men ride it.<br>
+It goes nowhere, all night, at a gallop.</p>
+<p>Nobody brought me bread.<br>
+Nobody brought me water.<br>
+I’d told them not to.<br>
+I had forgotten that they do what I say.</p>
+<h3>The third night</h3>
+<p>It’s an <button class="term" data-w="austere">austere</button> sort of house.<br>
+No roof. No floor. No fire. No door.<br>
+One peg, and I’m the coat.</p>
+<p>I looked around for <button class="term" data-w="solace">solace</button>, and there was the moon.<br>
+It had its own work to do.</p>
+<p>A raven came. It was one of mine.<br>
+It looked at me the way that it looks at battlefields.<br>
+“Not yet,” I said.<br>
+It said that it could wait.</p>
+<h3>The fourth night</h3>
+<p>I had meant to be <button class="term" data-w="stoic">stoic</button>.<br>
+I’d planned what my face would do.<br>
+I kept it up until about midnight.</p>
+<p>But there’s nobody to be <button class="term" data-w="stoic">stoic</button> for, up here.<br>
+I made a noise.<br>
+The tree has heard that noise before.<br>
+It went on being a tree.</p>
+<h3>The fifth night</h3>
+<p>This is what I came for.</p>
+<p>Underneath the things there are, there are marks.<br>
+Every river has one, and every thorn.<br>
+It’s what the thing is when you take the thing away.<br>
+Three women at the well know how to read them,<br>
+and I went to them, and I asked nicely.<br>
+They told me it was <button class="term" data-w="arcane">arcane</button>.<br>
+They smiled the way you smile at a child<br>
+who’s asked to hold the knife.</p>
+<p>I gave an eye, and I know what everything means.<br>
+I stole the mead, and I know how to say it.<br>
+I can’t write down one word.</p>
+<h3>The sixth night</h3>
+<p>I’d like to tell you that pain is <button class="term" data-w="profound">profound</button>.<br>
+It’s small.<br>
+It’s about as wide as a spear.<br>
+It knows one word, and it says it.</p>
+<h3>The seventh night</h3>
+<p>People who have been through an <button class="term" data-w="ordeal">ordeal</button><br>
+like to tell you what it taught them.<br>
+This is the seventh night.<br>
+So far it has taught me how much my feet weigh.</p>
+<h3>The eighth night</h3>
+<p>I’m not cold now.<br>
+I’ve been at enough bedsides to know what that means.</p>
+<p>I can’t find where I stop.<br>
+I feel behind me for my back, and it’s bark.<br>
+Something is breathing. It goes in, it goes out,<br>
+it’s in the leaves, and I can’t tell you whose it is.</p>
+<p>I had always heard that you <button class="term" data-w="transcend">transcend</button> yourself.<br>
+I thought that it would be up.</p>
+<p>It’s down.</p>
+<p>I went down.</p>
+<h3>The ninth night</h3>
+<p>Under the lowest root,<br>
+under the well, under the dragon, under the dark,<br>
+there was a floor.<br>
+And there were twigs on it.</p>
+<p>Or they were scratches. Or they were where a bird had walked.<br>
+One line standing.<br>
+One line leaning on it.<br>
+Two lines crossed, like arms.<br>
+A handful of them, thrown down anyhow, like straw.</p>
+<p>I’d seen them all my life.<br>
+They’re in the frost. They’re in the way a branch forks.<br>
+They’re in the palm of my hand.<br>
+I’d thought that they were only what things looked like.</p>
+<p>I’d love to say that I managed to <button class="term" data-w="decipher">decipher</button> them.<br>
+It was the other way around.<br>
+They looked up, and they read me.<br>
+They read me out loud, from the beginning,<br>
+and they didn’t skip anything,<br>
+and by the time they got to the end<br>
+I knew the sound of every one.</p>
+<p>I screamed.<br>
+I reached down with both my hands and I picked them up,<br>
+and whatever had been holding me<br>
+let go.</p>
+<h3>Morning</h3>
+<p>Grass.<br>
+An ant is walking across my wrist, in a line,<br>
+and I can read the line.</p>
+<p>That was the <button class="term" data-w="ordeal">ordeal</button>. It’s over, and it’s paid for.<br>
+I wouldn’t wish it on a wolf.<br>
+Nobody has to do that part again.</p>
+<p>Look, I’ll show you.<br>
+This is the one for cattle. It has horns.<br>
+This is a thorn. This is a gift.<br>
+This is the one for day.<br>
+They’re <button class="term" data-w="austere">austere</button> little things, two cuts or three,<br>
+with nothing on them that they could do without.<br>
+You can put them on a stick, and carry it in your belt.<br>
+And there’s nothing in the nine worlds they can’t <button class="term" data-w="evoke">evoke</button>.</p>
+<p>People will tell you that it’s <button class="term" data-w="arcane">arcane</button>.<br>
+They told me that. It isn’t.<br>
+It’s only hard, and then it’s easy.<br>
+I didn’t go through all of that to keep it in a mountain.</p>
+<p>Here. Give me your knife.<br>
+Find a flat bit of wood, or a stone if you’ve got all day.<br>
+One line down.<br>
+Now one that leans on it.<br>
+That’s the beginning of your name.</p>
+<p>You’ll die, you know. I’ve looked.<br>
+I’ve looked at mine as well.<br>
+I can’t get anybody out of it, and I have tried.</p>
+<p>But somebody will come along this road<br>
+when you’ve been under the grass for a thousand years.<br>
+They’ll see a stone with scratches on it, and they’ll stop.<br>
+They will put out a finger, and <button class="term" data-w="decipher">decipher</button> you,<br>
+slowly, moving their lips.<br>
+And they’ll say it. They will say your name out loud,<br>
+in the air, on an ordinary morning.</p>
+<p>It’s the only way that I have ever found to <button class="term" data-w="transcend">transcend</button> it.<br>
+It cost me nine nights. You can have it for nothing.</p>
+<p>Hold the knife a little lower.<br>
+There.<br>
+Now you do it.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li aria-current="page">Myself, to Myself<small>you are here</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The nine nights on the windy tree, the spear, no bread and no drink, “myself to myself,” and Odin crying out as he takes up the runes all come from <em>Havamal</em>, an old Icelandic poem. Each rune was a letter and also had a name, such as cattle, thorn, gift or day.</p>
+<p class="note">Made up here: the raven, what each night is like, the runes reading Odin, and the lesson at the end. The poem says that he learned other secrets there too, and it keeps most of them to itself.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "austere": [ "aw-STEER", "adjective", "Very plain, with nothing extra and not much comfort.", [ "The tree is a house with nothing in it.", "The marks have nothing extra on them." ], "From a Greek word for harsh or dry."
+ ],
+ "stoic": [ "STOH-ik", "adjective", "Not showing pain and not complaining about it.", [ "He meant not to show any pain.", "Nobody’s there to see how brave he is." ], "From the Stoics of Athens, who met on a painted porch, a <em>stoa</em>."
+ ],
+ "arcane": [ "ar-KAYN", "adjective", "Secret or mysterious, and understood by very few people.", [ "They tell him that it’s a secret, for a few people only.", "He says that it isn’t a secret after all." ], "Latin <em>arca</em>, a chest. It’s kept shut in a box."
+ ],
+ "ordeal": [ "or-DEEL", "noun", "A long and very hard experience.", [ "People who’ve been through something terrible.", "He means the nine nights." ], "It once meant a trial by fire or water, to see whether you were guilty."
+ ],
+ "transcend": [ "tran-SEND", "verb", "To go beyond the usual limits of something.", [ "To go beyond what you are.", "Writing is his only way past death." ], "Latin <em>trans</em>, across, and <em>scandere</em>, to climb."
+ ],
+ "decipher": [ "dih-SY-fer", "verb", "To work out the meaning of something that is hard to read.", [ "He’d like to say that he worked them out.", "Somebody will work out the letters of your name." ], "A <em>cipher</em> is a secret code."
+ ],
+ "solace": [ "SOL-us", "noun", "Comfort when you are sad or in trouble.", [ "He’s looking for some comfort." ], "From the Latin for comfort. <em>Console</em> comes from the same place."
+ ],
+ "profound": [ "pruh-FOWND", "adjective", "Very deep, in thought or in feeling.", [ "He’d like to say that pain is deep. It’s not." ], "Latin <em>pro</em>, forward, and <em>fundus</em>, bottom. It goes all the way down."
+ ],
+ "evoke": [ "ih-VOHK", "verb", "To bring a memory, a feeling or a picture into someone’s mind.", [ "The marks can bring anything to mind." ], "Latin <em>vocare</em>, to call, as in <em>provoke</em>. You call it up."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"solace":"Do Not Open","profound":"Depth","evoke":"Don’t Look Back"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "austere",
+  "t": "The monk’s room was ______: a bed, a lamp, a single hook on the wall and nothing else.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "opulent",
+   "austere",
+   "flamboyant",
+   "vulnerable"
+  ],
+  "a": 1,
+  "y": "It’s plain, and there’s nothing extra in it."
+ },
+ {
+  "w": "stoic",
+  "t": "She broke her wrist on the first day of the hike and didn’t say a word about it until the third. Her family was used to it. She’d always been ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "stoic",
+   "infatuated",
+   "gullible",
+   "impetuous"
+  ],
+  "a": 0,
+  "y": "She was in pain, and she didn’t complain."
+ },
+ {
+  "w": "decipher",
+  "t": "They’ll see a stone with scratches on it, and they’ll stop. They will put out a finger, and <u>decipher</u> you, slowly, moving their lips.",
+  "s": "As used in the text, what does the word “decipher” most nearly mean?",
+  "o": [
+   "Feel sorry for",
+   "Carry away",
+   "Work out how to read",
+   "Rub out"
+  ],
+  "a": 2,
+  "y": "They’re reading old, hard letters one at a time."
+ },
+ {
+  "w": "arcane",
+  "t": "They told me it was <u>arcane</u>. They smiled the way you smile at a child who’s asked to hold the knife.",
+  "s": "As used in the text, what does the word “arcane” most nearly mean?",
+  "o": [
+   "Too heavy to lift",
+   "A waste of time",
+   "Easy to learn",
+   "Known only to a few"
+  ],
+  "a": 3,
+  "y": "They think that it’s not for the likes of him."
+ },
+ {
+  "w": "ordeal",
+  "t": "The three climbers were stuck in the snow cave for six days. Afterward, none of them wanted to talk about the ______.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "ordeal",
+   "subterfuge",
+   "regimen",
+   "solace"
+  ],
+  "a": 0,
+  "y": "It was long, and it was terrible."
+ },
+ {
+  "w": "transcend",
+  "t": "Great songs seem to ______ their own time. People who weren’t born when they were written still know every word.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "fabricate",
+   "extort",
+   "languish",
+   "transcend"
+  ],
+  "a": 3,
+  "y": "They go beyond it."
+ },
+ {
+  "w": "solace",
+  "t": "I looked around for <u>solace</u>, and there was the moon. It had its own work to do.",
+  "s": "As used in the text, what does the word “solace” most nearly mean?",
+  "o": [
+   "Water",
+   "Comfort",
+   "Danger",
+   "A way down"
+  ],
+  "a": 1,
+  "y": "He’s alone, and the moon isn’t interested. This word came from an earlier story."
+ },
+ {
+  "w": "evoke",
+  "t": "And there’s nothing in the nine worlds they can’t <u>evoke</u>.",
+  "s": "As used in the text, what does the word “evoke” most nearly mean?",
+  "o": [
+   "Hide from",
+   "Pay for",
+   "Bring to mind",
+   "Destroy"
+  ],
+  "a": 2,
+  "y": "You cut two lines, and somebody thinks of cattle. This word came from an earlier story."
+ }
+];
+const KEY='vocab-hang-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','hang')}catch(e){}</script>
+</body>
+</html>

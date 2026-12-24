@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Would Stay Again · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of Heimdall and the three houses. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Three houses on a hillside at dusk, a low hut at the shore, a neat farmhouse halfway and a bright hall at the top, with a man carrying a bundle of wood up the path"><rect width="1000" height="430" fill="#3a3358"/><path d="M0 0H1000V90H0Z" fill="#2a2646"/><path d="M0 150H1000V260H0Z" fill="#7a4f6a"/><path d="M0 214H1000V300H0Z" fill="#c4705a"/><g fill="#f4e7b8"><circle cx="679" cy="77" r="1.3"/><circle cx="58" cy="81" r="1.7000000000000002"/><circle cx="437" cy="71" r="2.1"/><circle cx="816" cy="47" r="2.5"/><circle cx="195" cy="9" r="1.3"/><circle cx="574" cy="77" r="1.7000000000000002"/><circle cx="953" cy="11" r="2.1"/><circle cx="332" cy="51" r="2.5"/><circle cx="711" cy="77" r="1.3"/><circle cx="90" cy="89" r="1.7000000000000002"/><circle cx="469" cy="87" r="2.1"/><circle cx="848" cy="71" r="2.5"/><circle cx="227" cy="41" r="1.3"/><circle cx="606" cy="117" r="1.7000000000000002"/><circle cx="985" cy="59" r="2.1"/><circle cx="364" cy="107" r="2.5"/><circle cx="743" cy="21" r="1.3"/><circle cx="122" cy="41" r="1.7000000000000002"/><circle cx="501" cy="47" r="2.1"/><circle cx="880" cy="39" r="2.5"/><circle cx="259" cy="17" r="1.3"/><circle cx="638" cy="101" r="1.7000000000000002"/><circle cx="17" cy="51" r="2.1"/><circle cx="396" cy="107" r="2.5"/><circle cx="775" cy="29" r="1.3"/><circle cx="154" cy="57" r="1.7000000000000002"/><circle cx="533" cy="71" r="2.1"/><circle cx="912" cy="71" r="2.5"/><circle cx="291" cy="57" r="1.3"/><circle cx="670" cy="29" r="1.7000000000000002"/><circle cx="49" cy="107" r="2.1"/><circle cx="428" cy="51" r="2.5"/><circle cx="807" cy="101" r="1.3"/><circle cx="186" cy="17" r="1.7000000000000002"/><circle cx="565" cy="39" r="2.1"/><circle cx="944" cy="47" r="2.5"/><circle cx="323" cy="41" r="1.3"/><circle cx="702" cy="21" r="1.7000000000000002"/><circle cx="81" cy="107" r="2.1"/><circle cx="460" cy="59" r="2.5"/></g><path d="M0 330Q160 330 300 296T560 206 780 128 1000 104V430H0Z" fill="#3f4a35"/><path d="M0 356Q200 350 340 316T620 222 830 146 1000 128V430H0Z" fill="#2f3a2b"/><path d="M0 362Q70 350 130 366T250 384Q296 398 318 430H0Z" fill="#2f6170"/><path d="M0 362Q70 350 130 366T250 384Q296 398 318 430" stroke="#a9d3cf" stroke-width="4" fill="none"/>
+ <path d="M296 402Q420 384 470 330T640 260 706 196 838 158" stroke="#a88a5e" stroke-width="17" fill="none" stroke-linecap="round"/>
+ <g><path d="M208 356q0-34 14-34h112q14 0 14 34z" fill="#5a4636"/><path d="M190 330Q278 232 366 330Z" fill="#8a744e"/><path d="M204 324Q278 246 352 324M224 322Q278 268 332 322" stroke="#6b5738" stroke-width="4" fill="none"/><path d="M268 356v-22h20v22z" fill="#241811"/><path d="M278 276q-14-20 4-36t-4-34" stroke="#cfcabd" stroke-width="7" fill="none" opacity=".5" stroke-linecap="round"/><rect x="310" y="334" width="9" height="9" fill="#f6b04a"/><rect x="296" y="320" width="37" height="37" fill="#f6b04a" opacity=".15"/></g>
+ <g><path d="M520 236h120v54H520z" fill="#8a5a38"/><path d="M506 240l74-52 74 52z" fill="#5b341a"/><path d="M570 290v-34h20v34z" fill="#33201a"/><rect x="534" y="250" width="17" height="17" fill="#f6b04a"/><rect x="520" y="236" width="45" height="45" fill="#f6b04a" opacity=".15"/><rect x="610" y="250" width="17" height="17" fill="#f6b04a"/><rect x="596" y="236" width="45" height="45" fill="#f6b04a" opacity=".15"/><path d="M616 212v-26h12v34z" fill="#4c4a4a"/></g>
+ <g><path d="M786 84h176v80H786z" fill="#d8c7a2"/><path d="M768 88l106-64 106 64z" fill="#c8642d"/><path d="M768 88l106-64 106 64h-16l-90-52-90 52z" fill="#d9b25e"/><path d="M856 164v-48q18-20 36 0v48z" fill="#fff1b8"/><rect x="804" y="108" width="19" height="30" fill="#f6b04a"/><rect x="790" y="94" width="47" height="58" fill="#f6b04a" opacity=".15"/><rect x="926" y="108" width="19" height="30" fill="#f6b04a"/><rect x="912" y="94" width="47" height="58" fill="#f6b04a" opacity=".15"/><path d="M874 24V-6" stroke="#d9b25e" stroke-width="5"/><path d="M874-4l28 9-28 9z" fill="#c8471f"/><path d="M792 84v80M956 84v80M842 84v80M906 84v80" stroke="#b09a70" stroke-width="6"/></g>
+ <g transform="translate(476 330)"><path d="M-10 0L-4-30M10 2L4-28" stroke="#241811" stroke-width="9" stroke-linecap="round"/><path d="M-10-26q-8-34 22-46l12 14q-6 26-18 36z" fill="#6b4f3a"/><circle cx="32" cy="-70" r="11" fill="#c98a5e"/><path d="M22-74q4-14 18-10-2 6-10 8z" fill="#241811"/><path d="M18-52q14 4 20 18" stroke="#6b4f3a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M46-46V6" stroke="#a5672f" stroke-width="4"/><g transform="rotate(38 -6 -74)"><path d="M-46-86h78M-48-78h82M-46-70h80M-42-94h70" stroke="#a5672f" stroke-width="8" stroke-linecap="round"/><path d="M-22-100v38M12-100v38" stroke="#e0d5b8" stroke-width="4"/></g></g></svg>
+<figcaption>Two stars, three and a half, and five.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 51 of 51, the Norse myth of Heimdall and the three houses</p>
+<h1>Would Stay Again</h1>
+<p class="lead">Six new SAT-level words are in this story, twice each. Two older words come back. Tap an underlined word to see what it means. If you have met it before, it asks you to remember first.</p>
+<nav class="pn" aria-label="Stories"><a href="freyr.html">Story 50: A Few Words from the Best Man</a></nav>
+<article id="story">
+<h3>The first house, down by the shore</h3>
+<p><b>Two stars out of five</b><br>
+<b>Reviewed by:</b> Rig, a traveler<br>
+<b>Stayed:</b> three nights</p>
+<p>The door was shut, but it wasn’t locked. The hosts are a very old couple who go by Great-Grandfather and Great-Grandmother. Everything is <button class="term" data-w="rudimentary">rudimentary</button>. There’s a fire in the middle of the floor and a hole in the roof, and the smoke makes up its own mind.</p>
+<p>The bread was heavy, and most of the field was still in it. There was broth in a bowl, and some boiled veal, which was good. They watched me eat it.</p>
+<p>There’s one bed. I was given the middle.</p>
+<p>I left them some advice, which is a thing I’m known for. They didn’t say much.</p>
+<p><b>Good:</b> Warm, in the middle.<br>
+<b>Bad:</b> The bread. Also, I have very <button class="term" data-w="acute">acute</button> hearing. I can hear grass grow. The old man snores.</p>
+<p><em>Update, nine months later: Congratulations to the hosts, who’ve had a baby boy! Dark hair and strong hands. They’ve called him Thrall.</em></p>
+<h3>The second house, halfway up the hill</h3>
+<p><b>Three and a half stars</b><br>
+<b>Reviewed by:</b> Rig, a traveler<br>
+<b>Stayed:</b> three nights</p>
+<p>The door was half open, which was a nice touch. The hosts go by Grandfather and Grandmother. He had trimmed his beard, and was shaping a beam for a loom, and she was spinning. Their clothes fit. They have a box with a lock on it, so there’s something in the box.</p>
+<p>These are <button class="term" data-w="resourceful">resourceful</button> people. Everything in the house had been made by somebody who was in the room. It was veal again, but with butter.</p>
+<p>There’s one bed. I was given the middle.</p>
+<p><b>Good:</b> Excellent chairs.<br>
+<b>Bad:</b> They’ll tell you about the chairs.</p>
+<p><em>Update, nine months later: It’s a boy! Red cheeks and quick eyes. They’ve called him Karl, and he’s already got hold of a hammer.</em></p>
+<h3>The third house, at the top, facing south</h3>
+<p><b>Five stars</b><br>
+<b>Reviewed by:</b> Rig, a traveler<br>
+<b>Stayed:</b> three nights</p>
+<p>The door was wide open, with a ring on it, and there was fresh straw on the floor. Father and Mother were sitting and looking into each other’s eyes. I gather that this is a full day’s work. He was stringing a bow, and she was admiring her sleeves.</p>
+<p>There was a cloth on the <em>table</em>. There was thin white bread, and there were little roasted birds, and there was wine in silver cups. We talked until the light went.</p>
+<p>There’s one bed. It’s a much bigger bed. I was given the middle.</p>
+<p><b>Good:</b> All of it.<br>
+<b>Bad:</b> Nothing. Would stay again.</p>
+<p><em>Update, nine months later: A boy! Fair hair, and eyes as bright as a young snake’s. They’ve wrapped him in silk and called him Jarl.</em></p>
+<p><em>Second update, some years later: I did stay again. He’s a splendid boy. He rides, he swims, and he can hit anything with an arrow. I took him out to the woods, and told him that I was his father, and gave him my own name. I taught him to read the runes, which I don’t do for everybody. He owns eighteen farms now. He comes of very good <button class="term" data-w="lineage">lineage</button>. (Mine.)</em></p>
+<h3>The first house: a reply from the owner</h3>
+<p><em>I can’t write. I’m saying this, and a girl from the top house is putting it down for me. She’ll be in trouble if they find out.</em></p>
+<p>Dear sir,</p>
+<p>You stayed with us a long time ago, and you gave us two stars. I’ve no quarrel with that. I know what the bread’s like. The veal was our calf. We only had the one.</p>
+<p>They tell me that you’ve been to the other houses too, and that people make a poem of it now. They say that you started three kinds of people. There’s one kind at the bottom of the hill to carry things, and one in the middle to make things, and one at the top to own them. It’s called a <button class="term" data-w="hierarchy">hierarchy</button>. The girl says that it’s like a ladder, only everybody has to stay on his own rung.</p>
+<p>I’d like to ask you about that.</p>
+<p>My boy was born with a straight back, and he had the same number of fingers as anybody. His back isn’t straight now. He’s been carrying their firewood up that hill since he was six. When people say that he was born bent, I’d like you to know that I was there, and they weren’t.</p>
+<p>You slept in the middle in all three houses. You were very <button class="term" data-w="egalitarian">egalitarian</button> about that part. So I’ve sat here and thought about it, and I can’t see that there’s any difference in the <button class="term" data-w="lineage">lineage</button>. They’ve all three got the same father. The only <button class="term" data-w="disparity">disparity</button> that I can find is in what you did afterward.</p>
+<p>You went back for one of them. You took him to the woods and told him who he was. You gave him your name. You taught him how to read.</p>
+<p>You didn’t come back down here. My boy used to look out for you. I’d told him that a traveler stopped with us once, and that he’d been kind.</p>
+<p>They say that you can hear the wool growing on a sheep. I’ve sat by this door in the evenings and said all this out loud, in an ordinary voice, for thirty years. I thought that anybody with hearing as <button class="term" data-w="acute">acute</button> as that must be very busy.</p>
+<p>So I’ve had it written down.</p>
+<h3>The first house: updated review</h3>
+<p><b>Reviewed by:</b> Rig<br>
+<b>Stayed:</b> I’m still here</p>
+<p>I have taken the stars off.</p>
+<p>I wasn’t busy. I heard you. I heard you the first evening, and I’ve heard you every evening since, and I told myself that it was the wind. I made that <button class="term" data-w="hierarchy">hierarchy</button>. I made it by walking up the hill, when I could just as well have turned around and walked down.</p>
+<p>It’s the same door. When I got here there was a man sitting on the bench outside with his boots off. He’s forty, and he looks sixty. He has my ears.</p>
+<p>I’d worked out something <button class="term" data-w="solemn">solemn</button> to say, and I said it. I told him who I was, and that I’d come to teach him the runes, if he would like that. He looked at me for a good while. He said that there was the wood to do first. Then he said that it would go faster with two.</p>
+<p>So we did the wood. It’s <button class="term" data-w="rudimentary">rudimentary</button> work, and I’m bad at it. A stack of logs is very <button class="term" data-w="egalitarian">egalitarian</button>. It doesn’t care who your father is. Around the third load he began to talk, and by the fifth he was laughing at me.</p>
+<p>It doesn’t fix the <button class="term" data-w="disparity">disparity</button>. He has twelve sons and nine daughters now, and they’ve all been carrying things up that hill, and there are eighteen farms at the top with my name on them. I don’t know how to put that right. I’m told that I should have thought about it earlier.</p>
+<p>But the girl from the top house comes down in the evenings. She does the small ones, and I do the big ones. They sit on the floor by the fire with sticks and scratch the letters in the ash. I had thought that I might need to make it simpler for them.</p>
+<p>I didn’t. They’re the same letters.</p>
+<p>His mother is ninety-one. She did hers last night. It took her most of an hour. She wrote <em>Edda</em>, which is only the old word for great-grandmother, and she sat and looked at it. Then she told me that I was in her chair.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">The six new words</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<h3>Words that came back</h3>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li aria-current="page">Would Stay Again<small>you are here</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 288 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">The three houses, the food in each one, the middle of the bed, the three nights, the three sons and the runes for only one of them are in <em>Rigsthula</em>, an old Icelandic poem. It says that the three boys were the start of slaves, farmers and nobles, and it describes the first one as ugly and bent. A note in the manuscript says that Rig is the god Heimdall, who can hear grass grow and wool on a sheep.</p>
+<p class="note">Stories like this were told to make an unfair system sound natural. Thrall is simply the old word for a slave. Made up here: the stars, the letter from Edda, and Rig coming back. In the poem he never does.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "rudimentary": [ "roo-duh-MEN-tuh-ree", "adjective", "Very simple and basic.", [ "There’s only what you need, and barely that.", "It’s simple work, and he’s bad at it." ], "The <em>rudiments</em> of something are the first things that you learn."
+ ],
+ "acute": [ "uh-KYOOT", "adjective", "Very sharp or strong. Used of hearing, pain or a shortage.", [ "His hearing is very sharp.", "Sharp enough that he must have heard her." ], "From Latin <em>acus</em>, a needle. An <em>acute</em> angle is a sharp one."
+ ],
+ "lineage": [ "LIN-ee-ij", "noun", "The family that a person comes from, going back through the generations.", [ "He means the boy’s family, which is himself.", "All three boys have the same father." ], "It has <em>line</em> in it, as in a family line."
+ ],
+ "hierarchy": [ "HY-er-ar-kee", "noun", "A system in which people are ranked, one above another.", [ "The girl says that it’s like a ladder.", "He put one house above another." ], "Greek <em>arkhein</em>, to rule. <em>Monarchy</em> has the same ending."
+ ],
+ "egalitarian": [ "ih-gal-ih-TAIR-ee-un", "adjective", "Treating everybody as equal.", [ "He treated all three houses the same, in one way.", "A stack of logs treats everybody the same." ], "From French <em>égal</em>, equal."
+ ],
+ "disparity": [ "dih-SPAIR-ih-tee", "noun", "A big and often unfair difference between two things.", [ "It’s the big, unfair difference between the boys.", "He can’t put it right by stacking wood." ], "Latin <em>dis</em>, not, and <em>par</em>, equal."
+ ],
+ "resourceful": [ "rih-SORSS-ful", "adjective", "Good at solving problems with whatever you have.", [ "They make everything for themselves." ], "Full of <em>resources</em>, even when the cupboard is empty."
+ ],
+ "solemn": [ "SOL-um", "adjective", "Very serious and formal.", [ "It was a serious, important speech." ], "You don’t say the <em>n</em>. You do in <em>solemnity</em>."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"resourceful":"How Long For","solemn":"Depth"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "hierarchy",
+  "t": "In the ship’s strict ______, the cabin boy answered to the cook, the cook answered to the mate, and everybody answered to the captain.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "consensus",
+   "hierarchy",
+   "euphemism",
+   "skirmish"
+  ],
+  "a": 1,
+  "y": "Everybody is ranked above or below somebody else."
+ },
+ {
+  "w": "disparity",
+  "t": "The only <u>disparity</u> that I can find is in what you did afterward.",
+  "s": "As used in the text, what does the word “disparity” most nearly mean?",
+  "o": [
+   "Unequal treatment",
+   "Good memory",
+   "Kind gift",
+   "Family likeness"
+  ],
+  "a": 0,
+  "y": "He taught one boy to read, and he never came back for the other."
+ },
+ {
+  "w": "egalitarian",
+  "t": "The café has an ______ rule. The mayor waits in the same line as everybody else.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "impetuous",
+   "opulent",
+   "egalitarian",
+   "arcane"
+  ],
+  "a": 2,
+  "y": "Everybody is treated as equal."
+ },
+ {
+  "w": "acute",
+  "t": "“I thought that anybody with hearing as <u>acute</u> as that must be very busy.”",
+  "s": "As used in the text, what does the word “acute” most nearly mean?",
+  "o": [
+   "Unusual",
+   "Poor",
+   "Old",
+   "Sharp"
+  ],
+  "a": 3,
+  "y": "He can hear wool growing, and he hadn’t answered in thirty years."
+ },
+ {
+  "w": "rudimentary",
+  "t": "The first computers in the school were ______. They could add, and they could print, and that was about all.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "rudimentary",
+   "exhaustive",
+   "flamboyant",
+   "erudite"
+  ],
+  "a": 0,
+  "y": "They were very simple."
+ },
+ {
+  "w": "lineage",
+  "t": "I can’t see that there’s any difference in the <u>lineage</u>. They’ve all three got the same father.",
+  "s": "As used in the text, what does the word “lineage” most nearly mean?",
+  "o": [
+   "Color of the hair",
+   "Size of the house",
+   "Amount of money",
+   "Family line"
+  ],
+  "a": 3,
+  "y": "She explains it in the next sentence."
+ },
+ {
+  "w": "resourceful",
+  "t": "These are <u>resourceful</u> people. Everything in the house had been made by somebody who was in the room.",
+  "s": "As used in the text, what does the word “resourceful” most nearly mean?",
+  "o": [
+   "Always busy",
+   "Good at finding ways to do things",
+   "Hard to talk to",
+   "Proud of their money"
+  ],
+  "a": 1,
+  "y": "They needed chairs, so they made them. This word came from an earlier story."
+ },
+ {
+  "w": "solemn",
+  "t": "I’d worked out something <u>solemn</u> to say, and I said it.",
+  "s": "As used in the text, what does the word “solemn” most nearly mean?",
+  "o": [
+   "Short and funny",
+   "Hard to hear",
+   "Serious and important",
+   "Easy to remember"
+  ],
+  "a": 2,
+  "y": "Then the man says that there’s wood to do. You met this one a few stories ago."
+ }
+];
+const KEY='vocab-heimdall-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','heimdall')}catch(e){}</script>
+</body>
+</html>

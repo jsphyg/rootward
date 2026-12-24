@@ -2,6 +2,7 @@
 id: nm-vanirwar
 title: The first war
 prereqs: [nm-gods]
+story: vanirwar
 big: The two families of gods fought a war, could not win, and made peace by swapping hostages.
 recap: A woman called Gullveig came to the Aesir, was burned three times and lived. War followed. In the peace, Njord and Freyr, with Freyja, went to the Aesir, while Hoenir and wise Mimir went to the Vanir.
 check:
