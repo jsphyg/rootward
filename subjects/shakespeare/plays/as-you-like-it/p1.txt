@@ -1,0 +1,282 @@
+== 1.1
+WHERE|d|Orchard of Oliver’s house.
+WHO|Orlando, a young man whose father was a knight, and Adam, an old servant. Then Oliver, Orlando's oldest brother, and Charles, a wrestler.
+WANT|Orlando wants the schooling and the money that his father left him. Oliver wants to be rid of Orlando.
+BEFORE|Their father, Sir Rowland de Boys, has died. As the oldest son, Oliver got the house, the land, and the job of raising his brothers.
+@ 0
+> Orlando and Adam come in.
+@ 1~As I remember
+> Orlando: This is how I remember it, Adam. My father left me only a thousand crowns in his will. And, as you say, he told my brother that if he wanted his blessing, he had to bring me up well. That's where my troubles start. He keeps my brother Jaques at school, and people say that he's doing wonderfully there. But me, he keeps at home like a farm boy. Or really, he just keeps me stuck at home and doesn't look after me at all. Do you call that looking after a man of my birth, when it's no different from keeping an ox in a stall?
+@ 1~His horses are bred better
+> His horses get a better upbringing. They're fed well, and they're trained too, by riding masters who cost a lot of money. But I'm his brother, and all I get from him is that I grow bigger. The animals on his dung heaps owe him as much as I do. He gives me plenty of nothing. And he even seems to be taking away the something that nature gave me. He makes me eat with his farm workers. He won't give me a brother's place. And he does everything that he can to wear away my good birth by keeping me ignorant. That's what hurts me, Adam. I think that I've got my father's spirit in me, and it's starting to rebel against being a slave. I won't put up with it any more, though I don't know any smart way to get out of it yet.
+@ 2-3
+> Adam: Here comes my master, your brother.
+> Orlando: Go and stand over there, Adam, and you'll hear how he shouts at me.
+@ 4-8
+> Oliver comes in.
+> Oliver: Well, sir! What are you doing here?
+> Orlando: Nothing. Nobody's taught me how to make anything.
+> Oliver: Then what are you spoiling, sir?
+> Orlando: Well, sir, I'm helping you to spoil something that God made. It's a poor, worthless brother of yours, and I'm spoiling him by doing nothing.
+@ 9-12
+> Oliver: Then find something better to do, sir, and get lost.
+> Orlando: Should I look after your pigs and eat scraps with them? What fortune have I wasted, that I should end up this poor?
+> Oliver: Do you know where you are, sir?
+> Orlando: Oh yes, sir, very well. In your orchard.
+@ 13-14
+> Oliver: Do you know who you're talking to, sir?
+> Orlando: Yes, better than he knows me. I know that you're my oldest brother. And since we've got the same good blood, you should know me as a brother too. The custom of the world says that you rank above me, because you were born first. But the same custom doesn't take away my blood, even if there were twenty brothers between us. There's as much of our father in me as there is in you. I admit that you came first, though, so you're nearer to the respect that he got.
+@ 15-20
+> Oliver: What did you say, boy? (He hits him.)
+> Orlando: (He grabs him.) Come on, older brother. You're too young for this.
+> Oliver: Are you laying hands on me, you villain?
+> Orlando: I'm no villain. I'm the youngest son of Sir Rowland de Boys. He was my father, and anybody who says that a father like that had villains for sons is three times a villain. If you weren't my brother, I wouldn't take this hand off your throat until the other one had pulled out your tongue for saying that. You've insulted yourself.
+> Adam: Dear masters, calm down. Make peace, for your father's memory.
+> Oliver: Let go of me, I tell you.
+@ 21-23
+> Orlando: Not until I'm ready. You're going to listen to me. In his will, my father told you to give me a good education. You've brought me up like a peasant. You've hidden everything from me that a gentleman should know. My father's spirit is growing strong in me, and I won't put up with it any more. So either let me learn the things that a gentleman learns, or give me the small share that my father left me in his will. I'll go and try my luck with that.
+> Oliver: And what will you do when that's all spent? Beg? Well, sir, go inside. I won't be bothered with you much longer. You'll get some of what you want. Now please leave me alone.
+> Orlando: I won't trouble you any more than I have to for my own good.
+@ 24-26
+> Oliver: Go with him, you old dog.
+> Adam: Is "old dog" my reward? It's true enough. I've lost my teeth working for you. God rest my old master! He would never have said such a thing. (Orlando and Adam leave.)
+> Oliver: So that's how it is? You're getting too big for me? I'll cure you of that, and I won't give you a thousand crowns either. Hey, Dennis!
+@ 27-31
+> Dennis comes in.
+> Dennis: Did you call, sir?
+> Oliver: Wasn't Charles, the duke's wrestler, here to talk to me?
+> Dennis: Yes, sir. He's here at the door, and he's begging to see you.
+> Oliver: Call him in. (Dennis leaves.) That'll be a good way to do it. And the wrestling's tomorrow.
+@ 32-35
+> Charles comes in.
+> Charles: Good morning to you, sir.
+> Oliver: Good Monsieur Charles, what's the latest news at the new court?
+> Charles: There's no news at the court, sir, except the old news. The old duke's been thrown out by his younger brother, the new duke. Three or four lords who love the old duke have chosen to go away with him. The new duke gets rich on their lands and their money, so he's happy to let them wander.
+@ 36-37
+> Oliver: Do you know if Rosalind, the old duke's daughter, has been sent away with her father?
+> Charles: Oh no. Her cousin, the new duke's daughter, loves her too much. They've been brought up together since they were in their cradles. She would have followed her, or died if she had to stay behind. Rosalind's at the court, and her uncle loves her as much as his own daughter. No two ladies ever loved each other the way that they do.
+@ 38-39
+> Oliver: Where's the old duke going to live?
+> Charles: They say that he's already in the forest of Arden, with a lot of cheerful men. They live there like old Robin Hood of England. They say that many young gentlemen go to join him every day. They pass the time without a care, like people did when the world was perfect.
+@ 40-41
+> Oliver: So, you're wrestling in front of the new duke tomorrow?
+> Charles: Yes I am, sir, and I came to tell you something. I've been told in secret that your younger brother Orlando is planning to come in disguise and fight me. Tomorrow, sir, I'm fighting for my reputation. Anybody who gets away from me without a broken arm or leg will be doing well. Your brother's young and soft. I like you, so I'd hate to beat him, but I'll have to for my own honor if he comes. So I came to tell you, as a friend. Then you can either stop him, or put up with the shame that he's going to get. It's his own idea, and I don't want it at all.
+@ 42~Charles, I thank thee
+> Oliver: Charles, thank you for being such a friend to me. You'll find that I'll pay you back very kindly. I'd heard about my brother's plan myself, and I've quietly tried to talk him out of it. But he's made up his mind. I'll tell you, Charles, he's the most stubborn young man in France. He's full of ambition. He's jealous of everybody's good qualities. He plots against me, his own brother, in secret and nasty ways. So do what you think best. I'd as soon you broke his neck as his finger.
+@ 42~And thou wert best look
+> And you'd better be careful. If you shame him even a little, or if he doesn't win a lot of glory from beating you, he'll plot against you with poison. He'll trap you with some sneaky trick, and he'll never leave you alone until he's killed you in some hidden way or other. I promise you, and I'm nearly crying as I say it, there's nobody alive who's so young and so wicked. And I'm only talking about him kindly, as a brother. If I showed you what he's really like, I'd have to blush and cry, and you'd go pale with shock.
+@ 43
+> Charles: I'm really glad that I came to see you. If he comes tomorrow, I'll give him what he deserves. If he ever walks again without help, I'll never wrestle for a prize again. God keep you, sir!
+@ 44
+> Oliver: Goodbye, good Charles. (Charles leaves.) Now I'll stir up this sporty young man. I hope that I'll see the end of him. I don't know why, but there's nothing that my soul hates more than him. And yet he's a real gentleman. He's never been to school, but he's educated. He's full of noble ideas. All kinds of people love him, as if he'd put a spell on them. Everybody loves him so much, and most of all my own people, who know him best, that nobody thinks anything of me. But that won't last long. This wrestler will fix everything. All that I have to do is get the boy excited about going there, and I'll go and do that now.
+== 1.2
+WHERE|d|Lawn before the Duke’s palace.
+WHO|Two cousins, Celia and Rosalind. Then Touchstone, the court fool, Le Beau, a gentleman, Duke Frederick, Charles, and Orlando.
+WANT|Celia wants to cheer Rosalind up. Orlando wants to win, or not to care what happens.
+BEFORE|Rosalind's father was the duke. His brother Frederick, Celia's father, threw him out and took his place. Rosalind's been allowed to stay because Celia loves her.
+@ 0-3
+> Celia and Rosalind come in.
+> Celia: Please, Rosalind, my sweet cousin, be cheerful.
+> Rosalind: Dear Celia, I'm already showing more happiness than I've got. And you want me to be happier still? If you can't teach me to forget a father who's been sent away, you mustn't try to teach me how to enjoy myself.
+> Celia: Now I see that you don't love me as much as I love you. Imagine if your father, my uncle, had sent away my father, the duke. As long as I still had you, I could have taught myself to love your father like my own. You'd do the same if your love for me was as well made as mine is for you.
+@ 4-5
+> Rosalind: Well, I'll forget how I'm doing, and be happy about how you're doing.
+> Celia: You know that I'm my father's only child, and he's not likely to have any more. And I promise you that when he dies, you'll be his heir. What he took from your father by force, I'll give back to you out of love. On my honor, I will. If I ever break that promise, let me turn into a monster. So, my sweet Rose, my dear Rose, be happy.
+@ 6-8
+> Rosalind: From now on I will, cousin, and I'll think up some games. Let me see. How about falling in love?
+> Celia: Yes, please do, as a game. But don't love any man seriously. And even as a game, don't go so far that you can't get out of it again with your honor safe and nothing worse than a blush.
+> Rosalind: So what will our game be?
+@ 9-12
+> Celia: Let's sit down and make fun of that housewife, Lady Luck, until she leaves her wheel. Then maybe her gifts will be shared out fairly from now on.
+> Rosalind: I wish that we could. Her gifts go to all the wrong people. That generous blind woman makes her worst mistakes with the gifts that she gives women.
+> Celia: That's true. The ones that she makes beautiful she hardly ever makes good, and the ones that she makes good she makes very ugly.
+> Rosalind: No, now you've gone from Luck's job to Nature's. Luck's in charge of what you get in the world. She isn't in charge of the face that Nature gave you.
+@ 13-16
+> Touchstone comes in.
+> Celia: Oh, no? When Nature's made somebody beautiful, can't Luck make her fall in the fire? Nature gave us brains to make fun of Luck, but hasn't Luck sent this fool in to end our talk?
+> Rosalind: Yes, Luck's too strong for Nature there. She's used one of Nature's own fools to cut off Nature's clever talk.
+> Celia: Maybe it isn't Luck's doing either, but Nature's. She sees that our natural brains are too dull to talk about goddesses like these, so she's sent this fool for us to sharpen them on. A fool's dullness is always what clever people sharpen themselves on. Hello, clever! Where are you wandering to?
+@ 17-21
+> Touchstone: Madam, you have to come to your father.
+> Celia: Did they make you the messenger?
+> Touchstone: No, on my honor, but I was told to come and get you.
+> Rosalind: Where did you learn to swear like that, fool?
+> Touchstone: From a knight. He swore on his honor that the pancakes were good, and he swore on his honor that the mustard was no good. Now I'll tell you that the pancakes were no good and the mustard was good. And yet the knight didn't swear falsely.
+@ 22-26
+> Celia: How do you prove that, with your great heap of knowledge?
+> Rosalind: Yes, come on, take the muzzle off your wisdom.
+> Touchstone: Both of you step forward. Stroke your chins, and swear by your beards that I'm a rascal.
+> Celia: By our beards, if we had any, you are.
+> Touchstone: And by my wickedness, if I had any, I would be. But if you swear by something that isn't there, you haven't sworn falsely. And neither did this knight when he swore by his honor, because he never had any. Or if he did, he'd sworn it all away long before he ever saw those pancakes or that mustard.
+@ 27-31
+> Celia: Who is it that you mean, please?
+> Touchstone: Somebody that old Frederick, your father, loves.
+> Celia: If my father loves him, that's honor enough for him. That's enough! Don't talk about him any more. You'll be whipped for your rude remarks one of these days.
+> Touchstone: It's a pity that fools can't say wisely what wise men do foolishly.
+> Celia: You're right about that. Ever since they shut up the little bit of wit that fools have, the little bit of foolishness that wise men have looks enormous. Here comes Monsieur Le Beau.
+@ 32-37
+> Rosalind: With his mouth full of news.
+> Celia: He'll stuff it into us, the way that pigeons feed their babies.
+> Rosalind: Then we'll be crammed full of news.
+> Celia: All the better. We'll sell for more. (Le Beau comes in.) Bonjour, Monsieur Le Beau. What's the news?
+@ 38-45
+> Le Beau: Beautiful princess, you've missed some very good sport.
+> Celia: Sport? What color?
+> Le Beau: What color, madam? How should I answer that?
+> Rosalind: However your brains and luck will let you.
+> Touchstone: Or however Fate decides.
+> Celia: Well said! You laid that on with a trowel.
+> Touchstone: Well, if I don't keep up my rank...
+> Rosalind: Then you lose your old smell.
+@ 46-53
+> Le Beau: You confuse me, ladies. I was going to tell you about some good wrestling that you've missed.
+> Rosalind: Then tell us what it was like.
+> Le Beau: I'll tell you the beginning, and if you like, you can see the end. The best part hasn't happened yet, and they're coming here, where you are, to do it.
+> Celia: Well then, the beginning, which is dead and buried.
+> Le Beau: Along comes an old man with his three sons...
+> Celia: I know an old story that starts like that.
+> Le Beau: Three handsome young men, tall and fine-looking.
+> Rosalind: With signs around their necks saying, "Let everybody know by this notice."
+@ 54-59
+> Le Beau: The oldest of the three wrestled with Charles, the duke's wrestler. In a moment Charles threw him and broke three of his ribs, and there's little hope that he'll live. He did the same to the second one, and the same to the third. They're lying over there. Their poor old father's crying over them so sadly that everybody who's watching is crying with him.
+> Rosalind: Oh no!
+> Touchstone: But what's the sport, sir, that the ladies have missed?
+> Le Beau: Why, the one that I'm telling you about.
+> Touchstone: So people can get wiser every day. That's the first time that I ever heard that breaking ribs was sport for ladies.
+> Celia: Me too, I promise you.
+@ 60-63
+> Rosalind: But is there anybody else who wants to hear that kind of broken music in his own ribs? Is there somebody else who loves having his ribs broken? Should we watch this wrestling, cousin?
+> Le Beau: You'll have to, if you stay here. This is the place that they've picked for it, and they're ready to start.
+> Celia: They must be the people coming now. Let's stay and see it.
+> Trumpets. Duke Frederick, lords, Orlando, Charles and servants come in.
+@ 64-70
+> Duke Frederick: Come on. The young man won't listen, so if he gets hurt, it's because he was too bold.
+> Rosalind: Is that the man over there?
+> Le Beau: That's him, madam.
+> Celia: Oh no, he's too young! But he looks like he might win.
+> Duke Frederick: Hello, daughter and niece. Have you crept in here to see the wrestling?
+> Rosalind: Yes, my lord, if you'll please let us.
+> Duke Frederick: You won't enjoy it much, I can tell you. The other man's so much stronger. I feel sorry for the young one, and I'd like to talk him out of it, but he won't listen. Talk to him, ladies. See if you can change his mind.
+@ 71-76
+> Celia: Call him over here, good Monsieur Le Beau.
+> Duke Frederick: Do that. I'll stay out of it.
+> Le Beau: Mr. Challenger, the princesses want to see you.
+> Orlando: I'm at their service, with all my respect.
+> Rosalind: Young man, have you challenged Charles the wrestler?
+> Orlando: No, beautiful princess. He challenges everybody. I've only come like the others, to test my young strength against him.
+@ 77-79
+> Celia: Young sir, you're too brave for your age. You've seen terrible proof of how strong this man is. If you took a good look at yourself, or judged yourself honestly, you'd be scared enough to try something that's more of a fair fight. Please, for your own sake, think of your safety and give this up.
+> Rosalind: Do, young sir. Nobody will think any less of you. We'll ask the duke ourselves to stop the wrestling.
+> Orlando: Please don't punish me by thinking badly of me. I know that I'm very wrong to say no to such beautiful and excellent ladies. But let your beautiful eyes and your kind wishes go with me into this fight. If I lose, only one man's shamed, and he never had any luck. If I'm killed, only one man's dead, and he's willing to be. I won't hurt my friends, because I haven't got any to cry for me. I won't hurt the world, because I've got nothing in it. I'm only filling up a space, and it might be filled better when I've left it empty.
+@ 80-83
+> Rosalind: I wish that you had the little strength that I've got.
+> Celia: And mine too, to add to hers.
+> Rosalind: Good luck. I pray to heaven that I'm wrong about you!
+> Celia: I hope that you get what your heart wants!
+@ 84-90
+> Charles: Come on, where's this brave young man who's so keen to lie down with his mother earth?
+> Orlando: I'm ready, sir. But what he wants is more modest than that.
+> Duke Frederick: You'll only fight one round.
+> Charles: Yes, and I promise you, your grace, you won't have to talk him into a second one, after you've tried so hard to talk him out of the first.
+> Orlando: If you're planning to laugh at me afterward, you shouldn't have laughed at me before. But come on.
+> Rosalind: Hercules help you, young man!
+> Celia: I wish that I was invisible, so I could grab the strong one by the leg. (They wrestle.)
+@ 91-98
+> Rosalind: Oh, excellent young man!
+> Celia: If I had a thunderbolt in my eye, I know who'd go down. (A shout. Charles is thrown.)
+> Duke Frederick: No more, no more.
+> Orlando: Please, your grace, let us go on. I'm not even warmed up yet.
+> Duke Frederick: How are you, Charles?
+> Le Beau: He can't speak, my lord.
+> Duke Frederick: Carry him away. What's your name, young man?
+> Orlando: Orlando, my lord. I'm the youngest son of Sir Rowland de Boys.
+@ 99
+> Duke Frederick: I wish that you'd been some other man's son. The world thought that your father was an honorable man, but he was always my enemy. I'd have liked what you did a lot more if you'd come from another family. But goodbye. You're a brave young man. I wish that you'd told me you had a different father. (Duke Frederick, his people and Le Beau leave.)
+@ 100-102
+> Celia: If I was my father, cousin, would I act like that?
+> Orlando: I'm prouder to be Sir Rowland's son, his youngest son. I wouldn't give up that name to be made Frederick's heir.
+> Rosalind: My father loved Sir Rowland like his own soul, and the whole world agreed with my father. If I'd known before that this young man was his son, I'd have begged him with tears in my eyes not to take a risk like that.
+@ 103-105
+> Celia: Dear cousin, let's go and thank him, and say something kind. My father's rough, spiteful temper hurts my heart. (To Orlando.) Sir, you did very well. If you keep your promises in love as well as you've beaten everything that you promised here, your girlfriend's going to be happy.
+> Rosalind: Sir, (she gives him a chain from her neck) wear this for me. I'm somebody who's out of favor with luck. I'd give you more, but I don't have it to give. Should we go, cousin?
+> Celia: Yes. Goodbye, good sir.
+@ 106-109
+> Orlando: Can't I even say thank you? The best parts of me have all been knocked down. What's still standing here is just a wooden dummy, a lump without any life in it.
+> Rosalind: He's calling us back. My pride went when my luck did. I'll ask him what he wants. Did you call, sir? Sir, you wrestled well, and you've beaten more than just your enemies.
+> Celia: Are you coming, cousin?
+> Rosalind: I'm coming. Goodbye. (Rosalind and Celia leave.)
+@ 110
+> Orlando: What feeling's hanging these weights on my tongue? I can't talk to her, though she was asking me to. Oh, poor Orlando, you've been thrown! It's either Charles or something weaker that's beaten you.
+@ 111-112
+> Le Beau comes back in.
+> Le Beau: Good sir, I'm telling you as a friend to leave this place. You've earned a lot of praise, real applause and love. But the duke's in such a mood now that he takes everything that you've done the wrong way. The duke's moody. It's better for you to guess what he's really like than for me to say it.
+@ 113-114
+> Orlando: Thank you, sir. And please tell me this. Which of the two ladies at the wrestling was the duke's daughter?
+> Le Beau: Neither of them, if you judge by their manners. But really, the smaller one's his daughter. The other one's the daughter of the duke who was sent away. Her uncle, who stole his place, keeps her here as company for his daughter. They love each other more than sisters do. But I can tell you that lately this duke's turned against his sweet niece. His only reason is that people praise her for being good, and feel sorry for her because of her good father. And I'd bet my life that his anger against the lady will suddenly break out. Goodbye, sir. Some day, in a better world than this one, I'd like to be your friend and know you better.
+@ 115
+> Orlando: I'm very grateful to you. Goodbye. (Le Beau leaves.) So I have to go from the smoke into the thick smoke, from a cruel duke to a cruel brother. But oh, heavenly Rosalind!
+== 1.3
+WHERE|b|A room in the palace.
+WHO|Celia and Rosalind. Then Duke Frederick, with some lords.
+WANT|Rosalind wants to talk about Orlando. The duke wants her gone.
+BEFORE|Rosalind gave Orlando her necklace after the wrestling. She hasn't stopped thinking about him.
+@ 0-6
+> Celia and Rosalind come in.
+> Celia: Well, cousin! Well, Rosalind! Cupid have mercy, haven't you got one word to say?
+> Rosalind: Not even one to throw at a dog.
+> Celia: No, your words are too valuable to throw at dogs. Throw some of them at me. Come on, hit me with your reasons until I can't walk.
+> Rosalind: Then there'd be two cousins sick in bed. One would be hurt by reasons, and the other would be crazy without any.
+> Celia: But is this all about your father?
+> Rosalind: No, some of it's about my child's father. Oh, this ordinary world's so full of thorns!
+@ 7-12
+> Celia: They're only sticky burs, cousin, that somebody's thrown at you for fun on a holiday. If we don't walk on the path, even our skirts will pick them up.
+> Rosalind: I could shake them off my coat. These burs are in my heart.
+> Celia: Cough them up.
+> Rosalind: I'd try, if I could cough "hem" and get him.
+> Celia: Come on, wrestle with your feelings.
+> Rosalind: Oh, my feelings are on the side of a better wrestler than me!
+@ 13-19
+> Celia: Oh, good luck to you! You'll try it one day, even if you get thrown. But let's stop joking and talk seriously. Can you really have fallen so hard, so suddenly, for old Sir Rowland's youngest son?
+> Rosalind: My father the duke loved his father dearly.
+> Celia: Does that mean that you have to love his son dearly? By that kind of thinking I should hate him, because my father hated his father dearly. But I don't hate Orlando.
+> Rosalind: No, please don't hate him, for my sake.
+> Celia: Why shouldn't I? Doesn't he deserve it?
+> Rosalind: Let me love him for that, and you love him because I do. Look, here comes the duke.
+> Celia: And his eyes are full of anger.
+@ 20-24
+> Duke Frederick comes in with some lords.
+> Duke Frederick: Miss, get yourself out of our court as fast as you safely can.
+> Rosalind: Me, uncle?
+> Duke Frederick: You, niece. If you're found within twenty miles of our court ten days from now, you'll die for it.
+> Rosalind: Please, your grace, let me at least take with me the knowledge of what I did wrong. If I know my own mind, or know my own wishes, and if I'm not dreaming or crazy, and I'm sure I'm not, then, dear uncle, I never did anything against your highness, not even in a thought that I hadn't had yet.
+@ 25-28
+> Duke Frederick: All traitors say that. If words could clear them, they'd all be as innocent as heaven. All that you need to know is that I don't trust you.
+> Rosalind: But your not trusting me can't make me a traitor. Tell me what makes it likely.
+> Duke Frederick: You're your father's daughter. That's enough.
+> Rosalind: I was his daughter when your highness took his dukedom. I was his daughter when your highness sent him away. You can't inherit treason, my lord. And even if we did get it from our families, what's that got to do with me? My father wasn't a traitor. So please, my good lord, don't be so wrong about me that you think I'm dangerous because I'm poor.
+@ 29-31
+> Celia: Dear lord, listen to me.
+> Duke Frederick: Yes, Celia. We kept her here for your sake. Otherwise she'd have been wandering around with her father.
+> Celia: I didn't beg you to keep her then. You wanted to, and you felt sorry for her. I was too young to know what she was worth. But I know her now. If she's a traitor, then so am I. We've always slept in the same room, got up at the same moment, and learned, played and eaten together. And wherever we went, we went as a pair, like Juno's swans, and nobody could separate us.
+@ 32-34
+> Duke Frederick: She's too clever for you. Her smooth manners, and even her silence and her patience, speak to the people, and they feel sorry for her. You're a fool. She's stealing the attention that should be yours. You'll look brighter and better when she's gone. So don't say a word. I've passed sentence on her, and it's final. She's banished.
+> Celia: Then pass that sentence on me too, my lord. I can't live without her.
+> Duke Frederick: You're a fool. You, niece, get your things ready. If you stay too long, I swear on my honor, and on my power as duke, you'll die. (Duke Frederick and the lords leave.)
+@ 35-41
+> Celia: Oh, my poor Rosalind, where will you go? Do you want to trade fathers? I'll give you mine. Please, don't you be any sadder than I am.
+> Rosalind: I've got more reason to be.
+> Celia: No you haven't, cousin. Please cheer up. Don't you know that the duke's banished me, his own daughter?
+> Rosalind: No, he hasn't.
+> Celia: Oh, he hasn't? Then you don't have the kind of love that should teach you that you and I are one person. Are they going to separate us? Are we going to say goodbye, sweet girl? No. Let my father find another heir. So help me work out how we can run away, where to go, and what to take with us. And don't try to carry this change by yourself, and keep your troubles to yourself, and leave me out. I swear by the sky up there, which is pale from being sad for us, that whatever you say, I'm coming with you.
+> Rosalind: But where will we go?
+> Celia: To find my uncle, in the forest of Arden.
+@ 42-44
+> Rosalind: But how dangerous it'll be for us, two girls, to travel so far! Thieves go after beauty even sooner than gold.
+> Celia: I'll dress in poor, shabby clothes, and rub some brown dirt on my face. You do the same. Then we can go along and nobody will want to attack us.
+> Rosalind: I'm taller than most women. Wouldn't it be better if I dressed up completely as a man? I'd have a fine short sword at my side, and a boar spear in my hand. And whatever woman's fear is hiding in my heart, we'll put on a tough, soldierly look. That's what plenty of cowardly men do. They bluff their way through just by looking brave.
+@ 45-49
+> Celia: What should I call you when you're a man?
+> Rosalind: I won't have a name any worse than Jove's own servant boy. So make sure you call me Ganymede. But what will you be called?
+> Celia: Something that says how things are for me. I'm not Celia any more. I'm Aliena.
+> Rosalind: But cousin, how about trying to steal your father's clown away from the court? Wouldn't he cheer us up on the way?
+> Celia: He'd go all over the wide world with me. Leave it to me to talk him into it. Let's go and get our jewels and our money together, and work out the best time and the safest way to hide from the people who'll come after me when I've run away. Now we're going happily, to freedom and not to exile.

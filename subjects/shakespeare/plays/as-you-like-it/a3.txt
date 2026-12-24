@@ -1,0 +1,763 @@
+== 3.1
+WHERE|b|A room in the palace.
+WHO|Duke Frederick, some lords, and Oliver, who's been dragged in.
+WANT|The duke wants Orlando. Oliver wants to save his own skin.
+BEFORE|The duke's men went for Orlando and couldn't find him, so they brought his brother.
+@ 0-3
+> Duke Frederick, some lords and Oliver come in.
+> Duke Frederick: You haven't seen him since? Sir, sir, that can't be true. If I wasn't mostly made of mercy, I wouldn't go looking for somebody who isn't here to take my revenge on, when you are. So listen. Find your brother, wherever he is. Look for him with a candle. Bring him here, dead or alive, within a year, or don't come back to live in our country. We're taking your lands, and everything else you've got that's worth taking, until your brother's own words clear you of what we think you've done.
+> Oliver: Oh, if your highness only knew what's in my heart about this! I never loved my brother in my life.
+> Duke Frederick: Then you're even more of a villain. Well, push him out of the door. And let the officers whose job it is put a value on his house and his lands. Do it fast, and send him on his way.
+w|the better part made mercy|"Mostly made of mercy." He says it as he's threatening a man.
+o|absent|Not here.
+t|thou present|"When I've got you here."
+b|with candle|In the Bible, a woman lights a candle and sweeps her whole house to find one lost coin.
+o|twelvemonth|Year.
+o|seizure|Taking by law.
+o|quit thee|Clear yourself.
+j|I never loved my brother in my life|He thinks that this will help him.
+j|More villain thou|Look who's talking. The duke threw out his own brother, and he's calling Oliver a villain for not loving his.
+o|of such a nature|Whose job it is.
+b|Make an extent|Write down what everything's worth, so that it can be taken.
+o|expediently|Fast.
+?|What's just happened to Oliver?|It's what he did to Orlando. Not long ago he had a house, land and power over his brother. Now he's outside with nothing, because a stronger man said so. There's some justice in it, even though the man who's doing it is worse than he is.
+EXPLAIN|The duke's caught Oliver, and wants to know where his brother is. Oliver says "I never loved him anyway", and the duke, who hates his own brother, calls him a villain for it. He takes Oliver's house and his land, and tells him that he can't come back until he's found Orlando.
+== 3.2
+WHERE|d|The forest.
+WHO|Orlando, then nearly everybody: Touchstone, old Corin, Rosalind, Celia and Jaques.
+WANT|Orlando wants the world to know that he loves Rosalind. Rosalind wants to find out if he means it.
+BEFORE|Orlando's living with the duke now. Rosalind and Celia have settled in at their farm. They don't know that he's here.
+@ 0-1
+> Orlando comes in with a piece of paper.
+> Orlando: Hang there, my poem, to show how much I love her. And you, queen of the night with your three crowns, look down with your pure eye from your pale place up there, at the name of your huntress, who rules my whole life. Oh Rosalind! These trees will be my books, and I'll write my thoughts in their bark, so that everybody who looks around in this forest will see your goodness talked about everywhere. Run, run, Orlando. Carve on every tree the name of the beautiful, the pure, the girl that no words can describe.
+o|in witness of|As proof of.
+b|thrice-crowned queen of night|The moon goddess. She had three names and three kingdoms, in the sky, on earth, and under it. On earth she was Diana, who hunted and never married.
+o|survey|Look at.
+o|chaste|Pure.
+t|sphere|The path that the moon was supposed to ride on.
+o|sway|Rule.
+t|character|Write, carve.
+t|unexpressive|Impossible to put into words. We'd use it to mean the opposite.
+?|Why trees?|He's got nobody to tell. In the old poems about shepherds, lovers carved names on trees all the time, so he's doing what he thinks a lover does. Jaques will ask him to stop spoiling the trees. It's sweet, and it's also a bit like writing on a wall.
+?|Are the poems any good?|No. They're sweet, and they're bad, and everybody who reads one makes fun of it. But he couldn't say a single word to her before. Now he can't stop. And the man who complained that nobody had educated him is covering a whole forest in writing.
+@ 2-5
+> Corin and Touchstone come in.
+> Corin: And how do you like this shepherd's life, Mr. Touchstone?
+> Touchstone: Honestly, shepherd, for what it is, it's a good life. But because it's a shepherd's life, it's no good. I like it very much because it's quiet, but because it's lonely, it's a horrible life. Now, because it's in the fields, I like it. But because it's not at court, it's boring. It's a simple life, so it suits my mood. But there isn't much to eat, so my stomach doesn't like it. Have you got any philosophy in you, shepherd?
+> Corin: Only that I know that the sicker you are, the worse you feel. If you haven't got money, work or happiness, you're missing three good friends. Rain makes things wet, and fire burns. Good grass makes fat sheep. A big reason for the night is that there isn't any sun. And if you haven't learned any sense, from nature or from school, you can complain about how you were brought up, or else you come from a very dull family.
+w|in respect of itself|"Taken for what it is."
+t|naught|Worthless.
+j|in respect that it is private|He's saying nothing at all, very cleverly. He likes it for one reason, and he hates it for the same reason in different words.
+t|vile|Horrible.
+o|tedious|Boring.
+o|spare|Plain, without much food.
+o|humour|Mood.
+j|goes much against my stomach|He means that he doesn't like it, and also that he's hungry.
+o|philosophy|Deep thinking.
+o|the more one sickens|The sicker you get.
+o|wants|Hasn't got.
+t|means|Money, ways to live.
+t|property|What it's for.
+t|complain of good breeding|Complain that he wasn't well brought up.
+o|kindred|Family.
+@ 6-12
+> Touchstone: A man like that's a natural philosopher. Were you ever at court, shepherd?
+> Corin: No, never.
+> Touchstone: Then you're damned.
+> Corin: Oh, I hope not.
+> Touchstone: You really are. You're damned like an egg that's been badly roasted, all on one side.
+> Corin: For not being at court? Tell me why.
+> Touchstone: Well, if you were never at court, you never saw good manners. If you never saw good manners, then your manners must be wicked. Wickedness is sin, and sin gets you damned. You're in a dangerous state, shepherd.
+j|a natural philosopher|A thinker who studies nature. It also means "a philosopher who was born a fool".
+o|damned|Going to hell.
+p|like an ill-roasted egg|You had to keep turning an egg in the hot ashes, or only one side got cooked.
+j|if thou never sawest good manners|Touchstone builds a proof out of nothing. "Manners" could mean being polite, and it could also mean being good. He slides from one to the other, and nobody's meant to notice.
+o|parlous|Dangerous.
+@ 13-19
+> Corin: Not at all, Touchstone. Good manners at court look just as silly in the country as country manners look at court. You told me that at court you don't say hello without kissing each other's hands. That would be dirty if the people at court were shepherds.
+> Touchstone: Prove it, quickly. Come on, prove it.
+> Corin: Well, we're always touching our sheep, and their wool's greasy, you know.
+> Touchstone: Why, don't people's hands sweat at court? And isn't the grease of a sheep as healthy as the sweat of a man? Weak, weak. Give me a better proof. Come on.
+> Corin: Besides, our hands are hard.
+> Touchstone: Then your lips will feel them sooner. Weak again. A stronger proof, come on.
+> Corin: And they're often covered with tar, from treating our sheep when they're hurt. Do you want us to kiss tar? The hands at court are perfumed with civet.
+o|Not a whit|Not at all.
+o|mockable|Easy to laugh at.
+o|salute|Greet people.
+o|uncleanly|Dirty.
+t|Instance|Proof, example.
+t|still|Always.
+o|fells|Fleeces, wool.
+o|mutton|Sheep.
+o|wholesome|Healthy.
+t|Shallow|Not clever. He's like a teacher marking work.
+b|tarred over|Shepherds put tar on a sheep's cuts, to keep the flies off.
+o|surgery|Treating wounds.
+b|civet|A perfume that was made from the smelly stuff in a gland of the civet cat.
+?|What's this argument really about?|Touchstone thinks that the court's the center of the world. Corin says that manners are only what people around you happen to do. You kiss hands where hands are clean. It's one of the most sensible things that anybody says here, and the clever man can't answer it, so he makes a joke.
+@ 20-24
+> Touchstone: You're a very weak thinker! Next to a good piece of meat, you're food for worms! Learn from the wise, and think about this. Civet comes from a lower place than tar. It's the dirty stuff that comes out of a cat. Fix your proof, shepherd.
+> Corin: Your wit's too much like the court's for me. I'll stop there.
+> Touchstone: You'll stop there and be damned? God help you, you weak thinker! May God cut you open and cure you! You're raw.
+> Corin: Sir, I'm an honest worker. I earn what I eat, and I get what I wear. I don't hate anybody, and I'm not jealous of anybody's happiness. I'm glad when other people do well, and I put up with it when I don't. And what I'm proudest of is seeing my sheep eat grass and my lambs drink milk.
+> Touchstone: That's another plain sin of yours. You bring the ewes and the rams together, and you earn your living from animals mating. You work as a matchmaker for a sheep with a bell on, and you trick a one-year-old lamb into going with an old ram with a crooked head and big horns, who's no match for her at all. If you're not damned for this, then the devil himself won't let shepherds in. I can't see any other way that you'd escape.
+o|perpend|Think about it. It was already an old, fancy word.
+o|baser|Lower.
+o|flux|What flows out.
+j|Mend the instance|"Fix your proof."
+j|I’ll rest|He means "I'll stop". He isn't beaten, he's bored.
+b|God make incision in thee|Doctors cut a sick man to let the bad blood out.
+t|raw|Not cooked, and not educated.
+w|owe no man hate|"I don't hate anybody."
+w|content with my harm|"I put up with my own bad luck."
+o|copulation|Mating.
+b|bawd to a bell-wether|A bawd found women for men. A bell-wether's the sheep that leads the flock with a bell around its neck.
+o|crooked-pated|With a crooked head.
+b|cuckoldly|A cuckold's a man whose wife sleeps with somebody else. People said that he grew horns, and a ram's already got them.
+o|beest|Are.
+o|’scape|Escape.
+?|Who wins?|Touchstone's faster, and he gets more laughs. But then Corin tells you how he lives, in one sentence, and it's one of the best descriptions of a good man in all of Shakespeare. He works, he doesn't hate anybody, and he's glad when other people do well. All that Touchstone can do is make a dirty joke about sheep.
+@ 25-27
+> Corin: Here comes young Mr. Ganymede, my new lady's brother.
+> Rosalind comes in, reading a piece of paper.
+> Rosalind: From the east to the western Indies, there's no jewel like Rosalind. The wind carries her fame, and brings Rosalind to the whole world. The most beautiful pictures ever drawn are black next to Rosalind. Don't keep any beauty in your mind except the beauty of Rosalind.
+t|mistress’s|Lady boss's. Corin works for Celia and Rosalind now.
+o|Ind|The Indies, where jewels came from. He makes "Ind", "wind" and "mind" all rhyme with "Rosalind".
+t|lined|Drawn.
+t|black|Ugly.
+t|fair|Beauty.
+@ 28-30
+> Touchstone: I could rhyme like that for you for eight years in a row, except for lunch, dinner and bedtime. It jogs along like women on their way to market to sell butter.
+> Rosalind: Get out, fool!
+> Touchstone: Here's a taste. If a male deer needs a female, let him go and find Rosalind. If a cat goes after its own kind, so will Rosalind. Winter clothes need a lining, and so does thin Rosalind. If you cut the corn, you've got to tie it up and put it on the cart, with Rosalind. The sweetest nut's got the sourest shell, and that's the kind of nut that Rosalind is. If you find the sweetest rose, you'll find love's thorn too, and Rosalind. These poems don't even run right, they only gallop badly. Why do you let yourself catch them, like a disease?
+j|dinners and suppers and sleeping-hours excepted|"I could do that all day, for eight years, if you gave me lunch breaks."
+p|butter-women’s rank to market|The lines go bump, bump, bump, like women riding slow horses to market, one behind the other.
+o|hart|Male deer.
+o|hind|Female deer.
+t|after kind|Do what its nature tells it.
+o|sheaf|Tie up corn in bundles.
+b|to cart|Corn went on a cart. So did women who were being punished for sleeping with men for money. They were driven around the town.
+o|rind|Shell, skin.
+j|love’s prick|The thorn on the rose. The other meaning was a joke then too.
+o|the very false gallop|A bad, bumpy canter.
+o|infect|Make sick.
+?|What's he doing to the poem?|He takes the same rhyme and the same bouncing beat, and he brings it down to earth. Orlando's Rosalind's a jewel on the wind. Touchstone's is a cat, a coat and a nut. He's saying that love's about bodies, however many jewels you put in. The play lets both of them have their say.
+@ 31-34
+> Rosalind: Quiet, you dull fool! I found them on a tree.
+> Touchstone: Well, that tree grows bad fruit.
+> Rosalind: I'll graft you onto it, and then I'll have grafted on a medlar. Then it'll have the earliest fruit in the country, because you'll be rotten before you're half ripe, and that's just what a medlar's like.
+> Touchstone: You've had your say. But was it wise or not? Let the forest decide.
+p|graff it with you|To graft is to join a branch of one tree to another, so that they grow together.
+b|a medlar|A small brown fruit that you can't eat until it's gone soft and rotten. It also sounds like "meddler", somebody who sticks their nose in.
+t|virtue|Special quality.
+@ 35-37:12
+> Celia comes in with a piece of paper.
+> Rosalind: Quiet! Here comes my sister, reading. Stand to one side.
+> Celia: (She reads.) Why should this place be empty? Because there are no people in it? No. I'll hang tongues on every tree, and they'll say civilized things. Some of them will say how short our life is, a wandering journey that fits inside the width of a hand. Some will be about friends who broke their promises to each other. But on the most beautiful branches, or at the end of every sentence...
+o|unpeopled|Without people.
+o|civil sayings|Polite, civilized things.
+o|erring|Wandering.
+o|pilgrimage|Long journey, usually a holy one.
+p|the stretching of a span|A span's the width of your open hand. That's how short life is.
+o|Buckles in|Holds, like a belt.
+o|violated vows|Broken promises.
+@ 37:13-30
+> ...I'll write "Rosalinda", and teach everybody who can read that heaven wanted to show the best of every spirit in one small person. So heaven told Nature to fill one body with every kind of grace. Right away Nature took the best drops of each. She took Helen's face but not her heart, Cleopatra's grandeur, the best part of Atalanta, and sad Lucretia's purity. So the gods held a meeting, and made Rosalind out of many pieces, out of many faces, eyes and hearts, to have the best of each. Heaven wanted her to have these gifts, and wanted me to live and die as her slave.
+o|quintessence|The very best part. It was supposed to be the fifth element, after earth, air, fire and water.
+t|sprite|Spirit.
+t|in little|In one small thing.
+o|wide-enlarged|Spread out among lots of women until now.
+t|presently|Right away.
+o|distill’d|Took the best drops of.
+b|Helen’s cheek, but not her heart|Helen of Troy was the most beautiful woman in the world. But she left her husband for another man.
+b|Cleopatra|The queen of Egypt.
+b|Atalanta|A girl who could outrun any man. unsure Nobody's sure which part of her was the "better" one.
+b|Lucretia|A Roman woman who was famous for being pure. She killed herself after a prince attacked her.
+o|synod|A meeting of the gods.
+w|the touches dearest prized|"The best bits of each."
+@ 38-40
+> Rosalind: Oh, you kind preacher! What a long, boring sermon on love you've worn out your congregation with, and you never once said, "Be patient, good people!"
+> Celia: Oh, it's you! Go away, friends! Shepherd, go off a little way. (To Touchstone.) You, go with him.
+> Touchstone: Come on, shepherd, let's make an honorable retreat. We haven't got our bags and baggage, but we've got our purse and what's in it. (Corin and Touchstone leave.)
+j|gentle pulpiter|A preacher. "You kind preacher, what a long sermon."
+o|homily|Sermon.
+o|parishioners|The people in church.
+o|sirrah|You used this to somebody below you.
+p|scrip and scrippage|A scrip's a shepherd's bag. He makes up "scrippage" to match "bag and baggage", which is what an army carries.
+@ 41-46
+> Celia: Did you hear these poems?
+> Rosalind: Oh yes, I heard all of it, and more too. Some of the lines had more feet in them than they could carry.
+> Celia: That doesn't matter. The feet could carry the lines.
+> Rosalind: Yes, but the feet were lame. They couldn't stand up without the lines, and so they stood lamely in the lines.
+> Celia: But did you hear it and not wonder how your name got hung and carved on all these trees?
+> Rosalind: I'd done seven of my nine days of wondering before you came. Look what I found on a palm tree. Nobody's put me in so many rhymes since Pythagoras's time, when I was an Irish rat, and I can hardly remember that.
+j|more feet than the verses would bear|A line of poetry's measured in "feet". These lines have too many, or they're in the wrong places.
+o|lame|Not able to walk properly.
+p|seven of the nine days|Something surprising was called "a nine days' wonder". She's done seven of hers already.
+j|a palm-tree|There weren't any palm trees in France or England. It's a made-up forest, and nobody minds.
+b|since Pythagoras’ time|Pythagoras was a Greek thinker who believed that after you die, your soul moves into another body, and maybe an animal's.
+b|an Irish rat|People said that the Irish could kill rats by singing rhymes at them.
+?|What does Rosalind make of the poems?|She laughs at them, and she's kept every one. She says that the lines limp, and that nobody's rhymed her name so much since she was a rat. But look at how fast she's talking. She's hoping that she knows who wrote them, and she's too proud to say it first.
+@ 47-54
+> Celia: Do you know who did this?
+> Rosalind: Is it a man?
+> Celia: And he's got a chain around his neck that you used to wear. Are you blushing?
+> Rosalind: Please, who?
+> Celia: Oh Lord, Lord! It's hard for friends to meet. But mountains can be moved by earthquakes, and bump into each other.
+> Rosalind: No, but who is it?
+> Celia: Is it possible?
+> Rosalind: No, I'm begging you as hard as I can. Tell me who it is.
+o|Trow you|Do you know.
+j|Is it a man|She knows. She's got to know.
+t|Change you colour|"Are you blushing?"
+j|a hard matter for friends to meet|There's a saying that friends can meet, but mountains never do. Celia turns it around. She's stringing it out as long as she can.
+o|encounter|Meet.
+w|petitionary vehemence|"Begging as hard as I can."
+@ 55-60
+> Celia: Oh, wonderful, wonderful, and most wonderfully wonderful! And wonderful again, and after that, more than anybody could shout!
+> Rosalind: Oh, my goodness! I'm dressed like a man, but do you think that I've got a jacket and trousers on in my heart? One more inch of waiting is like a trip across the whole South Sea. Please, tell me who it is, quickly, and talk fast. I wish that you stammered, so you'd pour this hidden man out of your mouth like wine out of a narrow bottle, either too much at once or none at all. Please, take the cork out of your mouth, so that I can drink your news.
+> Celia: So that you can put a man in your belly.
+> Rosalind: Did God make him? What kind of man is he? Is his head good enough for a hat, or his chin good enough for a beard?
+> Celia: No, he's only got a little beard.
+> Rosalind: Well, God will send him more if he's grateful. I'll wait for his beard to grow, if you won't make me wait to hear whose chin it is.
+w|out of all hooping|"More than anybody could shout."
+w|Good my complexion|It's something like "oh my goodness", because she's blushing.
+o|caparisoned|Dressed up. It's a word for a horse's fancy coverings.
+o|disposition|Nature.
+p|a South-sea of discovery|Waiting one more minute's like a trip to the other side of the world. Ships were still finding out what was in the South Seas.
+o|apace|Quickly.
+p|as wine comes out of a narrow-mouthed bottle|Either nothing comes, or it all comes at once.
+o|tidings|News.
+j|put a man in your belly|She's going to drink the news, and the news is a man. It can also mean getting pregnant.
+t|stay|Wait for.
+?|What makes this so funny?|Celia knows who it is, and Rosalind knows who it is, and Celia won't say it. Rosalind asks ten times. She's usually the quickest talker in the room, and here she can't do anything but beg. It's two friends being completely silly, and it hasn't aged at all.
+@ 61-66
+> Celia: It's young Orlando, who tripped up the wrestler and your heart in the same moment.
+> Rosalind: No, the devil take your jokes. Tell me seriously, on your honor.
+> Celia: Honestly, cousin, it's him.
+> Rosalind: Orlando?
+> Celia: Orlando.
+> Rosalind: Oh no! What am I going to do about my jacket and trousers? What was he doing when you saw him? What did he say? How did he look? What was he wearing? What's he doing here? Did he ask about me? Where's he staying? How did he say goodbye to you? And when will you see him again? Answer me in one word.
+o|tripped up|Knocked down.
+w|speak, sad brow and true maid|"Tell me with a serious face, on your honor."
+j|what shall I do with my doublet and hose|The first thing that she thinks about is what she's wearing.
+o|Wherein went he|"What was he wearing?"
+t|What makes him here|"What's he doing here?"
+j|Answer me in one word|She's just asked ten questions.
+@ 67-72
+> Celia: You'll have to borrow a giant's mouth for me first. It's a word that's too big for any mouth these days. Just saying yes and no to all of that would take longer than answering in church.
+> Rosalind: But does he know that I'm in this forest, and in men's clothes? Does he look as fresh as he did the day that he wrestled?
+> Celia: It's as easy to count specks of dust as to answer a lover's questions. But here's a taste of how I found him, so listen carefully and enjoy it. I found him under a tree, like an acorn that had dropped.
+> Rosalind: It must be Jove's own tree, if it drops fruit like that.
+> Celia: Listen to me, good madam.
+> Rosalind: Go on.
+b|Gargantua|A giant in a French story, who swallowed five pilgrims in a salad.
+o|particulars|Details.
+b|catechism|A set of questions and answers about God that children learned by heart.
+o|atomies|Specks of dust.
+o|resolve the propositions|Answer the questions.
+o|relish|Enjoy.
+b|Jove’s tree|The oak was the special tree of Jove, the king of the gods.
+o|audience|A chance to speak.
+@ 73-79
+> Celia: There he was, stretched out like a wounded knight.
+> Rosalind: It's sad to see something like that, but he makes the ground look good.
+> Celia: Say "whoa" to your tongue, please. It's jumping around at the wrong time. He was dressed like a hunter.
+> Rosalind: Oh, that's a bad sign! He's come to kill my heart.
+> Celia: I'd like to sing my song without a chorus. You're putting me out of tune.
+> Rosalind: Don't you know that I'm a woman? When I think, I have to speak. Go on, sweetheart.
+> Celia: You're making me lose my place. Wait! Isn't this him coming?
+j|it well becomes the ground|"He makes the ground look good." She can't let one sentence go by.
+o|holla|Whoa! It's what you shout to stop a horse.
+p|it curvets unseasonably|Her tongue's a horse that's jumping around when it should be standing still.
+o|furnished|Dressed.
+j|he comes to kill my heart|A "hart" is a deer, and hunters kill those.
+t|without a burden|A burden's the chorus of a song. She wants to sing it alone.
+j|when I think, I must speak|It's a joke about women, and she's making it while she's dressed as a man.
+t|Soft|"Wait."
+@ 80-87
+> Orlando and Jaques come in.
+> Rosalind: It's him. Step aside, and watch him.
+> Jaques: Thank you for your company. But honestly, I'd just as soon have been by myself.
+> Orlando: Me too. But to be polite, thank you for yours too.
+> Jaques: Goodbye. Let's meet as little as we can.
+> Orlando: I hope that we'll be better strangers.
+> Jaques: Please don't spoil any more trees by writing love songs on their bark.
+> Orlando: Please don't spoil any more of my poems by reading them so badly.
+o|slink by|Creep to one side.
+t|note|Watch.
+o|I had as lief have been myself alone|"I'd have been just as happy on my own."
+w|for fashion sake|"To be polite."
+j|better strangers|You usually say that you hope to be better friends.
+o|mar|Spoil.
+o|ill-favouredly|Badly.
+@ 88-95
+> Jaques: Your love's name is Rosalind?
+> Orlando: Yes, that's right.
+> Jaques: I don't like her name.
+> Orlando: Nobody was thinking of pleasing you when she was christened.
+> Jaques: How tall is she?
+> Orlando: Just as high as my heart.
+> Jaques: You're full of pretty answers. Have you been friendly with goldsmiths' wives, and learned them by heart out of rings?
+> Orlando: No. But I'm answering you like the wall hangings in a pub, and that's where you got your questions.
+o|stature|Height.
+j|high as my heart|It's not a real answer, and it's a lovely one.
+b|conned them out of rings|Rings had short love poems cut inside them. Jaques is saying that Orlando's clever lines are secondhand.
+b|right painted cloth|Cheap wall hangings with pictures and wise words on them. They're the same kind of insult as the rings.
+?|What's Rosalind doing while this goes on?|She's hiding and listening. She's just found out that he's here, and before she's said a word to him she hears a grumpy man say "I don't like her name", and Orlando stand up for it. "Nobody was thinking of pleasing you when she was christened." No wonder she comes out talking so fast.
+@ 96-105
+> Jaques: You've got a quick wit. I think that it was made out of Atalanta's heels. Will you sit down with me? The two of us can complain about the world, our cruel lady, and all our misery.
+> Orlando: I won't scold anybody alive except myself. I know more faults of mine than anybody's.
+> Jaques: Your worst fault is being in love.
+> Orlando: I wouldn't trade that fault for the best thing about you. I'm tired of you.
+> Jaques: Honestly, I was looking for a fool when I found you.
+> Orlando: He's drowned in the stream. Look in, and you'll see him.
+> Jaques: I'll see my own face there.
+> Orlando: And I'd say that it's either a fool or a zero.
+> Jaques: I won't stay with you any longer. Goodbye, good Mr. Love.
+> Orlando: I'm glad that you're going. Goodbye, good Mr. Gloom. (Jaques leaves.)
+p|Atalanta’s heels|She's the fast runner from the poem. He means that Orlando's quick.
+o|rail|Complain.
+o|chide no breather|Scold nobody who's alive.
+j|drowned in the brook|Look into the water and you'll see a fool. It's an old trick, and Jaques walks right into it.
+o|figure|Shape. It also means a number, and that sets up the next joke.
+o|cipher|A zero.
+o|tarry|Stay.
+j|Monsieur Melancholy|Each of them thinks that the other one's sick.
+?|What's this quarrel about?|One man loves the whole world because he's in love. The other's tired of the whole world. Jaques invites him to sit down and complain, and Orlando says that the only person he'll complain about is himself. It's a good answer. And for a man who couldn't put two words together in front of Rosalind, he's very quick now.
+@ 106-112
+> Rosalind: (To Celia, quietly.) I'll talk to him like a cheeky servant boy, and play a trick on him in these clothes. (To Orlando.) Do you hear me, forester?
+> Orlando: Yes, very well. What do you want?
+> Rosalind: What time is it, please?
+> Orlando: You should ask me what time of day it is. There's no clock in the forest.
+> Rosalind: Then there's no true lover in the forest. If there was, he'd sigh every minute and groan every hour, and you could tell how slowly time goes as well as with a clock.
+> Orlando: Why not how fast time goes? Wouldn't that be just as good?
+> Rosalind: Not at all, sir. Time goes at different speeds with different people. I'll tell you who it strolls with, who it trots with, who it gallops with, and who it stands still with.
+o|lackey|Servant boy.
+t|habit|Clothes.
+o|knave|Rascal, and also a boy servant.
+o|detect|Show.
+o|divers|Different.
+p|Time ambles|Time's a horse, and it goes at a different speed for each rider.
+o|withal|With.
+@ 113-120
+> Orlando: Please tell me, who does it trot with?
+> Rosalind: Well, it's a hard trot for a girl between the day that she's engaged and the day that she's married. Even if it's only a week, time's so rough that it seems like seven years.
+> Orlando: Who does time stroll with?
+> Rosalind: With a priest who doesn't know Latin, and a rich man who hasn't got gout. The first one sleeps easily because he can't study. The other one lives happily because he feels no pain. One doesn't have to carry the kind of learning that makes you thin and worn out. The other doesn't have to carry heavy, dreary poverty. Time strolls with them.
+> Orlando: Who does it gallop with?
+> Rosalind: With a thief on his way to be hanged. He walks as slowly as his feet can go, but he still thinks that he gets there too soon.
+> Orlando: Who does it stand still with?
+> Rosalind: With lawyers on vacation. They sleep all the way from one court session to the next, so they don't notice time moving.
+p|trots hard|A hard trot shakes your bones, and it feels like it goes on forever.
+o|solemnized|Made official in church.
+o|interim|Time in between.
+o|sennight|Week. It's "seven nights".
+b|the gout|A disease that makes your feet swell and hurt. It was supposed to come from rich food.
+o|wasteful|Wearing you away.
+o|penury|Being very poor.
+o|gallows|The place where people were hanged.
+t|softly|Slowly.
+b|between term and term|The law courts were only open for a few weeks at a time.
+?|Why does she start with the time?|She's nervous, and it's the first thing that comes into her head. Then she takes off. She has an answer for everything, and he keeps asking for more. Watch him. He started by being bored with a cheeky boy, and by the end of this he can't walk away. He's enjoying himself, and he doesn't know why.
+@ 121-126
+> Orlando: Where do you live, pretty boy?
+> Rosalind: With this shepherdess, my sister, here on the edge of the forest, like the fringe on a skirt.
+> Orlando: Were you born here?
+> Rosalind: Like the rabbit that lives where it was born.
+> Orlando: Your accent's a bit finer than you could have got in such a faraway place.
+> Rosalind: Lots of people have told me that. But really, an old religious uncle of mine taught me to speak. He lived in town when he was young. He knew too much about courting, because he fell in love there. I've heard him give a lot of lectures against it. And I thank God that I'm not a woman, and that I don't have all the silly faults that he said their whole sex has.
+t|skirts|Edges.
+p|like fringe upon a petticoat|She's supposed to be a boy, and she's talking about skirts.
+o|cony|Rabbit.
+o|kindled|Born. It's the word for rabbits.
+o|purchase|Get, pick up.
+t|removed|Far from everything.
+j|an old religious uncle|She's making this up as she goes along.
+o|inland man|A man from the town, with good manners.
+t|courtship|Court manners, and also courting a woman.
+o|giddy|Silly, changeable.
+o|taxed|Accused.
+?|How does she get away with it?|He's just caught her. He says that she doesn't talk like somebody from the woods. She makes up an uncle in one breath, who came from town, who knew all about love and hated it. That one lie explains her voice, and it gives her a reason to talk about love. She's the quickest liar in the forest, and she lies to get to the truth.
+@ 127-131
+> Orlando: Can you remember any of the main bad things that he said about women?
+> Rosalind: There weren't any main ones. They were all as alike as halfpennies. Every fault seemed terrible until the next one came along to match it.
+> Orlando: Please, tell me some of them.
+> Rosalind: No, I won't throw away my medicine on people who aren't sick. There's a man wandering around the forest who hurts our young plants by carving "Rosalind" on their bark. He hangs poems on hawthorns and sad verses on brambles, and all of them make a goddess out of the name of Rosalind. If I could meet that love-seller, I'd give him some good advice, because he seems to have love like a daily fever.
+> Orlando: I'm the one who's shaking with love. Please, tell me your cure.
+o|principal|Main.
+o|half-pence|Small coins that all looked the same.
+o|recount|Tell.
+o|physic|Medicine.
+o|haunts|Hangs around in.
+o|odes|Poems of praise.
+o|elegies|Sad poems.
+o|forsooth|Really. She's being funny about it.
+o|deifying|Making into a god.
+o|fancy-monger|Love-seller.
+o|counsel|Advice.
+b|the quotidian|A fever that comes back every day.
+o|love-shaked|Shaking with love, like a fever.
+@ 132-134
+> Rosalind: You haven't got any of my uncle's signs. He taught me how to tell when a man's in love. I'm sure that you're not a prisoner in that flimsy cage.
+> Orlando: What were his signs?
+> Rosalind: Thin cheeks, and you haven't got those. Dark, hollow eyes, and you haven't got those. Not wanting to talk, and you haven't got that. A beard that hasn't been looked after, and you haven't got that. But I'll let you off, because the beard that you've got is only a younger brother's share. Then your stockings should be falling down, your hat should have lost its band, your sleeve should be unbuttoned, your shoe should be untied, and everything about you should show that you're too sad to care. But you're not a man like that. You're very neatly dressed. You look more like you love yourself than like you love anybody else.
+p|cage of rushes|A cage made of grass. Nobody would have trouble getting out of that.
+t|blue eye|Dark rings around the eyes, from not sleeping.
+t|unquestionable|Not wanting to be talked to.
+j|a younger brother’s revenue|A younger brother didn't inherit much. She means that he hasn't got much of a beard.
+o|bonnet unbanded|Hat without its band.
+o|desolation|Misery.
+o|point-device|Perfectly neat.
+o|accoutrements|Clothes.
+?|What was a lover supposed to look like?|Thin, pale, messy and miserable. It was a fashion, the way that sad love songs are. Orlando's healthy and well dressed, so she says that he can't be in love. She's teasing him, but she's fishing too. She wants him to say it again.
+@ 135-139
+> Orlando: Beautiful young man, I wish that I could make you believe that I'm in love.
+> Rosalind: Make me believe it! You might as well make the girl that you love believe it. And I promise you that she's more likely to believe it than to admit that she does. That's one of the ways that women always lie about what they feel. But seriously, are you the man who hangs those poems on the trees, the ones that praise Rosalind so much?
+> Orlando: I swear to you, young man, by Rosalind's white hand, that I'm him, that unlucky him.
+> Rosalind: But are you as much in love as your rhymes say?
+> Orlando: Neither rhyme nor reason can say how much.
+o|warrant|Promise.
+j|she is apter to do than to confess she does|"She does believe it. She just won't admit it." Rosalind's telling him the plain truth about herself, to his face.
+w|give the lie to their consciences|"Say the opposite of what they feel."
+o|in good sooth|Really and truly.
+j|the white hand of Rosalind|He swears by a hand that's right in front of him.
+j|Neither rhyme nor reason|We still say it. Here it's also an answer to "your rhymes".
+@ 140-141
+> Rosalind: Love's just madness. And I tell you, it deserves a dark room and a whip as much as crazy people do. The reason that lovers aren't punished and cured like that is that this madness is so common that the people with the whips are in love too. But I say that I can cure it with advice.
+> Orlando: Did you ever cure anybody like that?
+t|merely|Completely.
+b|a dark house and a whip|That's how people who were mentally ill were treated then. They were locked in the dark and beaten. It didn't help anybody, and it's hard to laugh at now.
+o|lunacy|Madness.
+t|profess|Say that I'm good at.
+?|Is she really against love?|Not for a second. But she's got to find out something, and she can't ask it straight. She wants to know if he loves her, or if he loves being in love, like Silvius. A man can write poems all day about a girl that he met once. So she says that it's a sickness, and waits to see if he'll fight for it.
+@ 142
+> Rosalind: Yes, one, and this is how. He had to imagine that I was his love, his girl. I made him come and court me every day. And I'm a moody young man, so when he came I'd be sad, girlish, changeable, longing for him and liking him, proud, full of strange ideas, silly, shallow, never the same, full of tears, full of smiles. I'd have a bit of every feeling and nothing real of any of them. Boys and women are mostly that kind of animal. Now I'd like him, and now I'd hate him. Then I'd welcome him, and then I'd swear I was finished with him. Now I'd cry for him, and then I'd spit at him. So I drove him out of his crazy mood of love, and into a mood of real craziness. He gave up the busy world and went to live alone in a corner like a monk. That's how I cured him. And I'll take on the job of washing your liver as clean as a healthy sheep's heart, so there won't be one spot of love in it.
+t|moonish|Changing like the moon.
+t|effeminate|Girlish.
+o|fantastical|Full of strange ideas.
+o|apish|Silly, like a monkey.
+o|inconstant|Never the same for long.
+j|boys and women|She's a woman who's dressed as a boy, and she's saying that women are silly. On Shakespeare's stage, she was a boy who was dressed as a woman, who was dressed as a boy.
+o|loathe|Hate.
+t|entertain|Welcome.
+o|forswear|Give up, swear off.
+o|drave|Drove.
+o|suitor|A man who's courting somebody.
+o|nook|Quiet corner.
+o|monastic|Like a monk.
+b|your liver|People thought that love lived in the liver.
+?|What is she really planning?|She'll pretend to be a boy, who's pretending to be Rosalind, who she really is. He'll come every day and say that he loves her. She can hear it all, and test him, and tease him, and he won't know. It's supposed to be a cure for love. It's the opposite. And it means that they'll get to know each other as friends, which boys and girls hardly ever could.
+@ 143-148
+> Orlando: I don't want to be cured, young man.
+> Rosalind: I'd cure you, if you'd only call me Rosalind, and come to my cottage every day and court me.
+> Orlando: Now, by the faith of my love, I will. Tell me where it is.
+> Rosalind: Come with me and I'll show you. And on the way, you can tell me where you live in the forest. Will you come?
+> Orlando: With all my heart, good young man.
+> Rosalind: No, you've got to call me Rosalind. Come on, sister, are you coming?
+j|I would not be cured|It's the shortest thing that he says, and it's the best.
+o|cote|Cottage.
+j|Nay you must call me Rosalind|She can't wait to start.
+?|Does he know that it's her?|unsure The play never says that he does. He seems to think that this boy looks like Rosalind, and that it'll be nice to say her name out loud. You can decide for yourself as you go along.
+EXPLAIN|Orlando's sticking love poems on every tree in the forest. They're terrible. Rosalind finds them, and Celia finds out who wrote them, and takes forever to tell her. Then he walks in. Rosalind's dressed as a boy, so he doesn't know her. She tells him that love's a disease and that she can cure it. All he has to do is come to her house every day, pretend that she's Rosalind, and tell her that he loves her. He says yes. The fool and the old shepherd have an argument about manners too, and the shepherd comes out of it better.
+== 3.3
+WHERE|d|The forest.
+WHO|Touchstone and Audrey, a country girl who keeps goats. Jaques is hiding and listening. Then Sir Oliver Martext, a country priest.
+WANT|Touchstone wants Audrey, and he'll marry her if he has to. Audrey wants to be a married woman.
+BEFORE|Touchstone's met Audrey in the woods, and he's booked the local priest.
+@ 0-4
+> Touchstone and Audrey come in, with Jaques behind them.
+> Touchstone: Come on quickly, good Audrey. I'll bring your goats, Audrey. So, Audrey, am I still your man? Do you like my plain looks?
+> Audrey: Your looks! God save us! What looks?
+> Touchstone: I'm here with you and your goats, like the witty poet, honest Ovid, when he was stuck with the Goths.
+> Jaques: (To himself.) Oh, learning in a bad home! It's worse than Jove in a hut with a straw roof!
+o|apace|Quickly.
+t|feature|Looks, shape.
+o|content|Please.
+j|what features|She doesn't know the word. Some people think that she hears a ruder one.
+j|capricious poet|"Capricious" comes from the Latin for goat, so he's a goaty poet.
+b|Ovid|A Roman poet who wrote about love. The emperor sent him away to live among the Goths. "Goths" sounded like "goats" then.
+j|Jove in a thatched house|In one of Ovid's stories the king of the gods stays in a poor couple's hut. Jaques means that all this learning's living in a fool's head.
+o|ill-inhabited|Living in a bad place.
+@ 5-9
+> Touchstone: When nobody understands a man's poems, and nobody can follow his clever jokes, it kills him more than a big bill in a small room. Really, I wish that the gods had made you poetical.
+> Audrey: I don't know what "poetical" is. Is it honest in what it does and what it says? Is it a true thing?
+> Touchstone: No, not really. The truest poetry's the most made up. Lovers like poetry, and what they swear in poems, you could say that they're making up.
+> Audrey: So do you wish that the gods had made me poetical?
+> Touchstone: Yes, I do. You swear to me that you're honest. Now, if you were a poet, I'd have some hope that you were making it up.
+t|forward|Smart, early.
+b|a great reckoning in a little room|A big bill for a small room. unsure Many people think that this is about the writer Christopher Marlowe, who was stabbed to death in a small room in 1593, in a fight that was said to be over the bill.
+o|would|Wish.
+t|honest|Audrey uses it to mean "telling the truth". Touchstone keeps using it to mean "not sleeping around".
+t|feigning|Making things up. It sounded like "faining", which means wanting.
+j|I might have some hope thou didst feign|If she's only pretending to be good, then he's got a chance.
+@ 10-15
+> Audrey: Don't you want me to be honest?
+> Touchstone: No, I don't, unless you were ugly. Being honest and beautiful too is like having honey as a sauce for sugar.
+> Jaques: (To himself.) A fool with something to say!
+> Audrey: Well, I'm not beautiful, so I pray that the gods will make me honest.
+> Touchstone: Really, wasting honesty on a dirty, ugly woman would be putting good meat on a dirty plate.
+> Audrey: I'm not a dirty woman, though I thank the gods that I'm ugly.
+o|hard-favoured|Ugly.
+j|honey a sauce to sugar|Too much of a good thing.
+o|A material fool|A fool who's full of ideas.
+t|foul|Audrey means plain. Touchstone means dirty.
+t|slut|A dirty, untidy woman. It wasn't mostly about sex then, but it was always an insult.
+?|Is he being cruel to her?|Yes, he is. He uses words that she doesn't know, he calls her ugly to her face, and he's showing off to nobody. She takes it all calmly, and says exactly what she means. People still laugh at the scene, but it's a lot easier to like Audrey than to like him.
+@ 16-18
+> Touchstone: Well, let's thank the gods that you're ugly! The dirty part can come later. But whatever happens, I'll marry you. I've been to see Sir Oliver Martext about it, the priest of the next village. He's promised to meet me here in the forest and join us together.
+> Jaques: (To himself.) I'd love to see this meeting.
+> Audrey: Well, may the gods make us happy!
+b|Sir Oliver Martext|Priests were called "Sir". His name says that he makes a mess of reading the Bible. He's no relation to Orlando's brother.
+o|vicar|Priest.
+t|couple|Marry. It also means what animals do.
+o|fain|Gladly.
+?|Does he love her at all?|He's honest about what he wants. He wants her in bed, and he'll get married if that's what it costs. Everybody else in this forest is talking about stars and jewels and holy bread. He's here so that somebody can say the other half of it out loud.
+@ 19-21
+> Touchstone: Amen. If a man had a nervous heart, he might lose his courage about this. We've got no church here except the wood, and nobody to watch except animals with horns. But so what? Be brave! Horns are horrible, but you can't get away from them. They say that many a man doesn't know the end of what he's got. That's right. Many a man's got good horns, and doesn't know the end of them. Well, that's what his wife brings him. He didn't get them himself. Horns? Yes, that's how it is. Is it only poor men? No, no. The noblest deer's got horns as big as the skinniest one. Is a single man lucky, then? No. A town with walls is worth more than a village, and in the same way, a married man's forehead has more honor than a bachelor's bare one. If it's better to know how to defend yourself than not to, then it's better to have a horn than not. Here comes Sir Oliver. (Sir Oliver Martext comes in.) Sir Oliver Martext, I'm glad to see you. Will you do it here under this tree, or should we go with you to your chapel?
+o|stagger|Lose his courage.
+b|horn-beasts|Animals with horns. There was an old joke that a man whose wife cheated on him grew horns. Shakespeare's audience never got tired of it.
+t|what though|So what?
+o|odious|Horrible.
+o|necessary|You can't get away from them.
+t|dowry|What a wife brings to a marriage.
+j|’tis none of his own getting|He didn't get the horns by himself. He had help.
+o|the rascal|A thin, weak deer.
+p|a walled town|A town's worth more when it's got something on top. So is a married man's head.
+o|dispatch us|Marry us quickly.
+?|What's all this about horns?|He's scared that a wife will cheat on him, so he talks himself into it. Kings get cheated on too, and it's better than being single. It's a terrible speech for a wedding day, and he makes it with the bride standing next to him.
+@ 22-26
+> Sir Oliver Martext: Isn't there anybody here to give the woman away?
+> Touchstone: I won't take her as a gift from any man.
+> Sir Oliver Martext: Really, she's got to be given, or the marriage isn't legal.
+> Jaques: (He steps forward.) Go on, go on. I'll give her away.
+> Touchstone: Good evening, good Mr. What's-your-name. How are you, sir? I'm so glad to see you. God reward you for your company last time. I'm really very glad to see you. It's only a little thing that we're doing here, sir. No, please, put your hat back on.
+b|give the woman|Somebody, usually her father, had to hand the bride over.
+o|gift of|As a present from.
+j|I’ll give her|Jaques has been hiding and laughing. He can't stay out of it.
+j|Master What-ye-call’t|Jaques's name sounded like "jakes", which was a word for a toilet. He's being too polite to say it.
+o|God ’ild you|God reward you.
+t|toy|A little thing. He means his wedding.
+t|be covered|Put your hat back on. You took it off in front of somebody important.
+@ 27-31
+> Jaques: Are you getting married, fool?
+> Touchstone: An ox has its yoke, sir, a horse has its bit, a falcon has its bells, and a man has his desires. Pigeons like to peck at each other, and married people like to nibble.
+> Jaques: And will a man with your education get married under a bush, like a beggar? Go to church, and get a good priest who can tell you what marriage is. This one will only join you together like they join boards. Then one of you will turn out to be a panel that's shrunk, and you'll warp and warp, like green wood.
+> Touchstone: (To himself.) I'm not sure that I wouldn't rather be married by him than by anybody else. He's not likely to marry me properly. And if I'm not married properly, I'll have a good excuse to leave my wife later.
+> Jaques: Come with me, and let me give you some advice.
+o|bow|Yoke, the wooden collar on an ox.
+o|curb|Part of a horse's bridle.
+p|falcon her bells|Hunting birds wore small bells, so that you could find them.
+t|bill|Rub beaks together.
+o|wedlock|Marriage.
+t|breeding|Education.
+o|wainscot|Wooden panels on a wall.
+p|a shrunk panel|If you build with fresh wood, it dries out, bends and splits. A marriage that's done in a hurry goes the same way.
+t|I am not in the mind but|"I'm not sure that..."
+j|it will be a good excuse for me hereafter|He picked a bad priest on purpose, so that he can get out of it later.
+?|Why does Jaques stop it?|He says that they ought to have a real priest. He's right, and it's a useful thing to say. He laughs at everybody, but he won't stand there and watch a girl be cheated. He's also got better manners than Touchstone, who's supposed to be the one from court.
+@ 32-33
+> Touchstone: Come on, sweet Audrey. We've got to get married, or we'll have to live in sin. Goodbye, good Mr. Oliver. I won't sing, "Oh sweet Oliver, oh brave Oliver, don't leave me behind you." I'll sing, "Go away, be off, I say, I won't come to a wedding with you." (Jaques, Touchstone and Audrey leave.)
+> Sir Oliver Martext: It doesn't matter. No crazy joker of them all is going to mock me out of my job.
+o|bawdry|Sin, living together without being married.
+b|O sweet Oliver|It was a popular song. He changes the words as he goes.
+t|Wind away|Go away.
+o|fantastical knave|Crazy joker.
+o|flout me|Mock me.
+t|calling|Job as a priest.
+EXPLAIN|The fool's going to marry Audrey, a girl who looks after goats. He keeps making clever jokes about her, and she doesn't get any of them, but she's got more sense than he has. He's found a really bad priest to do it under a tree, so that he can say later that it didn't count. Jaques steps out from behind a bush, and tells him to go and do it properly.
+== 3.4
+WHERE|d|The forest.
+WHO|Rosalind and Celia. Then Corin, the old shepherd.
+WANT|Rosalind wants Orlando to turn up. Celia wants her to stop talking about it.
+BEFORE|Orlando promised to come this morning for his first "cure". He hasn't.
+@ 0-10
+> Rosalind and Celia come in.
+> Rosalind: Don't talk to me. I'm going to cry.
+> Celia: Please do. But remember that crying doesn't suit a man.
+> Rosalind: But haven't I got a reason to cry?
+> Celia: As good a reason as anybody could want. So cry.
+> Rosalind: Even his hair's the color of a liar's.
+> Celia: It's a bit browner than Judas's. And his kisses are Judas's own children.
+> Rosalind: Honestly, his hair's a good color.
+> Celia: An excellent color. Chestnut brown was always the only color for you.
+> Rosalind: And his kisses are as holy as the touch of blessed bread.
+> Celia: He's bought a pair of Diana's old lips. A nun from the sisterhood of winter doesn't kiss more like a saint. Her lips have the ice of purity in them.
+o|have the grace|Have the good manners.
+o|become|Suit.
+j|therefore weep|Celia's had enough. She agrees with every single thing, and it's driving Rosalind up the wall.
+b|dissembling colour|Red. Pictures always gave Judas, who betrayed Jesus, red hair. So red-haired men were supposed to be liars.
+j|Judas’s own children|Judas gave Jesus away with a kiss.
+j|of a good colour|She insulted his hair, Celia agreed, and now she has to defend it.
+o|sanctity|Holiness.
+o|holy bread|Bread that was blessed in church.
+p|cast lips of Diana|Secondhand lips from the goddess who never married. "Cast" can mean thrown away, or made in a mold like a statue's.
+p|winter’s sisterhood|Nuns who are as cold as winter.
+o|chastity|Purity.
+@ 11-18
+> Rosalind: But why did he swear that he'd come this morning, and then not come?
+> Celia: Well, for sure, there's no truth in him.
+> Rosalind: Do you think so?
+> Celia: Yes. I don't think that he's a pickpocket or a horse thief. But about being true in love, I think that he's as hollow as an empty cup with a lid on, or a nut that a worm's been in.
+> Rosalind: He's not true in love?
+> Celia: Yes, when he's in love. But I don't think that he's in love.
+> Rosalind: You heard him swear straight out that he was.
+> Celia: "Was" isn't "is". Besides, a lover's promise isn't worth any more than a barman's. They both swear that the wrong bill's right. He's here in the forest, with your father, the duke.
+o|pick-purse|Pickpocket.
+o|verity|Truth.
+o|concave|Hollow.
+o|covered goblet|A cup with a lid. You only cover it when it's empty.
+o|downright|Straight out.
+o|tapster|A barman. They were famous for adding up the bill wrong.
+o|false reckonings|Wrong bills.
+t|attends|Waits, or serves. He's living with the duke.
+?|What's Celia doing?|She's the friend who's heard about nothing else for days. When Rosalind says that he's awful, she says yes, he is. When Rosalind says that he's lovely, she says yes, he is. Everybody's been one of these two people, and most of us have been both.
+@ 19-20
+> Rosalind: I met the duke yesterday, and had a long talk with him. He asked me who my parents were. I told him that they were as good as his. So he laughed and let me go. But why are we talking about fathers, when there's a man like Orlando?
+> Celia: Oh, he's a fine man! He writes fine poems, he says fine words, he swears fine promises, and he breaks them finely, right across his girl's heart, like a bad knight who only spurs his horse on one side and breaks his lance like a noble goose. But everything's fine when a young man's riding and foolishness is steering. Who's this coming?
+t|question|Talk.
+o|parentage|Family.
+j|of as good as he|Her father's asked her who her father is, and he hasn't recognized her. She's telling the plain truth.
+j|what talk we of fathers|She came to this forest to find her father. She's found him, and she can't be bothered.
+t|brave|Fine, splendid. Celia says it five times, and every time it means less.
+w|quite traverse, athwart|"Right across, sideways." A good knight hit straight. A bad one broke his lance sideways.
+o|puisny tilter|A beginner at jousting.
+@ 21-25
+> Corin comes in.
+> Corin: Madam, sir, you've often asked about the shepherd who was complaining about love. You saw him sitting next to me on the grass, praising the proud, scornful shepherdess that he's in love with.
+> Celia: Yes, and what about him?
+> Corin: If you want to see a real play, acted between the pale face of true love and the red glow of scorn and pride, come a little way with me and I'll take you, if you'd like to watch.
+> Rosalind: Oh, come on, let's go. Seeing lovers is food for people who are in love. Take us to see it, and you'll find that I'll have a busy part in their play.
+o|oft|Often.
+o|turf|Grass.
+o|disdainful|Proud, looking down on people.
+p|a pageant truly play’d|A real-life show.
+p|the pale complexion of true love|Sighing was supposed to make lovers pale.
+o|remove|Go.
+o|feedeth|Feeds.
+j|a busy actor in their play|She's going to stick her nose in. She can't help it.
+?|Why doesn't she tell her father who she is?|She never says. She could run to him and be safe, and the whole story would be over. But then she'd be a duke's daughter again, in a skirt, and Orlando would have to bow. As Ganymede she can say anything. She's having the best time of her life, and she isn't ready to stop.
+EXPLAIN|Orlando was supposed to come this morning, and he's late, so Rosalind's crying, and Celia's tired of it. Whatever Rosalind says about him, Celia agrees, even when she says the opposite a second later. She also tells us that she met her own father yesterday, and he didn't know who she was. Then the old shepherd says that if they want to watch a real love story, Silvius and Phebe are over the hill.
+== 3.5
+WHERE|d|Another part of the forest.
+WHO|Silvius, and Phebe, the shepherdess that he loves. Rosalind, Celia and Corin are watching.
+WANT|Silvius wants one kind word. Phebe wants him to go away.
+BEFORE|Corin's brought them to watch the show. Rosalind said that she'd join in, and she meant it.
+@ 0-1
+> Silvius and Phebe come in.
+> Silvius: Sweet Phebe, don't be cruel to me. Don't, Phebe. Say that you don't love me, but don't say it so bitterly. Even a public executioner, whose heart's gone hard from seeing death every day, doesn't let the axe fall on the bowed neck until he's asked to be forgiven. Will you be harder than a man who lives by spilling blood?
+o|scorn|Be cruel to.
+o|common executioner|The man whose job was to cut heads off.
+o|accustom’d|Usual.
+w|Falls not the axe|"Doesn't let the axe fall."
+b|first begs pardon|The executioner really did kneel down and ask the prisoner to forgive him.
+o|sterner|Harder.
+w|dies and lives by bloody drops|"Earns his living by blood, all his life."
+@ 2-3
+> Rosalind, Celia and Corin come in behind them.
+> Phebe: I don't want to be your executioner. I'm running away from you because I don't want to hurt you. You tell me that there's murder in my eyes. Oh, that's pretty, and very likely, that eyes, the weakest and softest things there are, that shut their cowardly gates when a speck of dust comes near, should be called tyrants, butchers and murderers! Now I'm frowning at you with all my heart. If my eyes can hurt you, let them kill you now. Now pretend to faint. Go on, fall down. And if you can't, then shame on you, don't lie and say that my eyes are murderers! Show me the wound that my eyes have made. If you scratch yourself with just a pin, there's a mark. If you lean on just a reed, your palm keeps the dent for a moment. But my eyes, which I've just thrown at you like darts, haven't hurt you. And I'm sure that eyes have got no power to hurt anybody.
+o|fly|Run away from.
+j|murder in mine eye|Love poems always said that a girl's eyes could kill. Phebe takes it word by word, and shows how silly it is.
+o|atomies|Specks of dust.
+p|coward gates|Eyelids. They shut as soon as anything comes near.
+o|tyrants|Cruel rulers.
+o|counterfeit|Pretend.
+o|swoon|Faint.
+o|a rush|A reed.
+o|cicatrice|Scar, mark.
+w|capable impressure|"A dent that you can see."
+o|darted|Thrown, like a spear.
+?|Is Phebe wrong?|She's got a good point. He says that she's killing him, and she says "show me the wound". She doesn't owe him her love because he wants it. What's hard to like is that she enjoys it. She could just say no, and she makes a show out of it.
+@ 4-5
+> Silvius: Oh, dear Phebe, if you ever fall in love with some fresh young face, and it may happen soon, then you'll know about the wounds that love's sharp arrows make, the ones that nobody can see.
+> Phebe: Then until that time, don't come near me. And when that time comes, hurt me with your jokes, and don't feel sorry for me. I won't feel sorry for you until then.
+t|fancy|Love.
+o|keen|Sharp.
+o|Afflict|Hurt.
+j|As till that time I shall not pity thee|It's a hard thing to say to somebody, and she's sure that it'll never happen to her.
+@ 6:0-13
+> Rosalind: (She steps forward.) And why's that, please? Who was your mother, that you can insult this poor man and crow over him, all in one breath? You're not beautiful. Honestly, I can't see any more in you than somebody who could go to bed in the dark without a candle. So do you have to be proud and hard-hearted too? What's this? Why are you looking at me? I can't see any more in you than in nature's ordinary goods. Good lord, I think that she's trying to catch my eyes too! No, really, proud lady, don't hope for it. Your ink-black eyebrows, your black silky hair, your shiny black eyes and your creamy cheeks can't make me worship you.
+o|insult, exult|Be rude, and be pleased about it.
+j|without candle may go dark to bed|She means that Phebe isn't bright enough to light her own way to bed, so she's nothing special to look at.
+p|nature’s sale-work|Ordinary goods, made in a hurry to sell, not made with care for one person.
+o|’Od’s my little life|"God save my little life."
+o|tangle|Catch, like in a net.
+b|black silk hair|Blonde was the fashion then. Dark hair and dark eyes were supposed to be plain.
+o|bugle|Shiny black, like glass beads.
+o|entame|Tame.
+?|Why does Phebe fall for the one who's rude to her?|Silvius has told her for so long that she's a goddess that she's stopped listening. Ganymede looks at her and isn't impressed. Nobody's ever done that. It's not a good reason to love somebody, but it's a real one, and most people have seen it happen.
+@ 6:14-28
+> You foolish shepherd, why do you follow her around, puffing wind and rain like a foggy south wind? You're a thousand times better-looking as a man than she is as a woman. It's fools like you who fill the world with ugly children. It isn't her mirror that flatters her, it's you. She sees herself in you, and looks better than her own face could ever show her. But, lady, know what you are. Get down on your knees, go without your dinner, and thank heaven for a good man's love. I've got to tell you as a friend, sell when you can. Not everybody will buy you. Beg the man's pardon, love him, take his offer. Ugly's at its ugliest when it's ugly and rude too. So take her, shepherd. Goodbye.
+p|foggy south|The wind from the south, which brought wet weather. She means his sighs and tears.
+t|properer|Better-looking.
+o|glass|Mirror.
+o|lineaments|Features.
+j|Sell when you can: you are not for all markets|It's one of her best lines, and it's a cruel one. "Somebody wants you. Don't wait for a better offer."
+w|Cry the man mercy|"Tell him that you're sorry."
+t|Foul|Ugly.
+o|scoffer|Somebody who mocks people.
+?|Isn't Rosalind being very rude?|She is. She walks up to somebody that she's never met and tells her that she's plain. She's angry because she knows how Silvius feels. But there's something else. She's a girl who's in love, telling another girl to be grateful for a man who loves her. She's talking to herself as well.
+@ 7-10
+> Phebe: Sweet young man, please scold me for a whole year. I'd rather hear you scold than this man court me.
+> Rosalind: He's fallen in love with your ugliness, and she's going to fall in love with my anger. If that's how it is, as fast as she answers you with frowns, I'll give her bitter words. (To Phebe.) Why are you looking at me like that?
+> Phebe: Not because I don't like you.
+> Rosalind: Please don't fall in love with me. I'm less true than promises that people make when they're drunk. Besides, I don't like you. If you want to know where I live, it's by the olive trees, right near here. (To Celia.) Are you coming, sister? Shepherd, keep at her. Come on, sister. Shepherdess, be nicer to him, and don't be proud. The whole world could look at you, and nobody's eyes would be as wrong as his. Come on, back to our sheep. (Rosalind, Celia and Corin leave.)
+j|I had rather hear you chide than this man woo|In one line, the proud shepherdess has fallen flat. Silvius has been kind to her all along. Ganymede's been horrible to her for two minutes.
+o|sauce|Tell her off.
+j|I am falser than vows made in wine|"I'm not what I look like." It's truer than Phebe knows.
+t|house|She says that she doesn't like her, and then tells her where she lives. That's probably for Silvius.
+o|ply her hard|Keep asking her.
+w|None could be so abused in sight as he|"Nobody else's eyes could be so wrong about you."
+@ 11-18
+> Phebe: Dead shepherd, now I know how true your saying was. "Whoever loved that didn't love at first sight?"
+> Silvius: Sweet Phebe...
+> Phebe: Huh? What did you say, Silvius?
+> Silvius: Sweet Phebe, feel sorry for me.
+> Phebe: Well, I am sorry for you, kind Silvius.
+> Silvius: Where people are sorry, there ought to be help. If you're sorry that I'm sad about love, then love me, and both your sorrow and my sadness will be gone.
+> Phebe: You've got my love. Isn't that neighborly?
+> Silvius: I want you.
+b|Dead Shepherd|The writer Christopher Marlowe. He'd been killed a few years before. He wrote a famous poem in which a shepherd asks a girl to come and live with him.
+o|saw|Saying.
+b|Who ever loved that loved not at first sight|It's a real line from one of Marlowe's poems. Shakespeare hardly ever quotes a writer of his own time. It's like a small goodbye.
+o|extermined|Ended.
+j|is not that neighbourly|She'll love him like you love the people next door.
+@ 19-20
+> Phebe: Well, that's just greedy. Silvius, there was a time when I hated you, and I still don't love you now. But since you talk about love so well, I'll put up with your company, which used to annoy me. And I'll give you jobs to do as well. But don't expect any more pay than being happy that I'm using you.
+> Silvius: My love's so holy and so perfect, and I'm so short of any kindness, that I'll think it's a huge harvest if I can pick up the broken bits after the man who gets the real crop. Drop me a smile now and then, and I'll live on that.
+o|covetousness|Greed.
+j|the time was that I hated thee|She's going to be nicer to him now. It's because she wants something.
+o|erst was irksome|Used to annoy me.
+o|recompense|Payment.
+w|in such a poverty of grace|"So short of any kindness."
+o|plenteous|Huge.
+p|glean the broken ears|After a harvest, poor people were allowed to pick up the bits of corn that got left behind. He'd be happy with what's left of her.
+t|loose|Let go, drop.
+?|Is this love, or has he got no pride?|He says that if another man gets her, he'll live on the smiles that she drops. It's beautiful, and it's a bit sad to watch. The play never tells you what to think of him. He's a fool, and he's also the only one here who never pretends.
+@ 21-23:14
+> Phebe: Do you know the young man who talked to me just now?
+> Silvius: Not very well, but I've met him often. He's bought the cottage and the fields that the old farmer used to own.
+> Phebe: Don't think that I love him, just because I'm asking. He's only a grumpy boy. But he talks well. What do I care about words, though? But words are good when the person who says them is nice to listen to. He's a pretty young man. Not very pretty. But he's certainly proud, though pride looks good on him. He'll be a handsome man. The best thing about him is his face. Before his tongue could hurt me, his eyes had healed it. He isn't very tall, but he's tall for his age. His legs are only so-so, but they're all right. There was a pretty redness in his lips, a little riper and deeper red than in his cheeks. It was just the difference between plain red and a red-and-white rose.
+o|erewhile|Just now.
+o|bounds|Land.
+o|carlot|Farmer, country man.
+j|Think not I love him|Nobody said that she did.
+o|peevish|Grumpy.
+j|not very pretty|She says it, takes it back, and says it again. Every "but" in this speech is her heart winning another round.
+t|complexion|Face, coloring.
+t|proper|Handsome.
+o|lusty|Bright, strong.
+o|damask|A kind of rose, pink or red and white.
+@ 23:15-26
+> There are some women, Silvius, who'd have nearly fallen in love with him, if they'd looked him over bit by bit like I did. But as for me, I don't love him and I don't hate him. Though I've got more reason to hate him than to love him. What right did he have to scold me? He said that my eyes were black and my hair was black, and now I remember, he laughed at me. I don't know why I didn't answer back. But it doesn't matter. I didn't pay him back then, but that doesn't mean that I won't. I'll write him a really nasty letter, and you'll take it to him. Will you, Silvius?
+w|In parcels|"Bit by bit." She's just gone over him from head to foot.
+o|remember’d|Reminded.
+b|omittance is no quittance|A saying. "I didn't pay him back, but that doesn't mean that he's paid."
+j|a very taunting letter|She's going to write to him to tell him how much she doesn't like him. Of course she is.
+@ 24-25
+> Silvius: With all my heart, Phebe.
+> Phebe: I'll write it right now. I've got it all in my head and in my heart. I'll be bitter with him, and very short. Come with me, Silvius.
+o|straight|Right away.
+o|passing|Very.
+?|Who's in love with who now?|Silvius loves Phebe. Phebe loves Ganymede. Ganymede's really Rosalind, and she loves Orlando. Orlando loves Rosalind, and he talks to her every day and thinks that she's a boy. It's a circle, and only two people in the forest know how it works.
+EXPLAIN|Silvius begs Phebe to be nice to him, and she makes fun of him. Rosalind, who's dressed as a boy, jumps out and tells her off. "You're not that pretty, and you should be grateful. Sell when you can." It goes wrong, because Phebe falls in love with her. Then Phebe spends a whole speech explaining that she isn't in love with that boy at all, and tells poor Silvius to deliver a letter to him.
