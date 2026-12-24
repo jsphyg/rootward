@@ -33,6 +33,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `subjects/motion-chimes/`: Motion Chimes, a page where movement seen by the camera plays wind chimes. Copied to `docs/motion-chimes/` during publication.
 - `subjects/theremin/`: Air Theremin, a camera-played theremin page. Copied to `docs/theremin/` during publication.
 - `subjects/loopboard/`: Loopboard, a circuit simulator with twenty missions. `site/` is copied to `docs/loopboard/` during publication. Check it with `node subjects/loopboard/tests/engine.test.js` and `node subjects/loopboard/tests/missions.test.js`.
+- `subjects/see-through-synth/`: See-through Synth, a synthesizer that draws its own sound, with twelve lessons. `site/` is copied to `docs/see-through-synth/` during publication. Check it with `node subjects/see-through-synth/tests/engine.test.js`.
 - `subjects/star-map/`: Star Map, a live map of the sky and the web version of the Android app in `jsphyg/star-map`. `site/` is copied to `docs/star-map/` during publication. Check it with `node subjects/star-map/tests/sky.test.js`; its README has the rest.
 - `docs/`: the built site that GitHub Pages serves. Do not edit by hand.
 
