@@ -1,0 +1,233 @@
+== 5.1
+WHERE|d|The city gate.
+WHO|Everybody. The Duke's back, dressed as himself.
+WANT|Isabella wants justice.
+BEFORE|Isabella thinks that her brother's dead. She doesn't know that the Duke was the friar. Neither does anybody else.
+@ 0-4
+> Mariana, who's wearing a veil, is waiting with Isabella and Friar Peter. The Duke comes in with Varrius and some lords. Angelo, Escalus, Lucio, the Provost, officers, and citizens come in from different sides.
+> Duke: (to Angelo) My very good cousin, how nice to see you! (To Escalus) Our old and loyal friend, we're glad to see you.
+> Angelo and Escalus: Welcome back, your royal grace!
+> Duke: Thank you both, with all my heart. We've asked about you, and we've heard such good things about how fair you've been, that we've got to thank you in front of everybody. There'll be more to come.
+> Angelo: That makes me owe you even more.
+@ 5
+> Duke: Oh, what you've earned speaks for itself, and it'd be wrong of me to lock it up secretly in my heart. It should be written in brass letters, and kept safe from the teeth of time, so that it can't be rubbed out and forgotten. Give me your hand, and let the people see it. I want them to know that these polite things on the outside are telling you what I feel on the inside. Come on, Escalus, you walk on our other side. You're both very good to lean on.
+@ 6-10
+> Friar Peter and Isabella come forward.
+> Friar Peter: Now's your chance. Speak loudly, and kneel down in front of him.
+> Isabella: Justice, oh, royal Duke! Look down at a girl who's been wronged. I wish that I could say a virgin! Oh, great prince, don't shame your eyes by looking at anything else, until you've listened to my true complaint, and given me justice, justice, justice, justice!
+> Duke: Tell me what's been done to you. What was it? Who did it? Make it short. Here's Lord Angelo. He'll give you justice. Tell him about it.
+> Isabella: Oh, great Duke, you're telling me to ask the devil to save me! Listen to me yourself. What I've got to say will either get me punished, if you don't believe me, or it'll force you to put it right. Listen to me, oh, listen to me, here!
+@ 11-16
+> Angelo: My lord, I'm afraid that her mind isn't very strong. She came and asked me about her brother, and he was executed, by the law...
+> Isabella: By the law!
+> Angelo: And she'll say some very bitter, strange things.
+> Isabella: Very strange, but I'll tell you, and they're very true. Angelo's a liar. Isn't that strange? Angelo's a murderer. Isn't that strange? Angelo's a thief who cheats on his wife, and a hypocrite, and he forces virgins. Isn't it strange, and strange?
+> Duke: No, it's ten times strange.
+> Isabella: It's as true as it's strange, and it's as true as that he's Angelo. No, it's ten times true. Truth's truth, however far you count.
+@ 17-20
+> Duke: Take her away! Poor soul, she's only saying it because she's ill in the mind.
+> Isabella: Oh, prince, you believe that there's another world that'll comfort us after this one. So I'm begging you, don't push me away because you think that I'm mad! Don't say that something's impossible, when it only looks unlikely. It isn't impossible that the wickedest man on earth could look as careful, and serious, and fair, and perfect as Angelo. And so Angelo, with all his robes, and his badges, and his titles, and his ceremonies, may be the king of crooks. Believe it, royal prince. If he's any less than that, he's nothing at all. But he's more, if I had any more words for wickedness.
+> Duke: I swear, if she's mad, and I'm sure that she is, it's the oddest sort of madness. I've never heard a mad person put one thing after another so sensibly.
+> Isabella: Oh, good Duke, stop saying that. Don't throw reason out because I'm not as grand as he is. Use your reason, to bring out the truth where it's hidden, and hide the lie that looks like truth.
+@ 21-29
+> Duke: A lot of people who aren't mad have got less sense. What do you want to say?
+> Isabella: I'm the sister of a man called Claudio. He was sentenced to lose his head for sleeping with a girl. It was Angelo who sentenced him. I was trying to become a nun, and my brother sent for me. A man called Lucio brought the message...
+> Lucio: That's me, if you please, your grace. Claudio sent me to her, and I asked her to try her luck with Lord Angelo, and get her poor brother a pardon.
+> Isabella: Yes, that's him.
+> Duke: Nobody asked you to talk.
+> Lucio: No, my good lord. And nobody asked me to be quiet.
+> Duke: Then I'm asking you now. Please take note of it. And when you've got some business of your own, pray to heaven that you know your part.
+> Lucio: I promise you that I will, your honor.
+> Duke: Promise it to yourself. You'd better be careful.
+@ 30-36
+> Isabella: This gentleman told you some of my story...
+> Lucio: Right.
+> Duke: It may be right, but you're wrong to talk before it's your turn. Go on.
+> Isabella: I went to this evil crook of a deputy...
+> Duke: That sounds a bit mad.
+> Isabella: Forgive me. It's the right word for it.
+> Duke: That's put it right again. Get to the point. Go on.
+@ 37-39
+> Isabella: I'll be short, and leave out what you don't need. How I argued, and how I begged, and how I knelt, and how he turned me down, and how I answered him, because it went on for a long time. I'll begin with the disgusting end of it, and I'm sad and ashamed to say it. He wouldn't let my brother go unless I gave my pure body to his greedy lust. We argued about it for a long time. And then my pity for my brother beat my honor, and I gave in to him. But early the next morning, when he'd had all that he wanted, he sent an order for my poor brother's head.
+> Duke: That's very likely!
+> Isabella: Oh, I wish that it was as likely as it's true!
+@ 40-41
+> Duke: By heaven, you silly girl, you don't know what you're saying. Or else somebody's paid you to do it, in a hateful plot against his honor. First of all, nobody's ever found a spot on him. And then, it doesn't make any sense that he'd be so hard on something that he does himself. If he'd done it too, he'd have weighed your brother by himself, and he wouldn't have had him killed. Somebody's put you up to it. Tell the truth. Who told you to come here and complain?
+> Isabella: And is that all? Then, oh, you holy angels up there, keep me patient! And when it's time, open up this wickedness that's wrapped in a good face! Heaven keep your grace from sorrow. I've been wronged, and nobody believes me, so I'm going.
+@ 42-47
+> Duke: I know that you'd like to go. Officer! Take her to prison! Are we going to let somebody blow such poisonous breath over a man who's so close to us? This must be a plot. Who knew what you were going to do, and that you were coming here?
+> Isabella: Somebody that I wish was here. Friar Lodowick.
+> Duke: A holy father, I suppose. Who knows this Lodowick?
+> Lucio: My lord, I do. He's a friar who pokes his nose in. I don't like the man. If he hadn't been a churchman, my lord, I'd have given him a good beating, for some things that he said about your grace when you were away.
+> Duke: Things about me! What a good friar he must be! And he's set this wretched woman on to our deputy! Go and find this friar.
+> Lucio: Only last night, my lord, I saw her and that friar at the prison. He's a cheeky friar, and a nasty piece of work.
+@ 48-51
+> Friar Peter: God bless your royal grace! I've been standing here, my lord, and I've heard them tell you lies. First of all, this woman's been very wrong to accuse your deputy. He's never touched her, or done anything dirty with her, any more than with somebody who hasn't been born.
+> Duke: That's just what we thought. Do you know this Friar Lodowick that she's talking about?
+> Friar Peter: I know that he's a holy man. He isn't nasty, and he doesn't poke his nose into the world's business, like this gentleman says. And I promise you, he's never said anything bad about your grace, like this man swears.
+> Lucio: My lord, he did, and it was horrible, believe me.
+@ 52-53
+> Friar Peter: Well, in time he may come and clear his name. But just now he's ill, my lord, with a strange fever. He'd heard that somebody was going to complain about Lord Angelo. And only because he asked me, I've come here to tell you for him what he knows is true, and what's false. And he'll swear to it, and prove it all clearly, whenever you call him. First, about this woman. To clear this good man, who's been insulted to his face in front of everybody, you're going to hear her proved wrong, right in front of her, until she admits it herself.
+> Duke: Good friar, let's hear it.
+> Isabella's taken away by the guards. Mariana comes forward.
+> Duke: Doesn't it make you smile, Lord Angelo? Oh, heaven, how silly these poor fools are! Bring us some chairs. Come on, cousin Angelo. I won't take sides in this. You can be the judge of your own case. Is this the witness, friar? Let her show us her face first, and then talk.
+@ 54-62
+> Mariana: I'm sorry, my lord. I won't show my face until my husband tells me to.
+> Duke: What, are you married?
+> Mariana: No, my lord.
+> Duke: Are you a virgin?
+> Mariana: No, my lord.
+> Duke: A widow, then?
+> Mariana: Not that either, my lord.
+> Duke: Well, then you're nothing. You aren't a virgin, or a widow, or a wife?
+> Lucio: My lord, she may be a whore. A lot of them aren't virgins, or widows, or wives.
+@ 63-70
+> Duke: Shut that man up. I wish that he had some reason to chatter for himself.
+> Lucio: All right, my lord.
+> Mariana: My lord, I admit that I've never been married, and I admit too that I'm not a virgin. I've slept with my husband. But my husband doesn't know that he's ever slept with me.
+> Lucio: He was drunk, then, my lord. It must be that.
+> Duke: I wish that you were too, so that we'd get some quiet!
+> Lucio: All right, my lord.
+> Duke: She isn't any use as a witness for Lord Angelo.
+> Mariana: Now I'm coming to it, my lord. When she accuses him of sleeping with her, she's accusing my husband of the very same thing. And she says that it was at a time, my lord, when I'll swear that I had him in my arms, making love to me.
+@ 71-76
+> Angelo: Is she accusing anybody besides me?
+> Mariana: Not that I know of.
+> Duke: No? You said your husband.
+> Mariana: Yes, my lord, exactly, and that's Angelo. He thinks he knows that he's never slept with me, and he knows he thinks that he's slept with Isabel.
+> Angelo: This is a strange trick. Let's see your face.
+> Mariana: My husband's telling me to. Now I'll take off my veil. (She takes it off) This is the face, you cruel Angelo, that you once swore was worth looking at. This is the hand that was locked in yours, when you promised to marry me. And this is the body that took Isabel's place, and gave you what you wanted in your summer house, when you thought that I was her.
+@ 77-81
+> Duke: Do you know this woman?
+> Lucio: In bed, she says.
+> Duke: You, no more of that!
+> Lucio: That's enough, my lord.
+> Angelo: My lord, I've got to admit that I know this woman. Five years ago there was some talk of us getting married, and it was broken off. It was partly because her money turned out to be less than we'd agreed. But it was mostly because her good name was spoiled. People said that she was loose. For five years since then I've never talked to her, or seen her, or heard from her. I swear it, on my faith and honor.
+@ 82
+> Mariana: Noble prince, light comes from heaven, and words come from breath. There's sense in truth, and there's truth in goodness. And just as surely, I'm this man's promised wife, as strongly as words can make a promise. And, my good lord, only last Tuesday night, in his summer house, he slept with me as his wife. If that's true, let me get up off my knees safely. If it isn't, let me be stuck here for ever, like a marble statue!
+@ 83-84
+> Angelo: I was only smiling until now. Now, my good lord, let me do what the law allows. I'm losing my patience. I can see that these poor crazy women are only tools, and somebody more powerful's behind them. Let me find out what this plot is, my lord.
+> Duke: Yes, with all my heart. And punish them as much as you like. You silly friar, and you wicked woman, you're in it with the one who's gone. Do you think that your oaths, even if you swore by every saint in heaven, could stand up against his good name? We've tested him, and we've put our seal on him. Lord Escalus, you sit with my cousin. Be kind, and help him to find out where this lie comes from. There's another friar who put them up to it. Send for him.
+@ 85-87:0
+> Friar Peter: I wish that he was here, my lord! He's really the one who got these women to make this complaint. Your Provost knows where he lives, and he can fetch him.
+> Duke: Go and do it at once.
+> The Provost goes.
+> Duke: And you, my noble cousin, that everybody trusts so much, it's your business to hear this right to the end. They've hurt you, so do whatever you think best, and punish them however you like. I'm going to leave you for a while. But don't go until you've decided what to do with these liars.
+> Escalus: My lord, we'll do it properly.
+> The Duke goes.
+@ 87:1-96:*
+> Escalus: Signior Lucio, didn't you say that you knew this Friar Lodowick, and that he wasn't honest?
+> Lucio: A hood doesn't make a monk. Nothing about him's honest except his clothes. And he's said some terrible things about the Duke.
+> Escalus: Please stay here until he comes, and say them to his face. We'll find that this friar's quite a character.
+> Lucio: As much as anybody in Vienna, I swear.
+> Escalus: Call Isabel back here. I'd like to talk to her.
+> A servant goes.
+> Escalus: Please, my lord, let me ask the questions. You'll see how I'll handle her.
+> Lucio: No better than he did, from what she says.
+> Escalus: What was that?
+> Lucio: Well, sir, I think that if you handled her in private, she'd own up sooner. Maybe she'd be too ashamed in public.
+> Escalus: I'll go to work on her darkly.
+> Lucio: That's the way. Women are light at midnight.
+@ 97-107
+> The officers come back with Isabella, and the Provost comes in with the Duke, who's dressed as the friar.
+> Escalus: Come on, miss. There's a lady here who says that nothing you told us is true.
+> Lucio: My lord, here comes the crook that I was talking about, here with the Provost.
+> Escalus: Just at the right time. Don't talk to him until we tell you to.
+> Lucio: Not a word.
+> Escalus: Come on, sir. Did you get these women to tell lies about Lord Angelo? They've admitted that you did.
+> Duke: That's false.
+> Escalus: What! Do you know where you are?
+> Duke: I respect your high position! And we should sometimes honor the devil too, because he's got a burning throne! Where's the Duke? He's the one who should hear me.
+> Escalus: We've got the Duke's power, and we'll hear you. See that you tell the truth.
+> Duke: I'll tell it boldly, at least. But, oh, you poor souls, have you come to ask the fox to give you back the lamb? Say good night to getting any help! Has the Duke gone? Then you've got no hope either. The Duke's unfair. He's thrown out your honest complaint, and he's given your trial to the very crook that you came here to accuse.
+@ 108-111
+> Lucio: This is the crook. This is the one that I was talking about.
+> Escalus: Why, you rude, wicked friar, isn't it enough that you've got these women to accuse this good man? But you've got to call him a crook with your filthy mouth, right in his own ear? And then you go from him to the Duke himself, and call him unfair? Take him away. Put him on the rack! We'll pull you to bits, joint by joint, but we'll find out what he's up to. What, "unfair"!
+> Duke: Don't get so hot. The Duke wouldn't dare to stretch this finger of mine any more than he'd put his own on the rack. I'm not one of his people, and I don't belong to this place. My business here made me look around Vienna. I've seen wickedness boil and bubble until it's run over the top of the pot. There are laws for every fault, but the faults are so well looked after that the strong laws are like those lists of fines in a barber's shop. People laugh at them as much as they look at them.
+> Escalus: He's insulting the state! Take him off to prison!
+@ 112-121
+> Angelo: What have you got to say about him, Signior Lucio? Is this the man that you told us about?
+> Lucio: It's him, my lord. Come here, Mr. Baldhead. Do you know me?
+> Duke: I remember you, sir, by your voice. I met you at the prison, when the Duke was away.
+> Lucio: Oh, did you? And do you remember what you said about the Duke?
+> Duke: Very clearly, sir.
+> Lucio: Do you, sir? And was the Duke a man who sold women, and a fool, and a coward, like you told me then?
+> Duke: Sir, you'd have to change places with me before you could say that. You were the one who said it about him. And you said a lot more, and a lot worse.
+> Lucio: Oh, you damned man! Didn't I pull you by the nose for what you said?
+> Duke: I tell you that I love the Duke as much as I love myself.
+> Angelo: Listen how the crook wants to make friends now, after all his treason!
+@ 122-125
+> Escalus: We shouldn't talk to a man like that. Take him off to prison! Where's the Provost? Take him off to prison! Put plenty of chains on him. Don't let him say any more. Take those loose women away too, and the other friend who's in it with them!
+> Duke: (to the Provost) Wait, sir, wait a minute.
+> Angelo: What, is he fighting back? Help him, Lucio.
+> Lucio: Come on, sir, come on, sir, come on, sir. Pah, sir! Why, you bald, lying crook, you've got to have a hood on, have you? Show us your crook's face, and a pox on you! Show us your sheep-biting face, and go and be hanged for an hour! Won't it come off?
+> He pulls off the friar's hood, and it's the Duke.
+@ 126-129
+> Duke: You're the first crook who ever made a duke. First, Provost, I'll stand bail for these three good people. (To Lucio) Don't sneak off, sir. The friar's got to have a word with you soon. Hold on to him.
+> Lucio: This could turn out worse than hanging.
+> Duke: (to Escalus) I forgive you for what you've said. Sit down. We'll borrow this man's place. (To Angelo) Sir, if you'll excuse me. Have you got any words, or any ideas, or any cheek left, that could do you some good? If you have, hang on to it until I've told my story, and then give up.
+> Angelo: Oh, my great lord, I'd be guiltier than I am, if I thought that I could hide. I can see that your grace has been watching what I've done, like God does. So, good prince, don't make my shame go on any longer. Let my own confession be my trial. Sentence me now, and then kill me. That's all that I'm asking for.
+@ 130-133
+> Duke: Come here, Mariana. (To Angelo) Tell me, did you ever promise to marry this woman?
+> Angelo: I did, my lord.
+> Duke: Take her away, and marry her now. Friar, you do it. When it's finished, bring him back here. Go with him, Provost.
+> Angelo goes with Mariana, Friar Peter, and the Provost.
+> Escalus: My lord, I'm even more amazed that he's got no honor than I am at how strange it all is.
+@ 134-137
+> Duke: Come here, Isabel. Your friar's your prince now. I was helping you then, and I cared about you, and I haven't changed my heart with my clothes. I'm still working for you.
+> Isabella: Oh, forgive me, for giving you so much work and trouble, when I didn't know that you were my ruler!
+> Duke: You're forgiven, Isabel. And now, dear girl, forgive me just as freely. I know that your brother's death is heavy on your heart. You may wonder why I hid, and worked in secret to save his life, and didn't just show my power straight away, and not let him die like that. Oh, you kind girl, his death came so fast. I thought that it was walking more slowly. It knocked my plan on the head. But peace be with him! It's a better life, when you've got past being afraid of death, than the one where you live in fear. Let that comfort you. Your brother's happy like that.
+> Isabella: I will, my lord.
+@ 138-139
+> Angelo comes back with Mariana, Friar Peter, and the Provost.
+> Duke: As for this new husband who's coming, his dirty mind did you wrong, though you kept your honor. For Mariana's sake, you've got to forgive him. But he sentenced your brother. And he was guilty twice over, of spoiling somebody pure, and of breaking the promise that went with it, to save your brother's life. So even the kindest part of the law shouts out loud, from his own mouth, "An Angelo for a Claudio, a death for a death!" You pay back speed with speed, and slowness with slowness. Like pays for like, and measure still pays for measure. So, Angelo, everybody can see what you've done, and it wouldn't help you to say that you didn't. We sentence you to the same block where Claudio bent down and died, and just as quickly. Take him away!
+@ 140-145
+> Mariana: Oh, my kind lord, I hope that you aren't teasing me with a husband.
+> Duke: Your husband was the one who teased you with a husband. I thought that you should get married, to protect your honor. If you hadn't, people would've held it against you that he'd slept with you, and spoiled your chances. The law says that all his things belong to us, but we're giving them to you, as his widow, so that you can buy yourself a better husband.
+> Mariana: Oh, my dear lord, I don't want any other man, or a better one.
+> Duke: Don't ask for him. We've made up our mind.
+> Mariana: My good lord... (She kneels down)
+> Duke: You're wasting your time. Take him away, and kill him! (To Lucio) Now, sir, it's your turn.
+@ 146-149
+> Mariana: Oh, my good lord! Sweet Isabel, be on my side. Lend me your knees, and I'll lend you all the rest of my life, to help you.
+> Duke: It makes no sense to ask her that. If she knelt down and begged for mercy for this, her brother's ghost would break out of his stone bed, and drag her away in horror.
+> Mariana: Isabel, sweet Isabel, just kneel down by me. Hold up your hands, and don't say anything. I'll do all the talking. They say that the best men are made out of faults, and mostly they turn out much better for having been a little bit bad. My husband might too. Oh, Isabel, won't you lend me a knee?
+> Duke: He's dying for Claudio's death.
+@ 150-151
+> Isabella: (kneeling down) Kind sir, please look at this man who's been sentenced, as if my brother was still alive. I partly think that he was honestly trying to do right, until he looked at me. If that's true, don't let him die. My brother got what was fair, because he did the thing that he died for. As for Angelo, what he did never caught up with the wicked thing that he meant to do. So we've got to bury it, like something that only got half way. You can't arrest a thought. And what you mean to do is only a thought.
+> Mariana: Only a thought, my lord.
+@ 152-160
+> Duke: Asking won't help. Stand up, I say. I've just thought of something else that somebody did wrong. Provost, why was Claudio's head cut off at such an odd time?
+> Provost: That was the order.
+> Duke: Did you have a special paper for it?
+> Provost: No, my good lord, it was a private message.
+> Duke: Then I'm taking your job away. Give me your keys.
+> Provost: Forgive me, noble lord. I thought that it was wrong, but I wasn't sure. But I was sorry, when I'd thought about it more. And to prove it, there's a man in the prison who should've died by a private order, and I kept him alive.
+> Duke: Who's that?
+> Provost: His name's Barnardine.
+> Duke: I wish that you'd done that for Claudio. Go and bring him here. Let me look at him.
+> The Provost goes.
+@ 161-166
+> Escalus: I'm sorry that somebody as clever and wise as you've always seemed to be, Lord Angelo, should make such a bad mistake, when your blood was hot, and then show such poor judgment afterward.
+> Angelo: I'm sorry that I've caused such sadness. It's stuck so deep in my heart, and I'm so sorry, that I'd rather have death than mercy. It's what I deserve, and I'm begging for it.
+> The Provost comes back with Barnardine, and with Claudio, whose face is covered, and Juliet.
+> Duke: Which one's Barnardine?
+> Provost: This one, my lord.
+> Duke: A friar told me about this man. They say that you've got a stubborn soul, that can't see any further than this world, and you live like it. You've been sentenced. But I'm letting you off everything that you've done on this earth. And please, use this mercy to get ready for a better time to come. Friar, talk to him. I'll leave him to you. Who's that with his face covered?
+@ 167-168:7
+> Provost: This is another prisoner that I saved. He should've died when Claudio lost his head. He's nearly as much like Claudio as Claudio is.
+> He uncovers Claudio's face.
+> Duke: (to Isabella) If he's like your brother, I'll pardon him for your brother's sake. And for your own lovely sake, give me your hand, and say that you'll be mine, and he'll be my brother too. But there'll be a better time for that. Now Lord Angelo can see that he's safe. I think that I can see some life coming back into his eye. Well, Angelo, your wickedness has paid you well. See that you love your wife. She's worth as much as you are.
+@ 168:8-171:*
+> Duke: I feel like forgiving people. But there's somebody here that I can't forgive. (To Lucio) You there, you knew that I was a fool, and a coward, and a man who only thinks about sex, and an ass, and a madman. What have I done to you, that you say such wonderful things about me?
+> Lucio: Well, my lord, I was only saying it because it's the fashion. You can hang me for it if you want to. But I'd rather that you had me whipped.
+> Duke: Whipped first, sir, and hanged afterward. Provost, have it called out all over the city. If this dirty-minded man's done wrong to any woman, and I've heard him swear himself that he got one pregnant, let her come here, and he's going to marry her. When the wedding's over, let him be whipped and hanged.
+> Lucio: I beg your highness, don't marry me to a whore! Your highness said just now that I made you a duke. My good lord, don't pay me back by making me a cuckold.
+@ 172-173
+> Duke: I swear on my honor, you're going to marry her. I forgive you for your lies, and I'll let you off the rest of it too. Take him to prison, and see that it's done, just as we've said.
+> Lucio: Marrying a whore, my lord, is being crushed to death, and whipped, and hanged.
+@ 174
+> Duke: That's what you get for telling lies about a prince.
+> The officers go with Lucio.
+> Duke: Claudio, put things right with the girl that you wronged. Be happy, Mariana! Love her, Angelo. I've heard her confession, and I know how good she is. Thank you, good friend Escalus, for all your goodness. There's something better than thanks coming. Thank you, Provost, for being so careful, and keeping quiet. We'll give you a better job than that. Forgive him, Angelo, for bringing you Ragozine's head, and not Claudio's. It's a crime that forgives itself. Dear Isabel, I've got something to ask you that'd be very good for you. If you'd like to listen to it, then what's mine is yours, and what's yours is mine. So take us to our palace, and we'll tell you what's still to come, and you should all know about it.
+> They all go.

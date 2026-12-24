@@ -1,0 +1,396 @@
+{
+ "title": "Measure for Measure",
+ "slug": "measure-for-measure",
+ "src": "measure-for-measure",
+ "sp": [
+  [
+   "1.2",
+   44,
+   "Mistress Overdone"
+  ],
+  [
+   "2.3",
+   6,
+   "Provost"
+  ],
+  [
+   "2.4",
+   3,
+   "Angelo"
+  ],
+  [
+   "2.4",
+   7,
+   "Angelo"
+  ],
+  [
+   "4.1",
+   2,
+   "Boy"
+  ],
+  [
+   "4.1",
+   5,
+   "Mariana"
+  ],
+  [
+   "4.1",
+   19,
+   "Duke"
+  ],
+  [
+   "4.1",
+   27,
+   "Duke"
+  ],
+  [
+   "4.2",
+   25,
+   "Provost"
+  ],
+  [
+   "4.2",
+   29,
+   "Provost"
+  ],
+  [
+   "4.2",
+   46,
+   "Provost"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   12,
+   7,
+   "Through it",
+   "Though it"
+  ],
+  [
+   "1.2",
+   69,
+   0,
+   "If could",
+   "If I could"
+  ],
+  [
+   "1.2",
+   80,
+   8,
+   "emmence",
+   "eminence"
+  ],
+  [
+   "1.4",
+   7,
+   0,
+   "that calls",
+   "that calls?"
+  ],
+  [
+   "2.2",
+   15,
+   2,
+   "Let have",
+   "Let her have"
+  ],
+  [
+   "3.1",
+   59,
+   0,
+   "will, father",
+   "will, father?"
+  ],
+  [
+   "4.1",
+   6,
+   2,
+   "I pray, you,",
+   "I pray you,"
+  ],
+  [
+   "4.2",
+   12,
+   0,
+   "a mystery",
+   "a mystery."
+  ],
+  [
+   "4.2",
+   29,
+   0,
+   "Welcome father",
+   "Welcome, father"
+  ],
+  [
+   "4.2",
+   30,
+   0,
+   "spirts",
+   "spirits"
+  ],
+  [
+   "4.2",
+   55,
+   0,
+   "nursed un",
+   "nursed up"
+  ],
+  [
+   "4.2",
+   60,
+   0,
+   "he born",
+   "he borne"
+  ],
+  [
+   "4.2",
+   68,
+   0,
+   "head born",
+   "head borne"
+  ],
+  [
+   "4.4",
+   8,
+   10,
+   "Save that riotous",
+   "Save that his riotous"
+  ],
+  [
+   "5.1",
+   52,
+   1,
+   "sick my",
+   "sick, my"
+  ],
+  [
+   "5.1",
+   70,
+   0,
+   "to’t my",
+   "to’t, my"
+  ],
+  [
+   "5.1",
+   174,
+   7,
+   "shill",
+   "shall"
+  ]
+ ],
+ "show": {
+  "Angelo Escalus": "Angelo and Escalus"
+ },
+ "names": [
+  "Everyone",
+  "All",
+  "Friar"
+ ],
+ "titles": {
+  "1.1": "You're in charge",
+  "1.2": "Jokes about the pox, and a man in chains",
+  "1.3": "The Duke dresses up",
+  "1.4": "A knock at the convent",
+  "2.1": "The constable who can't talk",
+  "2.2": "Could you, if you wanted to?",
+  "2.3": "Juliet in prison",
+  "2.4": "Who will believe you?",
+  "3.1": "I don't want to die",
+  "3.2": "What people say about the Duke",
+  "4.1": "Mariana's garden plan",
+  "4.2": "The pardon that isn't",
+  "4.3": "The man who won't be hanged",
+  "4.4": "Angelo can't sleep",
+  "4.5": "Letters",
+  "4.6": "By the gate",
+  "5.1": "The hood comes off"
+ },
+ "pitch": "The strictest man in the city's been put in charge of it. A young man's going to die for getting his girlfriend pregnant, and his sister goes to beg for his life. She's nearly a nun. And the strict man tells her what she'll have to do to save him. It's four hundred years old, and it could've been in the paper this morning. It's supposed to be a comedy.",
+ "ask": "Who's allowed to judge anybody?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“Though it” (1.1)",
+  "“If I could” and “eminence” (1.2)",
+  "a question mark (1.4)",
+  "“Let her have” (2.2)",
+  "a question mark (3.1)",
+  "a comma (4.1)",
+  "“spirits”, “nursed up”, “borne” twice, a comma and a full stop (4.2)",
+  "“his” (4.4)",
+  "two commas and “shall” (5.1)"
+ ],
+ "words": [
+  [
+   "bawd",
+   "a pimp, or a woman who runs a brothel"
+  ],
+  [
+   "fornication",
+   "sex between people who aren't married"
+  ],
+  [
+   "deputy, substitute",
+   "somebody who stands in for somebody else"
+  ],
+  [
+   "provost",
+   "the man who runs the prison"
+  ],
+  [
+   "warrant",
+   "an official order. Also, to promise"
+  ],
+  [
+   "pardon",
+   "letting somebody off"
+  ],
+  [
+   "reprieve",
+   "putting off a punishment"
+  ],
+  [
+   "precise",
+   "strict and proper"
+  ],
+  [
+   "censure",
+   "to judge, or to sentence"
+  ],
+  [
+   "scope",
+   "freedom"
+  ],
+  [
+   "liberty",
+   "freedom, or too much of it"
+  ],
+  [
+   "restraint",
+   "being locked up, or held back"
+  ],
+  [
+   "grace",
+   "kindness, charm, or God's help"
+  ],
+  [
+   "seeming",
+   "pretending"
+  ],
+  [
+   "habit",
+   "clothes, above all a friar's robe"
+  ],
+  [
+   "knave, varlet, caitiff",
+   "a crook"
+  ],
+  [
+   "sirrah",
+   "a word for somebody below you"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "owe",
+   "own"
+  ],
+  [
+   "moe",
+   "more"
+  ]
+ ],
+ "who": [
+  [
+   "The Duke",
+   "",
+   "Vincentio, who rules Vienna. He spends most of the play dressed as a friar."
+  ],
+  [
+   "Angelo",
+   "AN-juh-loh",
+   "The man that he leaves in charge. Nobody's ever seen him do anything wrong."
+  ],
+  [
+   "Escalus",
+   "ESS-kuh-lus",
+   "An old, wise, kind adviser."
+  ],
+  [
+   "Isabella",
+   "iz-uh-BEL-uh",
+   "She's about to become a nun. She's clever, and she's braver than she thinks."
+  ],
+  [
+   "Claudio",
+   "KLAW-dee-oh",
+   "Her brother. He's been sentenced to death."
+  ],
+  [
+   "Juliet",
+   "",
+   "The woman he loves. She's having his baby."
+  ],
+  [
+   "Lucio",
+   "LOO-chee-oh (or LOO-see-oh)",
+   "Claudio's friend. He's funny and rude, and he never stops talking."
+  ],
+  [
+   "The Provost",
+   "PROV-ost",
+   "He runs the prison, and he's got a kind heart."
+  ],
+  [
+   "Mariana",
+   "mar-ee-AN-uh",
+   "She was going to marry somebody once."
+  ],
+  [
+   "Mistress Overdone",
+   "",
+   "She runs a brothel."
+  ],
+  [
+   "Pompey",
+   "POM-pee",
+   "He works for her."
+  ],
+  [
+   "Elbow",
+   "",
+   "A constable. He always picks the wrong word."
+  ],
+  [
+   "Froth",
+   "",
+   "A silly young man with some money."
+  ],
+  [
+   "Abhorson",
+   "ab-HOR-sun",
+   "The hangman."
+  ],
+  [
+   "Barnardine",
+   "BAR-nar-deen",
+   "A prisoner. He's usually asleep."
+  ],
+  [
+   "Friar Thomas and Friar Peter",
+   "",
+   "Two friars who help the Duke."
+  ]
+ ]
+}

@@ -1,0 +1,367 @@
+== 2.1
+WHERE|b|A hall in Angelo’s house.
+WHO|Angelo and Escalus, being judges. Then Elbow, a constable who gets his words wrong, and Pompey, who gets his just right.
+WANT|Escalus wants to save Claudio. Elbow wants Pompey punished.
+BEFORE|Claudio's going to die for getting Juliet pregnant.
+@ 0-2
+> Angelo comes in with Escalus, a judge, the Provost, some officers, and others.
+> Angelo: We mustn't turn the law into a scarecrow. If you put it up to frighten the birds, and it never moves, they get used to it, and in the end they sit on it.
+> Escalus: Yes, but let's be sharp, and cut a little, and not fall on people and crush them to death. Oh dear, this young man, that I'd like to save, had such a noble father! I'm sure that you're a very good man. But just think about it. If you'd had the feelings, and the time and the place had come together, or the place and the wish, and your blood had been brave enough to get what it wanted... Don't you think that maybe, at some time in your life, you could've made this mistake that you're punishing him for? And then the law would've come down on you.
+@ 3-4
+> Angelo: Being tempted's one thing, Escalus. Giving in is another. I admit that in a jury of twelve men, deciding whether a prisoner should die, there may be a thief or two who's guiltier than he is. But justice grabs what justice sees. What does the law know about thieves judging thieves? It's quite clear that if we see a jewel, we bend down and pick it up. If we don't see it, we step on it, and we never think about it. You can't make what he did any smaller by saying that I've done things like that. You should tell me instead that when I do it, and I'm the one who's sentenced him, my own judgment should be the pattern for my own death. And nobody should be let off. Sir, he's got to die.
+> Escalus: Just as you think best.
+@ 5-8
+> Angelo: Where's the Provost?
+> Provost: Here, your honor.
+> Angelo: See that Claudio's executed by nine tomorrow morning. Bring him a priest, and let him get ready. He's come to the end of his journey.
+> The Provost goes.
+> Escalus: (to himself) Well, heaven forgive him, and forgive all of us! Some people go up by doing wrong, and some go down by doing right. Some do all sorts of bad things, and never have to answer for them. And some are killed for one mistake.
+@ 9-15
+> Elbow comes in, with officers, and Froth, and Pompey.
+> Elbow: Come on, bring them here. If these are good people, and they never do anything except do their wicked things in public houses, then I don't know what the law is. Bring them here.
+> Angelo: Now then, sir! What's your name? And what's the matter?
+> Elbow: If it pleases your honor, I'm the poor Duke's constable, and my name's Elbow. I lean on justice, sir. And I'm bringing you two famous benefactors.
+> Angelo: Benefactors? What sort of benefactors are they? Don't you mean malefactors?
+> Elbow: If it pleases your honor, I don't really know what they are. But they're precise villains, I'm sure of that, and they haven't got any of the profanity that good Christians ought to have.
+> Escalus: That went well. What a clever officer.
+@ 16-23
+> Angelo: Get on with it. What sort of people are they? Is your name Elbow? Why don't you talk, Elbow?
+> Pompey: He can't, sir. He's got a hole in his elbow.
+> Angelo: What are you, sir?
+> Elbow: Him, sir! He's a barman, sir, and part of the time he's a pimp. He works for a bad woman, sir, and her house got pulled down, they say, in the outer part of town. Now she says that she runs a bath-house, and I think that's a very bad house too.
+> Escalus: How do you know that?
+> Elbow: My wife, sir, and I detest her in front of heaven and your honor...
+> Escalus: What? Your wife?
+> Elbow: Yes, sir. Thank heaven, she's an honest woman...
+@ 24-32
+> Escalus: And is that why you detest her?
+> Elbow: What I'm saying, sir, is that I'll detest myself too, as well as her. If this isn't a whore's house, it's a great pity, because it's a wicked house.
+> Escalus: How do you know that, constable?
+> Elbow: Well, sir, from my wife. If she'd been a cardinal sort of woman, she could've been accused of sleeping with men, and cheating, and every dirty thing in that place.
+> Escalus: Was it the woman who tried to make her?
+> Elbow: Yes, sir, it was Mistress Overdone who tried. But she spat in his face, so she told him what she thought of him.
+> Pompey: Sir, if it pleases your honor, that isn't so.
+> Elbow: Prove it, in front of these crooks here, you honorable man, prove it.
+> Escalus: Can you hear how he gets it mixed up?
+@ 33-36
+> Pompey: Sir, she came in, and she was very pregnant, and longing, if your honor will excuse me, for stewed prunes. Sir, we only had two in the house, and at that very distant time they were in a sort of fruit dish, a threepenny dish. Your honors have seen dishes like that. They aren't china dishes, but they're very good dishes...
+> Escalus: Come on, come on. The dish doesn't matter, sir.
+> Pompey: No, you're right, sir, it doesn't matter a pin. So, to the point. As I say, this Mistress Elbow was pregnant, as I say, and she had a big belly, and she was longing for prunes, as I said. And there were only two in the dish, as I said, because Master Froth here, this man here, had eaten the rest, as I said, and he paid for them very honestly, as I say. Because, you know, Master Froth, I couldn't give you your threepence change.
+> Froth: No, you couldn't.
+@ 37-41
+> Pompey: Very well. So there you were, if you remember, cracking the stones of those same prunes...
+> Froth: Yes, I was.
+> Pompey: Well, that's right. And I was telling you, if you remember, that so-and-so and so-and-so would never be cured of you-know-what, unless they were very careful what they ate, as I told you...
+> Froth: That's all true.
+> Pompey: Well, that's right, then...
+@ 42-46
+> Escalus: Come on, you're a boring fool. Get to the point. What did somebody do to Elbow's wife, that he's got to complain about? Come to what was done to her.
+> Pompey: Sir, your honor can't come to that yet.
+> Escalus: No, sir, and I don't mean that.
+> Pompey: But you will come to it, sir, if your honor lets me. And please, look at Master Froth here, sir. He's got eighty pounds a year. His father died at Hallowmas. Wasn't it Hallowmas, Master Froth?
+> Froth: Halloween.
+@ 47-50
+> Pompey: Well, that's right. I hope that this is all true. He was sitting in a low chair, sir, as I say. It was in the room called the Bunch of Grapes, and you like to sit there, don't you?
+> Froth: I do, because it's an open room, and it's nice in the winter.
+> Pompey: Well, that's right, then. I hope that this is all true.
+> Angelo: This'll go on as long as a night in Russia, in the middle of winter. I'm going. I'll leave you to listen to it, and I hope that you'll find a good reason to whip all of them.
+@ 51-55
+> Escalus: I think that I will. Good day to your lordship.
+> Angelo goes.
+> Escalus: Now, sir, come on. What was done to Elbow's wife, once more?
+> Pompey: Once, sir? Nothing was done to her once.
+> Elbow: Please, sir, ask him what this man did to my wife.
+> Pompey: Please, your honor, ask me.
+> Escalus: Well, sir, what did this gentleman do to her?
+@ 56-63
+> Pompey: Please, sir, look at this gentleman's face. Good Master Froth, look at his honor. It's for a good reason. Does your honor see his face?
+> Escalus: Yes, sir, very well.
+> Pompey: No, please, look at it carefully.
+> Escalus: Well, I am.
+> Pompey: Does your honor see any harm in his face?
+> Escalus: No, I don't.
+> Pompey: I'll swear on the Bible that his face is the worst thing about him. Right, then. If his face is the worst thing about him, how could Master Froth do the constable's wife any harm? That's what I'd like your honor to tell me.
+> Escalus: He's right. Constable, what do you say to that?
+@ 64-68
+> Elbow: First of all, please, the house is a respected house. Next, this is a respected man. And his boss is a respected woman.
+> Pompey: I swear by this hand, sir, his wife's more respected than any of us.
+> Elbow: Crook, you're lying! You're lying, you wicked crook! She's never been respected by any man, woman, or child, and she never will be!
+> Pompey: Sir, he respected her before he married her.
+> Escalus: Which one's got more sense here, Justice or Wickedness? Is this true?
+@ 69-73
+> Elbow: Oh, you villain! Oh, you crook! Oh, you wicked Hannibal! Me, respect her before I was married to her! If she and I ever respected each other, your worship can say that I'm not the poor Duke's officer. Prove it, you wicked Hannibal, or I'll take you to court for battery.
+> Escalus: And if he hit you on the ear, you could take him to court for slander too.
+> Elbow: Well, thank you for that, your worship. What would your worship like me to do with this wicked villain?
+> Escalus: Well, officer, he's done some wrong things, and you'd find out what they are if you could. So let him carry on just as he is until you know what they are.
+> Elbow: Well, thank you for that, your worship. You see, you wicked crook, what's happened to you now? You've got to carry on, you crook. You've got to carry on!
+@ 74-83
+> Escalus: (to Froth) Where were you born, friend?
+> Froth: Here in Vienna, sir.
+> Escalus: Have you got eighty pounds a year?
+> Froth: Yes, sir, if you please.
+> Escalus: I see. (To Pompey) What's your job, sir?
+> Pompey: Barman. A poor widow's barman.
+> Escalus: What's your mistress called?
+> Pompey: Mistress Overdone.
+> Escalus: Has she had more than one husband?
+> Pompey: Nine, sir. The last one was Overdone.
+@ 84-90
+> Escalus: Nine! Come here, Master Froth. I don't want you to spend your time with barmen, Master Froth. They'll drain you, and you'll get them hanged. Off you go, and don't let me hear about you again.
+> Froth: Thank you, your worship. As for me, I never go into a bar without being drawn into it.
+> Escalus: Well, that's enough, Master Froth. Goodbye.
+> Froth goes.
+> Escalus: Come here, Master Barman. What's your name, Master Barman?
+> Pompey: Pompey.
+> Escalus: What else?
+> Pompey: Bum, sir.
+> Escalus: Well, your bum's certainly the biggest thing about you. So in the most disgusting way, you're Pompey the Great. Pompey, you're a bit of a pimp, whatever you say about being a barman, aren't you? Come on, tell me the truth. It'll be better for you.
+@ 91-97
+> Pompey: Really, sir, I'm a poor man who's trying to live.
+> Escalus: How do you want to live, Pompey? By being a pimp? What do you think of that job, Pompey? Is it allowed by law?
+> Pompey: If the law would allow it, sir.
+> Escalus: But the law won't allow it, Pompey. And it's not going to be allowed in Vienna.
+> Pompey: Is your worship going to have all the young people in the city neutered?
+> Escalus: No, Pompey.
+> Pompey: Then really, sir, in my poor opinion, they'll do it. If your worship can deal with the whores and the men who go to them, you needn't worry about the pimps.
+@ 98-100
+> Escalus: There are some fine new rules starting, I can tell you. It's just heads off, and hanging.
+> Pompey: If you chop and hang everybody who does that, just for ten years, you'll be glad to put in an order for more heads. If this law lasts for ten years in Vienna, I'll be able to rent the best house in it for threepence a room. If you live to see it happen, say that Pompey told you so.
+> Escalus: Thank you, good Pompey. And to pay you back for telling my fortune, listen to this. I advise you not to let me find you here again, for any reason at all. No, not even for living where you live. If I do, Pompey, I'll beat you back to your tent, and I'll be a tough Caesar to you. In plain words, Pompey, I'll have you whipped. So goodbye for now, Pompey.
+@ 101
+> Pompey: Thank you for your good advice, your worship. (To himself) But I'll follow it if I feel like it, and if my luck lets me. Whip me? No, no. Let the cart driver whip his old horse. You can't whip a brave heart out of his trade.
+> He goes.
+@ 102-110
+> Escalus: Come here, Master Elbow. Come here, Master Constable. How long have you been a constable?
+> Elbow: Seven and a half years, sir.
+> Escalus: You're so good at it that I thought you'd been doing it for some time. Seven years altogether, you say?
+> Elbow: And a half, sir.
+> Escalus: Oh dear, it's been hard work for you. They're not being fair, giving it to you so often. Aren't there enough men in your area who could do it?
+> Elbow: Well, sir, there aren't many with any brains for it. When they get chosen, they're glad to pay me to do it for them. I do it for a bit of money, and I put up with it all.
+> Escalus: Bring me the names of six or seven of the best men in your parish.
+> Elbow: To your worship's house, sir?
+> Escalus: To my house. Goodbye.
+> Elbow goes.
+> Escalus: What time do you think it is?
+@ 111-116
+> Justice: Eleven, sir.
+> Escalus: Please come home and have dinner with me.
+> Justice: Thank you very much.
+> Escalus: I'm so sad about Claudio dying. But there's nothing that we can do.
+> Justice: Lord Angelo's strict.
+> Escalus: He's got to be. Being kind isn't always as kind as it looks. If you let somebody off, you're growing more trouble. But still... Poor Claudio! There's nothing that we can do. Come on, sir.
+> They go.
+== 2.2
+WHERE|b|Another room in the same.
+WHO|Angelo. And Isabella, with Lucio pushing her from behind.
+WANT|Isabella wants her brother to live.
+BEFORE|He's going to die tomorrow morning.
+@ 0-10
+> The Provost comes in with a servant.
+> Servant: He's listening to a case. He'll come straight away. I'll tell him that you're here.
+> Provost: Please do.
+> The servant goes.
+> Provost: I'll find out what he wants. Maybe he'll go soft. Oh dear, that poor boy, it's as if he only did it in a dream! All sorts of people do it, and people of all ages, and he's got to die for it!
+> Angelo comes in.
+> Angelo: Well, what is it, Provost?
+> Provost: Do you want Claudio to die tomorrow?
+> Angelo: Didn't I tell you yes? Haven't you got your orders? Why are you asking again?
+> Provost: I didn't want to be too hasty. Please correct me if I'm wrong. But I've known a judge be sorry about it, after the man was dead.
+> Angelo: That's my business. You do your job, or give it up. We can easily manage without you.
+> Provost: I beg your honor's pardon. What should we do with Juliet, sir? She's in pain. Her baby's nearly here.
+> Angelo: Put her somewhere more suitable, and be quick.
+@ 11-15
+> The servant comes back.
+> Servant: The sister of the man who's going to be executed is here, and she'd like to see you.
+> Angelo: Has he got a sister?
+> Provost: Yes, my good lord. She's a very good girl, and she's going to be a nun soon, if she isn't one already.
+> Angelo: Well, let her in.
+> The servant goes.
+> Angelo: See that this loose woman's taken away. Give her what she needs, but nothing fancy. I'll send an order for it.
+@ 16-22
+> Isabella comes in with Lucio.
+> Provost: God save your honor! (He starts to go)
+> Angelo: Stay for a minute. (To Isabella) Welcome. What would you like?
+> Isabella: I've come to ask your honor for something, and I'm very sad about it. Please listen to me.
+> Angelo: Well, what is it?
+> Isabella: There's a sin that I hate more than any other. I want it to be punished more than any other. I don't want to speak up for it, but I've got to. I shouldn't speak up for it, but I'm fighting with myself, between wanting to and not wanting to.
+> Angelo: Well, what's it about?
+@ 23-26
+> Isabella: My brother's been sentenced to death. Please, let it be the crime that dies, and not my brother.
+> Provost: (to himself) May heaven help you to move him!
+> Angelo: Punish the crime, and not the man who did it? Every crime's been punished already, before anybody does it. I'd be no use at all in this job if I told off the crimes in the law book, and let the people go.
+> Isabella: Oh, it's a fair law, and a hard one! I had a brother, then. Heaven keep your honor safe!
+@ 27-33
+> Lucio: (to Isabella, quietly) Don't give up like that! Go back to him, and beg him. Kneel down, and hang on to his robe. You're too cold. If you wanted a pin, you couldn't ask for it more politely. Go on, go to him!
+> Isabella: Does he have to die?
+> Angelo: Yes, girl. There's nothing that you can do.
+> Isabella: Yes, there is. I think that you could forgive him, and nobody in heaven or on earth would be sorry about it.
+> Angelo: I'm not going to.
+> Isabella: But could you, if you wanted to?
+> Angelo: Look, if I won't do it, then I can't do it.
+@ 34-37
+> Isabella: But could you do it, and not do the world any harm, if you felt as sorry for him as I do?
+> Angelo: He's been sentenced. It's too late.
+> Lucio: (to Isabella, quietly) You're too cold.
+> Isabella: Too late? No, it isn't. When I say a word, I can take it back again. Believe me, nothing that great people wear, not the king's crown, or the governor's sword, or the general's stick, or the judge's robe, looks half as good on them as mercy does. If he'd been you, and you'd been him, you'd have slipped like he did. But he wouldn't have been as hard as you are.
+@ 38-42
+> Angelo: Please go.
+> Isabella: I wish to heaven that I had your power, and you were Isabel! Would it be like this then? No. I'd tell you what it's like to be a judge, and what it's like to be a prisoner.
+> Lucio: (to Isabella, quietly) Yes, get to him. That's the way.
+> Angelo: Your brother's lost his life to the law, and you're wasting your words.
+> Isabella: Oh, no, no! Everybody who ever lived had lost their soul once. And God could easily have punished us, and He found a way to save us. How would it be if He, who's the highest judge of all, judged you just as you are? Oh, think about that. And then mercy will breathe through your lips, and you'll be like a new man.
+@ 43-45
+> Angelo: You'll have to accept it, my girl. It's the law that's sentenced your brother, and not me. If he was my cousin, or my brother, or my son, it'd be just the same. He's got to die tomorrow.
+> Isabella: Tomorrow! Oh, that's so soon! Don't kill him, don't kill him! He isn't ready to die. Even when we're cooking, we wait until a bird's ready before we kill it. Are we going to take less care about what we send to heaven than about what we put in our own fat stomachs? Good, good my lord, think about it. Who's ever died for this before? Lots of people have done it.
+> Lucio: (to Isabella, quietly) Yes, well said.
+@ 46-47
+> Angelo: The law wasn't dead. It was only asleep. All those people wouldn't have dared to do it, if the first one who broke the law had paid for it. Now it's awake, and it sees what people do. It's like a fortune teller looking into a crystal ball. It can see the crimes that are coming, the new ones, or the ones that'll grow because we've been careless. And now they won't be able to breed any more. They'll be finished before they're born.
+> Isabella: But show some pity.
+@ 48-50
+> Angelo: I'm showing the most pity when I'm being fair. I'm feeling sorry for people that I don't know. If I let this go, it'd hurt them later. And I'm doing the right thing for him. He'll pay for one wicked thing, and he won't live to do another. Be content. Your brother dies tomorrow. You've got to accept it.
+> Isabella: So you've got to be the first one to give this sentence, and he's got to be the first one to suffer it. Oh, it's wonderful to have a giant's strength. But it's cruel to use it like a giant.
+> Lucio: (to Isabella, quietly) That's well said.
+@ 51-53
+> Isabella: If great men could thunder like the god Jove, Jove would never get any peace. Every silly little officer would use his sky for thundering. Nothing but thunder! Merciful heaven, you use your sharp, burning lightning to split the hard old knotty oak, and not the soft little myrtle bush. But man, proud man, dressed up in a little bit of power that won't last, forgets the one thing that he should be sure of, that he's as easy to break as glass. He's like an angry ape. He does such crazy tricks in front of high heaven that the angels cry. And if they were made like us, they'd all laugh themselves to death.
+> Lucio: (to Isabella, quietly) Oh, go on, go on, girl! He's going to give in. He's coming round, I can see it.
+> Provost: (to himself) Please, heaven, let her win him!
+@ 54-59
+> Isabella: We can't weigh other people by ourselves. Great men can joke about saints, and it's clever when they do it. When little people do it, it's a dirty insult.
+> Lucio: You're right, girl. More of that.
+> Isabella: When a captain says it, he's only angry. When a soldier says it, he's swearing at God.
+> Lucio: (to Isabella, quietly) How do you know about that? Go on.
+> Angelo: Why are you telling me these things?
+> Isabella: Because people in power make mistakes like everybody else, but they've got a kind of medicine that grows a skin over the top of them. Go to your own heart. Knock there, and ask it if it knows about anything like my brother's crime. If it admits that it's got the same natural weakness, don't let it even think a word against my brother's life.
+@ 60-66
+> Angelo: (to himself) She's talking such good sense that it's making my own senses stir. (To Isabella) Goodbye.
+> Isabella: My good lord, come back.
+> Angelo: I'll think about it. Come again tomorrow.
+> Isabella: Listen how I'm going to bribe you. My good lord, come back.
+> Angelo: What! Bribe me?
+> Isabella: Yes, with presents that heaven will share with you.
+> Lucio: (to Isabella, quietly) You'd have ruined everything, if you'd said anything else.
+@ 67-74
+> Isabella: Not with silly coins of pure gold, or jewels that are worth a lot or nothing, depending on what people fancy. But with honest prayers that'll be up in heaven before the sun rises. They'll be prayers from pure souls, from girls who go without food, and who've given their minds to nothing that belongs to this world.
+> Angelo: Well, come to me tomorrow.
+> Lucio: (to Isabella, quietly) That's it. That's good. Let's go!
+> Isabella: Heaven keep your honor safe!
+> Angelo: (to himself) Amen to that. Because I'm on my way to a temptation, and prayers are blocking the road.
+> Isabella: What time tomorrow should I come to your lordship?
+> Angelo: Any time before twelve.
+> Isabella: God save your honor!
+> Isabella goes with Lucio and the Provost.
+@ 75:0-11
+> Angelo: From you, and from your goodness! What's this, what's this? Is it her fault, or mine? Who sins more, the one who tempts, or the one who's tempted? Ha! It isn't her. She isn't tempting me. It's me. I'm like dead meat, lying next to a violet in the sun. The same good weather makes the flower sweet, and it makes me rot. Can it be true that a modest woman stirs us up more than a loose one? We've got plenty of waste ground. Do we have to knock down a church, and build our toilets there? Oh, shame, shame, shame!
+@ 75:12-26
+> Angelo: What are you doing, Angelo? What are you? Do you want to do something foul to her, because of the very things that make her good? Oh, let her brother live! Thieves have got a right to steal, when judges steal too. What, do I love her, so that I want to hear her talk again, and feast my eyes on her? What am I dreaming about? Oh, you clever devil, you're catching a saint, and you're putting saints on your hook! The most dangerous temptation's the one that pushes us to do wrong because we love what's good. No whore, with all her tricks and all her looks, has ever bothered me for a minute. But this good girl's beaten me completely. Until now, when men were in love, I used to smile, and wonder how it happened.
+> He goes.
+== 2.3
+WHERE|c|A room in a prison.
+WHO|The Duke, dressed as a friar. The Provost. And Juliet.
+WANT|The Duke wants to see what's going on.
+BEFORE|Everybody thinks that the Duke's in Poland.
+@ 0-6
+> The Duke, dressed as a friar, and the Provost come in from different sides.
+> Duke: Hello, Provost! I think that's who you are.
+> Provost: I'm the Provost. What would you like, good friar?
+> Duke: My holy order says that I've got to be kind, so I've come to visit the unhappy people in this prison. Please let me see them, like any friar can, and tell me what they've done, so that I can help them in the right way.
+> Provost: I'd do more than that, if you needed it.
+> Juliet comes in.
+> Provost: Look, here comes one of them. She's a lady that I'm looking after. She was young, and she got caught in a storm, and it's spoiled her good name. She's pregnant, and the man who did it's been sentenced to death. He's a young man who's more fit to do it again than to die for it.
+@ 7-12
+> Duke: When's he got to die?
+> Provost: Tomorrow, I think. (To Juliet) I've got somewhere ready for you. Wait for a while, and somebody will take you there.
+> Duke: My dear, are you sorry for the sin that you're carrying?
+> Juliet: I am, and I'm putting up with the shame as patiently as I can.
+> Duke: I'll teach you how to question your conscience, and test whether you're really sorry, or only pretending.
+> Juliet: I'd like to learn.
+@ 13-18
+> Duke: Do you love the man who did you wrong?
+> Juliet: Yes, as much as I love the woman who did him wrong.
+> Duke: So you both wanted to do this wicked thing?
+> Juliet: Both of us.
+> Duke: Then your sin was worse than his.
+> Juliet: I admit it, and I'm sorry for it, father.
+@ 19-23
+> Duke: That's how it should be, daughter. But maybe you're only sorry because the sin's made you ashamed. That's being sorry for ourselves, and not for heaven. It shows that we aren't staying good because we love heaven, but because we're scared...
+> Juliet: I'm sorry because it was wrong, and I'm glad to take the shame.
+> Duke: Stay like that. Your partner's got to die tomorrow, I hear, and I'm going to talk to him. God bless you!
+> He goes.
+> Juliet: Got to die tomorrow! Oh, what a cruel love, that lets me live, when the only comfort in my life is a dying horror!
+> Provost: It's a pity about him.
+> They go.
+== 2.4
+WHERE|b|A room in Angelo’s house.
+WHO|Angelo and Isabella, alone.
+WANT|He wants her. She wants her brother's life.
+BEFORE|He told her to come back this morning.
+@ 0-1
+> Angelo comes in.
+> Angelo: When I try to pray and think, I think about one thing and pray about another. Heaven gets my empty words, and my mind isn't listening to my tongue. It's stuck on Isabel. God's in my mouth, as if I was only chewing his name, and in my heart there's this strong, growing, wicked idea. Government, that I've studied so hard, is like a good book that you've read too often. It's turned dry and boring. Yes, and I'm so proud of being serious (don't let anybody hear me say it), and I'd be glad to swap it for a silly feather that blows about in the wind. Oh, high position, oh, grand looks, how often your clothes and your cover scare the fools, and fool the wise ones too! Blood, you're only blood. If we write "good angel" on the devil's horn, it's still a horn.
+@ 2-5
+> A servant comes in.
+> Angelo: Yes? Who's there?
+> Servant: A nun called Isabel would like to see you.
+> Angelo: Show her the way.
+> The servant goes.
+> Angelo: Oh, heavens! Why's all my blood rushing to my heart like this, so that my heart can't work, and there's no strength left in the rest of me? It's like when somebody faints, and a silly crowd all comes to help him, and they take away the air that he needs. It's like people who love their king, and leave their work, and push up close to him, being foolish and polite, until their love feels like an insult.
+@ 6-14
+> Isabella comes in.
+> Angelo: Hello, my girl.
+> Isabella: I've come to know your pleasure.
+> Angelo: I'd be much more pleased if you knew it, and didn't have to ask me. Your brother can't live.
+> Isabella: So that's it. Heaven keep your honor safe!
+> Angelo: But he can live for a bit. Maybe as long as you or I. But he's got to die.
+> Isabella: Because of your sentence?
+> Angelo: Yes.
+> Isabella: When, please? However long he's got, I want him to have time to get his soul ready.
+@ 15-18
+> Angelo: Ha! These filthy sins! It'd be just as good to forgive a man who steals somebody that's already been made, by killing him, as to let people off when they have their dirty fun, and stamp out copies of God's picture where they aren't allowed to. It's just as easy to take away a real life as it is to put metal in the wrong place, and make a false one.
+> Isabella: That's how it's written in heaven, but not on earth.
+> Angelo: Is that what you think? Then I've got a hard question for you. Which would you like better? The fair law can take your brother's life now. Or you can save him by giving up your body to the same sweet dirtiness as the girl that he spoiled.
+> Isabella: Sir, believe me, I'd rather give up my body than my soul.
+@ 19-24
+> Angelo: I'm not talking about your soul. If we're forced to sin, they count it, but they don't charge us for it.
+> Isabella: What do you mean?
+> Angelo: No, I won't promise that. I can argue against what I've just said. Answer this. I'm the voice of the written law, and I'm sentencing your brother to death. Couldn't it be kind to do something sinful, to save your brother's life?
+> Isabella: If you want to do it, I'll take the danger on my own soul. It wouldn't be a sin at all. It'd be kindness.
+> Angelo: If you wanted to do it, and take the danger on your soul, the sin and the kindness would weigh the same.
+> Isabella: If it's a sin to beg for his life, let heaven make me carry it! And if it's a sin for you to say yes, I'll pray every morning that it's added to my faults, and not to yours.
+@ 25-30
+> Angelo: No, listen to me. You're not following what I mean. Either you don't understand, or you're cleverly pretending not to, and that isn't good.
+> Isabella: Let me not understand, and be no good at anything, except knowing that I'm no better than that.
+> Angelo: That's how wisdom likes to shine, by running itself down. It's like those black masks that tell you there's a beautiful face underneath, ten times louder than if you could see it. But listen. I want you to understand me, so I'll put it more plainly. Your brother's got to die.
+> Isabella: Yes.
+> Angelo: And it's clear that what he's done has got to be paid for, by law, with that punishment.
+> Isabella: That's true.
+@ 31-32
+> Angelo: Let's say that there's no other way to save his life. I'm not agreeing to this one, or to any other. We're only talking. Let's say that you, his sister, found out that somebody wanted you. And he was a man that the judge listened to, or he was powerful himself, and he could get your brother out of the chains of the law. And there was nothing on earth that could save him, except that you gave the treasure of your body to this man, or else let your brother suffer. What would you do?
+> Isabella: As much for my poor brother as I'd do for myself. And if I was going to be killed, I'd wear the cuts from sharp whips like rubies. I'd take off my clothes and go to death like a bed that I'd been sick with longing for, before I'd give up my body to shame.
+@ 33-38
+> Angelo: Then your brother's got to die.
+> Isabella: And that'd be the cheaper way. It'd be better for a brother to die once, than for a sister to save him, and die for ever.
+> Angelo: Then aren't you as cruel as the sentence that you've been so rude about?
+> Isabella: A shameful price and a free pardon come from two different families. A lawful mercy isn't any relation to a dirty deal.
+> Angelo: Just now you seemed to be saying that the law was a bully. You made it sound as if your brother's slip was more of a joke than a sin.
+> Isabella: Oh, forgive me, my lord. When we want something, we often don't say what we mean. I hate what he did, and I make excuses for it, because I love him so much.
+@ 39-44
+> Angelo: We're all weak.
+> Isabella: If we weren't, let my brother die. If he's got nobody with him, and he's the only one who's got this weakness.
+> Angelo: No, women are weak too.
+> Isabella: Yes, like the mirrors that they look at themselves in. They're as easy to break as they are to make faces in. Women! Heaven help them! Men spoil what God made, when they take advantage of us. No, call us ten times weak. We're as soft as our skins, and we believe whatever gets printed on us.
+> Angelo: I agree. And you've said it yourself about your own sex. I don't suppose that any of us was made so strong that we can't be shaken. So let me be bold. I'm going to hold you to your words. Be what you are, and that's a woman. If you're more than that, you're not one. If you are one, and everything about the way you look says that you are, then show it now, and put on the uniform that you were meant to wear.
+> Isabella: I've only got one way of talking. My good lord, please talk like you did before.
+@ 45-50
+> Angelo: Understand me plainly. I love you.
+> Isabella: My brother loved Juliet, and you tell me that he's got to die for it.
+> Angelo: He won't, Isabel, if you give me love.
+> Isabella: I know that a good man like you is allowed to pretend. You're making yourself seem a bit dirtier than you are, to test people.
+> Angelo: Believe me, on my honor, I mean what I say.
+> Isabella: Ha! That's not much honor to believe in, and it's a very wicked thing to mean! It's all show, all show! I'll tell everybody about you, Angelo. You watch! Sign a pardon for my brother right now, or I'll shout as loudly as I can, and tell the whole world what sort of man you are.
+@ 51:0-5
+> Angelo: Who's going to believe you, Isabel? My name hasn't got a mark on it. I've lived a strict life. I'll say that it isn't true, and I've got a high place in the state. It'll all weigh so much more than what you say, that you'll choke on your own story, and it'll stink of lies. I've started now.
+@ 51:6-16
+> Angelo: I'm letting my wild side run. Fit in with what I want. Forget your shyness, and your blushes that waste time, and send away the very thing that they're asking for. Save your brother by giving your body to me. If you don't, he won't only die. Because you're so unkind, I'll have him tortured, slowly, until he's dead. Give me your answer tomorrow. Or by this feeling that's got hold of me now, I'll be cruel to him. And as for you, say whatever you like. My lie weighs more than your truth.
+> He goes.
+@ 52
+> Isabella: Who can I complain to? If I told people, who'd believe me? Oh, dangerous mouths, with the same tongue in them that can say guilty or not guilty! They make the law bow down to what they want. They put right and wrong on the same hook, and pull them wherever they feel like it. I'll go to my brother. His blood made him do wrong, but he's got such an honorable mind that if he had twenty heads to lay down on twenty blocks, he'd give them all, before he'd let his sister lower her body to something so disgusting. So, Isabel, live pure. And brother, die. Our purity's worth more than our brother. But I'll tell him what Angelo wants, and get his mind ready for death, so that his soul can rest.
+> She goes.

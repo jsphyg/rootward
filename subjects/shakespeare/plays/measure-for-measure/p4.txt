@@ -1,0 +1,299 @@
+== 4.1
+WHERE|c|The moated grange at St. Luke’s.
+WHO|Mariana, who was going to marry Angelo. Isabella. And the Duke, dressed as a friar.
+WANT|The Duke wants Mariana to go to Angelo in Isabella's place.
+BEFORE|Isabella's been to Angelo, and said yes.
+@ 0-5
+> Mariana comes in, with a boy. The boy sings.
+> Boy: Take those lips away. They lied so sweetly. And take those eyes away, that are like the sunrise, so bright that they fool the morning. But bring me back my kisses. They were the seals on your love, and they didn't mean anything.
+> Mariana: Stop singing, and hurry away. Here comes a man who comforts me. His advice has often quieted my noisy sadness.
+> The boy goes. The Duke comes in, dressed as a friar.
+> Mariana: I beg your pardon, sir. I wish that you hadn't found me listening to music. Let me explain, and please believe me. It didn't make me any happier, but it was good for my sadness.
+@ 6-10
+> Duke: That's good. Though music's often got a sort of magic that makes bad things seem good, and pushes good people into harm. Please tell me, has anybody asked for me here today? I promised to meet somebody at about this time.
+> Mariana: Nobody's asked for you. I've been sitting here all day.
+> Isabella comes in.
+> Duke: I do believe you. And now's the time. I'm going to ask you to leave us for a bit. Maybe I'll call you back soon, for something that'll be good for you.
+> Mariana: I'm always grateful to you.
+> She goes.
+@ 11-16
+> Duke: It's very good to see you. Welcome. What's the news from this good deputy?
+> Isabella: He's got a garden with a brick wall round it, and there's a vineyard on the west side. There's a wooden gate into the vineyard, and this bigger key opens it. This other one opens a little door from the vineyard into the garden. I've promised to go to him there, in the dead of night.
+> Duke: But will you be able to find the way?
+> Isabella: I've been very careful to remember it. He showed me the way twice, whispering, and looking very guilty about it, and pointing everything out.
+> Duke: Have you agreed on any other signs that she's got to know about?
+> Isabella: No, none, only that we'll meet in the dark. And I've told him that I can only stay for a very short time. I've said that a servant's coming with me, who'll be waiting, and thinks that I've come about my brother.
+@ 17-24
+> Duke: You've done that well. I haven't told Mariana a word about this yet. Hello, in there! Come out!
+> Mariana comes back.
+> Duke: Please meet this young lady. She's come to do you good.
+> Isabella: I'd like to.
+> Duke: Do you believe that I care about you?
+> Mariana: Good friar, I know that you do. You've shown me.
+> Duke: Then take this friend of yours by the hand. She's got a story to tell you. I'll wait until you're ready. But hurry. It's going to be a damp night, and it's coming on.
+> Mariana: Would you like to walk over there?
+> Mariana goes with Isabella.
+@ 25-27
+> Duke: Oh, high places, and great people! Millions of lying eyes are stuck on you. There are books full of gossip about you, and it runs about like dogs on the wrong scent, barking at everything you do. A thousand clever people make you the father of their silly dreams, and twist you to fit what they fancy.
+> Mariana comes back with Isabella.
+> Duke: Welcome. What have you decided?
+@ 28-32
+> Isabella: She'll do it, father, if you think that she should.
+> Duke: I don't only agree. I'm begging you to.
+> Isabella: You don't have to say much. When you leave him, just say, softly and quietly, "Now remember my brother."
+> Mariana: Don't worry about me.
+> Duke: And don't you worry either, gentle daughter. He's your husband, because he promised. It isn't a sin to bring you together like this. You've got a right to him, and that makes the trick look better. Come on, let's go. We've got corn to harvest, and we haven't even planted it yet.
+> They go.
+== 4.2
+WHERE|c|A room in the prison.
+WHO|The Provost, who's a kind man with a horrible job. Pompey, who's getting a new one. The hangman. And the Duke.
+WANT|The Duke's waiting for Claudio's pardon.
+BEFORE|It's the middle of the night. Mariana's been to Angelo.
+@ 0-8
+> The Provost comes in with Pompey.
+> Provost: Come here, you. Can you cut off a man's head?
+> Pompey: If he isn't married, sir, I can. But if he's a married man, he's his wife's head, and I could never cut off a woman's head.
+> Provost: Come on, sir, stop joking, and give me a straight answer. Claudio and Barnardine are going to die tomorrow morning. We've got a hangman here in our prison, and he needs somebody to help him. If you'll do it, it'll get you out of your chains. If you won't, you'll do all your time in prison, and you'll get a cruel whipping before you leave, because everybody knows that you've been a pimp.
+> Pompey: Sir, I've been a pimp against the law for longer than I can remember. But I don't mind being a hangman inside the law. I'd be glad to have some lessons from my partner.
+> Provost: Hey, Abhorson! Where's Abhorson?
+> Abhorson comes in.
+> Abhorson: Did you call me, sir?
+> Provost: This man here's going to help you with your execution tomorrow. If you like him, make a deal with him by the year, and let him live here with you. If you don't, use him just this once, and send him away. He can't say that he's too good for you. He's been a pimp.
+@ 9-16
+> Abhorson: A pimp, sir? Shame on him! He'll give our craft a bad name.
+> Provost: Get on with you, sir. You both weigh the same. A feather would tip the scale.
+> He goes.
+> Pompey: Please, sir, do me a favor. And you've got a good face, sir, except that you look like a hangman. Do you say, sir, that your job's a craft?
+> Abhorson: Yes, sir, a craft.
+> Pompey: Painting's a craft, sir, so I've heard. And whores belong to my line of work, sir, and they use paint, so that proves that my job's a craft. But what craft there is in hanging people, I can't imagine, even if you hang me.
+> Abhorson: Sir, it's a craft.
+> Pompey: Can you prove it?
+> Abhorson: Every honest man's clothes fit your thief. If they're too small for the thief, the honest man thinks that they're big enough. If they're too big for the thief, the thief thinks that they're small enough. So every honest man's clothes fit your thief.
+@ 17-22
+> The Provost comes back.
+> Provost: Have you agreed?
+> Pompey: Sir, I'll work for him. I can see that hangmen are more sorry than pimps are. They ask people to forgive them more often.
+> Provost: You there, get your block and your axe ready for four o'clock tomorrow.
+> Abhorson: Come on, pimp. I'll teach you my trade. Follow me.
+> Pompey: I really want to learn, sir. And I hope that if you ever need me for your own turn, you'll find me quick. Because really, sir, you've been so kind that I owe you a good turn.
+@ 23-27
+> Provost: Call Barnardine and Claudio here.
+> Pompey goes with Abhorson.
+> Provost: I'm sorry for one of them. I'm not a bit sorry for the other one. He's a murderer, and I wouldn't be if he was my brother.
+> Claudio comes in.
+> Provost: Look, Claudio, here's the order for your death. It's midnight now, and by eight tomorrow you'll be living for ever. Where's Barnardine?
+> Claudio: He's as fast asleep as an honest workman, when he's tired and stiff from traveling. He won't wake up.
+> Provost: Who can do anything with him? Well, go and get ready.
+> There's knocking outside.
+> Provost: But listen, what's that noise? Heaven comfort you!
+> Claudio goes.
+> Provost: I'm coming! I hope that it's some pardon, or some more time, for poor kind Claudio.
+@ 28-37
+> The Duke comes in, dressed as a friar.
+> Provost: Welcome, father.
+> Duke: May the best and healthiest spirits of the night be all round you, good Provost! Who's been here just now?
+> Provost: Nobody, since the evening bell.
+> Duke: Not Isabel?
+> Provost: No.
+> Duke: Then they'll be here before long.
+> Provost: Is there any good news for Claudio?
+> Duke: There's some hope.
+> Provost: He's a hard man, this deputy.
+@ 38-43
+> Duke: No, no. He lives just as straight as he judges. He goes without, like a holy man, and he keeps down the thing in himself that he uses his power to keep down in others. If he had a spot of what he's punishing, then he'd be cruel. But he hasn't, so he's fair.
+> There's knocking outside.
+> Duke: Now they've come.
+> The Provost goes.
+> Duke: This is a kind man. A hard jailer isn't often a friend to people.
+> There's more knocking.
+> Duke: What's all that noise? Somebody's in a great hurry, if he's hurting the poor door that badly.
+> The Provost comes back.
+> Provost: He'll have to stay there until the officer gets up to let him in. They've called him.
+> Duke: Haven't you had an order to stop it? Has Claudio still got to die tomorrow?
+> Provost: No, sir, nothing.
+> Duke: It's nearly dawn, Provost, but you'll hear something before morning.
+@ 44-49
+> Provost: Maybe you know something. But I don't think that there'll be any order to stop. It's never happened before. And Lord Angelo's said the opposite, in front of everybody, sitting in the judge's own chair.
+> A messenger comes in.
+> Provost: This is his lordship's man.
+> Duke: And here comes Claudio's pardon.
+> Messenger: (giving him a paper) My lord's sent you this note. And he's told me to tell you not to change the smallest thing in it, not the time, or what it says, or anything else. Good morning. I think that it's almost day.
+> Provost: I'll do what he says.
+> The messenger goes.
+@ 50-53
+> Duke: (to himself) This is his pardon. It's been paid for with the same sin that the man who's giving it has done. When people in power do something wrong, it's quickly forgiven. When it's wickedness that's being kind, its kindness stretches so far that it makes friends with the man who did wrong, because it likes what he did. (To the Provost) Now, sir, what's the news?
+> Provost: I told you. I suppose that Lord Angelo thinks I'm being lazy. He's giving me a push, and he doesn't usually. It's strange. He's never done it before.
+> Duke: Please, let's hear it.
+> Provost: (reading) "Whatever anybody tells you, have Claudio executed by four o'clock, and Barnardine in the afternoon. So that I can be sure of it, send me Claudio's head by five. Do it properly, and remember that more depends on this than I can tell you yet. So don't fail to do your job, or you'll answer for it with your life." What do you say to that, sir?
+@ 54-61
+> Duke: Who's this Barnardine, who's being executed in the afternoon?
+> Provost: He was born in Bohemia, but he grew up here. He's been in prison for nine years.
+> Duke: Why didn't the Duke let him go, or else execute him, before he went away? I've heard that's what he always did.
+> Provost: His friends kept on getting him more time. And really, until Lord Angelo took over, nobody had proved for certain what he'd done.
+> Duke: And is it clear now?
+> Provost: Completely clear, and he doesn't say that he didn't.
+> Duke: Has he been sorry, in prison? How does he seem to feel about it?
+> Provost: He isn't any more scared of death than of being asleep and drunk. He doesn't care, or worry, or mind about what's happened, or what's happening, or what's coming. He doesn't feel that he's going to die, and he's terribly bound to.
+@ 62-64
+> Duke: He needs somebody to talk to him.
+> Provost: He won't listen. He's always been free to walk about in the prison. If you gave him leave to escape, he wouldn't. He gets drunk several times a day, when he isn't drunk for several days. We've often woken him up, as if we were taking him to be executed, and shown him a piece of paper that looked like the order. It didn't bother him at all.
+> Duke: I'll say more about him soon. Provost, I can see that you're honest and loyal. It's written on your face. If I'm reading it wrong, my old skill's letting me down. But I'm so sure that I'm going to take a risk. You've got an order to execute Claudio. Well, he hasn't broken the law any more than Angelo has, who sentenced him. To prove it to you, I only need four days. And for that, you've got to do me a favor straight away, and it's a dangerous one.
+@ 65-70
+> Provost: Please, sir, what is it?
+> Duke: Put off killing him.
+> Provost: Oh dear, how can I? They've told me the time, and I've had a strict order to take his head to Angelo, or I'll be punished. If I change the smallest thing, I could end up like Claudio.
+> Duke: I promise you by my holy order that you'll be safe, if you follow what I say. Have this Barnardine executed this morning, and take his head to Angelo.
+> Provost: Angelo's seen both of them. He'll know the face.
+> Duke: Oh, death's very good at changing faces, and you can help it. Shave the head, and tie up the beard. Say that he was sorry, and he wanted to be shaved before he died. You know that people often do. If anything happens to you because of this, except thanks and good luck, I swear by my saint that I'll defend you with my life.
+@ 71-76
+> Provost: I'm sorry, good father. It's against my oath.
+> Duke: Did you swear to the Duke, or to the deputy?
+> Provost: To him, and to anybody who stands in for him.
+> Duke: Will you think that you haven't done anything wrong, if the Duke says that you were right?
+> Provost: But how likely is that?
+> Duke: It isn't likely. It's certain. But I can see that you're scared. My robe, and my honesty, and my arguments can't move you easily. So I'll go further than I meant to, and get rid of all your fears. Look, sir, here's the Duke's handwriting, and his seal. I'm sure that you know the writing, and you've seen the ring before.
+@ 77-78
+> Provost: I know them both.
+> Duke: This says that the Duke's coming back. You can read it all in a minute, when you like. You'll see that he's going to be here in the next two days. Angelo doesn't know. He's getting some strange letters this very day. Perhaps they say that the Duke's dead, or perhaps that he's become a monk. But it happens that none of them say what's written here. Look, the morning star's telling the shepherds to get up. Don't be amazed at how it can all be true. Hard things are easy when you understand them. Call your hangman, and off with Barnardine's head. I'll hear his confession straight away, and get him ready for a better place. You're still amazed. But this'll make you quite sure. Come on. It's nearly light.
+> They go.
+== 4.3
+WHERE|c|Another room in the same.
+WHO|Pompey, in his new job. Barnardine, who doesn't feel like dying today. The Duke, and Isabella.
+WANT|They need a head to send to Angelo.
+BEFORE|Angelo broke his promise. He wants Claudio's head by five.
+@ 0-1
+> Pompey comes in.
+> Pompey: I know as many people in here as I did in our house. You'd think that it was Mistress Overdone's own place, because so many of her old customers are here. First, there's young Mr. Rash. He's in for a hundred and ninety-seven pounds' worth of brown paper and old ginger that he had to borrow, and he got about three pounds for it. Nobody was buying ginger just then. All the old women had died. Then there's a Mr. Dance-About. Mr. Thick-Velvet the tailor sued him for four suits of peach-colored satin, and now he's impeached as a beggar. Then we've got young Dizzy, and young Mr. Big-Promise, and Mr. Copper-Spur, and Mr. Starve-Servant, the one with the sword and the dagger, and young Lose-His-Money, who killed fat Pudding, and Mr. Straight-On, who fought with lances, and brave Mr. Shoelace, the great traveler, and wild Half-Pint, who stabbed Beer-Pot, and I think forty more. They were all very busy in our trade, and now they're shouting out of the windows, "Spare some change, for the Lord's sake!"
+@ 2-10
+> Abhorson comes in.
+> Abhorson: You there, bring Barnardine here.
+> Pompey: Mr. Barnardine! You've got to get up and be hanged, Mr. Barnardine!
+> Abhorson: Hey, Barnardine!
+> Barnardine: (from inside) A pox on your throats! Who's making that noise? Who are you?
+> Pompey: Your friends, sir. It's the hangman. Would you be so kind, sir, as to get up and be put to death?
+> Barnardine: (from inside) Go away, you crook, go away! I'm sleepy.
+> Abhorson: Tell him that he's got to wake up, and quickly too.
+> Pompey: Please, Mr. Barnardine, stay awake until you've been executed, and go to sleep afterward.
+@ 11-20
+> Abhorson: Go in, and get him out.
+> Pompey: He's coming, sir, he's coming. I can hear his straw rustling.
+> Abhorson: Is the axe on the block, you?
+> Pompey: Quite ready, sir.
+> Barnardine comes in.
+> Barnardine: Hello, Abhorson. What's the news?
+> Abhorson: Well, sir, I'd like you to get on with your prayers, because look, the order's come.
+> Barnardine: You crook, I've been drinking all night. I'm not ready for it.
+> Pompey: Oh, that's even better, sir. If a man drinks all night, and he's hanged early in the morning, he can sleep all the better the next day.
+> Abhorson: Look, sir, here comes your holy father. Do you think that we're joking now?
+@ 21-28
+> The Duke comes in, dressed as a friar.
+> Duke: Sir, I heard how soon you've got to leave us, and I felt that I should come and advise you, and comfort you, and pray with you.
+> Barnardine: Friar, not me. I've been drinking hard all night, and I'm going to have more time to get ready, or they'll have to beat my brains out with sticks. I'm not agreeing to die today, and that's certain.
+> Duke: Oh, sir, you've got to. So I beg you, think about the journey that you're going on.
+> Barnardine: I swear that I'm not going to die today, whatever anybody says.
+> Duke: But listen...
+> Barnardine: Not a word. If you've got anything to say to me, come to my cell. I'm not coming out of it today.
+> He goes.
+> Duke: He isn't fit to live or die. What a heart of stone! Go after him, men. Bring him to the block.
+> Abhorson goes with Pompey.
+@ 29-32
+> The Provost comes in.
+> Provost: Well, sir, how's the prisoner?
+> Duke: He isn't ready. He isn't fit to die. If we sent him off while he's like that, we'd go to hell for it.
+> Provost: Father, a man called Ragozine died here in the prison this morning, of a cruel fever. He was a famous pirate. He was about as old as Claudio, and his beard and his hair are just the same color. What if we leave this wicked man until he's in a better mood, and send the deputy Ragozine's head? It's more like Claudio's.
+@ 33-36
+> Duke: Oh, that's an accident sent by heaven! Do it at once. It's nearly the time that Angelo said. See to it, and send it, just as he ordered, while I talk this rough man into being willing to die.
+> Provost: I'll do it right away, good father. But Barnardine's got to die this afternoon. And how can we keep Claudio, so that I don't get into trouble, if anybody finds out that he's alive?
+> Duke: Do it like this. Hide them both away in secret cells, Barnardine and Claudio. Before the sun's said good morning twice to the people on the other side of the world, you'll see that you're safe.
+> Provost: I'll do whatever you say, and gladly.
+@ 37-43
+> Duke: Quick, hurry, and send the head to Angelo.
+> The Provost goes.
+> Duke: Now I'll write to Angelo, and the Provost can take the letters. They'll tell him that I'm nearly home, and that I've got important reasons for coming back in public. I'll ask him to meet me at the holy fountain, three miles outside the city. And from there, coolly, one step at a time, and all in the proper way, we'll deal with Angelo.
+> The Provost comes back.
+> Provost: Here's the head. I'll take it myself.
+> Duke: That's right. Come back quickly. I'd like to talk to you about some things that nobody else should hear.
+> Provost: I'll be as fast as I can.
+> He goes.
+> Isabella: (outside) Hello! Peace be here!
+> Duke: That's Isabel's voice. She's come to find out if her brother's pardon's got here yet. But I won't tell her the good news. I'll turn her sadness into heaven's own comfort, when she's least expecting it.
+@ 44-49
+> Isabella comes in.
+> Isabella: Hello! May I come in?
+> Duke: Good morning, my beautiful, good daughter.
+> Isabella: It's a better one, when such a holy man wishes it to me. Has the deputy sent my brother's pardon yet?
+> Duke: He's let him go, Isabel, right out of the world. His head's been cut off, and sent to Angelo.
+> Isabella: No, it isn't true.
+@ 50-54
+> Duke: That's how it is. Be wise, daughter, and be patient, and keep it inside.
+> Isabella: Oh, I'll go to him, and scratch out his eyes!
+> Duke: They won't let you in to see him.
+> Isabella: Poor Claudio! Poor Isabel! Cruel world! Damn Angelo!
+> Duke: That doesn't hurt him, and it doesn't do you any good at all. So stop, and give it to heaven to look after. Listen to me, and you'll find that every word's true. The Duke's coming home tomorrow. No, dry your eyes. Somebody from our monastery hears his confessions, and he's told me. He's already sent word to Escalus and Angelo. They're getting ready to meet him at the city gates, and give him back their power. If you can, walk down the sensible road that I'd like you to walk, and you'll get everything that you want done to this wretch. You'll have the Duke's kindness, and your heart's revenge, and everybody will honor you.
+@ 55-56
+> Isabella: I'll do what you tell me.
+> Duke: Then give this letter to Friar Peter. It's the one that he sent me about the Duke coming back. Say that it's a sign from me, and I want him to come to Mariana's house tonight. I'll tell him all about her case and yours. He'll bring you in front of the Duke, and you can accuse Angelo to his face, right to the heart. As for me, poor man, I've made a holy promise, and I won't be there. Take this letter with you. Tell those bitter tears to leave your eyes, and be light-hearted. If I lead you wrong, never trust my holy order again. Who's here?
+@ 57-61
+> Lucio comes in.
+> Lucio: Good evening. Friar, where's the Provost?
+> Duke: He isn't in, sir.
+> Lucio: Oh, pretty Isabella, it makes my heart go pale to see your eyes so red. You've got to be patient. I'm having to live on bread and water. I don't dare fill my belly, or it'd cost me my head. One good meal, and I'd be at it again. But they say that the Duke will be here tomorrow. I swear, Isabel, I loved your brother. If that crazy old Duke of dark corners had been at home, he'd have lived.
+> Isabella goes.
+> Duke: Sir, the Duke doesn't owe you much for what you say about him. But luckily, it isn't what he's like.
+@ 62-70
+> Lucio: Friar, you don't know the Duke as well as I do. He's a better hunter than you think.
+> Duke: Well, you'll answer for this one day. Goodbye.
+> Lucio: No, wait. I'll walk along with you. I can tell you some fine stories about the Duke.
+> Duke: You've told me too many already, sir, if they're true. If they aren't true, not telling any would've been enough.
+> Lucio: I was up in front of him once, for getting a girl pregnant.
+> Duke: And did you?
+> Lucio: Yes, of course I did. But I had to swear that I didn't, or they'd have married me to the rotten old fruit.
+> Duke: Sir, you're better company than you are honest. Goodbye.
+> Lucio: I swear, I'll go with you to the end of the lane. If dirty talk upsets you, we won't have much of it. No, friar, I'm a sort of burr. I stick.
+> They go.
+== 4.4
+WHERE|b|A room in Angelo’s house.
+WHO|Angelo and Escalus.
+WANT|Angelo doesn't want anybody to talk.
+BEFORE|The Duke's been sending some very odd letters.
+@ 0-7
+> Angelo comes in with Escalus.
+> Escalus: Every letter that he writes says the opposite of the last one.
+> Angelo: They're all over the place. The things he does look a lot like madness. Let's pray to heaven that his mind hasn't gone! And why do we have to meet him at the gates, and give him back our power there?
+> Escalus: I can't guess.
+> Angelo: And why do we have to announce, an hour before he comes in, that anybody who's been treated unfairly can bring their complaint to him in the street?
+> Escalus: He explains that. He wants to get through the complaints quickly, and save us from people making things up later on. After that they won't be able to.
+> Angelo: Well, please have it announced early in the morning. I'll call for you at your house. Tell all the important people who ought to be there to meet him.
+> Escalus: I will, sir. Goodbye.
+@ 8
+> Angelo: Good night.
+> Escalus goes.
+> Angelo: This thing that I've done has pulled me to pieces. I can't think, and I can't do any work. I've ruined a girl! And it was a great man who did it, the one who was enforcing the law against it! If she wasn't too ashamed to tell people about it, what she could say about me! But she'll know better than to dare. I've got so much power, and everybody trusts me so much, that no single story could ever touch me. It'd only ruin whoever told it. He should've lived. But he's young and wild, and one day he might've wanted revenge, for being given a life without honor, and having it paid for with such a shame. But I wish that he was alive! Oh, once we forget to be good, nothing goes right. We want things, and we don't want them.
+> He goes.
+== 4.5
+WHERE|d|Fields without the town.
+WHO|The Duke, in his own clothes at last.
+WANT|He's getting everything ready.
+BEFORE|He's told everybody that he's coming home.
+@ 0-4
+> The Duke comes in, in his own clothes, with Friar Peter.
+> Duke: (giving him some letters) Give these to people for me, when it's the right time. The Provost knows what we're planning. When it starts, stick to what I've told you, and always remember what we're aiming at, even if you sometimes have to jump from one thing to another. Go and call at Flavius's house, and tell him where I'm staying. Tell Valentinus, and Rowland, and Crassus too, and ask them to bring the trumpets to the gate. But send me Flavius first.
+> Friar Peter: I'll do it quickly.
+> He goes. Varrius comes in.
+> Duke: Thank you, Varrius. You've been very quick. Come on, we'll walk. Some more of our friends will be here to meet us soon, my good Varrius.
+> They go.
+== 4.6
+WHERE|d|Street near the city gate.
+WHO|Isabella and Mariana.
+WANT|Isabella doesn't want to tell a lie.
+BEFORE|The friar's told them what to say to the Duke.
+@ 0-7
+> Isabella comes in with Mariana.
+> Isabella: I hate talking in such a roundabout way. I'd like to tell the truth. But accusing him like that is your part. Still, he's told me to do it. He says that it's to hide the whole plan.
+> Mariana: Do what he says.
+> Isabella: He also tells me that if he happens to speak against me, on the other side, I shouldn't think that it's odd. It's medicine that tastes bitter, and does you good.
+> Mariana: I wish that Friar Peter...
+> Isabella: Oh, hush! Here he is.
+> Friar Peter comes in.
+> Friar Peter: Come on, I've found you a very good place to stand. The Duke won't be able to get past you. The trumpets have gone twice. All the important people are at the gates, and the Duke's just about to come in. So come on, let's go!
+> They go.

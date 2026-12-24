@@ -1,0 +1,214 @@
+== 1.1
+WHERE|a|An apartment in the Duke’s palace.
+WHO|The Duke of Vienna. Escalus, an old and sensible adviser. And Angelo, who never does anything wrong.
+WANT|The Duke wants to go away, and leave Angelo in charge.
+BEFORE|Nobody knows why he's going.
+@ 0-3:13
+> The Duke comes in with Escalus, some lords, and servants.
+> Duke: Escalus.
+> Escalus: My lord.
+> Duke: If I explained to you how to run a country, you'd think that I just liked talking. I know that you understand it better than I could ever tell you. So there's nothing left to say, except to add my power to your skill, and let them work. You know our people, and our city's ways, and how our courts work, as well as anybody that I can remember. Here are your orders, and I don't want you to stray from them. (To a servant) You, ask Angelo to come here.
+> A servant goes.
+@ 3:14-4:*
+> Duke: How do you think he'll do in my place? You should know that I've chosen him very carefully to do my job while I'm away. I've lent him my power to scare people, and I've dressed him in my love, and I've given him all the tools that I use myself. What do you think of it?
+> Escalus: If anybody in Vienna deserves such a great honor, it's Lord Angelo.
+@ 5-8:6
+> Duke: Look, here he comes.
+> Angelo comes in.
+> Angelo: I always do what your grace wants. I've come to find out what it is.
+> Duke: Angelo, anybody who looks at your life can read what sort of man you are. But you and your gifts don't belong only to you. You can't waste yourself on your own goodness, or waste it on yourself. Heaven treats us like we treat torches. We don't light them for their own sake.
+@ 8:7-21
+> Duke: If our good points never went out into the world, it'd be the same as if we hadn't got any. Nobody's given a fine spirit unless it's for a fine purpose. Nature never lends out the smallest bit of her best stuff without acting like a careful banker. She wants thanks, and she wants interest too. But I'm saying this to a man who could teach it to me. So take this, Angelo. While I'm away, be me, completely. In Vienna, death and mercy live in your tongue and your heart. Old Escalus was the first one that I thought of, but he's under you. Take your orders.
+@ 9-10
+> Angelo: My good lord, test my metal a bit more, before you stamp such a great face on it.
+> Duke: No more excuses. I've thought about it for a long time, and I've chosen you. So take the honor. I'm in such a hurry to go that I'm leaving important things undecided. I'll write to you when I've got the time, and there's a reason to, and tell you how I'm getting on. And I'll expect to hear what happens to you here. So goodbye. I hope that you do the job well.
+@ 11-15
+> Angelo: But let us come with you for a bit of the way, my lord.
+> Duke: I'm in too much of a hurry. And you needn't worry about anything, I promise you. You've got as much power as I have. You can make the laws as strong or as soft as your soul thinks right. Give me your hand. I'll slip away quietly. I love the people, but I don't like putting myself on show for them. It may be good for me, but I don't enjoy their loud clapping and cheering. And I don't think that a man who does enjoy it has got much sense. Once again, goodbye.
+> Angelo: May heaven keep your plans safe!
+> Escalus: May it take you there and bring you back happy!
+> Duke: Thank you. Goodbye.
+> He goes.
+@ 16-18
+> Escalus: I'd like to talk to you openly, sir, if I may. I need to get to the bottom of what my job is. I've got some power, but nobody's told me how much, or what kind.
+> Angelo: It's the same for me. Let's go somewhere together, and we'll soon sort it out.
+> Escalus: I'll come with your honor.
+> They go.
+== 1.2
+WHERE|d|A street.
+WHO|Lucio, who'll say anything, and his friends. Then Mistress Overdone, who runs a brothel, and Pompey, who works for her. Then Claudio, who's under arrest.
+WANT|Claudio wants somebody to save his life.
+BEFORE|Angelo's in charge, and there's a new announcement.
+@ 0-8
+> Lucio comes in with two gentlemen.
+> Lucio: If our Duke and the other dukes don't make peace with the King of Hungary, then all the dukes will attack him.
+> First Gentleman: Heaven give us its own peace, but not the King of Hungary's!
+> Second Gentleman: Amen.
+> Lucio: You're finishing your prayer like the holy pirate who went to sea with the Ten Commandments, but scratched one of them off the list.
+> Second Gentleman: "Don't steal"?
+> Lucio: Yes, he rubbed that one out.
+> First Gentleman: Well, that commandment was telling the captain and all the others not to do their job. They went to sea to steal. There isn't one of us soldiers who likes the bit in the prayer before dinner that asks for peace.
+> Second Gentleman: I've never heard a soldier say that he didn't like it.
+@ 9-14
+> Lucio: I believe you. I don't think that you've ever been anywhere where they said a prayer.
+> Second Gentleman: No? At least a dozen times.
+> First Gentleman: What, in rhyme?
+> Lucio: In any shape, or in any language.
+> First Gentleman: Or in any religion, I should think.
+> Lucio: Yes, why not? Grace is grace, whatever they argue about. For example, you're a wicked crook, whatever grace you get.
+@ 15-20
+> First Gentleman: Well, we were both cut from the same cloth.
+> Lucio: I agree. Like the rough edge and the velvet. You're the rough edge.
+> First Gentleman: And you're the velvet. You're good velvet, you're the thick, expensive kind, I promise. I'd rather be the edge of some plain English wool than have a bald patch, like you have, from French velvet. Did that touch a sore spot?
+> Lucio: I think that it did, and it hurt you to say it. Now that you've owned up, I'll drink to your health. But as long as I live, I'll remember not to use your cup after you.
+> First Gentleman: I think that I've let myself in for that, haven't I?
+> Second Gentleman: Yes, you have, whether you've caught something or not.
+@ 21-28
+> Lucio: Look, look, here comes Madam Make-It-Better! I've bought enough diseases in her house to come to...
+> Second Gentleman: To what, please?
+> Lucio: Guess.
+> Second Gentleman: To three thousand dollars' worth of pain a year.
+> First Gentleman: Yes, and more.
+> Lucio: And one more crown, a French one.
+> First Gentleman: You're always saying that I've got a disease, but you're wrong. I'm sound.
+> Lucio: No, not what you'd call healthy. You only sound, like hollow things do. Your bones are hollow. Bad living's eaten them.
+@ 29-35
+> Mistress Overdone comes in.
+> First Gentleman: Hello! Which hip's hurting you most today?
+> Mistress Overdone: Well, well, there's a man over there who's been arrested and taken to prison. He's worth five thousand of you lot.
+> Second Gentleman: Who's that, please?
+> Mistress Overdone: It's Claudio, sir, Signior Claudio.
+> First Gentleman: Claudio in prison? He can't be.
+> Mistress Overdone: But I know that he is. I saw him arrested, and I saw them take him away. And there's worse. They're going to cut off his head in the next three days.
+@ 36-41
+> Lucio: Joking apart, I don't want that to be true. Are you sure about it?
+> Mistress Overdone: I'm too sure. And it's because he got Miss Julietta pregnant.
+> Lucio: It could be true, believe me. He promised to meet me two hours ago, and he always keeps his promises.
+> Second Gentleman: And you know, it's a bit like what we were talking about.
+> First Gentleman: And most of all, it goes with the announcement.
+> Lucio: Come on! Let's go and find out the truth.
+> Lucio and the gentlemen go.
+@ 42-51
+> Mistress Overdone: So, what with the war, and the sickness, and the hangings, and everybody being poor, I'm losing all my customers.
+> Pompey comes in.
+> Mistress Overdone: Hello! What's the news?
+> Pompey: They're taking that man over there to prison.
+> Mistress Overdone: Well, what's he done?
+> Pompey: A woman.
+> Mistress Overdone: No, what's his crime?
+> Pompey: Feeling for trout in a private river.
+> Mistress Overdone: What, has he got a maid pregnant?
+> Pompey: No, but he's got a woman pregnant with a maid. You haven't heard about the announcement, have you?
+@ 52-61
+> Mistress Overdone: What announcement, man?
+> Pompey: They've got to pull down all the houses in the outer parts of Vienna.
+> Mistress Overdone: And what's going to happen to the ones in the city?
+> Pompey: They'll be kept for seed. They'd have gone too, but some clever businessman spoke up for them.
+> Mistress Overdone: But are all our pleasure houses outside the walls going to be pulled down?
+> Pompey: Right to the ground, mistress.
+> Mistress Overdone: Well, that's a big change in this country! What's going to happen to me?
+> Pompey: Come on, don't worry. Good lawyers never run out of clients. You've got to change your place, but you needn't change your trade. I'll still be your barman. Cheer up! They'll be kind to you. You've nearly worn your eyes out doing this job, and they'll think of that.
+> Mistress Overdone: What's going on here, Thomas Barman? Let's get out of the way.
+> Pompey: Here comes Signior Claudio. The jailer's taking him to prison. And there's Miss Juliet.
+> They go.
+@ 62-65
+> The Provost, who runs the prison, comes in with Claudio, Juliet, and some officers.
+> Claudio: Why are you showing me off to everybody like this? Take me to the prison, where I'm supposed to be.
+> Provost: I'm not doing it to be cruel. It's a special order from Lord Angelo.
+> Claudio: So that's how the little god called Power can make us pay in full for what we did! It's like heaven's words in the Bible. It'll be kind to one man, and it won't to another. And it's still always right.
+@ 66-69
+> Lucio comes back with the two gentlemen.
+> Lucio: Well, hello, Claudio! Why have they locked you up?
+> Claudio: Too much freedom, Lucio, freedom. When you eat too much, you've got to go hungry afterward. And when you use too much freedom, it turns into a prison. People run after what hurts them, like rats gulping down poison. It makes us thirsty, and when we drink, we die.
+> Lucio: If I could talk that wisely when I was arrested, I'd send for some of the people that I owe money to. But to tell you the truth, I'd rather be free and silly than locked up and wise. What have you done, Claudio?
+@ 70-77
+> Claudio: If I only said it, I'd be doing it again.
+> Lucio: What, is it murder?
+> Claudio: No.
+> Lucio: Sex?
+> Claudio: You can call it that.
+> Provost: Come on, sir! You've got to go.
+> Claudio: One word, good friend. Lucio, I need a word with you.
+> Lucio: A hundred, if they'll help you. Are they as strict as that about sex?
+@ 78-79
+> Claudio: This is how it is. Julietta and I made each other a real promise, and then I slept with her. You know her. She's completely my wife, except that we haven't announced it in church. We only left that out because her family's still holding on to the money that she'll get when she marries. We thought that we'd better hide our love until they'd come round to it. But what we did in secret, and we both wanted to, is written on Juliet in very big letters.
+> Lucio: Is she pregnant?
+@ 80
+> Claudio: I'm afraid so. And now there's this new man standing in for the Duke. Maybe it's because he's new, and it's gone to his head. Or maybe he thinks that the people are a horse, and he's just got on it, and he makes it feel his spurs straight away, so that it knows who's boss. Maybe it's the job that makes him cruel, or maybe it's him. I can't tell. But this new governor's woken up all the old punishments. They've been hanging on the wall like rusty armor for nineteen years, and nobody's ever worn them. And to make a name for himself, he's putting that sleepy old law on me. I'm sure that it's to make a name.
+@ 81-82
+> Lucio: I bet it is. And your head's so wobbly on your shoulders that a milkmaid could blow it off with a sigh, if she was in love. Send somebody after the Duke, and ask him.
+> Claudio: I've done that, but nobody can find him. Please, Lucio, do something kind for me. My sister's going into the convent today, to try being a nun. Tell her what danger I'm in. Beg her for me to make friends with this strict man, and to go and try him herself. I've got great hopes of that. There's something about how young she is that talks without any words, and it moves men. And she's very good with arguments too, when she wants to be. She can win people over.
+@ 83-86
+> Lucio: I hope that she can. It'd be good for everybody else who does it, or they'd be in terrible trouble. And it'd save your life. I'd be sorry if you lost it in such a silly way, over a game of pegs and holes. I'll go to her.
+> Claudio: Thank you, Lucio, you're a good friend.
+> Lucio: In the next two hours.
+> Claudio: Come on, officer, let's go!
+> They go.
+== 1.3
+WHERE|e|A monastery.
+WHO|The Duke, and a friar called Thomas.
+WANT|The Duke wants to dress up as a friar.
+BEFORE|Everybody thinks that he's gone to Poland.
+@ 0-3
+> The Duke and Friar Thomas come in.
+> Duke: No, holy father, you can forget that idea. Don't think that Cupid's weak little arrow can get through a strong man's chest. I'm asking you to hide me for a much more serious reason than anything that young men get up to.
+> Friar Thomas: Will your grace tell me what it is?
+> Duke: My holy sir, nobody knows better than you how I've always loved a quiet life. I've never cared about going to parties, with young people spending money and showing off. I've given Lord Angelo all my power here in Vienna. He's a strict man, and he never lets himself have any fun. He thinks that I've gone to Poland. That's what I've told people, and that's what they believe. Now, good sir, you'll want to know why I'm doing this.
+@ 4-5
+> Friar Thomas: I'd like to, my lord.
+> Duke: We've got strict rules and very sharp laws. You need them, like a bit and bridle, for wild young things. But for nineteen years we've let them go, like a fat old lion in his cave, who doesn't go out hunting. It's like when soft parents tie up a bunch of sticks, and only hang it where the children can see it, to scare them. They never use it, and in the end the children laugh at it. So our laws never hurt anybody, and they might as well be dead. Freedom pulls justice by the nose. The baby hits the nurse, and everything's upside down.
+@ 6-7:8
+> Friar Thomas: You could've let justice off its lead whenever you liked. And people would've been more scared of it from you than from Lord Angelo.
+> Duke: Too scared, I'm afraid. It was my fault that I let people do what they wanted. It'd be cruel of me to hit them now for something that I told them to do. Because when bad things are allowed, and nobody's punished, that's like telling people to do them. So that's why I've given the job to Angelo, father. He can hit hard, hidden behind my name, and nobody will blame me, because I'm not in the fight.
+@ 7:9-20
+> Duke: And I want to watch how he does. So I'm going to visit him, and the people, as if I was one of your friars. Please, give me the clothes, and teach me how to act like a real one. I'll give you more reasons when we've got more time. Just this one now. Lord Angelo's very proper. He's always on his guard, in case somebody has something to say about him. He'll hardly admit that he's got any blood in him, or that he'd rather eat bread than stones. So we'll see whether power changes people, and what these good-looking men really are.
+> They go.
+== 1.4
+WHERE|e|A nunnery.
+WHO|Isabella, on her first day in the convent. A nun called Francisca. And Lucio.
+WANT|Lucio wants her to go and beg for her brother.
+BEFORE|Claudio's in prison. Isabella doesn't know.
+@ 0-7
+> Isabella and Francisca come in.
+> Isabella: And is that all that you nuns are allowed?
+> Francisca: Isn't it enough?
+> Isabella: Oh yes, it is. I didn't mean that I want more. I was hoping that the rules for the sisters of Saint Clare would be stricter.
+> Lucio: (outside) Hello! Peace to this place!
+> Isabella: Who's that calling?
+> Francisca: It's a man's voice. Isabella dear, unlock the door, and find out what he wants. You can, and I can't. You haven't made your promises yet. When you have, you mustn't speak to men unless the head nun's there. Then, if you speak, you mustn't show your face, and if you show your face, you mustn't speak. He's calling again. Please answer him.
+> She goes.
+> Isabella: Peace to you! Who's calling?
+@ 8-12
+> Lucio comes in.
+> Lucio: Hello, virgin, if you are one, and those pink cheeks say that you must be! Could you help me, and take me to see Isabella? She's new here, and she's the lovely sister of a man called Claudio, who's in trouble.
+> Isabella: Why "in trouble"? I'm asking because I've got to tell you that I'm that Isabella, and I'm his sister.
+> Lucio: Lovely lady, your brother sends you his love. I won't make a long story of it. He's in prison.
+> Isabella: Oh no! What for?
+@ 13-16
+> Lucio: For something that I'd thank him for, if I was the judge. He's got his girlfriend pregnant.
+> Isabella: Sir, don't make fun of me.
+> Lucio: It's true. It's a bad habit of mine to play tricks on girls, and joke, and say what I don't mean. But I wouldn't do it to every virgin. I think of you as something from heaven, like a saint, because you've given up the world. You should be spoken to honestly, as if you were a saint.
+> Isabella: You're insulting the real saints, when you make fun of me.
+@ 17-22
+> Lucio: Don't think that. In a few words, and it's the truth, it's like this. Your brother and his girl have been to bed. People who eat get full, and in spring the seeds in a bare field turn into a great harvest. And her belly shows how well he's plowed it.
+> Isabella: Somebody's having his baby? My cousin Juliet?
+> Lucio: Is she your cousin?
+> Isabella: Not really. It's what we call each other, like schoolgirls do when they're fond of each other.
+> Lucio: It's her.
+> Isabella: Oh, then let him marry her!
+@ 23
+> Lucio: This is the problem. The Duke's gone away, and it's all very odd. He let a lot of us gentlemen think that there'd be a war. But the people who know what's really happening say that what he told us was miles from what he meant to do. Lord Angelo's in his place, with all his power. He's a man with melted snow for blood. He never feels what other people feel. He keeps himself dull with studying and going hungry. He wants to scare people who've been running past the law for years like mice past a lion. So he's picked out an old one, and it's a heavy one, and your brother's life is lost under it. He's arrested him, and he's doing everything that the law says, to make an example of him. There's no hope, unless you're lucky enough to soften Angelo by asking him nicely. And that's the whole point of what I've come to say.
+@ 24-28
+> Isabella: Does he really want to kill him?
+> Lucio: He's sentenced him already. And I hear that the jailer's got the order for his execution.
+> Isabella: Oh dear! What could I do to help him? I'm no good at anything.
+> Lucio: Try what you can do.
+> Isabella: What I can do? Oh, I'm not sure...
+@ 29-34
+> Lucio: Not being sure is a traitor. It makes us lose the good things that we could've won, because we're too scared to try. Go to Lord Angelo, and teach him that when girls ask, men give like gods. And when they cry and kneel, they can have whatever they want, as if it was theirs already.
+> Isabella: I'll see what I can do.
+> Lucio: But quickly.
+> Isabella: I'll go straight away. I'll only stop to tell Mother where I'm going. Thank you very much. Give my love to my brother. I'll send him word tonight, and tell him how I got on.
+> Lucio: I'll say goodbye, then.
+> Isabella: Goodbye, good sir.
+> They go.
