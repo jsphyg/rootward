@@ -2,6 +2,7 @@
 id: nm-children
 title: Loki's monstrous children
 prereqs: [nm-loki]
+story: children
 big: Loki has three fearsome children with a giantess, and the gods try to get them out of the way.
 recap: Loki and Angrboda had the wolf Fenrir, the serpent Jormungand and Hel. The gods threw the serpent into the sea, set Hel over the dead and raised the wolf where they could watch him.
 check:

@@ -2,6 +2,7 @@
 id: nm-hel
 title: The ride to Hel
 prereqs: [nm-mistletoe, nm-children]
+story: hel
 big: Hel agrees to release Baldr if everything in the world weeps for him, and one refuses.
 recap: Hermod rode Sleipnir nine nights to Hel. Hel set a condition that all things, living and dead, weep for Baldr. All did except an old giantess called Thokk, so Baldr stayed.
 check:

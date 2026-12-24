@@ -2,6 +2,7 @@
 id: nm-bound
 title: Loki is caught
 prereqs: [nm-hel]
+story: bound
 big: After insulting every god at a feast, Loki flees, turns into a salmon and is caught and bound.
 recap: Loki hid as a salmon but was trapped with a net he had invented himself. The gods bound him under a dripping serpent. Sigyn catches the venom in a bowl, and when he shakes in pain the earth quakes.
 check:

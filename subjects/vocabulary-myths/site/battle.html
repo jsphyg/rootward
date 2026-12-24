@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nine Steps · Vocabulary Myths · Atlas</title>
+<meta name="description" content="A short story that teaches SAT-level words, retelling the Norse myth of the last battle. With tap definitions and a quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* Same colours and font as the live Atlas engine */
+:root{color-scheme:dark;--bg:#241811;--raise:#2f2117;--hover:#3b2a1d;--pop:#3f2d1f;--ink:#f4e7b8;--muted:#c4b48c;
+--accent:#86c9bd;--good:#b7d98c;--good-soft:rgba(183,217,140,.12);--warn:#eda25e;--warn-soft:rgba(237,162,94,.12)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:680px;margin:0 auto;padding:0 20px 96px}
+figure{margin:0 0 28px}
+figure svg{display:block;width:100%;height:clamp(230px,42vw,430px)}
+@media(min-width:1000px){figure svg{max-width:1000px;margin:0 auto;border-radius:0 0 18px 18px}}
+figcaption{max-width:680px;margin:10px auto 0;padding:0 20px;font-size:14px;line-height:1.5;color:var(--muted)}
+.from{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.06;letter-spacing:-.025em;margin:6px 0 14px;text-wrap:balance}
+.lead{color:var(--muted);margin:0 0 40px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:64px 0 12px;text-wrap:balance;scroll-margin-top:24px}
+h3{font-size:21px;line-height:1.3;margin:52px 0 10px}
+p{margin:0 0 1.05em}
+.term{border:0;background:none;padding:0;line-height:inherit;border-bottom:2px dotted var(--accent)}
+.term:hover,.term.on{color:var(--accent)}
+.term.flash{background:var(--accent);color:var(--bg)}
+#pop{position:fixed;z-index:9;width:min(350px,calc(100vw - 24px));background:var(--pop);border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.6);padding:14px 16px;font-size:16px;line-height:1.5}
+#pop[hidden]{display:none}
+#pop p{margin:6px 0 0}
+#pop b{color:var(--accent)}
+#pop small{color:var(--muted);font-size:14px;margin-left:6px}
+#pop .here{color:var(--muted)}
+.link{border:0;background:none;color:var(--accent);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+.q{margin:34px 0 0}
+.q p{margin:0 0 10px}
+.q .n{color:var(--muted);font-size:15px;margin:0 0 4px}
+.stem{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{border:0;background:var(--raise);border-radius:8px;padding:10px 14px;min-height:46px;text-align:left;display:flex;gap:12px}
+.opt i{font-style:normal;color:var(--muted)}
+.opt:not([disabled]):hover{background:var(--hover)}
+.opt[disabled]{cursor:default;color:var(--muted)}
+.opt.ok{background:var(--good-soft);color:var(--good);font-weight:600}
+.opt.no{background:var(--warn-soft);color:var(--warn)}
+.opt.ok i,.opt.no i{color:inherit}
+.fb{font-size:16px;margin-top:10px}
+.fb p{margin:0}
+#score{margin-top:36px}
+#score strong{font-size:23px;display:block}
+dl{margin:20px 0 0}
+dt{font-weight:600;margin-top:18px}
+dt small{font-weight:400;color:var(--muted);font-size:14px;margin-left:6px}
+dd{margin:0}
+dd.root{color:var(--muted);font-size:16px}
+.note{font-size:16px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.term{transition:background .4s}}
+.rv{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:9px 0}.rvp{margin:-22px 0 40px}.pn{display:grid;margin:-20px 0 40px;font-size:16px}.pn a{color:var(--accent);text-underline-offset:4px;padding:9px 0}article h3{font-size:19px;margin:34px 0 6px}.sh{margin:26px 0 4px}.set small{display:block;margin:0!important;line-height:1.4}.set{margin:0 0 44px;padding:0 0 0 1.3em}.set li{padding:5px 0}.set li::marker{color:var(--muted)}.set small{color:var(--muted);font-size:14px;margin-left:8px}.set [aria-current]{font-weight:600}.set [aria-current] small{font-weight:400}.set a{color:var(--accent);text-underline-offset:4px;padding:6px 0}
+</style>
+<style>.crumbs{max-width:680px;margin:0 auto;padding:12px 20px;font-size:15px;color:var(--muted)}.crumbs a{color:var(--accent);text-underline-offset:4px;display:inline-block;padding:6px 0}</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Where you are"><a href="../">Atlas</a> / <a href="./">Vocabulary Myths</a></nav>
+<figure>
+<svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A very large man with a red beard holds a hammer out in front of him on a dark battlefield, with the coils of an enormous dead snake behind him, a red sky full of falling stars, and two young men running toward him"><rect width="1000" height="430" fill="#8a2f22"/><path d="M0 0h1000v110H0z" fill="#5a1d1c"/><path d="M0 110q500 40 1000-10v90H0z" fill="#a83c26"/><path d="M0 250q250-30 500-10t500-16v206H0z" fill="#d8642c"/><path d="M60 10l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="60" cy="10" r="5" fill="#fff3c4"/><path d="M233 71l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="233" cy="71" r="5" fill="#fff3c4"/><path d="M406 132l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="406" cy="132" r="5" fill="#fff3c4"/><path d="M579 193l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="579" cy="193" r="5" fill="#fff3c4"/><path d="M752 64l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="752" cy="64" r="5" fill="#fff3c4"/><path d="M925 125l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="925" cy="125" r="5" fill="#fff3c4"/><path d="M98 186l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="98" cy="186" r="5" fill="#fff3c4"/><path d="M271 57l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="271" cy="57" r="5" fill="#fff3c4"/><path d="M444 118l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="444" cy="118" r="5" fill="#fff3c4"/><path d="M617 179l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="617" cy="179" r="5" fill="#fff3c4"/><path d="M790 50l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="790" cy="50" r="5" fill="#fff3c4"/><path d="M963 111l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="963" cy="111" r="5" fill="#fff3c4"/><path d="M136 172l-26-44" stroke="#fbe6a0" stroke-width="3" opacity=".6"/><circle cx="136" cy="172" r="5" fill="#fff3c4"/>
+ <path d="M0 330q-10-150 130-150 130 6 120 130M210 310q0-130 120-140 110 0 120 120M690 300q10-110 130-110 120 10 130 130" stroke="#39503f" stroke-width="74" fill="none"/><path d="M0 330q-10-150 130-150 130 6 120 130M210 310q0-130 120-140 110 0 120 120M690 300q10-110 130-110 120 10 130 130" stroke="#5d7a55" stroke-width="22" fill="none" stroke-dasharray="26 12"/>
+ <path d="M0 316q240-30 520-14t480-10v138H0z" fill="#2a1814"/><path d="M0 352q300-30 1000-8v86H0z" fill="#1d100e"/>
+ <g transform="translate(236 372) scale(1.1 1.1)"><path d="M-130 20q-20-60 40-86 90-34 160 6 50 30 60 60-20 30-90 30-110 6-170-10z" fill="#39503f"/><path d="M-20 22q90 6 146-22l-6 22q-60 20-140 12z" fill="#d9c49a"/><path d="M36-44q12-10 26 0" stroke="#1b1210" stroke-width="7" fill="none"/></g>
+ <g transform="translate(470 404) scale(2.05 2.05)"><path d="M-22 0l6-60h12L2 0zM10 0L4-60h16l10 58z" fill="#4a3226"/><path d="M-24 0h28v7h-30zM8 0h28v7H6z" fill="#2b1a14"/><path d="M-32-116q32-16 62 0l-2 66h-58z" fill="#3f5a72"/><path d="M-30-60h58v9h-58z" fill="#d9a440"/><path d="M-30-114q-34 44-26 108 20-6 34 0l10-96z" fill="#7a2622"/><path d="M-7-128h15v16H-7z" fill="#d79b78"/><circle cx="2" cy="-140" r="19" fill="#d79b78"/><path d="M-14-136q14 18 34 4 4 30-14 44-22-12-20-48z" fill="#c2402a"/><path d="M-18-134q-8-32 22-32 22 0 20 20-14-6-24-4-4 12-18 16z" fill="#c2402a"/><circle cx="12" cy="-142" r="2.2" fill="#241811"/><path d="M24-106q28 6 54 2" stroke="#d79b78" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M80-90v-28" stroke="#8a5a38" stroke-width="8" stroke-linecap="round"/><path d="M58-138h46v22H58z" fill="#b9c0c6"/><path d="M58-138h46v7H58z" fill="#e4e8ea"/></g>
+ <g transform="translate(716 398) scale(-1.12 1.12)"><path d="M-4-54L-26-34L-46-38M2-54L22-30L16-2" stroke="#c48a62" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22-112q20-12 42 2l-10 62h-34z" fill="#c9973a"/><path d="M14-104l28 14 20-20M-18-104l-20 24 12 18" stroke="#c48a62" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="-128" r="16" fill="#c48a62"/><path d="M-8-122q-8-26 16-26 18 0 18 14-12-4-20-2-4 10-14 14z" fill="#c2402a"/></g><g transform="translate(800 382) scale(-0.92 0.92)"><path d="M-4-54L-26-34L-46-38M2-54L22-30L16-2" stroke="#c48a62" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-22-112q20-12 42 2l-10 62h-34z" fill="#5d7a86"/><path d="M14-104l28 14 20-20M-18-104l-20 24 12 18" stroke="#c48a62" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="-128" r="16" fill="#c48a62"/><path d="M-8-122q-8-26 16-26 18 0 18 14-12-4-20-2-4 10-14 14z" fill="#7a4a24"/></g></svg>
+<figcaption>It was exactly the right length for passing to somebody.</figcaption>
+</figure>
+<main>
+<p class="from">Vocabulary story 101 of 103, the Norse myth of the last battle</p>
+<h1>Nine Steps</h1>
+<p class="lead">There are no new words in this story. Thirteen older ones come back, one last time. Tap an underlined word, and see if you can remember what it means before you look.</p>
+<nav class="pn" aria-label="Stories"><a href="signs.html">Story 100: And Now the Weather</a><a href="after.html">Story 102: Lean Left Here</a></nav>
+<article id="story">
+<p>The snake was dead. So was Thor, but it takes a while for that kind of news to get down to your feet.</p>
+<p>It had breathed on him. That was all it had done. He’d hit it between the eyes, as hard as he had ever hit anything, and it had let go of the world. It had looked at him all the way down, with one enormous yellow eye. They’d both had this day in the back of their minds since the time with the fishing boat. Then it had breathed out, and he’d been standing in front of it. Its poison was so <button class="term" data-w="potent">potent</button> that the grass had gone black for a mile on either side of him.</p>
+<p>He turned around. He thought he’d go and see how the others were getting on.</p>
+<h3>One</h3>
+<p>The field was a hundred miles wide, and it was full.</p>
+<p>Eight hundred men had come out of every door, all at once, and there were five hundred and forty doors. Nobody had ever <button class="term" data-w="mobilize">mobilized</button> so many people so fast. He could see a boy with a shovel. He was doing very well.</p>
+<p>Behind them was the bridge, the rainbow one. It had always been <button class="term" data-w="precarious">precarious</button>. They’d never let Thor walk on it, because of his weight, and he’d had to go around by the river every single morning. Now the people from the fire country came over it at a gallop, all burning, twenty across, and the whole thing came down behind them.</p>
+<p><em>I said so,</em> thought Thor.</p>
+<h3>Two</h3>
+<p>His father was out in front. He’d put on the gold helmet, the <button class="term" data-w="flamboyant">flamboyant</button> one, with the wings, so that nobody could possibly miss him.</p>
+<p>The wolf was coming. Its bottom jaw was on the ground, and its top jaw was against the sky. It would have opened its mouth wider if there had been room.</p>
+<p>Odin rode straight at it, all by himself, with his spear down. He’d known about this since before there was a sea. He’d paid an eye to know it. He’d filled a hall with dead men, and tied up a friend, and hung from a tree, and all of that was to put this off for one more day. Now it was here, and he didn’t slow down at all. He was talking, the whole way in. Thor couldn’t hear what he said.</p>
+<p>The mouth shut.</p>
+<p>“Dad,” said Thor. He didn’t have the breath to say it with.</p>
+<h3>Three</h3>
+<p>Then there was Vidar.</p>
+<p>He was Thor’s brother, and he never spoke. He might not have been able to. He had a shoe. They’d all been laughing at that shoe since the world began, because it was the size of a rowboat. When a shoemaker cuts a piece of leather, there’s a bit left over at the toe, and a bit at the heel, and he throws them away. Vidar went around and <button class="term" data-w="salvage">salvaged</button> them. He’d been doing it for longer than anybody could remember. He sewed them on, one on top of another, until the thing was <button class="term" data-w="impervious">impervious</button> to anything with teeth. If you asked him what it was for, he only smiled.</p>
+<p>He walked up to the wolf, and he put that shoe down on its bottom jaw. He got both of his hands under the top one. And he stood up.</p>
+<p>That’s what it was for.</p>
+<h3>Four</h3>
+<p>Freyr had the biggest one of all. He was called Surt, and he was made of fire, and his sword was brighter than the sun had been.</p>
+<p>Freyr was fighting him with half of an antler.</p>
+<p>He’d had a sword. It was a famous one, and it could fight all by itself. He’d given it to a friend, a long time ago, on the day that he fell in love, and somehow he’d never quite gotten around to having it back. His wife used to mention it. And now here came the friend, with the sword held up over his head in both hands, running across the field and shouting. Thor had never seen anybody run like that. He had about half a mile to go. It was going to be very close.</p>
+<p>It wasn’t very close.</p>
+<p>Skirnir got there. He stood over Freyr, and he looked at the fire, and he let go of the sword. It hung there in the air, and it fought. It went on for a good long while, with nobody holding it.</p>
+<h3>Five</h3>
+<p>Tyr and the dog had each other by the throat.</p>
+<p>It wasn’t the wolf. It was the big hound that used to be chained up outside Hel’s gate. Tyr was using his left hand, and he was very good with it by now. But neither one of them would let go, and neither one of them could win. It was a <button class="term" data-w="stalemate">stalemate</button>, and it was going to be one until they’d both stopped breathing.</p>
+<p>He wasn’t even looking at it. He was looking over its shoulder, at the wolf, lying there in the grass with its mouth open. There was still a bit of ribbon around its neck.</p>
+<p>Tyr looked as if he’d have liked to go over there and take it off.</p>
+<h3>Six</h3>
+<p>There were two people dancing. It took Thor a moment to see that it wasn’t dancing.</p>
+<p>It was Heimdall, who’d blown the horn, and it was Loki. There had been an <button class="term" data-w="antipathy">antipathy</button> between those two for as long as there had been anybody. One of them could hear the grass grow. The other one couldn’t be quiet. It was always going to be them.</p>
+<p>Loki’s face was a mass of scars, and he was laughing. He looked over Heimdall’s shoulder. He saw Thor standing there on his six footprints, with nothing in his chest. And just for a second he had the look that he used to have in the mornings, a long time ago, when something was missing, and somebody was shouting his name.</p>
+<p>“It wasn’t me,” said Loki.</p>
+<p>It was the old joke. Thor very nearly laughed.</p>
+<p>Then the two of them went down together, and they were so tangled up that you couldn’t have said whose arm was whose.</p>
+<h3>Seven</h3>
+<p>There was fire on both sides of the field now. Surt was throwing it out in handfuls, like a man sowing barley. He’d <button class="term" data-w="unleash">unleashed</button> all of it.</p>
+<p>Thor’s knees had started to <button class="term" data-w="succumb">succumb</button>. He was interested in that. They’d never done it before, except for the time with the old lady.</p>
+<p>He thought about the goats. He hoped that somebody had let them out.</p>
+<p>He thought about his bed, and how he used to wake up, and put his hand down on the floor, and it would be there.</p>
+<h3>Eight</h3>
+<p>His boys were coming.</p>
+<p>They were a long way off yet. They were running, and the bigger one was shouting something. That was Magni. When he was three days old, he’d lifted a dead giant’s leg off his father’s neck, and then he’d asked if there was any breakfast.</p>
+<p>Thor would have liked to tell him that the snake was dead. But he could see that for himself. It went from here to the edge of the world.</p>
+<p>There were a lot of things that he’d have to <button class="term" data-w="forfeit">forfeit</button>, and it was no use counting them now. He’d only got the one step left. He looked at it carefully. It was up a bit of a slope.</p>
+<p>He turned, so that he’d fall uphill. If you were going to lie down in front of your sons, you might as well be <button class="term" data-w="defiant">defiant</button> about it.</p>
+<h3>Nine</h3>
+<p>He held out the hammer.</p>
+<p>He’d always complained about the handle. It was too short. There’d been a fly in the workshop, they told him, on the day that it was made, and it had bitten the dwarf on the eyelid at just the wrong moment. So all of his life he’d had the best hammer in the nine worlds, and he’d never once been able to get both of his hands on it.</p>
+<p>It was exactly the right length, he noticed, for passing to somebody.</p>
+<p>That’s an <button class="term" data-w="heirloom">heirloom</button> for you. You think that it’s yours, and you’re only the one who’s carrying it.</p>
+<p>Magni caught it before it touched the ground.</p>
+</article>
+
+<h2 id="quiz">Quiz: words in context</h2>
+<p>Eight questions, worded the way the current SAT asks about vocabulary. Half use lines from the story. Half drop a word somewhere new, which is the harder and more useful test.</p>
+<div id="qs"></div>
+<div id="score" aria-live="polite"></div>
+
+<h2 id="words">Words that came back</h2>
+<p>The second line for each word is where it comes from, or a way to keep it straight. The SAT has no official word list, so these are picked by hand.</p>
+<dl id="list"></dl>
+<dl id="old"></dl>
+
+<h2>All the stories so far</h2>
+<h3 class="sh">Set 1: wishes, boasts and bad bets</h3><ol class="set" start="1"><li><a href="phaethon.html">The Boy Who Wanted Proof</a><small>Phaethon, a tragedy with jokes</small></li><li><a href="midas.html">The King Who Got His Wish</a><small>King Midas, a light comedy</small></li><li><a href="penelope.html">The Queen Who Checked</a><small>Penelope, slow suspense</small></li><li><a href="arachne.html">The Case Against Arachne</a><small>Arachne, told in court</small></li><li><a href="narcissus.html">The Girl Who Answered</a><small>Echo and Narcissus, told by Echo</small></li><li><a href="icarus.html">Flight Notes</a><small>Daedalus and Icarus, told in a notebook</small></li><li><a href="atalanta.html">Live from the Footrace</a><small>Atalanta, told by two sportscasters</small></li><li><a href="aphrodite.html">The Perfect Woman Has Some Notes</a><small>Pygmalion, a romantic comedy</small></li><li><a href="hubris.html">Fourteen</a><small>Niobe, short and cold</small></li><li><a href="orpheus.html">Don’t Look Back</a><small>Orpheus and Eurydice, told backward</small></li><li><a href="punished.html">How to Cheat Death in Nine Easy Steps</a><small>Sisyphus, a how-to guide</small></li></ol><h3 class="sh">Set 2: Thor and Loki get into trouble</h3><ol class="set" start="12"><li><a href="bride.html">The Bride Wore Boots</a><small>Thor and the wedding dress, a play</small></li><li><a href="treasures.html">Don’t Stop the Bellows</a><small>Loki, Brokk and the hammer, told by a dwarf at his forge</small></li><li><a href="wall.html">This Is the Wall</a><small>The wall and the eight-legged horse, told out loud, piece by piece</small></li><li><a href="idunn.html">The Word for It</a><small>Idunn and the stolen apples, told by a poet who is losing his words</small></li><li><a href="skadi.html">Nine Nights and Nine Nights</a><small>Skadi and Njord, told in letters</small></li><li><a href="road.html">The Bone</a><small>Thor on the road to Utgard, told by a farm boy</small></li><li><a href="utgard.html">Now That You Are Outside</a><small>Thor at Utgard, told by the host</small></li><li><a href="fishing.html">What Hymir Saw</a><small>Thor’s fishing trip, told by an old fisherman</small></li><li><a href="hrungnir.html">The Giant They Made in the Morning</a><small>Thor and Hrungnir, a gentle, sad one</small></li><li><a href="creatures.html">You Didn’t Hear It from Me</a><small>Ratatosk the squirrel, told by a gossip</small></li></ol><h3 class="sh">Set 3: how the Greek gods took over</h3><ol class="set" start="22"><li><a href="chaos.html">Before There Was a Here</a><small>Chaos, Earth and Sky, a girl and her grandmother on a roof</small></li><li><a href="kronos.html">One Night’s Work</a><small>Kronos and the fall of Sky, a political thriller</small></li><li><a href="birth-zeus.html">If the Baby Cries, Make a Louder Noise</a><small>The baby Zeus, a guard’s logbook</small></li><li><a href="titanwar.html">Ten Years on the Plain</a><small>The war with the Titans, a war epic</small></li><li><a href="typhon.html">The Goat Who Played for the Dragon</a><small>Typhon, the last monster, a monster movie</small></li><li><a href="shares.html">Minutes of a Family Meeting</a><small>Three brothers and the world, the minutes of a meeting</small></li><li><a href="athena.html">By One Vote</a><small>Athena, Poseidon and the naming of Athens, a town argument</small></li><li><a href="twins.html">None of Us Let Her In</a><small>Leto and the island of Delos, told by the islands</small></li><li><a href="hermes.html">Fifty Cows</a><small>Hermes, one day old, a detective story</small></li><li><a href="hephaestus.html">A Chair for My Mother</a><small>Hephaestus and the golden throne, a revenge comedy</small></li><li><a href="zeus-hera.html">Previously, on Olympus</a><small>Io, who was turned into a cow, a soap opera in seven episodes</small></li><li><a href="dionysus.html">Melas Comes Up Laughing</a><small>Dionysus and the pirates, a pirate adventure</small></li><li><a href="demeter.html">The First Winter</a><small>Demeter and Persephone, cold, then warm</small></li></ol><h3 class="sh">Set 4: how the world and people began</h3><ol class="set" start="35"><li><a href="prometheus.html">Nothing Personal</a><small>Prometheus, told by the eagle</small></li><li><a href="pandora.html">Do Not Open</a><small>Pandora, a choose-your-own story</small></li><li><a href="flood.html">The Last Two People, Arguing</a><small>The great flood, a survival story with a married couple</small></li><li><a href="ymir.html">A Cow, for Some Reason</a><small>Ymir and Audhumla, a whispered nature film</small></li><li><a href="making.html">How Long For</a><small>Odin and his brothers, a group chat</small></li><li><a href="ask.html">Ten Minutes Old</a><small>Ask and Embla, told from inside a log</small></li><li><a href="sunmoon.html">Closer</a><small>The Sun and the wolf, a chase in two voices</small></li></ol><h3 class="sh">Set 5: what Odin pays for wisdom</h3><ol class="set" start="42"><li><a href="vanirwar.html">The Handsome One</a><small>The first war, told by a severed head</small></li><li><a href="kvasir.html">We Regret to Inform You</a><small>Kvasir, a grim comedy</small></li><li><a href="mead.html">Expenses</a><small>Odin and the mead of poetry, an expense claim with notes from Accounts</small></li><li><a href="eye.html">Depth</a><small>Odin’s eye, a quiet bargain</small></li><li><a href="hang.html">Myself, to Myself</a><small>Odin on the tree, a poem</small></li><li><a href="guest.html">The Last Good Question</a><small>The riddle contest, a long evening with a price</small></li><li><a href="valhalla.html">Frequently Asked Questions</a><small>Valhalla, questions and answers for new arrivals</small></li><li><a href="freyja.html">At Home with Freyja</a><small>Freyja and Od, a magazine interview that goes wrong</small></li><li><a href="freyr.html">A Few Words from the Best Man</a><small>Freyr and Gerd, a wedding speech</small></li><li><a href="heimdall.html">Would Stay Again</a><small>Heimdall and the three houses, told in hotel reviews</small></li></ol><h3 class="sh">Set 6: monster hunters</h3><ol class="set" start="52"><li><a href="perseus.html">The Picture in the Shield</a><small>Perseus and Medusa, a quest, one careful step at a time</small></li><li><a href="andromeda.html">What Her Mother Said</a><small>Andromeda and the sea monster, a rescue, with a sting at the end</small></li><li><a href="bellerophon.html">It Was Mostly the Horse</a><small>Bellerophon and Pegasus, a rise and a fall</small></li><li><a href="heracles-birth.html">The Other Baby</a><small>The birth of Heracles, a dark start, told beside his twin</small></li><li><a href="labors-beasts.html">A Year Behind a Deer</a><small>The first four labors of Heracles, four hunts, and the hard one is quiet</small></li><li><a href="labors-far.html">The Man at the Gate</a><small>The next four labors of Heracles, odd jobs, seen by the messenger</small></li><li><a href="labors-ends.html">Heavier on the Left</a><small>The last four labors of Heracles, a trip to the edge of the map</small></li><li><a href="heracles-end.html">The Wool on the Step</a><small>The end of Heracles, a tragedy with a door at the end</small></li><li><a href="calydon.html">The King’s List</a><small>The great boar hunt, a team that can’t get along</small></li></ol><h3 class="sh">Set 7: Theseus, Jason and Medea</h3><ol class="set" start="61"><li><a href="europa.html">The Woman with No Name</a><small>Europa and the white bull, a dream that doesn’t quite end</small></li><li><a href="minotaur.html">The Noise Under the Floor</a><small>Minos and the Minotaur, a horror story, mostly offstage</small></li><li><a href="theseus-road.html">The Other Way Was by Sea</a><small>Theseus on the dangerous road, a western, with sandals</small></li><li><a href="labyrinth.html">The Other End of the Thread</a><small>Theseus and Ariadne, suspense, told from the door</small></li><li><a href="fleece.html">What Do You Do?</a><small>Jason and the one sandal, putting the crew together</small></li><li><a href="argo.html">Nobody Asked the Ship</a><small>The voyage of the Argo, a sea adventure, told by the ship</small></li><li><a href="medea.html">Remember My Name</a><small>Medea and the Golden Fleece, forbidden help, and what it costs</small></li><li><a href="corinth.html">His Side of It</a><small>The fall of Jason and Medea, a tragedy, looked back on</small></li></ol><h3 class="sh">Set 8: cursed families, cursed gold</h3><ol class="set" start="69"><li><a href="cadmus.html">The Cow Decides</a><small>Cadmus and the dragon’s teeth, how a city got started</small></li><li><a href="sphinx.html">What Goes on Two Feet</a><small>Oedipus and the Sphinx, a riddle, with teeth</small></li><li><a href="oedipus.html">The Last Question</a><small>Oedipus and the old murder, a detective story</small></li><li><a href="antigone.html">The Short Straw</a><small>Antigone, told by one of the guards</small></li><li><a href="volsung.html">The Blue Blanket</a><small>The sword in the tree, a saga, told by a fire</small></li><li><a href="otter.html">One Whisker</a><small>The otter and the cursed ring, a crime, and a fine</small></li><li><a href="sigurd.html">Dig More Than One</a><small>Sigurd and the dragon, a dragon tale</small></li><li><a href="brynhild.html">Somebody Else’s Face</a><small>Brynhild and the ring of fire, a love story that goes wrong</small></li><li><a href="snakepit.html">Where Is the Gold?</a><small>The snake pit, a grim one, in few words</small></li><li><a href="volund.html">Seven Hundred Rings</a><small>Volund the smith, a prison escape</small></li></ol><h3 class="sh">Set 9: Troy</h3><ol class="set" start="79"><li><a href="apple.html">The Fairest Judge on the Mountain</a><small>The golden apple, a comedy about a party that goes wrong</small></li><li><a href="helen.html">The Second Letter</a><small>Helen and Iphigenia, told by an old servant</small></li><li><a href="achilles.html">The Tall One</a><small>Young Achilles, told by the youngest girl</small></li><li><a href="anger.html">What I Was Worth</a><small>Briseis and Achilles, a quarrel, seen from the back</small></li><li><a href="hector.html">The Bathwater</a><small>Hector and Andromache, a war, seen from the house</small></li><li><a href="priam.html">Twelve Days</a><small>Priam and Achilles, one quiet night</small></li><li><a href="horse.html">An Inch of Pine</a><small>The wooden horse, a spy thriller, told from inside</small></li><li><a href="agamemnon.html">Six and Six</a><small>Orestes and the first court, a legal drama, as the clerk wrote it</small></li><li><a href="aeneas.html">Eating the Tables</a><small>Aeneas and his son, a long way to a new home</small></li></ol><h3 class="sh">Set 10: Odysseus goes home</h3><ol class="set" start="88"><li><a href="cyclops.html">Thirteen Went In</a><small>Odysseus and the Cyclops, an escape, with jokes</small></li><li><a href="circe.html">Somewhere Cool to Sleep</a><small>Circe and the bag of winds, told to an owl</small></li><li><a href="ghosts.html">Somebody’s Boy</a><small>Odysseus among the dead, told by a ghost</small></li><li><a href="sirens.html">What He Didn’t Say</a><small>The Sirens, Scylla and the Sun’s cows, a story with no good choices</small></li><li><a href="phaeacians.html">The Stone Ship</a><small>Calypso and the kind strangers, a story about what kindness costs</small></li><li><a href="homecoming.html">Good Dog</a><small>The beggar, the bow and an old dog, told to a dog</small></li></ol><h3 class="sh">Set 11: the end of the Norse gods</h3><ol class="set" start="94"><li><a href="children.html">The Normal One</a><small>Loki’s three children, told by the daughter</small></li><li><a href="fenrir.html">Left-Handed</a><small>Tyr and the wolf, a diary, written with the wrong hand</small></li><li><a href="dreams.html">Everything on the List</a><small>Frigg and the promises, told by the maid who held the pen</small></li><li><a href="mistletoe.html">Your Turn</a><small>Hod and the mistletoe, told by somebody who can’t see</small></li><li><a href="hel.html">All Eight</a><small>Hermod’s ride to Hel, a long ride and a fair offer</small></li><li><a href="bound.html">Four Doors</a><small>Loki is caught, a man in hiding, and then his wife</small></li><li><a href="signs.html">And Now the Weather</a><small>The great winter, three years of weather reports</small></li><li aria-current="page">Nine Steps<small>you are here</small></li><li><a href="after.html">Lean Left Here</a><small>The new world, told by the new sun</small></li><li><a href="change.html">One Law</a><small>The end of the old gods, a man thinks under a cloak</small></li></ol><p class="rvp"><a class="rv" href="review.html">Word review</a>: one quiz that mixes all 524 words and brings back the ones you miss.</p>
+<h2>What is myth and what is made up</h2>
+<p class="note">Who fights whom comes from Snorri’s <em>Prose Edda</em> and the poem <em>Voluspa</em>. So do Thor’s nine steps, Vidar’s shoe, the broken bridge, and the fire that covers everything at the end. Snorri really does say that the shoe is made from scraps that shoemakers cut off. Freyr dies because he gave away his sword.</p>
+<p class="note">Made up here: everything that Thor sees and thinks on the way, Skirnir’s run, the ribbon, and Loki’s last joke, which is also his first one. It’s from “The Bride Wore Boots.” The short handle is from “Don’t Stop the Bellows.” In the old books, Magni and Modi get the hammer afterward, and nobody says how. There are no new words in this story.</p>
+</main>
+<div id="pop" role="dialog" aria-label="Word meaning" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+/* word: how to say it, kind, meaning, how it is used here each time, origin */
+const W={
+ "potent": [ "POH-tunt", "adjective", "Very strong or powerful, especially in its effect.", [ "It was so strong that it killed the grass." ], "Latin for being able. <em>Potential</em> is what you’re able to do."
+ ],
+ "mobilize": [ "MOH-buh-lyz", "verb", "To get people or an army ready to act.", [ "Getting them all up and ready to fight." ], "You make them <em>mobile</em>."
+ ],
+ "precarious": [ "prih-KAIR-ee-us", "adjective", "Not safe or steady, and likely to fall or go wrong.", [ "It might have fallen at any moment." ], "From a Latin word about begging. You only have it as long as somebody lets you."
+ ],
+ "flamboyant": [ "flam-BOY-unt", "adjective", "Bold, showy and hard not to look at.", [ "It was showy, and he meant it to be." ], "From French for flaming."
+ ],
+ "salvage": [ "SAL-vij", "verb", "To save something useful from a wreck or a disaster.", [ "He saved the bits that other people were throwing away." ], "From Latin <em>salvare</em>, to save."
+ ],
+ "impervious": [ "im-PUR-vee-us", "adjective", "Not able to be hurt, affected or gotten through.", [ "Nothing could get through it." ], "From Latin for no way through. A good raincoat is impervious to rain."
+ ],
+ "stalemate": [ "STAYL-mayt", "noun", "A position in a fight or an argument where neither side can win.", [ "Neither of them could win." ], "From chess, where it ends the game with no winner."
+ ],
+ "antipathy": [ "an-TIP-uh-thee", "noun", "A strong, settled dislike.", [ "They’d always disliked each other." ], "Greek <em>anti</em>, against, and <em>pathos</em>, feeling. <em>Sympathy</em> is its opposite."
+ ],
+ "unleash": [ "un-LEESH", "verb", "To let something powerful loose.", [ "He’d let all of it go." ], "To take a dog off its leash, only bigger."
+ ],
+ "succumb": [ "suh-KUM", "verb", "To give in to something that is too strong for you. It can also mean to die of something.", [ "They couldn’t hold out any longer." ], "Latin for lying down under it. Say it without the <em>b</em>."
+ ],
+ "forfeit": [ "FOR-fit", "verb", "To lose something, or have to give it up, because of something you did.", [ "He’d have to give them up." ], "A team that doesn’t turn up <em>forfeits</em> the game."
+ ],
+ "defiant": [ "dih-FY-unt", "adjective", "Openly refusing to obey or to give in.", [ "He isn’t going to look beaten." ], "From the verb <em>defy</em>."
+ ],
+ "heirloom": [ "AIR-loom", "noun", "Something valuable or loved that is passed down in a family.", [ "It’s something that’s handed down in a family." ], "An <em>heir</em> is the one who gets it. A <em>loom</em> used to mean any kind of tool."
+ ]
+};
+/* words first met in an earlier story */
+const BACK={"potent":"Remember My Name","mobilize":"The Second Letter","precarious":"A Cow, for Some Reason","flamboyant":"At Home with Freyja","salvage":"The Last Two People, Arguing","impervious":"The Giant They Made in the Morning","stalemate":"Ten Years on the Plain","antipathy":"You Didn’t Hear It from Me","unleash":"Do Not Open","succumb":"Where Is the Gold?","forfeit":"The Noise Under the Floor","defiant":"Nothing Personal","heirloom":"The Blue Blanket"};
+
+/* ---- tap a word ---- */
+const pop=$('#pop'), seen={}; let cur=null;
+all('.term').forEach(b=>{const w=b.dataset.w;b.n=seen[w]=(seen[w]??-1)+1;b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','dialog');if(!b.n)b.id='w-'+w});
+function place(){if(!cur)return;const r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;
+  pop.style.left=Math.max(12,Math.min(r.left+r.width/2-w/2,document.documentElement.clientWidth-w-12))+'px';
+  pop.style.top=(r.bottom+10+h<innerHeight?r.bottom+10:Math.max(12,r.top-h-10))+'px'}
+function close(back){if(!cur)return;const c=cur;cur=null;c.classList.remove('on');c.setAttribute('aria-expanded','false');pop.hidden=true;if(back)c.focus()}
+function meaning(w,n){const[say,kind,def,here]=W[w];return `<b>${w}</b><small>${say}, ${kind}</small><p>${def}</p><p class="here">Here: ${here[n]}</p>`}
+function open(b){const same=cur===b;close();if(same)return;cur=b;b.classList.add('on');b.setAttribute('aria-expanded','true');const w=b.dataset.w;
+  pop.innerHTML=b.n||BACK[w]?`<b>${w}</b><p>${b.n?'You have seen this one before.':`You met this one in “${BACK[w]}.”`} What did it mean?</p><button class="link" id="show">Show the meaning</button>`:meaning(w,0);
+  pop.hidden=false;place();
+  const s=$('#show');if(s)s.onclick=()=>{pop.innerHTML=meaning(w,b.n);place()}}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)open(t);else if(e.target.isConnected&&!pop.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+addEventListener('scroll',place,{passive:true});addEventListener('resize',place);
+
+/* ---- quiz ---- */
+const MEAN=w=>`As used in the text, what does the word “${w}” most nearly mean?`, FILL='Which choice completes the text with the most logical and precise word?';
+const Q=[
+ {
+  "w": "potent",
+  "t": "Its poison was so <u>potent</u> that the grass had gone black for a mile on either side of him.",
+  "s": "As used in the text, what does the word “potent” most nearly mean?",
+  "o": [
+   "Smelly",
+   "Strong",
+   "Rare",
+   "Old"
+  ],
+  "a": 1,
+  "y": "Look at what it did to the grass. This word came from an earlier story."
+ },
+ {
+  "w": "precarious",
+  "t": "It had always been <u>precarious</u>.",
+  "s": "As used in the text, what does the word “precarious” most nearly mean?",
+  "o": [
+   "Likely to fall",
+   "Too expensive",
+   "Very wide",
+   "Closed to visitors"
+  ],
+  "a": 0,
+  "y": "They wouldn’t let Thor walk on it, because of his weight. This word came from an earlier story."
+ },
+ {
+  "w": "flamboyant",
+  "t": "He’d put on the gold helmet, the <u>flamboyant</u> one, with the wings, so that nobody could possibly miss him.",
+  "s": "As used in the text, what does the word “flamboyant” most nearly mean?",
+  "o": [
+   "Heavy",
+   "Borrowed",
+   "Bright and showy",
+   "Badly made"
+  ],
+  "a": 2,
+  "y": "He wants to be seen. This word came from an earlier story."
+ },
+ {
+  "w": "impervious",
+  "t": "He sewed them on, one on top of another, until the thing was <u>impervious</u> to anything with teeth.",
+  "s": "As used in the text, what does the word “impervious” most nearly mean?",
+  "o": [
+   "Hard to lift",
+   "Known",
+   "Very attractive",
+   "Impossible to get through"
+  ],
+  "a": 3,
+  "y": "The wolf can’t bite through it. This word came from an earlier story."
+ },
+ {
+  "w": "stalemate",
+  "t": "It was a <u>stalemate</u>, and it was going to be one until they’d both stopped breathing.",
+  "s": "As used in the text, what does the word “stalemate” most nearly mean?",
+  "o": [
+   "Fight that neither side can win",
+   "Short rest",
+   "Old friendship",
+   "Stupid mistake"
+  ],
+  "a": 0,
+  "y": "Neither one would let go. This word came from an earlier story."
+ },
+ {
+  "w": "antipathy",
+  "t": "There had been an <u>antipathy</u> between those two for as long as there had been anybody.",
+  "s": "As used in the text, what does the word “antipathy” most nearly mean?",
+  "o": [
+   "Secret agreement",
+   "Family likeness",
+   "Long silence",
+   "Strong dislike"
+  ],
+  "a": 3,
+  "y": "One of them could hear everything, and the other one couldn’t be quiet. This word came from an earlier story."
+ },
+ {
+  "w": "salvage",
+  "t": "The kitchen was under two feet of water, but we managed to ______ the wedding album and the good saucepan.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "forfeit",
+   "salvage",
+   "instigate",
+   "unleash"
+  ],
+  "a": 1,
+  "y": "They saved what they could. This word came from an earlier story."
+ },
+ {
+  "w": "succumb",
+  "t": "After six days of saying no, Grandpa finally ______ and let the puppy sleep on his bed.",
+  "s": "Which choice completes the text with the most logical and precise word?",
+  "o": [
+   "recanted",
+   "mobilized",
+   "succumbed",
+   "retaliated"
+  ],
+  "a": 2,
+  "y": "He couldn’t hold out any longer. This word came from an earlier story."
+ }
+];
+const KEY='vocab-battle-v1';let ans={};
+try{ans=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" id="q${i}"><p class="n">Question ${i+1} of ${Q.length}</p><p>${q.t}</p><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}"><i>${'ABCD'[j]}</i><span>${o}</span></button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`).join('');
+function draw(i){const q=Q[i],a=ans[i],box=$('#q'+i),done=a!=null;
+  box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=done;b.classList.toggle('ok',done&&j===q.a);b.classList.toggle('no',done&&j===a&&a!==q.a)});
+  box.querySelector('.fb').innerHTML=done?`<p>${a===q.a?'Right.':`Not quite. The answer is ${'ABCD'[q.a]}.`} ${q.y}</p>`+(a===q.a?'':`<button class="link" data-go="${q.w}">See “${q.w}” in the story</button>`):''}
+function score(){const n=Q.filter((q,i)=>ans[i]!=null).length,r=Q.filter((q,i)=>ans[i]===q.a).length,miss=Q.filter((q,i)=>ans[i]!=null&&ans[i]!==q.a).map(q=>q.w);
+  $('#score').innerHTML=n<Q.length?'':`<strong>${r} of ${Q.length} right</strong><p>${miss.length?'Worth another look: '+[...new Set(miss)].join(', ')+'.':'You can use these words now. Try explaining one to somebody.'}</p><p><a class="rv" href="review.html">Mix them with every other word in the review quiz</a></p><button class="link" id="again">Start the quiz over</button>`}
+Q.forEach((q,i)=>draw(i));score();
+document.addEventListener('click',e=>{const o=e.target.closest('.opt'),g=e.target.closest('[data-go]');
+  if(o&&!o.disabled){const i=+o.dataset.q;ans[i]=+o.dataset.o;save();draw(i);score()}
+  else if(g){const b=$('#w-'+g.dataset.go);b.scrollIntoView({block:'center'});b.classList.add('flash');setTimeout(()=>b.classList.remove('flash'),2200)}
+  else if(e.target.id==='again'){ans={};save();Q.forEach((q,i)=>draw(i));score();$('#quiz').scrollIntoView()}});
+
+const row=([w,[say,kind,def,,root]])=>`<dt>${w}<small>${say}, ${kind}</small></dt><dd>${def}</dd><dd class="root">${root}</dd>`, rows=Object.entries(W);
+$('#list').innerHTML=rows.filter(r=>!BACK[r[0]]).map(row).join('');
+$('#old').innerHTML=rows.filter(r=>BACK[r[0]]).map(row).join('');
+}
+</script>
+<script>try{localStorage.setItem('vocab-last','battle')}catch(e){}</script>
+</body>
+</html>

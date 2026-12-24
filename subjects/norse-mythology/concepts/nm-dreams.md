@@ -2,6 +2,7 @@
 id: nm-dreams
 title: Bad dreams and a promise
 prereqs: [nm-gods]
+story: dreams
 big: When Baldr dreams of his death, his mother makes everything in the world swear not to hurt him.
 recap: Baldr, the much loved son of Odin and Frigg, had dark dreams. Frigg took oaths from fire, water, metal, stones, animals and more, but skipped the young mistletoe.
 check:

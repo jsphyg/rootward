@@ -2,6 +2,7 @@
 id: nm-signs
 title: The great winter
 prereqs: [nm-bound, nm-sunmoon]
+story: signs
 big: The end begins with three winters in a row, war among people and the swallowing of the sun.
 recap: Before Ragnarok comes Fimbulwinter, three winters with no summer. Families turn on each other, wolves catch the sun and moon, the earth shakes and every chain breaks.
 check:
