@@ -4,8 +4,9 @@ const E = window.Loop, $ = id => document.getElementById(id), cv = $("cv"), g = 
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 const INK = "#f4e7b8", DARK = "#1a110c", BRASS = "#d8b25c", ACC = "#86c9bd";
 const LEDC = { red: "#ff5b4a", green: "#6fe06a", blue: "#6aa8ff" };
-const PARTS = [["wire", "Wire"], ["battery", "Battery"], ["switch", "Switch"], ["button", "Button"], ["lamp", "Lamp"], ["resistor", "Resistor"], ["led", "LED"], ["capacitor", "Capacitor"], ["transistor", "Transistor"], ["speaker", "Speaker"]];
-const VALUES = { resistor: [100, 330, 1000, 3300, 10000, 100000, 330000, 470000, 1000000], led: ["red", "green", "blue"], capacitor: [0.01, 0.1, 1, 10, 100, 470, 1000, 2200], transistor: ["NPN", "PNP"] };
+const PARTS = [["wire", "Wire"], ["battery", "Battery"], ["switch", "Switch"], ["button", "Button"], ["lamp", "Lamp"], ["resistor", "Resistor"], ["led", "LED"], ["capacitor", "Capacitor"], ["transistor", "Transistor"], ["speaker", "Speaker"], ["gate", "Chip"], ["bridge", "Hop wire"]];
+const VALUES = { resistor: [100, 330, 1000, 3300, 10000, 100000, 330000, 470000, 1000000], led: ["red", "green", "blue"], capacitor: [0.01, 0.1, 1, 10, 100, 470, 1000, 2200], transistor: ["NPN", "PNP"], gate: ["AND", "OR", "NAND", "NOR", "XOR"] };
+const isLong = t => E.LONG.includes(t); // covers three pegs
 const show = p => p.type === "resistor" ? p.value.toLocaleString("en-US") + " Ω" : p.type === "capacitor" ? p.value + " µF" : p.value, short = v => v >= 1e6 ? v / 1e6 + "M" : v >= 1e5 ? v / 1e3 + "k" : v;
 const SPEEDS = [[1, "Time 1×"], [0.1, "Slow 1/10"], [0.01, "Slow 1/100"], [0, "Paused"]];
 const KEY = "loopboard1", FREE = { cols: 6, rows: 7 };
@@ -15,7 +16,7 @@ let st = { at: 0, free: false, goals: {}, seen: {}, boards: {}, sound: true, vol
 let c, sol, mission, mem, latched, ui, tool = "wire", sel = null, undo = [], redo = [], speed = 0, dirty = true, idle = false, nextId = 1, told = false, note = "";
 let parts = [], pick = {}, press = null, pressSnap = null, drag = null, cur = null, phase = {}, puffs = [], trace = [], tNow = 0, lastExplain = 0, info = { kind: "idle", text: "", pegs: [], parts: [] }, exNote = "";
 
-const bare = p => { const { ups, on, clock, ...q } = p; return { ...q, heat: 0 }; };
+const bare = p => { const { ups, on, clock, x, y, wait, next, ...q } = p; return { ...q, heat: 0 }; };
 const snap = () => JSON.stringify(c.parts.map(bare));
 const restore = s => { c.parts = JSON.parse(s); sel = null; nextId = 1 + Math.max(0, ...c.parts.map(p => p.id)); touched(); };
 const mark = s => { undo.push(s || snap()); if (undo.length > 80) undo.shift(); redo = []; };
@@ -35,6 +36,7 @@ function open(i, fresh) { // i = mission number, or -1 for free build
   if (mission && done()) { mem.finished = true; }
   undo = []; redo = []; sel = null; sol = null; trace = []; pick = { ...(mission && mission.preset) }; exNote = ""; puffs = [];
   if (mission && mission.watch) { const w = c.parts.find(p => p.type === mission.watch); if (w) sel = w.id; }
+  const show = mission ? mission.tray || PARTS.slice(0, 10).map(x => x[0]) : PARTS.map(x => x[0]); for (const b of $("tray").children) b.hidden = !show.includes(b.dataset.t); $("tray").className = show.length > 10 ? "six" : show.length < 6 ? "few" : ""; $("app").classList.toggle("tall", c.rows > 7); icons();
   setTool(mission ? mission.tool : "wire"); $("hint").hidden = true; hide(); size(); touched(); draw_goals();
 }
 const done = () => mission && mission.goals.every((x, i) => latched[i]);
@@ -58,7 +60,7 @@ function nearSpan(x, y, far = 0.62, up = true) {
     const dx = Math.abs(x - X(k)) / S, dy = Math.abs(y - Y(k)) / S, busy = [[k - d, k], [k, k + d]].filter(e => { const q = onEdge(...e); return q && q !== (drag && drag.part); }).length, v = (d === 1 ? dx + 1.7 * dy : dy + 1.7 * dx) + 0.06 * busy + ((d !== 1) === up ? 0 : 0.03); if (v < bd) { bd = v; best = [k - d, k, k + d]; }
   } return best;
 }
-const spot = (type, x, y, far, up) => type === "transistor" ? nearSpan(x, y, far * 1.15, up) : nearEdge(x, y, far);
+const spot = (type, x, y, far, up) => isLong(type) ? nearSpan(x, y, far * 1.15, up) : nearEdge(x, y, far);
 const vertical = e => Math.abs(e[0] - e[1]) > 1;
 function nearEdge(x, y, far = 0.55) { let best = null, bd = far * S; for (const [a, b] of edges()) { const d = Math.hypot(x - (X(a) + X(b)) / 2, y - (Y(a) + Y(b)) / 2); if (d < bd) { bd = d; best = [a, b]; } } return best; }
 function nearPeg(x, y, far = 0.5) { const cx = Math.round((x - M) / S), cy = Math.round((y - M) / S); if (cx < 0 || cy < 0 || cx >= c.cols || cy >= c.rows) return -1; const k = cx + cy * c.cols; return Math.hypot(x - X(k), y - Y(k)) < far * S ? k : -1; }
@@ -66,15 +68,17 @@ function hit(x, y) { let best = null, bd = 0.32 * S; for (const p of c.parts) { 
 
 // ---------- changing the circuit ----------
 const facing = (type, a, b) => type === "transistor" ? valueOf(type) === "PNP" ? [Math.max(a, b), Math.min(a, b)] : [Math.min(a, b), Math.max(a, b)] : type === "battery" && Math.abs(a - b) > 1 ? [Math.max(a, b), Math.min(a, b)] : [Math.min(a, b), Math.max(a, b)]; // new batteries point up or right
-const valueOf = type => VALUES[type] ? pick[type] || (type === "resistor" ? 100 : type === "led" ? "red" : type === "transistor" ? "NPN" : 1000) : undefined;
+const valueOf = type => VALUES[type] ? pick[type] || (type === "resistor" ? 100 : type === "led" ? "red" : type === "transistor" ? "NPN" : type === "gate" ? "AND" : 1000) : undefined;
+const stuck = (run, keep) => run.some((k, i) => { const q = i && onEdge(run[i - 1], k); return q && q !== keep && q.fixed; }); // named switches and lights stay where they are
 function put(type, run, keep) { // run is the pegs it will cover, two or three of them
+  if (stuck(run, keep)) return false;
   for (let k = 1; k < run.length; k++) { const old = onEdge(run[k - 1], run[k]); if (old && old !== keep) c.parts = c.parts.filter(p => p !== old); }
   const a = run[0], b = run[run.length - 1], [p, q] = keep ? [a, b] : facing(type, a, b), m = run.length > 2 ? { m: run[1] } : {};
   if (keep) Object.assign(keep, { a, b, ...m }); else c.parts.push({ id: nextId++, type, a: p, b: q, ...m, value: valueOf(type), closed: false, broken: false, vc: 0, heat: 0 });
 }
-function place(type, run) { mark(); put(type, run); if (sel && !c.parts.some(p => p.id === sel)) sel = null; snd("snap"); touched(); }
-function remove(p) { mark(); c.parts = c.parts.filter(q => q !== p); if (sel === p.id) sel = null; snd("lift"); touched(); }
-function turn(p) { mark(); [p.a, p.b] = [p.b, p.a]; p.vc = -(p.vc || 0); snd("snap"); touched(); }
+function place(type, run) { if (stuck(run)) return snd("tick"); mark(); put(type, run); if (sel && !c.parts.some(p => p.id === sel)) sel = null; snd("snap"); touched(); }
+function remove(p) { if (p.fixed) return; mark(); c.parts = c.parts.filter(q => q !== p); if (sel === p.id) sel = null; snd("lift"); touched(); }
+function turn(p) { if (p.fixed || p.type === "gate" || p.type === "bridge") return; mark(); [p.a, p.b] = [p.b, p.a]; p.vc = -(p.vc || 0); snd("snap"); touched(); }
 function toggle(p) { mark(); p.closed = !p.closed; snd("click"); touched(); }
 function renew(p) { mark(); p.broken = false; p.heat = 0; p.why = null; snd("snap"); touched(); }
 function setVal(p, d) { const L = VALUES[p.type], i = L.indexOf(p.value) + d; if (i < 0 || i >= L.length) return; mark(); p.value = pick[p.type] = L[i]; if (p.type === "capacitor") { p.vc = 0; trace = []; } if (p.type === "transistor") [p.a, p.b] = [p.b, p.a]; snd("click"); touched(); }
@@ -99,7 +103,7 @@ cv.addEventListener("pointerdown", e => {
 cv.addEventListener("pointermove", e => {
   if (!drag || e.pointerId !== drag.id) return; const [x, y] = at(e);
   if (drag.kind === "tap" && Math.hypot(x - drag.x, y - drag.y) > (drag.part && drag.part.type === "button" ? 22 : 11)) {
-    if (drag.part) { release(); drag.kind = "move"; drag.type = drag.part.type; }
+    if (drag.part) { if (drag.part.fixed) return; release(); drag.kind = "move"; drag.type = drag.part.type; }
     else if (tool === "wire") { drag.kind = "wire"; drag.last = nearPeg(drag.x, drag.y, 0.75); drag.snap = snap(); drag.laid = []; }
     else { drag.kind = "new"; drag.type = tool; }
   }
@@ -114,8 +118,8 @@ cv.addEventListener("pointermove", e => {
   } else if (drag.kind === "move" || drag.kind === "new") carry(e, drag);
 });
 function carry(e, d) {
-  const [x, y] = at(e), lift = d.touch ? 46 : 0; const was = d.part ? vertical(legs(d.part)[0]) : d.type === "transistor"; d.edge = spot(d.type, x, y - lift, 0.62, was);
-  const G = $("ghost") || document.body.appendChild(Object.assign(document.createElement("canvas"), { id: "ghost" })), long = d.type === "transistor" ? 2 : 1, n = S * 1.3 * long, q = Math.min(3, devicePixelRatio || 1);
+  const [x, y] = at(e), lift = d.touch ? 46 : 0; const was = d.part ? vertical(legs(d.part)[0]) : isLong(d.type); d.edge = spot(d.type, x, y - lift, 0.62, was);
+  const G = $("ghost") || document.body.appendChild(Object.assign(document.createElement("canvas"), { id: "ghost" })), long = isLong(d.type) ? 2 : 1, n = S * 1.3 * long, q = Math.min(3, devicePixelRatio || 1);
   if (!d.g) { d.g = true; G.width = G.height = n * q; G.style.width = G.style.height = n + "px"; G.hidden = false; }
   const up = d.edge ? vertical(d.edge) : was, k = G.getContext("2d"); k.setTransform(q, 0, 0, q, 0, 0); k.clearRect(0, 0, n, n);
   const [fa, fb] = d.part ? [d.part.a, d.part.b] : up ? facing(d.type, c.cols, 0) : [0, 1], sg = Math.sign(fb - fa) || 1; k.globalAlpha = 0.9;
@@ -127,7 +131,7 @@ function drop(d) {
   if (d.kind === "new") { if (d.edge) place(d.type, d.edge); }
   else if (d.kind === "move") {
     const p = d.part; if (!c.parts.includes(p)) return;
-    if (!d.edge) return remove(p); const run = p.b > p.a ? d.edge : d.edge.slice().reverse(); if (run[0] === p.a && run[run.length - 1] === p.b) return;
+    if (!d.edge) return remove(p); const run = p.b > p.a ? d.edge : d.edge.slice().reverse(); if (run[0] === p.a && run[run.length - 1] === p.b || stuck(run, p)) return;
     mark(); put(p.type, run, p); snd("snap"); touched();
   }
 }
@@ -193,9 +197,23 @@ function transistor(k, p, x, y, dx, dy, L, o) {
   if (p.broken) { const cx = x + dx * L, cy = y + dy * L; k.strokeStyle = "#f09a88"; k.lineWidth = 4 * u; k.lineCap = "round"; k.beginPath(); k.moveTo(cx + 15 * u, cy - 24 * u); k.lineTo(cx + 26 * u, cy - 13 * u); k.moveTo(cx + 26 * u, cy - 24 * u); k.lineTo(cx + 15 * u, cy - 13 * u); k.stroke(); }
 }
 
+// A wire that goes round the middle peg without touching it.
+function hop(k, x, y, dx, dy, L, o) {
+  const u = L / 72; k.save(); k.translate(x, y); k.rotate(Math.atan2(dy, dx)); k.lineCap = k.lineJoin = "round"; const run = e => { k.beginPath(); for (let n = 0; n <= 40; n++) { const [a, b] = through(n / 40); n ? k.lineTo(a * L, b * L + e) : k.moveTo(a * L, b * L + e); } k.stroke(); };
+  k.strokeStyle = "#1a110c"; k.lineWidth = 19 * u; run(1.5 * u); k.strokeStyle = o.ca || "rgb(116,94,74)"; k.lineWidth = 13 * u; run(0); k.strokeStyle = "#fff3"; k.lineWidth = 2 * u; run(-3 * u); k.restore();
+}
+// A logic chip: inputs at both ends, output at the middle peg. The small window shows whether the output is on.
+function chip(k, p, x, y, dx, dy, L, o) {
+  const u = L / 72, ca = o.ca || "rgb(116,94,74)", cb = o.cb || ca, h = 24 * u, up = dy !== 0, on = !!p.on;
+  k.save(); k.translate(x, y); k.rotate(Math.atan2(dy, dx)); k.lineCap = "round"; k.lineWidth = 15 * u; for (const [a, b, f] of [[0, 0.3, ca], [1.7, 2, cb]]) { k.strokeStyle = f; k.beginPath(); k.moveTo(a * L, 0); k.lineTo(b * L, 0); k.stroke(); }
+  rr(k, 0.17 * L, -h + 3 * u, 1.66 * L, 2 * h, 6 * u); k.fillStyle = "#0009"; k.fill(); rr(k, 0.17 * L, -h, 1.66 * L, 2 * h, 6 * u); k.fillStyle = "#dfe3ea"; k.fill(); k.strokeStyle = "#fff"; k.lineWidth = 1.5 * u; k.stroke();
+  k.restore(); const [ax, ay] = [x + dx * L * 0.5, y + dy * L * 0.5], [bx, by] = [x + dx * L * 1.5, y + dy * L * 1.5], first = up ? dy > 0 : dx > 0, [tx, ty, wx, wy] = first ? [ax, ay, bx, by] : [bx, by, ax, ay], n = p.value.length; // the name always sits left or on top
+  word(k, p.value, tx, ty + u, (n > 3 ? 15.5 : 18.5) * u, "#1b2430", 750); rr(k, wx - 16 * u, wy - 9 * u, 32 * u, 18 * u, 5 * u); k.fillStyle = on ? "#ffd36b" : "#39424f"; k.fill(); word(k, on ? "on" : "off", wx, wy + 0.5 * u, 13 * u, on ? "#3a2a08" : "#c3cad5");
+}
+
 // Draw one part from (x,y) toward direction (dx,dy), L pixels long.
 function part(k, p, x, y, dx, dy, L, o) {
-  if (p.type === "transistor") return transistor(k, p, x, y, dx, dy, L, o);
+  if (p.type === "transistor") return transistor(k, p, x, y, dx, dy, L, o); if (p.type === "gate") return chip(k, p, x, y, dx, dy, L, o); if (p.type === "bridge") return hop(k, x, y, dx, dy, L, o);
   const ca = o.ca || "rgb(116,94,74)", cb = o.cb || ca, cx = x + dx * L / 2, cy = y + dy * L / 2, u = L / 72, th = 15 * u;
   k.save(); k.translate(x, y); k.rotate(Math.atan2(dy, dx)); k.lineCap = "round";
   // leads, colored by voltage
@@ -237,6 +255,7 @@ function part(k, p, x, y, dx, dy, L, o) {
 function light(x, y, r, rgb, a) { const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${rgb},${a})`); q.addColorStop(0.35, `rgba(${rgb},${a * 0.38})`); q.addColorStop(1, `rgba(${rgb},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
 const pace = i => Math.min(4.2, 0.62 * Math.pow(Math.abs(i) * 1000, 0.4)); // spacings per second: squeezed, so 1 mA and 1 A both read
 
+const layer = p => p.type === "gate" ? 0 : p.type === "bridge" ? 2 : 1; // chips lie under wires, hop wires go over them
 function draw(dt) {
   if (!sol) return; const u = S / 72, t = tNow; vmax = Math.max(3, ...sol.volts.filter(v => v !== undefined)); const slow = speed === 3 ? 0 : [1, 0.4, 0.15][speed];
   g.clearRect(0, 0, W, H); rr(g, 0, 0, W, H, 20); g.fillStyle = "#33241a"; g.fill(); g.save(); g.clip();
@@ -246,19 +265,21 @@ function draw(dt) {
   // the guided gap in the very first mission
   if (mission && mission.id === "loop" && !latched[0] && info.pegs.length === 2 && Math.abs(X(info.pegs[0]) - X(info.pegs[1])) + Math.abs(Y(info.pegs[0]) - Y(info.pegs[1])) < S * 1.1) { const [a, b] = info.pegs; g.setLineDash([8 * u, 8 * u]); g.strokeStyle = ACC; g.lineWidth = 4 * u; const h = Y(a) === Y(b); const cx = (X(a) + X(b)) / 2, cy = (Y(a) + Y(b)) / 2; rr(g, cx - (h ? 25 : 15) * u, cy - (h ? 15 : 25) * u, (h ? 50 : 30) * u, (h ? 30 : 50) * u, 12 * u); g.stroke(); g.setLineDash([]); }
   const glows = [];
-  for (const p of c.parts) {
+  for (const p of c.parts.slice().sort((a, b) => layer(a) - layer(b))) {
     const x = X(p.a), y = Y(p.a), dx = Math.sign(X(p.b) - x), dy = Math.sign(Y(p.b) - y), b = E.glow(p, sol), len = p.m === undefined ? S : 2 * S; g.globalAlpha = p === moving ? 0.25 : 1;
     if (sel === p.id) { const h = 27 * u; rr(g, Math.min(x, X(p.b)) + (dx ? S * 0.08 : -h), Math.min(y, Y(p.b)) + (dy ? S * 0.08 : -h), dx ? len - S * 0.16 : 2 * h, dy ? len - S * 0.16 : 2 * h, 15 * u); g.strokeStyle = INK; g.lineWidth = 3 * u; g.stroke(); }
     part(g, p, x, y, dx, dy, S, { ca: vcol(volt(p.a)), cb: vcol(volt(p.b)), glow: b, full: Math.max(vmax, 3), amps: sol.I[p.id], push: Math.min(1, Math.abs(sol.I[p.id] || 0) / 0.09), ring: p.type === "speaker" ? ringing() : 0 }); g.globalAlpha = 1;
     if (b > 0) glows.push([(x + X(p.b)) / 2, (y + Y(p.b)) / 2, p.type === "lamp" ? "255,205,110" : { red: "255,80,60", green: "100,235,100", blue: "95,155,255" }[p.value], b]);
   }
   for (const k of new Set(c.parts.flatMap(p => p.m === undefined ? [p.a, p.b] : [p.a, p.m, p.b]))) { disc(g, X(k), Y(k) + 2 * u, 11 * u, "#0007"); disc(g, X(k), Y(k), 10.5 * u, BRASS); disc(g, X(k), Y(k), 6.5 * u, "#8f6f33"); disc(g, X(k) - 1.5 * u, Y(k) - 1.5 * u, 3 * u, "#f3dc9b"); }
+  for (const p of c.parts) if (p.tag) { const h = p.b - p.a, up = Math.abs(h) > 1, x = (X(p.a) + X(p.b)) / 2 - (up ? 0.43 * S : 0), y = (Y(p.a) + Y(p.b)) / 2 - (up ? 0 : 0.44 * S), px = Math.max(12, 19 * u); g.font = `750 ${px}px Inter,system-ui,sans-serif`; const w = Math.max(px * 1.45, g.measureText(p.tag).width + px * 0.6); if (p.tag !== "L") { rr(g, x - w / 2, y - px * 0.72, w, px * 1.44, px * 0.4); g.fillStyle = "#1a110c"; g.fill(); word(g, p.tag, x, y + 0.5, px, E.isContact(p) ? ACC : INK, 750); } }
   g.globalCompositeOperation = "lighter"; for (const [x, y, rgb, b] of glows) light(x, y, S * (0.5 + 1.15 * b), rgb, Math.min(0.85, 0.25 + 0.5 * b)); g.globalCompositeOperation = "source-over";
   // moving dots: conventional current, from + round to −
   for (const p of c.parts) {
     const i = sol.I[p.id] || 0; if (Math.abs(i) < 5e-5 || p === moving) continue; const f = i > 0, x0 = X(f ? p.a : p.b), y0 = Y(f ? p.a : p.b), dx = Math.sign(X(f ? p.b : p.a) - x0), dy = Math.sign(Y(f ? p.b : p.a) - y0);
     phase[p.id] = still.matches ? 0.5 : ((phase[p.id] || 0) + pace(i) * dt * slow) % 1; const r = (2.5 + Math.min(1.4, Math.abs(i) * 6)) * u;
-    if (p.type === "transistor") { for (let n = 0; n < 7; n++) { const q = (n + phase[p.id]) / 7, [d, w] = through(q); if (f ? d > 0.27 && d < 0.73 : d > 1.27 && d < 1.73) continue; /* keep the label clear */ const z = f ? 1 : -1, x = x0 + S * (dx * d - dy * w * z), y = y0 + S * (dy * d + dx * w * z); disc(g, x, y, r + 1.4 * u, "#1a110cb0"); disc(g, x, y, r, "#fffbe6"); } continue; }
+    if (p.type === "gate") continue;
+    if (p.type === "transistor" || p.type === "bridge") { for (let n = 0; n < 7; n++) { const q = (n + phase[p.id]) / 7, [d, w] = through(q); if (p.type === "transistor" && (f ? d > 0.27 && d < 0.73 : d > 1.27 && d < 1.73)) continue; /* keep the label clear */ const z = f ? 1 : -1, x = x0 + S * (dx * d - dy * w * z), y = y0 + S * (dy * d + dx * w * z); disc(g, x, y, r + 1.4 * u, "#1a110cb0"); disc(g, x, y, r, "#fffbe6"); } continue; }
     for (let n = 0; n < 3; n++) { const s = (n + phase[p.id]) / 3, body = p.type !== "wire" && s > 0.17 && s < 0.83; if (body && p.type !== "led" && p.type !== "lamp" && !(E.isContact(p))) { if (p.type === "capacitor" || p.type === "resistor" || p.type === "battery" || p.type === "speaker") continue; } const x = x0 + dx * S * s, y = y0 + dy * S * s; if (still.matches) { g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx)); g.strokeStyle = "#fffbe6"; g.lineWidth = 2.5 * u; g.beginPath(); g.moveTo(-3 * u, -4 * u); g.lineTo(3 * u, 0); g.lineTo(-3 * u, 4 * u); g.stroke(); g.restore(); } else { disc(g, x, y, r + 1.4 * u, "#1a110cb0"); disc(g, x, y, r, "#fffbe6"); } }
   }
   const beat = still.matches ? 1 : 0.5 + 0.5 * Math.sin(t * 6), show = info.kind === "bad" || told || !info.answer;
@@ -276,9 +297,10 @@ let sayKey = "";
 function speak() {
   let q = info; const rh = rhythm(); if (rh && q.kind !== "bad") q = { kind: "good", text: rh, pegs: [], parts: [] };
   const co = mission && mission.coach && q.kind !== "bad" ? mission.coach(E, c, sol, mem) : null; if (co) q = { kind: "warn", text: co, pegs: [], parts: [] };
+  const tr = tabNow(); if (tr && info.kind !== "bad" && !(told && info.answer && !tr.row.right)) { const [t, good] = tellRow(tr); q = { kind: good ? "good" : "dark", text: t, pegs: [], parts: [], why: !good && info.answer }; }
   const quiet = q.answer && !told, L = E.lights(c).filter(p => !E.lit(p, sol)), text = quiet ? (L.length > 1 && L.length < E.lights(c).length ? "Something here is still dark." : L.length ? `The ${E.NAME[L[0].type]} is dark.` : "Nothing is flowing.") + " Want to know why?" : q.text;
   const canUndo = q.kind === "bad" && undo.length > 0;
-  if ($("saytext").textContent !== text) $("saytext").textContent = text; $("say").className = q.kind; $("why").hidden = !quiet; $("fix").hidden = !canUndo;
+  if ($("saytext").textContent !== text) $("saytext").textContent = text; $("say").className = q.kind; $("why").hidden = !(quiet || q.why); $("fix").hidden = !canUndo;
   const key = text.replace(/[\d.]+/g, ""); if (key !== sayKey) { sayKey = key; $("live").textContent = text; }
 }
 // Something going on and off by itself needs its own words.
@@ -287,6 +309,23 @@ function rhythm() {
   for (const p of c.parts) { const t = E.pace(p); if (!t || p.clock - p.ups[2] > t * 1.6) continue; const n = E.NAME[p.type]; if (p.type === "speaker" && t < 0.013) return `The speaker is playing a note: about ${Math.round(1 / t)} Hz, which means that many ticks a second.`; return t < 0.5 ? `The ${n} is ${p.type === "speaker" ? "ticking" : "blinking"} by itself, about ${Math.round(1 / t)} times a second.` : `The ${n} is ${p.type === "speaker" ? "ticking" : "blinking"} by itself, once every ${t.toFixed(1)} seconds.`; }
   return "";
 }
+// ---------- the table of every setting ----------
+const tabs = () => mission && mission.tabs ? mission.tabs[Math.min(mission.tabs.length - 1, done() ? 99 : Math.max(0, latched.length ? mission.goals.findIndex((x, i) => !latched[i]) : 0))] : null;
+function tabNow() { const t = tabs(); if (!t) return null; const rows = E.table(c, t), k = t.in.reduce((a, n, i) => { const p = c.parts.find(q => q.tag === n); return a + (p && p.closed ? 1 << i : 0); }, 0); return { t, rows, k, row: rows[k] }; }
+const nameRow = (t, r) => t.label ? t.label(r.set) : r.names.length === 0 ? "none" : r.names.length === t.in.length && t.in.length === 2 ? "both" : r.names.join(" ");
+function tellRow({ t, row, rows }) {
+  const rest = rows.every(r => r.right) ? "That's right." : "Next, fix the settings marked ✗.";
+  const live = t.out.map(n => { const p = c.parts.find(q => q.tag === n); return !!p && E.lit(p, sol); }), good = row.right && live.every((v, i) => v === row.want[i]); if (t.tell) return [t.tell(row.set, live, row.want) + (good && rest !== "That's right." ? " " + rest : ""), good];
+  const on = row.names.length ? row.names.join(" and ") + (row.names.length > 1 ? " are on" : " is on") : t.in.length > 1 ? "Every switch is off" : `${t.in[0]} is off`, w = row.want[0];
+  return [good ? `${on}, and the light is ${w ? "on" : "dark"}. ${rest}` : `${on}. The light should be ${w ? "on" : "dark"}, but it's ${live[0] ? "on" : "dark"}.`, good];
+}
+let tabKey = "";
+function drawTab() {
+  const T = $("tab"), n = tabNow(); T.hidden = !n; if (!n) { tabKey = ""; return; } const key = mission.id + n.rows.map(r => +r.right).join("") + n.k + mission.tabs.indexOf(n.t); if (key === tabKey) return; tabKey = key;
+  if (T.children.length !== n.rows.length) { T.replaceChildren(...n.rows.map((r, k) => { const b = document.createElement("button"); b.onclick = () => setRow(k); b.append(document.createElement("span"), document.createElement("i")); return b; })); T.dataset.n = n.rows.length; }
+  n.rows.forEach((r, k) => { const b = T.children[k]; b.className = r.right ? "ok" : "no"; b.setAttribute("aria-pressed", k === n.k); b.firstChild.textContent = nameRow(n.t, r); b.setAttribute("aria-label", `${nameRow(n.t, r)}: ${r.right ? "right" : "not right yet"}. Set the switches this way.`); });
+}
+function setRow(k) { const t = tabs(); mark(); t.in.forEach((n, i) => { const p = c.parts.find(q => q.tag === n); if (p) p.closed = !!(k >> i & 1); }); snd("click"); touched(); }
 $("why").onclick = () => { told = true; speak(); };
 let readKey = "";
 function readout() {
@@ -296,13 +335,13 @@ function readout() {
     if (!p) R.innerHTML = `<div class="legend">Wire color is push: 0 V<span class="bar"></span>${Math.round(vmax)} V. Moving dots are current. Tap a part to measure it.</div>`;
     else {
       const v = VALUES[p.type], i = v ? v.indexOf(p.value) : 0;
-      R.innerHTML = `<div class="txt"><b></b><span></span></div>` + (p.type === "capacitor" ? `<canvas id="trace" width="192" height="114" aria-hidden="true"></canvas>` : "") + (p.broken ? `<button data-a="new" class="main">Put in a new one</button>` : (v ? `<div class="step"><button data-a="less" aria-label="Previous size" ${i ? "" : "disabled"}>‹</button><span>${show(p)}</span><button data-a="more" aria-label="Next size" ${i < v.length - 1 ? "" : "disabled"}>›</button></div>` : "") + (["led", "battery", "transistor"].includes(p.type) ? `<button data-a="turn">Turn</button>` : "") + (p.type === "capacitor" ? `<button data-a="empty">Empty it</button>` : "")) + (p.broken || p.type === "capacitor" ? "" : `<button data-a="remove">Remove</button>`);
+      R.innerHTML = `<div class="txt"><b></b><span></span></div>` + (p.type === "capacitor" ? `<canvas id="trace" width="192" height="114" aria-hidden="true"></canvas>` : "") + (p.broken ? `<button data-a="new" class="main">Put in a new one</button>` : (v ? `<div class="step"><button data-a="less" aria-label="Previous size" ${i ? "" : "disabled"}>‹</button><span>${show(p)}</span><button data-a="more" aria-label="Next size" ${i < v.length - 1 ? "" : "disabled"}>›</button></div>` : "") + (["led", "battery", "transistor"].includes(p.type) && !p.fixed ? `<button data-a="turn">Turn</button>` : "") + (p.type === "capacitor" ? `<button data-a="empty">Empty it</button>` : "")) + (p.broken || p.fixed || p.type === "capacitor" ? "" : `<button data-a="remove">Remove</button>`);
       for (const b of R.querySelectorAll("[data-a]")) b.onclick = () => { const q = c.parts.find(z => z.id === sel); if (q) ({ new: () => renew(q), less: () => setVal(q, -1), more: () => setVal(q, 1), turn: () => turn(q), empty: () => empty(q), remove: () => remove(q) })[b.dataset.a](); readout(); };
     }
   }
   if (p) {
-    const v = Math.abs(E.across(p, sol)), i = Math.abs(sol.I[p.id] || 0), T = R.querySelector(".txt"); T.firstChild.textContent = p.type === "led" ? p.value[0].toUpperCase() + p.value.slice(1) + " LED" : PARTS.find(q => q[0] === p.type)[1];
-    T.lastChild.textContent = p.broken ? "Burned out" : p.type === "transistor" ? `Middle ${E.A(sol.IB[p.id] || 0)}, main ${E.A(i)}` : p.type === "capacitor" ? E.VV(v) : `${E.VV(v)}, ${E.A(i)}`;
+    const v = Math.abs(E.across(p, sol)), i = Math.abs(sol.I[p.id] || 0), T = R.querySelector(".txt"); T.firstChild.textContent = p.type === "led" ? p.value[0].toUpperCase() + p.value.slice(1) + " LED" : p.type === "gate" ? p.value + " chip" : PARTS.find(q => q[0] === p.type)[1];
+    T.lastChild.textContent = p.broken ? "Burned out" : p.type === "gate" ? `In: ${p.x ? "on" : "off"}, ${p.y ? "on" : "off"}. Out: ${p.on ? "on" : "off"}` : p.type === "transistor" ? `Middle ${E.A(sol.IB[p.id] || 0)}, main ${E.A(i)}` : p.type === "capacitor" ? E.VV(v) : `${E.VV(v)}, ${E.A(i)}`;
     if (p.type === "capacitor" && $("trace")) { const k = $("trace").getContext("2d"); k.clearRect(0, 0, 192, 114); k.fillStyle = DARK; k.fillRect(0, 0, 192, 114); k.strokeStyle = "#8fbcf5"; k.lineWidth = 5; k.beginPath(); trace.forEach((z, n) => { const y = 106 - 98 * Math.min(1, z / vmax); n ? k.lineTo(n / 119 * 192, y) : k.moveTo(0, y); }); k.stroke(); }
   }
 }
@@ -330,11 +369,11 @@ function finish() {
 $("menu").onclick = () => {
   const s = $("sheet"), n = MISSIONS.filter(m => st.seen[m.id]).length;
   const home = document.documentElement.dataset.home;
-  s.innerHTML = `${home ? `<a class="home" href="${home}">← Atlas</a>` : ""}<h2>Loopboard</h2><p>Snap parts together and see the electricity run. ${n ? n + " of " + MISSIONS.length + " missions done." : "Twenty short missions, or build what you like."}</p>
+  s.innerHTML = `${home ? `<a class="home" href="${home}">← Atlas</a>` : ""}<h2>Loopboard</h2><p>Snap parts together and see the electricity run. ${n ? n + " of " + MISSIONS.length + " missions done." : "Thirty short missions, or build what you like."}</p>
   <div class="row"><button data-free class="${mission ? "" : "main"}">Free build</button><button data-x="volts" aria-pressed="${st.volts}">Volts on pegs: ${st.volts ? "on" : "off"}</button><button data-x="sound" aria-pressed="${st.sound}">Sound: ${st.sound ? "on" : "off"}</button></div>
   <ul id="list">${MISSIONS.map((m, i) => `${m.part ? `<li class="part">${m.part}</li>` : ""}<li><button data-m="${i}" class="${st.seen[m.id] ? "ok" : ""} ${mission === m ? "on" : ""}"><span>${st.seen[m.id] ? "✓" : i + 1}</span><b>${m.title}</b><small>${m.idea}</small></button></li>`).join("")}</ul>
   <h3>Ready-made boards for free build</h3><div class="row">${EXAMPLES.map((x, i) => `<button data-e="${i}">${x.name}</button>`).join("")}</div>
-  <details><summary>What is simplified here</summary><ul><li>Dots show the usual textbook direction, from + to −. The electrons themselves drift the other way.</li><li>Dot speed is squeezed, so tiny and huge currents both fit. Faster always means more.</li><li>A lamp here always holds current back by 30 Ω. A real one starts lower and rises as it heats up.</li><li>Batteries never run down, and resistors and wires never burn.</li><li>A speaker here holds back 30 Ω, and the notes come from the circuit's own current, cleaned up a little.</li><li>Real large capacitors have a + side and must go in the right way round. These don't mind.</li></ul></details>
+  <details><summary>What is simplified here</summary><ul><li>Dots show the usual textbook direction, from + to −. The electrons themselves drift the other way.</li><li>Dot speed is squeezed, so tiny and huge currents both fit. Faster always means more.</li><li>A lamp here always holds current back by 30 Ω. A real one starts lower and rises as it heats up.</li><li>Batteries never run down, and resistors and wires never burn.</li><li>A speaker here holds back 30 Ω, and the notes come from the circuit's own current, cleaned up a little.</li><li>A chip gets its power through the board. Real ones have separate pegs for + and −.</li><li>A chip here takes about three thousandths of a second to answer, so you can watch it in slow time. A real one takes a few billionths.</li><li>Real large capacitors have a + side and must go in the right way round. These don't mind.</li></ul></details>
   <div class="row" style="margin-top:12px"><button data-close>Close</button></div>`;
   s.onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.m) open(+b.dataset.m); else if ("free" in b.dataset) open(-1); else if (b.dataset.e) { const x = EXAMPLES[b.dataset.e]; open(-1); mark(); const w = x.cols || 5, mv = k => k % w + (k / w | 0) * FREE.cols; c.parts = E.build(x.start, w, x.rows).parts.map(p => ({ ...p, a: mv(p.a), b: mv(p.b), ...(p.m === undefined ? {} : { m: mv(p.m) }) })); nextId = c.parts.length + 1; exNote = x.note; touched(); draw_goals(); } else if (b.dataset.x) { st[b.dataset.x] = !st[b.dataset.x]; save(); $("menu").onclick(); } else hide(); };
   $("shade").hidden = false; s.hidden = false; s.querySelector("button").focus({ preventScroll: true });
@@ -371,33 +410,33 @@ const ringing = () => hz && speed === 0 ? 0.6 + 0.4 * Math.sin(tNow * 30) : Math
 document.addEventListener("visibilitychange", playNote);
 
 // ---------- the clock ----------
-let last = 0, checkT = 0, lastTrace = 0, slowT = 0;
+let last = 0, lastJudge = 0, checkT = 0, lastTrace = 0, slowT = 0;
 function frame(now) {
   requestAnimationFrame(frame); const dt = Math.min(0.05, (now - last) / 1000 || 0); last = now; tNow += dt; const sim = dt * SPEEDS[speed][0];
   if (dirty) hark(); listenOn(); playNote();
   if (dirty || !idle) {
-    const prev = sol, ev = [], note = hz && speed === 0; let clicks = 0; if (sim > 0) {
+    const prev = sol, ev = [], note = hz && speed === 0; let clicks = 0, flips = false; if (sim > 0) {
       const spk = E.ofType(c, "speaker")[0], fine = hz ? 1 / hz / 60 : spk || E.ofType(c, "transistor").length ? 0.001 : 0.002, n = note ? 1 : Math.min(60, Math.max(1, Math.ceil(sim / fine))), h = note ? 1 / hz / 72 : sim / n;
-      for (let k = 0; k < n; k++) { const was = spk && sol ? sol.I[spk.id] || 0 : 0; sol = E.step(c, h, sol); if (spk && !note) { const j = Math.abs((sol.I[spk.id] || 0) - was); if (j > 0.012) { lastClick = tNow; if (clicks++ < 4) tick(k / n * dt, j); } } ev.push(...sol.events); if (sol.events.length) sol = E.step(c, 1e-6, sol); } } else sol = E.step(c, 1e-7, prev);
+      for (let k = 0; k < n; k++) { const was = spk && sol ? sol.I[spk.id] || 0 : 0; sol = E.step(c, h, sol); flips = flips || !!sol.flipped; if (spk && !note) { const j = Math.abs((sol.I[spk.id] || 0) - was); if (j > 0.012) { lastClick = tNow; if (clicks++ < 4) tick(k / n * dt, j); } } ev.push(...sol.events); if (sol.events.length) sol = E.step(c, 1e-6, sol); } } else sol = E.step(c, 1e-7, prev);
     for (const x of ev) { const p = c.parts.find(q => q.id === x.id), px = (X(p.a) + X(p.b)) / 2, py = (Y(p.a) + Y(p.b)) / 2; snd("pop"); if (!still.matches) { puffs.push({ x: px, y: py, t: 0, life: 0.35, flash: true }); for (let k = 0; k < 6; k++) puffs.push({ x: px, y: py, vx: (k - 2.5) * 9, t: -k * 0.06, life: 1.1 }); } if (press && pressSnap) mark(pressSnap); sel = p.id; dirty = true; }
-    checkT += sim; const moving = c.parts.some(p => p.type === "capacitor" || p.heat > 0);
+    checkT += sim; const moving = flips || c.parts.some(p => p.type === "capacitor" || p.heat > 0 || p.wait > 0);
     if (dirty || now - lastExplain > 220) { if (dirty || !rhythm()) info = E.explain(c, sol); else info = { kind: "good", text: "", pegs: [], parts: [] }; lastExplain = now; speak(); }
-    if (mission && (dirty || checkT >= 0.03 || ev.length)) judge(Math.max(checkT, 0)), checkT = 0;
-    if (dirty) { save(); buttons(); } idle = !moving && !dirty && !timed(); dirty = false;
+    if (mission && (dirty || checkT >= 0.03 || ev.length || flips || now - lastJudge > 120)) judge(Math.max(checkT, 0)), checkT = 0, lastJudge = now;
+    if (dirty) { save(); buttons(); } idle = !moving && !dirty && !timed(); dirty = false; if (flips) lastExplain = 0; // say what the lights show once the chips have settled
   } else if (mission && mission.id === "share" && !latched[1]) judge(0);
   const w = c.parts.find(p => p.id === sel); if (w && w.type === "capacitor") { lastTrace += sim || 0; const every = SPEEDS[speed][0] * 0.06; if (every && lastTrace >= every) { lastTrace = 0; trace.push(Math.abs(w.vc)); if (trace.length > 120) trace.shift(); } }
-  if (hz || queue.length || ear) idle = false; readout(); draw(dt);
+  if (hz || queue.length || ear) idle = false; readout(); drawTab(); draw(dt);
 }
 const timed = () => mission && !done();
 function judge(dt) {
-  const p = c.parts.find(q => q.id === sel); ui.selected = p ? p.type : null; ui.got = latched; ui.hz = hz; ui.listening = !!ear || queue.length > 0; const r = mission.check(E, c, sol, mem, dt, ui), n = mission.goals.length; let got = false;
+  const p = c.parts.find(q => q.id === sel); ui.selected = p ? p.type : null; ui.speed = SPEEDS[speed][0]; ui.got = latched; ui.hz = hz; ui.listening = !!ear || queue.length > 0; const r = mission.check(E, c, sol, mem, dt, ui), n = mission.goals.length; let got = false;
   for (let i = 0; i < r.length; i++) if (r[i] && !latched[i] && (i === 0 || latched[i - 1])) { latched[i] = true; got = true; if (i === 0) ui.picked = false; if (i < n - 1) break; }
   if (!got) return; const all = done(); st.goals[mission.id] = latched.slice(); draw_goals(); $("hint").hidden = true;
   if (all && !mem.finished) { mem.finished = true; st.seen[mission.id] = true; snd("win"); const m = mission; setTimeout(() => { if (mission === m && $("sheet").hidden) finish(); }, 1500); } else snd("goal"); save();
 }
 
 // ---------- start ----------
-function icons() { const d = Math.min(3, devicePixelRatio || 1); for (const b of $("tray").children) { const k = b.firstChild, w = k.clientWidth || 58, h = k.clientHeight || 32; k.width = w * d; k.height = h * d; const q = k.getContext("2d"); q.setTransform(d, 0, 0, d, 0, 0); const two = b.dataset.t === "transistor", L = two ? w / 2.05 : Math.min(w, h / 0.69); q.save(); part(q, { type: b.dataset.t, value: valueOf(b.dataset.t), vc: 1.2 }, (w - L * (two ? 2 : 1)) / 2, h / 2 + 1, 1, 0, L, { ca: "rgb(201,185,107)" }); q.restore(); } }
+function icons() { const d = Math.min(3, devicePixelRatio || 1); for (const b of $("tray").children) { if (b.hidden) continue; const k = b.firstChild, w = k.clientWidth || 58, h = k.clientHeight || 32; k.width = w * d; k.height = h * d; const q = k.getContext("2d"); q.setTransform(d, 0, 0, d, 0, 0); const two = isLong(b.dataset.t), L = two ? w / 2.05 : Math.min(w, h / 0.69); q.save(); part(q, { type: b.dataset.t, value: valueOf(b.dataset.t), vc: 1.2 }, (w - L * (two ? 2 : 1)) / 2, h / 2 + 1, 1, 0, L, { ca: "rgb(201,185,107)" }); q.restore(); } }
 function start(data) {
   let s = data && data.boards ? data : null; if (!s) try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
   if (s && s.boards) st = { ...st, ...s }; $("speed").textContent = SPEEDS[0][1]; open(st.free ? -1 : Math.min(st.at || 0, MISSIONS.length - 1)); icons(); requestAnimationFrame(frame);

@@ -1,4 +1,4 @@
-// The twenty missions. Each check looks at what the circuit does, never at how it is laid out.
+// The thirty missions. Each check looks at what the circuit does, never at how it is laid out.
 // check(E, circuit, solution, memory, dt, ui) returns one true/false per goal; the page remembers any goal once met.
 (function (root) {
   const lamps = (E, c) => E.ofType(c, "lamp"), leds = (E, c) => E.ofType(c, "led");
@@ -215,11 +215,134 @@
   );
 
 
+  // ---- logic ----
+  // tabs[i] is the table for goal i: which switches, which lights, and what each setting should give. The page shows it and tries every setting.
+  const LOGIC = ["wire", "bridge", "gate"], AB = (want, out = ["L"]) => ({ in: ["A", "B"], out, want: (a, b) => [].concat(want(a, b)) });
+  const both = AB((a, b) => a && b), either = AB((a, b) => a || b), notBoth = AB((a, b) => !(a && b)), oneOf = AB((a, b) => a !== b);
+  const all = (E, c, t) => E.table(c, t).every(r => r.right), kinds = (E, c) => E.ofType(c, "gate").map(p => p.value);
+  const setting = (c, t) => t.in.reduce((k, n, i) => { const p = c.parts.find(q => q.tag === n); return k + (p && p.closed ? 1 << i : 0); }, 0);
+  const shows = (E, c, s, t) => { const r = E.table(c, t)[setting(c, t)]; return t.out.every((n, i) => { const p = c.parts.find(q => q.tag === n); return !!p && E.lit(p, s) === r.want[i]; }); };
+  // Every setting tried by hand, on a board that is right.
+  const tried = (E, c, s, m, t, need) => { if (!all(E, c, t)) { m.tried = null; return false; } m.tried = m.tried || new Set(); if (shows(E, c, s, t)) m.tried.add(setting(c, t)); return need ? need.every(k => m.tried.has(k)) : m.tried.size === 1 << t.in.length; };
+  const RAILS = (rows, right, low, bat = rows - 1) => { const o = [`battery 0,${bat} N`]; for (let y = bat - 1; y > 0; y--) o.push(`wire 0,${y} N`); for (let x = 0; x < right; x++) o.push(`wire ${x},0 E`); for (let x = low; x > 0; x--) o.push(`wire ${x},${rows - 1} W`); return o.join("; ") + "; "; };
+  const ONECHIP = RAILS(5, 3, 2) + "switch 1,0 S #A!; switch 3,0 S #B!; wire 1,1 S; wire 3,1 S; led 2,3 S green #L!; wire 2,2 S; ";
+  // Two chips sharing the same two inputs, x to x + 2: one on row 2, one on row 3.
+  const PAIR = (x, top, low) => `wire ${x},1 S; wire ${x + 2},1 S; wire ${x},2 S; wire ${x + 2},2 S; ${top ? `gate ${x},2 E ${top}; ` : ""}${low ? `gate ${x},3 E ${low}; ` : ""}`;
+  const num = (lights, worth) => lights.reduce((a, v, i) => a + (v ? worth[i] : 0), 0), bits = (n, worth) => worth.map(w => !!(n & w));
+  const adds = (IN, out, sum, sayIn, label) => { const worth = out.map(Number); return { in: IN, out, label, want: (...v) => bits(sum(v), worth), tell: (v, live, want) => { const got = num(live, worth), w = num(want, worth); return out.length > 1 ? `${sayIn(v)}. ${got === w ? `The lights say ${got}, which is right.` : `The lights say ${got}, but they should say ${w}.`}` : `${sayIn(v)}. The 1 light should be ${want[0] ? "on" : "dark"}${live[0] === want[0] ? ", and it is." : `, but it's ${live[0] ? "on" : "dark"}.`}`; } }; };
+  const S2 = v => +v[0] + +v[1], S3 = v => +v[0] + +v[1] + +v[2], says2 = v => `${+v[0]} + ${+v[1]}`, says3 = v => `${+v[0]} + ${+v[1]} + ${+v[2]}`;
+  const half1 = adds(["A", "B"], ["1"], S2, says2, says2), half2 = adds(["A", "B"], ["2", "1"], S2, says2, says2);
+  const lab3 = v => v.map((x, i) => x ? "ABC"[i] : "").join("") || "none", full1 = adds(["A", "B", "C"], ["1"], S3, says3, lab3), full2 = adds(["A", "B", "C"], ["2", "1"], S3, says3, lab3);
+  const N = v => [2 * v[3] + +v[2], 2 * v[1] + +v[0]], sayN = v => N(v).join(" + "), labN = v => N(v).join("+"), S4 = v => N(v)[0] + N(v)[1], FOUR = ["B1", "B2", "A1", "A2"], two1 = adds(FOUR, ["1"], S4, sayN, labN), two3 = adds(FOUR, ["4", "2", "1"], S4, sayN, labN);
+  // The left column of the big adder: two inputs, plus one carried in on column 6. Rows 2 and 3 add the pair, rows 5 and 6 add the carry.
+  const COLUMN = (a, b, hi, lo, sum, carry) => `switch 1,0 S #${a}!; switch 3,0 S #${b}!; ` + PAIR(1, "XOR", "AND") + `wire 2,2 N; bridge 2,1 E; wire 4,1 S; wire 4,2 S; wire 4,3 S; wire 4,4 S; wire 4,5 S; wire 6,5 S; gate 4,5 E AND; ${sum ? "gate 4,6 E XOR; " : ""}wire 5,5 N; bridge 5,4 W; wire 3,4 S; wire 2,3 S; wire 2,4 W; wire 1,4 S; ${carry ? "gate 1,5 E OR; " : ""}wire 2,5 S; led 2,6 S ${hi === "4" ? "blue" : "red"} #${hi}!; led 5,6 S ${lo === "1" ? "green" : "red"} #${lo}!; `;
+
+  root.MISSIONS.push(
+    { id: "both", part: "Logic", title: "Yes and yes", tool: "wire", idea: "Two switches can ask a question.", tray: ["wire", "bridge"],
+      start: "battery 0,3 N; wire 0,2 N; wire 0,1 E; switch 1,1 E #A!; switch 2,2 E #B!; wire 3,2 N; wire 3,1 E; lamp 4,1 S #L!; wire 4,2 S; wire 4,3 S; wire 4,4 W; wire 3,4 W; wire 2,4 W; wire 1,4 W; wire 0,4 N",
+      goals: ["Join the switches so the lamp lights only when A and B are both on", "Rewire it so that either switch lights the lamp"], tabs: [both, either],
+      check(E, c, s) { return [all(E, c, both), all(E, c, either)]; },
+      hints: ["The current must go through A and then through B. One wire, from the right end of A down to the left end of B, does it.", "Take that wire out. Now give each switch its own path: join the right end of A to the lamp's side, and join the left end of B to the battery's side."],
+      learned: "Two switches in one line say AND: the light needs A and B. Two switches side by side say OR: the light needs A or B, and both is fine too. The row of boxes above the board is called a truth table. It lists every setting of the switches and checks the light for each one.",
+      say: "AND is a safe that needs two keys. OR is a room with two doors.",
+      kit: "Use two switches and a lamp. Put the switches in one line for AND, and side by side for OR." },
+
+    { id: "gate", title: "Inside a gate", tool: "transistor", idea: "Transistors can answer the question too.", cols: 5, rows: 6, tray: ["wire", "resistor", "transistor", "bridge"], preset: { resistor: 1000 },
+      start: "battery 0,5 N; wire 0,3 N; wire 0,2 N; wire 0,1 N; wire 0,0 E; wire 1,0 E; wire 2,0 E; wire 0,4 N; lamp 3,0 S #L!; transistor 3,1 S NPN; wire 3,5 W; wire 2,5 W; wire 1,5 W; switch 0,2 E #A!; resistor 1,2 E 1000; wire 2,2 E; switch 0,4 E #B!; resistor 1,4 E 1000; wire 2,4 E",
+      goals: ["One transistor listens to A. Add a second one in the gap, so the lamp needs A and B", "Now try all four settings of the switches"], tabs: [both, both],
+      check(E, c, s, m) { const ok = all(E, c, both) && E.ofType(c, "transistor").length > 1 && E.ofType(c, "switch").every(p => Math.abs(s.I[p.id] || 0) < 0.01); return [ok, tried(E, c, s, m, both) && ok]; },
+      hints: ["Pick Transistor and tap the peg in the middle of the gap, right under the first one. B's line already reaches the spot where its middle peg goes.", "Tap the boxes above the board, or flip the switches yourself."],
+      learned: "Two transistors in one line do the same job as two switches in one line. The difference is that nobody has to press them: a small current does it. So the answer of one circuit can press the switches of the next one. A small circuit that answers a yes or no question like this is called a gate. All of a computer's thinking is done by gates.",
+      say: "It's a row of dominoes that can fork and join. Each piece is simple, but one can set off the next.",
+      kit: "You need two NPN transistors, two 1 kΩ resistors and a lamp. Stack the transistors one above the other." },
+
+    { id: "chip", title: "Gate chip", tool: "gate", idea: "A chip is a ready-made gate.", tray: LOGIC,
+      start: ONECHIP,
+      goals: ["Drop a chip into the gap, so the light needs both A and B", "Tap the chip and change its kind, so that either switch is enough"], tabs: [both, either],
+      check(E, c, s) { const g = kinds(E, c).length > 0; return [g && all(E, c, both), g && all(E, c, either)]; },
+      hints: ["Pick Chip and tap the peg in the middle of the gap. Its two ends are the inputs, and its middle peg is the output.", "Tap the chip on the board. The arrows under the board step through its kinds. You want OR."],
+      learned: "The chip has transistors inside, like the ones you just stacked. Its two ends are inputs: push there means yes, no push means no. Its middle peg is the output. It gives its own push from the battery, so a weak signal goes in and a fresh, strong one comes out. That is why you can chain thousands of them.",
+      say: "It's a tiny clerk with one rule. It looks at two wires, checks the rule, and raises its hand or doesn't.",
+      kit: "Most kits have no gates, but real ones are cheap. A chip called the 4081 holds four AND gates and runs on 3 volts or more. On a real one, each input also needs a 10 kΩ resistor to −, so that it reads as off while its switch is open." },
+
+    { id: "nand", title: "Not both", tool: "gate", idea: "NAND is the gate that can become any other.", tray: LOGIC,
+      start: ONECHIP + "gate 1,2 E AND",
+      goals: ["Change the chip so the light goes dark only when both switches are on", "Use A for both inputs, and leave B out. The light should do the opposite of A"], tabs: [notBoth, AB(a => !a)],
+      check(E, c, s) { const k = kinds(E, c); return [k.length > 0 && all(E, c, notBoth), k.length > 0 && all(E, c, AB1)]; },
+      coach(E, c, s) { return null; },
+      hints: ["Tap the chip and step through its kinds. NAND is short for not AND.", "Remove the wire under B. Then lead A's line round to the right end of the chip: a wire down from the left end, a hop wire over the light's line, and a wire up."],
+      learned: "NAND means not AND: it always gives the opposite answer to AND. Feed the same signal to both inputs and it becomes a NOT, which flips yes into no. With a NOT and a NAND you can build AND, OR and every other gate. So a whole computer can be built from this one part. NOR can do the same: the computer that flew Apollo to the Moon was built from NOR gates alone.",
+      say: "It's like one shape of brick. With enough of them you can build any house.",
+      kit: "The real chip is called the 4011. It holds four NAND gates." },
+
+    { id: "xor", title: "Hallway light", tool: "gate", idea: "XOR is on when exactly one is on.", tray: LOGIC,
+      start: ONECHIP + "gate 1,2 E OR",
+      goals: ["A switch at each end of the hall. Make the light come on when exactly one of them is on", "Flip either switch, four times in all. The light should change every time"], tabs: [oneOf, oneOf],
+      check(E, c, s, m) { const ok = kinds(E, c).length > 0 && all(E, c, oneOf), k = setting(c, oneOf); if (!ok) { m.k = undefined; m.n = 0; } else if (shows(E, c, s, oneOf)) { if (m.k !== undefined && m.k !== k && (m.k ^ k) !== 3) m.n = (m.n || 0) + 1; m.k = k; } return [ok, ok && m.n >= 4]; },
+      hints: ["OR is almost right, but it stays on when both are on. Step the chip to XOR.", "Tap either switch on the board and watch the light. Tap it again, or tap the other one."],
+      learned: "XOR is short for exclusive or: one or the other, but not both. Put another way, it says whether the two inputs are different. Flip either one and the answer always changes. That is just what you want in a hallway, where you turn the light on at one end and off at the other.",
+      say: "OR is cream or sugar in your coffee, and you may have both. XOR is heads or tails.",
+      kit: "House wiring does this with two special switches and no chip. The real XOR chip is called the 4070." },
+
+    { id: "ownxor", title: "Your own XOR", tool: "gate", idea: "Simple gates join up into cleverer ones.", cols: 5, rows: 6, tray: LOGIC,
+      start: RAILS(6, 3, 3) + "switch 1,0 S #A!; switch 3,0 S #B!; " + PAIR(1, "OR", "") + "wire 2,2 N; bridge 2,1 E; wire 4,1 S; wire 4,2 S; wire 4,3 S; wire 2,3 S; led 3,4 S green #L!",
+      goals: ["Same rule as the hallway light, but no XOR chip this time. Fill both gaps", "Try all four settings, and watch how the chips answer"], tabs: [oneOf, oneOf],
+      check(E, c, s, m) { const k = kinds(E, c), ok = k.length > 1 && !k.includes("XOR") && all(E, c, oneOf); return [ok, tried(E, c, s, m, oneOf) && ok]; },
+      coach(E, c) { return kinds(E, c).includes("XOR") ? "An XOR chip would do it, but that's the part you are building. Use the other kinds." : null; },
+      hints: ["The top chip already says: at least one is on. The one below it should say: not both. The last chip, at the bottom, must need both of those answers. So that is OR, then NAND, then AND.", "Tap the boxes above the board. Each chip shows on or off in its small window."],
+      learned: "Exactly one is on means two things at once: at least one is on, and not both are on. The first is OR, the second is NAND, and an AND joins them. That is how all of this is done. Say what you want in small, plain pieces, give each piece a gate, and join them.",
+      say: "It's how you'd write a rule for a club: you must be a member, and you must not have a ticket already.",
+      kit: null },
+
+    { id: "memory", title: "It remembers", tool: "wire", idea: "Feed an answer back, and a circuit can remember.", tray: LOGIC,
+      start: "battery 0,4 N; wire 0,3 N; wire 0,2 N; button 0,1 E #OFF!; button 0,3 E #ON!; gate 1,3 E NOR; gate 1,1 E NOR; wire 2,1 N; wire 2,0 E; wire 3,0 E; wire 4,0 S; wire 4,1 S; wire 4,2 S; wire 2,3 N; wire 2,2 E; wire 3,2 N; led 4,3 S green #L!; wire 4,4 W; wire 3,4 W; wire 2,4 W; wire 1,4 W",
+      goals: ["Hold ON: the light comes on, but it forgets when you let go. Add one wire so that it remembers", "Press OFF, and let go. The light should stay dark"],
+      check(E, c, s, m, dt) { const K = n => { const p = c.parts.find(q => q.tag === n); return !!p && p.closed; }, on = E.lit(c.parts.find(p => p.tag === "L"), s), idle = !K("ON") && !K("OFF"), sig = c.parts.map(p => [p.type, p.a, p.b, p.value].join()).join("|"); if (m.sig !== sig) { m.sig = sig; m.was = null; m.t = 0; } if (idle && !on && !m.was) m.dark = true; if (K("ON") && on) m.was = "ON"; if (K("OFF") && !on) m.was = "OFF"; m.t = idle ? (m.t || 0) + dt : 0; if (m.was === "ON" && m.t > 0.4 && on) m.one = true; if (m.was === "OFF" && m.t > 0.4 && !on && m.one) m.two = true; return [!!m.one, !!m.two]; },
+      coach(E, c, s, m) { const on = E.lit(c.parts.find(p => p.tag === "L"), s), held = c.parts.some(p => p.type === "button" && p.closed), f = c.parts.some(p => p.a === 19 && p.b === 18 || p.a === 18 && p.b === 19); return held ? null : f && on ? "Nobody is pressing anything, and the light is still on. The circuit remembers that you pressed ON." : f ? "Nobody is pressing anything. The circuit remembers that the light was off." : null; },
+      hints: ["The lower chip needs to know that the light is on. Join the light's line, on the right, to the right end of the lower chip. It's one short wire.", "Tap and hold the OFF button for a moment."],
+      learned: "Each chip listens to the other. When the light is on, it keeps the lower chip off, and that lets the upper chip keep the light on. Round and round, with nobody touching it. Press OFF and the two swap places, and stay that way. This is one bit of memory: it holds one yes or no. The fast memory inside a processor is millions of small loops like this. Cut the power and it forgets, which is why unsaved work is lost.",
+      say: "It's two people who each keep quiet as long as the other one is talking. Interrupt, and the other one takes over.",
+      kit: "The real NOR chip is called the 4001. It holds four, so one chip can remember two bits." },
+
+  // ---- adding ----
+    { id: "half", part: "Adding", title: "One plus one", tool: "gate", idea: "Adding is just two questions about the same switches.", tray: LOGIC,
+      start: RAILS(5, 3, 4) + "switch 1,0 S #A!; switch 3,0 S #B!; " + PAIR(1) + "wire 2,2 N; bridge 2,1 E; wire 4,1 S; wire 4,2 S; led 2,3 S red #2!; led 4,3 S green #1!",
+      goals: ["Count the switches that are on. First, the 1 light: put a chip in the upper gap so it's right", "Now the 2 light, which is worth two. Put a chip in the lower gap", "Set 1 + 1 and read the answer"], tabs: [half1, half2, half2],
+      check(E, c, s) { const g = kinds(E, c).length > 1, ok = g && all(E, c, half2); return [kinds(E, c).length > 0 && all(E, c, half1), ok, ok && setting(c, half2) === 3 && shows(E, c, s, half2)]; },
+      hints: ["The 1 light is on for 0 + 1 and for 1 + 0, but not for 1 + 1. Which gate is on when exactly one is on?", "The 2 light is only needed for 1 + 1, when both are on.", "Tap the box that says 1 + 1."],
+      learned: "Computers count with lights that are only on or off, so each place is worth double the one before: 1, 2, 4, 8. That is binary. One plus one is two: the 2 light is on and the 1 light is off, written 10. The 1 light is an XOR, and the 2 light is an AND. That's all it takes to add. The 2 is what you would call the carry.",
+      say: "It's like 5 + 5 on paper. You write 0 and carry the 1. Here you run out of digits at 1 instead of 9, so you carry much sooner.",
+      kit: "With one 4070 and one 4081 chip, two switches and two LEDs you can build this for real." },
+
+    { id: "full", title: "The carry", tool: "gate", idea: "To add longer numbers, a column must take three.", cols: 7, rows: 8, tray: LOGIC,
+      start: RAILS(8, 6, 5) + COLUMN("A", "B", "2", "1", false, false) + "switch 6,0 S #C!; wire 6,1 S; wire 6,2 S; wire 6,3 S; wire 6,4 S",
+      goals: ["Now there are three switches to count. Fill the gap above the 1 light so that it's right", "Fill the gap above the 2 light", "Turn on all three and read the answer"], tabs: [full1, full2, full2],
+      check(E, c, s) { const ok = all(E, c, full2); return [all(E, c, full1), ok, ok && setting(c, full2) === 7 && shows(E, c, s, full2)]; },
+      hints: ["The two chips at the top add A and B, as before. The 1 light then adds C to that, and it's the same question again: exactly one of the two. So it's another XOR.", "A 2 can come from A and B, or from adding C. Either one is enough.", "Tap the box that says ABC."],
+      learned: "When you add long numbers on paper, each column has three things to add: the two digits, and whatever was carried in from the right. This circuit does one such column. It is two copies of the last one: the first adds A and B, and the second adds C to the result. If either of them makes a 2, the 2 light comes on. It's called a full adder.",
+      say: "Three people drop a coin in a jar, or don't. The lights tell you how many coins there are: 0, 1, 2 or 3.",
+      kit: null },
+
+    { id: "adder", title: "The adder", tool: "gate", idea: "Seven gates can add two numbers.", cols: 9, rows: 8, tray: LOGIC,
+      start: RAILS(8, 7, 8) + COLUMN("A2", "B2", "4", "2", true, true) + "switch 5,0 S #A1!; switch 7,0 S #B1!; " + PAIR(5) + "wire 6,3 S; wire 6,4 S; wire 6,2 N; bridge 6,1 E; wire 8,1 S; wire 8,2 S; wire 8,3 S; wire 8,4 S; wire 8,5 S; led 8,6 S green #1!",
+      goals: ["Add two numbers, each 0 to 3. Put a chip in the upper gap, so the 1 light is right", "Now the carry: fill the lower gap, so all sixteen sums come out right", "Set 2 + 3, then 3 + 3, and read the lights"], tabs: [two1, two3, two3],
+      extra: "Slow time down to 1/100, then go from 3+0 to 3+1, and watch the answer travel from right to left",
+      check(E, c, s, m, dt, ui) { const ok = all(E, c, two3); const k = setting(c, two3), sum = S4([k & 1, k >> 1 & 1, k >> 2 & 1, k >> 3 & 1]); if (k !== m.k) { m.was = m.sum; m.k = k; m.sum = sum; } return [all(E, c, two1), ok, ok && tried(E, c, s, m, two3, [11, 15]), ok && ui && ui.speed === 0.01 && m.was === 3 && sum === 4 && shows(E, c, s, two3)]; },
+      hints: ["A2 and B2 are worth 2 each. A1 and B1 are worth 1 each. The right column has no carry coming in, so it is the same as One plus one. The upper chip feeds the 1 light.", "The lower chip makes the carry for the left column. It should be on only when A1 and B1 are both on.", "Tap the box 2+3, read the lights, then tap 3+3. Add up what the lit lights are worth: 4, 2 and 1."],
+      learned: "You built a machine that adds. The right column adds the ones and hands its carry to the left column, which adds the twos. For longer numbers you just add more columns. A phone's processor works on numbers 64 columns long. Subtracting, multiplying and comparing are made from the same few gates. And each gate is only a handful of transistors, which are switches pressed by a small current. You have now built every layer of that yourself.",
+      say: "It adds the way you do on paper: one column at a time, from the right, carrying as it goes. It just never gets bored, and does it billions of times a second.",
+      kit: "It takes one 4070, one 4081 and one 4071 chip, four switches, three LEDs and a handful of resistors. That is a good afternoon project with a breadboard." }
+  );
+  const AB1 = root.MISSIONS.find(m => m.id === "nand").tabs[1];
+
+
   root.EXAMPLES = [
     { name: "Blinker", cols: 6, rows: 6, note: "Two transistors that switch each other on and off. Change the capacitor to change the speed, or swap the lamp for a speaker.", start: BLINK("lamp", 1, "capacitor 3,3 W 1") },
     { name: "Two-key organ", cols: 6, rows: 6, note: "Hold either button. Change its resistor to tune it. Below 330,000 Ω the circuit can lock up and go silent.", start: BLINK("speaker", 0, "capacitor 3,3 W 0.01") + "; button 1,0 S; button 0,0 S; resistor 0,1 S 470000; wire 0,2 S; wire 0,3 E; wire 1,0 W" },
     { name: "Two switches, one lamp", note: "Close either switch and the lamp lights. This is how a circuit says OR.", start: "battery 0,4 N; wire 0,3 N; wire 0,2 N; wire 0,1 E; wire 1,1 E; switch 2,1 E; wire 1,1 S; wire 1,2 E; switch 2,2 E; wire 3,2 N; lamp 3,1 E; wire 4,1 S; wire 4,2 S; wire 4,3 S; wire 4,4 W; wire 3,4 W; wire 2,4 W; wire 1,4 W" },
     { name: "Three colors, one battery", note: "Blue is the dimmest. It needs about 2.9 V to open, and there are only 3 V to go round. Add a second battery and compare.", start: "battery 0,3 N; wire 0,2 N; wire 0,1 E; wire 1,1 E; wire 2,1 E; wire 3,1 E; led 1,1 S red; led 2,1 S green; led 4,1 S blue; resistor 1,2 S 100; resistor 2,2 S 100; resistor 4,2 S 100; wire 4,3 W; wire 3,3 W; wire 2,3 W; wire 1,3 W" },
-    { name: "Fast and slow", note: "Hold the button. Both capacitors are the same size, but one fills through ten times the resistance. Tap each one to watch.", start: "battery 0,3 N; button 0,2 N; wire 0,1 E; wire 1,1 E; wire 2,1 E; resistor 1,1 S 330; resistor 3,1 S 3300; capacitor 1,2 S 1000; capacitor 3,2 S 1000; wire 3,3 W; wire 2,3 W; wire 1,3 W" }
+    { name: "Fast and slow", note: "Hold the button. Both capacitors are the same size, but one fills through ten times the resistance. Tap each one to watch.", start: "battery 0,3 N; button 0,2 N; wire 0,1 E; wire 1,1 E; wire 2,1 E; resistor 1,1 S 330; resistor 3,1 S 3300; capacitor 1,2 S 1000; capacitor 3,2 S 1000; wire 3,3 W; wire 2,3 W; wire 1,3 W" },
+    { name: "Memory", note: "Press ON, then OFF. Two chips keep each other in place, so the light remembers the last button.", start: "battery 0,4 N; wire 0,3 N; wire 0,2 N; button 0,1 E #OFF; button 0,3 E #ON; gate 1,3 E NOR; gate 1,1 E NOR; wire 2,1 N; wire 2,0 E; wire 3,0 E; wire 4,0 S; wire 4,1 S; wire 4,2 S; wire 4,3 W; wire 2,3 N; wire 2,2 E; wire 3,2 N; led 4,3 S green; wire 4,4 W; wire 3,4 W; wire 2,4 W; wire 1,4 W" },
+    { name: "One plus one", note: "Two chips add the two switches. Green is worth 1 and red is worth 2.", start: RAILS(5, 3, 4) + "switch 1,0 S #A; switch 3,0 S #B; " + PAIR(1, "XOR", "AND") + "wire 2,2 N; bridge 2,1 E; wire 4,1 S; wire 4,2 S; led 2,3 S red #2; led 4,3 S green #1" }
   ];
 })(typeof module !== "undefined" ? module.exports : window);
