@@ -48,6 +48,8 @@ mkdir -p docs/loopboard
 cp -R subjects/loopboard/site/. docs/loopboard/
 mkdir -p docs/see-through-synth
 cp -R subjects/see-through-synth/site/. docs/see-through-synth/
+mkdir -p docs/small-hours
+cp -R subjects/small-hours/site/. docs/small-hours/
 mkdir -p docs/star-map
 cp -R subjects/star-map/site/. docs/star-map/
 mkdir -p docs/orbit
