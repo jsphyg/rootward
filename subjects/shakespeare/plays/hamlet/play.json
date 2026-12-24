@@ -1,0 +1,367 @@
+{
+ "title": "Hamlet",
+ "slug": "hamlet",
+ "src": "hamlet",
+ "sp": [
+  [
+   "1.1",
+   54,
+   "Horatio"
+  ],
+  [
+   "1.3",
+   9,
+   "Laertes"
+  ],
+  [
+   "2.1",
+   29,
+   "Polonius"
+  ],
+  [
+   "2.2",
+   19,
+   "Polonius"
+  ],
+  [
+   "2.2",
+   44,
+   "Polonius"
+  ],
+  [
+   "2.2",
+   151,
+   "Hamlet"
+  ],
+  [
+   "3.2",
+   7,
+   "Hamlet"
+  ],
+  [
+   "3.2",
+   81,
+   "Hamlet"
+  ],
+  [
+   "3.2",
+   133,
+   "Hamlet"
+  ],
+  [
+   "3.2",
+   145,
+   "Hamlet"
+  ],
+  [
+   "3.4",
+   37,
+   "Hamlet"
+  ],
+  [
+   "4.1",
+   9,
+   "King"
+  ],
+  [
+   "4.3",
+   3,
+   "King"
+  ],
+  [
+   "4.5",
+   30,
+   "King"
+  ],
+  [
+   "4.5",
+   58,
+   "Laertes"
+  ],
+  [
+   "4.7",
+   7,
+   "King"
+  ],
+  [
+   "4.7",
+   37,
+   "King"
+  ],
+  [
+   "5.1",
+   87,
+   "Hamlet"
+  ]
+ ],
+ "fix": [
+  [
+   "2.2",
+   151,
+   0,
+   "like apiece of",
+   "like a piece of"
+  ],
+  [
+   "3.2",
+   7,
+   0,
+   "my lord! I will the king",
+   "my lord! will the king"
+  ],
+  [
+   "3.2",
+   155,
+   1,
+   "Tis now",
+   "’Tis now"
+  ],
+  [
+   "3.4",
+   50,
+   0,
+   "This the very",
+   "This is the very"
+  ],
+  [
+   "4.1",
+   9,
+   9,
+   "the canon to",
+   "the cannon to"
+  ],
+  [
+   "4.3",
+   16,
+   0,
+   "What dost you mean",
+   "What dost thou mean"
+  ],
+  [
+   "4.4",
+   10,
+   0,
+   "The nephews to",
+   "The nephew to"
+  ],
+  [
+   "5.2",
+   149,
+   5,
+   "arrived give order",
+   "arrived, give order"
+  ]
+ ],
+ "names": [
+  "Everyone",
+  "Cornelius and Voltimand",
+  "Marcellus and Bernardo",
+  "Marcellus and Horatio",
+  "Horatio and Marcellus",
+  "Rosencrantz and Guildenstern"
+ ],
+ "titles": {
+  "1.1": "Who's there?",
+  "1.2": "Too much in the sun",
+  "1.3": "Advice from everybody",
+  "1.4": "The cold platform",
+  "1.5": "What the ghost said",
+  "2.1": "Spying on your son",
+  "2.2": "Words, words, words",
+  "3.1": "To be, or not to be",
+  "3.2": "The play inside the play",
+  "3.3": "A king on his knees",
+  "3.4": "Behind the curtain",
+  "4.1": "Cleaning up",
+  "4.2": "Hide and seek",
+  "4.3": "Dinner for worms",
+  "4.4": "An army for an eggshell",
+  "4.5": "Ophelia's flowers",
+  "4.6": "A letter from the sea",
+  "4.7": "The poisoned plan",
+  "5.1": "Alas, poor Yorick",
+  "5.2": "The rest is silence"
+ },
+ "show": {
+  "Cornelius Voltimand": "Cornelius and Voltimand",
+  "Marcellus Bernardo": "Marcellus and Bernardo",
+  "Marcellus Horatio": "Marcellus and Horatio",
+  "Horatio Marcellus": "Horatio and Marcellus",
+  "Rosencrantz Guildenstern": "Rosencrantz and Guildenstern"
+ },
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "pitch": "A prince’s father has died, and his uncle’s married his mother. Then, one freezing night, his father’s ghost comes back with something to tell him.",
+ "ask": "Is this a hero, or is he making excuses?",
+ "fixes": [
+  "“like a piece of uncurrent gold” (2.2)",
+  "“will the king hear this piece of work?” (3.2)",
+  "“This is the very coinage of your brain” (3.4)",
+  "“the cannon to his blank” (4.1)",
+  "“What dost thou mean by this?” (4.3)",
+  "“The nephew to old Norway” (4.4)",
+  "a missing apostrophe (3.2)",
+  "a missing comma (5.2)"
+ ],
+ "words": [
+  [
+   "closet",
+   "a private room"
+  ],
+  [
+   "doubt",
+   "to suspect"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "aught",
+   "anything"
+  ],
+  [
+   "methinks",
+   "I think"
+  ],
+  [
+   "perchance, haply",
+   "perhaps"
+  ],
+  [
+   "presently",
+   "right now"
+  ],
+  [
+   "by and by",
+   "soon"
+  ],
+  [
+   "marry",
+   "well, sure (a mild oath)"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "antic",
+   "crazy, like a clown"
+  ],
+  [
+   "ecstasy",
+   "madness"
+  ],
+  [
+   "distemper",
+   "sickness, or being upset"
+  ],
+  [
+   "arras",
+   "a big curtain on the wall"
+  ],
+  [
+   "knave, rogue",
+   "a crook, a rascal"
+  ],
+  [
+   "fie",
+   "ugh, shame on you"
+  ],
+  [
+   "’Sblood, ’Swounds",
+   "strong oaths: God’s blood, God’s wounds"
+  ],
+  [
+   "Denmark, Norway, England",
+   "the country, and also its king"
+  ],
+  [
+   "thou, thee, thy",
+   "you and your, said to a friend, a child, a servant or God"
+  ],
+  [
+   "quick",
+   "alive"
+  ],
+  [
+   "rank",
+   "stinking, rotten"
+  ],
+  [
+   "conscience",
+   "knowing right from wrong, and sometimes just thinking"
+  ]
+ ],
+ "who": [
+  [
+   "Hamlet",
+   "",
+   "The prince. He’s a student, he’s clever and funny, and he’s very unhappy."
+  ],
+  [
+   "The King (Claudius)",
+   "KLAW-dee-us",
+   "His uncle. He’s the new king, and he’s good at it."
+  ],
+  [
+   "The Queen (Gertrude)",
+   "",
+   "Hamlet’s mother. She used to be married to the old king."
+  ],
+  [
+   "The Ghost",
+   "",
+   "It looks just like Hamlet’s father, who was also called Hamlet."
+  ],
+  [
+   "Horatio",
+   "huh-RAY-shee-oh",
+   "Hamlet’s friend from college. You can trust him."
+  ],
+  [
+   "Polonius",
+   "puh-LOH-nee-us",
+   "The king’s adviser. He talks too much, and he listens behind curtains."
+  ],
+  [
+   "Ophelia",
+   "oh-FEEL-yuh",
+   "His daughter. Hamlet’s been writing to her."
+  ],
+  [
+   "Laertes",
+   "lay-UR-teez",
+   "His son. He’s quick and proud, and he lives in Paris."
+  ],
+  [
+   "Rosencrantz and Guildenstern",
+   "ROH-zen-krants, GIL-den-stern",
+   "Two of Hamlet’s old friends. The king sends for them."
+  ],
+  [
+   "Fortinbras",
+   "FOR-tin-brass",
+   "A young prince of Norway. His father’s dead, too."
+  ],
+  [
+   "Marcellus, Bernardo and Francisco",
+   "",
+   "Soldiers on the night watch."
+  ],
+  [
+   "The Players",
+   "",
+   "Traveling actors."
+  ],
+  [
+   "Osric",
+   "OZ-rik",
+   "A silly young lord with a hat."
+  ],
+  [
+   "The Clowns",
+   "",
+   "Two gravediggers."
+  ]
+ ]
+}
