@@ -92,6 +92,34 @@
    0,
    "in truth you, shall",
    "in truth, you shall"
+  ],
+  [
+   "4.7",
+   27,
+   0,
+   "in garden where",
+   "in a garden where"
+  ],
+  [
+   "4.7",
+   31,
+   0,
+   "I need not be ashamed",
+   "I need not to be ashamed"
+  ],
+  [
+   "5.2",
+   16,
+   0,
+   "shall mock me",
+   "shall mock at me"
+  ],
+  [
+   "5.2",
+   44,
+   0,
+   "and call you my",
+   "and I call you my"
   ]
  ],
  "show": {},
@@ -138,8 +166,9 @@
   "two missing spaces (2.1)",
   "“all appertinents” (2.2)",
   "“hang’d” (4.1)",
-  "“a gentleman” and “Lucifer” (4.7)",
-  "“scurvy” and a comma in the wrong place (5.1)"
+  "“a garden”, “not to be”, “a gentleman” and “Lucifer” (4.7)",
+  "“scurvy” and a comma in the wrong place (5.1)",
+  "“mock at me” and “I call” (5.2)"
  ],
  "words": [
   [
@@ -312,5 +341,6 @@
    "MONT-joy",
    "The French king's messenger."
   ]
- ]
+ ],
+ "checked": "Doubtful meanings in the first acts, and some in the later ones, were compared with published notes on the play. Where editors disagree, the note says so."
 }

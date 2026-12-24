@@ -132,7 +132,7 @@ ACTS=''.join(f'<h2><a href="act-{a}.html">Act {a}</a></h2><ol>'+''.join(f'<li><a
 fx=C.get('fixes',[]);N1=['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve']
 FX='' if not fx else f'<li>{"These small slips" if len(fx)>1 else "This small slip"} in that file {"were" if len(fx)>1 else "was"} corrected from the {C.get("fixfrom","first complete printing of 1623")}: '+(', '.join(fx[:-1])+' and '+fx[-1] if len(fx)>1 else fx[0])+'. Nothing else in the play was changed.</li>'
 I=tpl('index.html')
-for k,v in {'HERO':rd('hero.html'),'ACTS':ACTS,'NN':f'{len(ALL):,}','NQ':str(nask),'TITLE':C['title'],'SLUG':C['slug'],'PITCH':f'<p class="pitch">{E(sm(C["pitch"]))}</p>','ASK':E(sm(C['ask'])),'BASE':E(sm(C['base'])),'FIXES':FX.replace("'","’"),
+for k,v in {'HERO':rd('hero.html'),'ACTS':ACTS,'NN':f'{len(ALL):,}','NQ':str(nask),'TITLE':C['title'],'SLUG':C['slug'],'PITCH':f'<p class="pitch">{E(sm(C["pitch"]))}</p>','ASK':E(sm(C['ask'])),'BASE':E(sm(C['base'])),'CHECKED':E(sm(C.get('checked','Doubtful meanings were checked against published notes on the play. Where editors disagree, the note says so.'))),'FIXES':FX.replace("'","’"),
  'WORDS':''.join(f'<dt>{E(sm(a))}</dt><dd>{E(sm(b))}</dd>' for a,b in C['words']),
  'WHO':''.join(f'<dt>{E(sm(a))}'+(f' <small>{E(sm(s))}</small>' if s else '')+f'</dt><dd>{E(sm(d))}</dd>\n' for a,s,d in C['who'])}.items(): I=I.replace('{{'+k+'}}',v)
 assert '{{' not in I,re.findall(r'{{\w+}}',I)
