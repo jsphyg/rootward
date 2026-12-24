@@ -1,0 +1,316 @@
+{
+ "title": "Henry V",
+ "slug": "henry-v",
+ "src": "henry-v",
+ "sp": [
+  [
+   "1.2",
+   25,
+   "King Henry"
+  ],
+  [
+   "3.6",
+   28,
+   "Fluellen"
+  ],
+  [
+   "4.1",
+   3,
+   "King Henry"
+  ],
+  [
+   "4.1",
+   81,
+   "King Henry"
+  ],
+  [
+   "4.2",
+   8,
+   "Dauphin"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   11,
+   18,
+   "banquets sports",
+   "banquets, sports"
+  ],
+  [
+   "2.1",
+   21,
+   0,
+   "soldier.[Draws",
+   "soldier. [Draws"
+  ],
+  [
+   "2.1",
+   34,
+   0,
+   "home.[They",
+   "home. [They"
+  ],
+  [
+   "2.2",
+   26,
+   8,
+   "with an appertinents",
+   "with all appertinents"
+  ],
+  [
+   "4.1",
+   76,
+   0,
+   "hane’d",
+   "hang’d"
+  ],
+  [
+   "4.7",
+   40,
+   0,
+   "a gentlemen",
+   "a gentleman"
+  ],
+  [
+   "4.7",
+   41,
+   0,
+   "Lucifier",
+   "Lucifer"
+  ],
+  [
+   "5.1",
+   7,
+   0,
+   "heartily, scurfy",
+   "heartily, scurvy"
+  ],
+  [
+   "5.1",
+   23,
+   0,
+   "in truth you, shall",
+   "in truth, you shall"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone",
+  "All"
+ ],
+ "titles": {
+  "1.P": "A wooden O",
+  "1.1": "The Church's good idea",
+  "1.2": "Tennis balls",
+  "2.P": "Three traitors",
+  "2.1": "Three cowards and a breakfast",
+  "2.2": "The papers",
+  "2.3": "How Falstaff died",
+  "2.4": "The French don't agree",
+  "3.P": "Across the sea",
+  "3.1": "Once more unto the breach",
+  "3.2": "The ones who don't charge",
+  "3.3": "At the gates",
+  "3.4": "An English lesson",
+  "3.5": "The laughing ladies",
+  "3.6": "Bardolph and the church plate",
+  "3.7": "The Dauphin's horse",
+  "4.P": "A touch of Harry in the night",
+  "4.1": "The man in the cloak",
+  "4.2": "Breakfast for the enemy",
+  "4.3": "We happy few",
+  "4.4": "Pistol catches a Frenchman",
+  "4.5": "All is lost",
+  "4.6": "Two deaths and an order",
+  "4.7": "The boys, and a glove",
+  "4.8": "The list of the dead",
+  "5.P": "Five years in a minute",
+  "5.1": "Eat your leek",
+  "5.2": "Asking Katharine",
+  "5.E": "What happened next"
+ },
+ "pitch": "A young king takes a small army to France, and he talks them into believing that they can win. He's a hero. Or he's a very good actor who starts a war. The play gives you both, and lets you decide. It's got the most famous speeches in Shakespeare, and it's got the people who didn't want to be there.",
+ "ask": "Is he a hero?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "a comma (1.1)",
+  "two missing spaces (2.1)",
+  "“all appertinents” (2.2)",
+  "“hang’d” (4.1)",
+  "“a gentleman” and “Lucifer” (4.7)",
+  "“scurvy” and a comma in the wrong place (5.1)"
+ ],
+ "words": [
+  [
+   "liege",
+   "lord, king"
+  ],
+  [
+   "the Dauphin",
+   "the French king's oldest son"
+  ],
+  [
+   "host",
+   "an army, or a landlord"
+  ],
+  [
+   "power, puissance",
+   "an army, or strength"
+  ],
+  [
+   "ransom",
+   "money that you pay to be set free"
+  ],
+  [
+   "breach",
+   "a hole in a wall"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "withal",
+   "with, or as well"
+  ],
+  [
+   "an, an if",
+   "if"
+  ],
+  [
+   "wherefore",
+   "why"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "enow",
+   "enough"
+  ],
+  [
+   "herald",
+   "a man who carries messages between armies"
+  ],
+  [
+   "beseech",
+   "beg"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "ancient",
+   "a flag officer"
+  ],
+  [
+   "cur",
+   "a dog, as an insult"
+  ],
+  [
+   "knave",
+   "a crook"
+  ],
+  [
+   "crowns",
+   "gold coins, kings' crowns, or the tops of heads"
+  ],
+  [
+   "leek",
+   "a long green vegetable, the badge of Wales"
+  ],
+  [
+   "methinks",
+   "I think"
+  ],
+  [
+   "we, our",
+   "a king says “we” when he means “I”"
+  ]
+ ],
+ "who": [
+  [
+   "Chorus",
+   "KOR-us",
+   "One actor who tells us the story between the acts."
+  ],
+  [
+   "King Henry the Fifth",
+   "",
+   "He's young, and he's new. He was a wild prince called Hal, or Harry."
+  ],
+  [
+   "The Duke of Exeter",
+   "EX-it-er",
+   "His uncle."
+  ],
+  [
+   "Gloucester, Bedford and Clarence",
+   "GLOSS-ter",
+   "His brothers."
+  ],
+  [
+   "The Archbishop of Canterbury",
+   "KAN-ter-berry",
+   "The head of the Church in England."
+  ],
+  [
+   "Pistol, Nym and Bardolph",
+   "nim, BAR-dolf",
+   "The king's old drinking friends. They're cowards and thieves."
+  ],
+  [
+   "The Hostess",
+   "",
+   "Nell Quickly. She runs a pub, and she's married to Pistol."
+  ],
+  [
+   "The Boy",
+   "",
+   "He works for Pistol, Nym and Bardolph, and he's smarter than all of them."
+  ],
+  [
+   "Captain Fluellen",
+   "floo-EL-in",
+   "A Welsh captain. He's brave, and he never stops talking."
+  ],
+  [
+   "Gower, Macmorris and Jamy",
+   "GOW-er, JAY-mee",
+   "The English, Irish and Scottish captains."
+  ],
+  [
+   "Michael Williams",
+   "",
+   "An ordinary soldier who asks hard questions."
+  ],
+  [
+   "The King of France",
+   "",
+   "He's old, and he's worried."
+  ],
+  [
+   "The Dauphin",
+   "DAW-fin",
+   "His son. He isn't worried at all."
+  ],
+  [
+   "Princess Katharine",
+   "",
+   "The French king's daughter."
+  ],
+  [
+   "Alice",
+   "",
+   "The lady who looks after her."
+  ],
+  [
+   "Montjoy",
+   "MONT-joy",
+   "The French king's messenger."
+  ]
+ ]
+}
