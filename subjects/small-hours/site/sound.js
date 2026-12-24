@@ -14,12 +14,12 @@ const Sound = (() => {
     noise = ctx.createBuffer(1, sr * 7, sr); const d = noise.getChannelData(0); let a = 0, b = 0, e = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; a = .997 * a + w * .0295; b = .963 * b + w * .0750; e = .57 * e + w * .2; d[i] = (a * .9 + b * 1.5 + e * .9 + w * .12) * .46; } for (let i = 0; i < sr * .4; i++) { const t = i / (sr * .4), j = d.length - Math.floor(sr * .4) + i; d[j] = d[j] * Math.cos(t * 1.5708) + d[i] * Math.sin(t * 1.5708); }
     const ir = ctx.createBuffer(2, sr * 4.6, sr); for (let ch = 0; ch < 2; ch++) { const x = ir.getChannelData(ch); let lp = 0; for (let i = 0; i < x.length; i++) { const t = i / sr, k = .50 - .42 * Math.min(1, t / 3); lp += ((Math.random() * 2 - 1) - lp) * k; x[i] = lp * Math.exp(-t * 1.45) * Math.min(1, t / .03); } }
     const cv = ctx.createConvolver(); cv.buffer = ir; cv.connect(g(.55, master)); send = cv;
-    const mk = n => { const out = g(0, master); room[n] = { out }; return room[n]; };
-    { const r = mk('tide'); r.lp = filt('lowpass', 420, .2, r.v = g(.0, r.out)); hiss(r.lp); r.hp = filt('highpass', 1500, .3, filt('lowpass', 5200, .2, r.h = g(0, r.out))); hiss(r.hp); hiss(filt('lowpass', 260, .2, g(.16, r.out))); r.p = pad([146.83, 220, 293.66, 329.63, 440, 659.26], r.pg = g(.5, r.out)); r.pg.connect(g(.5, send)); }
-    { const r = mk('pond'); hiss(filt('bandpass', 420, .5, r.w = g(.05, r.out))); lfo(.09, .016, r.w.gain); r.p = pad([220, 293.66, 440, 587.33], r.pg = g(.34, r.out)); r.pg.connect(g(.5, send)); }
-    { const r = mk('river'); hiss(filt('lowpass', 620, .3, r.w = g(.12, r.out))); lfo(.07, .03, r.w.gain); const b = filt('bandpass', 1050, 1.1, r.b = g(.05, r.out)); hiss(b); lfo(.13, 260, b.frequency); lfo(.19, .02, r.b.gain); r.p = pad([196, 246.94, 293.66, 440, 493.88], r.pg = g(.40, r.out)); r.pg.connect(g(.5, send)); }
-    { const r = mk('sand'); r.bp = filt('bandpass', 2100, .55, r.v = g(0, r.out)); hiss(r.bp); r.bp2 = filt('highpass', 3800, .3, r.v2 = g(0, r.out)); hiss(r.bp2); r.wl = filt('lowpass', 500, .2, r.wg = g(0, r.out)); hiss(r.wl); r.p = pad([164.81, 246.94, 329.63, 369.99, 493.88], r.pg = g(.36, r.out)); r.pg.connect(g(.5, send)); }
-    if (cur) room[cur].out.gain.setTargetAtTime(1, ctx.currentTime, 1.4); slow(master.gain, on ? .9 : 0, 1.6);
+    const mk = n => { const out = g(0, master), wet = g(0, send); room[n] = { out, wet }; return room[n]; };
+    { const r = mk('tide'); r.lp = filt('lowpass', 420, .2, r.v = g(.0, r.out)); hiss(r.lp); r.hp = filt('highpass', 1500, .3, filt('lowpass', 5200, .2, r.h = g(0, r.out))); hiss(r.hp); hiss(filt('lowpass', 260, .2, g(.16, r.out))); r.p = pad([146.83, 220, 293.66, 329.63, 440, 659.26], r.pg = g(.5, r.out)); r.pg.connect(g(.5, r.wet)); }
+    { const r = mk('pond'); hiss(filt('bandpass', 420, .5, r.w = g(.05, r.out))); lfo(.09, .016, r.w.gain); r.p = pad([220, 293.66, 440, 587.33], r.pg = g(.34, r.out)); r.pg.connect(g(.5, r.wet)); }
+    { const r = mk('river'); hiss(filt('lowpass', 620, .3, r.w = g(.12, r.out))); lfo(.07, .03, r.w.gain); const b = filt('bandpass', 1050, 1.1, r.b = g(.05, r.out)); hiss(b); lfo(.13, 260, b.frequency); lfo(.19, .02, r.b.gain); r.p = pad([196, 246.94, 293.66, 440, 493.88], r.pg = g(.40, r.out)); r.pg.connect(g(.5, r.wet)); }
+    { const r = mk('sand'); r.bp = filt('bandpass', 2100, .55, r.v = g(0, r.out)); hiss(r.bp); r.bp2 = filt('highpass', 3800, .3, r.v2 = g(0, r.out)); hiss(r.bp2); r.wl = filt('lowpass', 500, .2, r.wg = g(0, r.out)); hiss(r.wl); r.p = pad([164.81, 246.94, 329.63, 369.99, 493.88], r.pg = g(.36, r.out)); r.pg.connect(g(.5, r.wet)); }
+    if (cur) for (const n of [room[cur].out, room[cur].wet]) n.gain.setTargetAtTime(1, ctx.currentTime, 1.4); slow(master.gain, on ? .9 : 0, 1.6);
   };
   const live = (n, every = .05) => { if (!ctx || cur !== n) return null; const t = ctx.currentTime; if (t - (tick[n] ?? -1) < every) return null; tick[n] = t; return room[n]; };
   const chord = (r, base, K, steps) => r.p.all.forEach((v, i) => slow(v.gain, base * (i < 2 ? 1 : sstep(steps[i] - .12, steps[i] + .12, K)) * (i > 2 ? .62 : .85), 2.5));
@@ -28,7 +28,7 @@ const Sound = (() => {
     build, get ctx() { return ctx; }, get on() { return on; },
     set on(v) { on = v; if (ctx) slow(master.gain, v ? .9 : 0, v ? 1.0 : .25); },
     hide(h) { if (!ctx) return; if (h) { slow(master.gain, 0, .2); setTimeout(() => document.hidden && ctx.suspend?.(), 900); } else { ctx.resume?.(); slow(master.gain, on ? .9 : 0, 1.2); } },
-    room(n) { if (ctx) for (const k in room) slow(room[k].out.gain, k === n ? 1 : 0, k === n ? 1.4 : .8); cur = n; },
+    room(n) { if (ctx) for (const k in room) for (const o of [room[k].out, room[k].wet]) slow(o.gain, k === n ? 1 : 0, k === n ? 1.4 : .8); cur = n; },
     tide(inn, out, gather, K) { const r = live('tide'); if (!r) return; const o = Math.pow(out, .8); slow(r.lp.frequency, 330 + 1500 * o + 260 * gather, .22); slow(r.v.gain, .09 + .44 * o + .10 * gather, .25); slow(r.h.gain, .012 + .20 * o * o + .055 * inn, .25); slow(r.p.f.frequency, 480 + 620 * gather + 500 * K, .5); if (live2('tideP')) chord(r, .100 + .022 * gather, K, [0, 0, .22, .42, .62, .82]); },
     pond(K) { if (!live2('pondP')) return; const r = room.pond; chord(r, .080, K, [0, 0, .35, .7]); },
     river(K) { if (!live2('riverP')) return; const r = room.river; chord(r, .100, K, [0, 0, .25, .5, .8]); slow(r.p.f.frequency, 520 + 600 * K, 3); },
