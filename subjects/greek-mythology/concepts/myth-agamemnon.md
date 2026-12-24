@@ -2,6 +2,7 @@
 id: myth-agamemnon
 title: Agamemnon comes home
 prereqs: [myth-horse]
+story: agamemnon
 big: The victorious commander is murdered at home, and the cycle of revenge ends only in a court of law.
 recap: Clytemnestra killed Agamemnon on his return, partly for their daughter Iphigenia. Their son Orestes killed her in turn and was hunted by the Furies until a court in Athens, with Athena's deciding vote, set him free.
 check:

@@ -2,6 +2,7 @@
 id: myth-helen
 title: Helen and the thousand ships
 prereqs: [myth-apple]
+story: helen
 big: When Helen leaves for Troy, an old oath drags the kings of Greece into war.
 recap: Helen's suitors had sworn to defend whoever won her. When she went to Troy with Paris, her husband Menelaus called in the oath. His brother Agamemnon led the fleet, and sacrificing his daughter Iphigenia was demanded to get a wind.
 check:

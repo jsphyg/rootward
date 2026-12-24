@@ -2,6 +2,7 @@
 id: myth-hector
 title: Patroclus and Hector
 prereqs: [myth-anger]
+story: hector
 big: A friend's death brings Achilles back to war, and Troy's best defender falls.
 recap: With the Trojans at the ships, Patroclus fought in Achilles' armour and was killed by Hector. Achilles returned in new armour made by Hephaestus, killed Hector and dragged his body behind his chariot.
 check:

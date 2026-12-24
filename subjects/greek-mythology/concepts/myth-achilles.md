@@ -2,6 +2,7 @@
 id: myth-achilles
 title: Young Achilles
 prereqs: [myth-apple]
+story: achilles
 big: The greatest Greek warrior is given a choice between a long quiet life and a short glorious one.
 recap: Achilles, son of the sea goddess Thetis and Peleus, was taught by the centaur Chiron. He could have a long life without fame or a short one with undying glory. The story that only his heel could be hurt is much later than Homer.
 check:

@@ -2,6 +2,7 @@
 id: myth-priam
 title: An old king visits his enemy
 prereqs: [myth-hector]
+story: priam
 big: Priam walks into the enemy camp to beg for his son's body, and two enemies weep together.
 recap: Guided by Hermes, King Priam went by night to Achilles and asked for Hector's body, reminding him of his own old father. Achilles wept, returned the body and granted a truce. The Iliad ends with Hector's funeral.
 check:

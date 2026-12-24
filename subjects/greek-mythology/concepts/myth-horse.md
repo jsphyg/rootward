@@ -2,6 +2,7 @@
 id: myth-horse
 title: The wooden horse
 prereqs: [myth-priam]
+story: horse
 big: After ten years of failing to break the walls, the Greeks win with a trick.
 recap: After Achilles was killed by an arrow from Paris, the Greeks built a hollow wooden horse, hid soldiers inside and pretended to leave. The Trojans dragged it into the city, ignoring warnings, and Troy fell that night.
 check:
