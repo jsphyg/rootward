@@ -4,7 +4,38 @@ const OWN={inadvertent:'And my mother said that it must have been [inadvertent],
 Object.assign(OWN,{"attrition": "I went to Odin and explained [attrition] to him. “You wear each other down, a little every day, until one side has nothing left.”", "exhaustive": "The giant’s answers were [exhaustive]. He gave the whole answer, and then he gave the exceptions.", "persuasive": "“I was extremely [persuasive].” “What did he say?” “He said no.” “Then you weren’t.”", "subterfuge": "“Is that what you call subterfuge?” “It’s one kind. The name was [subterfuge], and so was the snake.”", "regimen": "“What’s the daily [regimen]?” “Get up at dawn. Put on your armor. Go out into the yard and kill each other. Lunch.”", "simulate": "“Does it hurt?” “Yes. We used to [simulate] it, with wooden swords. Everybody got lazy.”", "coveted": "“It’s the most [coveted] bench in the nine worlds. Sick men have asked a friend to put a spear in them, so that it would count.”", "complacent": "“Nobody’s killed me since the spring. Do I still have to practice?” “We had somebody who got [complacent] like that.”", "wistful": "I’ve seen [wistful]. It’s what people’s faces do when they’ve more or less got over something.", "impetuous": "And while I was still talking, he took it off and held it out to me. I’ve called him [impetuous] for years, and he’s always laughed.", "renounce": "I [renounce] it here, in front of all of you, so that it has no hold on anybody.", "rudimentary": "Everything is [rudimentary]. There’s a fire in the middle of the floor and a hole in the roof, and the smoke makes up its own mind.", "valor": "“You were hiding behind a cart, and then you ran back for your brother. We were watching. [Valor] isn’t the same as not being scared.”", "hierarchy": "It’s called a [hierarchy]. The girl says that it’s like a ladder, only everybody has to stay on his own rung.", "vulnerable": "“You’ll be standing in front of him, completely [vulnerable], with nothing in your hand.”"});
 Object.assign(OWN,{"diplomatic": "He was as [diplomatic] as he knew how to be. “That’s very kind,” he said. “Yes. You take them.”", "misconstrue": "He looked at the queen, with the belt in her hands, and he thought that she’d kept him talking until they were ready. He had [misconstrued] the whole thing."});
 Object.assign(OWN,{"solidarity": "They held hands all the way up the hill. The guards told them to let go, and all fourteen seemed to have gone deaf. She had never seen [solidarity] before.", "aberration": "They said that he was an [aberration]. Ariadne asked her nurse what that was. “It’s a thing that isn’t supposed to happen,” said the nurse.", "incarcerate": "“You want to [incarcerate] him,” said Daedalus. “I want him to have a house,” said the king. “I want it to be very hard to find the door.”", "potent": "It was the most [potent] thing that she’d ever made. If you rubbed it on your skin, you couldn’t be cut or burned, for one day.", "allegiance": "He was her father and he was her king. She had given him her [allegiance] before she could talk, and she’d never once taken it out to look at it.", "incumbent": "Pelias wasn’t the legitimate king of Iolcus. He was the [incumbent] one. He had taken the throne twenty years ago, and he’d gotten comfortable."});
-export const NEAR=`discord acrimony contentious
+export const NEAR=`naive credulous gullible
+bias prejudice
+perpetrator culprit antagonist
+precipitate abrupt impetuous audacious
+dichotomy disparity
+discord rupture skirmish grievance resentment
+anguish ordeal remorse affliction
+compel extort coerce obligate
+invoke evoke implore
+intervene encroach negotiate reconcile
+mobilize animate instigate
+deliberate speculate scrutinize
+adjudicate negotiate reconcile
+dire abysmal formidable daunting imminent
+rousing eloquent persuasive vehement
+genuine legitimate candid
+credible legitimate persuasive feasible
+overt candid indisputable
+facade duplicity euphemism verisimilitude
+unanimous indisputable homogeneous
+petulant indignant obstinate belligerent
+jubilant sanguine buoyant
+pious conscientious solemn
+mitigate rectify counteract
+abstain renounce relinquish
+proxy advocate
+precedent predecessor harbinger
+catalyst inception
+empathy intuition
+mutual complementary
+rigorous austere
+discord acrimony contentious
 adjudicate deliberate contemplate
 frivolous superficial insignificant negligible superfluous
 obligate compel coerce
@@ -13,26 +44,22 @@ ephemeral transient
 legacy heirloom posterity lineage
 rigorous exacting strenuous arduous meticulous exhaustive scrupulous
 qualm apprehensive foreboding remorse
-aspire harbor
 affront ridicule scorn
 abstain withhold
 undermine sabotage debilitate subvert demoralize thwart
-demoralize intimidate
-intervene mediate negotiate
+intervene negotiate
 proxy intermediary
 anguish affliction lament inconsolable
 dire ominous harrowing foreboding
 empathy benevolent
-magnanimous benevolent altruistic generous
+magnanimous benevolent altruistic
 facade pretext illusion subterfuge ruse
 overt conspicuous
 credible plausible genuine
-naive credulous
 jubilant exuberant
 acquit exonerate vindicate
 retaliate retribution
-perpetrator antagonist adversary
-mitigate alleviate ameliorate diminish abate
+mitigate ameliorate diminish abate
 pious scrupulous
 precipitate impetuous spontaneous
 incentive catalyst
