@@ -1,0 +1,601 @@
+== 2.1
+WHERE|b|Belmont. A room in Portia’s house.
+WHO|The Prince of Morocco, who's come to try the boxes, and Portia.
+WANT|He wants to win her. She wants to be polite, and get it over with.
+BEFORE|You heard what she said about him before she'd met him.
+@ 0-1
+> Trumpets. The Prince of Morocco comes in with his men, and Portia, Nerissa and others.
+> Morocco: Don't dislike me because of my color. It's the dark uniform of the shining sun. I'm his neighbor, and I was brought up near him. Bring me the palest man born in the north, where the sun's fire hardly melts the icicles, and let's cut ourselves for your love, to see whose blood's redder, his or mine. I tell you, lady, this face of mine has frightened brave men. And I swear by my love that the finest girls in our country have loved it, too. I wouldn't change my color, except to win your heart, my gentle queen.
+o|Mislike|Dislike.
+t|complexion|Skin color.
+p|The shadow'd livery of the burnish'd sun|A livery's a servant's uniform. He works for the sun, and his skin's the uniform.
+b|Phoebus|The Greek god of the sun.
+o|thaws|Melts.
+o|incision|A cut.
+b|whose blood is reddest|Red blood was a sign of courage.
+o|aspect|Face.
+o|fear'd|Frightened.
+t|clime|Country.
+o|hue|Color.
+?|How does he strike you?|He knows exactly what she's going to think, because he's met it before. And he's proud, and he's got a good answer. Under the skin, everybody's blood's the same color. Shakespeare gives him one of the best speeches in the play so far, right after Portia's nasty little joke. Notice that.
+@ 2-3
+> Portia: When it comes to choosing, I'm not led only by what a girl's fussy eyes tell her. And besides, my fate's a lottery, and I've got no right to choose. But if my father hadn't limited me, and fenced me in with his clever plan, to be the wife of whoever wins me in the way that I told you about, then you, famous prince, would have had as fair a chance of my love as anybody I've looked at yet.
+> Morocco: Thank you even for that. So, please, lead me to the boxes, to try my luck. By this curved sword, that killed the Shah of Persia, and a Persian prince who beat Sultan Suleiman in three battles, I'd stare down the sternest eyes in the world, I'd be braver than the bravest heart on earth, I'd pull the baby cubs away from a mother bear, yes, and I'd laugh at a lion when he's roaring for food, to win you, lady. But oh dear! If Hercules and his servant play dice to see who's the better man, the weaker one may throw the higher number, just by luck. That's how Hercules is beaten by his servant. And that's how blind luck may lead me to miss what a worse man will win, and die of grief.
+t|nice|Fussy.
+o|scanted|Limited.
+o|hedged|Fenced in.
+t|wit|Cleverness, wisdom.
+o|renowned|Famous.
+j|stood as fair|"You'd have as good a chance as any of the others." She's just spent a whole scene telling us what she thinks of the others. He thinks that it's a compliment.
+o|scimitar|A curved sword.
+b|the Sophy|The Shah of Persia.
+o|Outbrave|Be braver than.
+b|Hercules and Lichas|The strongest man in Greek stories, and his servant. "Alcides" is another name for Hercules.
+o|page|Boy servant.
+@ 4-7
+> Portia: You have to take your chance. Either don't try to choose at all, or swear before you choose that if you choose wrong, you'll never ask any lady to marry you, ever. So think carefully.
+> Morocco: I never will. Come on, take me to my chance.
+> Portia: First, let's go to the church. You'll take your gamble after dinner.
+> Morocco: Good luck to me, then! It'll make me the happiest man in the world, or the most miserable. (Trumpets, and they go.)
+t|be advised|Think carefully.
+b|the temple|The church, where he'll swear the oath.
+o|hazard|Gamble, risk.
+o|cursed'st|Most cursed.
+?|Why would anyone agree to that?|If you lose, you can never marry anybody. It's a terrible price. It means that people don't try unless they really want her, or they're very sure of themselves. That's what her father was counting on. The people who made fun of the rule and went home weren't worth having.
+EXPLAIN|The Prince of Morocco's come to try for Portia. He asks her not to mind that he's black, and says that his blood's as red as anyone's. She's polite, in a way that he doesn't quite understand. He finds out the rules: if you pick the wrong box, you can never marry anybody. He agrees.
+== 2.2
+WHERE|a|Venice. A street.
+WHO|Launcelot Gobbo, Shylock's servant. Then his old, nearly blind father. Then Bassanio.
+WANT|Launcelot wants a new job.
+BEFORE|He's the "unthrifty knave" that Shylock was worried about leaving at home.
+@ 0-1
+> Launcelot comes in on his own.
+> Launcelot: Surely my conscience will let me run away from this Jew, my master. The devil's at my elbow, and he's tempting me. He says, "Gobbo, Launcelot Gobbo, good Launcelot," or "good Gobbo," or "good Launcelot Gobbo, use your legs, get started, run away." My conscience says, "No. Take care, honest Launcelot. Take care, honest Gobbo," or, like I said, "honest Launcelot Gobbo, don't run. Kick away the thought of running." Well, the very brave devil tells me to pack. "Off you go!" says the devil. "Go on!" says the devil. "For heaven's sake, be brave," says the devil, "and run." Well, my conscience, with its arms around my heart's neck, says very wisely to me, "My honest friend Launcelot, you're an honest man's son," or really an honest woman's son, because, to tell the truth, my father did have a bit of a... he had a sort of a... he had a taste for... Well, my conscience says, "Launcelot, don't move." "Move," says the devil. "Don't move," says my conscience. "Conscience," I say, "that's good advice." "Devil," I say, "that's good advice." If I listened to my conscience, I'd stay with my master, the Jew, who's, God forgive me, a sort of devil. And if I ran away from the Jew, I'd be listening to the devil, who's, if you'll excuse me, the devil himself. The Jew's certainly the devil in the flesh. And, on my conscience, my conscience is a hard sort of conscience, to tell me to stay with the Jew. The devil's giving me the friendlier advice. I'll run, devil. My heels are at your orders. I'll run.
+j|my conscience will serve me|He's looking for permission to do what he's already decided to do.
+o|The fiend|The devil.
+j|scorn running with thy heels|You run with your heels. So he's telling him to turn down running by running.
+o|Via|Off you go, in Italian.
+j|for the heavens|The devil's telling him to run "for heaven's sake".
+j|an honest woman's son|His father wasn't so honest. He starts to tell us, and he keeps not finishing.
+o|smack|Have a flavor of something.
+o|counsel|Advise.
+o|God bless the mark|"Excuse me for saying so."
+o|saving your reverence|"If you'll excuse me."
+j|devil incarnal|He means "incarnate", in the flesh. He gets a lot of words wrong.
+?|Is he a good person?|He's funny, and he's lazy, and he's cruel without thinking about it. He calls Shylock a devil because that's what everybody in Venice calls him. But notice that his conscience, the good voice, tells him to stay. He says so, and then he goes with the devil. He's told you the truth by accident.
+@ 2-9
+> Old Gobbo comes in with a basket.
+> Old Gobbo: Young man, please, which is the way to the Jew's house?
+> Launcelot: (to himself) Oh, heavens, this is my own true father! He's more than half blind, he's nearly stone-blind, and he doesn't know me. I'll play a trick on him.
+> Old Gobbo: Young gentleman, please, which is the way to the Jew's house?
+> Launcelot: Turn right at the next corner, but at the very next corner of all, go left. And at the very next corner after that, don't turn at all, but turn down indirectly to the Jew's house.
+> Old Gobbo: By God's saints, it's going to be hard to find. Can you tell me whether a certain Launcelot, who lives with him, lives with him or not?
+> Launcelot: Do you mean young Master Launcelot? (to himself) Watch me now, I'll make him cry. (to Old Gobbo) Do you mean young Master Launcelot?
+> Old Gobbo: No, not "Master", sir. Just a poor man's son. His father, though I say it myself, is an honest and extremely poor man, and, thank God, he's doing well.
+o|true-begotten|Real, legitimate.
+j|sand-blind, high-gravel blind|"Sand-blind" meant half blind, and "stone-blind" meant completely blind. So gravel's in between.
+j|try confusions|He means "conclusions": test him. He's right by accident.
+j|turn of no hand|The directions make no sense at all. Try drawing them.
+o|sonties|Saints.
+o|raise the waters|Make him cry.
+j|Master Launcelot|"Master" was for gentlemen. He's a servant.
+j|exceeding poor man and, God be thanked, well to live|He's very poor, and he's doing fine. Both.
+@ 10-19
+> Launcelot: Well, never mind what his father is. We're talking about young Master Launcelot.
+> Old Gobbo: Your friend, sir, plain Launcelot.
+> Launcelot: But please, ergo, old man, ergo, I ask you, do you mean young Master Launcelot?
+> Old Gobbo: Launcelot, if you please, sir.
+> Launcelot: Ergo, Master Launcelot. Don't talk about Master Launcelot, old father, because the young gentleman, according to the Fates and Destinies, and odd sayings like that, the Three Sisters, and that sort of learning, is in fact deceased, or, as you'd say in plain language, he's gone to heaven.
+> Old Gobbo: Oh, God forbid! The boy was the stick that I lean on in my old age, my only support.
+> Launcelot: Do I look like a club, or a post, or a stick, or a support? Don't you know me, father?
+> Old Gobbo: Oh dear, no, I don't know you, young gentleman. But please, tell me, is my boy, God rest his soul, alive or dead?
+> Launcelot: Don't you know me, father?
+> Old Gobbo: Oh dear, sir, I'm half blind. I don't know you.
+o|ergo|"Therefore", in Latin. He's heard educated people say it, and he puts it anywhere.
+b|the Sisters Three|The Fates, three goddesses who decided when you died. He's showing off.
+o|deceased|Dead.
+j|the very staff of my age|A walking stick. Launcelot asks if he looks like one.
+o|prop|Support.
+o|cudgel|Heavy stick.
+o|hovel-post|A post that holds up a shed.
+j|God rest his soul, alive or dead|You only say that about dead people.
+?|Is this funny?|It's meant to be, and people in 1596 loved it. He tells his blind father that his son's dead, and enjoys watching him cry. You might find it a bit hard to laugh. Notice that this is a play about fathers and children who hurt each other. There's Portia's father, and this one, and there's another one coming.
+@ 20-28
+> Launcelot: No, really, even if you had your eyes, you might not know me. It's a wise father who knows his own child. Well, old man, I'll tell you some news of your son. Give me your blessing. The truth will come out. You can't hide a murder for long. You can hide a man's son, but in the end the truth will come out.
+> Old Gobbo: Please, sir, stand up. I'm sure that you're not Launcelot, my boy.
+> Launcelot: Please, let's stop fooling around about it. Give me your blessing. I'm Launcelot, your boy who was, your son who is, and your child who will be.
+> Old Gobbo: I can't believe that you're my son.
+> Launcelot: I don't know what to think about that. But I'm Launcelot, the Jew's servant, and I'm sure that your wife Margery's my mother.
+> Old Gobbo: Her name is Margery! I'd swear, then, if you're Launcelot, that you're my own flesh and blood. God be praised! What a beard you've got! You've got more hair on your chin than Dobbin, my cart horse, has got on his tail.
+> Launcelot: Then Dobbin's tail must be growing backward. I'm sure that he had more hair on his tail than I've got on my face when I last saw him.
+> Old Gobbo: Lord, how you've changed! How do you and your master get along? I've brought him a present. How are you getting along?
+> Launcelot: Well, well. But as for me, I've bet everything on running away, so I won't rest until I've run some distance. My master's a real Jew. Give him a present! Give him a rope. I'm starving in his house. You can count every finger I've got with my ribs. Father, I'm glad that you've come. Give your present to a certain Master Bassanio, who gives his servants really wonderful new uniforms. If I don't get a job with him, I'll run as far as God's got any ground. Oh, what luck! Here he comes. Talk to him, father. Because I'm a Jew if I work for the Jew any longer.
+j|it is a wise father that knows his own child|The saying's the other way around: "It's a wise child that knows its own father", because you can't be sure who he is.
+j|what a beard hast thou got|Launcelot's kneeling with his back to him, and the old man's feeling the back of his head.
+o|fill-horse|A horse that pulls a cart.
+b|set up my rest|A gambling phrase: bet everything that you've got.
+o|halter|A rope for hanging somebody.
+o|famished|Starving.
+j|tell every finger I have with my ribs|He means "count my ribs with your fingers".
+o|liveries|Uniforms for servants.
+j|My master’s a very Jew|He says "Jew" as if it just meant "mean person". That's how ordinary the insult was.
+?|Why does he turn against his master like that?|He says that he's starving. Shylock says that he eats too much. One of them's lying, or they've got different ideas about dinner. It's always worth asking who's telling you something, and what he wants.
+@ 29-41
+> Bassanio comes in with Leonardo and other servants.
+> Bassanio: You can do that. But do it quickly, so that supper's ready by five o'clock at the latest. See that these letters are delivered, have the uniforms made, and ask Gratiano to come to my place soon. (A servant goes.)
+> Launcelot: Talk to him, father.
+> Old Gobbo: God bless your honor!
+> Bassanio: Thank you! Did you want something?
+> Old Gobbo: Here's my son, sir, a poor boy...
+> Launcelot: Not a poor boy, sir, but the rich Jew's servant, who'd like, sir, as my father will specify...
+> Old Gobbo: He's got a great infection, sir, as they say, to serve...
+> Launcelot: Really, the short and the long of it is, I work for the Jew, and I've got a desire, as my father will specify...
+> Old Gobbo: His master and he, if you'll excuse me, sir, are hardly close friends...
+> Launcelot: To be brief, the plain truth is that the Jew's done me wrong, and it makes me, as my father, who's, I hope, an old man, will fruitify to you...
+> Old Gobbo: I've got a dish of doves here that I'd like to give your honor, and what I'm asking is...
+> Launcelot: In very brief, the request is impertinent to me, as your honor will hear from this honest old man. And though I say it, though he's an old man, he's a poor man, my father.
+o|Gramercy|Many thanks.
+o|aught|Anything.
+j|infection|He means "affection", a wish.
+j|specify|Launcelot keeps promising that his father will explain, and then he won't let him.
+o|cater-cousins|Close friends.
+j|frutify|He means "notify" or "certify".
+j|impertinent|He means "pertinent", that it's about him. "Impertinent" means rude.
+o|bestow|Give.
+t|suit|Request.
+@ 42-48
+> Bassanio: One of you speak for both. What do you want?
+> Launcelot: To work for you, sir.
+> Old Gobbo: That's the very defect of the matter, sir.
+> Bassanio: I know you well. You've got what you asked for. Shylock, your master, talked to me today, and recommended you, if you call it a promotion to leave a rich Jew's house and work for such a poor gentleman.
+> Launcelot: The old proverb's shared out very nicely between my master Shylock and you, sir. You've got the grace of God, sir, and he's got enough.
+> Bassanio: You put it well. Go with your son, father. Say goodbye to your old master, and find out where I live. (to his servants) Give him a uniform with more decorations than the others. See to it.
+> Launcelot: Father, let's go in. So I can't get a job, can I? I've got no tongue in my head! (He looks at his palm.) Well, if any man in Italy's got a better palm to swear on a Bible with... I'm going to be lucky. Look, here's a plain line of life. Here's a small number of wives. Oh dear, fifteen wives is nothing! Eleven widows and nine girls is a simple start for one man. And then to escape drowning three times, and to be in danger of my life from the edge of a feather bed. These are easy escapes. Well, if Luck's a woman, she's a good girl for giving me all this. Come on, father. I'll say goodbye to the Jew in the twinkling of an eye. (Launcelot and Old Gobbo go.)
+j|the very defect of the matter|He means "effect", the point.
+o|preferr'd thee|Recommended you.
+o|preferment|Promotion.
+j|so poor a gentleman|He's handing out fine uniforms and giving a dinner party, on money that he's borrowed an hour ago.
+b|The old proverb|"The grace of God is enough." Bassanio gets the grace, and Shylock gets the "enough", the money.
+o|guarded|Decorated with braid.
+t|table|The palm of your hand.
+b|a simple line of life|People told your future from the lines on your palm.
+j|a small trifle of wives|Fifteen wives, eleven widows and nine girls. He's very modest.
+o|coming-in|Income, start.
+j|the edge of a feather-bed|He'll be caught in bed with somebody's wife.
+o|for this gear|For this business.
+?|Why does Shylock let him go so easily?|He says that Launcelot eats too much and sleeps all day. And there's something else. If he goes to work for Bassanio, he'll help him waste the money that he's borrowed. Shylock's thinking about that contract already. You'll hear him say so in 2.5.
+@ 49-61
+> Bassanio: Please, good Leonardo, remember this. When you've bought these things, and got them all neatly packed on board, hurry back. I'm giving a dinner tonight for my best friends. Hurry, go.
+> Leonardo: I'll do my very best.
+> Gratiano comes in.
+> Gratiano: Where's your master?
+> Leonardo: He's walking over there, sir. (He goes.)
+> Gratiano: Signor Bassanio!
+> Bassanio: Gratiano!
+> Gratiano: I've got something to ask you.
+> Bassanio: You've got it.
+> Gratiano: You mustn't say no. I have to go with you to Belmont.
+> Bassanio: Why, then you have to. But listen, Gratiano. You're too wild, too rude, and too loud. It suits you well enough, and to people like us it doesn't seem like a fault. But where people don't know you, it looks a bit too free. Please, make an effort to cool your jumping spirits with a few cold drops of good manners, or your wild behavior will give them the wrong idea about me in the place where I'm going, and I'll lose my chance.
+> Gratiano: Signor Bassanio, listen to me. If I don't put on a serious face, talk politely, and swear only now and then, wear prayer books in my pocket, look innocent, no, more than that, when they're saying grace, cover my eyes with my hat like this, and sigh and say "amen", and use all the best manners, like somebody who's studied how to look serious to please his grandmother, never trust me again.
+> Bassanio: Well, we'll see how you behave.
+o|bestow'd|Packed on the ship.
+o|hie thee|Hurry.
+t|Parts|Qualities.
+o|become thee|Suit you.
+t|too liberal|Too free, too rude.
+o|allay|Cool down.
+t|modesty|Good manners.
+o|misconstrued|Misunderstood.
+t|habit|Behavior, or clothes.
+j|swear but now and then|He can't quite give it up.
+o|demurely|Quietly and innocently.
+o|ostent|Appearance, show.
+o|grandam|Grandmother.
+?|What's Bassanio afraid of?|That Portia will see what his friends are really like. He's putting on a show, with borrowed money, borrowed clothes and good manners. He tells Gratiano to act as well. He isn't lying, exactly. But when you come to a test that's all about not trusting the outside of things, remember this.
+@ 62-64
+> Gratiano: But I don't count tonight. You can't judge me by what we do tonight.
+> Bassanio: No, that would be a shame. I'd rather ask you to put on your wildest party clothes, because we've got friends coming who want to have fun. But goodbye. I've got some business.
+> Gratiano: And I have to find Lorenzo and the others. But we'll come to you at suppertime. (They go.)
+o|gauge|Judge, measure.
+o|entreat|Ask.
+o|mirth|Fun.
+o|merriment|Fun.
+EXPLAIN|Launcelot works for Shylock, and he argues with himself about whether to run away. He meets his blind old father, and teases him, and then they ask Bassanio for a job. He gets it. Then Gratiano asks to go to Belmont. Bassanio says yes, as long as he behaves himself.
+== 2.3
+WHERE|a|The same. A room in Shylock’s house.
+WHO|Jessica, Shylock's daughter, and Launcelot, who's leaving.
+WANT|She wants somebody to carry a letter for her.
+BEFORE|She's in love with one of the Christians, and nobody in the house knows it.
+@ 0-3
+> Jessica and Launcelot come in.
+> Jessica: I'm sorry that you're leaving my father like this. Our house is hell, and you, like a cheerful devil, made it a little bit less boring. But goodbye. Here's a gold coin for you. And, Launcelot, you'll see Lorenzo at supper soon, who's a guest of your new master. Give him this letter. Do it secretly. And so goodbye. I don't want my father to see me talking to you.
+> Launcelot: Goodbye! My tears are speaking for me. Most beautiful pagan, most sweet Jew! If some Christian doesn't play a trick and get you, I'm very much mistaken. But goodbye. These silly drops are drowning my manly spirit. Goodbye.
+> Jessica: Goodbye, good Launcelot. (Launcelot goes.) Oh dear, how terrible a sin it is in me to be ashamed of being my father's child! But though I'm his daughter by blood, I'm not like him in how I live. Oh, Lorenzo, if you keep your promise, I'll put an end to this struggle. I'll become a Christian, and your loving wife. (She goes.)
+j|Our house is hell|Launcelot called Shylock a devil. Now his daughter calls his home hell.
+o|tediousness|Boredom.
+o|ducat|A gold coin.
+j|tears exhibit my tongue|He means "inhibit", stop. But they do show what he feels.
+o|pagan|Somebody who isn't a Christian.
+o|play the knave|Do something sly.
+o|heinous|Terrible.
+t|manners|Way of living, character.
+o|strife|Struggle, conflict.
+?|Is her father cruel to her?|We never see him hit her or shout at her. We see that he's strict, and suspicious, and that the house is quiet. She's lonely, and she's young, and she's shut in. She knows that what she feels is a sin. "Alack, what heinous sin is it in me!" She's going to do it anyway.
+EXPLAIN|Shylock's daughter, Jessica, says goodbye to Launcelot and gives him a letter for Lorenzo. She hates living at home, and she's ashamed of her father, and she's ashamed of being ashamed. She's planning to run away with Lorenzo, and become a Christian.
+== 2.4
+WHERE|a|The same. A street.
+WHO|Lorenzo and his friends.
+WANT|They're planning to dress up for a party. Lorenzo's planning something bigger.
+BEFORE|Launcelot's got Jessica's letter in his hand.
+@ 0-10
+> Gratiano, Lorenzo, Salarino and Salanio come in.
+> Lorenzo: No, we'll slip away at suppertime, put on our costumes at my place, and be back, all in an hour.
+> Gratiano: We haven't got ready properly.
+> Salarino: We haven't talked about who'll carry the torches yet.
+> Salanio: It'll be awful unless it's done with style. I think that it'd be better not to do it.
+> Lorenzo: It's only four o'clock now. We've got two hours to get ready.
+> Launcelot comes in with a letter.
+> Lorenzo: Launcelot, my friend, what's the news?
+> Launcelot: If you'd like to break this open, it'll probably tell you.
+> Lorenzo: I know the handwriting. It's a beautiful hand, really. And the beautiful hand that wrote it is whiter than the paper that it wrote on.
+> Gratiano: Love news, I bet.
+o|slink|Slip.
+b|torch-bearers|When people went out in masks and costumes, boys walked in front of them with torches.
+o|quaintly order'd|Cleverly arranged.
+o|furnish us|Get ourselves ready.
+j|break up this|Break the wax seal.
+o|signify|Mean something, tell you.
+j|the hand|Handwriting, and then her real hand.
+@ 11-18
+> Launcelot: If you'll excuse me, sir.
+> Lorenzo: Where are you going?
+> Launcelot: Well, sir, to invite my old master, the Jew, to have supper tonight with my new master, the Christian.
+> Lorenzo: Wait, take this. (He gives him money.) Tell gentle Jessica that I won't let her down. Tell her in private. (Launcelot goes.) Gentlemen, will you get ready for this costume party tonight? I've found somebody to carry a torch for me.
+> Salarino: Yes, I'll go and see to it right now.
+> Salanio: And so will I.
+> Lorenzo: Meet me and Gratiano at Gratiano's place in about an hour.
+> Salarino: All right, we will. (Salarino and Salanio go.)
+o|Whither|Where.
+o|sup|Have supper.
+j|gentle Jessica|"Gentle" and "gentile" again. He's saying that she's as good as a Christian.
+b|masque|A party with masks, costumes, music and dancing.
+o|I am provided of|I've got.
+j|a torch-bearer|He's just read who it's going to be. He'll tell us in a second.
+@ 19-20
+> Gratiano: Wasn't that letter from beautiful Jessica?
+> Lorenzo: I've got to tell you everything. She's told me how to take her from her father's house, what gold and jewels she's got, and that she's got a boy's costume ready. If her father, the Jew, ever gets to heaven, it'll be because of his gentle daughter. And may bad luck never dare to cross her path, unless its excuse is that she's the child of an unbelieving Jew. Come on, come with me. Read this on the way. Beautiful Jessica's going to be my torchbearer. (They go.)
+o|furnish'd with|Has got, is supplied with.
+b|page's suit|A boy servant's clothes.
+o|in readiness|Ready.
+o|issue|Child.
+o|faithless|Not a Christian.
+o|peruse|Read.
+?|What does Lorenzo mention first?|"What gold and jewels she is furnish'd with." It comes even before the disguise. He may well love her. But he's told us about the money, and he's told us that being her father's child is the only thing that's wrong with her. It isn't a very romantic letter to share with your loudest friend.
+EXPLAIN|Lorenzo and his friends are getting ready for a masked party. Launcelot brings the letter. Jessica's going to dress as a boy, take her father's gold and jewels, and run away with Lorenzo tonight, hidden in the crowd, carrying his torch. Meanwhile her father's been invited to supper at Bassanio's, so that he'll be out of the house.
+== 2.5
+WHERE|a|The same. Before Shylock’s house.
+WHO|Shylock, Launcelot and Jessica.
+WANT|He's worried about his house. She's waiting for him to leave.
+BEFORE|He's been invited to Bassanio's dinner, although he said that he'd never eat with them.
+@ 0-9
+> Shylock and Launcelot come in.
+> Shylock: Well, you'll see, your own eyes will tell you, the difference between old Shylock and Bassanio. Jessica! You won't stuff yourself like you did with me... Jessica! ...and sleep and snore, and wear holes in your clothes. Why, Jessica, I say!
+> Launcelot: Why, Jessica!
+> Shylock: Who told you to call her? I didn't tell you to call her.
+> Launcelot: Your honor always used to tell me that I couldn't do anything without being told.
+> Jessica comes in.
+> Jessica: Did you call? What do you want?
+> Shylock: I've been invited out to supper, Jessica. There are my keys. But why should I go? They haven't asked me because they love me. They're flattering me. But I'll go in hate, and eat up what that wasteful Christian's got. Jessica, my girl, look after my house. I really don't want to go. There's something bad brewing against my peace, because I dreamed about money bags last night.
+> Launcelot: I beg you, sir, go. My young master's expecting your reproach.
+> Shylock: And I'm expecting his.
+o|gormandise|Stuff yourself.
+o|rend apparel out|Wear your clothes to pieces.
+o|was wont to|Used to.
+t|bid|Invited.
+o|wherefore|Why.
+o|prodigal|Wasteful.
+o|right loath|Very unwilling.
+o|a-brewing|On its way, like beer.
+b|dream of money-bags|To dream about money was supposed to be bad luck. "To-night" here means "last night".
+j|your reproach|He means "approach". "Reproach" is criticism, and Shylock says, "I expect I'll get some from him too."
+?|Why's he going, then?|He told Bassanio, "I will not eat with you." Now he's going, "in hate, to feed upon the prodigal Christian." If Bassanio's money's being eaten up, he's closer to not paying it back. And maybe there's a small part of him that wanted to be invited. Whatever the reason is, it's a mistake. He can feel it.
+@ 10-14
+> Launcelot: And they've planned something together. I won't say that you'll see a masked party. But if you do, then it wasn't for nothing that my nose started to bleed last Black Monday at six in the morning, which fell that year on Ash Wednesday four years ago, in the afternoon.
+> Shylock: What, are there going to be masks? Listen to me, Jessica. Lock my doors. And when you hear the drum, and the nasty squealing of the flute player with the twisted neck, don't climb up to the windows, or stick your head out into the street to stare at Christian fools with painted faces. Stop up my house's ears. I mean my windows. Don't let the noise of that shallow silliness into my serious house. I swear by Jacob's staff, I don't feel like going out to eat tonight. But I will. You go ahead of me, fellow. Say that I'm coming.
+> Launcelot: I'll go ahead, sir. (quietly, to Jessica) Miss, look out of the window, all the same. A Christian will come by, who's worth a Jewish girl's eye. (He goes.)
+> Shylock: What did that fool of a gentile say?
+> Jessica: He said, "Goodbye, miss." Nothing else.
+j|my nose fell a-bleeding|People believed in signs like this. He's making fun of Shylock's dream.
+b|Black-Monday|The Monday after Easter. Ash Wednesday's weeks before Easter, so it's complete nonsense.
+o|wry-neck'd fife|A flute that you play with your head turned to one side.
+o|Clamber|Climb.
+o|casements|Windows.
+o|varnish'd faces|Painted masks.
+p|my house's ears|He talks about the house as if it were a body, his own.
+o|foppery|Silliness.
+o|sober|Serious.
+b|Jacob's staff|In the Bible, Jacob set out with nothing except a stick, and came home rich.
+b|Hagar's offspring|In the Bible, Hagar was Abraham's servant, and she and her son were sent away. So he means a servant, and not a Jew.
+j|Farewell mistress|She lies without blinking.
+?|What does he keep telling her to do?|Lock, stop, shut, don't look, don't climb. He thinks that if he can keep the noise out of the house, he can keep her safe. She's been standing behind that window for years, listening to the parties go by.
+@ 15-16
+> Shylock: The fool's kind enough, but he eats a lot. He's as slow as a snail at doing anything useful, and he sleeps more by day than a wildcat. Lazy bees can't live in my hive. So I'm getting rid of him, and giving him to a man whom I'd like him to help to waste his borrowed money. Well, Jessica, go in. Perhaps I'll come back right away. Do as I tell you. Shut the doors after you. "Tie it up tight, and you'll find it all right." It's a saying that never gets old, if you've got a careful mind. (He goes.)
+> Jessica: Goodbye. And if my luck doesn't go wrong, I've lost a father, and you've lost a daughter. (She goes.)
+o|patch|Fool. Fools wore patchwork clothes.
+o|drones|Male bees, who do no work.
+o|hive|Live together, like bees.
+o|Fast bind, fast find|Lock it up, and it'll still be there.
+o|proverb|Saying.
+o|thrifty|Careful with money.
+o|crost|Blocked, spoiled.
+j|I have a father, you a daughter, lost|It rhymes with "crost", and it's very neat. He's gone around the corner, and she's already said goodbye for ever.
+?|How do you feel about him here?|He's strict, and he's a bore, and he hates music. But he trusts her. He gives her all the keys. "Jessica, my girl, look to my house." He warns her about every danger in the street, and he's got no idea that the danger's holding the keys. You may find yourself feeling sorry for him, in a play that keeps telling you not to.
+EXPLAIN|Shylock's going out to Bassanio's supper. He's had a bad dream, and he doesn't like it. When he hears that there'll be people in masks, he tells Jessica to lock the doors, shut the windows and not look out. He gives her the keys. Launcelot whispers to her to look out of the window after all. When he's gone, she says that he's just lost a daughter.
+== 2.6
+WHERE|a|The same.
+WHO|Gratiano, Salarino and Lorenzo, in masks. Jessica, at the window.
+WANT|They've come to take her away.
+BEFORE|Shylock's at dinner.
+@ 0-6
+> Gratiano and Salarino come in, wearing masks.
+> Gratiano: This is the roof that Lorenzo wanted us to stand under.
+> Salarino: He's nearly late.
+> Gratiano: And it's strange that he's late, because lovers always run ahead of the clock.
+> Salarino: Oh, Venus's doves fly ten times faster to seal new promises of love than they do to keep the old ones!
+> Gratiano: That's always true. Who gets up from a feast as hungry as he was when he sat down? What horse walks back along his boring track with the same fire that he had on the way out? We chase everything more eagerly than we enjoy it. The ship, dressed in flags, sails out of her home harbor like a rich young man, or a boy who's spending his father's money, and the wind hugs her and kisses her like a prostitute! And how like that boy she looks when she comes back, with her ribs beaten by the weather and her sails in rags, thin and torn, and made a beggar by the same wind!
+> Salarino: Here comes Lorenzo. We'll talk about this later.
+o|pent-house|A roof that sticks out over the street.
+b|Venus' pigeons|Doves pulled the goddess of love's flying carriage.
+o|wont|Used to.
+w|obliged faith unforfeited|"A promise that you've already made, and haven't broken."
+o|riseth|Gets up.
+o|appetite|Hunger.
+o|untread|Walk back over.
+o|unbated|Not lessened.
+j|with more spirit chased than enjoy'd|It's a gloomy thing to say, while you're helping your friend to run away with a girl.
+o|younker|A rich young man.
+b|a prodigal|In the Bible story, a son who takes his father's money, wastes it, and comes home in rags.
+o|scarfed bark|A ship decorated with flags.
+o|strumpet|Prostitute.
+o|rent|Torn.
+?|Why talk about ships now?|It's about love, and it's also about Antonio. His ships went out dressed in flags too. Nobody on the stage is thinking about that. You should be.
+@ 7-15
+> Lorenzo comes in.
+> Lorenzo: Sweet friends, thank you for being patient. My business has kept you waiting, not me. When it's your turn to play thief, and steal a wife, I'll keep watch for just as long for you. Come here. This is where my father, the Jew, lives. Hello! Who's in there?
+> Jessica comes to the window above, dressed as a boy.
+> Jessica: Who are you? Tell me, so I can be sure, though I'd swear that I know your voice.
+> Lorenzo: Lorenzo, and your love.
+> Jessica: Lorenzo, yes, and really my love, because whom do I love so much? And now who knows, except you, Lorenzo, whether I'm yours?
+> Lorenzo: Heaven and your own thoughts can swear that you are.
+> Jessica: Here, catch this box. It's worth the trouble. I'm glad that it's night, and you can't see me, because I'm very ashamed of my costume. But love's blind, and lovers can't see the silly, pretty things that they do. If they could, Cupid himself would blush to see me turned into a boy.
+> Lorenzo: Come down, because you're going to be my torchbearer.
+o|abode|Delay.
+j|play the thieves for wives|He calls it stealing, and he laughs.
+j|my father Jew|"My father-in-law."
+o|Albeit|Although.
+o|casket|A small box. We've heard about boxes in this play already.
+o|exchange|Change of clothes.
+b|love is blind|People were already saying it before Shakespeare. Cupid was painted with a blindfold.
+j|transformed to a boy|She was played by a boy, dressed as a girl, dressed as a boy.
+@ 16-18
+> Jessica: What, do I have to hold a candle to my shame? It's really much too bright already. Why, the job's to light things up, love, and I ought to be hidden.
+> Lorenzo: You are, sweetheart, in that lovely boy's costume. But come right now, because the dark night's running away from us, and they're waiting for us at Bassanio's feast.
+> Jessica: I'll lock the doors, and cover myself with some more gold coins, and I'll be with you right away. (She goes in.)
+j|too too light|"Light" is bright, and it also means "loose", badly behaved.
+o|office of discovery|The job of showing things.
+o|obscured|Hidden.
+o|garnish|Clothes, decoration.
+t|close|Secret, dark.
+w|we are stay'd for|"They're waiting for us."
+t|make fast|Lock.
+j|gild myself|Cover herself in gold. She's going back for more of his money.
+?|What do you make of the money?|She's already thrown down a box full of jewels, and she goes back for more. She isn't just leaving. She's robbing him. Some people say that it's her dowry, and he owes it to her. Some say that it's the cruelest thing in the play. Nobody on the stage seems to think that it matters.
+@ 19-27
+> Gratiano: Now, I swear by my hood, she's a gentile, and no Jew.
+> Lorenzo: Curse me if I don't love her with all my heart. She's wise, if I can judge, and she's beautiful, if my eyes tell the truth, and she's true, as she's proved. And so, like herself, wise, beautiful and true, she'll have a place in my faithful soul.
+> Jessica comes out below.
+> Lorenzo: What, are you here? Come on, gentlemen, let's go! Our friends in masks are waiting for us by now. (He goes with Jessica and Salarino.)
+> Antonio comes in.
+> Antonio: Who's there?
+> Gratiano: Signor Antonio!
+> Antonio: Shame on you, Gratiano! Where are all the others? It's nine o'clock. All our friends are waiting for you. There's no party tonight. The wind's changed, and Bassanio's going on board right now. I've sent out twenty people to look for you.
+> Gratiano: I'm glad. There's nothing I'd like more than to be sailing away tonight. (They go.)
+o|Beshrew|Curse.
+o|constant|Faithful.
+j|true she is, as she hath proved herself|She's just stolen from her father and lied to his face.
+o|masquing mates|Friends in costume.
+o|presently|Right away.
+j|No masque to-night|After all that planning, the party's off. The ship's leaving.
+o|is come about|Has changed direction.
+?|"A Gentile and no Jew"|He means it as the highest praise that he can think of. She's one of us now. Put it next to what Portia said about Morocco's skin. In this world there's an inside and an outside, and people get moved across the line, or they don't.
+EXPLAIN|Lorenzo and his friends wait under Jessica's window. She comes out dressed as a boy, throws down a box of her father's jewels, and goes back in for more gold. Then she runs away with them. Antonio comes to say that the party's canceled. The wind's right, and Bassanio's leaving for Belmont tonight.
+== 2.7
+WHERE|b|Belmont. A room in Portia’s house.
+WHO|The Prince of Morocco, and Portia, with three boxes behind a curtain.
+WANT|He's got to choose.
+BEFORE|He's sworn the oath.
+@ 0-3
+> Trumpets. Portia comes in with the Prince of Morocco, and their servants.
+> Portia: Go and pull back the curtains, and show the three boxes to this noble prince. Now make your choice.
+> Morocco: The first one's gold, and it's got this written on it: "Who chooses me will get what many men want." The second one's silver, and it promises this: "Who chooses me will get as much as he deserves." This third one's dull lead, and its warning's just as blunt: "Who chooses me must give and risk all he has." How will I know if I choose the right one?
+> Portia: One of them has my picture in it, prince. If you choose that one, then I come with it.
+t|discover|Show, uncover.
+t|several|Different.
+o|inscription|Writing.
+o|hazard|Risk. It's the important word again.
+o|withal|With it.
+?|Which one would you pick?|Stop and decide before you read on. You know more than he does, because you know that her father was clever. Look at the three lines. Two of them tell you what you'll get. One of them asks what you'll give.
+@ 4:0-24
+> Morocco: Some god guide me! Let me see. I'll look at the writing again. What does this lead box say? "Who chooses me must give and risk all he has." Must give... for what? For lead? Risk it for lead? This box is threatening me. Men who risk everything do it because they hope for something good. A golden mind doesn't bend down to pick up rubbish. So I won't give or risk anything for lead. What does silver say, with her pure white color? "Who chooses me will get as much as he deserves." As much as he deserves! Stop there, Morocco, and weigh what you're worth with a steady hand. If you go by what you think of yourself, you deserve plenty. And yet plenty may not go as far as this lady. But to be afraid that I don't deserve her would be a weak way of insulting myself. As much as I deserve! Why, that's the lady. I deserve her because of my family, my money, my charm and my education. But more than any of those, I deserve her because I love her. What if I stopped here, and chose this one? Let's look once more at the words cut into the gold. "Who chooses me will get what many men want."
+o|survey|Look at.
+o|dross|Rubbish, waste metal.
+w|nor give nor hazard aught|"Neither give nor risk anything."
+o|virgin hue|Pure color.
+o|rated|Valued.
+o|estimation|Opinion, or reputation.
+o|disabling|Insulting, putting down.
+t|breeding|Upbringing, education.
+o|graved|Cut, carved.
+j|A golden mind|He's told us which one he'll choose already, before he gets there.
+?|How would an actor play him?|He's sometimes played as a joke, a show-off with a big sword. But read what he says. He's careful, he's honest, and he worries about whether he deserves her. The only thing wrong with him is that he's never been told that a cheap-looking box could have something precious in it.
+@ 4:25-47
+> Morocco: Why, that's the lady! The whole world wants her. They come from the four corners of the earth to kiss this shrine, this living, breathing saint. The deserts of Persia and the huge wilds of wide Arabia are like highways now, for princes who are coming to see beautiful Portia. The kingdom of the sea, that spits in heaven's face, can't stop men from foreign countries. They cross it like a stream, to see beautiful Portia. One of these three's got her heavenly picture in it. Is it likely that lead has? It'd be a sin to think of anything so low. Lead would be too coarse even to hold her shroud in a dark grave. Or should I think that she's shut up in silver, which is worth ten times less than pure gold? What a sinful thought! Nobody ever set a jewel as rich as that in anything worse than gold. In England they have a coin with the picture of an angel stamped on it in gold. But that's only cut on the outside. Here an angel's lying in a golden bed, on the inside. Give me the key. This is the one I choose, and may I be lucky!
+p|this shrine|He's calling her a saint, and the men are pilgrims.
+b|The Hyrcanian deserts|A wild place south of the Caspian Sea.
+o|vasty|Huge.
+o|thoroughfares|Main roads.
+p|The watery kingdom|The sea, with waves that spit at the sky.
+o|bar|Barrier.
+o|base|Low.
+o|rib her cerecloth|Hold the cloth that wraps a dead body.
+o|immured|Shut up inside walls.
+b|A coin that bears the figure of an angel|There really was an English coin called an "angel".
+o|insculp'd|Carved.
+o|thrive|Do well.
+?|What's wrong with his thinking?|It's very good thinking. It's logical, and it's beautiful. But it's all about how things look, and what they cost. She's precious, and gold's precious, so she's in the gold. He never once asks what she's like. He's also a man who told her not to judge him by his outside. And he's just judged three boxes by theirs.
+@ 5-7
+> Portia: There, take it, prince. And if my picture's in there, then I'm yours. (He unlocks the gold box.)
+> Morocco: Oh, hell! What's this? A skull! And there's a scroll in its empty eye. I'll read what it says. "All that glitters isn't gold. You've often heard people say so. Many a man's sold his life just to look at my outside. Golden tombs have worms inside. If you'd been as wise as you're brave, young in your body and old in your judgment, your answer wouldn't have been written on this scroll. Goodbye. Your chance is cold." It's cold all right, and I've wasted my time. So goodbye, heat, and welcome, frost! Goodbye, Portia. My heart's too sad for a long goodbye. This is how losers leave. (He goes with his men.)
+> Portia: I'm nicely rid of him. Close the curtains, go. I hope that everyone with his color chooses me the same way. (They go.)
+t|form|Picture.
+o|carrion Death|A skull.
+b|All that glitters is not gold|People still say it. It was already an old saying.
+o|Gilded|Covered with gold.
+o|enfold|Hold inside.
+o|inscroll'd|Written on a scroll.
+t|suit is cold|"You've got no chance."
+o|adieu|Goodbye.
+o|tedious|Long and boring.
+j|Let all of his complexion choose me so|She was all smiles to his face. As soon as he's gone, she says that she hopes no black man ever wins her. It's an ugly thing to say, straight after a scroll about not judging by the outside. Some productions cut it.
+?|How does he take it?|Beautifully. No arguing, no excuses. He keeps his promise, and he goes away for good, to a life with no wife. Shakespeare makes him lose, and he makes him lose like a prince. It's Portia who comes out of it badly.
+EXPLAIN|The Prince of Morocco has to choose. The gold box says that you'll get what many men want, the silver one says that you'll get what you deserve, and the lead one says that you have to risk everything. He thinks that somebody as precious as Portia must be in gold. He opens it, and it's a skull, with a poem that says that all that glitters isn't gold. He leaves with dignity. She's glad to see the back of him.
+== 2.8
+WHERE|a|Venice. A street.
+WHO|Salarino and Salanio, two of Antonio's friends. They're here to tell us the gossip.
+WANT|They're enjoying Shylock's bad luck. They're a bit worried about Antonio.
+BEFORE|It's the morning after Jessica ran away.
+@ 0-3
+> Salarino and Salanio come in.
+> Salarino: Why, man, I saw Bassanio sail. Gratiano's gone with him. And I'm sure that Lorenzo isn't on their ship.
+> Salanio: That villain, the Jew, woke up the duke with his shouting, and the duke went with him to search Bassanio's ship.
+> Salarino: He got there too late. The ship had sailed. But somebody told the duke that Lorenzo and his loving Jessica had been seen together in a gondola. And besides, Antonio swore to the duke that they weren't with Bassanio on his ship.
+b|the duke|The ruler of Venice.
+t|raised|Woke up.
+o|gondola|A long, thin boat for the canals in Venice.
+o|amorous|Loving.
+o|certified|Assured.
+@ 4-6
+> Salanio: I've never heard anybody so confused in his anger, so strange, so violent, and always changing, as that dog of a Jew was, shouting in the streets. "My daughter! Oh, my gold! Oh, my daughter! Run away with a Christian! Oh, my Christian gold! Justice! The law! My gold, and my daughter! A sealed bag, two sealed bags of gold, of double gold coins, stolen from me by my daughter! And jewels, two stones, two rich and precious stones, stolen by my daughter! Justice! Find the girl. She's got the stones on her, and the gold!"
+> Salarino: Why, all the boys in Venice are following him around, shouting about his stones, his daughter, and his gold.
+> Salanio: Good Antonio had better pay him on time, or he'll suffer for this.
+t|passion|Fit of anger or grief.
+o|variable|Changing.
+j|My daughter! O my ducats|They're both gone, and he can't tell which hurts more. They think that it's hilarious.
+o|double ducats|Coins worth twice as much.
+j|two stones|"Stones" was also slang for testicles. That's what the boys are laughing about.
+o|look he keep his day|Make sure that he pays on time.
+?|Did he really say that?|You didn't see it. You're getting it from a man who hates him, who's doing a funny voice. Perhaps he cried only for his daughter, and they added the money. Wait until you meet him in 3.1, and then decide how much of this you believe. But the last line's serious. They can see where all that anger's going to go.
+@ 7-9:4
+> Salarino: Yes, I'm glad you reminded me. I was talking to a Frenchman yesterday, who told me that in the narrow sea between France and England, a ship from our country had been wrecked, with a rich cargo. I thought of Antonio when he told me, and silently hoped that it wasn't his.
+> Salanio: You'd better tell Antonio what you've heard. But don't do it suddenly, because it may upset him.
+> Salarino: There's no kinder gentleman walking on the earth. I saw Bassanio and Antonio say goodbye. Bassanio told him that he'd hurry back. He answered, "Don't do that. Don't rush your business because of me, Bassanio. Stay until everything's ripe."
+o|reason'd|Talked.
+b|the narrow seas|The English Channel.
+o|miscarried|Was wrecked.
+o|fraught|Loaded.
+o|Slubber|Do in a hurry, badly.
+o|treads|Walks on.
+@ 9:5-11:*
+> Salarino: "And as for the contract that the Jew's got from me, don't let it into your mind, when it's full of love. Be happy, and use your best thoughts for courting, and for the kind of signs of love that'll suit you there." And then, with his eyes full of tears, he turned his face away, and put his hand behind him, and with wonderfully strong feeling he squeezed Bassanio's hand. And that's how they said goodbye.
+> Salanio: I think that he only loves the world because of him. Come on, let's go and find him, and cheer up that sadness he's hugging, with something or other.
+> Salarino: Yes, let's. (They go.)
+o|ostents|Signs, displays.
+o|conveniently become|Suit.
+t|affection wondrous sensible|Feeling that you could really see.
+o|wrung|Squeezed.
+t|quicken|Make livelier.
+o|embraced heaviness|Sadness that he's holding on to.
+j|he only loves the world for him|"Bassanio's the only thing he lives for."
+?|Why does he turn his face away?|He doesn't want Bassanio to see him cry. He's paid for this trip, and put his body up for it, and he's waving goodbye to the person he loves best, who's going to get married. He even says, "Don't think about the contract." It's the kindest thing in the play, and it might also be a bit of a push: remember me.
+EXPLAIN|Two of Antonio's friends are gossiping. Bassanio's sailed. Shylock's run through the streets shouting for his daughter and his money, and the boys are laughing at him. But there's a rumor that a ship from Venice has gone down in the English Channel. They remember how Antonio said goodbye to Bassanio, with tears in his eyes.
+== 2.9
+WHERE|b|Belmont. A room in Portia’s house.
+WHO|The Prince of Arragon, and Portia.
+WANT|It's his turn to choose.
+BEFORE|You already know that it isn't gold.
+@ 0-5
+> Nerissa comes in with a servant.
+> Nerissa: Quick, quick, please, open the curtain right away. The Prince of Arragon's sworn his oath, and he's coming to choose now.
+> Trumpets. The Prince of Arragon comes in, and Portia, with their servants.
+> Portia: Look, there are the boxes, noble prince. If you choose the one that I'm in, we'll be married right away. But if you fail, you must leave here at once, my lord, without another word.
+> Arragon: I've sworn to do three things. First, never to tell anyone which box I chose. Next, if I miss the right box, never in my life to ask a girl to marry me. And last, if I'm unlucky in my choice, to leave you immediately and go.
+> Portia: Everyone who comes to take a risk for me, though I'm not worth it, swears to keep these rules.
+b|Arragon|A part of Spain. His name sounds like "arrogant", and that's no accident.
+t|election|Choice.
+o|nuptial rites|Wedding.
+o|solemnized|Held, celebrated.
+o|enjoin'd|Ordered, bound.
+t|unfold|Tell.
+o|injunctions|Rules.
+@ 6:0-14
+> Arragon: And I'm ready for them. Now, luck, give me what my heart hopes for! Gold, silver, and cheap lead. "Who chooses me must give and risk all he has." You'd have to look prettier before I'd give or risk anything. What does the gold box say? Ha! Let me see. "Who chooses me will get what many men want." What many men want! That "many" could mean the stupid crowd, who choose by how things look. They don't learn any more than their foolish eyes teach them. They don't look inside. They're like the martin, that builds its nest out in the weather on an outside wall, right in the path of danger. I won't choose what many men want, because I won't go along with ordinary people, and line up with the ignorant crowd.
+o|address'd me|Got myself ready.
+o|fool multitude|Stupid crowd.
+o|fond|Foolish.
+o|pries|Looks.
+o|martlet|A bird like a swallow.
+w|force and road of casualty|"Right in the way of accidents."
+o|jump with|Agree with, go along with.
+o|barbarous|Uncivilized.
+j|I will not choose what many men desire|He's right, for the wrong reason. He isn't wise. He's a snob.
+@ 6:15-33
+> Arragon: So then, it's you, you silver treasure house. Tell me once more what's written on you. "Who chooses me will get as much as he deserves." And that's well said, too. Who's going to cheat luck, and be given honor, if he hasn't earned it? Nobody should dare to wear an honor that he doesn't deserve. Oh, if only wealth and rank and jobs weren't gotten by cheating, and real honor was earned by the person who wears it! Then how many people who stand there with their hats off would be wearing them! How many people who give orders would be taking them! How many low people would be sorted out from the truly noble! And how much nobility would be picked out of the rubbish and ruins of these times, and polished like new! Well, back to my choice. "Who chooses me will get as much as he deserves." I'll take what I deserve. Give me the key for this one, and open up my fortune right now. (He opens the silver box.)
+o|cozen|Cheat.
+b|cover that stand bare|You took off your hat to somebody important.
+o|estates, degrees and offices|Wealth, ranks and jobs.
+o|glean'd|Picked out.
+o|chaff|The useless part of wheat.
+j|I will assume desert|The whole speech is about how people get what they haven't earned. It never crosses his mind that he might be one of them.
+?|Is he wrong about the world?|No! It's a very good speech. People do get jobs and titles that they don't deserve, and good people are left standing with their hats in their hands. You could print it in a newspaper tomorrow. The only mistake in it is that he thinks he's one of the good ones.
+@ 7-10
+> Portia: (to herself) That's a long silence, for what you've found in there.
+> Arragon: What's this? The picture of a blinking idiot, holding out a piece of paper! I'll read it. How little you look like Portia! How little you look like my hopes, and what I deserve! "Who chooses me will have as much as he deserves." Did I deserve nothing better than a fool's head? Is that my prize? Is that all I'm worth?
+> Portia: You can't be the criminal and the judge as well. They're two different jobs.
+> Arragon: What does it say? (reading) "The fire's tested this seven times. A mind that never chose wrong has been tested seven times, too. Some people kiss shadows, and they only get a shadow's happiness. There are fools alive, I know, who are covered in silver, and this was one. Take whichever wife you like to bed, I'll always be your head. So go away, you're finished." The longer I stay here, the more of a fool I'll look. I came to court with one fool's head, and I'm going away with two. Goodbye, sweet lady. I'll keep my oath, and put up patiently with my anger. (Arragon goes with his men.)
+o|schedule|Piece of paper, scroll.
+j|a blinking idiot|In a minute he's going to be looking at a mirror, more or less.
+o|distinct offices|Different jobs.
+b|seven times tried|Silver was melted again and again to make it pure.
+o|amiss|Wrongly.
+p|shadows kiss|He's in love with his own reflection.
+o|I wis|I know.
+o|Silver'd o'er|Covered with silver, like the box, or like gray hair.
+w|you are sped|"You're finished."
+j|With one fool's head I came to woo|For one second he makes a joke about himself, and you nearly like him.
+o|wroth|Anger, or misery.
+@ 11-19
+> Portia: So the candle's burned the moth. Oh, these careful fools! When they do choose, they're just clever enough to lose.
+> Nerissa: The old saying's true: "Hanging and marrying come down to fate."
+> Portia: Come on, close the curtain, Nerissa.
+> A servant comes in.
+> Servant: Where's my lady?
+> Portia: Here. What does my lord want?
+> Servant: Madam, a young man from Venice has got off his horse at your gate. He's come ahead to say that his master's on the way. He's brought greetings that you can touch. That is, besides compliments and polite words, he's brought expensive presents. I've never seen such a promising messenger of love. No sweet day in April ever showed that rich summer was coming as well as this man who's riding ahead of his lord.
+> Portia: No more, please. I'm half afraid that you'll tell me soon that he's some relative of yours, you're using up such holiday language to praise him. Come on, come on, Nerissa. I want to see this messenger of Cupid's, who's got such good manners.
+> Nerissa: God of love, let it be Bassanio! (They go.)
+p|Thus hath the candle singed the moth|Moths fly around a flame and get burned.
+o|deliberate|Careful, too full of thinking.
+o|heresy|Lie, false belief.
+j|what would my lord|He said "my lady", so she says "my lord". She's in a good mood. He's gone!
+o|alighted|Got off his horse.
+o|sensible regreets|Greetings that you can hold in your hand.
+o|commends|Compliments.
+j|Gifts of rich value|You know who paid for them.
+o|fore-spurrer|Somebody who rides ahead.
+t|costly|Rich.
+o|anon|Soon.
+o|kin|Relative.
+o|high-day|Holiday.
+t|Cupid's post|Cupid's messenger.
+?|Which box is it?|It must be lead. You know it now, and so does Portia. Two men have gone wrong in two different ways. One trusted in what things look like, and one trusted in his own good opinion of himself. Now somebody's coming whom she actually likes, and she's not allowed to say a word.
+EXPLAIN|The Prince of Arragon tries next. He won't have gold, because he doesn't want what ordinary people want. He picks silver, because he's sure that he deserves the best. There's a picture of a fool inside. As soon as he's gone, a servant runs in to say that a young man's arrived from Venice, with rich presents. Nerissa hopes that it's Bassanio.

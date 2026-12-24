@@ -1,0 +1,522 @@
+== 3.1
+WHERE|a|Venice. A street.
+WHO|Salanio and Salarino. Then Shylock, whose daughter's gone. Then Tubal, his friend.
+WANT|The two of them want to laugh at him. He's past being laughed at.
+BEFORE|It's some weeks later. Nobody's found Jessica.
+@ 0-6
+> Salanio and Salarino come in.
+> Salanio: Now, what's the news in the market?
+> Salarino: Why, there's still a story going around, and nobody's denied it, that a ship of Antonio's, with a rich cargo, has been wrecked in the English Channel. I think they call the place the Goodwins. It's a very dangerous sandbank, and deadly, where the bones of many a fine ship lie buried, they say, if old Mrs. Rumor's telling the truth.
+> Salanio: I wish that she was as big a liar about this as any old woman who ever chewed ginger, or made her neighbors believe that she was crying for her third husband. But it's true, without any long words, or wandering off the straight road of talk, that the good Antonio, the honest Antonio... Oh, if only I had a word that was good enough to go with his name!
+> Salarino: Come on, get to the end of the sentence.
+> Salanio: Ha! What do you say? Why, the end is, he's lost a ship.
+> Salarino: I hope that it's the end of what he loses.
+w|it lives there uncheck'd|"People are saying it, and nobody's denying it."
+o|lading|Cargo.
+b|the Goodwins|The Goodwin Sands, a real sandbank off the coast of England that has wrecked hundreds of ships.
+p|carcasses|Dead bodies. The ships are like dead animals.
+p|gossip Report|Rumor's a chatty old woman.
+o|knapped|Chewed, nibbled.
+o|prolixity|Using too many words.
+j|crossing the plain highway of talk|"I'll get straight to the point", he says, and he never does.
+@ 7-14
+> Salanio: Let me say "amen" quickly, in case the devil gets in the way of my prayer, because here he comes, looking like a Jew.
+> Shylock comes in.
+> Salanio: Well, Shylock! What's the news among the merchants?
+> Shylock: You knew, nobody knew as well as you did, nobody as well as you, that my daughter was running away.
+> Salarino: That's certainly true. I knew the tailor who made the wings that she flew away with.
+> Salanio: And Shylock knew that the bird had grown her feathers. And then it's natural for all of them to leave their mother.
+> Shylock: She's damned for it.
+> Salanio: That's certain, if the devil's her judge.
+o|betimes|Quickly, early.
+t|cross|Get in the way of.
+j|the wings she flew withal|Her boy's costume. They helped her to get away, and they're telling him so.
+o|fledged|Ready to fly.
+t|complexion|Nature.
+j|dam|A mother bird. "Dam" and "damned". He makes a joke, and Shylock turns it into a curse.
+@ 15-20
+> Shylock: My own flesh and blood, to rebel!
+> Salanio: Shame on you, you old corpse! Does your flesh rebel at your age?
+> Shylock: I'm saying that my daughter's my flesh and blood.
+> Salarino: There's more difference between your flesh and hers than between black stone and ivory, and more between your blood and hers than between red wine and white. But tell us, have you heard whether Antonio's lost anything at sea?
+> Shylock: That's another bad deal of mine. He's a bankrupt, a waster, who hardly dares to show his face in the market. He's a beggar, who used to stroll so smugly around the place. He'd better watch his contract. He used to call me a moneylender. He'd better watch his contract. He used to lend money out of Christian kindness. He'd better watch his contract.
+> Salarino: Why, I'm sure that if he can't pay, you won't take his flesh. What good is it?
+o|carrion|Dead meat.
+j|rebels it at these years|He pretends that Shylock's talking about sex: "Is your flesh still jumping up, at your age?"
+o|jet|A shiny black stone.
+o|rhenish|White wine from the Rhine.
+t|match|Deal.
+o|smug|Neat and pleased with himself.
+o|mart|Market.
+o|wont|Used.
+o|usurer|A moneylender. It was an insult.
+o|forfeit|Fail to pay on time.
+j|let him look to his bond|He says it three times, and each time it's less of a complaint and more of a threat. You can hear the idea arriving.
+?|When does the joke stop being a joke?|Here. They were teasing him about his daughter, and they pushed a bit too far, and then they mentioned Antonio. "Let him look to his bond." Salarino suddenly gets nervous. "You wouldn't really... would you?"
+@ 21~To bait
+> Shylock: To use as bait for fish. If it won't feed anything else, it'll feed my revenge. He's put me to shame, and he's cost me half a million. He's laughed when I lost, and sneered when I won, insulted my people, blocked my deals, turned my friends cold and my enemies hot. And what's his reason? I'm a Jew. Hasn't a Jew got eyes? Hasn't a Jew got hands, insides, a body, senses, feelings, passions? Doesn't he eat the same food, and get hurt by the same weapons, and catch the same diseases, and get well with the same medicines, and get warm and cold in the same winter and summer, as a Christian does? If you prick us, don't we bleed? If you tickle us, don't we laugh? If you poison us, don't we die? And if you do us wrong, won't we take revenge? If we're like you in everything else, we'll be like you in that. If a Jew does wrong to a Christian, what does he do about it, humbly? He takes revenge. If a Christian does wrong to a Jew, how should he put up with it, if he follows the Christian example? Why, by taking revenge. I'll do the evil that you've taught me. And I'll do it even better than my teachers, or it won't be for want of trying.
+o|withal|With.
+o|hindered me|Stopped me from making.
+o|scorned|Insulted.
+t|my nation|My people.
+o|thwarted|Blocked.
+o|organs, dimensions|Insides, and a body.
+t|affections|Feelings.
+j|what is his humility? Revenge|"What does he do about it, being so humble and kind? He takes revenge!" He's being bitter.
+o|sufferance|Patience. In 1.3 he said that it was "the badge of all our tribe."
+o|execute|Carry out.
+w|it shall go hard but I will better the instruction|"I'll do it even better than you taught me, if I can."
+?|What's he really saying?|This is one of the most famous speeches in the world, and people quote the first half of it at school as a speech against prejudice. It is. Nobody's ever put it better. But listen to where it goes. He isn't saying, "So be kind to us." He's saying, "We're the same as you, so I'm going to be as cruel as you are." Both halves are true. That's why it's great.
+@ 22-29
+> A servant comes in.
+> Servant: Gentlemen, my master Antonio's at home, and wants to speak to you both.
+> Salarino: We've been looking for him everywhere.
+> Tubal comes in.
+> Salanio: Here comes another one of them. You won't find a third to match them, unless the devil himself turns Jew. (Salanio, Salarino and the servant go.)
+> Shylock: Well, Tubal! What's the news from Genoa? Did you find my daughter?
+> Tubal: I kept coming to places where people had heard of her, but I couldn't find her.
+> Shylock: Why, there, there, there, there! There's a diamond gone that cost me two thousand gold coins in Frankfurt! The curse never fell on our people until now. I never felt it until now. Two thousand in that, and other precious, precious jewels. I wish that my daughter was dead at my feet, with the jewels in her ears! I wish that she was in her coffin at my feet, with the money in it! No news of them? Well, so that's how it is. And I don't know how much I've spent on looking. Why, it's loss on top of loss! The thief's gone with so much, and so much has gone on finding the thief. And there's no satisfaction, no revenge. There's no bad luck in the world that doesn't land on my shoulders, no sighs that I'm not breathing, no tears that I'm not crying.
+b|Tubal|Another Jewish moneylender. You heard his name in 1.3.
+b|Genoa|Another Italian port, on the other side of the country.
+b|The curse|Many Christians said that God had cursed the Jews.
+j|two thousand ducats in Frankfort|He asks for his daughter, and he's talking about a diamond before he's got to the end of his breath.
+o|hearsed|In a coffin.
+w|loss upon loss|"One loss after another."
+t|satisfaction|Payback.
+?|Does he mean it?|It's a horrible thing to say. He's wild with grief, and it all comes out together, the girl and the gold, because she took both and she took them together. Those two in 2.8 made it sound funny. Now you're hearing the real thing, and it isn't.
+@ 30-37
+> Tubal: Yes, other people have bad luck too. Antonio, I heard in Genoa...
+> Shylock: What, what, what? Bad luck, bad luck?
+> Tubal: Has had a big ship wrecked, coming from Tripoli.
+> Shylock: I thank God, I thank God! Is it true, is it true?
+> Tubal: I spoke to some of the sailors who escaped from the wreck.
+> Shylock: Thank you, good Tubal. Good news, good news! Ha, ha! Where? In Genoa?
+> Tubal: Your daughter spent eighty gold coins in one night, in Genoa, I heard.
+> Shylock: You're sticking a dagger in me! I'll never see my gold again. Eighty coins at one go! Eighty coins!
+o|argosy cast away|Ship wrecked.
+o|fourscore|Eighty.
+w|at a sitting|"All at once."
+j|good news, good news|Watch how Tubal does it. One spoonful of good news, one spoonful of bad. Shylock goes up and down like a yo-yo.
+@ 38-43
+> Tubal: Some of the people Antonio owes money to came with me to Venice. They swear that he's bound to go broke.
+> Shylock: I'm very glad. I'll plague him. I'll torture him. I'm glad.
+> Tubal: One of them showed me a ring that he got from your daughter for a monkey.
+> Shylock: Damn her! You're torturing me, Tubal. That was my turquoise. Leah gave it to me before we were married. I wouldn't have given it away for a whole jungle of monkeys.
+> Tubal: But Antonio's certainly ruined.
+> Shylock: Yes, that's true, that's very true. Go, Tubal, hire an officer for me. Book him two weeks ahead. I'll have the heart out of him, if he doesn't pay. Because if he were out of Venice, I could do whatever business I like. Go, go, Tubal, and meet me at our synagogue. Go, good Tubal. At our synagogue, Tubal. (They go.)
+o|divers|Several.
+o|creditors|People he owes money to.
+w|cannot choose but break|"Is bound to go bankrupt."
+o|Out upon her|Damn her.
+b|Leah|His wife. She must be dead. It's the only time that anyone mentions her.
+p|a wilderness of monkeys|A whole jungle full.
+o|undone|Ruined.
+o|fee me an officer|Pay a policeman to arrest him.
+o|fortnight|Two weeks.
+o|synagogue|The place where Jews pray.
+?|What about that ring?|Just for a second there's another man behind the shouting. He was young once, and a girl called Leah gave him a ring, and he's kept it all this time. It was worth more to him than any amount of money, in a play that's always asking what things are worth. His daughter swapped it for a monkey. And in the next line, he's planning a murder.
+EXPLAIN|Two of Antonio's friends make fun of Shylock because his daughter ran away. He turns on them: a Jew's a human being like anybody else, and if you hurt him, he'll take revenge like anybody else. Then his friend Tubal brings news. Jessica's spending his money, and she swapped her mother's ring for a monkey. But Antonio's ships are being wrecked. Shylock decides that he's going to have that pound of flesh.
+== 3.2
+WHERE|b|Belmont. A room in Portia’s house.
+WHO|Portia and Bassanio, with Nerissa and Gratiano. Later, some visitors from Venice.
+WANT|She wants him to win, and she isn't allowed to tell him how.
+BEFORE|Two princes have failed. You know which box is right.
+@ 0-1:13
+> Bassanio, Portia, Gratiano, Nerissa and servants come in.
+> Portia: Please, wait. Stay for a day or two before you gamble, because if you choose wrong, I'll lose your company. So hold off for a while. Something tells me, and it isn't love, that I don't want to lose you. And you know yourself that hate doesn't give advice like that. But in case you don't understand me properly... And yet a girl can only think it, she can't say it... I'd like to keep you here for a month or two before you try for me. I could teach you how to choose right, but then I'd be breaking my oath. I'll never do that. So you may miss me. But if you do, you'll make me wish for a sin. I'll wish that I'd broken it. Curse your eyes!
+o|tarry|Wait.
+o|hazard|Gamble.
+o|forbear|Hold off.
+j|but it is not love|She says it without being asked.
+w|Hate counsels not in such a quality|"If I hated you, I wouldn't be telling you this."
+w|a maiden hath no tongue but thought|"A girl isn't supposed to say what she's thinking."
+o|detain|Keep.
+o|venture|Gamble, take a risk.
+o|am then forsworn|Will have broken my oath.
+o|Beshrew|Curse.
+?|What's happened to the clever lady?|She can't finish a sentence. She starts, and stops, and says that it isn't love, and starts again. In Act 1 she had a perfect line for everybody. Now there's somebody whom she actually wants, and the words come out in a heap.
+@ 1:14-23
+> Portia: They've put a spell on me, and cut me in two. One half of me's yours, and the other half's yours... my own, I mean. But if it's mine, then it's yours, and so all of me's yours. Oh, what wicked times these are, that put fences between owners and what belongs to them! So though I'm yours, I'm not yours. If it turns out like that, let luck go to hell for it, not me. I'm talking for too long. But I'm trying to put weights on time, to stretch it, and draw it out, and stop you from choosing.
+o|o'erlook'd|Bewitched.
+t|naughty|Wicked.
+o|bars|Fences, barriers.
+o|peize|Weigh down, slow.
+o|eke it|Stretch it out.
+t|election|Choice.
+@ 2-8
+> Bassanio: Let me choose. The way that I am now, it's like living on a torture rack.
+> Portia: On the rack, Bassanio! Then confess what treason's mixed in with your love.
+> Bassanio: Only that ugly treason, doubt, which makes me afraid that I won't get to enjoy my love. Snow and fire could be friends as easily as treason and my love.
+> Portia: Yes, but I'm afraid that you're talking on the rack, where men say anything if you force them.
+> Bassanio: Promise me my life, and I'll confess the truth.
+> Portia: Well then, confess and live.
+> Bassanio: "Confess and love" would have been all I had to confess. Oh, what a happy torture, when my torturer teaches me the answers that'll set me free! But let me go to my fate, and the boxes.
+b|the rack|A machine that stretched people until they confessed. They're flirting about it.
+o|treason|A crime against your ruler.
+o|amity|Friendship.
+o|enforced|Forced.
+j|confess and live|People used to say, "Confess and be hanged." She turns it around, and he turns it around again: "confess and love".
+o|torment|Torture.
+o|deliverance|Being set free.
+@ 9:0-12
+> Portia: Go on, then! I'm locked in one of them. If you really love me, you'll find me. Nerissa and all of you, stand back. Let's have music while he's choosing. Then if he loses, he'll end like a swan, fading away in music. And to make it fit better, my eyes will be the river, and the watery bed that he dies in. He may win. And what will the music be then? Then it'll be like the trumpets when loyal people bow to a new-crowned king. It'll be like those sweet sounds at dawn that creep into a bridegroom's ear while he's dreaming, and call him to his wedding.
+o|aloof|Back, at a distance.
+b|a swan-like end|People believed that swans never sang until they were dying.
+p|my eye shall be the stream|She'll cry a river for him.
+t|proper|Fitting.
+o|flourish|Trumpets.
+o|dulcet|Sweet.
+b|bridegroom's ear|On the morning of a wedding, musicians played under the bridegroom's window.
+@ 9:13-22
+> Portia: Now he's going, looking just as noble as young Hercules did, but with much more love, when he saved the girl that weeping Troy had to pay to the sea monster. I'm the girl who's going to be sacrificed. The others over there are the Trojan women, who've come out with tearstained faces to see what happens. Go, Hercules! If you live, I live. I'm much, much more frightened to watch this fight than you are to fight it.
+t|presence|Noble appearance.
+b|Alcides|Hercules. In the story, he saved a princess who'd been chained to a rock for a sea monster. But he did it for a prize of horses, and not for love.
+b|virgin tribute|A girl who was given to the monster as a payment.
+o|Dardanian|Trojan.
+o|bleared visages|Tearstained faces.
+t|issue|Result.
+o|dismay|Fear.
+o|fray|Fight.
+?|Why does she say "sacrifice"?|Think about what it's like for her. She's standing there, and a man's going to open a box, and whatever's in it is the rest of her life. She's got no vote. She's making it sound like a fairy story, and she's telling the truth.
+@ 10-13
+> Music plays while Bassanio thinks about the boxes to himself.
+> The song: Tell me where love comes from. Is it in the heart, or in the head? How does it start, and what does it feed on? Answer, answer. It starts in the eyes, and it's fed by looking, and love dies in the cradle where it was born. Let's all ring the funeral bell for love. I'll begin it. Ding, dong, bell.
+> All: Ding, dong, bell.
+t|fancy|Love, the shallow sort that starts with looking.
+o|begot|Started, born.
+o|nourished|Fed.
+o|engender'd|Born.
+o|knell|Funeral bell.
+?|Is she cheating?|Look at the ends of the first three lines: "bred", "head", "nourished". They all rhyme with "lead"! And the song says that love that starts with looking doesn't last. None of the princes got a song. She swore that she wouldn't tell him. Perhaps she didn't. Perhaps it's an accident. People have been arguing about it for years.
+@ 14:0-18
+> Bassanio: So the outside of things may be least like what they really are. The world's always being fooled by decoration. In law, what rotten, dirty case can't be made to smell good by a pleasant voice, that hides the evil in it? In religion, what terrible mistake is there that some serious face won't bless, and prove from the Bible, and hide its ugliness under a pretty decoration? There's no sin so simple that it doesn't put on some sign of goodness on the outside. There are so many cowards, with hearts as unsafe as stairs made of sand, who still wear the beards of Hercules and frowning Mars on their chins! And if you looked inside them, they've got livers as white as milk. They only wear the hair of courage, to make people afraid of them. Look at beauty, and you'll see that people buy it by weight. And it works a miracle: the women who wear the most of it are the lightest.
+t|still|Always.
+o|ornament|Decoration.
+o|plea|A case in court.
+o|tainted|Rotten, like bad meat.
+p|seasoned|You put spice on bad meat to hide the taste.
+o|sober brow|Serious face.
+o|approve|Prove.
+o|vice|Sin.
+b|Mars|The Roman god of war.
+b|livers white as milk|Cowards were supposed to have no blood in their livers.
+o|valour's excrement|Courage's outside growth, a beard.
+o|redoubted|Feared.
+j|lightest that wear most of it|Makeup's sold by weight, and it makes women "light", which meant loose, badly behaved.
+@ 14:19-34
+> Bassanio: It's the same with those curly, golden, snaky locks of hair that dance so playfully in the wind on somebody who's supposed to be beautiful. It often turns out that they came from somebody else's head, and the skull that grew them is in a grave. So decoration's only a false shore to a very dangerous sea. It's a beautiful scarf that hides a dark face. In a word, it's the seeming truth that sly times put on, to trap even wise people. So, you showy gold, King Midas's hard food, I don't want you. Or you either, silver, you pale, common servant that passes from man to man. But you, thin, poor lead, who threaten me more than you promise me anything, your plainness moves me more than fine speeches. I choose this one. I hope that it brings me joy!
+o|crisped|Curled.
+o|wanton gambols|Playful jumps.
+o|dowry of a second head|Hair from somebody who's died. It's a wig.
+o|sepulchre|Grave.
+o|guiled|Treacherous.
+b|Veiling an Indian beauty|He means that a dark-skinned woman isn't beautiful, and that the scarf hides it. It's the same prejudice as Portia's.
+t|gaudy|Bright and showy.
+b|Hard food for Midas|A king in a Greek story who wished that everything he touched would turn to gold. Then he touched his dinner.
+o|drudge|Servant who does the dull work.
+o|meagre|Thin, poor.
+o|eloquence|Fine speeches.
+?|Does he deserve to win?|He gets it exactly right: don't trust the outside. And he's standing there in clothes that he bought with borrowed money, pretending to be rich. Does he know that he's talking about himself? The lead box asks you to "give and hazard all". He's hazarding all right. It just happens to be Antonio's all.
+@ 15-16:15
+> Portia: (to herself) How all my other feelings are flying away into the air! Doubt, and quick despair, and shivering fear, and green-eyed jealousy! Oh, love, be calm. Cool your wild joy. Rain it down gently, don't pour so much. I feel your blessing too much. Make it less, or I'll be sick with it.
+> Bassanio: (opening the lead box) What do I find here? Beautiful Portia's picture! What half-god ever came so close to creating life? Are these eyes moving? Or do they only seem to, because mine are? Here are parted lips, with sugar breath between them. Only something so sweet should separate such sweet friends. Here in her hair, the painter's played the spider, and woven a golden net to catch men's hearts more tightly than gnats in cobwebs. But her eyes... How could he see to do them? When he'd made one, I'd have thought it would steal both of his, and leave itself without a partner. But look, just as my praise falls a long way short of this picture, the picture limps a long way behind the real thing. Here's the scroll that holds my whole fate.
+t|passions|Feelings.
+p|green-eyed jealousy|Shakespeare liked this one. He used it again in Othello.
+o|allay|Cool, calm.
+o|scant|Make less.
+o|surfeit|Get sick from too much.
+t|counterfeit|Picture.
+o|demi-god|Half-god.
+o|sunder|Separate.
+o|mesh|Net.
+o|unfurnish'd|Without its other half.
+t|shadow|Picture. "Substance" is the real thing.
+@ 16:16-34
+> Bassanio: (reading) "You who don't choose by the outside, may you always be as lucky, and choose as well! Since you've won this fortune, be happy, and don't look for a new one. If you're pleased with it, and think that it's your happiness, turn to where your lady is, and claim her with a loving kiss." That's a kind scroll. Beautiful lady, with your permission, I've come with this note, to give and to get a kiss. I'm like one of two men in a contest, who thinks that he's done well, and hears the clapping, and everybody shouting, and his head's spinning, and he's still staring, not sure whether all that praise is for him. That's how I'm standing here, three times beautiful lady. I'm not sure whether what I see is true, until you confirm it, and sign it, and seal it.
+t|by the view|By how things look.
+o|The continent and summary|Container.
+o|bliss|Happiness.
+t|by note|By written instruction. A "note" was also a bill, for payment.
+w|contending in a prize|"Competing in a match."
+o|Giddy|Dizzy.
+j|confirm'd, sign'd, ratified|It's the language of contracts. There are two contracts in this play, and he's just signed the nicer one.
+@ 17
+> Portia: You see me, Lord Bassanio, where I'm standing, just as I am. For myself, I wouldn't wish to be any better. But for you, I'd like to be sixty times what I am, a thousand times more beautiful, and ten thousand times richer. I'd like to have so much goodness, beauty, money and friends that you couldn't count them, just so that you'd think highly of me. But all that I add up to is a girl who hasn't been taught, who hasn't been to school, who hasn't any practice. She's happy that she isn't too old to learn. She's happier that she wasn't born too stupid to learn. And happiest of all, she's giving her gentle spirit to you to guide, as her lord, her governor, and her king. I, and what's mine, now belong to you. Just now I was the lord of this beautiful house, the master of my servants, and the queen of myself. And now, right now, this house, these servants and this same me are yours, my lord. I give them to you with this ring. If you ever part from it, or lose it, or give it away, it'll mean that your love's ruined, and I'll have the right to shout at you.
+w|trebled twenty times|"Sixty times over."
+o|livings|Property.
+t|account|Opinion, and then a sum of money.
+w|to term in gross|"To put it as a total."
+b|an unlesson'd girl|She isn't. She's the best-educated person in the play. It's what a bride was supposed to say. When you've finished Act 4, come back and read it again.
+o|converted|Changed over.
+j|Queen o'er myself|She's been a lord, a master and a queen. She's giving it all up in one sentence, because that's what marriage was. By law everything that a wife had belonged to her husband.
+o|presage|Be a sign of.
+o|vantage|Chance.
+o|exclaim on|Shout at.
+?|What's the ring for?|Keep your eye on it. She's given him a palace, and it's the ring that she makes rules about. "Don't lose it, don't give it away." It sounds sweet. It's also a contract, with a penalty. She's good at those.
+@ 18-22
+> Bassanio: Madam, you've taken away all my words. Only my blood's speaking to you in my veins. I'm as mixed-up as a happy, buzzing crowd when some much-loved prince has just made a fine speech. Every little something's blended together, and turns into a wild nothing, except joy, spoken and unspoken. But when this ring leaves this finger, then life will leave me. Oh, then you can safely say that Bassanio's dead!
+> Nerissa: My lord and lady, we've been standing here watching our wishes come true, and now it's our turn to shout, "Be happy! Be happy, my lord and lady!"
+> Gratiano: My lord Bassanio, and my gentle lady, I wish you all the happiness that you can wish for, because I'm sure that you don't need any from me. And when you have your wedding, I beg you, let me get married too.
+> Bassanio: With all my heart, if you can find a wife.
+> Gratiano: Thank you, my lord, you've found me one. My eyes, my lord, are as quick as yours. You saw the mistress, and I saw the maid. You fell in love, and so did I. I don't like to hang around any more than you do, my lord. Your luck depended on that box over there, and mine did too, as it happened. I courted her until I was sweating, and I swore that I loved her until the roof of my mouth was dry. And at last, if promises last, I got a promise from this beauty here that I'd have her love, as long as you were lucky enough to win her mistress.
+o|bereft|Robbed.
+o|oration|Speech.
+o|blent|Blended.
+j|bold to say Bassanio's dead|"I'll die before I take off this ring." Remember that he said it.
+o|solemnize|Hold a ceremony for.
+w|No more pertains to me|"I don't have any more reason."
+j|if promise last|He plays with "last", and it's not very reassuring.
+@ 23-30
+> Portia: Is this true, Nerissa?
+> Nerissa: Yes, madam, if you're happy about it.
+> Bassanio: And do you mean it, Gratiano?
+> Gratiano: Yes, honestly, my lord.
+> Bassanio: Our party will be honored by your wedding.
+> Gratiano: We'll bet them a thousand gold coins that we have the first boy.
+> Nerissa: What, and put the money down now?
+> Gratiano: No, we'll never win at that game if I'm down. But who's coming? Lorenzo and his unbeliever? What, and my old friend from Venice, Salerio?
+o|withal|With it.
+j|stake down|She means "put the money on the table". He makes a rude joke about what else mustn't be down.
+b|infidel|Somebody who isn't a Christian. He means Jessica, and he says it as a joke, on her first day.
+@ 31-39
+> Lorenzo, Jessica and Salerio come in. Salerio's a messenger from Venice.
+> Bassanio: Lorenzo and Salerio, welcome here, if I've been here long enough to have the right to welcome you. If I may, sweet Portia, I welcome my real friends and countrymen.
+> Portia: So do I, my lord. They're completely welcome.
+> Lorenzo: Thank you. I didn't mean to see you here, my lord. But I met Salerio on the way, and he begged me to come with him, and wouldn't take no for an answer.
+> Salerio: I did, my lord, and I've got a reason. Signor Antonio sends you his greetings. (He gives Bassanio a letter.)
+> Bassanio: Before I open his letter, please tell me how my good friend is.
+> Salerio: He's not sick, my lord, except in his mind, and he's not well, except in his mind. His letter will show you how he is.
+> Gratiano: Nerissa, look after that stranger. Make her welcome. Give me your hand, Salerio. What's the news from Venice? How's that royal merchant, good Antonio? I know that he'll be glad that we've done so well. We're the Jasons. We've won the golden fleece.
+> Salerio: I wish that you'd won the fleece that he's lost.
+w|the youth of my new interest here|"I've only just come into this property."
+t|very friends|True friends.
+o|entreat|Beg.
+o|ope|Open.
+t|estate|Condition.
+j|yon stranger|Jessica. Nobody's spoken to her, or introduced her. Portia says that "they" are welcome, and never talks to her at all in this scene.
+b|the fleece|Jason won the golden fleece by sailing for it. It's the story that Bassanio told Antonio in 1.1.
+j|the fleece that he hath lost|"Fleece" and "fleets".
+@ 40-41
+> Portia: There's something terrible in that paper, that's stealing the color from Bassanio's cheeks. Some dear friend's dead. Nothing else in the world could change a steady man so much. What, worse and worse! Please, Bassanio, I'm half of you, and I've got to have half of anything that this paper brings you.
+> Bassanio: Oh, sweet Portia, here are some of the most horrible words that ever stained a piece of paper! Gentle lady, when I first told you that I loved you, I told you honestly that all the wealth I had was in my veins. I was a gentleman. And that was true. And yet, dear lady, when I said that I was worth nothing, you'll see how much I was boasting. When I told you that I had nothing, I should have told you that I had worse than nothing. Because I'm in debt to a dear friend, and I put my friend in debt to his worst enemy, to get what I needed. Here's a letter, lady. The paper's like the body of my friend, and every word in it's an open wound, pouring out his life's blood. But is it true, Salerio? Have all his ships failed? What, not one success? From Tripoli, from Mexico and England, from Lisbon, North Africa and India? Didn't one ship escape the terrible touch of those rocks that ruin merchants?
+t|shrewd|Bad, evil.
+o|constitution|State of body and mind.
+o|constant|Steady.
+o|impart|Tell.
+o|blotted|Stained with ink.
+o|Rating|Valuing.
+o|braggart|Somebody who boasts.
+o|engaged myself|Got into debt.
+t|mere|Complete.
+p|every word in it a gaping wound|The letter's bleeding.
+t|hit|Success.
+b|Barbary|The coast of North Africa.
+o|marring|Ruining.
+?|When does he tell her the truth?|Now. After he's won. He told her that he had no money. He didn't tell her that he owed a fortune, or that his best friend had put his own body up for it. He's honest, in the end, and he's ashamed. And he's a bit late.
+@ 42-43
+> Salerio: Not one, my lord. And besides, it seems that even if he had the money now to pay the Jew, he wouldn't take it. I've never known a creature in the shape of a man who was so keen and greedy to destroy another man. He's after the duke morning and night. He says that Venice isn't a free city if they refuse him justice. Twenty merchants, the duke himself, and the greatest lords have all argued with him. But nobody can make him give up his cruel demand for the penalty, for justice, and for his contract.
+> Jessica: When I lived with him, I heard him swear to Tubal and to Chus, who are from his own people, that he'd rather have Antonio's flesh than twenty times the money that he owed him. And I know, my lord, if the law and the people in charge don't stop him, it'll go badly for poor Antonio.
+t|discharge|Pay.
+o|confound|Destroy.
+o|plies|Keeps on at.
+o|impeach the freedom|Question whether it's free.
+o|magnificoes|Great lords of Venice.
+t|port|Rank.
+t|envious|Full of hate.
+o|forfeiture|The penalty for not paying.
+j|When I was with him|She doesn't say "my father". She's helping them to hate him. Nobody asked her.
+@ 44-48
+> Portia: Is it your dear friend who's in trouble like this?
+> Bassanio: The dearest friend I have, the kindest man, the best-natured, who never gets tired of doing people favors, and he's got more of the old Roman honor in him than anyone who breathes in Italy.
+> Portia: How much does he owe the Jew?
+> Bassanio: On my account, three thousand gold coins.
+> Portia: What, is that all? Pay him six thousand, and tear up the contract. Double six thousand, and then triple that, before a friend like that loses one hair because of Bassanio. First come with me to church, and call me your wife, and then go to Venice, to your friend. You'll never lie beside Portia with a troubled mind. You'll have enough gold to pay that little debt twenty times over. When it's paid, bring your true friend back with you. Until then, my maid Nerissa and I will live like girls and widows. Come on, let's go! You're leaving on your wedding day. Welcome your friends, and look cheerful. You've been bought at a high price, so I'll love you dearly. But let me hear your friend's letter.
+o|best-condition'd|Best-natured.
+o|deface|Destroy.
+o|treble|Multiply by three.
+o|petty|Small.
+j|What, no more|For everybody in Venice it's a fortune. For her it's pocket money.
+t|cheer|Face.
+j|dear bought|"Dear" means expensive, and also loved.
+?|What kind of wife is she going to be?|Five minutes ago she was an "unlesson'd girl" who'd do as she was told. The moment there's trouble, she's giving orders. Church first, then Venice, here's the money, off you go. Nobody argues.
+@ 49-51
+> Bassanio: (reading) "Sweet Bassanio, my ships are all wrecked, the people I owe money to are getting cruel, I've got very little left, and I've missed the day on my contract with the Jew. And since I can't pay it and stay alive, all debts are settled between you and me, if I could only see you when I die. But do whatever you like. If your love doesn't persuade you to come, don't let my letter."
+> Portia: Oh, my love, finish everything here, and go!
+> Bassanio: Since you've given me leave to go, I'll hurry. But until I come back, no bed will be guilty of keeping me, and no rest will come between the two of us. (They go.)
+o|miscarried|Been wrecked.
+o|forfeit|Lost, past its date.
+o|Notwithstanding|But all the same.
+o|interposer|Something that comes between.
+o|twain|Two.
+?|What's in Antonio's letter?|No blame at all. He lets him off every penny. And then, very quietly, he makes it impossible for him not to come. "If your love do not persuade you, let not my letter." It's beautiful, and there's a little hook in it. Portia hears it too. She sends him off to his friend before they've even had a wedding night.
+EXPLAIN|Portia's in love with Bassanio, and she's terrified that he'll choose wrong. He says that you can't trust how things look, and he picks the lead box. Her picture's in it. She gives him everything that she has, and a ring that he must never take off. Gratiano's going to marry Nerissa. Then a letter comes. All Antonio's ships are lost, and Shylock wants his pound of flesh. Portia tells Bassanio to take as much money as he needs, marry her right away, and run.
+== 3.3
+WHERE|a|Venice. A street.
+WHO|Antonio, who's been arrested, with a jailer. Shylock, and Salarino.
+WANT|Antonio wants Shylock to listen.
+BEFORE|The three months are up.
+@ 0-6
+> Shylock, Salarino, Antonio and the jailer come in.
+> Shylock: Jailer, watch him. Don't talk to me about mercy. This is the fool who lent money for nothing. Jailer, watch him.
+> Antonio: Listen to me, good Shylock.
+> Shylock: I'll have my contract. Don't say anything against my contract. I've sworn that I'll have it. You called me a dog before you had any reason to. But since I'm a dog, watch out for my teeth. The duke's going to give me justice. (to the jailer) I'm surprised, you worthless jailer, that you're so silly as to come out with him because he asked you to.
+> Antonio: Please, listen to me.
+> Shylock: I'll have my contract. I won't listen to you. I'll have my contract, so don't say any more. I'm not going to be turned into a soft, stupid fool who shakes his head, and gives in, and sighs, and lets the Christians talk him around. Don't follow me. I don't want any talking. I'll have my contract. (He goes.)
+> Salarino: He's the most stubborn dog that ever lived with men.
+o|Gaoler|Jailer.
+o|gratis|For free.
+o|bond|Contract.
+j|since I am a dog, beware my fangs|"You wanted a dog. Here he is."
+t|naughty|Worthless, wicked.
+t|fond|Foolish.
+w|come abroad|"Come outside."
+o|relent|Give in, soften.
+o|intercessors|People who ask for mercy for somebody else.
+o|impenetrable|Impossible to get through to.
+o|cur|Dog.
+?|How many times does he say "bond"?|Count them. He's holding on to that one word like a man hanging from a rope. For the first time in his life the law's on his side. He won't argue, because if he argues he might feel something. "I'll have no speaking."
+?|Who's begging now?|Turn back to 1.3, and see how Antonio talked to him then. "I am as like to call thee so again." Now it's "good Shylock" and "I pray thee". Three months have turned everything upside down, and Shylock's making sure that he feels it.
+@ 7-9
+> Antonio: Leave him alone. I won't follow him any more with useless begging. He wants my life, and I know why. I've often saved people from him, when they came crying to me and couldn't pay. So he hates me.
+> Salarino: I'm sure that the duke will never let him have this penalty.
+> Antonio: The duke can't stop the law. If foreigners lose the rights that they have with us in Venice, people will doubt whether this city's justice is fair. And the city lives by trading with every country. So go. All this sadness and loss has made me so thin that I'll hardly have a pound of flesh to spare tomorrow for my bloody creditor. Well, jailer, let's go. I pray to God that Bassanio comes to see me pay his debt, and then I don't care! (They go.)
+o|bootless|Useless.
+t|deliver'd|Saved.
+o|made moan|Complained, begged.
+t|commodity|Rights, advantages.
+b|strangers|Foreigners. Jews counted as foreigners in Venice, even if they were born there.
+o|bated|Made thinner.
+j|hardly spare a pound of flesh|He can still make a joke.
+o|creditor|The person he owes money to.
+?|Why can't the duke just say no?|Antonio explains it, and it's important for the trial. Venice is rich because everybody in the world trusts its contracts. If the duke tears one up because he likes Antonio, no foreigner will ever sign another one. So the thing that made Antonio rich is the thing that's going to kill him.
+EXPLAIN|Antonio's under arrest. He tries to talk to Shylock, who won't listen to a word. He just keeps saying that he'll have his contract. Antonio gives up. He knows that the duke can't break the law, because Venice depends on it. All that he wants now is to see Bassanio once more before he dies.
+== 3.4
+WHERE|b|Belmont. A room in Portia’s house.
+WHO|Portia and Nerissa, with Lorenzo and Jessica.
+WANT|She says that she's going to a monastery. She isn't.
+BEFORE|They got married, and the husbands left for Venice straight away.
+@ 0-6
+> Portia, Nerissa, Lorenzo, Jessica and Balthasar come in.
+> Lorenzo: Madam, I'll say it in front of you: you've got a noble and true idea of what friendship ought to be. You show it by putting up with your husband's being away. But if you knew what sort of man you're doing this for, what a true gentleman you're sending help to, and how dearly he loves my lord, your husband, I know that you'd be prouder of this than of any ordinary kindness.
+> Portia: I've never been sorry for doing good, and I won't be now. When two friends spend their time together, and their souls pull equally at the same load of love, they must be alike in their looks, their ways and their spirits. So I think that this Antonio, who's my husband's dearest friend, must be like my husband. If he is, how little I've paid to buy back the image of my own soul out of such hellish misery! But this is getting too close to praising myself, so I won't say any more about it. Here's something else. Lorenzo, I'm leaving my house in your hands, to look after and run, until my husband comes back. As for me, I've made a secret promise to heaven to live in prayer and quiet thought, with only Nerissa here for company, until her husband and mine come home. There's a monastery two miles away, and we'll stay there. I hope that you won't say no to this job. My love for you, and some necessity, make me give it to you.
+> Lorenzo: Madam, with all my heart. I'll do anything that you ask.
+> Portia: My servants already know what I want, and they'll obey you and Jessica in place of Lord Bassanio and me. So goodbye, until we meet again.
+> Lorenzo: May you have beautiful thoughts and happy hours!
+> Jessica: I wish your ladyship everything that your heart wants.
+t|conceit|Idea.
+o|amity|Friendship.
+t|lover|Friend. Men often used the word like this.
+o|customary bounty|Ordinary kindness.
+o|converse|Spend time.
+p|bear an equal yoke of love|A yoke's the wooden bar that joins two oxen that are pulling together.
+o|lineaments|Looks, features.
+j|the semblance of my soul|Bassanio's her soul, and Antonio's like Bassanio.
+o|husbandry|Running a house.
+o|contemplation|Quiet thought.
+o|imposition|Duty, task.
+j|There is a monastery two miles off|It's a lie, from beginning to end. She tells it beautifully.
+@ 7-8
+> Portia: Thank you for your wish, and I'm happy to wish the same for you. Goodbye, Jessica. (Jessica and Lorenzo go.) Now, Balthasar, I've always found you honest and true. Let me find you like that now. Take this letter, and go to Padua, as fast as a man can. Make sure that you put it into the hands of my cousin, Doctor Bellario. And whatever papers and clothes he gives you, bring them, please, as fast as you can imagine, to the ferry, the public one that goes to Venice. Don't waste time in talking, just go. I'll be there before you.
+> Balthasar: Madam, I'll go as quickly as I can. (He goes.)
+b|Padua|A city near Venice, famous for its law school.
+b|Doctor Bellario|He's a doctor of law, not of medicine.
+o|render|Give.
+o|endeavour|Effort.
+o|tranect|Ferry. Nobody's ever found this word anywhere else.
+j|notes and garments|What does she want with a lawyer's papers, and a lawyer's clothes?
+@ 9-13
+> Portia: Come on, Nerissa. I've got a plan that you don't know about yet. We're going to see our husbands before they expect it.
+> Nerissa: Will they see us?
+> Portia: They will, Nerissa, but in clothes that'll make them think we've got what we haven't got. I'll bet you anything that when we're both dressed as young men, I'll be the prettier fellow of the two, and I'll wear my dagger with more style. I'll talk in a squeaky voice, like a boy who's turning into a man, and I'll turn two little steps into one big manly one. I'll talk about fights like a fine, boasting boy, and tell clever lies about how great ladies were in love with me, and I said no, and they got sick and died. I couldn't help it! Then I'll say that I'm sorry, and that I wish, after all, that I hadn't killed them. I'll tell twenty of these silly little lies, and people will swear that I left school more than a year ago. I've got a thousand childish tricks of these boasting boys in my head, and I'm going to try them out.
+> Nerissa: Why, are we going to turn to men?
+> Portia: Shame on you! What a question, if there was somebody with a dirty mind around! But come on, I'll tell you my whole plan in my coach. It's waiting for us at the park gate. So hurry, because we've got to go twenty miles today.
+t|habit|Clothes.
+o|accomplished|Supplied.
+j|With that we lack|You can guess what men have got and they haven't.
+o|accoutred|Dressed.
+t|braver|Finer, more stylish.
+o|a reed voice|A thin, squeaky voice.
+o|mincing|Small and dainty.
+o|frays|Fights.
+t|quaint|Clever.
+w|I could not do withal|"I couldn't help it."
+o|twelvemonth|Year.
+o|Jacks|Fellows.
+j|turn to men|She means "turn into men". It also sounds like "turn to men", for sex.
+o|lewd|Dirty.
+o|device|Plan.
+j|puny lies|Little lies. She's planning how to boast like a teenage boy.
+?|Why's she so happy?|She's been shut up in that house all her life, waiting to be chosen. Now she's choosing. She's got a plan, a disguise, a coach and a friend, and she can't wait. And notice whom she's making fun of: boasting young men who tell lies about how many women love them. She's met a lot of those.
+EXPLAIN|Portia tells Lorenzo and Jessica to look after her house, because she and Nerissa are going to pray in a monastery until their husbands come home. That's a lie. She sends a servant to her cousin, a famous lawyer, for some papers and some clothes. She and Nerissa are going to dress up as young men, and follow their husbands to Venice.
+== 3.5
+WHERE|b|The same. A garden.
+WHO|Launcelot, Jessica and Lorenzo. They're filling in time.
+WANT|Launcelot wants to make jokes. Lorenzo wants his dinner.
+BEFORE|They're in charge of the house while Portia's away.
+@ 0-7
+> Launcelot and Jessica come in.
+> Launcelot: Yes, really. Because, look, children have to pay for their father's sins. So I promise you, I'm afraid for you. I've always been honest with you, so now I'm telling you my agitation about it. So cheer up, because I really think that you're damned. There's only one hope that can do you any good, and that's only a sort of bastard hope, anyway.
+> Jessica: And what hope's that, please?
+> Launcelot: Well, you could half hope that your father isn't your father, and that you're not the Jew's daughter.
+> Jessica: That really would be a sort of bastard hope! Then I'd have to pay for my mother's sins.
+> Launcelot: Then I'm really afraid that you're damned by both your father and your mother. When I steer away from Scylla, your father, I hit Charybdis, your mother. Well, you've had it both ways.
+> Jessica: My husband will save me. He's made me a Christian.
+> Launcelot: Then he's even more to blame. There were enough of us Christians before, just as many as could live together. This making of Christians is going to raise the price of pigs. If we all start eating pork, soon you won't be able to get a slice of bacon at any price.
+b|the sins of the father|It's from the Bible: God punishes children for what their fathers did.
+j|agitation|He means "cogitation", thinking.
+j|be of good cheer, for truly I think you are damned|It's a very odd way to cheer somebody up.
+o|bastard hope|A false one. And also, "I hope that my parents weren't married."
+t|got|Fathered.
+b|Scylla|In Greek stories, a monster on one side of a narrow sea. Charybdis was a whirlpool on the other side. If you got away from one, the other one got you.
+o|enow|Enough.
+o|rasher|Slice of bacon.
+j|raise the price of hogs|If more people are Christians, more people eat pork.
+?|What's under the jokes?|Whether Jessica really belongs. She's changed her religion, she's changed her home, and she's married a Christian. And people keep reminding her where she came from. She laughs along with it. She's got to. But nobody makes these jokes to Nerissa.
+@ 8-13
+> Lorenzo comes in.
+> Jessica: I'll tell my husband what you're saying, Launcelot. Here he comes.
+> Lorenzo: I'm going to be jealous of you soon, Launcelot, if you keep getting my wife into corners like this.
+> Jessica: No, you don't have to worry about us, Lorenzo. Launcelot and I have fallen out. He tells me straight that there's no mercy for me in heaven, because I'm a Jew's daughter. And he says that you're no good to the country, because when you turn Jews into Christians, you raise the price of pork.
+> Lorenzo: I'll explain that to the country better than you can explain the black girl's big belly. She's having your baby, Launcelot.
+> Launcelot: It's a pity that she's bigger than she should be. But if she's less than an honest woman, she's still more than I took her for.
+o|commonwealth|Country, state.
+b|the getting up of the negro's belly|Launcelot's gotten a black servant pregnant. We never see her, she's never got a name, and nobody ever mentions her again. The word that Lorenzo uses was an ordinary one then, and it's offensive now. The two men treat it as a joke.
+o|the Moor|A black person from Africa.
+j|more than reason|"Moor" and "more" sounded the same. He's making puns about it.
+@ 14-21
+> Lorenzo: How every fool can play with words! I think that soon the cleverest thing will be to keep quiet, and the only ones who'll be praised for talking will be parrots. Go in, fellow. Tell them to get ready for dinner.
+> Launcelot: They're ready, sir. They've all got stomachs.
+> Lorenzo: Good Lord, what a joker you are! Then tell them to get dinner ready.
+> Launcelot: That's done too, sir. But the word is "cover".
+> Lorenzo: Then will you cover, sir?
+> Launcelot: No, sir, I won't do that either. I know my place.
+> Lorenzo: Still arguing with every word! Are you going to show us everything you've got in one minute? Please, understand a plain man's plain meaning. Go to the others, tell them to cover the table and serve the food, and we'll come in to dinner.
+> Launcelot: As for the table, sir, it'll be served. As for the food, sir, it'll be covered. As for your coming in to dinner, sir, why, do whatever you feel like. (He goes.)
+o|discourse|Talk.
+o|commendable|Worth praising.
+o|sirrah|You, fellow.
+j|they have all stomachs|"They're all hungry." So they're prepared for dinner.
+o|wit-snapper|Joker.
+j|cover|It meant "set the table", and also "put your hat on". A servant wasn't allowed to wear a hat in front of his master.
+w|quarrelling with occasion|"Arguing about nothing."
+o|humours and conceits|Moods and ideas.
+@ 22-29
+> Lorenzo: Oh, good sense, how he twists his words! The fool's got a whole army of good words planted in his memory. And I know a lot of fools in better jobs who are stuffed like him, and who'd throw away the meaning for a clever word. How are you, Jessica? Now, my sweet, tell me what you think. How do you like Lord Bassanio's wife?
+> Jessica: More than I can say. Lord Bassanio had better live a good life, because having such a blessing for a wife's like finding heaven here on earth. And if he doesn't deserve it on earth, it's only fair that he never gets to heaven. Why, if two gods played some game in heaven, and bet two earthly women on it, and Portia was one of them, they'd have to add something to the other one, because there's nobody like her in this poor rough world.
+> Lorenzo: You've got a husband who's as good as she is a wife.
+> Jessica: No, ask me what I think about that, too.
+> Lorenzo: I will soon. First let's go to dinner.
+> Jessica: No, let me praise you while I've got an appetite.
+> Lorenzo: No, please, save it for the dinner table. Then whatever you say, I'll be able to swallow it with everything else.
+> Jessica: Well, I'll serve you up. (They go.)
+t|discretion|Good sense.
+o|Garnish'd|Decorated, supplied.
+w|Defy the matter|"Ignore the meaning."
+o|meet|Right, proper.
+o|Pawn'd|Put up as a bet.
+t|her fellow|Her equal.
+j|while I have a stomach|Hungry, or in the mood. She's teasing him.
+o|digest|Swallow, put up with.
+j|I'll set you forth|"I'll praise you", and "I'll serve you up on a plate".
+?|What does Jessica think of Portia?|She thinks that she's a goddess. It's generous, and it's a little bit sad. Portia's hardly spoken to her. And there's a small cloud in this pretty scene. "Nay, but ask my opinion too of that." She's joking about her husband, probably.
+EXPLAIN|It's a breathing space before the trial. Launcelot tells Jessica that she's going to hell because her father's a Jew. Lorenzo mentions that Launcelot's gotten a servant pregnant. Then Launcelot argues about every word of an order to bring dinner. Jessica says how wonderful Portia is, and she and Lorenzo tease each other, and go in to eat.

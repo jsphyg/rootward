@@ -20,14 +20,15 @@ def scene(sec):
         a,b=tr.findall(X+'td');sp=[]
         blocks=list(b.iter(X+'p')) or [b]
         for q in blocks:
-            ls=[s for s in q if s.tag==X+'span']
+            inl=lambda s:'salutation' in (s.get(T) or '')   # "Dear so-and-so" inside a prose letter isn't a verse line
+            ls=[s for s in q if s.tag==X+'span' and not inl(s)]
             whole=cl(flat(q))
             if ls and re.sub(r'\s','',''.join(cl(flat(s)) for s in ls))==re.sub(r'\s','',whole): sp+=[cl(flat(s)) for s in ls]
             elif ls:   # verse lines with a direction or a few words outside the line spans
                 cur=(q.text or '')
                 for s in q:
                     t=flat(s);t='['+t+']' if 'stage-direction' in (s.get(T) or '') else t
-                    if s.tag==X+'span':
+                    if s in ls:
                         if cl(cur): sp.append(cl(cur))
                         cur='';sp.append(cl(t))
                     else: cur+=t

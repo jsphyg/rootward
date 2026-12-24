@@ -7,7 +7,7 @@ HERE=os.path.dirname(os.path.abspath(__file__));PLAY=sys.argv[1];OUT=sys.argv[2]
 rd=lambda f:open(os.path.join(PLAY,f),encoding='utf-8').read()
 C=json.loads(rd('play.json'));S=json.loads(rd('source.json'));E=lambda t:html.escape(t,False)
 def sm(t):
-    t=re.sub(r"(^|[\s(\[])\"",r"\1“",t).replace('"','”').replace("'","’");return t
+    t=re.sub(r"(^|[\s(\[])\"",r"\1“",t).replace('"','”');t=re.sub(r"(^|[\s(“])'((?!(?:tis|twas|twere|twill|em|gainst)\b)[^'|]{1,80}[!?.,\w])'(?=[\s.,;”)!?]|$)",r"\1‘\2’",t,flags=re.I).replace("'","’");return t
 tpl=lambda f:open(os.path.join(HERE,f),encoding='utf-8').read()
 def recap(a):   # recap.txt: "# 1" starts an act, "1.1|text" a scene, "> text" a closing paragraph; "# 6" is the whole play
     out=''
