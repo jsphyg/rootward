@@ -1,0 +1,460 @@
+{
+ "title": "King Lear",
+ "slug": "king-lear",
+ "src": "king-lear",
+ "sp": [
+  [
+   "1.2",
+   16,
+   "Gloucester"
+  ],
+  [
+   "1.2",
+   35,
+   "Edmund"
+  ],
+  [
+   "1.2",
+   54,
+   "Edmund"
+  ],
+  [
+   "1.4",
+   4,
+   "King Lear"
+  ],
+  [
+   "1.4",
+   24,
+   "King Lear"
+  ],
+  [
+   "1.4",
+   27,
+   "King Lear"
+  ],
+  [
+   "1.4",
+   29,
+   "King Lear"
+  ],
+  [
+   "1.4",
+   41,
+   "King Lear"
+  ],
+  [
+   "1.4",
+   79,
+   "Fool"
+  ],
+  [
+   "1.4",
+   82,
+   "Fool"
+  ],
+  [
+   "1.4",
+   83,
+   "Fool"
+  ],
+  [
+   "1.4",
+   89,
+   "Fool"
+  ],
+  [
+   "1.4",
+   90,
+   "Fool"
+  ],
+  [
+   "1.4",
+   124,
+   "Goneril"
+  ],
+  [
+   "1.4",
+   127,
+   "Goneril"
+  ],
+  [
+   "1.5",
+   28,
+   "King Lear"
+  ],
+  [
+   "2.1",
+   11,
+   "Edmund"
+  ],
+  [
+   "2.4",
+   29,
+   "Fool"
+  ],
+  [
+   "2.4",
+   65,
+   "King Lear"
+  ],
+  [
+   "2.4",
+   70,
+   "King Lear"
+  ],
+  [
+   "3.2",
+   5,
+   "Fool"
+  ],
+  [
+   "3.4",
+   36,
+   "Edgar"
+  ],
+  [
+   "3.4",
+   42,
+   "Edgar"
+  ],
+  [
+   "3.4",
+   43,
+   "Edgar"
+  ],
+  [
+   "3.6",
+   28,
+   "Edgar"
+  ],
+  [
+   "3.7",
+   6,
+   "Cornwall"
+  ],
+  [
+   "4.2",
+   3,
+   "Goneril"
+  ],
+  [
+   "4.6",
+   32,
+   "Edgar"
+  ],
+  [
+   "4.6",
+   42,
+   "King Lear"
+  ],
+  [
+   "4.6",
+   56,
+   "King Lear"
+  ],
+  [
+   "4.6",
+   99,
+   "Edgar"
+  ],
+  [
+   "5.3",
+   38,
+   "Albany"
+  ],
+  [
+   "4.6",
+   98,
+   "Edgar"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   42,
+   6,
+   "cheque",
+   "check"
+  ],
+  [
+   "1.2",
+   15,
+   1,
+   "you should half his revenue",
+   "you should enjoy half his revenue"
+  ],
+  [
+   "1.2",
+   49,
+   0,
+   "the spied of his rage",
+   "the speed of his rage"
+  ],
+  [
+   "1.3",
+   5,
+   8,
+   "cheques as",
+   "checks as"
+  ],
+  [
+   "2.2",
+   59,
+   2,
+   "cheque",
+   "check"
+  ],
+  [
+   "2.4",
+   106,
+   1,
+   "a bout",
+   "about"
+  ],
+  [
+   "3.4",
+   19,
+   0,
+   "e’er bog",
+   "o’er bog"
+  ],
+  [
+   "3.6",
+   31,
+   0,
+   "i’ he morning",
+   "i’ the morning"
+  ],
+  [
+   "4.1",
+   1,
+   9,
+   "Enter Gloucester, led by an Old Man.",
+   "[Enter Gloucester, led by an Old Man.]"
+  ],
+  [
+   "4.6",
+   98,
+   1,
+   "his bed my goal",
+   "his bed my gaol"
+  ],
+  [
+   "5.3",
+   118,
+   1,
+   "them selves",
+   "themselves"
+  ]
+ ],
+ "names": [
+  "Everyone",
+  "Albany and Cornwall"
+ ],
+ "titles": {
+  "1.1": "How much do you love me?",
+  "1.2": "The letter in the pocket",
+  "1.3": "A daughter at the end of her rope",
+  "1.4": "Who am I?",
+  "1.5": "Not mad, sweet heaven",
+  "2.1": "One small cut",
+  "2.2": "The best insult in Shakespeare",
+  "2.3": "Edgar disappears",
+  "2.4": "What do you need one for?",
+  "3.1": "Out in the storm",
+  "3.2": "Blow, winds",
+  "3.3": "The wrong person to tell",
+  "3.4": "Poor Tom’s cold",
+  "3.5": "A new earl",
+  "3.6": "The trial of a stool",
+  "3.7": "Gloucester in the chair",
+  "4.1": "The blind man and the beggar",
+  "4.2": "A very changed husband",
+  "4.3": "News of Cordelia",
+  "4.4": "Looking for the king",
+  "4.5": "Regan and the letter",
+  "4.6": "The cliff at Dover",
+  "4.7": "Lear wakes up",
+  "5.1": "Two sisters, one man",
+  "5.2": "Ripeness is all",
+  "5.3": "Look there"
+ },
+ "show": {
+  "Lear": "King Lear",
+  "Albany Cornwall": "Albany and Cornwall"
+ },
+ "pitch": "An old king wants to retire, so he asks his three daughters which of them loves him most. The one who really does won’t play.",
+ "ask": "When does he start to see?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“check This hideous rashness” (1.1)",
+  "“you should enjoy half his revenue” (1.2)",
+  "“till the speed of his rage goes slower” (1.2)",
+  "“must be used With checks as flatteries” (1.3)",
+  "“his master Will check him for’t” (2.2)",
+  "“for many miles about” (2.4)",
+  "“o’er bog and quagmire” (3.4)",
+  "“We’ll go to supper i’ the morning” (3.6)",
+  "brackets around a stage direction (4.1)",
+  "“his bed my gaol” (4.6)",
+  "“have fordone themselves” (5.3)"
+ ],
+ "words": [
+  [
+   "nature",
+   "being a loving child or parent, or the wild world where the strongest wins"
+  ],
+  [
+   "knave",
+   "a crook, or just a servant"
+  ],
+  [
+   "fond",
+   "foolish"
+  ],
+  [
+   "nuncle",
+   "uncle, the Fool’s name for Lear"
+  ],
+  [
+   "prithee",
+   "please"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "aught",
+   "anything"
+  ],
+  [
+   "sith",
+   "since"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "train",
+   "a group of followers"
+  ],
+  [
+   "dowry, dower",
+   "money or land that a bride brings"
+  ],
+  [
+   "power, powers",
+   "an army"
+  ],
+  [
+   "practise",
+   "a trick, or to plot"
+  ],
+  [
+   "wits",
+   "your mind"
+  ],
+  [
+   "foul fiend",
+   "the devil"
+  ],
+  [
+   "heath",
+   "open, empty, wild land"
+  ],
+  [
+   "hovel",
+   "a poor hut"
+  ],
+  [
+   "got",
+   "fathered"
+  ],
+  [
+   "marry",
+   "well, sure (a mild oath)"
+  ],
+  [
+   "methinks",
+   "I think"
+  ],
+  [
+   "perchance, haply",
+   "perhaps"
+  ],
+  [
+   "thou, thee, thy",
+   "you and your, said to a friend, a child, a servant or God"
+  ]
+ ],
+ "who": [
+  [
+   "King Lear",
+   "LEER",
+   "The king of Britain. He’s over eighty, and he’s got a terrible temper."
+  ],
+  [
+   "Goneril",
+   "GON-uh-ril",
+   "His oldest daughter. She’s married to Albany."
+  ],
+  [
+   "Regan",
+   "REE-gun",
+   "His second daughter. She’s married to Cornwall."
+  ],
+  [
+   "Cordelia",
+   "kor-DEEL-yuh",
+   "His youngest, and his favorite. She won’t flatter him."
+  ],
+  [
+   "The Fool",
+   "",
+   "Lear’s jester. He’s allowed to tell the truth, if it’s funny."
+  ],
+  [
+   "Kent",
+   "",
+   "An earl who’s loyal to Lear, and says so too loudly."
+  ],
+  [
+   "Gloucester",
+   "GLOSS-ter",
+   "An old earl with two sons. He believes what he’s told."
+  ],
+  [
+   "Edgar",
+   "",
+   "Gloucester’s older son. He’s honest, and he’s easy to trick."
+  ],
+  [
+   "Edmund",
+   "",
+   "Gloucester’s younger son. His parents weren’t married, and he’s clever, and he’s angry about it."
+  ],
+  [
+   "Albany",
+   "ALL-buh-nee",
+   "Goneril’s husband, a duke. He’s quiet."
+  ],
+  [
+   "Cornwall",
+   "",
+   "Regan’s husband, a duke. He’s cruel."
+  ],
+  [
+   "Oswald",
+   "OZ-wuld",
+   "Goneril’s steward. He does what he’s told."
+  ],
+  [
+   "France and Burgundy",
+   "BUR-gun-dee",
+   "A king and a duke who both want to marry Cordelia."
+  ]
+ ]
+}
