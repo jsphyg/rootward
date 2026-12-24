@@ -1,0 +1,201 @@
+{
+ "title": "The Comedy of Errors",
+ "slug": "the-comedy-of-errors",
+ "src": "the-comedy-of-errors",
+ "sp": [
+  [
+   "1.2",
+   10,
+   "Antipholus of Syracuse"
+  ],
+  [
+   "2.2",
+   3,
+   "Antipholus of Syracuse"
+  ],
+  [
+   "4.4",
+   3,
+   "Antipholus of Ephesus"
+  ]
+ ],
+ "fix": [],
+ "show": {},
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "The old man's story",
+  "1.2": "The wrong servant",
+  "2.1": "Late for dinner",
+  "2.2": "Somebody else's wife",
+  "3.1": "The locked door",
+  "3.2": "The wrong sister",
+  "4.1": "The necklace",
+  "4.2": "The bail money",
+  "4.3": "The devil in the street",
+  "4.4": "The doctor's cure",
+  "5.1": "Two of everybody"
+ },
+ "pitch": "Two pairs of identical twins, one town, and nobody knows that there's more than one of each. It's Shakespeare's shortest play, and one of his silliest. It all happens in a single day, and an old man's going to die at the end of it if nobody works it out.",
+ "ask": "Whose fault is it?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [],
+ "words": [
+  [
+   "mart",
+   "the market square"
+  ],
+  [
+   "marks, ducats, guilders, angels",
+   "money"
+  ],
+  [
+   "villain, knave",
+   "rascal"
+  ],
+  [
+   "sirrah",
+   "“you”, said to a servant"
+  ],
+  [
+   "mistress",
+   "the lady of the house, or “madam”"
+  ],
+  [
+   "pate, sconce",
+   "head"
+  ],
+  [
+   "flout",
+   "make fun of"
+  ],
+  [
+   "jest",
+   "joke"
+  ],
+  [
+   "hie",
+   "hurry"
+  ],
+  [
+   "hence, hither",
+   "away from here, to here"
+  ],
+  [
+   "bark",
+   "ship"
+  ],
+  [
+   "wench, minion",
+   "girl, cheeky girl"
+  ],
+  [
+   "strumpet, harlot",
+   "rude words for a woman who sleeps around"
+  ],
+  [
+   "withal",
+   "with it, as well"
+  ],
+  [
+   "wherefore",
+   "why"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "haply",
+   "perhaps"
+  ],
+  [
+   "bespeak",
+   "order, ask for"
+  ],
+  [
+   "attach",
+   "arrest"
+  ],
+  [
+   "conjurer",
+   "somebody who talks to spirits"
+  ],
+  [
+   "liege",
+   "lord"
+  ],
+  [
+   "anon, presently",
+   "soon, right away"
+  ]
+ ],
+ "who": [
+  [
+   "Antipholus of Syracuse",
+   "an-TIF-uh-lus, SIR-uh-kyooz",
+   "The twin who's just arrived. He's looking for his brother."
+  ],
+  [
+   "Antipholus of Ephesus",
+   "EF-uh-sus",
+   "The twin who lives here. He's married, and he's well known."
+  ],
+  [
+   "Dromio of Syracuse",
+   "DROH-mee-oh",
+   "The visitor's servant."
+  ],
+  [
+   "Dromio of Ephesus",
+   "",
+   "The local twin's servant. He looks just like the other one."
+  ],
+  [
+   "Aegeon",
+   "ee-JEE-un",
+   "An old merchant from Syracuse. He's the twins' father."
+  ],
+  [
+   "Adriana",
+   "ay-dree-AH-nuh",
+   "She's married to Antipholus of Ephesus."
+  ],
+  [
+   "Luciana",
+   "loo-see-AH-nuh",
+   "Her sister, who isn't married."
+  ],
+  [
+   "Angelo",
+   "AN-juh-loh",
+   "A goldsmith. He's made a necklace."
+  ],
+  [
+   "The Courtesan",
+   "KOR-tuh-zan",
+   "A woman who lives at the Porcupine."
+  ],
+  [
+   "Doctor Pinch",
+   "",
+   "A schoolmaster who says that he can drive out devils."
+  ],
+  [
+   "Solinus",
+   "suh-LYE-nus",
+   "The Duke of Ephesus."
+  ],
+  [
+   "The Abbess",
+   "AB-ess",
+   "The head of a house of nuns."
+  ],
+  [
+   "Luce, also called Nell",
+   "",
+   "The kitchen maid."
+  ]
+ ]
+}

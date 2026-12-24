@@ -1,0 +1,287 @@
+== 1.1
+WHERE|a|A hall in the Duke’s palace.
+WHO|Solinus, the Duke of Ephesus; Aegeon, an old merchant from Syracuse; and a jailer.
+WANT|Aegeon's tired of living. The Duke's curious about him.
+BEFORE|Ephesus and Syracuse are two trading cities that hate each other. If you're from Syracuse and you get caught in Ephesus, you've got to pay a huge fine, or die. Aegeon's just been caught.
+@ 0-1
+> Aegeon: Go on, Solinus, make me fall. Sentence me to death, and put an end to my troubles and everything else.
+w|procure my fall|"Bring about my death."
+t|doom|Sentence.
+@ 2:0-7
+> Duke: Merchant of Syracuse, stop arguing. I don't take sides, and I won't break our laws. Your duke hates us, and not long ago he did something cruel to our merchants, who are honest people. They didn't have the money to buy back their lives, so they paid for his harsh laws with their blood. That's why we look so fierce, and there's no pity in us.
+b|Syracusa|Syracuse, a Greek city on the island of Sicily. Ephesus was across the sea, in what's now Turkey.
+o|partial|On anybody's side.
+o|infringe|Break.
+o|enmity and discord|Hatred and quarreling.
+o|rancorous|Full of spite.
+o|guilders|Coins. They're Dutch ones, really, but Shakespeare wasn't fussy.
+o|redeem|Buy back.
+o|rigorous statutes|Harsh laws.
+p|seal’d|Stamped with wax, to make it official. In this case it was stamped with blood.
+@ 2:8-12
+> Duke: Ever since your trouble-making countrymen and mine started this deadly quarrel, both sides have agreed, in serious meetings, that there won't be any trade between our enemy towns.
+t|mortal|Deadly.
+o|intestine jars|Quarrels inside your own family or country.
+o|seditious|Rebellious.
+o|solemn synods|Serious meetings.
+o|decreed|Ordered.
+o|traffic|Trade.
+o|adverse|Enemy.
+@ 2:13-20
+> Duke: And more than that. If anybody who was born in Ephesus is seen at a market in Syracuse, or if anybody who was born in Syracuse comes to the bay of Ephesus, he dies. The Duke gets everything that he owns, unless somebody can raise a thousand marks to pay the fine and buy him back.
+o|marts|Markets.
+o|confiscate|Taken away by the government.
+o|dispose|Use, control.
+b|a thousand marks|A lot of money. A mark was worth two thirds of a pound.
+o|levied|Raised, collected.
+o|quit|Pay off.
+o|ransom|Buy free.
+?|What sort of law is this?|Nobody in the room is angry with Aegeon. He hasn't done anything. Two governments have quarreled, and an old man's going to lose his head for getting off the wrong boat. The Duke explains it as if it's just how things are. It's worth keeping an eye on him, because he's not sure that he likes it.
+@ 2:21-3:*
+> Duke: The most that your things are worth isn't even a hundred marks. So by law, you're condemned to die.
+> Aegeon: Still, that's one comfort. When you've finished talking, my troubles will end too, when the sun goes down.
+t|substance|Everything that he owns.
+j|Yet this my comfort|He's being told that he'll die, and he says, "Oh good."
+?|Isn't this supposed to be a comedy?|It is, and it's one of the silliest ones. But it starts with an old man who's going to be killed at sunset. Shakespeare puts a clock on it. For the rest of the play, however daft it gets, there's somebody out there counting down the hours. It gives the jokes something to push against.
+@ 4-5:4
+> Duke: Well, Syracusan, tell us quickly why you left your own home, and why you came to Ephesus.
+> Aegeon: You couldn't have given me a harder job than to talk about sorrows that I can't put into words. But I want the world to know that I'm dying because of a father's love, and not because of some nasty crime. So I'll tell you as much as my sorrow lets me.
+o|imposed|Ordered.
+o|unspeakable|Too bad to talk about.
+t|wrought by nature|Caused by natural feeling. He means a father's love.
+o|vile|Nasty.
+@ 5:5-13
+> Aegeon: I was born in Syracuse, and I married a woman there. She was happy apart from me, and she'd have been happy with me too, if we hadn't been unlucky. I had a joyful life with her. We got richer, because I often made good trading trips to Epidamnum. Then the man who worked for me there died. My goods had been left with nobody looking after them, and I was so worried about it that it pulled me out of my wife's loving arms.
+w|happy but for me|"Happy, except that she married me."
+o|hap|Luck.
+o|prosperous|Successful.
+b|Epidamnum|A port in what's now Albania.
+o|factor|An agent, somebody who does business for you.
+w|at random left|"Left with nobody in charge."
+o|embracements|Hugs.
+o|spouse|Wife.
+@ 5:14-21
+> Aegeon: I hadn't been gone six months when she made plans to follow me, though she could hardly stand up from that sweet punishment that women have to carry. She got there quickly and safely. And she hadn't been there long before she was the happy mother of two lovely sons. The strange thing was that they were so alike that you could only tell them apart by their names.
+j|The pleasing punishment|Being pregnant. She was nearly fainting with it.
+o|goodly|Fine.
+w|As could not be distinguish’d but by names|"That you could only tell them apart by their names."
+@ 5:22-26
+> Aegeon: In that very same hour, in the very same inn, a poorer woman had a load just like that. They were twin boys, and they looked just like each other too. Their parents were very, very poor, so I bought them, and brought them up to be servants to my sons.
+t|meaner|Poorer.
+o|burden|Load. It means the babies.
+b|bought and brought up|He bought two babies to be servants. Nobody in the play finds it odd.
+?|Two sets of twins?|Shakespeare got the story from an old Roman play with one pair of twins in it. He thought that he'd double it. It's completely impossible, two sets of identical twins born in the same inn in the same hour, and he knows it. He makes the old man tell it very slowly and seriously, so that by the end you've said yes to it.
+@ 5:27-34
+> Aegeon: My wife was really proud of two boys like that, and every day she said that we should go home. I agreed, though I didn't want to. Oh, it was too soon that we got on board! We'd sailed three miles from Epidamnum before the sea, which always does what the wind tells it, gave us any sad sign of trouble. But we didn't have much hope for long.
+t|not meanly proud|Very proud.
+o|motions|Suggestions.
+o|a league|About three miles.
+p|the always wind-obeying deep|The sea, which does whatever the wind says.
+o|instance|Sign.
+@ 5:35-46
+> Aegeon: The little dark bit of light that heaven gave us only told our frightened minds that we were about to die. I'd have been happy enough to, myself. But my wife kept crying, because she could see what was coming, and the pretty babies kept wailing, just because everybody else was. They didn't know what to be scared of. So I had to look for some way to put it off, for them and for me. And this was it, because there wasn't any other. The sailors saved themselves in our boat, and left us the ship, and it was about to sink.
+o|obscured|Dark.
+o|convey|Carry.
+o|doubtful warrant|A frightening promise.
+o|embraced|Welcomed.
+o|incessant|Never stopping.
+o|piteous plainings|Sad crying.
+w|mourn’d for fashion|"Cried because everybody else was."
+o|sinking-ripe|Ready to sink.
+?|Why does he remember that?|It's a tiny detail. The babies weren't crying because of the storm. They were crying because the grown-ups were. He's telling it more than twenty years later, and he can still hear them. In the middle of a story with a lot of silly coincidences in it, there's one thing that you couldn't make up.
+@ 5:47-56
+> Aegeon: My wife was more worried about the one who was born second. She tied him to a small spare mast, the kind that sailors keep for storms, and she tied one of the other twins on with him. I did the same with the other two. When the children were safe, my wife and I tied ourselves to each end of a mast, each looking at the ones that we were looking after. We floated off wherever the current took us, and it carried us toward Corinth, or so we thought.
+t|careful|Worried.
+o|the latter-born|The one who was born second.
+o|seafaring|Who go to sea.
+o|heedful|Careful.
+@ 5:57-64
+> Aegeon: At last the sun looked down on the earth, and cleared away the fog that had been hurting us. We'd been wishing for his light, and in it the sea went calm, and we saw two ships in the distance, coming at us fast. One was from Corinth and one was from Epidaurus. But before they got to us... Oh, don't make me say any more! You can guess the rest from what I've told you.
+o|Dispersed those vapours|Cleared away the mist.
+w|by the benefit of his wished light|"Thanks to his light, that we'd been wishing for."
+o|wax’d|Grew.
+o|making amain|Coming at top speed.
+b|Corinth|A big Greek port.
+b|Epidaurus|Another Greek town.
+o|sequel|What came next.
+w|by that went before|"From what I've already told you."
+@ 6
+> Duke: No, go on, old man. Don't stop there. We can feel sorry for you, even if we can't let you off.
+o|break off|Stop.
+@ 7:0-13
+> Aegeon: Oh, if the gods had felt sorry, I wouldn't be saying now that they had no pity on us! Before the ships were thirty miles from each other, we ran into a huge rock. It hit us so hard that the mast that was helping us split down the middle. It was an unfair divorce, and it left each of us something to be happy about and something to cry about. Her piece, poor soul, had less weight on it, though not less sorrow, so the wind took it faster. And while we watched, all three of them were picked up by fishermen from Corinth, or so we thought.
+o|Worthily term’d|Rightly called.
+o|borne upon|Pushed against.
+p|unjust divorce|The mast broke in half, with a parent, a son and a servant on each side.
+t|Fortune|Luck.
+w|What to delight in, what to sorrow for|"Something to be glad of, and something to be sad about."
+@ 7:14-22
+> Aegeon: After a long time another ship got hold of us. They found out who it was that they'd been lucky enough to save, and they were very kind to their shipwrecked guests. They'd have gone and taken the others back from the fishermen, but their boat was too slow, so they turned around and went home. Now you've heard how I was cut off from my happiness, and how bad luck's kept me alive, to tell sad stories about it.
+o|hap to save|Luck to save.
+o|healthful|That did us good.
+o|reft|Robbed.
+o|bark|Boat.
+o|sever’d|Cut off.
+o|bliss|Happiness.
+o|prolong’d|Made longer.
+o|mishaps|Bits of bad luck.
+@ 8
+> Duke: For the sake of the people that you're sad about, do me a favor. Tell me everything that's happened to them and to you, up to now.
+o|dilate|Tell the long version.
+o|befall’n|Happened to.
+@ 9:0-7
+> Aegeon: The younger boy's the one that I've worried about most. When he was eighteen he started asking about his brother. He begged me to let him go and look for him, and to take his servant along. The servant was in the same boat. He'd lost his brother too, but he'd kept his name. I was longing to see the son that I'd lost, so I risked losing the one that I loved.
+b|My youngest boy|The one who went with Aegeon. He said a minute ago that his wife was the one who was more careful of the younger one, so the babies seem to have got mixed up. It's probably just a slip.
+o|inquisitive|Full of questions.
+o|importuned|Kept begging.
+o|attendant|Servant.
+w|retain’d his name|"Kept his brother's name." So when the boys were lost, each one who was left took over his twin's name. That's why there are two called Antipholus and two called Dromio.
+o|quest|Search.
+o|hazarded|Risked.
+?|What has he done to himself?|He let his second son go, and now he's lost both of them. He knew that it was a risk. The boy wanted to find his brother, and so did the father, and that's how he ended up with an empty house. He isn't blaming anybody. But he's been walking around the world for five years with it.
+@ 9:8-15
+> Aegeon: I've spent five summers in the farthest parts of Greece, and wandering all the way through Asia. I was sailing home along the coast when I came to Ephesus. I didn't have any hope of finding them, but I didn't want to leave this place out, or any place where people live. But the story of my life's got to end here. And I'd be happy to die now, if all my travels had made me sure that they were alive.
+o|clean|Completely.
+o|coasting|Sailing along the coast.
+o|loath|Not wanting to.
+o|harbours|Has living in it.
+o|timely|Early.
+o|warrant|Promise.
+?|Why does he tell us all this?|It's the longest speech in the play, and nobody interrupts it, and it's all true. Shakespeare needs you to have it in your head: two masters, two servants, the same names, the same faces. After this nobody on the stage will know what's going on. You're the only one who will, and that's where the fun's going to come from.
+@ 10:0-9
+> Duke: Unlucky Aegeon, the fates picked you to have the worst luck in the world! Believe me, if it wasn't against our laws, and my crown, and my oath, and my position, and even princes can't cancel those if they want to, I'd be begging for you myself. But you've been sentenced to death. I can't take a sentence back without shaming us badly. Still, I'll help you as much as I can.
+o|Hapless|Unlucky.
+o|extremity|The very worst.
+o|dire|Terrible.
+w|would they, may not disannul|"Can't cancel, even if they want to."
+o|sue as advocate|Beg, like your lawyer.
+o|adjudged|Sentenced.
+o|disparagement|Shame.
+o|favour|Help.
+@ 10:10-15
+> Duke: So, merchant, I'm giving you today to look for somebody who'll save your life. Try every friend that you've got in Ephesus. Beg, or borrow, to make up the money, and live. If you can't, then you've got to die. Jailer, take charge of him.
+t|limit thee this day|"Give you until tonight."
+o|beneficial|Helpful.
+o|Gaoler|Jailer.
+@ 11-12
+> Gaoler: I will, my lord.
+> Aegeon: Off goes Aegeon, with no hope and no help, and all that he's done is put off his death until later.
+o|wend|Go.
+o|procrastinate|Put off.
+EXPLAIN|An old man's caught in the wrong city, and he's got until sunset to find a fortune or he'll be killed. He tells the Duke how he lost his wife, his twin son and a twin servant in a shipwreck. Then he lost the other pair when they went to look for them. Everything that you need to know is in this story.
+== 1.2
+WHERE|d|The Mart.
+WHO|Antipholus of Syracuse, a young traveler; his servant, Dromio of Syracuse; a merchant; and then Dromio of Ephesus, who looks exactly like the other one.
+WANT|Antipholus wants to find his mother and his brother.
+BEFORE|It's nearly noon on the same day. This is the son that Aegeon let go. He's just got off a boat. He's got no idea that his father's in town, and neither of them knows that the people they're looking for live here.
+@ 0-1
+> First Merchant: So tell everybody that you're from Epidamnum, or they'll take everything that you've got. A merchant from Syracuse was arrested just today for landing here. He can't pay to save his life, and that's the law of the town. So he'll die before the tired sun goes down in the west. Here's your money, that I was looking after for you.
+w|give out you are of|"Say that you're from."
+o|Lest that|In case.
+o|apprehended|Arrested.
+j|a Syracusian merchant|It's his own father. The man mentions him in one sentence, and Antipholus doesn't ask his name.
+o|statute|Law.
+@ 2-3
+> Antipholus of Syracuse: Go and take it to the Centaur, where we're staying, Dromio, and wait there until I come. It'll be dinner time in less than an hour. Until then I'll see what the town's like, and look over the shops, and stare at the buildings. Then I'll go back and sleep at my inn, because I'm stiff and tired from traveling so far. Off you go.
+> Dromio of Syracuse: A lot of men would do just what you said, and really go, when they'd got so much to go with.
+b|the Centaur|The name of an inn. Buildings had signs instead of numbers. A centaur's half a man and half a horse.
+o|host|Stay.
+b|dinnertime|About twelve o'clock. Dinner was the big meal, in the middle of the day.
+o|Peruse|Look over.
+j|having so good a mean|"With so much money to do it with." He's joking about running off with it.
+@ 4
+> Antipholus of Syracuse: He's a rascal that you can trust, sir. When I'm gloomy and worried, he often cheers me up with his funny jokes. Well, will you walk around the town with me, and then come to my inn and have dinner?
+t|villain|"Rascal." It's a friendly word here.
+o|melancholy|Sadness.
+t|humour|Mood.
+@ 5-7
+> First Merchant: Some merchants have invited me, sir, and I'm hoping to make some money out of them. Please excuse me. I'll meet you on the market square at five o'clock, if you like, and stay with you until bedtime. But right now I've got to go and do some business.
+> Antipholus of Syracuse: Goodbye until then. I'll go and lose myself, and wander up and down to see the city.
+> First Merchant: I hope that you find whatever makes you content, sir.
+t|soon at five o’clock|"Around five o'clock."
+o|crave|Beg.
+b|the mart|The market square.
+o|consort|Keep you company.
+t|commend you to your own content|"Leave you to do whatever makes you happy."
+@ 8
+> Antipholus of Syracuse: If he hopes that I'm going to be content, he's hoping for something that I can't get. To me the world's an ocean, and I'm a drop of water that's looking for one other drop. It falls in to find its partner, and nobody sees it, and while it's searching it melts away. That's me. I'm looking for a mother and a brother, and I'm unhappy, and I'm losing myself.
+p|a drop of water|One drop in the whole sea, looking for its twin. If it did find it, they'd run together, and you couldn't tell which was which.
+o|confounds|Loses, destroys.
+o|quest|Search.
+j|lose myself|He said it for fun a minute ago, about sightseeing. Now he means it.
+?|What's he really looking for?|He says a mother and a brother. But he's also got a feeling that there's a piece missing from him, and that he won't know who he is until he finds it. It's a sad, quiet speech. Hang on to it, because for the rest of the day the whole town's going to tell him that he's somebody else.
+@ 9-10
+> Antipholus of Syracuse: Here comes the calendar that tells me how old I am. What's this? How come you're back so soon?
+j|almanac of my true date|An almanac's a calendar. They were born in the same hour, so he can look at Dromio and see how old he is.
+j|return’d so soon|It's the wrong Dromio. This is the first mix-up of the day.
+?|How could they mix each other up?|You'd think that a man would know his own servant. But why would he look twice? It's the right face, the right name, and probably the same clothes. You don't check people that you see every day. And no actor could look exactly like another one, so on stage you have to agree to believe it. That's half of the fun.
+@ 11
+> Dromio of Ephesus: Back so soon! It's more like too late. The chicken's burning, and the pig's falling off the spit. The clock's struck twelve on the bell, and my mistress made it strike one on my cheek. She's so hot because the food's cold. The food's cold because you don't come home. You don't come home because you're not hungry. You're not hungry because you've already eaten. But those of us who know what it's like to fast and pray are paying today for what you did wrong.
+o|capon|A fat cockerel for eating.
+b|the spit|The rod that you turned meat on, over a fire.
+j|made it one upon my cheek|The clock struck twelve. She struck one.
+j|so hot because the meat is cold|She's angry because dinner's going cold. He's off, and he can't stop. Each line grabs the end of the one before.
+t|stomach|Appetite.
+o|broke your fast|Eaten already.
+o|penitent|Sorry, and paying for it.
+t|your default|What you did wrong.
+@ 12-13
+> Antipholus of Syracuse: Hold your breath, sir. Tell me this, please. Where did you leave the money that I gave you?
+> Dromio of Ephesus: Oh, the sixpence that I got last Wednesday, to pay the man who mended my mistress's saddle strap? He's got it, sir. I didn't keep it.
+o|wind|Breath.
+o|o’ Wednesday|On Wednesday.
+o|saddler|A man who makes saddles.
+o|crupper|A strap that goes under a horse's tail.
+@ 14-15
+> Antipholus of Syracuse: I'm not in a joking mood right now. Tell me, and don't play around, where's the money? We're strangers here. How dare you leave all that money with somebody else?
+> Dromio of Ephesus: Please, sir, make your jokes when you're sitting at dinner. My mistress sent me to you as fast as the post. If I go back without you I'll be a post all right, because she'll chalk up what you did wrong on my head. I think that your belly ought to be your clock, like mine is, and hit you all the way home without needing a messenger.
+t|sportive humour|Playful mood.
+o|dally|Play around.
+t|charge|Something that you've been told to look after.
+j|in post|"As fast as I can." Then he turns it into a real post, the kind that shopkeepers chalked bills on.
+o|score|Mark up, like a bill.
+o|pate|Head.
+o|maw|Stomach.
+j|strike you home|A clock strikes. So does she.
+@ 16-18
+> Antipholus of Syracuse: Come on, Dromio, come on, it's not the right time for jokes. Save them for when I'm in a better mood. Where's the gold that I told you to look after?
+> Dromio of Ephesus: Me, sir? Why, you didn't give me any gold.
+> Antipholus of Syracuse: Come on, you rascal, stop being silly, and tell me what you did with what I gave you to do.
+w|out of season|"At the wrong time."
+o|knave|Rascal.
+o|disposed thy charge|What you did with what I gave you.
+@ 19-20
+> Dromio of Ephesus: All that I was given to do was to bring you home from the market square to your house, sir, to the Phoenix, for dinner. My mistress and her sister are waiting for you.
+> Antipholus of Syracuse: Now, as I'm a Christian, tell me what safe place you've put my money in, or I'll break that funny head of yours, that keeps on playing tricks when I don't feel like it. Where are the thousand marks that you had from me?
+b|the Phoenix|His brother's house. A phoenix is a bird that burns up and comes back to life.
+t|stay|Wait.
+b|as I am a Christian|It's set in ancient times, and Shakespeare doesn't care.
+o|bestow’d|Put.
+o|sconce|A slang word for a head.
+w|stands on tricks when I am undisposed|"Keeps playing tricks when I'm not in the mood."
+?|What would've stopped it right here?|If Dromio had said, "What's your name, sir?" or if Antipholus had said, "Where are we staying?" it would all be over in a minute. He even gets told that he's got a wife, and a house called the Phoenix. He's come to this town to look for a twin brother. And he never thinks of it.
+@ 21-23
+> Dromio of Ephesus: I've got some of your marks on my head, and some of my mistress's marks on my shoulders. But there aren't a thousand marks between the two of you. If I paid them back to your worship, you might not take it so patiently.
+> Antipholus of Syracuse: Your mistress's marks? What mistress have you got, you slave?
+> Dromio of Ephesus: Your worship's wife, my mistress at the Phoenix. She's not eating until you come home to dinner, and she's praying that you'll hurry home to dinner.
+j|I have some marks of yours|A mark's a coin, and a mark's a bruise.
+o|Perchance|Maybe.
+j|Your worship’s wife|He's got a wife. It's news to him.
+o|hie|Hurry.
+@ 24-25
+> Antipholus of Syracuse: What, are you going to make fun of me to my face, when I've told you not to? There, take that, you rascal.
+> Dromio of Ephesus: What are you doing, sir? For God's sake, keep your hands to yourself! No? If you won't, sir, I'll use my feet.
+o|flout|Make fun of.
+j|I’ll take my heels|"You use your hands, and I'll use my feet." He runs.
+?|Who's in the right?|They both are. Every word that either of them says is true. Antipholus did give Dromio the money, and this Dromio really never saw it. That's how the whole play works. Nobody's lying, and nobody's stupid. They've each got one piece of the puzzle missing, and it never crosses their minds.
+@ 26
+> Antipholus of Syracuse: I swear, somebody's played some trick and cheated that rascal out of all my money. They say that this town's full of cheats: quick-handed jugglers who fool your eyes, dark wizards who change your mind, soul-killing witches who twist your body, crooks in disguise, fast-talking fake doctors, and a lot of other sinners like that. If it's true, I'll leave all the sooner. I'll go to the Centaur and look for that slave. I'm very afraid that my money isn't safe.
+o|device|Trick.
+o|o’er-raught|Cheated.
+o|cozenage|Cheating.
+o|nimble|Quick.
+b|Dark-working sorcerers|Ephesus was famous for magic. It's in the Bible too, where the people there burn their books of spells.
+o|deform|Put out of shape.
+o|prating mountebanks|Fake doctors who stood on a bench and sold useless medicine.
+o|liberties of sin|People who do any wicked thing that they like.
+EXPLAIN|A young man arrives in a strange town, looking for his lost brother. He sends his servant off with all his money. Two minutes later his servant's back, without the money, telling him that his wife's got dinner ready. He hasn't got a wife. It's the servant's twin, and he thinks that he's found his own master.

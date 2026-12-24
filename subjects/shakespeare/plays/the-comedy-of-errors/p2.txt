@@ -1,0 +1,174 @@
+== 2.1
+WHERE|c|The house of Antipholus of Ephesus.
+WHO|Adriana, who's married to Antipholus of Ephesus; her sister Luciana; and Dromio of Ephesus.
+WANT|Adriana wants her husband home for dinner. Luciana wants her to calm down.
+BEFORE|This is the other brother's house. Dinner was at twelve and it's two o'clock now. Dromio's just been hit by the wrong master.
+@ 0-2
+> Adriana: My husband isn't back, and nor's the slave that I sent in such a hurry to find him! It must be two o'clock, Luciana.
+> Luciana: Maybe some merchant's invited him, and he's gone somewhere from the market square to eat. Good sister, let's have dinner, and stop fretting. A man's free to do as he likes. The only thing that gives men orders is time, and when it's time, they'll come or go. So be patient, sister.
+@ 3-7
+> Adriana: Why should they have more freedom than us?
+> Luciana: Because their work's always outside the house.
+> Adriana: Look, when I treat him like that he doesn't like it.
+> Luciana: Oh, you should know that he's the bridle that holds you back.
+> Adriana: Only donkeys would let somebody put a bridle on them.
+@ 8
+> Luciana: Why, if you insist on being free, you get whipped with sorrow. Everything under heaven's eye has its limits, on the earth, in the sea and in the sky. The animals, the fishes and the birds are ruled by their males. Men are closer to God. They're the masters of all these, and lords of the whole wide world and the wild wet seas. They've got minds and souls, and they rank higher than fish and birds. So they're the masters of their wives, and their lords. So let what you want go along with what they want.
+@ 9-14
+> Adriana: It's that kind of slavery that stops you getting married.
+> Luciana: It isn't that. It's the troubles that come with a marriage bed.
+> Adriana: But if you were married, you'd have some say in things.
+> Luciana: Before I learn to love, I'll practice obeying.
+> Adriana: What if your husband started going somewhere else?
+> Luciana: I'd put up with it until he came home again.
+@ 15
+> Adriana: What perfect patience! No wonder that she isn't in a hurry to marry. It's easy to be meek when you've got no reason not to be. When we hear some poor soul crying because life's beaten them up, we tell them to be quiet. But if we had the same weight of pain on us, we'd complain as much, or more. You haven't got an unkind husband to hurt you, so you try to help me by telling me to be patient, and it's no help. But if you live long enough to be robbed of your rights like me, you'll drop that silly patience.
+@ 16-20
+> Luciana: Well, I'll get married one day, just to find out. Here's your servant. Your husband must be near.
+> Adriana: Tell me, is your slow master at hand now?
+> Dromio of Ephesus: No, he's been at two hands with me, and my two ears can swear to it.
+> Adriana: Tell me, did you speak to him? Do you know what's on his mind?
+@ 21-26
+> Dromio of Ephesus: Yes, yes, he told me his mind, all over my ear. Curse his hand, I could hardly stand under it.
+> Luciana: Was he so unclear that you couldn't feel what he meant?
+> Dromio of Ephesus: No, he hit so clearly that I could feel his blows much too well. And they were so unclear that I could hardly stand under them.
+> Adriana: But tell me, please, is he coming home? He seems to care such a lot about pleasing his wife.
+> Dromio of Ephesus: Why, mistress, I'm sure that my master's as mad as a bull.
+> Adriana: A bull with horns, you villain!
+@ 27-28
+> Dromio of Ephesus: I don't mean mad because his wife's cheating on him. But he really is stark mad. When I asked him to come home for dinner, he asked me for a thousand marks in gold. "It's dinner time," I said. "My gold!" he said. "Your meat's burning," I said. "My gold!" he said. "Will you come home?" I said. "My gold!" he said. "Where are the thousand marks that I gave you, villain?" "The pig's burned," I said. "My gold!" he said. "My mistress, sir," I said. "Hang your mistress! I don't know your mistress. To hell with your mistress!"
+> Luciana: Who said that?
+@ 29-33
+> Dromio of Ephesus: My master did. "I don't know of any house," he said, "or any wife, or any mistress." So I should've brought his message home on my tongue, and thanks to him I've brought it on my shoulders. Because in the end he hit me there.
+> Adriana: Go back again, you slave, and bring him home.
+> Dromio of Ephesus: Go back again, and be beaten all the way home again? For God's sake, send somebody else.
+> Adriana: Go back, slave, or I'll crack your head across.
+> Dromio of Ephesus: And he'll bless that cross with another beating. Between you I'll have a holy head.
+@ 34-36
+> Adriana: Get out of here, you chattering peasant! Bring your master home.
+> Dromio of Ephesus: Am I as round with you as you are with me, that you kick me like a football? You kick me there, and he'll kick me back. If I'm going to last in this job, you'd better cover me in leather.
+> Luciana: Bah, how ugly your bad temper makes you look!
+@ 37
+> Adriana: He's got to keep his girlfriends happy with his company, and I'm at home starving for a cheerful look. Has ordinary old age taken the prettiness from my poor cheeks? Then he's the one who used it up. Is my talk dull? Have I got no wit? If I used to talk fast and sharp, and I don't now, it's his unkindness that's blunted it, and it's harder than marble. Is it their bright clothes that attract him? That isn't my fault. He's in charge of my money. What's ruined about me that he didn't ruin? He's the reason that my looks have gone. One sunny look from him would soon mend me. But he's a wild deer. He breaks through the fence and feeds away from home, and poor me, I'm only what he's tired of.
+@ 38-40
+> Luciana: You're hurting yourself with jealousy! Bah, chase it away!
+> Adriana: Only fools with no feelings could put up with being treated like this. I know that he's got his eye on somebody else. If he hasn't, what's stopping him from being here? Sister, you know that he promised me a chain. I wouldn't mind if that was all that he kept from me, if he was faithful in bed! I can see that the prettiest painted jewel loses its beauty. The gold underneath lasts, though people touch it. But if they touch it often enough, even gold wears away. And there's no man with a good name who isn't shamed by lying and cheating. Since my beauty can't please him, I'll cry what's left of it away, and die crying.
+> Luciana: How many silly fools are slaves to mad jealousy!
+== 2.2
+WHERE|d|A public place.
+WHO|Antipholus of Syracuse and his own Dromio; and then Adriana and Luciana, who think that he's the other Antipholus.
+WANT|Antipholus wants his servant to stop fooling around. Adriana wants her husband back.
+BEFORE|He's been to the inn. His gold's there, quite safe. So he's sure that Dromio was playing a joke on him.
+@ 0-1
+> Antipholus of Syracuse: The gold that I gave Dromio's been put away safely at the Centaur. The careful slave's gone out to look for me, as far as I can work out from what the innkeeper says. I can't have talked to Dromio since I first sent him away from the market square. Look, here he comes.
+@ 2-3
+> Antipholus of Syracuse: Well, sir, have you got over your funny mood? If you like being hit, go on, make another joke. You've never heard of the Centaur? You weren't given any gold? Your mistress sent you to bring me home for dinner? I live at the Phoenix? Were you crazy, to give me crazy answers like that?
+@ 4-8
+> Dromio of Syracuse: What answers, sir? When did I say anything like that?
+> Antipholus of Syracuse: Just now, right here, not half an hour ago.
+> Dromio of Syracuse: I haven't seen you since you sent me home to the Centaur with the gold that you gave me.
+> Antipholus of Syracuse: You villain, you told me that you'd never had the gold, and you talked about a mistress and a dinner. And I hope that you felt how annoyed I was.
+> Dromio of Syracuse: I'm glad to see you in such a good mood. What's the joke? Please tell me, master.
+@ 9-10
+> Antipholus of Syracuse: Oh, are you laughing and sneering in my face? Do you think that I'm joking? Here, take that, and that.
+> Dromio of Syracuse: Stop, sir, for God's sake! Now your joke's got serious. What deal have we made, that you're giving me this?
+@ 11
+> Antipholus of Syracuse: Just because I'm friendly sometimes, and let you be my fool, and chat with you, you think that you can take advantage of my love, and walk all over my serious hours. When the sun's out, silly gnats can play. But they'd better creep into the cracks when he goes in. If you're going to joke with me, look at my face first, and behave the way that I look, or I'll beat the lesson into your sconce.
+@ 12
+> Dromio of Syracuse: Sconce, do you call it? If you'd stop battering it, I'd rather have it as a head. If you go on hitting me like this, I'll have to get a fort for my head, and hide it in there, or else I'll be looking for my brains in my shoulders. But please, sir, why am I being beaten?
+@ 13-17
+> Antipholus of Syracuse: Don't you know?
+> Dromio of Syracuse: I don't know anything, sir, except that I'm being beaten.
+> Antipholus of Syracuse: Shall I tell you why?
+> Dromio of Syracuse: Yes, sir, and what for. Because they say that every why's got a what for.
+> Antipholus of Syracuse: Well, why? First, for making fun of me. And what for? For doing it a second time.
+@ 18-20
+> Dromio of Syracuse: Was there ever a man beaten so out of season, when in the why and what for there isn't any rhyme or reason? Well, sir, thank you.
+> Antipholus of Syracuse: Thank me, sir! For what?
+> Dromio of Syracuse: Why, sir, for giving me something for nothing.
+@ 21-28
+> Antipholus of Syracuse: I'll make it up to you next time, and give you nothing for something. But tell me, sir, is it dinner time?
+> Dromio of Syracuse: No, sir. I think that the meat needs something that I've got.
+> Antipholus of Syracuse: Oh yes, sir? What's that?
+> Dromio of Syracuse: Basting.
+> Antipholus of Syracuse: Well then, sir, it'll be dry.
+> Dromio of Syracuse: If it is, sir, please don't eat any of it.
+> Antipholus of Syracuse: Why not?
+> Dromio of Syracuse: In case it makes you bad-tempered, and I get another dry basting.
+@ 29-34
+> Antipholus of Syracuse: Well, sir, learn to joke at the right time. There's a time for everything.
+> Dromio of Syracuse: I'd have dared to say that there isn't, before you got so bad-tempered.
+> Antipholus of Syracuse: By what rule, sir?
+> Dromio of Syracuse: Well, sir, by a rule that's as plain as the plain bald head of old Father Time himself.
+> Antipholus of Syracuse: Let's hear it.
+> Dromio of Syracuse: There's never a time when a man who's gone bald naturally can get his hair back.
+@ 35-40
+> Antipholus of Syracuse: Can't he go to court and recover it?
+> Dromio of Syracuse: Yes, he can pay out for a wig, and recover some other man's lost hair.
+> Antipholus of Syracuse: Why's Time so stingy with hair, when there's so much of it growing?
+> Dromio of Syracuse: Because it's a present that he gives to the animals. What he's held back from people in hair, he's given them in brains.
+> Antipholus of Syracuse: Why, but there's many a man who's got more hair than brains.
+> Dromio of Syracuse: And every one of them's got enough brains to lose his hair.
+@ 41-46
+> Antipholus of Syracuse: Why, you've just proved that hairy men are honest men with no brains.
+> Dromio of Syracuse: The more honest he is, the sooner he loses it. But he has a good time while he's losing it.
+> Antipholus of Syracuse: Why does he do that?
+> Dromio of Syracuse: For two reasons, and healthy ones too.
+> Antipholus of Syracuse: No, not healthy ones, please.
+> Dromio of Syracuse: Sure ones, then.
+@ 47-50
+> Antipholus of Syracuse: No, not sure, when it's something so false.
+> Dromio of Syracuse: Certain ones, then.
+> Antipholus of Syracuse: Tell me them.
+> Dromio of Syracuse: One, he saves the money that he spends on getting it done. And two, at dinner it won't fall in his soup.
+@ 51-55
+> Antipholus of Syracuse: All this time you were going to prove that there isn't a time for everything.
+> Dromio of Syracuse: Yes, sir, and I did. There's no time to get back hair that's gone by nature.
+> Antipholus of Syracuse: But you didn't give a solid reason why there's no time to get it back.
+> Dromio of Syracuse: I'll fix it like this. Time himself's bald, so until the end of the world he'll have bald followers.
+> Antipholus of Syracuse: I knew that it'd be a bald ending. But wait! Who's that waving to us over there?
+@ 56-57:8
+> Adriana: Yes, yes, Antipholus, look strange, and frown. Some other woman gets your sweet looks. I'm not Adriana, and I'm not your wife. There was a time when you used to swear, and nobody had to ask you, that no words were music to your ears, nothing looked good to your eyes, no touch was welcome to your hand, and no meat tasted sweet, unless I spoke, or looked at you, or touched you, or carved it for you.
+@ 57:9-19
+> Adriana: So how come, my husband, oh, how come you're a stranger to yourself now? I say "yourself", because you're a stranger to me. We're one body, and nobody can split us. I'm better than the best part of you. Ah, don't tear yourself away from me! You should know, my love, that you could let a drop of water fall into the crashing sea, and take that same drop out again with nothing added and nothing lost, as easily as you could take yourself away from me, and not take me too.
+@ 57:20-29
+> Adriana: How deeply it'd hurt you if you only heard that I was being loose, and that this body, which I've promised to you like something holy, had been dirtied by some thug's lust! Wouldn't you spit at me, and kick me, and throw the word "husband" in my face? Wouldn't you tear the stained skin off my whore's forehead, and cut the wedding ring off my false hand, and break it, and swear to divorce me? I know that you could. So go on, do it.
+@ 57:30-36
+> Adriana: I've got the stain of cheating on me. My blood's mixed up with the crime of lust. Because if we two are one, and you cheat, then I've swallowed the poison in your flesh, and I've caught being a whore from you. So keep the peace, and stay true to your own true bed. Then I'll live with no stain, and you'll live with no shame.
+@ 58-61
+> Antipholus of Syracuse: Are you talking to me, lovely lady? I don't know you. I've only been in Ephesus for two hours. Your town's as strange to me as what you're saying. I've gone over every word of it with all the brains that I've got, and I haven't got enough to understand one of them.
+> Luciana: Bah, brother! How you've changed! When did you ever treat my sister like this? She sent Dromio to bring you home for dinner.
+> Antipholus of Syracuse: Dromio?
+> Dromio of Syracuse: Me?
+@ 62-66
+> Adriana: You. And this is what you brought back from him. You said that he hit you, and while he was hitting you he said that my house wasn't his, and that I wasn't his wife.
+> Antipholus of Syracuse: Sir, have you been talking to this lady? What's this plot of yours about?
+> Dromio of Syracuse: Me, sir? I've never seen her until now.
+> Antipholus of Syracuse: You villain, you're lying. You brought me her exact words in the market square.
+> Dromio of Syracuse: I've never talked to her in my whole life.
+@ 67-68:4
+> Antipholus of Syracuse: So how can she call us by our names, unless it's by magic?
+> Adriana: It doesn't suit a serious man like you to put on a stupid act like this with your slave, and help him to annoy me when I'm upset! It may be my fault that you've left me. But don't make it worse by sneering at me too.
+@ 68:5-12
+> Adriana: Come on, I'm going to hang on to this sleeve of yours. You're an elm tree, my husband, and I'm a vine. I'm weak, and I'm married to you, and you're stronger, so I share your strength. Anything that takes you away from me is rubbish. It's ivy that's grabbing what isn't its own, or a thorn bush, or useless moss. Nobody's cut it back, so it's pushed its way in, and it poisons your sap, and lives by ruining you.
+@ 69
+> Antipholus of Syracuse: She's talking to me. She means me. What, did I marry her in a dream? Or am I asleep now, and only thinking that I'm hearing all this? What mistake's fooling our eyes and ears? Until I find out what this certain uncertainty is, I'll go along with the dream that I'm being offered.
+@ 70-72
+> Luciana: Dromio, go and tell the servants to set the table for dinner.
+> Dromio of Syracuse: Oh, I need my prayer beads! I'm crossing myself, sinner that I am. This is fairyland. Oh, how awful! We're talking to goblins, owls and spirits. If we don't do what they say, this is what'll happen: they'll suck out our breath, or pinch us black and blue.
+> Luciana: Why are you muttering to yourself, and not answering? Dromio, you lazybones, you snail, you slug, you idiot!
+@ 73-79
+> Dromio of Syracuse: I've been changed, master, haven't I?
+> Antipholus of Syracuse: I think that your mind has, and so has mine.
+> Dromio of Syracuse: No, master, my mind and my shape as well.
+> Antipholus of Syracuse: You've got your own shape.
+> Dromio of Syracuse: No, I'm a monkey.
+> Luciana: If you've been changed into anything, it's a donkey.
+> Dromio of Syracuse: It's true. She rides me, and I'm longing for grass. It must be right, I'm a donkey. If I wasn't, I'd know her as well as she knows me.
+@ 80
+> Adriana: Come on, come on, I'm not going to be a fool any more, and stand here crying with my finger in my eye, while the man and his master laugh at my troubles. Come on, sir, to dinner. Dromio, guard the gate. Husband, I'll have dinner with you upstairs today, and make you confess to a thousand silly tricks. You, if anybody asks for your master, say that he's out for dinner, and don't let a living soul in. Come on, sister. Dromio, be a good doorman.
+@ 81-84
+> Antipholus of Syracuse: Am I on earth, or in heaven, or in hell? Am I asleep or awake? Mad, or sane? These people know me, and I don't know myself! I'll say what they say, and keep it up, and go through this fog, whatever happens.
+> Dromio of Syracuse: Master, should I be the doorman?
+> Adriana: Yes, and don't let anybody in, or I'll break your head.
+> Luciana: Come on, come on, Antipholus, we're having dinner too late.
