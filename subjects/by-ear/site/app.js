@@ -48,7 +48,10 @@ function drawWheel(now) {
 /* ---------- microphone ---------- */
 let mic = null;
 const TAP = "class Tap extends AudioWorkletProcessor{constructor(){super();this.b=new Float32Array(4096);this.n=0}process(i){const c=i[0];if(c.length){const L=c[0].length;for(let k=0;k<L;k++){let v=0;for(const q of c)v+=q[k];this.b[this.n++]=v/c.length;if(this.n===4096){this.port.postMessage(this.b);this.b=new Float32Array(4096);this.n=0}}}return true}}registerProcessor('tap',Tap)";
-async function listen() {
+/* one start at a time: a second tap while the browser asks for permission must not open a second microphone */
+let starting = false;
+async function listen() { if (starting) return; starting = true; try { await begin(++id); } finally { starting = false; } }
+async function begin(my) {
   stopPlay(); boot(); status('Your browser may ask to use the microphone. Choose Allow.');
   let stream, ctx;
   try {
@@ -56,12 +59,15 @@ async function listen() {
     /* phone clean-up for calls ruins music, so all of it is switched off */
     stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
   } catch (e) {
+    if (my !== id) return;
     $('recWay').hidden = false; set('idle');
     status(e && e.name === 'NotFoundError' ? 'No microphone was found. You can open a song file instead.' : 'The microphone is not available yet. If you just allowed it, tap Listen again. Otherwise open this page in Chrome, allow the microphone, or use one of the buttons below.'); return;
   }
+  const drop = () => { stream.getTracks().forEach(t => t.stop()); if (ctx) ctx.close(); };
+  if (my !== id) return drop(); /* a file was opened meanwhile */
   try { ctx = new AudioContext({ sampleRate: SR }); } catch (e) { ctx = new AudioContext(); }
   let src; try { src = ctx.createMediaStreamSource(stream); } catch (e) { await ctx.close(); ctx = new AudioContext(); src = ctx.createMediaStreamSource(stream); }
-  await ctx.resume();
+  await ctx.resume(); if (my !== id) return drop();
   const an = ctx.createAnalyser(); an.fftSize = 16384; an.smoothingTimeConstant = 0; src.connect(an);
   const m = mic = { stream, ctx, an, parts: [], n: 0, spec: new Float32Array(an.frequencyBinCount), wave: new Float32Array(2048), t0: performance.now(), quick: 0, loud: 0 };
   const push = b => { if (mic === m) { m.parts.push(b); m.n += b.length; } };
