@@ -1,0 +1,8 @@
+beats-key-chords.bin and beats-key-chords.json hold the downbeat, key and chord models of madmom
+(https://github.com/CPJKU/madmom_models), by Sebastian Böck, Filip Korzeniowski, Florian Krebs and Gerhard Widmer.
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Changes made: the weights were rounded to 16-bit numbers and repacked for the browser. The repacked files carry the same licence.
+Non-commercial use only.
+
+notes.bin and notes.json are Basic Pitch by Spotify, unchanged, under Apache 2.0 (LICENSE-notes.txt).
