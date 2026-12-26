@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-home="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>By Ear</title>
+<meta name="claude:search" content="A music listener. Play it a song through the microphone or open a sound file, and it works out the tempo, the key, the chords and the notes, then shows the notes falling onto a piano keyboard in time with the music. Dark brown page with a glowing wheel of twelve notes. Also called a key finder, BPM counter, chord finder or song transcriber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-state="idle">
+<header>
+  <a id="atlas" href="../" hidden>← Atlas</a>
+  <h1>By Ear</h1>
+  <p id="lead">Play it a song. It tells you the tempo, the key, the chords and the notes.</p>
+</header>
+
+<main>
+  <section id="ear" aria-label="Listen">
+    <canvas id="wheel" role="img" aria-label="A wheel of the twelve notes. Each one grows as it is heard."></canvas>
+    <div id="hub">
+      <button id="go" type="button">Listen</button>
+      <div id="hubText" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <p id="status" role="status" aria-live="polite">Hold your phone near the speaker. 30 seconds is enough, a minute is better.</p>
+  <div id="bar" hidden><i></i></div>
+  <p id="more"><button class="pill" id="again" type="button" hidden>Listen to another song</button></p>
+  <div id="ways">
+    <label class="pill" for="file">Open a song file</label><input id="file" type="file" accept="audio/*,video/mp4,.mp3,.m4a,.wav,.ogg,.flac">
+    <label class="pill" for="rec" id="recWay" hidden>Record a clip instead</label><input id="rec" type="file" accept="audio/*" capture>
+    <button class="pill" id="demo" type="button">Try a sample</button>
+  </div>
+
+  <div id="result" hidden>
+    <section id="facts">
+      <div id="fTempo"><h2>Tempo</h2><p class="big"><b id="bpm"></b> <span id="bpmUnit">beats a minute</span><i id="pulse" aria-hidden="true"></i></p><p id="tempoSay"></p>
+        <p id="octave"><button class="pill small" id="halve" type="button">Count half as fast</button><button class="pill small" id="double" type="button">Count twice as fast</button></p></div>
+      <div id="fKey"><h2>Key</h2><p class="big"><b id="keyName"></b></p><p id="keySay"></p><p id="keyAlt"></p></div>
+    </section>
+
+    <section id="chordsBox"><h2>Main chords</h2><div id="chords"></div></section>
+
+    <section id="play">
+      <h2>The notes</h2>
+      <p id="noteSay">Notes fall onto the keys in time with the music. Slide sideways to move through the song.</p>
+      <div class="row" role="group" aria-label="Which notes"><button class="tab" data-view="tune" aria-pressed="true" type="button">Main tune</button><button class="tab" data-view="all" aria-pressed="false" type="button">Everything it heard</button></div>
+      <canvas id="roll" tabindex="0" role="slider" aria-label="Place in the song" aria-valuemin="0"></canvas>
+      <div class="row" id="transport">
+        <button id="playBtn" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+        <span id="clock">0:00</span>
+        <div class="group" role="group" aria-label="What to play"><button class="tab" data-src="song" aria-pressed="true" type="button">The song</button><button class="tab" data-src="heard" aria-pressed="false" type="button">What it heard</button></div>
+        <button class="tab" id="slow" aria-pressed="false" type="button">Half speed</button>
+      </div>
+    </section>
+
+    <section id="barsBox"><h2>Bar by bar</h2><p id="barsSay">A bar is one round of counting, usually 1, 2, 3, 4. Each line shows its chords, then the main tune. Tap one to go there.</p><ol id="bars"></ol></section>
+  </div>
+
+  <section id="help">
+    <h2>What the words mean</h2>
+    <dl>
+      <dt>Tempo</dt><dd>How fast you tap your foot. 60 is one tap a second, 120 is two.</dd>
+      <dt>Key</dt><dd>The home note, plus the family of seven notes the song mostly uses. Major usually sounds bright, minor usually sounds sad or serious.</dd>
+      <dt>Chord</dt><dd>Three or more notes played together, under the tune.</dd>
+      <dt>Note names</dt><dd>The letter is the piano key. The number says how high it is. C4 is the C in the middle of the piano.</dd>
+    </dl>
+    <h2>How far to trust it</h2>
+    <div id="trust">
+      <p>It was tested on music with known answers, from clean files and again with an imitation of a phone listening across a room.</p>
+      <ul>
+        <li><b>Tempo: good.</b> Right on 36 of 54 finished songs. On 10 more it counted exactly half or twice as fast, which the count buttons fix.</li>
+        <li><b>Key: good.</b> Right on 33 of 36 piano recordings from files, and 28 of 36 through the imitation phone.</li>
+        <li><b>Chords: good.</b> Right about 86% of the time on full-band test songs. It only names plain major and minor chords.</li>
+        <li><b>Notes of one instrument: fair.</b> On piano, about 8 in 10 notes it shows are right, but it misses a third of them, and half through the imitation phone.</li>
+        <li><b>Notes of a full band: rough.</b> The main tune shows the right note about two thirds of the time. In everything it heard, fewer than half are right.</li>
+      </ul>
+      <p>It hears through the microphone, so play the song out loud, ideally from another speaker. It can't hear headphones. A song file gives the best results.</p>
+    </div>
+    <h2>Where your sound goes</h2>
+    <p>Nowhere. The listening happens on your own device, and nothing is saved or sent.</p>
+    <p class="credit">Beat, key and chord detection use the <a href="https://github.com/CPJKU/madmom_models">madmom models</a> by Sebastian Böck, Filip Korzeniowski, Florian Krebs and Gerhard Widmer (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, repacked for the browser). Note detection uses <a href="https://github.com/spotify/basic-pitch-ts">Basic Pitch</a> by Spotify (Apache 2.0). The maths runs on <a href="https://www.tensorflow.org/js">TensorFlow.js</a> (Apache 2.0).</p>
+  </section>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script src="theory.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
