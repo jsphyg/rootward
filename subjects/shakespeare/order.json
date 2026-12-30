@@ -154,5 +154,11 @@
   "title": "All's Well That Ends Well",
   "kind": "Comedy, a bittersweet one",
   "about": "A poor doctor's daughter saves a king, and picks a husband who runs away from her."
+ },
+ {
+  "slug": "titus-andronicus",
+  "title": "Titus Andronicus",
+  "kind": "Tragedy, very violent",
+  "about": "Shakespeare's horror story. A general and a queen take revenge on each other's children. There's rape in it, and a lot of blood."
  }
 ]

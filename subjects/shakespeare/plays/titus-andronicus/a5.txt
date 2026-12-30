@@ -1,0 +1,485 @@
+== 5.1
+WHERE|d|Plains near Rome.
+WHO|Lucius, and an army of Goths. Then Aaron, a prisoner, with his baby.
+WANT|Lucius wants Aaron dead. Aaron only wants one thing.
+BEFORE|Lucius went to the Goths for an army, and he's got one.
+@ 0-4
+> Lucius comes in with an army of Goths, with drums and flags.
+> Lucius: Tried and trusted fighters, and my loyal friends, I've had letters from great Rome. They say how much they hate their emperor there, and how much they're longing to see us. So, great lords, be as proud as your titles say you are, and don't put up with the wrongs that you've been done. Whatever harm Rome's done to you, make him pay it back three times over.
+> First Goth: Brave young branch of the great Andronicus, his name used to be our terror, and now it's our comfort. Ungrateful Rome's paid back his great deeds, and his honor, with filthy scorn. Trust us. We'll follow wherever you lead, like stinging bees on the hottest summer's day, when their master leads them to the fields of flowers. And we'll have our revenge on cursed Tamora.
+> All the Goths: And what he says, we all say with him.
+> Lucius: I humbly thank him, and I thank you all. But who's this coming, led by a big strong Goth?
+o|Approved|Tested in battle.
+o|signify|Say.
+o|Imperious|Proud, like rulers.
+o|scath|Harm.
+o|treble satisfaction|Three times the payment.
+o|slip|Young shoot from a plant.
+o|exploits|Brave deeds.
+o|requites|Pays back.
+o|contempt|Scorn.
+o|bold in us|Sure of us.
+o|lusty|Strong.
+?|Why are the Goths fighting for a Roman?|Titus killed thousands of them. He dragged them behind his chariot, and his sons burned one of their princes. But he was the best soldier that they'd ever seen, and Rome's thrown him out. And they hate Tamora. She was their queen, and she married the enemy, and never thought about them again.
+@ 5-9
+> A Goth comes in, leading Aaron, who's got his child in his arms.
+> Second Goth: Famous Lucius, I wandered away from our army to look at a ruined monastery. And while I was staring hard at the broken building, I suddenly heard a child crying under a wall. I went toward the noise, and soon I heard somebody telling the crying baby off, and this is what he said. "Quiet, you brown rascal, you're half me, and half your mother! If your color didn't give away whose brat you are, if nature had only given you your mother's looks, you little crook, you could've been an emperor. But when the bull and the cow are both as white as milk, they never have a calf that's as black as coal. Quiet, you rascal, quiet!" That's how he was scolding the baby. "I've got to take you to a Goth that I can trust, and when he knows that you're the empress's baby, he'll treat you as something precious, for your mother's sake." At that, I pulled out my sword, and rushed at him, and took him by surprise, and brought him here, for you to do whatever you think ought to be done with the man.
+> Lucius: Oh, good Goth, this is the devil in the flesh, who robbed Andronicus of his good hand. This is the pearl that your empress liked the look of so much, and here's the rotten fruit of his burning lust. Say, you glaring slave, where were you going to take this growing copy of your devil's face? Why don't you speak? What, are you deaf? Not one word? Get a rope, soldiers! Hang him on this tree, and hang the fruit of his cheating by his side.
+> Aaron: Don't touch the boy. He's got royal blood.
+> Lucius: He's too much like his father to ever be good. Hang the child first, so that he can see it kick. That'll be a sight to torture the father's soul. Get me a ladder. (They bring a ladder, and make Aaron climb it.)
+o|stray’d|Wandered.
+b|a ruinous monastery|It's a place where monks used to live. King Henry the Eighth had shut them all down, so there was one of these ruins near every English town. There weren't any in old Rome.
+o|made unto|Went toward.
+o|controll’d|Told off.
+o|discourse|Talk.
+o|dam|Mother.
+o|hue|Color.
+o|bewray|Give away.
+o|brat|Child.
+o|beget|Have, give life to.
+o|rates|Scolds.
+w|Will hold thee dearly|He got caught because the baby cried, and he stopped to talk to it. He'd have gotten away by himself.
+o|Surprised|Caught.
+o|incarnate|In the flesh.
+o|wall-eyed|With glaring white eyes.
+o|fiend-like|Like a devil's.
+o|halter|Rope.
+o|bastardy|Being born outside marriage.
+o|sprawl|Kick about.
+o|vex|Torture.
+o|withal|With.
+w|First hang the child|This is the good side. He's the one that we want to win. And he'd like the father to watch a baby hang. "First kill the son, in front of the parent." It's what he did to Tamora, on the first day.
+?|How did Aaron get caught?|He'd gotten clean away. Then the baby cried. He could've left it. He was telling it to be quiet, and calling it names, and telling it that it could've been an emperor. A soldier was looking at the old building, and he heard him.
+@ 10-15
+> Aaron: Lucius, save the child, and take it from me to the empress. If you do that, I'll tell you amazing things, that it'll do you a lot of good to hear. If you won't, then whatever happens, happens. I won't say any more, except "Revenge rot you all!"
+> Lucius: Go on. And if I like what you say, your child will live, and I'll see that it's fed.
+> Aaron: If you like it! Why, I promise you, Lucius, it'll torture your soul to hear what I've got to say. Because I'll have to talk about murders, and rapes, and massacres, things that were done in black night, horrible deeds, wicked plots, treason, and crimes that are pitiful to hear about, and were even more pitiful when they were done. And all of this will be buried when I die, unless you swear to me that my child will live.
+> Lucius: Say what's on your mind. I tell you, your child will live.
+> Aaron: Swear that he will, and then I'll begin.
+> Lucius: Who should I swear by? You don't believe in any god. If that's so, how can you believe an oath?
+o|befall|Happen.
+o|Say on: an if|Go on, and if.
+o|nourish’d|Fed.
+o|abominable|Horrible.
+o|Complots|Plots.
+o|Ruthful|Sad.
+o|piteously|In a way that ought to make people feel pity.
+@ 16-19
+> Aaron: What if I don't? And it's true, I don't. But I know that you're religious, and that you've got a thing inside you called a conscience, with twenty church tricks and ceremonies, that I've seen you being careful about. So that's why I'm asking for your oath. Because I know that an idiot thinks that his toy stick's a god, and he keeps the oath that he swears by that god, and so that's the one that I'll make him swear by. So you're going to swear by that same god, whatever god it is, that you love, and look up to, to save my boy, and feed him, and bring him up. Or else I won't tell you anything.
+> Lucius: I swear to you by my god that I will.
+> Aaron: First, you ought to know that I'm his father, and the empress is his mother.
+> Lucius: Oh, what a greedy, filthy woman!
+o|popish|Catholic. It was an insult in Shakespeare's England. There were no popes in this Rome yet.
+o|urge|Press for.
+o|bauble|Fool's stick, with a carved head on it.
+o|hast in reverence|Look up to.
+o|discover nought|Tell nothing.
+o|insatiate|Never satisfied.
+o|luxurious|Full of lust.
+?|Why does he trust Lucius's promise?|He doesn't believe in anything himself. He thinks that a conscience is something that other people have got, like a cough. But he's noticed that they can't get rid of it. So he uses it. It's a clever bit of thinking, and it's the only time in the play that he needs somebody else to be good.
+@ 20-24
+> Aaron: Oh, come on, Lucius, that was an act of kindness, next to what you're going to hear from me in a minute. It was her two sons who murdered Bassianus. They cut out your sister's tongue, and raped her, and cut off her hands, and trimmed her, the way you saw.
+> Lucius: Oh, you disgusting criminal! You call that trimming?
+> Aaron: Why, she was washed, and cut, and trimmed, and it was a trim bit of fun for the ones who did it.
+> Lucius: Oh, savage, beastly criminals, like you!
+> Aaron: Yes, I was the teacher who taught them. They got that lust from their mother, that's as sure as the best card in the game. That bloody mind, I think, they learned from me, and I'm as good a dog as ever went for the bull's head. Well, let what I've done show you what I'm worth. I led your brothers to that sly hole where Bassianus's dead body was lying. I wrote the letter that your father found, and I hid the gold that the letter talked about, and I was in it with the queen and her two sons. And what's been done, that you've got a reason to be sorry for, that I didn't have a wicked hand in? I played the trick to get your father's hand, and when I'd got it, I went off by myself, and I laughed so hard that it almost broke my heart. I looked through a crack in the wall when he got his two sons' heads in return for his hand. I watched his tears, and I laughed so much that both my eyes were as wet as his. And when I told the empress about this fun, she almost fainted, my story pleased her so much, and for my news she gave me twenty kisses.
+o|anon|Soon.
+j|trimm’d her|He's talking like a barber, about something so horrible that it's hard to read. He's doing it to hurt her brother.
+o|detestable|Hateful.
+o|codding|Full of lust.
+o|the set|The game of cards.
+b|fought at head|Dogs were set on a bull, for people to watch. The bravest ones went for its head.
+o|train’d|Led.
+o|guileful|Sly.
+o|rue|Be sorry for.
+o|cheater|There were officers called "escheaters", who took dead people's land for the king. He means a cheat too.
+o|pry’d me|Peeped.
+o|crevice|Crack.
+o|swooned|Fainted.
+o|tidings|News.
+?|What do we find out?|All of it, in one go. Who killed Bassianus, who hurt Lavinia, who wrote the letter, who hid the gold, who tricked Titus out of his hand. We knew it already. Lucius didn't. Watch his face, if you see it played.
+@ 25-31
+> First Goth: What, can you say all this, and never blush?
+> Aaron: Yes, like a black dog, as the saying goes.
+> Lucius: Aren't you sorry for these horrible things that you've done?
+> Aaron: Yes, sorry that I haven't done a thousand more. Even now I curse the day, though I don't think there are many days that my curse would fit, when I didn't do something really bad. Like killing a man, or planning how he'd die. Raping a girl, or plotting how to do it. Accusing some innocent person, and lying under oath. Making two friends hate each other to death. Making poor men's cattle break their necks. Setting fire to barns and haystacks in the night, and telling the owners to put them out with their tears. I've often dug dead men up out of their graves, and stood them up at their dear friends' doors, just when they'd almost forgotten how sad they were. And on their skins, like you would on the bark of a tree, I've carved with my knife, in Roman letters, "Don't let your sadness die, though I'm dead." Oh, I've done a thousand terrible things, as happily as somebody would kill a fly, and nothing really makes me sad, except that I can't do ten thousand more.
+> Lucius: Bring the devil down. He mustn't die a death as sweet as being hanged right now.
+> Aaron: If there are devils, I wish that I was one, and that I lived and burned in fire that never goes out, so that I could have your company in hell, just to torture you with my bitter tongue!
+> Lucius: Men, stop up his mouth, and don't let him speak any more.
+j|like a black dog|"To blush like a black dog" was a saying. It meant that you didn't blush at all.
+o|heinous|Horrible.
+o|compass|Range.
+o|notorious ill|Famous bad thing.
+o|devise|Plan.
+o|Ravish|Rape.
+o|forswear|Lie under oath.
+o|enmity|Hate.
+o|quench|Put out.
+j|with their tears|He's said the same kind of thing about Titus. Other people's tears are what he likes best.
+o|digg’d|Dug.
+o|bark|Skin of a tree.
+w|as one would kill a fly|Titus's family has got a story about a fly too.
+o|presently|Right now.
+o|everlasting|Never ending.
+?|Did he really do all that?|unsure Perhaps he did. But listen to it. Haystacks, and broken-necked cows, and dead men propped up at the door. It's like a list of every bad thing that anybody ever blamed on somebody in the night. He's got a rope round his neck, and they've all told him that he's a devil. So he's giving them one, and he's enjoying himself. He's already gotten what he wanted.
+@ 32-39
+> A Goth comes in.
+> Third Goth: My lord, there's a messenger from Rome, who wants to be let in to see you.
+> Lucius: Let him come near.
+> Aemilius comes in.
+> Lucius: Welcome, Aemilius. What's the news from Rome?
+> Aemilius: Lord Lucius, and you princes of the Goths, the Roman emperor sends you all his greetings by me. And because he understands that you're ready for war, he's asking for a talk at your father's house. He wants you to ask for your hostages, and they'll be handed over right away.
+> First Goth: What does our general say?
+> Lucius: Aemilius, let the emperor give his hostages to my father, and my uncle Marcus, and we'll come. March away. (They go.)
+o|craves a parley|Asks for a talk.
+o|Willing|Asking.
+o|pledges|Hostages.
+EXPLAIN|A Goth finds Aaron hiding in a ruin, with his baby. Lucius wants to hang both of them. Aaron says that he'll tell him everything, if he promises to save the boy. So Lucius promises. Then Aaron tells him about all of it, and he's proud of it. He's only sorry that he didn't do more. The emperor sends a message, asking for a meeting at Titus's house.
+== 5.2
+WHERE|d|Rome. Before Titus’s house.
+WHO|Tamora and her two sons, dressed up. Then Titus, at a window.
+WANT|Tamora thinks that he's mad. She's going to use it.
+BEFORE|She promised the emperor that she'd get Titus to call off his son.
+@ 0-5
+> Tamora, Demetrius and Chiron come in, in disguise.
+> Tamora: So, in these strange and gloomy clothes, I'll meet Andronicus, and say that I'm Revenge, sent up from below to join him, and put right the terrible wrongs that he's been done. Knock at his study. They say that he stays there, chewing over strange plans for some awful revenge. Tell him that Revenge has come to join him, and destroy his enemies. (They knock.)
+> Titus comes in above, at a window.
+> Titus: Who's bothering me when I'm thinking? Is this your trick, to make me open the door, so that my sad plans can fly away, and all my study's for nothing? You're wrong. Because look here, I've written down in lines of blood what I mean to do. And what's written is going to be done.
+> Tamora: Titus, I've come to talk to you.
+> Titus: No, not a word. How can I give a good speech, when I haven't got a hand to move around with it? You've got the better of me there. So don't say any more.
+o|habiliment|Clothes.
+o|encounter with|Meet.
+o|heinous|Horrible.
+o|keeps|Stays.
+o|ruminate|Chew over.
+o|confusion|Ruin.
+o|molest|Bother.
+o|contemplation|Thinking.
+o|ope|Open.
+o|decrees|Plans, orders.
+b|in bloody lines|He's written it in his own blood.
+o|executed|Done.
+o|grace|Give style to.
+j|Wanting a hand to give it action|Speakers used their hands a lot. He's only got one, and she knows why.
+o|odds|Advantage.
+?|What's she thinking of?|She's going to dress up as Revenge, and he's going to believe it, because he's crazy. It's a mad plan, and she's supposed to be the sane one. She's won everything so far, and it's made her careless. She's forgotten that he used to win wars.
+@ 6-10
+> Tamora: If you knew who I was, you'd talk to me.
+> Titus: I'm not mad. I know you well enough. Let this poor stump tell you, let these red lines tell you, and these ditches that sadness and worry have made in my face. Let the tiring day and the heavy night tell you, let all sadness tell you, that I know you very well, you're our proud empress, mighty Tamora. Haven't you come for my other hand?
+> Tamora: You should know, you sad man, that I'm not Tamora. She's your enemy, and I'm your friend. I'm Revenge, and I've been sent from the kingdom of hell to give your mind some peace from the vulture that's gnawing at it, by doing terrible things to your enemies. Come down, and welcome me up into the light of this world. Talk to me about murder, and death. There isn't a hollow cave, or a hiding place, or any huge dark place, or misty valley, where bloody murder or hateful rape can lie down in fear, where I won't find them. And I'll tell them my terrible name in their ears, Revenge, and it makes the filthy criminal shake.
+> Titus: Are you Revenge? And have you been sent to me, to torture my enemies?
+> Tamora: I am. So come down, and welcome me.
+o|crimson|Red.
+o|trenches|Deep lines, like ditches.
+w|I know thee well|He's told her straight out. She doesn't believe him. Mad people don't know what they're saying.
+o|infernal|From hell.
+o|gnawing|Chewing.
+o|vulture|Bird that eats dead things.
+o|wreakful|Revenging.
+o|Confer|Talk.
+o|obscurity|Dark place.
+o|couch|Lie hidden.
+?|Why doesn't it work?|She's got the costume, and the voice, and the boys. She's a good actress. But he looked at her for one second, and he said who she was. She doesn't think that he can have meant it. She only sees a mad old man. It's what they all saw, when they walked past him in the road.
+@ 11-15
+> Titus: Do something for me, before I come to you. Look, there by your side, Rape and Murder are standing. Now give me some proof that you're Revenge. Stab them, or tear them to bits on your chariot's wheels. And then I'll come and be your driver, and whirl along with you around the world. Get yourself two fine horses, as black as jet, to pull your chariot of revenge away fast, and find murderers in their guilty caves. And when your chariot's loaded up with their heads, I'll get down, and I'll trot along by the wheel like a servant on foot, all day long, from when the sun comes up in the east till he goes right down into the sea. And I'll do this heavy job day after day, as long as you destroy Rape and Murder there.
+> Tamora: These are my helpers, and they've come with me.
+> Titus: Are these your helpers? What are they called?
+> Tamora: Rape and Murder. They're called that because they take revenge on that kind of man.
+> Titus: Good Lord, how like the empress's sons they are! And you're like the empress! But we people of this world have got poor, mad eyes that make mistakes. Oh, sweet Revenge, now I'm coming to you. And if a hug from one arm's enough for you, I'll give you one right away. (He goes from the window.)
+o|Lo|Look.
+o|surance|Proof.
+j|Stab them|She's brought two helpers. He says that they look like Rape and Murder, and she ought to kill them. It's a good idea.
+o|palfreys|Horses.
+o|jet|Shiny black stone.
+o|hale|Pull.
+o|car is loaden|Chariot is loaded.
+o|servile|Like a slave.
+b|Hyperion’s rising|The sun coming up. Hyperion was the sun god.
+o|Rapine|Rape.
+o|ministers|Helpers.
+w|Good Lord, how like|He's having fun now. He keeps on saying it, right to their faces, and they keep on not hearing.
+o|worldly|Of this world.
+@ 16-18
+> Tamora: Agreeing with him like this suits his madness. Whatever I make up to feed his sick mind, you back it up, and keep it going when you talk, because now he really believes that I'm Revenge. And since he'll believe anything in this mad state, I'll make him send for his son Lucius. And while I keep him busy at a feast, I'll find some clever way, on the spot, to break up the silly Goths, and scatter them, or at least make them his enemies. Look, here he comes, and I'll have to keep playing my part.
+> Titus comes in below.
+> Titus: I've been lonely for a long time, and all because I wanted you. Welcome, terrible Fury, to my sad house. Rape and Murder, you're welcome too. How like the empress and her sons you are! You'd be perfect, if you only had a Moor. Couldn't the whole of hell find you a devil like that? Because I know very well that the empress never goes anywhere without a Moor along with her. And if you wanted to look exactly like our queen, you really ought to have a devil like that. But welcome, just as you are. What shall we do?
+o|closing|Agreeing.
+o|lunacy|Madness.
+o|forge|Make up.
+o|uphold|Back up.
+o|credulous|Ready to believe anything.
+o|practise out of hand|Trick, made up on the spot.
+o|ply my theme|Keep playing my part.
+o|forlorn|Lonely.
+b|dread Fury|The Furies were three goddesses with snakes for hair. They came after people who'd done murder.
+o|fitted|Dressed, supplied.
+o|afford|Give.
+o|wot|Know.
+o|wags|Moves.
+j|had you but a Moor|"You've got it just right. You only need the boyfriend." He's asking where Aaron is, too. She'd like to know that herself.
+o|convenient|Right.
+@ 19-23
+> Tamora: What would you like us to do, Andronicus?
+> Demetrius: Show me a murderer, and I'll deal with him.
+> Chiron: Show me a criminal who's done a rape, and I've been sent to take revenge on him.
+> Tamora: Show me a thousand people who've done you wrong, and I'll take revenge on all of them.
+> Titus: Look around the wicked streets of Rome, and when you find a man who's like you, good Murder, stab him. He's a murderer. You go with him, and when you happen to find another man who's like you, good Rape, stab him. He's a rapist. You go with them, and in the emperor's court there's a queen, with a Moor to wait on her. You'll easily know her, because she's just your size, and she looks like you from top to bottom. Please, give them some violent death. They've been violent to me and mine.
+o|hap|Luck.
+o|ravisher|Rapist.
+o|proportion|Shape.
+o|up and down|From top to bottom.
+@ 24-28
+> Tamora: You've taught us well. We'll do it. But, good Andronicus, would you please send for Lucius, your brave, brave son, who's leading an army of fighting Goths toward Rome, and tell him to come and have a feast at your house? When he's here, right at your solemn feast, I'll bring in the empress and her sons, and the emperor himself, and all your enemies, and they'll bend and kneel and beg you for mercy, and you'll let out all your heart's anger on them. What does Andronicus say to this plan?
+> Titus: Marcus, my brother! It's sad Titus calling.
+> Marcus comes in.
+> Titus: Gentle Marcus, go to your nephew Lucius. Ask for him among the Goths. Tell him to come to me, and bring some of the most important princes of the Goths with him. Tell him to let his soldiers camp where they are. Tell him that the emperor's having a feast at my house, and so is the empress, and he'll have a feast with them. Do this because you love me, and he should too, if he cares about his old father's life.
+> Marcus: I'll do it, and I'll soon be back. (He goes.)
+o|lesson’d|Taught.
+o|thrice-valiant|Very brave.
+o|device|Plan.
+o|repair|Come.
+o|chiefest|Most important.
+o|encamp|Camp.
+?|Whose plan is it now?|She thinks that it's hers. She wants a feast at his house, with Lucius there. He couldn't have asked for anything better. She's putting herself, and her husband, and her sons, all in one room, with all of his friends, and she's going to sit down and eat what she's given.
+@ 29-35
+> Tamora: Now I'll go off and see to your business, and take my helpers along with me.
+> Titus: No, no, let Rape and Murder stay with me. Or else I'll call my brother back, and I won't have any revenge except for Lucius.
+> Tamora: (Quietly, to her sons) What do you say, boys? Will you stay with him, while I go and tell my lord the emperor how well I've run this joke that we planned? Go along with his mood, be smooth, and speak nicely to him, and wait with him till I come back.
+> Titus: (To himself) I know all of them, though they think that I'm mad, and I'll beat them at their own tricks, a pair of cursed dogs from hell, and their mother!
+> Demetrius: Madam, go whenever you like. Leave us here.
+> Tamora: Goodbye, Andronicus. Now Revenge is going to lay a plot to trap your enemies.
+> Titus: I know you are. And, sweet Revenge, goodbye. (Tamora goes.)
+o|cleave|Stick.
+o|bide|Stay.
+o|humour|Mood.
+o|fair|Nicely.
+o|tarry|Wait.
+o|o’erreach|Beat, outwit.
+o|complot|Plot.
+?|How long has he been pretending?|He tells us here. "I know them all, though they think that I'm mad." It might be since this morning. It might be since the arrows. Some actors play him as really mad, on and off, and some play him as quite sane all along. The words will let you do either.
+@ 36-42
+> Chiron: Tell us, old man, what work have you got for us?
+> Titus: Oh, I've got plenty of work for you to do. Publius, come here! Caius, and Valentine!
+> Publius and the others come in.
+> Publius: What do you want?
+> Titus: Do you know these two?
+> Publius: They're the empress's sons, I think, Chiron and Demetrius.
+> Titus: No, Publius, no! You've got it all wrong. One of them's Murder, and the other one's called Rape. So tie them up, gentle Publius. Caius and Valentine, grab hold of them. You've often heard me wish for an hour like this, and now I've found it. So tie them up well, and stop their mouths if they start to shout. (He goes. Publius and the others take hold of Chiron and Demetrius.)
+o|deceived|Mistaken.
+w|therefore bind them|You can tell that he's not mad now. It's all short words.
+@ 43-46:18
+> Chiron: You crooks, stop! We're the empress's sons.
+> Publius: And that's why we're doing what we've been told. Stop up their mouths, and don't let them speak a word. Is he tied up tight? See that you tie them fast.
+> Titus comes back, with a knife, and Lavinia's with him, holding a bowl.
+> Titus: Come on, Lavinia, come on. Look, your enemies are tied up. Men, stop their mouths. Don't let them speak to me, but let them hear the terrible words that I've got to say. Oh, you criminals, Chiron and Demetrius! Here's the spring of clean water that you dirtied with mud, this lovely summer that you mixed with your winter. You killed her husband, and for that filthy crime two of her brothers were sentenced to death. My hand was cut off, and it was made into a funny joke. Both her sweet hands, and her tongue, and something that was dearer to her than hands or tongue, her spotless body, you took by force, you inhuman traitors. What would you say, if I let you speak? You criminals, you'd be too ashamed to beg for mercy. Listen, you wretches, to how I'm going to make you suffer. I've still got this one hand left, to cut your throats, while Lavinia holds the bowl between her stumps to catch your guilty blood. You know that your mother's going to have a feast with me,
+o|forbear|Stop.
+w|therefore do we what we are commanded|"We're the empress's sons!" "Yes. That's why."
+o|goodly|Lovely.
+o|dear|Precious.
+o|chastity|Being pure.
+o|constrain’d|Took by force.
+w|What would you say, if I should let you speak|They cut out her tongue so that she couldn't say what they did. Now they're the ones who can't talk.
+o|martyr|Hurt horribly, torture.
+@ 46:19-46:39
+> Titus: and she calls herself Revenge, and thinks that I'm mad. Listen, you criminals! I'm going to grind your bones to dust, and I'll make a pastry with it, and with your blood, and I'll shape the pastry into a pie crust, and I'll make two pies out of your shameful heads. And I'll tell that whore, your unholy mother, to swallow her own children, like the earth does. This is the feast that I've invited her to, and this is the dinner that she's going to stuff herself with. Because you treated my daughter worse than Philomela, and I'm going to have a worse revenge than Procne did. And now get your throats ready. Lavinia, come on, (he cuts their throats) catch the blood. And when they're dead, let me go and grind their bones to a fine powder, and mix it with this hateful liquid, and have their filthy heads baked in that pastry. Come on, come on, everybody be busy, and help to make this feast. I hope that it'll turn out crueler, and bloodier, than the Centaurs' feast. So, now bring them in, because I'm going to be the cook, and see that they're ready by the time their mother comes. (They go, carrying the bodies.)
+o|paste|Pastry.
+o|coffin|A pie crust. That was the ordinary word for it. It meant the other thing too.
+o|pasties|Meat pies.
+o|strumpet|Whore.
+o|unhallow’d|Unholy.
+o|increase|Children.
+o|surfeit|Eat till you're sick.
+b|worse than Progne|She was Philomela's sister. When she found out, she killed her own son, and cooked him, and gave him to his father to eat. So the book hasn't finished yet. They'd read the first half.
+o|temper|Mix.
+o|officious|Busy.
+b|the Centaurs’ feast|Centaurs were half man, and half horse. They got drunk at a wedding, and attacked the bride, and there was a terrible fight.
+o|’gainst|By the time.
+?|Are we glad?|You may be. The people who first watched it probably cheered. It's what they did to her, and worse, and she's holding the bowl. But he's cutting the throats of two men who are tied up, and he's planning to feed them to their mother. He's calm, and he's got a recipe. If you met him now, without the rest of the story, who would you say was the monster?
+EXPLAIN|Tamora comes to Titus's door, dressed up as Revenge, with her sons as Rape and Murder. She thinks that he's mad, and that he'll believe her. He plays along. He agrees to have a feast, and to send for Lucius. She leaves her sons with him. Then he has them tied up, and he tells them what he's going to do. He cuts their throats, while Lavinia holds the bowl. He's going to bake them in a pie.
+== 5.3
+WHERE|d|Court of Titus’s house. A banquet set out.
+WHO|Everybody. Titus is dressed as a cook.
+WANT|The emperor's come to make peace. Titus has come to finish it.
+BEFORE|Tamora can't think where her sons have gotten to.
+@ 0-5
+> Lucius, Marcus and some Goths come in. Aaron's with them, and he's their prisoner.
+> Lucius: Uncle Marcus, since it's what my father wants, that I come back to Rome, I'm happy to.
+> First Goth: And we're happy if you are, whatever happens.
+> Lucius: Good uncle, you take in this savage Moor, this hungry tiger, this cursed devil. Don't let him have any food, and chain him up, till he's brought in front of the empress, to be a witness to the filthy things that she's done. And see that we've got plenty of friends hidden near by. I'm afraid that the emperor doesn't mean us any good.
+> Aaron: Some devil whisper curses in my ear, and help me, so that my tongue can spit out the poison and hate in my swelling heart!
+> Lucius: Get away, you inhuman dog! You unholy slave! Men, help our uncle to take him in. (Some Goths go, with Aaron. Trumpets.) The trumpets show that the emperor's near.
+o|mind|Wish.
+o|ravenous|Hungry.
+o|sustenance|Food.
+o|fetter|Chain.
+o|testimony|Proof.
+o|ambush|Men hiding, ready to attack.
+o|venomous malice|Poisonous hate.
+o|unhallow’d|Unholy.
+?|Who's coming to dinner?|Lucius, who's got an army. The emperor, who's afraid of him. Tamora, who thinks that she's running it. Lavinia, in a veil. And Titus is in the kitchen. Everybody's there who's still alive.
+@ 6-15
+> Saturninus and Tamora come in, with Aemilius, tribunes, senators, and others.
+> Saturninus: What, has the sky got more than one sun?
+> Lucius: What good does it do you to call yourself a sun?
+> Marcus: Emperor of Rome, and nephew, stop your arguing. These quarrels have got to be talked over quietly. The feast's ready. Titus has taken a lot of trouble over it, and he means it to end honorably, for peace, and love, and friendship, and the good of Rome. So please come near, and take your places.
+> Saturninus: Marcus, we will. (Music. They all sit down at the table.)
+> Titus comes in, dressed like a cook. With him are Lavinia, with a veil on, young Lucius, and others. Titus puts the dishes on the table.
+> Titus: Welcome, my gracious lord. Welcome, great queen. Welcome, you fighting Goths. Welcome, Lucius. And welcome, everybody. Though the food's poor, it'll fill your stomachs. Please, eat some.
+> Saturninus: Why are you dressed like that, Andronicus?
+> Titus: Because I wanted to be sure that everything was right for your highness, and your empress.
+> Tamora: We're grateful to you, good Andronicus.
+o|firmament|Sky.
+j|more suns than one|There can only be one emperor. Lucius has walked in as if there were two.
+o|boots|Helps.
+o|parle|Talk.
+o|careful|Full of care. He's taken trouble, and he's had trouble.
+o|ordain’d|Planned.
+o|league|Friendship.
+o|dread|Feared and respected.
+j|although the cheer be poor|"Cheer" is food and drink. All good hosts say it. He's dressed as the cook, and he's put it on the table himself.
+o|attired|Dressed.
+o|beholding|Grateful.
+@ 16-21
+> Titus: If your highness knew what's in my heart, you would be. My lord the emperor, settle this for me. When Virginius killed his daughter, in a hurry, with his own right hand, because she'd been raped, and shamed, and spoiled, was that well done?
+> Saturninus: It was, Andronicus.
+> Titus: What's your reason, mighty lord?
+> Saturninus: Because the girl shouldn't live on after her shame, and keep making him sad all over again by being there.
+> Titus: That's a mighty reason, and a strong one, and it does the job. It's a pattern, and an example, and a living order for me, the most miserable man there is, to do the same. Die, die, Lavinia, and your shame with you. (He kills Lavinia.) And with your shame, let your father's sadness die!
+> Saturninus: What have you done, you unnatural, cruel man?
+o|resolve|Answer.
+b|Virginius|A Roman father in an old story. A wicked judge wanted his daughter, so he killed her himself, to keep her safe from him. Shakespeare says that she'd been raped already. Some versions of the story do say that.
+o|enforced|Raped.
+o|deflower’d|Spoiled.
+o|survive|Live on after.
+o|effectual|That works.
+o|precedent|Example.
+o|warrant|Permission.
+w|Die, die, Lavinia|She had no idea that it was coming. Or perhaps she did. She's got a veil on, and she can't speak, and nobody asks her.
+?|Why does he kill her?|He says that it's to end her shame. But she hasn't done anything to be ashamed of. The emperor gives the real reason, without meaning to. It's so that he won't have to look at her, and be sad any more. In the first scene he killed a son for his honor, and now he's killed a daughter for it. He's learned so much, and he hasn't learned that. It's meant to be hard to forgive.
+@ 22-28
+> Titus: I've killed the girl who made me cry till I was blind. I'm as sad as Virginius was, and I've got a thousand times more reason than he had to do this terrible thing. And now it's done.
+> Saturninus: What, was she raped? Tell me who did it.
+> Titus: Would you like to eat? Would your highness like to have some food?
+> Tamora: Why have you killed your only daughter like this?
+> Titus: It wasn't me. It was Chiron and Demetrius. They raped her, and cut out her tongue. And it was them, it was them, that did her all this wrong.
+> Saturninus: Go and get them, right now, and bring them here to us.
+> Titus: Why, they're both there, baked in that pie. Their mother's been enjoying it, and eating the flesh that she gave birth to herself. It's true, it's true. My knife's sharp point can tell you. (He kills Tamora.)
+o|outrage|Violent act.
+w|Will’t please you eat|It rhymes, and he's being so polite. They're asking him about a murder, and he's worried that the food's getting cold.
+o|presently|Right away.
+o|daintily|With enjoyment, like a delicious thing.
+o|bred|Given birth to.
+@ 29-31:9
+> Saturninus: Die, you crazy wretch, for this cursed deed! (He kills Titus.)
+> Lucius: Can a son's eye watch his father bleed? There's payment for payment, and death for a deadly deed! (He kills Saturninus. There's a great uproar. Lucius, Marcus and some others go up to the balcony.)
+> Marcus: You sad-faced men, people and sons of Rome, this uproar's split you up like a flock of birds that's scattered by the wind and by wild storms. Oh, let me teach you how to tie this scattered corn up again into one bundle, and join these broken arms and legs again into one body. Or else Rome will be her own poison, and the city that mighty kingdoms bow down to, like a lonely, desperate castaway, will shamefully put herself to death.
+o|frantic|Mad.
+o|meed|Payment.
+o|sever’d|Split up.
+o|fowl|Birds.
+o|tempestuous gusts|Stormy winds.
+o|knit|Join.
+o|mutual|Shared.
+o|sheaf|Bundle of corn.
+o|bane|Poison.
+o|court’sy|Bow.
+?|Does Tamora say anything?|No. She's just been told what was in the pie. She doesn't get one word, or one second. He kills her on the same breath. She's had something clever to say all the way through, and it's the last thing that he takes from her.
+?|How fast is it?|Count the lines. Lavinia, Tamora, Titus, Saturninus, all in about twenty five lines, and three of them in five. Nobody makes a dying speech. Each of them gets one line, and it rhymes, like a door shutting. After five acts of waiting, it's over before you've put your fork down.
+@ 31:10-31:28
+> Marcus: But if my white hair, and my cracked old skin, which are good signs that I've seen a lot, can't get you to listen to my words, (to Lucius) then you speak, dear friend of Rome, like our ancestor did once, when with his serious voice he told Dido, who was sick with love, and was listening sadly, the story of that awful burning night, when the tricky Greeks took King Priam's Troy by surprise. Tell us what Sinon's put a spell on our ears, or who's brought in the deadly machine that's given our Troy, our Rome, this wound from inside. My heart isn't made of flint, or steel, and I can't say all our bitter sadness out loud, because floods of tears will drown my speech, and break off my words, just at the time when they ought to make you listen to me the most, and give me your kind pity. Here's a captain. Let him tell the story. Your hearts will beat hard, and cry, to hear him speak.
+o|frosty signs|White hairs.
+o|chaps|Cracks, wrinkles.
+o|induce|Get.
+o|attend|Listen to.
+b|our ancestor|Aeneas. He got away from Troy when it burned, and his family started Rome. He told the whole story to Queen Dido.
+o|baleful|Awful.
+o|subtle|Tricky.
+b|Sinon|The Greek who lied to the people of Troy, and got them to take in the wooden horse. It was full of soldiers.
+o|fatal engine|The horse. He means Tamora, and Aaron. Rome brought them in by the front gate, with a parade.
+o|compact|Made.
+o|oratory|Speech.
+o|utterance|Speaking.
+o|commiseration|Pity.
+o|throb|Beat hard.
+@ 32
+> Lucius: Then, noble listeners, I want you to know that cursed Chiron and Demetrius were the ones who murdered our emperor's brother, and they were the ones who raped our sister. Our brothers had their heads cut off for those men's cruel crimes. Our father's tears were scorned, and he was cheated out of that loyal hand that fought to the end for Rome, and sent her enemies to their graves. Last of all, I was cruelly banished myself. The gates were shut on me, and I was turned out, crying, to beg for help from Rome's enemies. And they drowned their hate in my honest tears, and opened their arms to hug me as a friend. I want you to know that I'm the man who was thrown out, and I kept Rome safe with my own blood. I turned the enemy's sword away from her heart, and put the steel into my own daring body. Oh, you know that I'm no show-off, not me. My scars can tell you, though they can't talk, that what I say is fair, and full of truth. But wait! I think I'm wandering too far off, going on about my praises, that aren't worth anything. Oh, forgive me. Because when there aren't any friends around, men have to praise themselves.
+o|auditory|Listeners.
+o|fell|Cruel.
+o|cozen’d|Cheated.
+o|enmity|Hate.
+o|oped|Opened.
+o|turned forth|Man who was thrown out.
+o|Sheathing|Putting in, like a sword in its case.
+o|adventurous|Daring.
+o|vaunter|Show-off.
+o|digress|Wander off the point.
+o|Citing|Going on about.
+j|when no friends are by, men praise themselves|It was a saying. "I'd never boast." He's just been boasting for five lines.
+@ 33
+> Marcus: Now it's my turn to speak. Look at this child. (He points at the baby, in a servant's arms.) Tamora gave birth to him. He's the child of a godless Moor, who was the chief designer and plotter of these sad things. The criminal's alive in Titus's house, just as he is, to tell you that this is true. Now you be the judge of what reasons Titus had to take revenge for these wrongs, that nobody can speak of, that nobody could be patient with, more than any living man could stand. Now you've heard the truth, what do you say, Romans? If we've done anything wrong, show us what it is. And from this place where you can see us now, the poor few who are left of the Andronicus family will throw ourselves down head first, hand in hand, and beat out our brains on the rough stones, and bring our whole family to an end together. Speak, Romans, speak. And if you say that we should, look, hand in hand, Lucius and I will fall.
+o|issue|Child.
+o|irreligious|With no religion.
+o|architect|Designer.
+b|as he is|The oldest copies say "And as he is". Lots of books change it to "Damn'd as he is".
+o|unspeakable|Too bad to say.
+o|aught amiss|Anything wrong.
+o|remainder|The ones who are left.
+o|headlong|Head first.
+o|ragged|Rough.
+o|closure|End.
+?|What about the baby?|He's here. A servant's holding him up, to show everybody. Marcus calls him the child of a godless Moor. Nobody asks what they're going to do with him. In some versions Lucius keeps his promise, and in some of them he doesn't. Shakespeare left it open.
+?|Would they really have jumped?|unsure Perhaps. It's a very good way to ask for a vote. He's a politician, and he's been telling Titus to be careful all through the play. He doesn't mention the pie, or who killed Lavinia. He leaves that out. He's telling Rome a story, and it's nearly all true.
+@ 34-38
+> Aemilius: Come on, come on, you honored man of Rome, and bring our emperor gently by the hand, Lucius our emperor. Because I know very well that everybody's calling out for it.
+> All: Lucius, hurrah, Rome's royal emperor!
+> Marcus: (To the servants) Go, go into old Titus's sad house, and drag that unbelieving Moor here, to be sentenced to some terrible, bloody death, as a punishment for his most wicked life. (The servants go.)
+> Lucius, Marcus and the others come down.
+> All: Lucius, hurrah, Rome's gracious ruler!
+o|reverend|Honored, old.
+o|common voice|Everybody.
+o|hale|Drag.
+o|misbelieving|With the wrong religion.
+o|adjudged|Sentenced to.
+o|direful|Terrible.
+@ 39-42
+> Lucius: Thank you, gentle Romans. I hope that I can rule in a way that heals Rome's hurts, and wipes away her sadness! But, gentle people, give me some room for a while, because nature's got a hard job for me. All of you stand back. But, uncle, come near, and cry the tears that we owe over this body. Oh, take this warm kiss on your pale cold lips, (he kisses Titus) and these sad drops on your blood-stained face, the last true duties of your noble son!
+> Marcus: Tear for tear, and loving kiss for kiss, your brother Marcus gives you on your lips. Oh, if the number of these that I ought to pay was past counting, and never came to an end, I'd still pay them!
+> Lucius: Come here, boy. Come on, come on, and learn from us how to melt in showers of tears. Your grandfather loved you very much. Many times he danced you on his knee, and sang you to sleep, with his loving chest for your pillow. He told you lots of stories that were right for when you were little. So for that, like a loving child, shed a few small drops from your young eyes, because kind nature asks you to. Friends ought to keep friends company when they're sad. Say goodbye to him, and send him to his grave. Do him that kindness, and say your goodbyes.
+> Young Lucius: Oh, grandfather, grandfather! With all my heart I wish that I was dead, if you'd be alive again! Oh, Lord, I can't speak to him for crying. My tears will choke me if I open my mouth.
+o|give me aim awhile|Give me room for a minute.
+o|aloof|Back.
+o|obsequious|Right for a funeral.
+o|trunk|Body.
+o|tenders|Gives.
+o|sum|Total.
+o|grandsire|Grandfather.
+w|Many a time he danced thee on his knee|We've never seen him do that. We've only seen the general. It's good to know that there was somebody else in there.
+o|Meet|Right.
+o|infancy|Being very young.
+o|associate|Keep company with.
+@ 43-46
+> The servants come back, with Aaron.
+> Aemilius: You sad family of Andronicus, stop being sad now. Give your sentence on this hateful wretch, who started all of these terrible things.
+> Lucius: Put him in the earth up to his chest, and starve him. Let him stand there, and rage, and cry for food. If anybody helps him, or feels sorry for him, he dies for it. This is our sentence. Some of you stay and see him fixed in the earth.
+> Aaron: Oh, why should anger be silent, and fury be dumb? I'm no baby, not me, to be sorry, with cringing prayers, for the evil that I've done. I'd do ten thousand worse things than I've ever done, if I could have what I wanted. If I ever did one good deed in all my life, I'm sorry for it from the bottom of my soul.
+o|execrable|Hateful.
+o|breeder|Starter.
+o|dire|Terrible.
+o|famish|Starve.
+o|rave|Rage.
+o|relieves|Helps.
+o|doom|Sentence.
+w|If one good deed in all my life I did|He did do one. He saved his son, and it's the reason that he got caught. We never find out if he's sorry for that. They've got the baby on the stage with them, and nobody says what's going to happen to him. Lucius did promise.
+?|Is that justice?|It's a new way to kill somebody, and he's made it up specially. And if anybody's kind to him, they'll be killed for it. He hasn't been emperor for five minutes, and his first law is that you mustn't feel sorry for somebody.
+@ 47
+> Lucius: Some loving friends, take the emperor away from here, and bury him in his father's grave. My father and Lavinia will be shut up in our family's tomb right away. As for that horrible tiger, Tamora, there'll be no funeral, and nobody in black clothes, and no sad bell will ring when she's buried. Throw her out to the animals, and the birds that eat the dead. Her life was like an animal's, and there was no pity in it. And since that's how she was, she'll get no pity either. See that justice is done to Aaron, that damned Moor. He's where our heavy bad luck started from. And afterward we'll put the country in good order, so that things like these can never ruin it. (They all go.)
+o|forthwith|Right away.
+o|household’s monument|Family tomb.
+o|heinous|Horrible.
+o|mourning weeds|Black clothes for a funeral.
+o|devoid|Empty.
+o|want|Lack.
+o|haps|Luck.
+o|ruinate|Ruin.
+?|Is it over?|He says that Tamora had no pity, and so he won't have any for her. The play started with a mother on her knees, asking this same man for some pity. If he'd given it, none of this would've happened. He's going to be a better emperor than the last one. But he's thrown a body out for the birds, and he's burying a man alive, and he still doesn't see it.
+EXPLAIN|Everybody sits down to eat. Titus is dressed as the cook. He asks the emperor if a father was right to kill his daughter, after she'd been raped. The emperor says yes. So Titus kills Lavinia. Then he tells Tamora that she's been eating her sons, and he kills her. The emperor kills him, and Lucius kills the emperor. Marcus and Lucius tell the people what happened, and they make Lucius emperor. Aaron's buried up to his chest, to starve. He isn't sorry.
