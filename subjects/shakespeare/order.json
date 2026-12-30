@@ -148,5 +148,11 @@
   "title": "The Two Gentlemen of Verona",
   "kind": "Comedy, an early one",
   "about": "Two best friends want the same girl, and one of them will cheat everybody to get her."
+ },
+ {
+  "slug": "alls-well-that-ends-well",
+  "title": "All's Well That Ends Well",
+  "kind": "Comedy, a bittersweet one",
+  "about": "A poor doctor's daughter saves a king, and picks a husband who runs away from her."
  }
 ]

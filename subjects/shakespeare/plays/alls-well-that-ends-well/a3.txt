@@ -1,0 +1,502 @@
+== 3.1
+WHERE|a|Florence. The Duke’s palace.
+WHO|The Duke of Florence, and the two French lords.
+WANT|The duke wants soldiers.
+BEFORE|The King of France has said no to him.
+@ 0-7
+> Trumpets. The Duke of Florence comes in, with the two French lords, and some soldiers.
+> Duke: So now you've heard, point by point, the main reasons for this war. A lot of blood's been spilled to decide it, and it's thirsty for more.
+> First Lord: On your side, your grace, the quarrel seems holy. On your enemy's side it's black, and frightening.
+> Duke: So I'm very surprised that our cousin, the King of France, would close his heart to us, when we asked for help, and we're so much in the right.
+> Second Lord: My good lord, I can't tell you our country's reasons. I'm only an ordinary man, on the outside. I can only guess at what the great council's up to, and I'm not clever enough. So I don't dare to say what I think about it, because I'm on shaky ground, and I've been wrong every time that I've guessed.
+> Duke: Let him do what he likes.
+> First Lord: But I'm sure that the young people of our sort, who are sick from having it too easy, will come here every day to be cured.
+> Duke: They'll be welcome. And all the honors that can fly from us will land on them. You know your places well. When better ones come free, they'll be for you. Tomorrow, off to the battlefield. (Trumpets. They go.)
+o|fundamental|Main.
+o|decision|Fighting it out.
+j|Holy seems the quarrel|It's what you say to a duke. It's always the other side that's black.
+o|marvel|Wonder.
+o|bosom|Heart.
+o|yield|Tell.
+o|outward|Outside the secret.
+o|figure|Shape, plan.
+o|self-unable motion|My own weak guessing.
+o|of our nature|Like us.
+o|surfeit on their ease|Get sick from having it too easy.
+j|come here for physic|They'll come to be cured. A nice little war will do them good.
+o|for your avails|For your benefit.
+?|What's this war about?|Nobody tells us. The duke says that he's explained every reason, just before the scene started. The French lords don't care, and they say that they don't understand their own king. It's a place to go. It's worth remembering, when you hear what a hero Bertram's been.
+EXPLAIN|The Duke of Florence is glad to have some young Frenchmen on his side. He says that there'll be plenty of honor to go round.
+== 3.2
+WHERE|a|Rousillon. The Count’s palace.
+WHO|The Countess and the clown. Then Helena, with two gentlemen from court.
+WANT|The Countess wants to know what's happened.
+BEFORE|Helena's just gotten home. Bertram hasn't come with her.
+@ 0-8
+> The Countess and the clown come in.
+> Countess: It's all happened just how I wanted, except that he hasn't come with her.
+> Clown: Upon my word, I think that my young lord's a very gloomy man.
+> Countess: What makes you think so?
+> Clown: Why, he'll look at his boot, and sing. He'll fix the top of it, and sing. He'll ask questions, and sing. He'll pick his teeth, and sing. I knew a man who was gloomy like that, and he sold a good big house for a song.
+> Countess: Let me see what he's written, and when he's going to come. (She opens a letter.)
+> Clown: I don't fancy Isbel any more, since I've been to court. Our old salt fish, and our country Isbels, are nothing like the old salt fish, and the Isbels, that they've got at court. My Cupid's had his brains knocked out, and I'm starting to love like an old man loves money, with no appetite.
+> Countess: What have we got here?
+> Clown: Just what you've got there. (He goes.)
+o|save that|Except that.
+o|melancholy|Gloomy, usually over a girl.
+o|observance|Watching.
+o|ruff|The floppy top of a boot.
+j|sold a goodly manor for a song|A manor's a big house and all its land. "For a song" is for nearly nothing.
+j|our old ling|Salt fish. It's also a rude word. He's seen the girls at court, and his own don't please him now.
+o|stomach|Appetite.
+j|E’en that you have there|A letter. He's not going to wait and hear it.
+?|Is it funny, that he sings?|He's got all the signs of somebody with something on his mind. The clown thinks that it's love. His mother opens the letter, still smiling. It's a nasty trick for a play to play, to give you a joke right before the bad news.
+@ 9
+> Countess: (Reading) "I've sent you a daughter-in-law. She's cured the king, and she's ruined me. I've wedded her, but I haven't bedded her, and I've sworn to make that 'not' last for ever. You're going to hear that I've run away. I'd like you to know it before the news gets to you. If the world's wide enough, I'll stay a long way off. My respects to you. Your unlucky son, Bertram." This isn't good, you hasty, wild boy. You're running away from the kindness of such a good king, and pulling his anger down on your head, by turning up your nose at a girl who's too good for an emperor to look down on.
+o|recovered|Cured.
+j|wedded her, not bedded her|He's worked hard on this. He's got a rhyme, and then he's got a pun. "Not" and "knot": a wedding ties a knot.
+o|eternal|For ever.
+o|rash and unbridled|Hasty, and wild like a horse with no bridle.
+o|indignation|Anger.
+o|misprising|Looking down on.
+o|For the contempt of empire|For even an emperor to be scornful of.
+w|This is not well|She's his mother, and she's read a cruel, clever letter from him. She doesn't say one word to excuse him.
+@ 10-17
+> The clown comes back.
+> Clown: Oh, madam, there's some sad news in there, with two soldiers and my young lady!
+> Countess: What's the matter?
+> Clown: No, there's some comfort in the news, some comfort. Your son won't be killed as soon as I thought he would.
+> Countess: Why should he be killed?
+> Clown: That's what I say, madam, if he runs away, and I hear that he has. The danger's in standing up to it. That's how men get lost, though it's how you get children. Here come some people who'll tell you more. As for me, I only heard that your son had run away. (He goes.)
+> Helena comes in, with two gentlemen.
+> First Gentleman: God save you, good madam.
+j|the danger is in standing to’t|In a battle, or in bed. If you run away, you won't get killed, and you won't get any children.
+o|getting|Making.
+@ 18-25
+> Helena: Madam, my lord's gone, he's gone for ever.
+> Second Gentleman: Don't say that.
+> Countess: Try to be calm. Please, gentlemen, I've had so many sudden turns of joy and sadness, that when I first see either of them now, it can't make me cry like a woman. Where's my son, please?
+> Second Gentleman: Madam, he's gone to fight for the Duke of Florence. We met him on his way there, because that's where we'd come from. And after we've done some business at court, that's where we're going back to.
+> Helena: Look at his letter, madam. Here's my ticket to be a beggar. (She reads.) "When you can get the ring off my finger, and it's never going to come off, and show me a child from your body that I'm the father of, then call me your husband. But for that 'then' I'm writing 'never'." It's a terrible sentence.
+> Countess: Did you bring this letter, gentlemen?
+> First Gentleman: Yes, madam. And now that we know what's in it, we're sorry that we took the trouble.
+> Countess: Please, lady, cheer up. If you keep all the sadness for yourself, you're robbing me of half of it. He was my son. But I'm washing his name out of my blood, and you're the only child that I've got. Has he gone to Florence?
+o|quirks|Sudden turns.
+o|on the start|When it first jumps out.
+o|Can woman me unto’t|Can make me cry like a woman.
+o|thitherward|On the way there.
+o|dispatch in hand|Business to finish.
+o|bend|Turn.
+j|passport|Beggars had to have a paper that let them walk the roads.
+w|When thou canst get the ring|He's set her two impossible jobs. She's got to get the ring that never leaves his finger. And she's got to have his baby, when he won't touch her. In a fairy tale, when somebody says that, you know what's going to happen.
+o|begotten|Born.
+o|for the contents’ sake|Because of what's in it.
+o|have a better cheer|Cheer up.
+o|engrossest|Buy up. If you bought up all the corn, nobody else could have any.
+o|moiety|Half.
+w|thou art all my child|She's crossed out her own son. It's a terrible thing to say, and she says it to be kind.
+?|Why put it in a letter?|He didn't tell her to her face. He told her that he'd be back in two days. He had to be a few hundred miles away before he could say what he meant. He thinks that he's being very clever, with his rings and his riddles. He's given her a list. She's the kind of person who gets through lists.
+?|What would you do, if you were his mother?|She could blame Helena. If she hadn't gone to Paris, he'd still be at home. A lot of mothers would. She's the only person in the play who loves both of them. She's looked at what each of them did, and she knows which one she's ashamed of.
+@ 26-38
+> Second Gentleman: Yes, madam.
+> Countess: And to be a soldier?
+> Second Gentleman: That's his noble plan. And believe me, the duke's going to give him every honor that he properly can.
+> Countess: Are you going back there?
+> First Gentleman: Yes, madam, as fast as wings can take us.
+> Helena: (Reading) "Till I've got no wife, I've got nothing in France." It's bitter.
+> Countess: Does it say that there?
+> Helena: Yes, madam.
+> First Gentleman: Perhaps it's only his hand being bold, and his heart didn't agree to it.
+> Countess: Nothing in France, till he's got no wife! There's nothing here that's too good for him, except for her. And she deserves a lord who's got twenty rude boys like him to wait on him, and call her "mistress" every hour. Who was with him?
+> First Gentleman: Only a servant, and a gentleman that I used to know.
+> Countess: Parolles, was it?
+> First Gentleman: Yes, my good lady, it was him.
+o|good convenience claims|He properly can.
+w|’Tis bitter|She doesn't scream. She just reads it out, a bit at a time, and says two words.
+o|haply|Perhaps.
+o|tend upon|Wait on.
+@ 39-43
+> Countess: He's a rotten man, and full of wickedness. My son was born with a good nature, and he's spoiling it by listening to him.
+> First Gentleman: It's true, good lady, he's got too much of that. It does him a lot of good.
+> Countess: You're welcome, gentlemen. When you see my son, please tell him that his sword can never win back the honor that he's losing. I'll ask you to take the rest to him in a letter.
+> Second Gentleman: We're at your service, madam, in that, and in anything else that's noble.
+> Countess: No, only if I can be polite back to you. Won't you come in? (The Countess and the gentlemen go.)
+o|tainted|Rotten.
+o|well-derived|Good, inherited.
+o|inducement|Persuading.
+t|Which holds him much to have|Nobody's quite sure what this means. It's probably that he's got too much of the gift of talking people into things, and it pays him well.
+j|his sword can never win|You can kill as many people as you like. It won't mend this.
+o|as we change our courtesies|If we can swap kindnesses.
+@ 44:0-44:20
+> Helena: "Till I've got no wife, I've got nothing in France." Nothing in France, till he's got no wife! You won't have one, Rousillon, not in France. Then you'll have everything back again. Poor lord! Is it me who's chasing you out of your country, and putting your soft arms and legs in the way of a war that doesn't spare anybody? And is it me who's driven you away from the fun at court, where pretty eyes took shots at you, to be a target for smoky guns? Oh, you lead messengers, that ride so fast and so violently on fire, miss when you fly. Move the air, that closes up again, and sings when you go through it. Don't touch my lord. Whoever shoots at him, I put him there. Whoever charges at his chest, I'm the wretch who's holding him in the way. And if I don't kill him, I'm still the reason that he got killed. It'd be better if I met a starving lion, when he was roaring because he was so hungry. It'd be better if all the misery that nature's got came to me at once.
+w|Till I have no wife|She's alone. She reads it again. And she's working out what to do about it.
+o|expose|Put in danger.
+o|event|Outcome.
+o|sportive|Fun-loving.
+o|mark|Target.
+p|leaden messengers|Bullets. They ride on fire.
+o|still-peering|That closes up again.
+o|forward|In front.
+o|caitiff|Wretch.
+o|effected|Brought about.
+o|ravin|Starving, looking for something to kill.
+o|constraint|Pressure.
+o|owes|Owns.
+@ 44:21-44:30
+> No, come home, Rousillon, from where all that honor gets from danger is a scar, and it often loses everything. I'll go. It's my being here that keeps you away. Am I going to stay here, and do that? No, no, not even if the air of heaven was blowing through the house, and angels were the servants. I'll go, and then some kind bit of gossip can tell you that I've run away, and make you feel better. Come, night. End, day! Because when it's dark, I'll creep off like a poor thief. (She goes.)
+o|Whence|From where.
+o|officed all|Did all the jobs.
+o|rumour|Gossip.
+o|consolate|Comfort.
+?|What's this speech doing?|He's just told her that he'll never be her husband. You'd think that she'd be angry. She's afraid that he'll get shot. She talks to the bullets, and asks them to miss. She blames herself for all of it. And then she decides to go away, so that he can come home. Is it love, or is it something that somebody ought to talk her out of? You can admire her, and still wish that she'd be cross.
+EXPLAIN|Helena comes home, and Bertram's letters come too. He's run off to the war. He says that he'll be her husband when she's got the ring off his finger, and she's having his baby, and he means never. His mother's ashamed of him. Helena's frightened that he'll be killed because of her. So she decides to go away in the night.
+== 3.3
+WHERE|d|Florence. Before the Duke’s palace.
+WHO|The Duke of Florence and Bertram.
+WANT|Bertram wants to be a hero.
+BEFORE|He's gotten to the war.
+@ 0-4
+> Trumpets. The Duke of Florence comes in, with Bertram, Parolles, soldiers and drums.
+> Duke: You're the general of our cavalry. We've got great hopes of you, and all our love and trust are riding on your luck.
+> Bertram: Sir, it's too heavy a load for my strength. But I'll try to carry it, for your noble sake, right to the edge of danger.
+> Duke: Then go on, and may luck be your sweetheart, and play around your helmet!
+> Bertram: This very day, great god of war, I'm joining your line. Make me what I think I am, and I'll love your drum, and hate love. (They go.)
+o|horse|Soldiers on horses.
+o|credence|Trust.
+o|charge|Load, and job.
+o|hazard|Danger.
+o|prosperous helm|Lucky helmet.
+o|auspicious|Lucky.
+j|thy file|Your line of soldiers.
+j|A lover of thy drum, hater of love|Three days ago he was too young to go. Now he's the general.
+?|What do you notice about his girlfriends?|The duke says, "May Luck be your mistress." Bertram says that he's in love with a drum. He's sworn off love, and he's very pleased about it. It's eleven lines long, and it's the happiest that we ever see him. Keep an eye on how long he goes on hating love.
+EXPLAIN|Bertram's in Florence, and the duke makes him a general. He says that he'll love war, and hate love.
+== 3.4
+WHERE|a|Rousillon. The Count’s palace.
+WHO|The Countess and her steward.
+WANT|The Countess wants them both back.
+BEFORE|Helena went in the night. She left a letter.
+@ 0-2
+> The Countess and the steward come in.
+> Countess: Oh, no! And you took the letter from her? Couldn't you tell that she was going to do what she's done, if she was sending me a letter? Read it again.
+> Steward: (Reading) "I'm a pilgrim to Saint Jaques, and I've gone there. My love aimed too high, and it was such a sin, that I'm walking the cold ground in bare feet, and I've promised the saint, to make up for what I did wrong. Write to him, write to him, so that my dearest master, your dear son, can hurry away from the bloody war. Bless him at home, in peace, while I pray for his name a long way off, with all my heart. Ask him to forgive me for the trouble that he's been through. I was the cruel goddess who sent him away from his friends at court, to live in a camp with enemies, where death and danger follow close behind brave men. He's too good, and too beautiful, for death, and for me. I'll take death in my own arms, to set him free."
+b|Saint Jaques|Saint James. His shrine's in Spain, and people still walk there, for hundreds of miles. You say it "JAY-kweez".
+o|Ambitious|Aiming too high.
+o|plod|Walk heavily.
+o|sainted vow|Promise to the saint.
+o|zealous fervour|Great feeling.
+o|sanctify|Make holy.
+o|despiteful Juno|A cruel goddess. She hated Hercules, and she kept sending him off to do impossible jobs.
+o|dogs|Follows, like a dog.
+j|Whom I myself embrace|She means death.
+t|to set him free|Is she going to kill herself? It sounds like it. Or she wants them to think so. Everybody's going to believe that she's dead before long, and this letter's where it starts.
+?|Does the letter do what she wants?|She says that it's all her fault. She says that she's a cruel goddess, and he's a hero. She's never been so humble. And the Countess reads it, and she's furious with him. If you wanted to turn a man's mother against him, you couldn't do it any better. Perhaps she didn't mean to.
+@ 3-5
+> Countess: Oh, how sharp the stings are in her gentlest words! Rinaldo, you've never been as stupid as when you let her go like this. If I'd talked to her, I could've changed her mind. But she's stopped me from doing that.
+> Steward: Forgive me, madam. If I'd given you this last night, somebody might've caught up with her. And still she says that there's no use in chasing her.
+> Countess: What angel's going to bless this worthless husband? He can't do well, unless her prayers save him from the anger of the greatest judge of all, because heaven's glad to hear her, and loves to say yes. Write, Rinaldo, write to this husband, who isn't fit for his wife. Make every word weigh as heavy as she's worth, because he thinks that she's so light. Tell him sharply about how terribly sad I am, though he won't care much. Send it with the first messenger that you can find. Perhaps when he hears that she's gone, he'll come back. And I can hope that when she hears that, she'll hurry back again, brought here by pure love. I can't feel which of them I love the most. Get this messenger. My heart's heavy, and I'm old and weak. I'm so sad that I want to cry, and I'm so unhappy that I've got to talk. (They go.)
+o|stings|Sharp points.
+o|diverted|Turned aside.
+o|intents|Plans.
+o|over-night|Last night.
+o|Pursuit|Chasing.
+o|unworthy|Who doesn't deserve her.
+o|thrive|Do well.
+o|reprieve|Save from punishment.
+o|wrath|Anger.
+o|Dispatch|Send.
+o|haply|Perhaps.
+w|which of them both|She washed him out of her blood, in the last scene. It didn't work. She wants them both.
+o|make distinction|Tell the difference.
+?|Is it true, about Saint James?|From the south of France you'd walk west to get to him. Florence is east. The next time we see her, she's in Florence. So either she got very lost, or Shakespeare didn't own a map, or she never meant to go to Spain. Look for the moment when she explains. There isn't one.
+EXPLAIN|Helena's gone. She's left a letter to say that she's walking to a saint's shrine, and that Bertram can come home now. The Countess is heartbroken. She writes to her son, and hopes that they'll both come back.
+== 3.5
+WHERE|d|Florence. Without the walls. A tucket afar off.|b|A tucket|A little tune on a trumpet. The army's coming.
+WHO|An old widow, her daughter Diana, and their neighbors. Then Helena, dressed as a pilgrim. Then Bertram and the army.
+WANT|The women want to see the soldiers. Helena wants to see one of them.
+BEFORE|Bertram's a hero now. He's been chasing Diana.
+@ 0-8
+> An old widow comes in, with Diana, Violenta, Mariana, and some other people.
+> Widow: No, come on. If they get near to the city, we'll miss the whole thing.
+> Diana: They say that the French count's done some really brave things.
+> Widow: They say that he's captured their greatest commander, and that he killed the duke's brother with his own hand. (A trumpet, far away.) We've wasted our time. They've gone the other way. Listen! You can tell by their trumpets.
+> Mariana: Come on, let's go home, and just listen to people talking about it. Well, Diana, watch out for this French earl. A girl's honor is her good name, and nothing that anybody can leave you's worth as much as being good.
+> Widow: I've told my neighbor how a gentleman, a friend of his, has been after you.
+> Mariana: I know that rascal, hang him! Parolles, he's called. He does filthy work, putting in a word for the young earl. Watch out for them, Diana. Their promises, and temptations, and oaths, and presents, and all those tools for getting what they want, aren't what they say they are. They've fooled a lot of girls. And the sad thing is that when we see such a terrible example of a girl who's been ruined, it doesn't stop the next one. They get stuck on the very same twigs that ought to scare them off. I hope that I don't need to tell you any more. I hope that your own goodness will keep you where you are, even if there wasn't any danger in it but losing your good name.
+> Diana: You don't need to be afraid for me.
+> Widow: I hope not.
+o|approach|Come near.
+o|contrary|Opposite.
+o|suffice ourselves|Be happy with.
+o|take heed of|Watch out for.
+o|legacy|Something left to you.
+o|honesty|Being pure.
+o|solicited|Chased after, asked.
+o|suggestions|Temptations.
+o|enticements|Things to tempt you.
+o|engines|Tools, tricks.
+o|go under|Pretend to be.
+o|maidenhood|Being a virgin.
+o|dissuade succession|Stop the next one.
+p|limed with the twigs|Stuck on a branch that somebody's put glue on, to catch birds. They can see another bird stuck there, and they land on it anyway.
+w|You shall not need to fear me|She's quiet, and she knows her own mind. It's Diana. Think who that's the name of.
+?|What do these women think of soldiers?|They've come out to cheer. They think that he's handsome, and they love a parade. And in the same breath they're telling the girls to lock the door. They aren't shocked. They've seen a lot of armies go past, and they know what gets left behind.
+?|Has Bertram changed his mind about love?|He was going to hate it. It's been a few weeks. He's got a wife in France that he won't touch, and he's sending his friend around to a widow's house, to buy her daughter. All the women in the street know about it, and they're warning each other. He thinks that he's being a soldier.
+@ 9-21
+> Helena comes in, dressed as a pilgrim.
+> Widow: Look, here comes a pilgrim. I know that she'll want to stay at my house. They tell each other about it. I'll ask her. God save you, pilgrim! Where are you going?
+> Helena: To the shrine of the great Saint Jaques. Where do the pilgrims stay, please?
+> Widow: At the Saint Francis, here by the gate.
+> Helena: Is this the way?
+> Widow: Yes, it is. (Marching, far off.) Listen! They're coming this way. If you'll wait, holy pilgrim, just till the soldiers have gone past, I'll take you to where you can stay. I'll be glad to, because I think that I know your landlady as well as I know myself.
+> Helena: Is it you?
+> Widow: If you please, pilgrim.
+> Helena: Thank you, and I'll wait till you're ready.
+> Widow: You've come from France, I think?
+> Helena: I have.
+> Widow: You'll see a man from your country here, who's done some fine things.
+> Helena: What's his name, please?
+o|lie|Stay.
+o|whither are you bound|Where are you going.
+o|palmers|Pilgrims. They used to bring back a palm leaf.
+o|port|City gate.
+o|tarry|Wait.
+o|As ample|As well.
+o|stay upon your leisure|Wait till you're ready.
+w|His name, I pray you|She knows his name. She's walked all this way.
+@ 22-32
+> Diana: Count Rousillon. Do you know him?
+> Helena: Only from what I've heard, and it was very good. I don't know his face.
+> Diana: Whoever he is, people here think that he's splendid. They say that he sneaked away from France, because the king had made him get married, and he didn't want to. Do you think that that's so?
+> Helena: Yes, it certainly is, it's the simple truth. I know his lady.
+> Diana: There's a gentleman who works for the count, and he says some nasty things about her.
+> Helena: What's his name?
+> Diana: Monsieur Parolles.
+> Helena: Oh, I agree with him. If it's a question of praising her, or how she compares with the great count, then she's too low to even mention. The only good thing about her is that she's kept herself pure, and I haven't heard anybody question that.
+> Diana: Oh, dear, the poor lady! It's a hard prison, being the wife of a lord who hates you.
+> Widow: I'm sure, poor thing, that wherever she is, her heart's heavy. This young girl here could do her a very bad turn, if she wanted to.
+> Helena: What do you mean? Perhaps the count's in love, and he's asking her for something wrong?
+o|bravely taken|Highly thought of.
+w|I know his lady|She's going to sit there, and be told about herself. Everything that she says is true, and nobody but us knows it.
+o|mere|Completely.
+o|but coarsely|Rudely.
+o|In argument of|When it comes to.
+o|mean|Low.
+o|reserved honesty|Keeping herself pure.
+o|examined|Questioned.
+o|bondage|Prison.
+w|Alas, poor lady|Diana's never met her. She's a poor girl in Florence, and she's sorry for a countess.
+o|shrewd turn|Nasty trick.
+o|amorous|In love.
+@ 33-41
+> Widow: Yes, he is. And he makes bargains with anybody who can help him spoil a young girl's honor. But she's ready for him, and she's defending herself very well.
+> Mariana: God forbid that she didn't!
+> Widow: There, now they're coming.
+> Drums and flags.
+> Bertram, Parolles, and the whole army come in.
+> Widow: That's Antonio, the duke's oldest son. That's Escalus.
+> Helena: Which one's the Frenchman?
+> Diana: Him, the one with the feather. He's a very fine-looking man. I wish that he loved his wife. If he was more honest, he'd be a lot handsomer. Isn't he a good-looking gentleman?
+> Helena: I like him very much.
+o|brokes|Makes deals.
+o|plume|Big feather.
+o|honester|More decent.
+o|goodlier|Handsomer.
+w|I like him well|It's four words. It's her husband, and she's just seen him go by.
+@ 42-52
+> Diana: It's a shame that he isn't honest. There's that rascal who takes him to those places. If I was his lady, I'd poison that nasty crook.
+> Helena: Which one is he?
+> Diana: That monkey with the scarves. Why's he so gloomy?
+> Helena: Perhaps he got hurt in the battle.
+> Parolles: Losing our drum! Well!
+> Mariana: Something's really upset him. Look, he's seen us.
+> Widow: Oh, go hang yourself!
+> Mariana: And your bowing, you go-between! (Bertram, Parolles and the army go.)
+> Widow: The soldiers have gone. Come on, pilgrim, I'll take you to where you'll stay. There are four or five people at my house already who've promised to go to the great Saint Jaques.
+> Helena: Thank you very much. If this lady and this gentle girl would like to eat with us tonight, I'll pay, and I'll be the one who's grateful. And to pay you back some more, I'll give this girl some advice that's worth listening to.
+> Both: We'll take your kind offer. (They go.)
+o|yond’s|There's.
+o|jack-an-apes|Monkey.
+o|Perchance|Perhaps.
+j|Lose our drum|The regiment's drum's been captured. It's a disgrace, like losing the flag. He's making a great fuss about it, so that everybody can hear.
+o|shrewdly vexed|Badly upset.
+o|courtesy|Bow.
+o|ring-carrier|Somebody who takes presents to girls for another man.
+o|enjoin’d penitents|People who've promised to say sorry by making a journey.
+o|matron|Respectable older woman.
+o|charge|Cost.
+o|requite|Pay back.
+o|precepts|Advice.
+?|What's it like for Helena, standing there?|He walks right past her. She hasn't seen him since he wouldn't kiss her. Everybody's saying how good-looking he is, and what a shame it is that he's so awful. And they're asking the pilgrim what she thinks. "I like him well."
+?|What's she planning?|She's just found out that her husband's after this girl. She could go home. She could hate Diana. She asks her to dinner. "I'll pay," she says, "and I'll give your daughter some good advice." You can nearly see her thinking. He said that she'd never get his ring, and never have his child. And here's somebody that he wants to give things to.
+EXPLAIN|In Florence, everybody's talking about how brave Bertram is. He's also trying to get a girl called Diana into bed. Helena turns up, dressed as a pilgrim, and she stays with Diana's mother. They tell her all about the count's poor wife. She doesn't say that it's her.
+== 3.6
+WHERE|d|Camp before Florence.
+WHO|Bertram and the two French lords, who are brothers. Then Parolles.
+WANT|The lords want Bertram to find out what his friend's really like.
+BEFORE|The army lost its drum in the battle. Parolles won't stop talking about it.
+@ 0-7
+> Bertram and the two French lords come in.
+> Second Lord: No, my good lord, test him. Let him do what he wants.
+> First Lord: If your lordship doesn't find out that he's a worthless coward, never respect me again.
+> Second Lord: On my life, my lord, he's a bubble.
+> Bertram: Do you think that I'm so wrong about him?
+> Second Lord: Believe it, my lord. I know it for myself, and I've got nothing against him. I'm talking about him as if he was my own family. He's a really remarkable coward, and a liar who never stops, and he breaks a promise every hour. He hasn't got one good thing about him that's worth your lordship having him around.
+> First Lord: You ought to know what he is. If you count too much on him being good, and he isn't, then one day, in some big important business, when you're in real danger, he might let you down.
+> Bertram: I wish that I knew some special thing that we could test him with.
+o|put him to’t|Test him.
+o|hilding|Good-for-nothing.
+p|a bubble|Shiny, and full of nothing. Touch it, and it's gone.
+o|malice|Spite.
+o|as my kinsman|As if he was a relation of mine. He's being as kind as he can.
+o|notable|Remarkable.
+o|entertainment|Keeping around.
+o|reposing|Trusting.
+o|particular|Special.
+o|try|Test.
+?|Why won't Bertram believe them?|They're his friends, and they're brothers, and they've got nothing to gain. They've told him straight out: a coward, and a liar, and he'll let you down. It's very hard to be told that you've been a fool. He says, "Find me a test." He'd sooner see it than hear it. So would most of us.
+@ 8-10
+> First Lord: There's nothing better than letting him go and get his drum back. You can hear how sure he is that he'll do it.
+> Second Lord: I'll jump out on him, with a troop of men from Florence. I'll pick ones that I'm sure he can't tell from the enemy. We'll tie him up, and blindfold him, so that he'll think he's been carried off to the enemy's camp, when we're bringing him to our own tents. Just let your lordship be there when we question him. If he doesn't offer to betray you, and tell everything that he knows about you, and swear to it on his soul, just because we've promised to save his life, and because he's so horribly scared, then never trust me again about anything.
+> First Lord: Oh, for the love of a good laugh, let him go and get his drum! He says that he's got a clever plan for it. When your lordship sees what comes of it, and what sort of metal this fake lump of gold melts down into, if you don't kick him out like John Drum, there's no hope for you. Here he comes.
+o|fetch off|Get back.
+o|undertake|Promise.
+o|hoodwink|Blindfold.
+o|leaguer|Camp.
+o|adversaries|Enemies.
+o|examination|Questioning.
+o|compulsion|Force.
+o|intelligence|Secret information.
+o|forfeit|Loss.
+o|stratagem|Clever trick in a war.
+o|counterfeit lump of ore|Fake lump of gold.
+j|John Drum’s entertainment|It was a saying for throwing somebody out.
+o|inclining|Liking for him.
+@ 11-19
+> Parolles comes in.
+> Second Lord: (Quietly, to Bertram) Oh, for the love of a good laugh, don't stop his honorable plan! Let him go and get his drum, whatever you do.
+> Bertram: Hello, monsieur! This drum's really stuck in your throat.
+> First Lord: Damn it, let it go. It's only a drum.
+> Parolles: "Only a drum"! Is it "only a drum"? A drum lost like that! That was excellent leading, to charge with our horses right into our own side, and cut up our own soldiers!
+> First Lord: You can't blame the commanders for that. It was one of those terrible things that happen in a war. Caesar himself couldn't have stopped it, if he'd been in charge.
+> Bertram: Well, we can't complain too much about how we did. Losing that drum was a bit of a disgrace. But we can't get it back.
+> Parolles: We could've gotten it back.
+> Bertram: We could have. But we can't now.
+o|design|Plan.
+o|in any hand|Whatever happens.
+o|sticks sorely in your disposition|Really bothers you.
+o|A pox on’t|Damn it.
+b|’tis but a drum|You found your regiment by its drum, in the smoke. So the enemy were very proud of getting one. But it was made of wood and skin, and nobody would die for it.
+o|rend|Tear.
+o|condemn our success|Complain about how it went.
+?|Do you like what the lords are doing?|They've been watching their friend get taken in. They could've told him, and they have, and it didn't work. So they're going to let him see it for himself. It's going to be cruel, and very funny. It's also about the only real kindness that anybody does Bertram in this play. They think that he's worth it.
+@ 20-28
+> Parolles: We can get it back. If it wasn't that the person who really does something hardly ever gets the credit for it, I'd have that drum, or another one, or "Here lies Parolles".
+> Bertram: Why, if you've got the stomach for it, then do it, monsieur. If you think that your secret skill in war can bring this thing back home, with all its honor, then be great, and take it on, and go ahead. I'll give you credit for trying, as a noble deed. If you do well at it, the duke will talk about it, and he'll give you whatever suits someone as great as he is, right to the last letter of what you're worth.
+> Parolles: By my hand as a soldier, I'll do it.
+> Bertram: But you mustn't fall asleep over it now.
+> Parolles: I'll start on it this evening. And right now I'll write down my choices, and make myself feel certain, and get ready to die. And by midnight you can expect to hear more from me.
+> Bertram: Can I be so bold as to tell his grace that you've gone to do it?
+> Parolles: I don't know how it'll turn out, my lord, but I swear that I'll try.
+> Bertram: I know that you're brave, and I'd put my name to it that you can do whatever a soldier could. Goodbye.
+> Parolles: I don't like a lot of words. (He goes.)
+o|merit|Credit.
+o|attributed|Given.
+j|hic jacet|"Here lies". It's what they carved on graves, in Latin. He'll get it, or die.
+o|stomach|Courage.
+o|mystery|Special skill.
+o|magnanimous|Great, noble.
+o|enterprise|Adventure.
+o|speed|Do.
+j|utmost syllable|He's laying it on. He wants to be sure that he goes.
+o|slumber|Sleep.
+o|pen down my dilemmas|Write down the choices.
+o|mortal|For death.
+o|acquaint|Tell.
+o|vow|Swear.
+o|subscribe|Sign my name.
+j|I love not many words|His name's Parolles. It means "words".
+@ 29-36
+> Second Lord: No more than a fish likes water. Isn't he a strange man, my lord? He seems so sure that he'll take on this job, and he knows that it can't be done. He swears to hell and back that he'll do it, and he'd sooner go to hell than do it.
+> First Lord: You don't know him like we do, my lord. It's certain that he'll creep into a man's good books, and for a week you won't find out much. But once you've found him out, you've got him for ever.
+> Bertram: Why, do you think that he won't do anything at all about this, when he's taking it on so seriously?
+> Second Lord: Nothing in the world. He'll just come back with some story, and hit you with two or three likely lies. But we've nearly run him down. You'll see him fall tonight. Because he really isn't fit for your lordship to respect.
+> First Lord: We'll have some fun for you with the fox before we skin him. Old Lord Lafeu was the first one to smell him out. When his disguise has come off, tell me what a tiny little fish you think he is. You'll see it this very night.
+> Second Lord: I've got to go and see to my trap. We'll catch him.
+> Bertram: Your brother can come with me.
+> Second Lord: Whatever your lordship likes. I'll leave you. (He goes.)
+o|damns himself|Swears so hard that he'll go to hell.
+o|steal himself|Creep.
+o|address himself unto|Get ready for.
+o|clap upon you|Hit you with.
+o|embossed|Worn out, like a deer that's been chased.
+o|case|Skin.
+o|smoked|Smelled out. You smoked a fox out of its hole.
+o|sprat|Tiny fish.
+p|look my twigs|Check my trap. It's sticky twigs, for birds.
+?|Why does he do it?|Nobody asked him to go. It was only a drum. He could've grumbled, and had his supper. But he wanted them to think that he was the sort of man who'd go. And they said, "All right." It's a very ordinary mistake. You say something big, and somebody believes you.
+@ 37-40
+> Bertram: Now I'll take you to the house, and show you the girl that I was talking about.
+> First Lord: But you say that she's a good girl.
+> Bertram: That's all that's wrong with her. I've only talked to her once, and she was amazingly cold. But I've sent her presents and letters, by this same idiot that we're hunting, and she's sent them back. And that's all that I've done. She's a beautiful thing. Will you come and see her?
+> First Lord: With all my heart, my lord. (They go.)
+o|lass|Girl.
+o|honest|Pure.
+o|coxcomb|Fool.
+o|i’ the wind|That we're hunting. He can't smell us.
+o|Tokens|Presents.
+w|That’s all the fault|The only thing that's wrong with her is that she's good. He doesn't hear himself.
+EXPLAIN|The two lords tell Bertram that Parolles is a coward, and they've got a plan to prove it. Parolles has been moaning about a lost drum, and saying that he could get it back. So they let him go and try. They'll jump on him in the dark, and pretend to be the enemy.
+== 3.7
+WHERE|a|Florence. The Widow’s house.
+WHO|Helena, and Diana's mother, the widow.
+WANT|Helena needs Diana to help her.
+BEFORE|She's told the widow who she really is.
+@ 0-4
+> Helena and the widow come in.
+> Helena: If you don't believe that I'm his wife, I don't know what more I can do to make you sure. I'd have to give up everything that I'm building on.
+> Widow: I may have come down in the world, but I was born into a good family, and I don't know anything about things like this. I wouldn't do anything now that'd stain my good name.
+> Helena: And I wouldn't want you to. First, believe me, the count's my husband, and what I've told you in secret is true, word for word. So if I borrow your kind help, you can't be doing wrong by giving it.
+> Widow: I ought to believe you. You've shown me things that prove that you're rich.
+o|misdoubt|Don't believe.
+o|assure|Make you sure.
+o|the grounds I work upon|What my plan's built on.
+o|estate|Place in the world.
+o|staining act|Something shameful.
+o|sworn counsel|Promise to keep it secret.
+o|Err|Do wrong.
+o|approves|Proves.
+@ 5
+> Helena: Take this purse of gold, and let me buy your friendly help with it for now. I'll pay you more than that, and pay you again, when I've had it. The count's courting your daughter. He's camped outside her beauty, like an army, and he's decided to take her. So let her say yes, and we'll tell her the best way to do it. He's so hot for her now that he won't say no to anything that she asks for. The count wears a ring that's been handed down in his family, from son to son, for four or five generations, since the first father wore it. He thinks that it's worth more than anything. But with his silly blood on fire, he won't think that it's too much to pay for what he wants, however sorry he is later.
+w|Take this purse of gold|The widow's just said that she's poor and respectable. Helena's heard both of those words.
+o|wooes|Is courting.
+p|Lays down his wanton siege|He's an army, and she's the castle.
+o|in fine|In the end.
+o|consent|Say yes.
+o|important blood|Strong desire.
+o|nought|Nothing.
+o|county|Count.
+o|descents|Generations.
+o|rich choice|High value.
+o|idle fire|Silly passion.
+o|will|What he wants.
+o|dear|Expensive.
+@ 6-7
+> Widow: Now I see what you're getting at.
+> Helena: Then you can see that it's lawful. All it is, is that before your daughter seems to give in, she asks for this ring. She fixes a time to meet him. And then she hands it over to me, to be there when the time comes, and she's somewhere else, as pure as anything. After that, I'll give her three thousand crowns to get married with, on top of what I've given you already.
+o|encounter|Meeting.
+w|delivers me to fill the time|It's in one line, and it's easy to miss. Diana will say yes. It'll be dark. And the one in the bed will be Helena.
+b|chastely absent|It's called the bed trick. It turns up in a lot of old stories, and he used it again in "Measure for Measure". Nobody ever asks how he doesn't notice.
+@ 8-9
+> Widow: I give in. Tell my daughter how to go on with it, so that the time and the place will fit together with this trick, that's so lawful. He comes every night, with all kinds of music, and songs that he's had written for her, though she isn't grand enough for it. It doesn't do us any good to shout at him to get away from our house. He goes on doing it as if his life depended on it.
+> Helena: Why, then, let's try our plan tonight. If it works, it'll be somebody meaning to do wrong, and doing something lawful, and somebody meaning something lawful, and doing it lawfully. Neither of them's sinning, and it's still a sinful thing to do. But let's get on with it. (They go.)
+o|persever|Go on. They said it "per-SEV-er".
+o|coherent|Fitting together.
+o|steads|Helps.
+o|eaves|The edge of the roof. He's right outside.
+o|persists|Goes on.
+o|assay|Try.
+o|speed|Works.
+j|wicked meaning in a lawful deed|It's a riddle. He means to do wrong, and he'll be sleeping with his own wife. She means to do right, and she'll be doing it by a trick. "Not a sin, and still sinful." She's quite honest about how odd it is.
+?|Is it all right?|She says "lawful" three times. When people keep telling you that something's lawful, it's because they've wondered. She's his wife. He thinks that he's with somebody else. If it was a man doing this to a woman, you know just what you'd call it. Shakespeare doesn't tell you what to think. But he lets her say that it's a "sinful fact".
+EXPLAIN|Helena tells the widow that she's Bertram's wife. She's got a plan. Diana will pretend to say yes to Bertram, if he gives her his ring. Then in the dark, Helena will take her place. The widow agrees, and Helena pays her.
