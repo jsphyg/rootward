@@ -1,0 +1,212 @@
+{
+ "title": "Titus Andronicus",
+ "slug": "titus-andronicus",
+ "src": "titus-andronicus",
+ "sp": [],
+ "fix": [
+  [
+   "1.1",
+   108,
+   2,
+   "speak in indifferently",
+   "speak indifferently"
+  ]
+ ],
+ "show": {
+  "Quintus Martius": "Quintus and Martius"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "The general comes home",
+  "2.1": "Aaron's idea",
+  "2.2": "A lovely morning",
+  "2.3": "In the woods",
+  "2.4": "What they've done",
+  "3.1": "The day he laughed",
+  "3.2": "A fly",
+  "4.1": "Writing in the sand",
+  "4.2": "Aaron's son",
+  "4.3": "Letters to the gods",
+  "4.4": "Two pigeons",
+  "5.1": "Aaron tells it all",
+  "5.2": "Revenge at the door",
+  "5.3": "Dinner"
+ },
+ "pitch": "This one's a horror story, and you should know that before you start. There's rape, and people get cut to pieces, and it's about as bloody as a play can be. It was one of Shakespeare's first, and it was a huge hit. A great general does one cruel thing because it's the rule, and a mother swears to pay him back. After that nobody can stop it. It's a hard one to read, and there are places in it that are as good as anything he ever wrote. If it isn't for you, skip it. You won't be the first.",
+ "ask": "If somebody does a terrible thing to your family, what would be enough to make it even?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“speak indifferently for all” (1.1)"
+ ],
+ "words": [
+  [
+   "Goths",
+   "a people from the north, Rome's enemies"
+  ],
+  [
+   "Moor",
+   "a black African man"
+  ],
+  [
+   "tribune",
+   "a judge or officer who spoke for the ordinary people"
+  ],
+  [
+   "empery",
+   "the job of emperor"
+  ],
+  [
+   "ravish",
+   "rape"
+  ],
+  [
+   "hew, lop",
+   "chop"
+  ],
+  [
+   "brethren",
+   "brothers"
+  ],
+  [
+   "dam",
+   "mother (of an animal)"
+  ],
+  [
+   "entreat",
+   "beg"
+  ],
+  [
+   "heinous",
+   "horrible"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "withal",
+   "with it, as well"
+  ]
+ ],
+ "who": [
+  [
+   "Titus Andronicus",
+   "TIE-tus an-DRON-ick-us",
+   "Rome's greatest general. He's old, and he's tired, and he always goes by the rules."
+  ],
+  [
+   "Lavinia",
+   "la-VIN-ee-uh",
+   "His only daughter."
+  ],
+  [
+   "Marcus",
+   "",
+   "Titus's brother. He's a tribune, and he's the calm one."
+  ],
+  [
+   "Lucius",
+   "LOO-shus",
+   "Titus's oldest son who's still alive."
+  ],
+  [
+   "Quintus, Martius and Mutius",
+   "",
+   "Titus's other sons. He's had twenty-five, and he's got four left."
+  ],
+  [
+   "Young Lucius",
+   "",
+   "Lucius's boy. He likes books."
+  ],
+  [
+   "Tamora",
+   "TAM-uh-ruh",
+   "Queen of the Goths. She comes to Rome as a prisoner."
+  ],
+  [
+   "Aaron",
+   "",
+   "A Moor, who came with her. He's clever, and he enjoys his work."
+  ],
+  [
+   "Demetrius and Chiron",
+   "dih-MEE-tree-us, KIE-ron",
+   "Tamora's sons."
+  ],
+  [
+   "Alarbus",
+   "",
+   "Tamora's oldest son."
+  ],
+  [
+   "Saturninus",
+   "sat-er-NINE-us",
+   "The dead emperor's older son. He thinks that everybody's laughing at him."
+  ],
+  [
+   "Bassianus",
+   "bass-ee-AH-nus",
+   "The emperor's younger son. He loves Lavinia."
+  ],
+  [
+   "Publius, Sempronius, Caius and Valentine",
+   "",
+   "More of Titus's family."
+  ],
+  [
+   "Aemilius",
+   "ih-MIL-ee-us",
+   "A Roman lord who carries messages."
+  ],
+  [
+   "The clown",
+   "",
+   "A poor man with two pigeons. A clown was just a man from the country."
+  ],
+  [
+   "The nurse",
+   "",
+   "She works for the empress."
+  ]
+ ],
+ "who_fix": [
+  [
+   "2.2",
+   3,
+   "Titus"
+  ],
+  [
+   "3.1",
+   3,
+   "Titus"
+  ],
+  [
+   "4.3",
+   15,
+   "Titus"
+  ],
+  [
+   "4.4",
+   4,
+   "Tamora"
+  ],
+  [
+   "4.4",
+   14,
+   "Saturninus"
+  ],
+  [
+   "5.1",
+   36,
+   "Lucius"
+  ],
+  [
+   "5.2",
+   27,
+   "Titus"
+  ]
+ ]
+}
