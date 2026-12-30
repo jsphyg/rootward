@@ -1,0 +1,309 @@
+{
+ "title": "Cymbeline",
+ "slug": "cymbeline",
+ "src": "cymbeline",
+ "sp": [],
+ "fix": [
+  [
+   "2.4",
+   8,
+   1,
+   "comers",
+   "corners"
+  ],
+  [
+   "2.4",
+   27,
+   3,
+   "tapesty",
+   "tapestry"
+  ],
+  [
+   "5.5",
+   58,
+   24,
+   "averting",
+   "averring"
+  ],
+  [
+   "5.5",
+   74,
+   0,
+   "Comelius",
+   "Cornelius"
+  ],
+  [
+   "5.5",
+   89,
+   2,
+   "bard",
+   "hard"
+  ],
+  [
+   "1.3",
+   1,
+   2,
+   "And not have it",
+   "And I not have it"
+  ],
+  [
+   "2.4",
+   56,
+   0,
+   "With an my heart.",
+   "With all my heart."
+  ],
+  [
+   "3.5",
+   51,
+   0,
+   "thy lint service",
+   "thy first service"
+  ]
+ ],
+ "show": {
+  "Guiderius Arviragus": "Guiderius and Arviragus",
+  "Cloten Lords": "Cloten and Lords"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "The wrong husband",
+  "1.2": "Two kinds of friend",
+  "1.3": "Watching the ship",
+  "1.4": "The bet",
+  "1.5": "A little box",
+  "1.6": "A visitor from Rome",
+  "2.1": "Bowls",
+  "2.2": "The trunk",
+  "2.3": "His oldest clothes",
+  "2.4": "The bracelet",
+  "2.5": "All women",
+  "3.1": "No more money for Rome",
+  "3.2": "Two letters",
+  "3.3": "The cave",
+  "3.4": "The other letter",
+  "3.5": "Dressing up",
+  "3.6": "Something in the cave",
+  "3.7": "Calling up the gentlemen",
+  "4.1": "A good fit",
+  "4.2": "Fear no more",
+  "4.3": "The king alone",
+  "4.4": "The boys want to go",
+  "5.1": "The bloody cloth",
+  "5.2": "The lane",
+  "5.3": "Two boys and an old man",
+  "5.4": "The eagle",
+  "5.5": "Everything comes out"
+ },
+ "pitch": "It's a fairy tale that's got out of hand. There's a wicked stepmother, and a princess who runs away dressed as a boy, and two lost princes in a cave. There's a man in a trunk, and a bet that ought never to have been made. It's got one of the bravest heroines that Shakespeare ever wrote, and one of his loveliest songs, and an ending where more secrets come out than you can count. It isn't tidy. It's wonderful.",
+ "ask": "How sure do you have to be about somebody, before you stop asking for proof?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“corners of the winds” and “tapestry” (2.4)",
+  "“With all my heart” (2.4)",
+  "“thy first service” (3.5)",
+  "“And I not have it” (1.3)",
+  "“averring notes”, “Cornelius” and “hard” (5.5)"
+ ],
+ "words": [
+  [
+   "tribute",
+   "money that a weaker country pays to a stronger one"
+  ],
+  [
+   "chaste, chastity",
+   "pure, faithful to your husband"
+  ],
+  [
+   "constant",
+   "faithful"
+  ],
+  [
+   "wager",
+   "a bet"
+  ],
+  [
+   "garment",
+   "a piece of clothing"
+  ],
+  [
+   "knave",
+   "rascal"
+  ],
+  [
+   "base",
+   "low"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "haply",
+   "perhaps"
+  ],
+  [
+   "boon",
+   "a present that you ask for"
+  ],
+  [
+   "hence, thence, whence",
+   "from here, from there, from where"
+  ],
+  [
+   "meet",
+   "right, proper"
+  ]
+ ],
+ "who": [
+  [
+   "Cymbeline",
+   "SIM-buh-leen",
+   "King of Britain, a very long time ago."
+  ],
+  [
+   "Imogen",
+   "IM-oh-jen",
+   "His daughter. It's her play, really."
+  ],
+  [
+   "Posthumus Leonatus",
+   "POSS-tyoo-muss; lee-oh-NAH-tus",
+   "Her husband. He's poor, and the king can't stand him."
+  ],
+  [
+   "The Queen",
+   "",
+   "Imogen's stepmother."
+  ],
+  [
+   "Cloten",
+   "KLOT-en",
+   "The queen's son. He's rude, and he isn't clever."
+  ],
+  [
+   "Pisanio",
+   "pih-ZAH-nee-oh",
+   "Posthumus's servant, and Imogen's friend."
+  ],
+  [
+   "Iachimo",
+   "YAK-ih-moh",
+   "An Italian gentleman who likes a bet."
+  ],
+  [
+   "Philario",
+   "fih-LAH-ree-oh",
+   "Posthumus's friend in Rome."
+  ],
+  [
+   "Cornelius",
+   "",
+   "The doctor."
+  ],
+  [
+   "Belarius",
+   "beh-LAH-ree-us",
+   "An old man who lives in a cave in Wales. He's called Morgan there."
+  ],
+  [
+   "Guiderius",
+   "gwih-DEER-ee-us",
+   "A young man in the cave. He's called Polydore."
+  ],
+  [
+   "Arviragus",
+   "ar-VEER-uh-gus",
+   "His brother. He's called Cadwal."
+  ],
+  [
+   "Caius Lucius",
+   "KY-us LOO-shus",
+   "The ambassador from Rome, and then the general."
+  ],
+  [
+   "The soothsayer",
+   "",
+   "A Roman fortune-teller."
+  ],
+  [
+   "Two lords",
+   "",
+   "They follow Cloten around. One of them flatters him."
+  ],
+  [
+   "The jailers",
+   "",
+   "They look after a prison."
+  ]
+ ],
+ "who_fix": [
+  [
+   "1.1",
+   51,
+   "Cymbeline"
+  ],
+  [
+   "1.1",
+   56,
+   "Queen"
+  ],
+  [
+   "1.4",
+   9,
+   "Philario"
+  ],
+  [
+   "1.5",
+   9,
+   "Queen"
+  ],
+  [
+   "1.5",
+   17,
+   "Queen"
+  ],
+  [
+   "2.3",
+   8,
+   "Cloten"
+  ],
+  [
+   "2.3",
+   10,
+   "Song"
+  ],
+  [
+   "2.3",
+   15,
+   "Cloten"
+  ],
+  [
+   "3.5",
+   26,
+   "Queen"
+  ],
+  [
+   "3.5",
+   31,
+   "Cloten"
+  ],
+  [
+   "3.5",
+   55,
+   "Cloten"
+  ],
+  [
+   "5.5",
+   9,
+   "Cymbeline"
+  ],
+  [
+   "5.5",
+   23,
+   "Cymbeline"
+  ]
+ ]
+}

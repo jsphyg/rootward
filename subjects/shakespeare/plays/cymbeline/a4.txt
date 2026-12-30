@@ -1,0 +1,545 @@
+== 4.1
+WHERE|d|Wales: near the cave of Belarius.
+WHO|Cloten, dressed up as Posthumus.
+WANT|He's come to kill Posthumus, and to hurt Imogen.
+BEFORE|He's followed them to Wales.
+@ 0-1
+> Cloten comes in.
+> Cloten: I'm near the place where they're supposed to meet, if Pisanio's map was right. How well his clothes fit me! Why shouldn't his mistress, who was made by the same God that made the tailor, fit me too? And even more so (excuse the word), because they say that women are ready by fits and starts. That's where I've got to get to work. I dare say it to myself, because it isn't boasting for a man to have a chat with his mirror in his own room. I mean that my body's as well shaped as his is. I'm just as young, and I'm stronger. I'm not below him in luck. I've got the advantage over him right now. I'm above him by birth. I know as much about armies as he does, and I'm better in a fight, one against one. And still this stubborn thing loves him, to spite me. What a thing human life is! Posthumus, your head's growing on your shoulders now, and within this hour it'll be off. I'll have raped your mistress, and cut your clothes to pieces in front of your face. And when all that's done, I'll kick her home to her father. Perhaps he'll be a little angry that I've been so rough. But my mother knows how to manage his bad temper, and she'll turn it all into praise for me. My horse is safely tied up. Come out, sword, and do something that hurts! Luck, put them in my hands! This looks exactly like the meeting place that he described. The man wouldn't dare to trick me. (He goes.)
+o|mapped it truly|Drew the right map.
+o|serve|Fit.
+j|fitness comes by fits|He's making dirty jokes about "fit", to himself. "Saving reverence" means "excuse my language".
+o|vain-glory|Boasting.
+o|glass|Mirror.
+o|confer|Have a chat.
+o|the lines of my body are as well drawn as his|He's got the same shape. He's been looking in the mirror, in another man's clothes. It'll matter.
+o|conversant|Knowing about.
+o|oppositions|Fights.
+o|imperceiverant|Stubborn, or blind to the truth.
+o|in my despite|To spite me.
+o|mortality|Human life.
+w|thy head, which now is growing|He's very pleased with this idea. He's got it the wrong way round.
+o|enforced|Raped.
+o|spurn|Kick.
+o|haply|Perhaps.
+o|usage|Way of treating her.
+o|testiness|Bad temper.
+o|commendations|Praise.
+o|sore|Painful.
+o|deceive|Trick.
+?|Is he right about himself?|He's right about the clothes. He and Posthumus really are about the same size. He goes down the list: as young, and stronger, and richer, and better born. "So why does she love him?" He honestly can't see it. He's left out the only thing that matters, and he doesn't know that there's anything missing.
+EXPLAIN|Cloten's in Wales, in Posthumus's clothes. They fit him very well. He tells us again what he's going to do to Posthumus and Imogen. He thinks that his mother will get him out of trouble.
+== 4.2
+WHERE|d|Before the cave of Belarius.
+WHO|Imogen, Belarius, Guiderius and Arviragus. Then a lot more people.
+WANT|The men are going hunting. Imogen doesn't feel well.
+BEFORE|She's been living with them, as a boy called Fidele.
+@ 0-10
+> Belarius, Guiderius, Arviragus and Imogen come out of the cave.
+> Belarius: (To Imogen) You're not well. Stay here in the cave. We'll come back to you after we've been hunting.
+> Arviragus: (To Imogen) Brother, stay here. We're brothers, aren't we?
+> Imogen: That's how one man should be to another. But one bit of clay's more important than another bit, though their dust's just the same. I'm very ill.
+> Guiderius: You go hunting. I'll stay with him.
+> Imogen: I'm not that ill. But I'm not well. I'm not such a spoiled town boy, though, that I'll look as if I'm dying before I'm even ill. So please leave me, and do what you do every day. If you break one habit, you break them all. I'm ill, but having you with me won't make me better. Company's no comfort to somebody who doesn't feel like company. I'm not very ill, since I can talk about it. Please, trust me here. I won't rob anybody but myself, and let me die, when I'm such a poor thief.
+> Guiderius: I love you. I've said it. As much, and as heavily, as I love my father.
+> Belarius: What? How's that? How's that?
+> Arviragus: If it's a sin to say so, sir, I'm in it with my good brother. I don't know why I love this boy, and I've heard you say that love's reasons don't have any reason. If there was a coffin at the door, and somebody asked who was going to die, I'd say, "My father, not this boy."
+> Belarius: (To himself) Oh, what noble blood! Oh, what fine natures, bred from greatness! Cowards are the fathers of cowards, and low things have low children. Nature makes flour, and it makes husks, and what's worthless, and what's fine. I'm not their father. But who can this be? It's a miracle that they love him more than me. It's nine o'clock in the morning.
+> Arviragus: Goodbye, brother.
+o|dignity|Importance.
+p|clay and clay|The Bible says that God made people out of clay. We're all made of the same mud, but some of us think that we're better mud.
+o|abide|Stay.
+o|citizen a wanton|A spoiled child from town.
+o|ere|Before.
+o|journal course|What you do every day.
+o|breach|Breaking.
+o|amend|Make me better.
+o|sociable|In the mood for company.
+o|reason|Talk.
+o|yoke me|Join myself.
+b|the bier at door|A bier's a stand for carrying a coffin.
+o|demand|Question.
+w|My father, not this youth|They'd rather that he died than this boy that they've known for a few days. He's standing right there. He doesn't mind. He thinks that it's their royal blood.
+o|strain|Family, blood.
+o|sire|Are the fathers of.
+o|meal and bran|Flour, and the rough bits that you throw away.
+o|contempt and grace|The worthless and the lovely.
+o|Doth miracle itself|Is a miracle.
+@ 11-26
+> Imogen: I hope you have good hunting.
+> Arviragus: And you, good health. Whenever you're ready, sir.
+> Imogen: (To herself) These are kind people. Gods, what lies I've been told! Our people at court say that everybody's a savage, except at court. Seeing it for myself, I know that it isn't true! The great proud seas breed monsters, and the poor little rivers that run into them give us fish for the table that are just as sweet. I'm still ill. Heartsick. Pisanio, I'll taste your medicine now. (She swallows some.)
+> Guiderius: I couldn't get him to tell me. He said that he came from a good family, but he's been unlucky. Somebody dishonest has hurt him, but he's honest.
+> Arviragus: He gave me the same answer. But he said that I might know more later on.
+> Belarius: To the field, to the field! We'll leave you for now. Go in, and rest.
+> Arviragus: We won't be away long.
+> Belarius: Please, don't be ill, because you've got to be our housewife.
+> Imogen: Well or ill, I'm tied to you.
+> Belarius: And you always will be. (Imogen goes into the cave.) However much trouble he's in, this boy looks as if he comes from a good family.
+> Arviragus: He sings like an angel!
+> Guiderius: And his neat cooking! He cut our vegetables into letters, and he flavored our soup as if the goddess Juno had been ill, and he was looking after what she ate.
+> Arviragus: He joins a smile with a sigh so nobly. It's as if the sigh was only sighing because it wasn't a smile like that. And the smile's teasing the sigh, for wanting to fly out of such a holy temple, and mix with the winds that sailors curse.
+> Guiderius: I notice that sadness and patience are both growing in him, and their roots are all twisted together.
+> Arviragus: Grow, patience! And let that stinking elder tree, sadness, untwist its dying root from the vine that's growing!
+> Belarius: It's broad daylight. Come on, let's go! Who's there?
+o|courtiers|People at court.
+o|Experience|Seeing for yourself.
+o|imperious|Proud, like an emperor.
+o|tributary|Little rivers that run into big ones. They pay the sea, like Britain pays Rome.
+w|I’ll now taste of thy drug|There it goes. The doctor told us what it does.
+o|stir|Get him to talk.
+o|gentle|From a good family.
+o|afflicted|Hurt.
+o|bound|Tied. And thankful.
+o|distress’d|In trouble.
+o|characters|Letters. He's cut the carrots into the alphabet.
+o|dieter|Person who looks after what you eat.
+o|yokes|Joins.
+o|commix|Mix.
+o|rail|Curse.
+o|spurs|Roots.
+b|the stinking elder|A small tree that smells bad. A vine's a plant that gives you grapes.
+o|perishing|Dying.
+o|great morning|Broad daylight.
+?|Why now?|She doesn't feel well. She's heartsick, she says. She's been so happy with them, and it's made her remember what she's lost. She takes it because Pisanio gave it to her, and she trusts him. It's a horrible thing to watch, and nobody's being wicked. They're all just being kind.
+?|What do the boys like about Fidele?|He sings, and he cooks, and he cuts the carrots into letters. And he smiles and sighs at the same time. They're trying to work him out. They're hunters, and they've never met anybody gentle before. They're a bit in love, all three of them, and they don't know what to call it.
+?|Isn't this scene slow?|They stand about, and they talk about soup. But look at what it's doing. It's peaceful, and they're kind, and they love her. She's got a home, for the first time. And there's a man in the bushes, with a sword, and she's just swallowed the queen's drug. You're allowed to be comfortable for about two minutes.
+@ 27-47
+> Cloten comes in.
+> Cloten: I can't find those runaways. That crook's made a fool of me. I'm exhausted.
+> Belarius: "Those runaways!" Does he mean us? I half know him. It's Cloten, the queen's son. I'm afraid that it's an ambush. I haven't seen him for many years, but I know that it's him. They think of us as outlaws. Let's go!
+> Guiderius: He's only one man. You and my brother look for who else is near. Please, go. Leave me alone with him. (Belarius and Arviragus go.)
+> Cloten: Wait! Who are you, running away from me like that? Some rough mountain thieves? I've heard of people like that. What kind of slave are you?
+> Guiderius: The most slavish thing that I've ever done is to answer a slave without hitting him.
+> Cloten: You're a robber, a lawbreaker, a crook. Give yourself up, thief.
+> Guiderius: Who to? To you? Who are you? Isn't my arm as big as yours? And my heart as big? Your words are bigger, I agree, because I don't keep my dagger in my mouth. Tell me who you are, and why I should give myself up to you.
+> Cloten: You low crook, can't you tell who I am by my clothes?
+> Guiderius: No, or your tailor either, you rascal. He's your grandfather. He made those clothes, and it looks as if they've made you.
+> Cloten: You precious rascal, my tailor didn't make them.
+> Guiderius: Off you go, then, and thank the man who gave them to you. You're some kind of fool. I don't like to beat you.
+> Cloten: You insulting thief, just hear my name, and shake.
+> Guiderius: What's your name?
+> Cloten: Cloten, you crook.
+> Guiderius: If your name's Cloten, you double crook, I can't shake at it. If it was Toad, or Snake, or Spider, it'd scare me more.
+> Cloten: To frighten you more, no, to finish you off completely, you should know that I'm the queen's son.
+> Guiderius: I'm sorry to hear it. You don't look worth where you came from.
+> Cloten: Aren't you afraid?
+> Guiderius: I'm afraid of people that I respect, wise people. I laugh at fools. I'm not afraid of them.
+> Cloten: Then die! When I've killed you with my own hand, I'll go after the ones who ran away just now, and I'll stick your heads up on the gates of London. Give up, you wild man from the mountains. (They go, fighting.)
+o|runagates|Runaways.
+o|ambush|Trap, with hidden men.
+o|companies|Groups of people.
+o|mountaineers|Mountain men. It meant thieves.
+o|slavish|Like a slave.
+o|yield thee|Give yourself up.
+o|grant|Agree.
+j|Know’st me not by my clothes?|He expects to be known by his grand clothes. He's forgotten that he's wearing somebody else's.
+j|nor thy tailor, rascal|"Clothes make the man." If the clothes made him, and the tailor made the clothes, then the tailor's his grandfather.
+o|varlet|Rascal.
+o|loath|Not keen.
+o|injurious|Insulting.
+o|double villain|He's said "villain" twice now. "If you're Cloten the villain, then that's two."
+o|Adder|Poisonous snake.
+o|mere confusion|Complete ruin.
+j|I am sorry for’t|"I'm the queen's son!" "Oh, bad luck."
+o|reverence|Respect.
+o|proper|Own.
+o|Lud’s-town|London.
+o|rustic|Country.
+?|Why isn't he scared?|Cloten's name's always worked. He's only got to say it, and people step back. Here's a boy who's never been to court, so it's just a noise to him. "If it was Toad, or Spider, that'd be scarier." It's the first time that anybody's treated Cloten like an ordinary man. He can't handle it.
+@ 48-63
+> Belarius and Arviragus come back.
+> Belarius: Aren't there any soldiers around?
+> Arviragus: None in the world. You must've been wrong about who he was.
+> Belarius: I can't tell. It's a long time since I saw him, but time hasn't blurred the face that he had then. The way that his voice caught, and burst out, was just like his. I'm certain that it was Cloten himself.
+> Arviragus: This is where we left them. I hope that my brother does well against him. You say that he's so fierce.
+> Belarius: When he was hardly grown up, I mean, into a man, he didn't understand things that'd make you roar with fear. Being able to think is often what makes people afraid. But look, your brother.
+> Guiderius comes back, with Cloten's head.
+> Guiderius: This Cloten was a fool. He was an empty purse, with no money in it. Even Hercules couldn't have knocked his brains out, because he didn't have any. But if I hadn't done this, the fool would've been carrying my head, like I'm carrying his.
+> Belarius: What have you done?
+> Guiderius: I know very well what. I've cut off the head of one Cloten, the queen's son, or so he said. He called me a traitor, and a mountain man, and he swore that he'd catch us all on his own, and move our heads from where (thank the gods!) they're growing, and stick them up in London.
+> Belarius: We're all finished.
+> Guiderius: Why, good father, what have we got to lose, except what he swore he'd take, our lives? The law doesn't protect us. So why should we be so soft as to let a proud piece of meat threaten us, and be judge and hangman all by himself, because we're afraid of the law? Who else did you find out there?
+> Belarius: We couldn't see a single soul. But it stands to reason that he must've had some servants with him. He was always changing his mind, yes, and from one bad thing to a worse one. But he couldn't have been so wild, or so completely mad, as to come here alone. Perhaps they've heard at court that people like us are living in a cave here, and hunting here, and that we're outlaws, and that we might get stronger. And if he heard that, he might've burst out, and it'd be just like him, and sworn that he'd bring us in. But it isn't likely that he'd come alone, or that he'd try to, or that they'd let him. So we've got good reason to be afraid that this body's got a tail that's more dangerous than its head.
+> Arviragus: Let whatever's going to happen come the way that the gods tell it to. Whatever it is, my brother's done well.
+> Belarius: I didn't feel like hunting today. With the boy Fidele ill, it seemed a long walk out.
+> Guiderius: He was waving his own sword at my throat, and I took his head off with it. I'll throw it in the creek behind our rock, and it can go to the sea, and tell the fishes that he's the queen's son, Cloten. That's all I care. (He goes.)
+o|abroad|About.
+o|lines of favour|Marks of his face.
+o|snatches|Catches.
+o|absolute|Certain.
+o|very|Really.
+o|make good time|Do well.
+o|fell|Fierce.
+o|made up|Grown.
+o|apprehension|Understanding.
+o|judgment|Being able to think.
+j|This Cloten was a fool|He's come in with the head, and he's making jokes to it. Cloten said, "Within this hour, your head will be off." He was right about the hour.
+b|Hercules|The strongest man in the old stories.
+o|perfect|Certain.
+o|after his own report|So he said.
+o|take us in|Capture us.
+o|undone|Ruined.
+o|tender|Soft.
+o|arrogant|Too proud.
+o|For|Because.
+o|attendants|Servants.
+o|humour|Mood.
+o|mutation|Changing.
+o|frenzy|Madness.
+o|raved|Gone wild.
+o|make some stronger head|Get an army together.
+o|probable|Likely.
+o|suffering|Letting him.
+o|perilous|Dangerous.
+o|ordinance|What's been decided.
+o|foresay|Say in advance.
+o|howsoe’er|However it goes.
+o|forth|Out.
+o|reck|Care.
+?|Isn't it shocking?|It is, a bit. He's just killed a man, and he's come in swinging the head, and making jokes. He's never done it before. He isn't sorry, and he isn't proud. He says, "What was I supposed to do, let him?" Belarius is horrified, but it's because of who it was.
+?|Should we be sorry for Cloten?|Nobody in the play is, except his mother. He came to do something horrible, and he got it back, very fast. But he was somebody's little boy, and he was stupid, and everybody laughed at him behind his back, and nobody ever told him to his face. Some people feel a bit sorry for him. The play doesn't ask you to.
+@ 64-76
+> Belarius: I'm afraid that they'll want revenge. I wish that you hadn't done it, Polydore! Though being brave does suit you.
+> Arviragus: I wish that I'd done it, so that the revenge would only come after me! Polydore, I love you like a brother, but I'm very jealous that you've robbed me of this. I wish that every revenge that strong men could face would come looking for us, and make us stand up to it.
+> Belarius: Well, it's done. We won't hunt any more today, or go looking for danger when there's nothing to be got from it. Please, go to our rock. You and Fidele can be the cooks. I'll stay here till hasty Polydore comes back, and bring him to dinner soon.
+> Arviragus: Poor sick Fidele! I'm glad to go to him. To get the color back in his cheeks, I'd bleed a whole village full of Clotens, and say how kind I was. (He goes.)
+> Belarius: Oh, you goddess, you holy Nature, how you show yourself off in these two princely boys! They're as gentle as soft winds blowing under a violet, that don't even shake its sweet head. And when their royal blood's up, they're as rough as the wildest wind, that takes the mountain pine by its top, and makes it bend down to the valley. It's wonderful that something you can't see could teach them to be royal, when nobody's told them that they are, and to have honor, when nobody's taught them, and manners that they haven't seen in anybody else, and courage that grows wild in them, but gives as good a crop as if somebody had planted it. But I still don't know what it means for us that Cloten was here, or what his death will bring us.
+> Guiderius comes back.
+> Guiderius: Where's my brother? I've sent Cloten's thick head down the stream, as an ambassador to his mother. We're keeping his body till he comes back. (There's sad music.)
+> Belarius: My clever musical instrument! Listen, Polydore, it's playing! But what reason has Cadwal got to set it going now? Listen!
+> Guiderius: Is he at home?
+> Belarius: He went there just now.
+> Guiderius: What does he mean? It hasn't played since my dearest mother died. Solemn things ought to go with solemn events. What's happened? Cheering about nothing, and crying over trifles, is fun for apes, and sadness for little boys. Has Cadwal gone mad?
+> Belarius: Look, here he comes, and he's got the terrible reason for it in his arms, and we were blaming him.
+> Arviragus comes back, carrying Imogen in his arms. She looks dead.
+o|valour|Courage.
+o|Becomes|Suits.
+o|envy|Am jealous.
+o|possible strength|As much strength as anybody's got.
+o|presently|Soon.
+o|gain his colour|Make him look well again.
+o|let a parish|Bleed a whole village full.
+o|charity|Kindness.
+o|blazon’st|Show off.
+o|zephyrs|Soft winds.
+o|enchafed|Heated up.
+o|rudest|Roughest.
+o|vale|Valley.
+o|invisible instinct|Feeling that they can't see.
+o|frame|Shape.
+o|Civility|Good manners.
+o|yields|Gives.
+o|portends|Means.
+o|clotpoll|Thick head. It sounds like his name.
+o|embassy|A message from one king to another.
+o|hostage|Prisoner, to make somebody keep a promise.
+o|ingenious|Clever. It's some kind of machine that plays music.
+o|occasion|Reason.
+o|accidents|Events.
+o|lamenting toys|Crying over trifles.
+o|jollity|Fun.
+o|dire|Terrible.
+?|What's Belarius so pleased about?|He's frightened, and he's proud, both at once. They've killed the queen's son, and it might be the end of all of them. And he stands there, thinking how wonderful they are, gentle one minute and wild the next. Any father would know the feeling. He isn't even their father.
+@ 77-90
+> Arviragus: The bird's dead, that we were so fond of. I'd rather have skipped from sixteen years old to sixty, and swapped my jumping for a crutch, than have seen this.
+> Guiderius: Oh, sweetest, loveliest lily! You don't look half so good on my brother's arm as you did when you were growing.
+> Belarius: Oh, sadness! Who's ever measured how deep you go? Who's found the mud at the bottom, to show what coast your slow little boat might find a harbor on? You blessed thing! Jove knows what kind of man you might've grown into. But I know that you died of sadness, and you were a wonderful boy. How did you find him?
+> Arviragus: Stiff, as you see. He was smiling like this, as if a fly had tickled him in his sleep, and not as if it was death's arrow, and he was laughing at it. His right cheek was resting on a cushion.
+> Guiderius: Where?
+> Arviragus: On the floor. His arms were folded like this. I thought that he was asleep, and I took my heavy boots off my feet, because they were making too much noise.
+> Guiderius: Why, he's only sleeping. If he's dead, he'll make his grave into a bed. Girl fairies will visit his tomb, and worms won't come near you.
+> Arviragus: While summer lasts, and I live here, Fidele, I'll sweeten your sad grave with the loveliest flowers. You'll always have the flower that's like your face, the pale primrose, and the blue harebell, that's like your veins. Yes, and the leaf of the sweetbrier, and it's no insult to say that it didn't smell sweeter than your breath. The robin would bring you all this with his kind beak (oh, that beak puts those rich heirs to shame, who leave their fathers lying without a stone!), yes, and furry moss too, when there aren't any flowers, to cover your body for the winter.
+> Guiderius: Please, stop it. Don't play about with girlish words, when it's so serious. Let's bury him, and not stand here admiring him, and put off what we've got to do now. To the grave!
+> Arviragus: Tell me, where will we lay him?
+> Guiderius: Next to good Euriphile, our mother.
+> Arviragus: All right. And, Polydore, though our voices have started to crack now, like men's, let's sing him into the ground, like we once did for our mother. We'll use the same tune, and the same words, except that we'll have to say Fidele, and not Euriphile.
+> Guiderius: Cadwal, I can't sing. I'll cry, and I'll say the words with you, because sad songs that are out of tune are worse than priests and temples that tell lies.
+> Arviragus: We'll speak it, then.
+p|The bird is dead|Pisanio wrote that the letter had cut her throat. Now she's in her brother's arms, and he doesn't know that she's his sister. Some people think that it's meant to make you think of King Lear, carrying Cordelia.
+o|made so much on|Loved so much.
+o|leaping-time|Young days.
+o|sound|Measure how deep. Sailors do it, with a weight on a rope.
+o|ooze|Mud.
+o|sluggish crare|Slow little boat.
+o|Stark|Stiff.
+o|slumber|Sleep.
+o|dart|Arrow.
+o|Reposing|Resting.
+o|leagued|Folded.
+o|clouted brogues|Heavy boots, with nails.
+o|rudeness|Roughness.
+o|haunted|Visited.
+o|azured|Blue.
+o|eglantine|Sweetbrier, a wild rose.
+o|slander|Insult.
+b|the ruddock|The robin. People really thought that robins covered dead people with leaves and moss.
+o|charitable bill|Kind beak.
+o|heirs|People who get the money when somebody dies.
+o|winter-ground|Cover for the winter. Nobody's sure.
+o|corse|Body.
+o|wench-like|Girlish.
+o|protract|Drag out.
+o|admiration|Wondering at it.
+o|mannish crack|Break, when a boy's voice changes.
+o|note|Tune.
+o|Save|Except.
+o|word it|Say the words.
+o|fanes|Temples.
+?|How do you stop this from being silly?|She isn't dead. You know it, and the actors know it. But they don't. Nobody's going to tell them. So for them it's all true. If they really mean it, you'll cry, even though you know. That's an odd thing about plays, isn't it?
+?|Why's he cross with his brother?|One of them talks about flowers, for about ten lines, and it's beautiful. The other one says, "Stop it. That's girls' talk." It isn't that he doesn't care. He says a minute later that he can't sing, because he'll cry. One's sad out loud, and one can't bear to hear it. If you've ever been to a funeral with your family, you've seen it.
+@ 91-98
+> Belarius: A great sadness cures a smaller one, I can see, because we've quite forgotten Cloten. He was a queen's son, boys, and though he came as our enemy, remember that he's paid for it. Though poor and mighty people rot together, and they're the same dust, respect, that angel who looks after the world, does make a difference between where high people go, and low ones. Our enemy was a prince. And though you took his life, because he was our enemy, still, bury him like a prince.
+> Guiderius: Please, go and get him. Thersites's body's as good as Ajax's, when they're both dead.
+> Arviragus: If you'll go and get him, we'll say our song while you do. Brother, begin. (Belarius goes.)
+> Guiderius: No, Cadwal, we've got to lay his head to the east. My father's got a reason for it.
+> Arviragus: That's true.
+> Guiderius: Come on, then, and move him.
+> Arviragus: There. Begin.
+> A song.
+o|medicine the less|Cure the smaller ones.
+o|mean|Poor.
+o|reverence|Respect.
+o|distinction|A difference.
+o|foe|Enemy.
+b|Thersites’ body is as good as Ajax’|They were both Greek soldiers, at Troy. Ajax was a hero, and Thersites was a rude little coward.
+o|the whilst|Meanwhile.
+b|to the east|Christians put the head to the west. So it's a way of telling us that these are the old days, before Christians.
+?|Why does Belarius bother about Cloten?|He wants him buried like a prince. The boy says that a dead body's a dead body. Belarius lived at court once, and he can't help it. You bow to a prince, even that one. It's decent of him. It's also why the two bodies end up side by side.
+@ 99-112
+> Guiderius: Don't be afraid any more of the heat of the sun, or of how the wild winter rages. You've done your work in this world, and you've gone home, and you've had your wages. Golden boys and girls have all got to turn to dust, like chimney sweeps.
+> Arviragus: Don't be afraid any more when great men frown. Cruel kings can't hit you now. You don't have to worry any more about clothes, and food. A reed's the same as an oak tree to you. Kings, and scholars, and doctors have all got to follow you, and turn to dust.
+> Guiderius: Don't be afraid any more of the lightning flash.
+> Arviragus: Or of the thunder stone, that everybody dreads.
+> Guiderius: Don't be afraid of lies about you, or of people who blame you without thinking.
+> Arviragus: You've finished with being happy, and with crying.
+> Both: All young lovers, all lovers, have got to sign the same paper as you, and turn to dust.
+> Guiderius: May nobody who calls up spirits hurt you!
+> Arviragus: And no witchcraft put a spell on you!
+> Guiderius: May ghosts that can't rest leave you alone!
+> Arviragus: May nothing bad come near you!
+> Both: Have a quiet ending, and may your grave be famous!
+> Belarius comes back, with Cloten's body.
+> Guiderius: We've finished the funeral. Come on, lay him down.
+b|Fear no more|It's one of the most famous songs that there is. People still say it at funerals. It isn't really sad. It says, "Nothing can hurt you now."
+o|worldly task|Work in this world.
+o|ta’en|Taken.
+j|As chimney-sweepers|Chimney sweeps are covered in dust. In the country near Shakespeare's home, a dandelion was a "golden lad", and when it went gray and fluffy it was a "chimney-sweeper". He may have been thinking of that.
+o|tyrant|Cruel king.
+o|reed|Thin grass that grows by water. It's weak, and an oak's strong.
+o|sceptre|King's stick.
+o|physic|Medicine.
+b|thunder-stone|People thought that thunder threw stones.
+o|slander|Lies about people.
+o|censure rash|Blaming without thinking.
+o|moan|Sadness.
+o|Consign to|Sign the same agreement as.
+o|exorciser|Person who calls up spirits.
+o|forbear|Leave alone.
+o|consummation|Ending.
+o|renowned|Famous.
+o|obsequies|Funeral.
+?|What's the song saying?|It goes through everything that you could be scared of. The sun, and the cold, and your boss, and the weather, and people talking about you. And it says, "You don't have to worry about that any more." Everybody comes to dust, golden boys and dirty ones. It ought to be miserable. It's more like being tucked in.
+?|What's strange about this funeral?|She isn't dead. They're singing the loveliest funeral song in English over somebody who's asleep. And we know it. So you're crying, and you're not worried, both at once. There's hardly anything else like it.
+@ 113-114
+> Belarius: Here are a few flowers, but around midnight we'll bring more. The plants that have got the cold dew of the night on them are the best to scatter on graves. On their faces. You were like flowers, and now you've withered. These little plants that we're scattering on you will do the same. Come on, let's go away, and get down on our knees. The ground that gave them first has got them back again. Their happiness here's over, and so is their pain. (Belarius, Guiderius and Arviragus go.)
+> Imogen: (She's waking up.) Yes, sir, to Milford Haven. Which is the way? Thank you. By that bush over there? Please, how far is it? Good grief! Can it be six miles still? I've been walking all night. Honestly, I'll lie down and sleep. But, wait! I don't want anybody in bed with me! Oh, gods and goddesses! (She sees Cloten's body.) These flowers are like the pleasures of the world, and this bloody man's the trouble in it. I hope that I'm dreaming. Because I thought that I was looking after a cave, and cooking for some honest people. But it isn't true. It was just an arrow made of nothing, shot at nothing, that the brain makes out of smoke. Our eyes are sometimes blind, like our thinking. Honestly, I'm stiff, and shaking with fear. But if there's still a drop of pity left in heaven, as small as a tiny bird's eye, you terrible gods, let me have a bit of it! The dream's still here. Even now that I'm awake, it's outside me, like it's inside me. I'm not imagining it. I can feel it. A man without a head! Posthumus's clothes! I know the shape of his leg. This is his hand. This is his foot, like Mercury's, and his thigh, like Mars's, and his muscles, like Hercules's. But his face, like Jove's... Is there murder in heaven? What! It's gone. Pisanio, may all the curses that mad Hecuba threw at the Greeks fall on you, and mine as well! You plotted with that lawless devil, Cloten, and you've cut off my lord's head here. From now on, let reading and writing be treason! Damned Pisanio's forged those letters. Damned Pisanio's knocked down the top of the mast from the bravest ship in the world! Oh, Posthumus! Oh, dear, where's your head? Where's that? Oh, no! Where's that? Pisanio might've killed you through the heart, and left this head on. How can this be? Pisanio? It's him and Cloten. Hate, and greed for money, have done this terrible thing. Oh, it's clear, it's clear! The drug that he gave me, that he said was so precious, and would do me good, didn't I find out that it murders your senses? That proves it. Pisanio did this, and Cloten. Oh! Give my pale cheek some color with your blood, so that we'll look more horrible to whoever happens to find us. Oh, my lord, my lord! (She falls on the body.)
+o|strewings|Things to scatter.
+o|wither’d|Dried up.
+o|herblets|Little plants.
+o|yond|That.
+o|’Ods pittikins|God's pity. It's a funny little swear word.
+o|bedfellow|Person in bed with me.
+o|bolt|Arrow.
+o|fumes|Smoke. They thought that dreams were gas that went up from your stomach to your head.
+o|wren|A tiny bird.
+w|The garments of Posthumus|There it is. That's what the clothes were for. She's looking at the man that she hated most in the world, and she thinks that it's the man that she loves.
+o|Mercurial|Like Mercury, the messenger god, who was quick.
+o|Martial|Like Mars, the god of war.
+o|brawns|Muscles.
+o|Jovial|Like Jove, king of the gods.
+b|madded Hecuba|Queen of Troy. The Greeks killed her husband and her children.
+o|to boot|As well.
+o|darted|Thrown.
+o|Conspired|Plotted.
+o|irregulous|Lawless. Shakespeare made it up.
+o|treacherous|False.
+o|forged|Faked.
+o|vessel|Ship.
+o|main-top|Top of the biggest mast.
+o|malice and lucre|Hate, and money.
+o|pregnant|Clear.
+o|cordial|Good for the heart.
+o|confirms it home|Proves it.
+o|horrider|More horrible.
+?|Why do they put flowers on Cloten too?|They do it for everybody. They're good boys. It's only a few flowers. But it means that she'll wake up covered in flowers, next to a man covered in the same flowers, in her husband's clothes. Every kind thing that anybody does today makes it worse.
+?|She's got it all wrong, hasn't she?|Yes. She thinks that Pisanio faked the letter, and gave her poison, and killed Posthumus with Cloten's help. It all fits. She's got real proof, too: a drug, and a body. She's doing just what Posthumus did in Rome. If you look at the right things in the wrong order, you can prove anything.
+?|Is it funny, or is it terrible?|It's both, and it's one of the hardest speeches for anybody to act. She knows his leg! She knows his hand! It isn't his leg, or his hand. She said that Cloten wasn't worth her husband's oldest clothes. Put him in them, and take his head off, and she can't tell the difference. But she's really breaking her heart. If you laugh, you feel bad about it, and I think that you're supposed to.
+@ 115-122
+> Lucius comes in, with a captain, and other officers, and a fortune-teller.
+> Captain: As well as them, the armies that were stationed in France have crossed the sea, like you wanted. They're waiting for you here at Milford Haven, with your ships. They're ready.
+> Lucius: But what's coming from Rome?
+> Captain: The senate's called up the people who live in Italy, and the gentlemen, and they're very keen, and they promise to serve nobly. They're coming with bold Iachimo to lead them, the Duke of Siena's brother.
+> Lucius: When do you expect them?
+> Captain: With the next good wind.
+> Lucius: It gives us hope that they're so quick. Give the order for the men that we've got to line up. Tell the captains to see to it. Now, sir, what have you dreamed lately about this war?
+> Soothsayer: Last night the gods themselves showed me a vision (I went without food, and prayed for them to tell me something). It was like this. I saw Jove's bird, the Roman eagle, flying from the damp south to this part of the west, and there it vanished in the sunbeams. And unless my sins have spoiled my fortune-telling, it means that the Roman army will win.
+o|garrison’d|Stationed.
+o|After your will|As you wanted.
+o|attending|Waiting for.
+o|confiners|People who live there.
+o|conduct|Leading.
+w|bold Iachimo|He's coming too. Everybody's going to end up in the same field.
+o|Syenna’s brother|Brother of the Duke of Siena, a city in Italy.
+o|benefit|Help.
+o|forwardness|Being so quick.
+o|muster’d|Lined up and counted.
+o|fast|Didn't eat.
+o|intelligence|News.
+o|Jove’s bird|The eagle. It was on the flags of the Roman army.
+o|spongy|Damp.
+w|vanish’d in the sunbeams|He says that it means Rome will win. But does it? The eagle disappeared.
+o|abuse|Spoil.
+o|divination|Fortune-telling.
+o|host|Army.
+@ 123-128
+> Lucius: Dream like that often, and never be wrong. Wait! What body's this, without its top? You can tell from the ruin that it was once a fine building. What! A servant boy! Is he dead, or asleep on him? Dead, I should think, because nobody likes to make his bed with somebody who's gone, or sleep on a dead man. Let's see the boy's face.
+> Captain: He's alive, my lord.
+> Lucius: Then he'll tell us about this body. Young man, tell us what's happened to you, because it looks as if somebody ought to ask. Who's this that you're using for your bloody pillow? And who was he who spoiled that lovely picture that nature made? What's this sad wreck to you? How did it happen? Who is it? Who are you?
+> Imogen: I'm nothing. Or if I'm not, it'd be better to be nothing. This was my master, a very brave man from Britain, and a good one, and men from the mountains have killed him here. Oh, dear! There aren't any more masters like him. I could walk from the east to the west, and call out for a job, and try a lot of masters, and they'd all be good, and I'd serve them loyally, and never find another one like him.
+> Lucius: Oh, poor good boy! You upset me as much by crying as your master does by bleeding. Tell me his name, good friend.
+> Imogen: Richard du Champ. (To herself) If I'm telling a lie, and it doesn't hurt anybody, then though the gods can hear it, I hope that they'll forgive me. What did you say, sir?
+o|Or dead|Either dead.
+o|abhor|Hate.
+o|defunct|Dead.
+o|crave|Beg.
+o|alter’d|Changed.
+o|wreck|Ruin.
+o|occident|West.
+@ 129-133
+> Lucius: What's your name?
+> Imogen: Fidele, sir.
+> Lucius: You've proved that that's just what you are. Your name fits your loyalty, and your loyalty fits your name. Will you try your luck with me? I won't say that you'll have such a good master, but be sure that you'll be loved just as much. Letters from the Roman emperor, sent to me by a governor, couldn't recommend you any better than what you're worth does. Come with me.
+> Imogen: I'll come, sir. But first, if the gods will let me, I'll hide my master from the flies, as deep as these poor pickaxes of mine can dig. And when I've scattered wild leaves and weeds on his grave, and said a hundred prayers over it, the best ones that I can, twice over, I'll cry, and sigh. And then I'll leave his service, and follow you, if you'd like to take me on.
+> Lucius: Yes, good boy. I'll be more like your father than your master. My friends, the boy's taught us what men ought to do. Let's find the prettiest patch of daisies that we can, and make him a grave with our spears. Come on, pick him up. Boy, you've recommended him to us, and we'll bury him as well as soldiers can. Cheer up. Wipe your eyes. Some people fall so that they can get up happier. (They go.)
+o|approve thyself|Prove yourself to be.
+o|Thy name well fits thy faith|It means "faithful". Her husband's said that she isn't, and here's a stranger who can see it in one minute.
+o|consul|One of the top men in Rome.
+o|prefer|Recommend.
+o|an’t|If it.
+p|these poor pickaxes|She means her fingers.
+o|strew’d|Scattered.
+o|century|Hundred.
+o|entertain|Give me a job.
+o|daisied plot|Patch of daisies.
+o|pikes and partisans|Long spears.
+o|arm him|Pick him up in your arms.
+o|interr’d|Buried.
+o|Some falls are means|Falling down is sometimes how you get up again. It's nearly the whole play, in one line.
+?|What kind of man's Lucius?|He's the enemy, and he's a gentleman. He finds a crying boy on a battlefield, and he stops his whole army, and he looks for a nice patch of daisies. She's had better treatment from thieves, and foreigners, than she ever got at home.
+EXPLAIN|Imogen feels ill, and she takes the drug. Cloten turns up, and picks a fight with Guiderius, and Guiderius cuts his head off. Then the brothers find Imogen, and she looks dead. They sing over her, and lay Cloten's body beside her. When they've gone, she wakes up. She sees a body with no head, in her husband's clothes. She thinks that it's Posthumus, and that Pisanio and Cloten killed him. Lucius, the Roman, finds her, and he takes her on as his servant.
+== 4.3
+WHERE|a|A room in Cymbeline’s palace.
+WHO|Cymbeline, some lords, and Pisanio.
+WANT|The king wants to know where everybody is.
+BEFORE|His daughter's gone, and so is Cloten. His wife's ill.
+@ 0-4
+> Cymbeline comes in, with some lords, Pisanio, and servants.
+> Cymbeline: Go again, and tell me how she is. (A servant goes.) She's got a fever, because her son's away. She's gone mad, and her life's in danger. Heavens, how hard you're hitting me, all at once! Imogen, who was most of my comfort, is gone. My queen's in bed, and there's no hope for her, just when a terrible war's coming at me. Her son's gone, and I need him so much right now. It hits me so hard that I can't hope for comfort. But as for you, man, you must know where she went, and you look as if you don't. We'll get it out of you with a sharp torture.
+> Pisanio: Sir, my life's yours. I put it humbly in your hands. But as for my mistress, I don't know anything about where she is, or why she's gone, or when she means to come back. I beg your highness to think of me as your loyal servant.
+> First Lord: My good king, he was here on the day that we missed her. I'd bet my life that he's honest, and that he'll loyally do everything that he ought to for you. As for Cloten, we're looking for him as hard as we can, and there's no doubt that we'll find him.
+> Cymbeline: These are troubled times. (To Pisanio) We'll let you off the leash for a while. But we still suspect you.
+o|desperate|With no hope.
+o|needful|Needed.
+o|enforce|Force.
+o|purposes|Plans to.
+o|liege|King.
+o|subjection|Duty to you.
+o|diligence|Hard work.
+o|slip you|Let you off the leash, like a dog.
+o|depend|Hang over you.
+?|How's the king doing?|He's got nobody left. His daughter's gone, and his wife's dying, and his stepson's missing, and the Romans are on the beach. You might feel sorry for him. He nearly tortures the only honest man in the room. He's in the dark. We know where everybody is, and we can't tell him.
+@ 5-9
+> First Lord: If you please, your majesty, the Roman armies, all from France, have landed on your coast, with some more Roman gentlemen that the senate's sent.
+> Cymbeline: If I only had my son and the queen to advise me now! There's so much going on that I'm lost.
+> First Lord: My good king, the army that you've got ready can face what you've heard about, and more. If more come, you're ready for more. All that you've got to do is to set those men moving, and they're longing to.
+> Cymbeline: Thank you. Let's go in, and meet whatever's coming to meet us. We aren't afraid of what Italy can do to hurt us. But we're sad about what's happened here. Come on! (Everybody goes, except Pisanio.)
+> Pisanio: I haven't had a letter from my master since I wrote to tell him that Imogen was dead. It's strange. And I haven't heard from my mistress, who promised to send me news often. And I don't know what's happened to Cloten. I'm puzzled about all of it. The heavens will still have to work it out. Where I'm false, I'm honest. I'm not true, so that I can be true. This war will find out that I love my country, and even the king will notice it, or I'll die in it. Let time clear up everything else that I'm not sure about. Luck brings some boats home that nobody's steering. (He goes.)
+o|supply|Extra men.
+o|counsel|Advice.
+o|amazed with matter|Lost, with so much going on.
+o|affront|Face.
+o|powers|Armies.
+o|withdraw|Go in.
+o|annoy|Hurt.
+o|chances|Things that have happened.
+o|yield|Give.
+o|tidings|News.
+o|betid|Happened.
+o|Perplex’d|Puzzled.
+j|Wherein I am false I am honest|He's lied to the king, and to Posthumus, and to Cloten, and to Imogen a bit. He's still the most honest man in the play.
+o|note|Notice.
+p|some boats that are not steer’d|"I haven't got a clue what's going on. I'm just going to float." It's exactly how you feel, isn't it?
+?|Why does everybody say something like that?|Lucius said that some falls help you to get up. Now Pisanio says that some boats get home without anybody steering. People keep giving up trying to fix things. It might be good sense. It might be laziness. In this play, somebody seems to be listening.
+EXPLAIN|Cymbeline's in trouble. The queen's gone mad with worry about Cloten, and she's dying. Imogen's gone. The Romans have landed. He nearly has Pisanio tortured, but a lord speaks up for him. Pisanio doesn't know what's happened to anybody.
+== 4.4
+WHERE|d|Wales: before the cave of Belarius.
+WHO|Belarius, Guiderius and Arviragus.
+WANT|The boys want to fight. The old man wants to hide.
+BEFORE|The war's come to Wales.
+@ 0-7
+> Belarius comes in, with Guiderius and Arviragus.
+> Guiderius: The noise is all around us.
+> Belarius: Let's get away from it.
+> Arviragus: What fun is there in being alive, sir, if we lock it up away from anything that happens, and from adventure?
+> Guiderius: No, and what hope have we got if we hide? If we do, the Romans will either kill us for being British, or take us on as savage traitors for as long as they can use us, and kill us afterward.
+> Belarius: Sons, we'll go higher up the mountains, and be safe there. We can't go over to the king's side. Cloten's only just died, and nobody knows us, and we aren't on the army's lists, and they might make us tell them where we've been living. They'd squeeze out of us what we've done, and the answer to that would be death, and a slow one, with torture.
+> Guiderius: That's the kind of fear, sir, that doesn't suit you at a time like this. And it doesn't satisfy us.
+> Arviragus: When they can hear the Roman horses neighing, and see their campfires, and their eyes and ears are stuffed with important things, like they are now, it isn't likely that they'll waste their time on noticing us, to find out where we come from.
+o|from it|Away from it.
+o|hiding us|Hiding ourselves.
+o|barbarous|Savage.
+o|revolts|Traitors.
+o|During their use|While they need us.
+o|secure us|Be safe.
+o|newness|It's so recent.
+o|muster’d|On the lists.
+o|bands|Groups of soldiers.
+o|render|Telling them.
+o|extort|Squeeze out.
+o|Drawn on|Made longer.
+o|nothing becoming|That doesn't suit.
+o|neigh|Make a noise like a horse.
+o|quarter’d fires|Camp fires.
+o|cloy’d|Stuffed full.
+o|note|Notice.
+o|whence|Where.
+@ 8-13
+> Belarius: Oh, a lot of people in the army know me. Cloten was only young then, and all those years, you see, didn't wear him out of my memory. And besides, the king doesn't deserve my help, or your love. Because I was banished, you haven't had a proper upbringing, and you've been certain of this hard life. You've got no hope of ever having the good things that you were promised in your cradle. You'll just go on being burned by the hot summer, and being slaves who shiver in winter.
+> Guiderius: It'd be better to stop living than live like that. Please, sir, let's go to the army. Nobody knows me and my brother. People have forgotten about you so completely, and your beard's grown so much, that nobody can ask you questions.
+> Arviragus: By this sun that's shining, I'll go there. What a thing it is that I've never seen a man die! I've hardly even looked at blood, except from cowardly hares, and hot goats, and deer! I've never sat on a horse, except one whose rider was like me, who never had a spur or any iron on his heel! I'm ashamed to look at the holy sun, and enjoy his blessed beams, when I've been a poor nobody for so long.
+> Guiderius: By heaven, I'll go. If you'll give me your blessing, sir, and let me, I'll take better care of myself. But if you won't, then let the danger that I'll deserve fall on me, from the hands of the Romans!
+> Arviragus: That's what I say. Amen.
+> Belarius: Since you care so little about your lives, there's no reason why I should take more care of my cracked old one. I'm with you, boys! If you happen to die in your country's wars, that's my bed too, lads, and I'll lie in it. Lead on, lead on. (To himself) They can't wait. Their blood's scornful, till it can fly out, and show that they were born princes. (They go.)
+o|wore him|Rubbed him out.
+o|remembrance|Memory.
+o|exile|Being sent away.
+o|breeding|Good upbringing.
+o|aye|Forever.
+o|courtesy|Good things.
+w|your cradle promised|He's nearly given it away. They don't notice.
+o|tanlings|People who are burned brown by the sun.
+o|o’ergrown|Covered in hair.
+o|thither|There.
+o|bestrid|Sat on.
+o|rowel|Little wheel on a spur.
+o|beams|Rays.
+o|leave|Permission.
+o|hazard|Danger.
+o|slight a valuation|Low price.
+o|Have with you|I'm with you.
+o|an there|If so, there.
+o|thinks scorn|Is too proud to wait.
+?|What does he tell them, by accident?|He says that they were promised something better in their cradles. He's nearly crying about it. He took it away from them. He's had to look at it every day for twenty years, those two boys, growing up in the dirt. I think that he wants to be caught.
+?|Is it a good thing that they want to go?|He's right that it's dangerous. He's right that the king doesn't deserve them. But he's said all along that the cave was for their own good, and now it turns out that he's hiding too. They'd rather die than be nobody. He gives in, and he goes with them. It's about the best thing that he does.
+EXPLAIN|The armies are all around them. Belarius wants to go and hide higher up. The boys want to fight for Britain, and they won't be talked out of it. In the end he goes with them.

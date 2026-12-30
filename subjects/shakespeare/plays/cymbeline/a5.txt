@@ -1,0 +1,786 @@
+== 5.1
+WHERE|d|Britain. The Roman camp.
+WHO|Posthumus.
+WANT|He wants to be punished.
+BEFORE|He's come with the Roman army. Pisanio's sent him a bloody cloth, to prove that Imogen's dead.
+@ 0-1
+> Posthumus comes in, with a bloody handkerchief.
+> Posthumus: Yes, bloody cloth, I'll keep you, because I wanted you to be this color. You married people, if every one of you did what I've done, how many would have to murder wives who are much better than they are, for going just a little bit wrong! Oh, Pisanio! A good servant doesn't do everything that he's ordered to. He's only tied to do what's right. Gods! If you'd punished me for my own faults, I'd never have lived to make somebody do this. Then you'd have saved noble Imogen, so that she could say sorry, and hit me, a wretch who deserved your punishment more. But, oh, dear, you snatch some people away for little faults, and that's love, so that they won't do any more. And you let others go on, doing one bad thing after another, each one worse than the last, and make them dread it, so that it does them good. But Imogen belongs to you. Do what you think best, and bless me by making me obey! I've been brought here with the Italian gentlemen, to fight against my lady's kingdom. It's enough, Britain, that I've killed your mistress. Be quiet! I won't wound you. So, good heavens, listen patiently to what I'm going to do. I'll take off these Italian clothes, and dress like a British farm worker. I'll fight like that, against the side that I came with. And I'll die like that for you, oh, Imogen, because my life's a death with every breath, for you. And like that, with nobody knowing who I am, or pitying me, or hating me, I'll give myself up to danger. Let me show men that there's more courage in me than my clothes show. Gods, put the strength of the Leonatus family in me! To shame the way that the world goes on, I'll start a new fashion, less on the outside, and more on the inside. (He goes.)
+o|wrying|Going wrong.
+o|bond|Promise to serve.
+o|put on|Cause.
+o|vengeance|Punishment.
+o|second ills with ills|Do one bad thing after another.
+o|elder|Later one.
+o|thrift|Profit.
+o|gentry|Gentlemen.
+o|disrobe|Undress.
+o|weeds|Clothes.
+o|peasant|Poor farm worker.
+o|part|Side.
+o|Pitied nor hated|Not pitied, and not hated.
+o|peril|Danger.
+o|dedicate|Give.
+o|habits|Clothes.
+o|guise|Way of doing things.
+j|less without and more within|The whole play's about people who look good and aren't. He wants to be the other way round.
+?|Why change his clothes again?|He came as an Italian gentleman. Now he'll be a British peasant. Clothes have been causing trouble all through this play. Cloten thought that they made him somebody. Posthumus wants to find out if there's anything inside him when nobody can tell who he is.
+?|Do you forgive him?|He ordered his wife's murder, and he thinks that it's been done. Being sorry doesn't bring her back, and he knows it. He doesn't ask for anything. He just wants to be nobody, and get killed doing something useful. It's a start. You'll have to decide how far it goes.
+EXPLAIN|Posthumus has come to Britain, with the Roman army. He thinks that Pisanio's killed Imogen, and he wishes that he hadn't told him to. He's going to change his clothes, and fight for Britain, and die.
+== 5.2
+WHERE|d|Field of battle between the British and Roman camps.
+WHO|Everybody.
+WANT|The two armies are fighting.
+BEFORE|Posthumus has dressed up as a poor British soldier.
+@ 0-4
+> Lucius, Iachimo and the Roman army come in on one side, and the British army on the other. Posthumus is behind them, dressed like a poor soldier. They march across, and go out. Then Iachimo and Posthumus come back in, fighting. Posthumus beats Iachimo, and takes his sword away, and then leaves him.
+> Iachimo: The guilt that's lying so heavily in my heart is taking away my courage. I've told lies about a lady, the princess of this country, and its air's taking revenge on me, and making me weak. If it isn't that, how could this peasant, a common slave that nature made, have beaten me at my own job? If you wear knighthoods and honors the way that I wear mine, then they're just names for people to laugh at. Britain, if your gentlemen are as much better than this clod as he's better than our lords, then we're hardly men, and you're gods. (He goes.)
+> The battle goes on. The British run away. Cymbeline's captured. Then Belarius, Guiderius and Arviragus come in to save him.
+> Belarius: Stand, stand! We've got the better ground. The lane's guarded. The only thing that's beating us is our own cowardly fear.
+> Guiderius and Arviragus: Stand, stand, and fight!
+o|bosom|Heart.
+o|belied|Told lies about.
+o|Revengingly|To get revenge.
+o|enfeebles|Weakens.
+o|carl|Peasant.
+o|drudge|Servant who does the dirty work.
+o|subdued|Beaten.
+o|profession|Job. He's a soldier. Or a knight, anyway.
+o|gentry|Gentlemen.
+o|lout|Clumsy peasant.
+o|scarce|Hardly.
+o|routs|Beats, and makes us run.
+o|villany|Badness.
+?|Why does Iachimo lose?|He says that it's the air. He's told lies about their princess, and now the whole country's making him weak. Really, somebody better than him knocked him down. He doesn't know who it was. But he's feeling guilty, and it's the first time, and he can't put it down.
+@ 5-8
+> Posthumus comes back in, and helps the British. They save Cymbeline, and go out. Then Lucius comes back in, with Iachimo and Imogen.
+> Lucius: Get away from the soldiers, boy, and save yourself. Friends are killing friends, and it's such a mess that it's as if the war had a blindfold on.
+> Iachimo: It's because they've got new men.
+> Lucius: It's strange how the day's changed. Let's either get some help quickly, or run. (They go.)
+o|hoodwink’d|Blindfolded.
+o|supplies|Extra soldiers.
+o|betimes|Quickly.
+o|reinforce|Get more men.
+EXPLAIN|The battle starts. Posthumus, in his peasant's clothes, beats Iachimo, and lets him go. Iachimo's guilty conscience is starting to hurt. The British are running, and the king's captured. Then Belarius and the boys hold a narrow lane, and Posthumus helps them, and they save the king.
+== 5.3
+WHERE|d|Another part of the field.
+WHO|Posthumus and a British lord. Then some soldiers.
+WANT|Posthumus wanted to die in the battle, and he hasn't.
+BEFORE|The British were losing. Then three men in a lane changed everything.
+@ 0-6:10
+> Posthumus comes in, with a British lord.
+> Lord: Did you come from where they stood and fought?
+> Posthumus: I did. But it looks as if you came from where they ran away.
+> Lord: I did.
+> Posthumus: Don't blame yourself, sir. Everything was lost, except that heaven fought for us. The king himself had lost the men on both sides of him, and the army was broken, and you couldn't see anything but British backs. They were all running away down a narrow lane. The enemy was full of courage, with his tongue hanging out from all the killing. He had more to do than he had swords to do it with. He killed some of them, and he only touched some, and some fell down just from fear. And so the narrow way was blocked up with dead men, who'd been wounded in the back, and with cowards who'd live, and take a long time to die of shame.
+> Lord: Where was this lane?
+> Posthumus: Close to the battle. It had ditches, and walls of earth. It gave a chance to an old soldier (and an honest one, I'm sure), who deserved to be kept by his country for as many years as it took to grow his white beard, for what he did for it. He stood across the lane with two boys. They looked more likely to be playing at tag than doing killing like that. They had faces that you'd put a mask on, or lovelier than the ones that women cover up to save their skin, or because they're shy. They held that lane, and he shouted to the ones who were running, "It's the deer in Britain that die running away, not our men. Souls that run backwards run into the dark.
+o|made the stand|Stopped, and fought.
+j|come from the fliers|"I was where they were fighting. You were where they were running."
+o|destitute|Without. An army's "wings" are the parts at the sides.
+o|Lolling|Hanging out.
+o|mortally|To death.
+o|damm’d|Blocked.
+o|ditch’d|With a ditch.
+o|turf|Grass and earth.
+o|warrant|Am sure.
+o|breeding|Being fed and looked after.
+o|athwart|Across.
+o|striplings|Boys.
+o|country base|A game like tag.
+o|cased|Covered. Ladies wore masks to keep the sun off.
+o|harts|Deer. It sounds like "hearts".
+@ 6:11-6:37
+> Posthumus: "Stand! Or we'll be Romans, and we'll give you, like animals, what you're running from, like animals, and you could stop it if you'd only look back and frown. Stand, stand!" These three were as confident as three thousand, and they did as much. Because three people who do something are the whole army, when all the rest are doing nothing. With those words, "Stand, stand", and helped by the place, and even more by how noble they were, that could've turned a spinning stick into a spear, they put some color into the pale faces. Some of them felt shame, and some of them got their courage back. And so some of them, who'd only turned coward by copying others (oh, that's a sin in war, and the people who start it are damned!), started to look the same way that they were looking, and to show their teeth, like lions at the hunters' spears. Then the men who were chasing them stopped, and pulled back. Soon they were running, and it was a thick, wild mess. Next thing, they were flying away like chickens down the same way that they'd swooped on us like eagles. They were slaves, going back over the steps that they'd taken as winners. And now our cowards were like the scraps at the end of a hard voyage, just what was needed to keep us alive. They'd found the back door of hearts that weren't guarded. Heavens, how they stabbed! Some of them stabbed men who were killed already, or were dying, and some of them stabbed their own friends, who'd been knocked down in the rush before. There were ten who'd been chased by one, and now each of the ten had killed twenty. Men who'd rather have died than fight back turned into the terrors of the field.
+o|fleet|Fly.
+o|shun beastly|Run from like animals.
+o|file|Whole army.
+o|Accommodated|Helped.
+o|charming|Working like magic.
+b|A distaff to a lance|A distaff's a stick for spinning wool, and it means a woman. A lance is a long spear.
+o|gilded|Brought color to.
+o|gan|Began.
+o|pikes|Long spears.
+o|retire|Going back.
+o|anon|Soon.
+o|rout|Everybody running.
+o|forthwith|Right away.
+o|stoop’d|Swooped.
+p|fragments in hard voyages|When a ship's been at sea too long, you eat the scraps that you'd have thrown away. That's what these cowards turned into.
+o|slain before|Killed already.
+o|ere resist|Before they'd fight.
+o|bugs|Terrors. A "bug" was a thing that frightens you, like a bogeyman.
+@ 7-12:3
+> Lord: What a strange piece of luck! A narrow lane, an old man, and two boys.
+> Posthumus: No, don't be amazed. But you're the kind who'd sooner be amazed at what you hear than do anything yourself. Will you make up a rhyme about it, and pass it round as a joke? Here's one: "Two boys, an old man (and that's a boy twice), a lane, they saved the British, and they were the Romans' bane."
+> Lord: No, don't be angry, sir.
+> Posthumus: Oh, dear, why would I be? If a man doesn't dare to stand up to his enemy, I'll be his friend. Because if he does what he's made to do, I know that he'll soon run away from my friendship too. You've got me rhyming.
+> Lord: Goodbye. You're angry.
+> Posthumus: Still running? (The lord goes.) That's a lord! Oh, what a noble misery, to be on the battlefield, and ask me, "What's the news?" How many men today would've given up their honor to save their bodies! They took to their heels to do it, and they died too!
+o|vent it for a mockery|Pass it round as a joke.
+o|bane|Ruin.
+o|put me into rhyme|Made me start rhyming.
+j|Still going?|He's running away again.
+o|carcasses|Bodies.
+?|Why's he so cross with this lord?|The lord ran away, and he's standing there saying, "My word, how strange!" as if it was something in a newspaper. He wants to be told about it. It's the same all over this play. The men with the titles talk, and somebody in rags does the work.
+@ 12:4-12:19
+> Posthumus: It's as if my own sadness had put a spell on me. I couldn't find death where I heard him groaning, or feel him where he was hitting. He's such an ugly monster that it's strange how he hides in fresh cups of drink, and soft beds, and sweet words, or that he's got more helpers there than us, who pull out his knives in the war. Well, I'll find him. He's on the side of the British now. So I'm not British any more. I've gone back to the side that I came in with. I won't fight any more. I'll give myself up to the lowest peasant who puts a hand on my shoulder. The Romans have done a lot of killing here. The British will want a big answer for it. As for me, death's the price of my freedom. I've come to spend my breath on one side or the other. I won't keep it here, or carry it away again. I'll end it somehow, for Imogen.
+o|woe|Sadness.
+o|charm’d|Protected by magic.
+o|ministers|Helpers.
+o|favourer|Friend.
+o|resumed|Gone back to.
+o|veriest hind|Lowest peasant.
+o|ransom|Price of my freedom.
+o|on either side|For one side or the other.
+?|Is he unlucky, or lucky?|He's gone looking for death, all over a battlefield, and he can't find him. Everybody who was running away from him got killed. It's like when you've lost something, and you only find it once you've stopped caring. He thinks that he's being punished. We think that somebody might be keeping him alive.
+@ 13-19
+> Two British captains come in, with some soldiers.
+> First Captain: Praise great Jupiter! Lucius has been captured. People think that the old man and his sons were angels.
+> Second Captain: There was a fourth man, dressed like a peasant, who faced the enemy with them.
+> First Captain: That's what they say. But nobody can find any of them. Stop! Who's there?
+> Posthumus: A Roman, who wouldn't be hanging about here now, if anybody had backed him up.
+> Second Captain: Grab him. He's a dog! Not one leg of a Roman's going to go home and tell them what crows have pecked at them here. He's boasting about what he did, as if he was somebody. Take him to the king.
+> Cymbeline comes in, with Belarius, Guiderius, Arviragus, Pisanio, soldiers, servants, and Roman prisoners. The captains show Posthumus to Cymbeline, and he hands him over to a jailer. Then everybody goes.
+o|silly|Poor, simple.
+o|affront|Fight.
+o|drooping|Hanging about sadly.
+o|seconds|Helpers.
+o|brags his service|Boasts about what he did.
+?|Why doesn't he say, "It was me"?|He's telling the whole story of the lane, and he leaves himself out of it. "Three men." There were four. The lord doesn't notice. Then they come looking for the fourth man, to thank him, and he says, "I'm a Roman." He'd be a hero, and he'd rather be hanged. That's how sorry he is.
+EXPLAIN|Posthumus tells a lord how the battle was won. An old man and two boys stopped the British from running away. He doesn't say that he was there too. Then he puts his Roman clothes on again, and lets them capture him, because he wants to die.
+== 5.4
+WHERE|a|A British prison.
+WHO|Posthumus and the jailers. Then some visitors, while he's asleep.
+WANT|He's looking forward to dying.
+BEFORE|He's let them think that he's a Roman.
+@ 0-3
+> Posthumus comes in, with two jailers.
+> First Gaoler: Nobody will steal you now. You've got locks on you. So eat, if you can find any grass.
+> Second Gaoler: Yes, or if you're hungry. (The jailers go.)
+> Posthumus: I'm very glad to be a prisoner! Because it's a way, I think, to be free. But I'm better off than a man with a bad foot, because he'd rather groan like that forever than be cured by the one doctor who never fails, death, and he's the key that'll open these locks. My conscience is chained up more than my legs and wrists are. You good gods, give me the tool of being sorry, to pick that lock, and then I'll be free forever! Is it enough that I'm sorry? That's how children make their fathers on earth stop being angry, and gods have got more mercy. Do I have to repent? I can't do it better than in chains, and I want them, more than I'm forced to wear them. If it's the main thing that'll set me free, to pay what I owe, then don't take anything less from me than everything I've got. I know that you're kinder than low men, who take a third from people who owe them money and can't pay, or a sixth, or a tenth, and let them get rich again on what's left. I don't want that. Take my life, for Imogen's dear life. It's not worth as much, but it's a life. You made it, like a coin. When men trade with each other, they don't weigh every coin. Even if it's light, they take it because of the head that's on it. You ought to take mine even more, because it's yours. And so, great powers, if you'll take this account, take this life, and cancel these cold chains. Oh, Imogen! I'll talk to you in silence. (He falls asleep.)
+p|graze as you find pasture|They're treating him like a horse, or a cow, that's been tied up in a field.
+o|bondage|Being a prisoner.
+o|gout|A disease that makes your foot hurt.
+o|perpetuity|Forever.
+o|physician|Doctor.
+o|unbar|Unlock.
+o|fetter’d|Chained.
+o|shanks|Legs.
+p|The penitent instrument|Being sorry is a tool for picking a lock.
+o|temporal|On earth.
+o|appease|Calm down.
+o|gyves|Chains.
+o|constrain’d|Forced.
+o|render|Payment.
+o|clement|Kind.
+o|broken|With no money.
+o|abatement|The smaller amount that they've got left.
+p|you coin’d it|His life's a coin. He said that before, when he was angry, and he called himself a fake. Now he's asking the gods to take it anyway.
+o|stamp|Coin.
+o|figure|Picture of the king's head.
+o|audit|Account.
+w|cold bonds|It's his chains, and his body, and his debts.
+?|Do you believe that he's sorry?|He isn't putting it on for anybody. There's nobody here. He says, "Is it enough that I'm sorry?" And he thinks, no. So he offers everything that he's got. He knows that his life isn't worth as much as hers. A few scenes ago he said that all women were false coins. Now he's the light one.
+@ 4-9
+> There's solemn music. Then it's like a dream. Sicilius Leonatus comes in, Posthumus's father, an old man dressed like a soldier. He's leading an old lady by the hand, his wife, and Posthumus's mother. There's music in front of them. Then there's more music, and the two young Leonatus brothers follow, with the wounds that they died of in the wars. They go around Posthumus in a circle, while he's asleep.
+> Sicilius: Don't take it out on people any more, thunder master. We're only flies that die. Quarrel with Mars. Tell off Juno, who scolds you for cheating on her, and gets her revenge. Has my poor boy, whose face I never saw, ever done anything but good? I died while he was still in the womb, waiting for his time to be born. They say that you're the father of orphans. You ought to have been his, and kept him safe from the pain that hurts everybody on earth.
+> Mother: The goddess of birth didn't help me. She took me while I was in labor, and Posthumus was cut out of me, and he came crying among his enemies, and he was something to pity!
+> Sicilius: Great nature made him of such fine stuff, like the family that he came from, that he deserved the whole world's praise, as great Sicilius's heir.
+> First Brother: When he'd grown up to be a man, where was there anybody in Britain who could stand up next to him, or be such a good thing for Imogen to look at? She could tell better than anyone how much he was worth.
+> Mother: Why did you make a joke of him with this marriage, only for him to be sent away, and thrown out of the Leonatus home, and thrown away from his dearest, sweet Imogen?
+o|thunder-master|Jupiter, king of the gods. He throws thunder.
+o|mortal flies|People. We're flies to him.
+b|With Mars fall out|"Pick on somebody your own size." Mars is the god of war, and Juno's Jupiter's wife. He was always cheating on her.
+o|chide|Quarrel.
+o|Rates|Tells you off for.
+o|aught|Anything.
+o|Attending|Waiting for.
+o|orphans|Children with no parents.
+o|smart|Pain.
+b|Lucina|Goddess of childbirth.
+o|throes|Pains.
+o|ript|Cut.
+o|ancestry|Family before him.
+o|Moulded|Shaped.
+o|mature|Grown up.
+o|parallel|Equal.
+o|deem|Judge.
+o|dignity|Worth.
+o|seat|Home.
+@ 10-16
+> Sicilius: Why did you let Iachimo, that worthless thing from Italy, spoil his noble heart and brain with being jealous for no reason, and let him be the fool, and get laughed at, for the other man's wickedness?
+> Second Brother: That's why we've come from our quiet places, our parents and the two of us. We fought for our country's cause, and we fell bravely, and we were killed, to keep our loyalty, and old King Tenantius's rights, with honor.
+> First Brother: Posthumus was just as brave for Cymbeline. Then, Jupiter, king of gods, why have you put off like this the good things that he's earned, and turned them all into sadness?
+> Sicilius: Open your crystal window. Look out. Don't go on trying out your hard and heavy blows on a brave family.
+> Mother: Jupiter, since our son's good, take away his troubles.
+> Sicilius: Peep out through your marble palace. Help, or we poor ghosts will complain about you to all the other shining gods.
+> Both Brothers: Help, Jupiter, or we'll take our case somewhere else, and run away from your justice.
+o|suffer|Let.
+o|Slight|Worthless.
+o|taint|Spoil.
+o|geck|Fool.
+o|twain|Two.
+o|striking|Fighting.
+o|fealty|Loyalty.
+b|Tenantius|Cymbeline's father, the king before him.
+o|hardiment|Bravery.
+o|adjourn’d|Put off.
+o|graces|Rewards.
+o|merits|Good deeds.
+o|dolours|Sadness.
+o|ope|Open.
+o|potent|Powerful.
+o|synod|Meeting of the gods.
+o|appeal|Take our case to another court.
+@ 17-21
+> Jupiter comes down in thunder and lightning, sitting on an eagle. He throws a thunderbolt. The ghosts fall on their knees.
+> Jupiter: Don't hurt our ears any more, you little spirits from down below. Hush! How dare you ghosts accuse the thunderer? You know that his thunderbolt's kept up in the sky, and it batters every land that rebels. Poor shadows from the fields of the dead, go away, and rest on your banks of flowers that never wither. Don't be weighed down by what happens to people on earth. That isn't your job. You know that it's ours. The people that I love best, I give trouble to, so that my present's more of a joy because it's late. Be happy. We gods will lift up your son, who's lying so low. His good times are growing, and his hard times have been put to good use. Our star, Jupiter, was shining when he was born, and he was married in our temple. Get up, and vanish. He'll be the lord of Lady Imogen, and he'll be much happier because of what he's suffered. Lay this tablet on his chest. We've been pleased to put his whole fortune in it. And so, go away. Don't make any more noise with your complaining, or you'll start me complaining. Go up, eagle, to my crystal palace. (He goes up.)
+> Sicilius: He came in thunder. His holy breath smelled of sulfur. The holy eagle swooped down as if he was going to grab us with his claws. When he goes up, it smells sweeter than our blessed fields. His royal bird's tidying his everlasting wings, and scratching his beak, as he does when his god's pleased.
+> All: Thank you, Jupiter!
+> Sicilius: The marble floor of heaven's closing. He's gone in under his shining roof. Let's go! And if we want to be blessed, let's be careful to do what he ordered. (The ghosts vanish.)
+w|No more, you petty spirits|In the theater, he came down from the roof on ropes, sitting on a big wooden eagle. There was a machine for it. The audience must have loved it.
+o|region low|The place under the earth.
+o|bolt|Thunderbolt.
+o|Sky-planted|Kept in the sky.
+b|Elysium|The happy place where good people went when they died.
+o|accidents|Things that happen.
+o|opprest|Weighed down.
+w|Whom best I love I cross|"I give the most trouble to the people that I love the most, so that they'll be happier in the end." He's explaining the whole play. You don't have to agree with him.
+o|delighted|Full of delight.
+o|godhead|God.
+o|trials|Troubles.
+o|affliction|Suffering.
+o|tablet|Flat thing with writing on it.
+o|confine|Contain.
+o|din|Noise.
+o|crystalline|Made of crystal.
+o|celestial|Heavenly.
+b|sulphurous|Smelling like bad eggs. Lightning was supposed to smell of it.
+o|Stoop’d|Swooped.
+o|foot|Grab with his claws.
+o|ascension|Going up.
+o|Prunes|Tidies.
+o|cloys|Scratches.
+o|radiant|Shining.
+o|behest|Order.
+?|Is that a good enough answer?|You'll have to see what you think. "I'm hard on you because I love you." It's what some fathers say, and it isn't always true. But it's a good way to tell a story. If Posthumus had never lost her, he'd still be boasting about her in a pub.
+?|Does this belong in the play?|A lot of people have thought that it's silly. The verses jingle like a nursery rhyme. Some people have said that Shakespeare couldn't have written it. But it fits. Posthumus never met any of his family. They all died before he was born. He's at the very bottom, and in his sleep they come and stick up for him. It's what anybody would dream.
+@ 22
+> Posthumus: (He wakes up.) Sleep, you've been a grandfather, and you had a father for me. And you made me a mother, and two brothers. But, oh, how cruel! They're gone! They went away as soon as they were born, and now I'm awake. Poor wretches who depend on great men being kind to them dream like I've done, and they wake up, and find nothing. But, oh, dear, I'm wrong. A lot of people don't dream of getting anything, and don't deserve it, and still they're soaked in good luck. And so am I, because I've got this golden chance, and I don't know why. What fairies haunt this place? A book? Oh, what a rare one! Don't be like people in our world, that's so fond of fashion, clothes that are nobler than what they're covering. Don't be like the people at our court. Be as good as you promise. (He reads.) "When a lion's cub, who doesn't know himself, finds without looking for it, and is hugged by, a piece of tender air, and when branches that have been cut off a grand cedar tree, and have been dead for many years, come to life again, and are joined to the old trunk, and grow fresh, then Posthumus's troubles will end, and Britain will be lucky, and do well, and have peace and plenty." It's still a dream, or else it's the kind of thing that madmen say, without their brains knowing. It's either both, or nothing. Or it's talk that doesn't make sense, or a kind that sense can't untangle. Whatever it is, my life's been like that, and I'll keep it, if only because we match.
+o|begot|Been the father of.
+o|swerve|Am wrong.
+o|steep’d|Soaked.
+o|fangled|Fond of silly fashions.
+o|whelp|Cub.
+o|cedar|A big, grand tree.
+o|lopped|Cut.
+o|jointed|Joined.
+o|stock|Trunk.
+o|Tongue and brain not|Say without thinking.
+o|sympathy|Being like each other.
+@ 23-32
+> The jailers come back.
+> First Gaoler: Come on, sir, are you ready for death?
+> Posthumus: More like overcooked. I've been ready for a long time.
+> First Gaoler: Hanging's the word, sir. If you're ready for that, you're well cooked.
+> Posthumus: So, if I turn out to be a good meal for the people who are watching, then the dish pays the bill.
+> First Gaoler: It's a heavy bill for you, sir. But the good thing is that nobody will ever ask you to pay again. You don't have to be afraid of any more pub bills. They often make it as sad to leave as they made it jolly to be there. You come in weak because you haven't had any food, and you go out rolling because you've had too much drink. You're sorry that you've paid too much, and sorry that you've been paid out too much. Your purse and your brain are both empty. The brain's heavier because it's been too light, and the purse is too light because what was heavy's been taken out of it. Now you'll be free of all that. Oh, how kind a penny rope is! It adds up thousands in a second. It's the only real account book. It clears what's past, and what's now, and what's to come. Your neck, sir, is the pen, and the book, and the counters. And then you get the receipt.
+> Posthumus: I'm jollier about dying than you are about living.
+> First Gaoler: Well, sir, when a man's asleep, he can't feel the toothache. But if a man was going to sleep your kind of sleep, and had a hangman to help him into bed, I think that he'd change places with his hangman. Because, look, sir, you don't know which way you're going to go.
+> Posthumus: Yes, I certainly do, man.
+> First Gaoler: Then your death's got eyes in his head. I haven't seen him in a picture like that. You've either got to be told by somebody who says that he knows, or you're saying that you know yourself, and I'm sure that you don't. Or else you jump, and find out afterward, and it's your own risk. And how you get on at the end of your journey, I don't think that you'll ever come back to tell anybody.
+j|Over-roasted|He's saying that he's overcooked. The jailer's asking if he's "done".
+j|Hanging is the word|You hang meat before you cook it.
+o|repast|Meal.
+o|the dish pays the shot|The food's good enough to pay the bill.
+o|reckoning|Bill.
+o|procuring|Getting.
+o|want|Lack.
+o|reeling|Staggering.
+j|sorry that you are paid too much|"Paid" meant "beaten by the drink" too.
+o|drawn|Emptied.
+o|quit|Free.
+j|the charity of a penny cord|A rope's cheap, and it settles all your debts at once.
+o|trice|Second.
+o|debitor and creditor|Account book.
+o|discharge|Payment of everything.
+b|counters|Little round things for doing sums.
+o|acquittance|Receipt.
+o|officer|Hangman.
+o|take upon them|Claim.
+b|I have not seen him so pictured|In pictures, death's a skeleton. He hasn't got any eyes.
+o|jump the after inquiry|Risk what they'll ask you afterward.
+o|peril|Risk.
+o|speed|Get on.
+?|Why's there a comedian in the prison?|Shakespeare liked to do that. When things are at their very darkest, somebody comes in, and makes jokes about it. He's cheerful, and he's rather kind, and he's got a lot of practice. And Posthumus joins in. He's the happiest that he's been since Rome.
+?|Does Posthumus know where he's going?|He says that he does. He thinks that he's going to be with her, or at least that he'll have paid. The jailer isn't sure that anybody knows. "Nobody's ever come back to tell us." It's a real question, and it's a man with a rope who asks it.
+@ 33-40
+> Posthumus: I'm telling you, man, everybody's got eyes to show them the road that I'm going on, except people who shut them, and won't use them.
+> First Gaoler: What a huge joke this is, that the best use a man could have for his eyes is to see the way to being blind! I'm sure that hanging's the way to shut them.
+> A messenger comes in.
+> Messenger: Knock off his chains. Bring your prisoner to the king.
+> Posthumus: You've brought good news. They're calling me to be made free.
+> First Gaoler: Then I'll be hanged.
+> Posthumus: Then you'll be freer than a jailer. There aren't any locks for the dead. (Everybody goes, except the first jailer.)
+> First Gaoler: Unless a man wanted to marry a gallows, and have baby gallowses, I never saw anybody so keen. But honestly, there are worse crooks who want to live, even if he is a Roman. And there are some of them too who die when they don't want to. I'd be like that, if I was one. I wish that we all thought the same, and that it was something good. Oh, that'd be the ruin of jailers and gallowses! I'm speaking against what makes me money now, but there'd be a better job for me in what I'm wishing for. (He goes.)
+o|wink|Shut their eyes.
+o|mock|Joke.
+o|manacles|Chains for your hands.
+j|I’ll be hang’d then|"I'll be hanged if that's true." Posthumus takes him at his word.
+o|bolts|Chains.
+o|gallows|Wooden frame for hanging people.
+o|beget young gibbets|Have baby gallowses.
+o|prone|Keen.
+o|verier knaves|Worse crooks.
+o|desolation|Ruin.
+o|preferment|A better job.
+w|I would we were all of one mind|It's a funny little speech, and it's a kind one. If everybody was good, he'd be out of work. He wishes that they were anyway.
+EXPLAIN|Posthumus is in prison. He's glad, because he wants to die. In his sleep, the ghosts of his parents and brothers beg Jupiter to help him. Jupiter comes down on an eagle, and promises that it'll all turn out well. When he wakes up, there's a riddle on his chest. A jailer jokes with him about hanging. Then the king sends for him.
+== 5.5
+WHERE|d|Cymbeline’s tent.
+WHO|Nearly everybody.
+WANT|Everybody knows a bit of the story. Nobody knows all of it.
+BEFORE|Britain's won.
+@ 0-10
+> Cymbeline comes in, with Belarius, Guiderius, Arviragus, Pisanio, lords, officers and servants.
+> Cymbeline: Stand next to me, you men that the gods sent to save my throne. My heart's sad that we can't find the poor soldier who fought so splendidly. His rags put golden armor to shame, and his bare chest went in front of the strongest shields. Whoever can find him will be a happy man, if our kindness can make him one.
+> Belarius: I never saw such noble anger in anything so poor, or such precious deeds from somebody who didn't look as if you'd get anything but begging and misery from him.
+> Cymbeline: Is there no news of him?
+> Pisanio: They've looked for him among the dead and the living, but there isn't any sign of him.
+> Cymbeline: So, sadly, I've got his reward left on my hands. (To Belarius, Guiderius and Arviragus) I'll add it to yours. You're Britain's liver, and heart, and brain, and I know that she's only alive because of you. Now it's time to ask where you come from. Tell us.
+> Belarius: Sir, we were born in Wales, and we're gentlemen. It wouldn't be true, or modest, to boast any more, unless I add that we're honest.
+> Cymbeline: Kneel down. Get up, my knights of the battle. I'm making you my own companions, and I'll give you honors that suit your new place.
+> Cornelius comes in, with some ladies.
+> Cymbeline: These faces have got something to tell us. Why do you look so sad about our victory? You look like Romans, and not like people from the court of Britain.
+> Cornelius: Greetings, great king! I've got to spoil your happiness, and tell you that the queen's dead.
+o|Woe is|Sad is.
+o|gilded|Golden.
+o|targes of proof|Strong shields.
+o|grace|Kindness.
+o|nought|Nothing.
+o|tidings|News.
+o|heir of his reward|I've got his reward, because nobody else can have it.
+o|grant|Agree.
+o|whence|Where.
+o|Cambria|Wales.
+o|create|Make.
+o|dignities|Honors.
+o|becoming your estates|That suit your rank.
+o|sour|Spoil.
+@ 11-21
+> Cymbeline: Who could be worse than a doctor for bringing news like that? But I know that medicine can make life longer, and still death will catch the doctor too. How did she die?
+> Cornelius: Horribly. She died mad, like she'd lived. Her life was cruel to the world, and it ended by being very cruel to herself. I'll tell you what she confessed, if you like. These are her women, and they can correct me if I get it wrong. They were there, with wet cheeks, when she died.
+> Cymbeline: Please, tell me.
+> Cornelius: First, she confessed that she'd never loved you. She only loved the greatness that she got from you, and not you. She married your crown. She was the wife of your throne. She couldn't stand you.
+> Cymbeline: Only she knew this, and if she hadn't said it when she was dying, I wouldn't believe her own lips. Go on.
+> Cornelius: She pretended to love your daughter so truly. But she confessed that she was like a scorpion to her. And if she hadn't run away, she'd have poisoned her.
+> Cymbeline: Oh, what a clever devil! Who can tell what a woman's thinking? Is there more?
+> Cornelius: More, sir, and worse. She confessed that she had a deadly poison for you. When you'd taken it, it'd have eaten your life up minute by minute, and slowly wasted you away, inch by inch. Meanwhile she meant to win you over by putting on a show, and sitting up with you, and crying, and nursing you, and kissing you. And in time, when she'd worked on you with her tricks, she'd have gotten you to give her son the crown. But when that failed, because he was so strangely missing, she got so desperate that she had no shame left. In spite of heaven and people, she told us everything that she'd planned. She was sorry that the bad things that she'd hatched hadn't happened. And so, with no hope, she died.
+> Cymbeline: Did you hear all this, you women of hers?
+> First Lady: We did, if you please, your highness.
+> Cymbeline: It wasn't my eyes' fault, because she was beautiful. It wasn't my ears', because they heard her say nice things. It wasn't my heart's, because it thought that she was like she looked. It would've been wrong not to trust her. But, oh, my daughter! You could say that it was stupid of me, and you've had to feel it. Heaven put everything right!
+o|physician|Doctor.
+o|become|Suit.
+o|prolong’d|Made longer.
+o|concluded|Ended.
+o|trip me|Correct me.
+o|err|Go wrong.
+o|Affected|Loved.
+o|Abhorr’d your person|Couldn't stand you.
+o|opening|Telling.
+o|Proceed|Go on.
+o|bore in hand|Pretended.
+o|integrity|Truth.
+o|delicate fiend|Clever devil.
+o|mortal mineral|Deadly poison.
+o|lingering|Going slowly.
+o|purposed|Planned.
+o|tendance|Nursing.
+o|craft|Tricks.
+o|adoption|Taking.
+o|end|Plan.
+o|desperate|Without hope.
+o|in despite|In spite.
+o|hatch’d|Planned.
+o|effected|Done.
+j|repented|You're supposed to repent of the bad things that you've done. She's sorry about the ones that she didn't get round to.
+o|seeming|Looks.
+o|vicious|Wrong.
+o|mistrusted|Not trusted.
+o|folly|Stupidity.
+?|What does it feel like to hear that?|"She never loved you. She couldn't stand you. She was going to poison you slowly, and sit by your bed, and cry." He's been married to her all this time. He doesn't shout. He says that she was beautiful. He's been the last to know about everything, and it's only just started.
+?|Is it really not his fault?|"It wasn't my eyes, and it wasn't my ears, and it wasn't my heart." Everybody else could see it. A lord said so, in the first scene. The doctor knew. Then he gets there: "You could say that it was stupid of me." It's short, but he means it.
+@ 22-31
+> Lucius comes in, with Iachimo, the fortune-teller, and other Roman prisoners, under guard. Posthumus is behind them, and so is Imogen.
+> Cymbeline: You haven't come for tribute now, Caius. The British have rubbed that out, though we lost a lot of brave men doing it. Their families have asked us to make their good souls peaceful by killing you, our prisoners, and we've said yes. So think about how you stand.
+> Lucius: Think, sir, how it's all chance in war. You won today by accident. If we'd won, we wouldn't have threatened our prisoners with the sword, once our blood was cool. But since the gods want it like this, that nothing but our lives will do to pay for us, let it come. It's enough that a Roman can bear it, with a Roman's heart. Augustus is alive to think about it. And that's all I'll say for myself. There's only one thing that I'll beg for. My boy was born in Britain. Let him go free. No master ever had a servant boy who was so kind, so obedient, so hardworking, so careful about what he needed, so true, so neat, so much like a nurse. Let how good he is join in with what I'm asking, and I dare to think that your highness can't say no. He hasn't hurt anybody from Britain, though he's worked for a Roman. Save him, sir, even if you don't spare anybody else.
+> Cymbeline: I'm sure that I've seen him. I know that face. Boy, your looks have won me over, and you're mine. I don't know why, or what for, but I'm saying, "Live, boy." Don't thank your master for it. Live, and ask Cymbeline for whatever present you like, as long as it suits my kindness and your place, and I'll give it to you. Yes, even if you ask for a prisoner, the noblest one we've got.
+> Imogen: I humbly thank your highness.
+> Lucius: I'm not telling you to beg for my life, good boy, but I know that you will.
+> Imogen: No, no. Oh, dear, there's something else to do. I can see something that's as bitter to me as death. Your life, good master, will have to look out for itself.
+> Lucius: The boy scorns me. He's left me. He laughs at me. If you depend on girls and boys being true, your happiness soon dies. Why's he standing there looking so puzzled?
+> Cymbeline: What do you want, boy? I love you more and more. Think more and more about the best thing to ask for. Do you know the man that you're looking at? Tell me, do you want him to live? Is he a relative of yours? A friend?
+> Imogen: He's a Roman, and he's no more a relative of mine than I am of your highness's. No, I'm a bit nearer to you, because I was born your subject.
+o|razed|Rubbed.
+o|kinsmen|Families.
+o|suit|A request.
+o|appeased|Made peaceful.
+o|captives|Prisoners.
+o|estate|Situation.
+o|ransom|Payment for our freedom.
+o|sufficeth|It's enough.
+o|peculiar|Own.
+o|entreat|Beg for.
+o|duteous, diligent|Obedient, hard-working.
+o|tender over his occasions|Careful about what he needs.
+o|feat|Neat.
+o|favour is|Face is.
+o|grace|Good books.
+w|I know not why, wherefore|The boys felt it, and now he does. "I don't know why, but I like you." It's his daughter.
+o|boon|Present.
+o|bounty|Kindness.
+o|state|Rank.
+j|And yet I know thou wilt|He's so sure. She says, "No, no," and she doesn't even look at him. She's seen a ring.
+o|shuffle|Look out.
+o|disdains|Scorns.
+o|perplex’d|Puzzled.
+o|kin|Relative.
+o|vassal|Subject.
+o|something|A bit.
+?|Is she being horrible to Lucius?|It looks like it. He's saved her, and he's just begged for her life, and not his own. And she turns away from him. She's seen the ring that she gave her husband on another man's finger. Everything else has gone out of her head. She'll make it up to him later.
+@ 32-43
+> Cymbeline: Why are you staring at him like that?
+> Imogen: I'll tell you in private, sir, if you'll listen to me.
+> Cymbeline: Yes, with all my heart, and I'll listen as well as I can. What's your name?
+> Imogen: Fidele, sir.
+> Cymbeline: You're my good boy, and my page. I'll be your master. Walk with me, and speak freely. (Cymbeline and Imogen talk to each other, away from the others.)
+> Belarius: Hasn't this boy come back from the dead?
+> Arviragus: One grain of sand isn't more like another than he's like that sweet rosy boy who died, and whose name was Fidele. What do you think?
+> Guiderius: He's the same dead thing, alive.
+> Belarius: Hush, hush! Let's wait and see. He isn't looking at us. Leave it. People can look alike. If it was him, I'm sure that he'd have spoken to us.
+> Guiderius: But we saw him dead.
+> Belarius: Be quiet. Let's wait and see.
+> Pisanio: (To himself) It's my mistress. Since she's alive, let time go on to good or bad. (Cymbeline and Imogen come forward.)
+o|Wherefore eyest him so|Why are you staring at him?
+o|resembles|Is like.
+o|forbear|Leave it alone.
+o|let the time run on|Let's see what happens.
+@ 44-54:4
+> Cymbeline: Come on, stand next to us. Ask what you want out loud. (To Iachimo) You, sir, step forward. Answer this boy, and be honest. Or, by our greatness, and by our honor, that's the best part of it, bitter torture will sort out the truth from the lies. Go on, speak to him.
+> Imogen: The present that I want is for this gentleman to say who he got this ring from.
+> Posthumus: (To himself) What's that to him?
+> Cymbeline: That diamond on your finger. Tell us how you got it.
+> Iachimo: You'd torture me to keep quiet about it, because if I said it, it'd torture you.
+> Cymbeline: What! Me?
+> Iachimo: I'm glad that you're forcing me to say it, because it's torture to hide it. I got this ring by doing something wicked. It was Leonatus's jewel, that you banished. And this may hurt you more, like it hurts me: a nobler man never lived between the sky and the ground. Do you want to hear more, my lord?
+> Cymbeline: Everything that's got to do with it.
+> Iachimo: That perfect woman, your daughter... my heart's dripping blood for her, and my false courage shrinks when I remember her... excuse me. I'm going to faint.
+> Cymbeline: My daughter! What about her? Get your strength back. I'd rather you lived as long as nature lets you than died before I've heard more. Try, man, and speak.
+> Iachimo: Once upon a time (I wish that the clock had never struck that hour!), it was in Rome (curse the house where it was!), it was at a dinner (oh, I wish that our food had been poisoned, or at least the food that I put in my mouth!)...
+o|Winnow|Separate. You winnow corn, to blow away the husks.
+o|render|Tell.
+o|constrain’d|Forced.
+o|torments|Tortures.
+o|conceal|Hide.
+o|banish|Send away.
+o|grieve|Hurt.
+o|paragon|Perfect example.
+o|Quail|Shrink.
+o|Renew|Get back.
+o|strive|Try.
+j|Upon a time—unhappy|He can't get started. The king's about to burst. He takes sixty lines, and he puts in the furniture.
+o|mansion|House.
+o|viands|Food.
+o|heaved to head|Lifted to my mouth.
+?|Is Iachimo really sorry?|I think so, but he's still enjoying himself. He's got a king hanging on every word, and he's going to use all of them. He faints. He curses the clock. He tells them about Venus. He's telling the truth for once in his life, and he can't help making a show of it.
+@ 54:5-57:*
+> Iachimo: Good Posthumus (what should I say? he was too good to be where bad men were, and he was the best of all the rarest good ones) was sitting there sadly, and listening to us praising our Italian girlfriends. We said that they were so beautiful that even the best talker couldn't boast enough about them. Their shapes put Venus to shame, or tall straight Minerva, and they stood better than anything that nature could make. As for what they were like, they were a shop full of everything that men love women for. And besides that, there's the hook that gets you married, the beauty that catches your eye...
+> Cymbeline: I'm standing on fire. Come to the point.
+> Iachimo: I'll come to it all too soon, unless you want to be sad quickly. This Posthumus, just like a noble lord in love, and one who had a princess for his love, took his turn. He didn't say anything bad about the women that we'd praised (he was as calm as goodness about it), and he began to paint a picture of his mistress. And when his tongue had made it, and he'd put a mind in it, either we'd been boasting about kitchen maids, or his description proved that we were fools who couldn't talk.
+> Cymbeline: No, no, get to the point.
+o|barren|Useless.
+o|feature|Shape.
+o|laming|Making look crooked.
+o|shrine|Statue.
+o|straight-pight|Standing up straight.
+b|Minerva|Goddess of wisdom.
+o|brief|Quick.
+o|condition|Character.
+o|hook of wiving|What catches you a husband.
+o|matter|Point.
+o|took his hint|Took his chance to speak.
+o|dispraising|Saying anything bad about.
+o|brags|Boasts.
+o|crack’d|Boasted.
+o|kitchen-trulls|Kitchen maids.
+o|unspeaking sots|Fools who couldn't talk.
+@ 58
+> Iachimo: Your daughter's honor. That's where it begins. He talked about her as if the goddess Diana had hot dreams, and only she was cold. And I, wretch that I was, said that I doubted it. I bet him gold coins against this, that he was wearing on his honored finger, that I'd court her, and take his place in bed, and win this ring by her cheating on him with me. He's a true knight, and he was just as sure of her honor as I found out that he ought to be, and he put up this ring. He'd have done it if it'd been a jewel from the wheel of the sun god's chariot, and he could've done it quite safely if it'd been worth the whole chariot. I rushed off to Britain to do it. You may well remember me at court, sir. That's where your pure daughter taught me the big difference between loving and being a crook. So my hope was put out, but not my longing, and my Italian brain got to work, in your slow Britain, in the filthiest way. But it was excellent for me. And, to be short, my trick worked so well that I went back with enough false proof to drive noble Leonatus mad, by hurting his belief in her good name, with this token, and that one. I told him about her wall hangings, and her pictures, and this bracelet of hers (oh, how cunningly I got it!), no, and about some secret marks on her body, so that he couldn't help thinking that she'd broken her promise to be pure, and that I'd had what he'd lost. And then... I think that I can see him now...
+o|chastity|Purity.
+o|Dian|Diana, goddess of being pure.
+o|Made scruple|Had doubts.
+o|wager’d|Bet.
+o|attain|Get.
+o|suit|Courting.
+o|carbuncle|Big red jewel. Phoebus is the sun god, and he drives the sun across the sky.
+o|car|Chariot.
+o|Post|Hurry.
+o|design|Plan.
+o|amorous|Loving.
+o|quench’d|Put out, like a fire.
+o|’Gan|Began.
+o|duller|Slower.
+o|operate|Work.
+o|vilely|Filthily.
+o|vantage|Advantage.
+o|practise|Trick.
+o|prevail’d|Worked.
+o|simular|Pretended.
+o|renown|Good name.
+o|tokens|Signs.
+o|averring|Swearing to.
+o|cunning|Cleverness.
+o|forfeit|What was lost.
+?|Does he leave anything out?|Not much. He says it in front of everybody. He says that she was good, and that he was filthy, and that Posthumus was noble. He could've been cagey about it. And Posthumus is standing at the back, and he's hearing for the first time that she never did it. You ought to be watching him, and not Iachimo.
+@ 59-69
+> Posthumus: (He comes forward.) Yes, you can, you Italian devil! Oh, me, I'm such a fool to have believed it, and a monster of a murderer, and a thief, and any name that all the crooks deserve who've ever lived, or are living, or are going to live! Oh, give me a rope, or a knife, or poison, or some honest judge! King, send for some clever torturers. I'm the one who makes every hateful thing on earth look better, by being worse than they are. I'm Posthumus, who killed your daughter. No, I'm lying, like a crook. I got a smaller crook than me, a thief who robbed a church, to do it. She was the temple of goodness, yes, and she was goodness itself. Spit, and throw stones, and throw mud at me, and set the dogs in the street barking at me. Let every crook be called Posthumus Leonatus, and then being a crook won't be as bad as it was! Oh, Imogen! My queen, my life, my wife! Oh, Imogen, Imogen, Imogen!
+> Imogen: Hush, my lord. Listen, listen...
+> Posthumus: Are we going to have a play about this? You scornful boy, there's your part. (He hits her, and she falls down.)
+> Pisanio: Oh, gentlemen, help! She's my mistress, and yours! Oh, my lord Posthumus! You never killed Imogen till now. Help, help! My honored lady!
+> Cymbeline: Is the world going round?
+> Posthumus: Why am I so dizzy?
+> Pisanio: Wake up, my mistress!
+> Cymbeline: If this is true, the gods mean to kill me with joy.
+> Pisanio: How's my mistress?
+> Imogen: Oh, get out of my sight. You gave me poison. You're dangerous, man. Go away! Don't breathe where there are princes.
+> Cymbeline: That's Imogen's voice!
+o|credulous|Ready to believe anything.
+o|Egregious|Terrible.
+o|justicer|Judge.
+o|ingenious|Clever.
+o|amend|Make better.
+o|sacrilegious|Who robs churches.
+o|mire|Mud.
+o|bay|Bark at.
+w|Shall’s have a play of this|He's howling her name. She runs to him, and he thinks that it's a boy making fun of him, and he knocks her down. He's hurt her again, one last time, because he still can't see what's in front of him.
+j|There lie thy part|A "part" is an actor's part. And really it was a boy playing her.
+o|staggers|Dizziness.
+o|mortal|Deadly.
+w|get thee from my sight|She's just come round, and she thinks that Pisanio tried to poison her.
+o|tune|Voice.
+?|Why does he call himself all those names?|He can't find one that's bad enough. He says that he killed her, and then he says, no, that's a lie, I got somebody else to do it, and that's worse. He thought that he was sorry before. That was when he believed that she'd done it. Now he knows what he really did.
+@ 70-86
+> Pisanio: Lady, let the gods throw burning stones at me if I didn't think that the box I gave you was something precious. I got it from the queen.
+> Cymbeline: Is there still more?
+> Imogen: It poisoned me.
+> Cornelius: Oh, gods! I left out one thing that the queen confessed, and it'll prove that you're honest. She said, "If Pisanio's given his mistress that mixture that I gave him as a medicine, she's been served the way that I'd serve a rat."
+> Cymbeline: What's this, Cornelius?
+> Cornelius: Sir, the queen very often begged me to mix poisons for her. She always pretended that it was only to find things out, by killing low creatures, like cats and dogs, that nobody cares about. I was afraid that she meant something more dangerous. So I mixed something for her that'd stop all the signs of life for now, if you took it, but in a little while everything in your body would do its job again. Did you take some of it?
+> Imogen: I very likely did, because I was dead.
+> Belarius: My boys, that's where we went wrong.
+> Guiderius: This really is Fidele.
+> Imogen: Why did you throw your wife away from you? Imagine that you're on a rock, and now throw me again. (She puts her arms around him.)
+> Posthumus: Hang there like fruit, my soul, till the tree dies!
+> Cymbeline: Well now, my own flesh, my child! What, are you making me stand here like a dummy in this scene? Won't you speak to me?
+> Imogen: (She kneels.) Your blessing, sir.
+> Belarius: (To Guiderius and Arviragus) Though you loved this boy, I don't blame you. You had a reason to.
+> Cymbeline: Let my tears be holy water, falling on you! Imogen, your stepmother's dead.
+> Imogen: I'm sorry to hear it, my lord.
+> Cymbeline: Oh, she was wicked, and it's because of her that we're all meeting here so strangely. But her son's gone, and we don't know how, or where.
+o|sulphur|Burning yellow stuff, from thunderbolts.
+o|approve|Prove.
+o|confection|Mixture.
+o|cordial|A medicine for your heart.
+o|importuned|Begged.
+o|temper|Mix.
+o|vile|Low.
+o|esteem|Value.
+o|compound|Mix.
+o|cease|Stop.
+o|offices of nature|Jobs that your body does.
+j|I did, for I was dead|It's a perfectly sensible answer.
+w|Think that you are upon a rock|She's got her arms around him so tightly. "Throw me off now, and we'll both go over." It's a joke, and it's very brave, and it's the last thing that she ever says to him.
+p|Hang there like a fruit|It's one of the most beautiful lines in Shakespeare. The poet Tennyson died with his hand on the page. He's the tree. He hasn't got anything clever to say, for once.
+o|dullard|Fool with nothing to say.
+o|motive|Reason.
+b|Thy mother’s dead|He means her stepmother. She says, "I'm sorry." She's got very good manners.
+o|nought|Wicked.
+o|long of|Because of.
+@ 87-101
+> Pisanio: My lord, now that I'm not afraid, I'll tell the truth. When my lady was missing, Lord Cloten came to me with his sword out. He was foaming at the mouth, and he swore that if I didn't tell him which way she'd gone, I'd die that minute. By accident, I had a false letter from my master in my pocket. It told him to look for her in the mountains near Milford. He went rushing off there in a rage, in my master's clothes, that he'd made me give him. He had a filthy plan, and he'd sworn to rape my lady. I don't know any more about what happened to him.
+> Guiderius: Let me finish the story. I killed him there.
+> Cymbeline: Good heavens, the gods forbid! I don't want to have to give you a hard sentence, after your good deeds. Please, brave young man, say that it isn't true.
+> Guiderius: I've said it, and I did it.
+> Cymbeline: He was a prince.
+> Guiderius: A very rude one. The wrongs that he did me weren't at all like a prince. He provoked me with words that'd make me kick the sea, if it roared at me like that. I cut off his head, and I'm very glad that he isn't standing here to tell you this story about mine.
+> Cymbeline: I'm sorry for you. Your own tongue's found you guilty, and you've got to suffer our law. You're a dead man.
+> Imogen: I thought that that man without a head was my lord.
+> Cymbeline: Tie him up, and take him away from us.
+> Belarius: Stop, sir king. This man's better than the man that he killed, and his family's as good as yours. And he's done more for you than a whole gang of Clotens ever got a scar for. (To the guard) Leave his arms alone. They weren't born to be tied up.
+> Cymbeline: Why, old soldier, will you undo all the good that we haven't paid you for yet, by getting a taste of our anger? How's his family as good as ours?
+> Arviragus: He went too far there.
+> Cymbeline: And you'll die for it.
+> Belarius: We'll all three die. But I'll prove that two of us are as good as I've said that he is. My sons, I've got to say something that's dangerous for me, though perhaps it'll be good for you.
+> Arviragus: Your danger's ours.
+o|troth|The truth.
+o|discover’d|Told.
+o|feigned|False.
+o|frenzy|Rage.
+o|enforced|Took by force.
+o|posts|Hurries.
+o|unchaste|Filthy.
+o|violate|Rape.
+j|Let me end the story|"I can help you there. I killed him."
+o|forfend|Forbid.
+o|Deny’t again|Take it back.
+o|incivil|Rude.
+o|provoke|Make angry.
+o|spurn|Kick.
+o|condemn’d|Found guilty.
+j|That headless man|"Oh. That's who that was."
+o|offender|Guilty man.
+o|descended|Born.
+o|merited|Deserved.
+o|bondage|Being tied up.
+o|wrath|Anger.
+o|given out|Said.
+o|unfold|Tell.
+o|haply|Perhaps.
+@ 102-117
+> Guiderius: And our good luck's his.
+> Belarius: Here goes, then, if you'll let me. Great king, you had a subject who was called Belarius.
+> Cymbeline: What about him? He's a banished traitor.
+> Belarius: This old man's him. I'm banished, it's true. I don't know how I'm a traitor.
+> Cymbeline: Take him away. The whole world won't save him.
+> Belarius: Not so fast. First pay me for looking after your sons. And take it all away from me again, as soon as I've got it.
+> Cymbeline: Looking after my sons!
+> Belarius: I'm too blunt, and too rude. I'm kneeling. Before I get up, I'll get my sons on in the world. Then don't spare the old father. Mighty sir, these two young gentlemen, who call me father, and think that they're my sons, aren't mine. They're your own children, my king, and your own blood.
+> Cymbeline: What! My children!
+> Belarius: As sure as you were your father's. I'm old Morgan, and I'm that Belarius that you once banished. The only thing I'd done wrong was that you felt like it, and so was my punishment, and all my treason. All the harm that I did was what I suffered. These noble princes (because that's what they are) I've brought up for these twenty years. Whatever they can do is what I could teach them. Your highness knows how I was brought up. Their nurse, Euriphile, stole these children when I was banished, and I married her for it. I talked her into it. I'd already had the punishment for what I did then. Being beaten for being loyal stirred me up to be a traitor. The more it hurt you to lose them, the more it did what I'd wanted when I stole them. But, kind sir, here are your sons again, and I've got to lose two of the sweetest friends in the world. May the blessing of the heavens above fall on their heads like dew! Because they're good enough to be stars in heaven.
+> Cymbeline: You're crying while you say it. What you three have done for us is harder to believe than what you're telling me. I lost my children. If these are them, I don't know how I could wish for a pair of better sons.
+> Belarius: Please wait a minute. This gentleman, that I call Polydore, is your true Guiderius, good prince. This gentleman, my Cadwal, is Arviragus, your younger son. He was wrapped, sir, in a very fine blanket, that his mother the queen had made with her own hands, and I can easily bring it to prove it.
+> Cymbeline: Guiderius had a mole on his neck, a blood-red star. It was a wonderful mark.
+> Belarius: This is him. He's still got that mark that he was born with. That's why wise nature gave it to him, to be the proof of him now.
+> Cymbeline: Oh, what, am I a mother who's just had three children? No mother was ever gladder. May you be blessed, and after jumping out of your places so strangely, may you rule in them now! Oh, Imogen, you've lost a kingdom by this.
+> Imogen: No, my lord. I've got two worlds. Oh, my dear brothers, have we met like this? Oh, always say after this that I tell the truth better than you. You called me brother, when I was only your sister. I called you brothers, when that's what you really were.
+o|Assumed|Grown into.
+o|traitor|Person who betrays the king.
+j|First pay me for the nursing|"You can't kill me. You owe me for twenty years of babysitting."
+o|confiscate|Taken away.
+o|blunt and saucy|Plain and rude.
+o|prefer|Get on in the world.
+o|issue of your loins|Children.
+o|sometime|Once.
+o|pleasure|What you wanted.
+o|mere|Whole.
+o|treason|Betraying you.
+o|gentle|Noble.
+o|breeding|Upbringing.
+o|wedded|Married.
+o|Excited me|Stirred me up.
+o|benediction|Blessing.
+o|inlay|Decorate.
+o|Unlike|Hard to believe.
+o|lapp’d|Wrapped.
+o|curious mantle|Fine blanket.
+o|wrought|Made.
+o|probation|Proof.
+o|sanguine|Blood-red.
+w|Upon his neck a mole|A mole proved that Imogen was false, and it was a lie. Now another one proves that this is her brother, and it's true.
+o|stamp|Mark.
+o|donation|Giving it.
+o|deliverance|Having the baby.
+o|orbs|Places, like stars.
+w|Thou hast lost by this a kingdom|She was going to be queen. Now her brothers come first. She doesn't stop for one second.
+?|Why does Belarius own up now?|It'll save the boy. If he keeps quiet, Guiderius hangs. If he tells, he'll probably hang himself, and he'll lose them either way. He doesn't stop to think about it. He's stolen two sons, and now he gives them back, and it costs him everything. It's the best thing that he could've done.
+?|Is he a different king now?|He's laughing, and he's crying, and he says that he's like a mother who's had three babies. He's not grand at all. It took a lot to get him there. He's had to lose his wife, and his war, very nearly, and all his children, and find out that he was wrong about every single one of them.
+@ 118-126
+> Cymbeline: Have you met before?
+> Arviragus: Yes, my good lord.
+> Guiderius: And we loved each other the first time we met. We went on, till we thought that he was dead.
+> Cornelius: That was the queen's medicine that she swallowed.
+> Cymbeline: Oh, what a rare feeling that was! When will I hear all of it? This wild short version's got so many branches, and we ought to take them one by one. Where did you live, and how? And when did you go to work for our Roman prisoner? How did you leave your brothers? How did you meet them first? Why did you run away from court? And where to? I ought to ask you about all this, and about what made you three join the battle, and I don't know how much more, and everything else that goes with it, one thing after another. But this isn't the time or the place for so many questions. Look, Posthumus has dropped his anchor on Imogen. And she's like harmless lightning, throwing her looks at him, and her brothers, and me, and her master, and hitting everything with joy. And everybody's giving it back. Let's leave this place, and fill the temple with the smoke of our offerings. (To Belarius) You're my brother. That's how we'll always think of you.
+> Imogen: You're my father too, and you helped me, so that I could see this happy time.
+> Cymbeline: Everybody's overjoyed, except the ones who are tied up. Let them be happy too, because they'll have a taste of our comfort.
+> Imogen: My good master, I'll do something for you yet.
+> Lucius: Be happy!
+o|dram|Little dose.
+o|instinct|Feeling, without knowing why.
+o|abridgement|Short version.
+o|circumstantial branches|Lots of details.
+o|Distinction|Sorting out.
+j|Where? how lived you?|He's got as many questions as you have. He asks about ten of them, and he doesn't wait for an answer.
+o|by-dependencies|Things that go with it.
+o|inter’gatories|Questions.
+p|Posthumus anchors upon Imogen|He's a ship that's stopped at last.
+o|counterchange|Giving back and forth.
+o|severally|Each separately.
+o|smoke|Fill with smoke.
+o|hold|Think of.
+o|relieve|Help.
+o|bonds|Chains.
+?|What are they doing while he talks?|He tells us. They're holding on to each other, and she keeps looking around at everybody, and her face lights up at each of them. Shakespeare hasn't given them any more words. He's got the king to describe it, so that you'll look.
+@ 127-134
+> Cymbeline: That lost soldier, who fought so nobly, he'd have looked fine here, and made a king's thanks look better.
+> Posthumus: Sir, I'm the soldier who was with these three, looking poor. It suited what I was after then. Tell them that I was him, Iachimo. I had you down, and I could've finished you off.
+> Iachimo: (He kneels.) I'm down again. But now it's my heavy conscience that's bending my knee, like your strength did then. I beg you, take my life. I owe it to you so many times. But take your ring first. And here's the bracelet of the truest princess who ever swore to be faithful.
+> Posthumus: Don't kneel to me. The power that I've got over you is to spare you, and the spite that I've got against you is to forgive you. Live, and treat other people better.
+> Cymbeline: That's a noble judgment! We'll learn how to be generous from our son-in-law. The word's "pardon", for everybody.
+> Arviragus: You helped us, sir, as if you really meant to be our brother. We're glad that you are.
+> Posthumus: I'm your servant, princes. My good lord of Rome, call your fortune-teller. When I was asleep, I thought that great Jupiter came to me, on his eagle's back, and some ghosts from my own family. When I woke up, I found this label on my chest. What's in it is so hard, and so far from making sense, that I can't make anything out of it. Let him show how good he is at explaining it.
+> Lucius: Philarmonus!
+o|forlorn|Lost.
+o|becomed|Looked good in.
+o|company|Go with.
+o|beseeming|Looks.
+o|fitment|Something that suited.
+o|conscience|Knowing that you've done wrong.
+o|malice|Spite.
+o|doom’d|Judged.
+o|freeness|Being generous.
+o|holp|Helped.
+o|spritely shows|Ghosts.
+o|kindred|Family.
+o|containing|Contents.
+o|from sense in hardness|Hard to make sense of.
+o|collection|Meaning.
+o|construction|Explaining.
+?|Should Iachimo get away with it?|Posthumus could kill him, and nobody would mind. He says, "Live, and be nicer to people." It's the best thing that he does in the play. He knows that he needs forgiving himself. If Iachimo ought to die for what he did, so should he. And then the king says, "Pardon everybody," because he's seen how it's done.
+@ 135-142
+> Soothsayer: Here, my good lord.
+> Lucius: Read it, and tell us what it means.
+> Soothsayer: (He reads.) "When a lion's cub, who doesn't know himself, finds without looking for it, and is hugged by, a piece of tender air, and when branches that have been cut off a grand cedar tree, and have been dead for many years, come to life again, and are joined to the old trunk, and grow fresh, then Posthumus's troubles will end, and Britain will be lucky, and do well, and have peace and plenty." You're the lion's cub, Leonatus. That's what your name means, because "Leo-natus" is "born of a lion". (To Cymbeline) The piece of tender air is your good daughter. We say "mollis aer", for tender air, and "mollis aer" gives us "mulier", a woman. And I guess that this "mulier" is this loyal wife, who just now, exactly as the message says, was hugging you, tender as air, when you didn't know it, and weren't looking for it.
+> Cymbeline: That sounds likely.
+> Soothsayer: The tall cedar, royal Cymbeline, stands for you. And your cut branches mean your two sons. Belarius stole them, and people thought for many years that they were dead. Now they've come back to life, and they're joined to the great cedar, and their children promise Britain peace and plenty.
+> Cymbeline: Well, we'll start with my peace. And, Caius Lucius, though we've won, we give in to Caesar, and to the Roman empire. We promise to pay the tribute that we used to. Our wicked queen talked us out of it, and heaven's been fair, and laid a very heavy hand on her and hers.
+> Soothsayer: The fingers of the gods above are tuning the music of this peace. The vision that I told Lucius about, before the first blow of this battle, that's hardly cold yet, has come completely true right now. Because the Roman eagle, flying high up from the south to the west, got smaller, and vanished in the sunbeams. It meant that our princely eagle, mighty Caesar, would be friends again with shining Cymbeline, who's shining here in the west.
+> Cymbeline: Let's praise the gods, and let the curling smoke climb up to their noses from our holy altars. Let's tell all our people about this peace. Let's go forward. Let a Roman flag and a British one wave together as friends. We'll march through London like that, and in great Jupiter's temple we'll sign our peace, and seal it with feasts. Set off! No war ever ended with a peace like this, before people had even washed the blood off their hands. (They go.)
+o|apt|Right.
+o|import|Mean.
+j|“mollis aer|It's Latin. It's a terrible bit of guessing, and it was an old one even then. He's very proud of it.
+o|divine|Guess.
+o|constant|Faithful.
+o|oracle|Message from a god.
+o|clipp’d about|Hugged.
+o|This hath some seeming|"That sounds likely." The king's being kind.
+o|Personates|Stands for.
+o|issue|Children.
+w|Although the victor, we submit|They've won. And he pays up anyway. The queen talked him out of it, and she was wrong. A whole war's been fought, over some money that he could've just paid.
+o|wonted|Usual.
+o|dissuaded|Talked out of it.
+o|harmony|Music.
+o|ere the stroke|Before the first blow.
+o|accomplish’d|Finished.
+w|vanish’d: which foreshow’d|He said last time that it meant that Rome would win. Now it means that everybody's friends. He's a very good fortune-teller, if you ask him afterward.
+o|imperial|Of the emperor.
+o|Laud|Praise.
+o|crooked|Curling.
+o|altars|Tables for offerings to the gods.
+o|Publish|Announce.
+o|ensign|Flag.
+o|ratify|Sign, make official.
+b|with such a peace|There was a real emperor Augustus, and there was peace all over his empire. In that time, a long way away, Jesus was born. Nobody in the play knows about it. A lot of people in the audience would have worked it out.
+?|What's the play about, when you put it all together?|Being wrong about people, I think. Nearly everybody is, and they've all got good evidence. And then there's being forgiven, and nobody's earned it. Some people think that it's a mess, with too much in it. Some people love it more than nearly anything else that he wrote. A few people manage both.
+?|How many secrets come out in this scene?|Somebody counted about twenty-five. And here's the funny thing: we knew nearly all of them already. So we aren't surprised. We're watching their faces. Every one of them's got one piece of the puzzle, and they've all been miserable because they couldn't see the rest. Then they stand in a ring, and put the pieces down, one after another.
+EXPLAIN|Everybody comes together, and everything comes out. The queen's died, and she's confessed. Iachimo tells the truth about the bracelet. Posthumus finds out that Imogen's alive, after he's knocked her down. Belarius gives the king his sons back. Posthumus forgives Iachimo, and the king forgives everybody. He agrees to pay Rome, and it's peace.
