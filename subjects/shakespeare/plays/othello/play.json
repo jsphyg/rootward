@@ -263,6 +263,34 @@
    1,
    "play the swan.",
    "play the swan,"
+  ],
+  [
+   "1.1",
+   39,
+   4,
+   "some cheque",
+   "some check"
+  ],
+  [
+   "2.3",
+   101,
+   0,
+   "they cheque",
+   "they check"
+  ],
+  [
+   "3.3",
+   32,
+   7,
+   "private cheque",
+   "private check"
+  ],
+  [
+   "4.3",
+   14,
+   1,
+   "his cheques",
+   "his checks"
   ]
  ],
  "names": [
@@ -298,7 +326,8 @@
   "“marry her” (4.1)",
   "“cries on murder”, “mangled you” and “I am sorry to find you thus” (5.1)",
   "“every puny whipster” (5.2)",
-  "seventeen punctuation marks, and two labels that say who is speaking"
+  "seventeen punctuation marks, and two labels that say who is speaking",
+  "“check”, that was spelled “cheque” (1.1, 2.3, 3.3, 4.3)"
  ],
  "words": [
   [

@@ -102,6 +102,12 @@
   "about": "A prince wastes his time with thieves and a fat old knight, while a rebel army gets ready to fight his father."
  },
  {
+  "slug": "henry-iv-part-ii",
+  "title": "Henry IV, Part 2",
+  "kind": "History, sad and funny",
+  "about": "The king's dying, the prince is about to take over, and a fat old knight thinks that he's going to be rich."
+ },
+ {
   "slug": "henry-v",
   "title": "Henry V",
   "kind": "History, war",

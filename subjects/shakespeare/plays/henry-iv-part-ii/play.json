@@ -1,0 +1,424 @@
+{
+ "title": "Henry IV, Part 2",
+ "slug": "henry-iv-part-ii",
+ "src": "henry-iv-part-ii",
+ "sp": [],
+ "fix": [
+  [
+   "1.1",
+   6,
+   2,
+   "himself wilt answer",
+   "himself will answer"
+  ],
+  [
+   "1.2",
+   24,
+   0,
+   "our soldiership",
+   "your soldiership"
+  ],
+  [
+   "1.2",
+   60,
+   0,
+   "chequed him",
+   "checked him"
+  ],
+  [
+   "2.2",
+   7,
+   0,
+   "one thing, Poins",
+   "one thing, Poins?"
+  ],
+  [
+   "2.2",
+   40,
+   0,
+   "how be writes",
+   "how he writes"
+  ],
+  [
+   "2.4",
+   58,
+   0,
+   "abrawl",
+   "a brawl"
+  ],
+  [
+   "2.4",
+   59,
+   0,
+   "Heren",
+   "Hiren"
+  ],
+  [
+   "2.4",
+   75,
+   0,
+   "He you not hurt",
+   "Are you not hurt"
+  ],
+  [
+   "2.4",
+   150,
+   0,
+   "not read to burst",
+   "not ready to burst"
+  ],
+  [
+   "3.2",
+   88,
+   0,
+   "we wilt have",
+   "we will have"
+  ],
+  [
+   "4.1",
+   24,
+   2,
+   "valiant gentlemen",
+   "valiant gentleman"
+  ],
+  [
+   "4.2",
+   32,
+   3,
+   "capitol treason",
+   "capital treason"
+  ],
+  [
+   "4.3",
+   10,
+   0,
+   "rebuke and cheque",
+   "rebuke and check"
+  ],
+  [
+   "5.2",
+   25,
+   14,
+   "I “ll bear",
+   "I’ll bear"
+  ],
+  [
+   "5.3",
+   24,
+   0,
+   "I hove to",
+   "I hope to"
+  ],
+  [
+   "5.5",
+   45,
+   2,
+   "I beard a bird",
+   "I heard a bird"
+  ]
+ ],
+ "show": {
+  "Prince Henry Poins": "Prince and Poins",
+  "Gloucester Clarence": "Gloucester and Clarence"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.I": "The liar comes first",
+  "1.1": "Your son did thus and thus",
+  "1.2": "A deaf man and a judge",
+  "1.3": "Counting to twenty-five thousand",
+  "2.1": "The landlady's bill",
+  "2.2": "Can a prince be sad?",
+  "2.3": "You left him",
+  "2.4": "I am old, I am old",
+  "3.1": "The king can't sleep",
+  "3.2": "Old men and new soldiers",
+  "4.1": "The archbishop in armor",
+  "4.2": "Let's drink together",
+  "4.3": "What wine's good for",
+  "4.4": "Good news, and a bad turn",
+  "4.5": "The crown on the pillow",
+  "5.1": "Pigeons for dinner",
+  "5.2": "What will he do to the judge?",
+  "5.3": "Pistol's got news",
+  "5.4": "No more music",
+  "5.5": "I know thee not, old man",
+  "5.E": "Please clap"
+ },
+ "pitch": "It's the second half of Henry IV, Part 1, and it's older, and sadder, and just as funny. The king's dying. The prince has got to grow up. And Falstaff, who's never told the truth in his life, is sure that when his friend's king, he'll never have to worry again. You'll want him to be right. You'll know that he can't be.",
+ "ask": "What do you owe your old friends, when you change?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“will answer” (1.1)",
+  "“your soldiership” and “checked” (1.2)",
+  "a question mark and “how he writes” (2.2)",
+  "“a brawl”, “Hiren”, “Are you not hurt” and “ready” (2.4)",
+  "Shallow's line about death, which was given to Shadow, and Silence's line about fifty-five years, which was given to Bullcalf (3.2)",
+  "“we will have” (3.2)",
+  "“gentleman” (4.1)",
+  "“capital” (4.2)",
+  "“check” (4.3)",
+  "“I'll” (5.2)",
+  "“hope” (5.3)",
+  "“heard” (5.5)"
+ ],
+ "words": [
+  [
+   "sack",
+   "sherry, strong sweet wine"
+  ],
+  [
+   "liege",
+   "lord, king"
+  ],
+  [
+   "power",
+   "an army"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "anon",
+   "soon"
+  ],
+  [
+   "sirrah",
+   "a word for calling a servant or a boy"
+  ],
+  [
+   "marry",
+   "well, or yes"
+  ],
+  [
+   "an, an't",
+   "if, if it"
+  ],
+  [
+   "whoreson",
+   "damn. It's really “son of a whore”"
+  ],
+  [
+   "knave, varlet",
+   "a rascal"
+  ],
+  [
+   "wherefore",
+   "why"
+  ],
+  [
+   "troth",
+   "truth, promise"
+  ],
+  [
+   "prithee, pray",
+   "please"
+  ],
+  [
+   "wench",
+   "girl"
+  ],
+  [
+   "griefs",
+   "complaints"
+  ],
+  [
+   "redress",
+   "putting something right"
+  ],
+  [
+   "humour",
+   "mood"
+  ],
+  [
+   "office",
+   "job, or duty"
+  ],
+  [
+   "methinks",
+   "I think"
+  ],
+  [
+   "a'",
+   "he, when somebody's talking fast"
+  ],
+  [
+   "thou, thee, thy",
+   "you, you, your, to a friend or to a servant"
+  ]
+ ],
+ "who": [
+  [
+   "King Henry the Fourth",
+   "",
+   "He took the crown from another king, and he's paid for it ever since. He's very sick now."
+  ],
+  [
+   "Prince Henry",
+   "",
+   "His oldest son. Everybody calls him Hal, or Harry. He killed Hotspur in the last play."
+  ],
+  [
+   "Sir John Falstaff",
+   "FAWL-staff",
+   "A fat old knight, who drinks, borrows and lies. He's sure that Hal loves him."
+  ],
+  [
+   "The Lord Chief-Justice",
+   "",
+   "The top judge in England. He once sent the prince to prison."
+  ],
+  [
+   "Prince John of Lancaster",
+   "LANG-kiss-ter",
+   "Hal's younger brother. He never laughs."
+  ],
+  [
+   "Clarence and Gloucester",
+   "GLOSS-ter",
+   "Hal's other two brothers."
+  ],
+  [
+   "Warwick and Westmoreland",
+   "WORR-ick, WEST-mer-lund",
+   "Lords who are on the king's side."
+  ],
+  [
+   "The Earl of Northumberland",
+   "north-UM-ber-lund",
+   "Hotspur's father. He stayed at home, and his son died."
+  ],
+  [
+   "Lady Percy",
+   "",
+   "Hotspur's widow."
+  ],
+  [
+   "The Archbishop of York",
+   "",
+   "He's leading the rebels now."
+  ],
+  [
+   "Mowbray, Hastings and Lord Bardolph",
+   "MOH-bray",
+   "Rebels. Lord Bardolph isn't the Bardolph with the red nose."
+  ],
+  [
+   "Mistress Quickly",
+   "",
+   "She runs the tavern. The play calls her the Hostess. Her words come out wrong."
+  ],
+  [
+   "Doll Tearsheet",
+   "TAIR-sheet",
+   "A prostitute. She's got a terrible temper, and she's fond of Falstaff."
+  ],
+  [
+   "Pistol",
+   "",
+   "A soldier who shouts lines from old plays."
+  ],
+  [
+   "Bardolph and Poins",
+   "",
+   "Bardolph's Falstaff's friend, with a very red nose. Poins is the prince's."
+  ],
+  [
+   "The page",
+   "",
+   "A tiny, cheeky boy, that the prince gave to Falstaff."
+  ],
+  [
+   "Shallow and Silence",
+   "",
+   "Two old country judges."
+  ],
+  [
+   "Davy",
+   "",
+   "Shallow's servant. He really runs the farm."
+  ]
+ ],
+ "merge": [
+  [
+   "2.2",
+   45,
+   3,
+   9
+  ]
+ ],
+ "who_fix": [
+  [
+   "3.2",
+   13,
+   "Shallow"
+  ],
+  [
+   "3.2",
+   31,
+   "Shallow"
+  ],
+  [
+   "3.2",
+   100,
+   "Silence"
+  ],
+  [
+   "2.4",
+   147,
+   "Falstaff"
+  ],
+  [
+   "1.1",
+   3,
+   "Lord Bardolph"
+  ],
+  [
+   "4.2",
+   27,
+   "Lancaster"
+  ],
+  [
+   "4.3",
+   31,
+   "Falstaff"
+  ],
+  [
+   "4.4",
+   20,
+   "King"
+  ],
+  [
+   "4.4",
+   24,
+   "King"
+  ],
+  [
+   "4.5",
+   31,
+   "King"
+  ],
+  [
+   "4.5",
+   35,
+   "King"
+  ],
+  [
+   "5.3",
+   39,
+   "Falstaff"
+  ],
+  [
+   "5.E",
+   1,
+   "Dancer"
+  ]
+ ]
+}

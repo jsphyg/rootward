@@ -25,11 +25,6 @@
   ],
   [
    "4.1",
-   2,
-   "Boy"
-  ],
-  [
-   "4.1",
    5,
    "Mariana"
   ],
@@ -391,6 +386,13 @@
    "Friar Thomas and Friar Peter",
    "",
    "Two friars who help the Duke."
+  ]
+ ],
+ "who_fix": [
+  [
+   "4.1",
+   2,
+   "Boy"
   ]
  ]
 }

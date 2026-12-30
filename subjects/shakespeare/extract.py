@@ -60,8 +60,12 @@ if os.path.exists(os.path.join(R,'induction.xhtml')):
     for sec in ET.parse(os.path.join(R,'induction.xhtml')).getroot().iter(X+'section'):
         m=re.search(r'induction-scene-(\d+)$',sec.get('id') or '')
         if m: S['1.I'+m[1]]=scene(sec)
+        elif sec.get('id')=='induction' and 'scene' in (sec.get(T) or ''): S['1.I']=scene(sec)
 for a in range(1,6): add(f'act-{a}.xhtml',a)
 if os.path.exists(os.path.join(R,'epilogue.xhtml')): add('epilogue.xhtml',5)
+for k,r,w in cfg.get('who_fix',[]): S[k]['rows'][r]['who']=w   # a speech that the source gives to the wrong person, or to nobody
+for k,r,i,j in cfg.get('merge',[]):   # a letter's signature that came out as several lines
+    L=S[k]['rows'][r]['lines'];L[i:j+1]=[re.sub('^“ ','“',' '.join(L[i:j+1]))]
 for k,r,i,a,b in cfg.get('fix',[]):
     L=S[k]['rows'][r]['lines'];assert L[i].count(a)==1,(k,r,i,L[i]);L[i]=L[i].replace(a,b)
 os.makedirs(PLAY,exist_ok=True)

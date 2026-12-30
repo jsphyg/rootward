@@ -139,6 +139,27 @@
    0,
    "pastime I what",
    "pastime I: what"
+  ],
+  [
+   "4.1",
+   68,
+   0,
+   "that cheque",
+   "that check"
+  ],
+  [
+   "5.4",
+   30,
+   0,
+   "the Counter-cheque",
+   "the Counter-check"
+  ],
+  [
+   "5.4",
+   34,
+   0,
+   "the Countercheque",
+   "the Countercheck"
   ]
  ],
  "show": {
@@ -184,7 +205,8 @@
   "“that I may drink thy tidings” (3.2)",
   "“for challengers” (4.3)",
   "“God ’ild you” (5.4)",
-  "eight missing or wrong marks, such as commas and colons (1.2, 2.7, 3.3, 3.4, 4.3, 5.4)"
+  "eight missing or wrong marks, such as commas and colons (1.2, 2.7, 3.3, 3.4, 4.3, 5.4)",
+  "“check”, that was spelled “cheque” (4.1, 5.4)"
  ],
  "words": [
   [
