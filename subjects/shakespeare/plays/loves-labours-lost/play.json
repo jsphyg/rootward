@@ -1,0 +1,212 @@
+{
+ "title": "Love's Labour's Lost",
+ "slug": "loves-labours-lost",
+ "src": "loves-labours-lost",
+ "sp": [],
+ "fix": [
+  [
+   "5.2",
+   43,
+   29,
+   "To cheque their",
+   "To check their"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone",
+  "Spring",
+  "Winter"
+ ],
+ "titles": {
+  "1.1": "No women for three years",
+  "1.2": "A soldier in love",
+  "2.1": "The princess in the field",
+  "3.1": "Two letters, one messenger",
+  "4.1": "The wrong letter",
+  "4.2": "The deer, in Latin",
+  "4.3": "Four men and four poems",
+  "5.1": "We need a show",
+  "5.2": "Russians, heroes, and a messenger"
+ },
+ "pitch": "Four young men swear to study for three years, and never look at a woman. The same afternoon, four women turn up. It's the wordiest play that Shakespeare ever wrote. Everybody in it is drunk on words, and some of the jokes have gone cold, so this is one where the notes really earn their keep. Stay for the ending. There isn't another one like it.",
+ "ask": "If you're good at talking, how does anybody know when you mean it?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“check their folly” (5.2)"
+ ],
+ "words": [
+  [
+   "forsworn",
+   "having broken your word"
+  ],
+  [
+   "wit",
+   "cleverness, quickness"
+  ],
+  [
+   "affection",
+   "love, or showing off"
+  ],
+  [
+   "favour",
+   "a present from a lover; also a face"
+  ],
+  [
+   "swain",
+   "country boy"
+  ],
+  [
+   "wench",
+   "girl"
+  ],
+  [
+   "folly",
+   "silliness"
+  ],
+  [
+   "fair",
+   "beautiful, or blond"
+  ],
+  [
+   "marry",
+   "well, or by Mary; it's only for emphasis"
+  ],
+  [
+   "welkin",
+   "sky"
+  ],
+  [
+   "a’",
+   "he"
+  ],
+  [
+   "bootless",
+   "useless"
+  ]
+ ],
+ "who": [
+  [
+   "The King of Navarre",
+   "nuh-VAR",
+   "A young king with a big idea. His name's Ferdinand, but nobody uses it."
+  ],
+  [
+   "Biron",
+   "be-ROON",
+   "The cleverest of his friends, and he knows it. Some books spell it Berowne."
+  ],
+  [
+   "Longaville",
+   "LONG-uh-vil",
+   "Tall, and sharp-tongued."
+  ],
+  [
+   "Dumain",
+   "doo-MAIN",
+   "Young, and good-looking."
+  ],
+  [
+   "The Princess of France",
+   "",
+   "She's come on business for her sick father. She's funny, and she's nobody's fool."
+  ],
+  [
+   "Rosaline",
+   "",
+   "Her friend, with dark hair and dark eyes. She's as quick as Biron is."
+  ],
+  [
+   "Maria and Katharine",
+   "",
+   "Her other two friends."
+  ],
+  [
+   "Boyet",
+   "boy-ET",
+   "An old French lord who looks after the ladies, and gossips."
+  ],
+  [
+   "Don Armado",
+   "ar-MAH-doe",
+   "A poor, proud Spanish soldier, who never uses a short word."
+  ],
+  [
+   "Moth",
+   "mote, or moth",
+   "His page, a tiny, very sharp boy."
+  ],
+  [
+   "Costard",
+   "",
+   "A country boy. He can't read, and nobody can beat him."
+  ],
+  [
+   "Jaquenetta",
+   "jak-en-ETT-uh",
+   "A dairymaid."
+  ],
+  [
+   "Holofernes",
+   "hol-oh-FUR-neez",
+   "The village schoolmaster. He talks half in Latin."
+  ],
+  [
+   "Sir Nathaniel",
+   "",
+   "The parson. He thinks that Holofernes is wonderful. Priests were called \"Sir\"."
+  ],
+  [
+   "Dull",
+   "",
+   "The village policeman."
+  ],
+  [
+   "Mercade",
+   "mar-CAH-day",
+   "A messenger."
+  ]
+ ],
+ "merge": [
+  [
+   "1.1",
+   83,
+   0,
+   1
+  ],
+  [
+   "4.1",
+   26,
+   0,
+   1
+  ],
+  [
+   "5.1",
+   24,
+   0,
+   2
+  ]
+ ],
+ "who_fix": [
+  [
+   "4.3",
+   21,
+   "Biron"
+  ],
+  [
+   "5.2",
+   227,
+   "Biron"
+  ],
+  [
+   "5.2",
+   421,
+   "Armado"
+  ],
+  [
+   "5.2",
+   423,
+   "Song"
+  ]
+ ]
+}

@@ -1,0 +1,143 @@
+== 2.1
+WHERE|d|The same.
+WHO|The princess of France, with three ladies, Rosaline, Maria and Katharine, and an old lord called Boyet. Then the king and his friends.
+WANT|She's come on business, for her father. The king can't let her into his house.
+BEFORE|She's heard about the oath.
+@ 0-1
+> The princess comes in, with Rosaline, Maria, Katharine, Boyet and some lords.
+> Boyet: Now, madam, be at your very best. Think about who your father the king's sending, and who he's sending you to, and what the message is. You're somebody that the whole world thinks is precious. You're going to talk to the one man who's got every perfect thing that a man can have, the matchless king of Navarre. And what you're asking for is as big as Aquitaine, a fit present for a queen's wedding. So be as generous with your charm now as Nature was, when she made charm so expensive, by starving everybody else in the world, and giving all of it to you.
+@ 2:0-2:6
+> Princess: Good Lord Boyet, my looks are only so-so, but they don't need the fancy paint of your praise. It's the eye that decides what beauty's worth. It isn't something for salesmen to shout about. It makes me less proud to hear you say how good I am than it makes you happy to be thought clever, when you use up your brains praising mine.
+@ 2:7-2:21
+> Princess: But now I'll give you a job, since you've been giving me one. Good Boyet, you know, because gossip tells everybody everything, that Navarre's made a promise. Until three years of hard study have gone by, no woman can come near his silent court. So we think that we ought to find out what he wants, before we go in at his forbidden gates. And for that, because we're sure how good you are, we've picked you to speak up for us. Tell him that the king of France's daughter's here on serious business, and wants it done quickly, and is asking to talk to his grace in person. Hurry, tell him that, while we wait for his high and mighty answer, like humble people who've come to beg.
+@ 3-6
+> Boyet: I'm proud to have the job. I'll go willingly.
+> Princess: All pride's willing, and so is yours. (Boyet goes.) Who are the people who've sworn, my dear lords, along with this good duke?
+> First Lord: Lord Longaville's one of them.
+> Princess: Do you know him?
+@ 7-9
+> Maria: I know him, madam. I saw this Longaville in Normandy, at the wedding of Lord Perigort and Jaques Falconbridge's beautiful daughter. People think that he's got wonderful talents. He's good at learning, and splendid at fighting. Anything that he wants to do well suits him. There's only one mark on his shine, if a shine like that can be marked at all. He's got a sharp mind, and he doesn't care how he uses it. It's got an edge that can cut, and he always wants it to. He won't spare anybody who comes within reach.
+> Princess: Some funny lord who makes fun of people, probably. Is that it?
+> Maria: The people who know him best say so most.
+@ 10-11
+> Princess: Clever people like that don't last. They wither while they're still growing. Who are the others?
+> Katharine: There's young Dumain, who's got every talent. Everybody who loves goodness loves him for being good. He could do the most harm, and he knows the least about it. He's got enough brains to make an ugly body look good, and he's got a good enough body to be liked if he had no brains. I saw him once at Duke Alençon's. And what I've told you is much too little, next to how good I saw that he was.
+@ 12
+> Rosaline: Another one of these students was there with him then, if what I've heard is true. They call him Biron. I never spent an hour talking to a funnier man, without it ever getting out of hand. His eye keeps finding things for him to be clever about. Whatever the one catches sight of, the other one turns into a joke that makes you laugh. And his lovely tongue, that says what he's thinking, puts it in such neat and charming words that old people stop work to listen to his stories, and young people are completely carried away. He talks so sweetly, and so easily.
+@ 13-15
+> Princess: God bless my ladies! Are they all in love? Every one of them's covered her own man with such fancy praise.
+> First Lord: Here comes Boyet.
+> Boyet comes back.
+@ 16-18
+> Princess: Now, are we being let in, my lord?
+> Boyet: Navarre had heard that you were coming, dear lady. Before I got there, he and his partners in the oath were all getting ready to meet you. Well, I found out this much. He means to have you stay in the field, like somebody who's come here to attack his court, sooner than look for a way around his oath, and let you into his house with nobody in it. Here comes Navarre.
+> The king comes in, with Longaville, Dumain, Biron and servants.
+@ 19-27
+> King: Beautiful princess, welcome to the court of Navarre.
+> Princess: You can have "beautiful" back. And I haven't had "welcome" yet. The roof of this court's too high to be yours, and being welcomed to the open fields is too low to be mine.
+> King: You will be welcome to my court, madam.
+> Princess: Then I'll be welcome. Take me there.
+> King: Listen to me, dear lady. I've sworn an oath.
+> Princess: Our Lady help my lord! He's going to break it.
+> King: Not for the world, beautiful madam, not of my own will.
+> Princess: Why, will's what will break it. Will, and nothing else.
+> King: Your ladyship doesn't know what it is.
+@ 28-30
+> Princess: If my lord didn't either, he'd be wise not to know. As it is, what he knows is going to turn out to be stupid. I hear that your grace has sworn not to have any guests. It's a deadly sin to keep that oath, my lord, and it's a sin to break it. But forgive me, I'm being too bold too quickly. It doesn't suit me to teach a teacher. Please read this, about why I've come, and give me a quick answer. (She gives him a paper.)
+> King: Madam, I will, if I can do it quickly.
+> Princess: You'll want to do it sooner, to get rid of me. Because if you make me stay, you'll be a liar.
+@ 31-45
+> Biron: (To Rosaline) Didn't I dance with you in Brabant once?
+> Rosaline: Didn't I dance with you in Brabant once?
+> Biron: I know that you did.
+> Rosaline: Then how silly it was to ask!
+> Biron: You mustn't be so sharp.
+> Rosaline: It's because of you, for spurring me on with questions like that.
+> Biron: Your mind's too hot. It's going too fast. It'll get tired.
+> Rosaline: Not until it's left its rider in the mud.
+> Biron: What time is it?
+> Rosaline: The time when fools ask.
+> Biron: Now good luck to your mask!
+> Rosaline: Good luck to the face that it covers!
+> Biron: And may it send you a lot of lovers!
+> Rosaline: Amen, as long as you aren't one of them.
+> Biron: Then I'm leaving.
+@ 46:0-46:12
+> King: (To the princess) Madam, your father here says that he's paid a hundred thousand crowns. That's only half of the full amount that my father spent on his wars. But let's say that he or I got that money, and neither of us did. There's still another hundred thousand to pay. As a promise for that, we've got one part of Aquitaine, although it isn't worth that much. So if the king, your father, will pay back just the half that he still owes, we'll give up our right to Aquitaine, and stay good friends with his majesty.
+@ 46:13-46:24
+> King: But he doesn't seem to be planning that. Because here he's asking for a hundred thousand crowns to be paid back to him. He doesn't say that he'll pay a hundred thousand crowns, and have Aquitaine for his own. And we'd much rather give it up, and have back the money that our father lent, than keep Aquitaine with bits cut off it. Dear princess, if what he's asking for wasn't so far from reasonable, somebody as beautiful as you would make me give in, a bit against reason, and you'd go back to France with everything that you wanted.
+@ 47-50
+> Princess: You're doing my father the king a great wrong, and you're hurting your own good name, by not admitting that you've had money that was honestly paid.
+> King: I swear that I never heard about it. And if you can prove it, I'll pay it back, or give up Aquitaine.
+> Princess: We'll hold you to that. Boyet, you can show him receipts for that amount, from the officers of Charles, his father.
+> King: Show me those, then.
+@ 51-54
+> Boyet: If you please, your grace, the package hasn't come yet with that and the other papers tied up in it. You'll see them tomorrow.
+> King: That'll be enough for me. When we meet, I'll agree to anything that's fair and reasonable. In the meantime, take whatever welcome I can honorably offer to somebody as good as you, without breaking my honor. You can't come through my gates, beautiful princess. But you'll be treated so well out here that you'll feel as if you were staying in my heart, even though you can't stay in my house. Be kind, and think of an excuse for me. Goodbye. We'll visit you again tomorrow.
+> Princess: Good health and sweet hopes go with your grace!
+> King: I wish you the same thing that you wish me, wherever you are! (He goes.)
+@ 55-67
+> Biron: (To Rosaline) Lady, I'll speak well of you to my own heart.
+> Rosaline: Please do give it my good wishes. I'd be glad to see it.
+> Biron: I wish that you could hear it groaning.
+> Rosaline: Is the poor fool sick?
+> Biron: Sick at the heart.
+> Rosaline: Oh dear, let some blood out of it.
+> Biron: Would that do it any good?
+> Rosaline: My medicine says yes. "Aye."
+> Biron: Will you prick it with your eye?
+> Rosaline: No, it isn't sharp. I'll use my knife.
+> Biron: Now, God save your life!
+> Rosaline: And save yours from being too long!
+> Biron: I can't stay to say thank you. (He moves away.)
+@ 68-80
+> Dumain: Sir, please, a word. Who's that lady?
+> Boyet: She's Alençon's heir. Her name's Katharine.
+> Dumain: A fine lady. Monsieur, goodbye. (He goes.)
+> Longaville: Please, a word with you. What's that one, in the white?
+> Boyet: A woman, sometimes, if you've seen her in the light.
+> Longaville: Perhaps a light one, in the light. I'd like her name.
+> Boyet: She's only got one, for herself. It'd be a shame if you wanted it.
+> Longaville: Please, sir, whose daughter is she?
+> Boyet: Her mother's, I've heard.
+> Longaville: God bless your beard!
+> Boyet: Good sir, don't be offended. She's one of the Falconbridges.
+> Longaville: Well, my temper's over. She's a very sweet lady.
+> Boyet: Quite likely, sir. She may be. (Longaville goes.)
+@ 81-86
+> Biron: (Coming back) What's her name, the one in the cap?
+> Boyet: Rosaline, by good luck.
+> Biron: Is she married or not?
+> Boyet: To doing what she wants, sir, or something like that.
+> Biron: You're welcome, sir. Goodbye.
+> Boyet: Goodbye to me, sir, and you're welcome to go. (Biron goes.)
+@ 87-98
+> Maria: That last one's Biron, the crazy, funny lord. He never says a word that isn't a joke.
+> Boyet: And every joke's only a word.
+> Princess: You did well to take him up on every word.
+> Boyet: I was as ready to grab hold of him as he was to climb aboard.
+> Maria: Two hot sheep, my goodness!
+> Boyet: And why not ships? We're not sheep, sweet lamb, unless we can feed on your lips.
+> Maria: You're the sheep, and I'm the field. Is that the end of the joke?
+> Boyet: If you'll let me graze. (He tries to kiss her.)
+> Maria: No you don't, nice animal. My lips aren't common land, though they are parted.
+> Boyet: Who do they belong to?
+> Maria: To my luck, and to me.
+> Princess: Clever people will always squabble. But be friends, dear people. This war of words would be much better used on Navarre and his bookworms. It's wasted here.
+@ 99-104
+> Boyet: I've been watching, and I'm hardly ever wrong. If the silent speeches of the heart, that you can see in the eyes, aren't fooling me now, Navarre's caught something.
+> Princess: What?
+> Boyet: What we lovers call being smitten.
+> Princess: What makes you think so?
+> Boyet: Why, everything about him went back to live in his eyes, and peeped out, full of longing. His heart's like a jewel with your picture carved on it, and it was so proud of that, that the pride showed in his eye. His tongue was so cross that it could only talk, and not see, that it tripped over itself, trying to get into his eyes. All his senses went to that one sense, just to feel what it's like to look at the most beautiful of the beautiful. I thought that all his senses were locked up in his eye, like jewels in glass, for some prince to buy. They were showing what they were worth from behind the glass, and telling you to buy them as you walked by. You could read such amazement in the margins of his face that every eye could see how his eyes were bewitched with gazing. I'll give you Aquitaine, and everything that he's got, if you give him just one loving kiss for me.
+> Princess: Let's go to our tent. Boyet's in one of his moods.
+@ 105-113
+> Boyet: Only to say in words what his eye's already said. All I did was to make a mouth for his eye, by giving it a tongue. And I know that it won't lie.
+> Rosaline: You're an old dealer in love, and you talk about it very cleverly.
+> Maria: He's Cupid's grandfather, and Cupid tells him the news.
+> Rosaline: Then Venus took after her mother, because her father's ugly.
+> Boyet: Do you hear, my crazy girls?
+> Maria: No.
+> Boyet: What then, do you see?
+> Rosaline: Yes, we see the way out.
+> Boyet: You're too good for me. (They go.)

@@ -136,5 +136,11 @@
   "title": "Measure for Measure",
   "kind": "Comedy, a dark one",
   "about": "A strict judge tells a young nun that he'll spare her brother's life if she'll sleep with him."
+ },
+ {
+  "slug": "loves-labours-lost",
+  "title": "Love's Labour's Lost",
+  "kind": "Comedy, full of wordplay",
+  "about": "Four young men swear off women for three years, on the same day that four women come to visit."
  }
 ]
