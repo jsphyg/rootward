@@ -108,6 +108,12 @@
   "about": "The king's dying, the prince is about to take over, and a fat old knight thinks that he's going to be rich."
  },
  {
+  "slug": "the-merry-wives-of-windsor",
+  "title": "The Merry Wives of Windsor",
+  "kind": "Comedy, farce",
+  "about": "A fat, broke old knight sends the same love letter to two married women, and they're best friends."
+ },
+ {
   "slug": "henry-v",
   "title": "Henry V",
   "kind": "History, war",

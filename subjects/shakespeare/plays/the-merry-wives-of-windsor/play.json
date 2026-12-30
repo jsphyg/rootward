@@ -1,0 +1,487 @@
+{
+ "title": "The Merry Wives of Windsor",
+ "slug": "the-merry-wives-of-windsor",
+ "src": "the-merry-wives-of-windsor",
+ "sp": [],
+ "fix": [
+  [
+   "1.1",
+   149,
+   0,
+   "la![He",
+   "la! [He"
+  ],
+  [
+   "2.1",
+   24,
+   0,
+   "Fordand",
+   "Ford and"
+  ],
+  [
+   "3.5",
+   6,
+   0,
+   "when had been swelled",
+   "when I had been swelled"
+  ],
+  [
+   "3.5",
+   39,
+   0,
+   "No. Master Brook",
+   "No, Master Brook"
+  ]
+ ],
+ "show": {
+  "Justice Shallow": "Shallow",
+  "Sir Hugh Evans": "Evans",
+  "Doctor Caius": "Caius",
+  "Anne Page": "Anne",
+  "Shallow, Page, etc.": "Shallow, Page and others",
+  "Page, Shallow, and Slender": "Page, Shallow and Slender"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "You killed my deer",
+  "1.2": "A letter to a housekeeper",
+  "1.3": "Two love letters",
+  "1.4": "The angry French doctor",
+  "2.1": "Letter for letter",
+  "2.2": "Ford pays a stranger",
+  "2.3": "The wrong field",
+  "3.1": "The other wrong field",
+  "3.2": "Come and see a monster",
+  "3.3": "The laundry basket",
+  "3.4": "Three men for Anne",
+  "3.5": "Out of the river",
+  "4.1": "William's Latin lesson",
+  "4.2": "The fat woman of Brentford",
+  "4.3": "The German guests",
+  "4.4": "Herne the hunter",
+  "4.5": "The horses are gone",
+  "4.6": "A letter from Anne",
+  "5.1": "Third time lucky",
+  "5.2": "Anne's in white",
+  "5.3": "Anne's in green",
+  "5.4": "Remember your parts",
+  "5.5": "Midnight at the oak"
+ },
+ "pitch": "It's the one play that Shakespeare set in an ordinary English town, in his own time. There aren't any kings in it. There's a fat, broke old knight who sends the same love letter to two married women, and they're best friends. He's picked the wrong two. It's a farce, with hiding places, and dirty washing, and a jealous husband who's always one step behind.",
+ "ask": "Can you have a lot of fun, and still be good?",
+ "base": "It is based on a Project Gutenberg copy of an older edition, with modern spelling. That edition has more stage directions than Shakespeare wrote. A later editor added them.",
+ "fixes": [
+  "“when I had been swelled” and “No, Master Brook” (3.5)",
+  "who's speaking: Ford, not Page, says that he'd sooner suspect the sun (4.4), and Page asks if only Herne will do (5.5)",
+  "two missing spaces (1.1 and 2.1)"
+ ],
+ "words": [
+  [
+   "cuckold",
+   "a man whose wife sleeps with somebody else; people said he grew horns"
+  ],
+  [
+   "honest",
+   "faithful, decent"
+  ],
+  [
+   "buck",
+   "dirty washing, or a male deer"
+  ],
+  [
+   "humour",
+   "mood, whim"
+  ],
+  [
+   "presently, straight",
+   "right away"
+  ],
+  [
+   "anon",
+   "soon"
+  ],
+  [
+   "cozen",
+   "cheat"
+  ],
+  [
+   "knave, varlet",
+   "rascal"
+  ],
+  [
+   "sack",
+   "sherry, strong sweet wine"
+  ],
+  [
+   "by gar",
+   "by God, in the doctor's accent"
+  ],
+  [
+   "Got, goot",
+   "God, good, in the parson's accent"
+  ],
+  [
+   "marry",
+   "well, or by Mary; it's only for emphasis"
+  ]
+ ],
+ "who": [
+  [
+   "Sir John Falstaff",
+   "FAWL-staff",
+   "A fat old knight with no money. He's the same man as in the Henry plays, on his own now."
+  ],
+  [
+   "Mistress Page",
+   "",
+   "A clever married woman, with a grown-up daughter and a little boy. \"Mistress\" just means Mrs."
+  ],
+  [
+   "Mistress Ford",
+   "",
+   "Her best friend. Her husband's jealous."
+  ],
+  [
+   "Ford",
+   "",
+   "A rich man who's sure that his wife's cheating on him. In disguise he calls himself Brook."
+  ],
+  [
+   "Page",
+   "",
+   "A rich man who isn't worried about his wife at all."
+  ],
+  [
+   "Anne Page",
+   "",
+   "The Pages' daughter. She's nearly seventeen, and three men want to marry her. They call her Nan."
+  ],
+  [
+   "Fenton",
+   "",
+   "A young gentleman who's spent all his money. Anne likes him."
+  ],
+  [
+   "Slender",
+   "",
+   "A shy, silly young man with some land. Anne's father likes him."
+  ],
+  [
+   "Shallow",
+   "",
+   "An old country judge, and Slender's uncle, or cousin. He's cross with Falstaff."
+  ],
+  [
+   "Doctor Caius",
+   "KEE-us, or KY-us",
+   "A French doctor with a hot temper. Anne's mother likes him."
+  ],
+  [
+   "Sir Hugh Evans",
+   "",
+   "The Welsh parson and schoolteacher."
+  ],
+  [
+   "Mistress Quickly",
+   "",
+   "The doctor's housekeeper. She carries everybody's messages, and gets paid by all of them."
+  ],
+  [
+   "The Host of the Garter",
+   "",
+   "The landlord of the inn. He calls everybody \"bully\", and he likes a practical joke."
+  ],
+  [
+   "Bardolph, Pistol and Nym",
+   "",
+   "Falstaff's men, who drink and steal. Pistol talks like a bad play."
+  ],
+  [
+   "Robin",
+   "",
+   "Falstaff's page, a small boy."
+  ],
+  [
+   "Simple",
+   "",
+   "Slender's servant."
+  ],
+  [
+   "Rugby",
+   "",
+   "The doctor's servant."
+  ],
+  [
+   "William Page",
+   "",
+   "Anne's little brother, who's learning Latin."
+  ],
+  [
+   "John and Robert",
+   "",
+   "The Fords' servants, who've got to carry the basket."
+  ]
+ ],
+ "who_fix": [
+  [
+   "1.1",
+   95,
+   "Slender"
+  ],
+  [
+   "1.1",
+   120,
+   "Justice Shallow"
+  ],
+  [
+   "1.1",
+   130,
+   "Slender"
+  ],
+  [
+   "1.4",
+   3,
+   "Mistress Quickly"
+  ],
+  [
+   "1.4",
+   7,
+   "Mistress Quickly"
+  ],
+  [
+   "1.4",
+   21,
+   "Mistress Quickly"
+  ],
+  [
+   "1.4",
+   22,
+   "Mistress Quickly"
+  ],
+  [
+   "1.4",
+   74,
+   "Mistress Quickly"
+  ],
+  [
+   "2.1",
+   33,
+   "Pistol"
+  ],
+  [
+   "2.1",
+   37,
+   "Nym"
+  ],
+  [
+   "2.1",
+   70,
+   "Page"
+  ],
+  [
+   "2.2",
+   42,
+   "Falstaff"
+  ],
+  [
+   "2.2",
+   52,
+   "Falstaff"
+  ],
+  [
+   "2.2",
+   72,
+   "Ford"
+  ],
+  [
+   "3.1",
+   6,
+   "Sir Hugh Evans"
+  ],
+  [
+   "3.1",
+   7,
+   "Sir Hugh Evans"
+  ],
+  [
+   "3.1",
+   8,
+   "Sir Hugh Evans"
+  ],
+  [
+   "3.1",
+   12,
+   "Sir Hugh Evans"
+  ],
+  [
+   "3.1",
+   13,
+   "Sir Hugh Evans"
+  ],
+  [
+   "3.2",
+   37,
+   "Ford"
+  ],
+  [
+   "3.3",
+   21,
+   "Mistress Ford"
+  ],
+  [
+   "3.3",
+   45,
+   "Mistress Ford"
+  ],
+  [
+   "3.3",
+   66,
+   "Mistress Ford"
+  ],
+  [
+   "3.3",
+   73,
+   "Ford"
+  ],
+  [
+   "3.3",
+   94,
+   "Mistress Ford"
+  ],
+  [
+   "3.5",
+   6,
+   "Falstaff"
+  ],
+  [
+   "3.5",
+   17,
+   "Falstaff"
+  ],
+  [
+   "4.1",
+   5,
+   "Mistress Page"
+  ],
+  [
+   "4.1",
+   51,
+   "Mistress Page"
+  ],
+  [
+   "4.2",
+   49,
+   "Mistress Page"
+  ],
+  [
+   "4.2",
+   64,
+   "Ford"
+  ],
+  [
+   "4.4",
+   30,
+   "Mistress Page"
+  ],
+  [
+   "4.5",
+   50,
+   "Falstaff"
+  ],
+  [
+   "5.1",
+   6,
+   "Falstaff"
+  ],
+  [
+   "5.3",
+   5,
+   "Mistress Page"
+  ],
+  [
+   "5.5",
+   89,
+   "Page"
+  ],
+  [
+   "5.5",
+   38,
+   "Page"
+  ],
+  [
+   "4.4",
+   5,
+   "Ford"
+  ]
+ ],
+ "merge": [
+  [
+   "1.4",
+   32,
+   1,
+   2
+  ],
+  [
+   "1.4",
+   34,
+   0,
+   2
+  ],
+  [
+   "1.4",
+   46,
+   0,
+   2
+  ],
+  [
+   "2.1",
+   1,
+   2,
+   8
+  ],
+  [
+   "4.1",
+   24,
+   1,
+   2
+  ],
+  [
+   "4.1",
+   25,
+   0,
+   3
+  ],
+  [
+   "4.1",
+   26,
+   0,
+   1
+  ],
+  [
+   "4.1",
+   27,
+   0,
+   2
+  ],
+  [
+   "4.1",
+   38,
+   0,
+   1
+  ],
+  [
+   "4.1",
+   46,
+   0,
+   2
+  ],
+  [
+   "5.5",
+   82,
+   0,
+   4
+  ]
+ ]
+}
