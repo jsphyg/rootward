@@ -1,0 +1,335 @@
+== 4.1
+WHERE|d|A street before the house of Mistress Page.
+WHO|Mistress Page, her little boy William, his teacher, and Mistress Quickly.
+WANT|His mother wants to know if he's learning anything.
+BEFORE|She's on her way to help with the next trick on Falstaff. She's stopped to take her son to school.
+@ 0-10
+> Mistress Page, Mistress Quickly and William come in.
+> Mistress Page: Is he at Master Ford's already, do you think?
+> Mistress Quickly: He must be by now, or he will be in a minute. But really, he's furious about being thrown in the water. Mistress Ford would like you to come right away.
+> Mistress Page: I'll be with her soon. I'll just take my young man here to school. Look, here comes his teacher. It's a day off, I see.
+> Sir Hugh Evans comes in.
+> Mistress Page: Hello, Sir Hugh. No school today?
+> Evans: No. Master Slender got the boys a day off to play.
+> Mistress Quickly: Bless his heart!
+> Mistress Page: Sir Hugh, my husband says that my son isn't learning anything at all from his book. Please ask him some questions about his Latin grammar.
+> Evans: Come here, William. Hold your head up. Come on.
+> Mistress Page: Come on, boy. Hold your head up. Answer your teacher. Don't be scared.
+@ 11-22
+> Evans: William, how many numbers do nouns have?
+> William: Two.
+> Mistress Quickly: Really, I thought that there was one more, because people say "Odd nouns."
+> Evans: Stop your chattering! What's "fair", William?
+> William: Pulcher.
+> Mistress Quickly: Polecats! There are fairer things than polecats, that's for sure.
+> Evans: You're a very simple woman. Please be quiet. What's "lapis", William?
+> William: A stone.
+> Evans: And what's "a stone", William?
+> William: A pebble.
+> Evans: No, it's "lapis". Please keep that in your brain.
+> William: Lapis.
+@ 23-34
+> Evans: Good boy, William. Where do articles come from, William?
+> William: Articles are borrowed from the pronoun, and they go like this: in the singular, in the nominative, "hic, haec, hoc".
+> Evans: Nominative, "hig, hag, hog". Now listen: genitive, "huius". Well, what's your accusative case?
+> William: Accusative, "hinc".
+> Evans: Please try to remember, child. Accusative, "hung, hang, hog".
+> Mistress Quickly: "Hang hog" is Latin for bacon, I'm sure of it.
+> Evans: Stop your arguing, woman. What's the vocative case, William?
+> William: (Scratching his head) O... vocative, O.
+> Evans: Remember, William. The vocative's missing. "Caret."
+> Mistress Quickly: And a carrot's a good root.
+> Evans: Woman, stop it.
+> Mistress Page: Quiet!
+@ 35-43
+> Evans: What's your genitive case in the plural, William?
+> William: Genitive case?
+> Evans: Yes.
+> William: Genitive: "horum, harum, horum".
+> Mistress Quickly: A curse on Jenny's case! Shame on her! Never say her name, child, if she's a whore.
+> Evans: For shame, woman.
+> Mistress Quickly: You're wrong to teach the child words like that. He teaches him to drink and to chase women, and they'll do that soon enough on their own. And to say "whore 'em"! Shame on you!
+> Evans: Woman, are you crazy? Don't you understand anything about cases, and numbers, and genders? You're as foolish a creature as I'd ever want to meet.
+> Mistress Page: (To Mistress Quickly) Please be quiet.
+@ 44-52
+> Evans: Now show me, William, how some of your pronouns go.
+> William: I'm sorry, I've forgotten.
+> Evans: It's "qui, quae, quod". If you forget your "quis", and your "quaes", and your "quods", you'll have to be spanked. Go on, go and play. Off you go.
+> Mistress Page: He's a better student than I thought he was.
+> Evans: He's got a good quick memory. Goodbye, Mistress Page.
+> Mistress Page: Goodbye, good Sir Hugh.
+> Sir Hugh Evans goes.
+> Mistress Page: Go home, boy. (To Mistress Quickly) Come on, we've been here too long.
+> They go.
+== 4.2
+WHERE|a|A room in Ford’s house; the buck-basket in a corner.
+WHO|Falstaff and the two wives again. Then Ford, and half the town, again.
+WANT|The wives want to do it all over again, only worse.
+BEFORE|It's between eight and nine in the morning. "Brook" knows about it.
+@ 0-6
+> Falstaff and Mistress Ford come in.
+> Falstaff: Mistress Ford, you've been so sorry that it's eaten up everything I went through. I can see that you're devoted to me in your love, and I promise to pay you back exactly. And not just in the plain business of love, Mistress Ford, but with all the clothes and extras and ceremony that go with it. But are you sure about your husband now?
+> Mistress Ford: He's out hunting birds, sweet Sir John.
+> Mistress Page: (Outside) Hello! Neighbor Ford, hello!
+> Mistress Ford: (Opening a door) Step into the bedroom, Sir John.
+> Falstaff goes, and leaves the door open a bit.
+> Mistress Page comes in.
+@ 7-20
+> Mistress Page: Hello, sweetheart! Who's at home besides you?
+> Mistress Ford: Why, nobody but my own servants.
+> Mistress Page: Really!
+> Mistress Ford: No, truly. (Quietly) Talk louder.
+> Mistress Page: Well, I'm so glad that you haven't got anybody here.
+> Mistress Ford: Why?
+> Mistress Page: Why, woman, your husband's having his old fits again. He's making such a scene over there with my husband. He's shouting so much about all married men, and cursing all of Eve's daughters, whatever they look like. And he's hitting himself on the forehead, and yelling "Come out, come out!" Any madness that I ever saw before was only tame and polite and patient, next to this sickness that he's got now. I'm glad that the fat knight isn't here.
+> Mistress Ford: Why, does he talk about him?
+> Mistress Page: About nobody but him. And he swears that he was carried out in a basket, the last time that he looked for him. He tells my husband that he's here now. And he's dragged him and the rest of them away from their hunting, to try out his suspicions one more time. But I'm glad that the knight isn't here. Now he'll see how silly he is.
+> Mistress Ford: How near is he, Mistress Page?
+> Mistress Page: Very near, at the end of the street. He'll be here any minute.
+> Mistress Ford: I'm ruined! The knight's here.
+> Mistress Page: Why, then you're completely disgraced, and he's a dead man. What kind of a woman are you? Get him out, get him out! Better to be shamed than to have a murder.
+> Falstaff looks out of the bedroom.
+@ 21-30
+> Mistress Ford: Which way can he go? Where can I put him? Shall I put him in the basket again?
+> Falstaff comes back.
+> Falstaff: No, I'm not going in the basket any more. Can't I get out before he comes?
+> Mistress Page: Oh dear! Three of Master Ford's brothers are watching the door with pistols, so that nobody can get out. Otherwise you might slip away before he came. But what are you doing here?
+> Falstaff: What am I going to do? I'll creep up the chimney.
+> Mistress Ford: They always fire off their bird guns up there.
+> Mistress Page: Creep into the oven.
+> Falstaff: Where is it?
+> Mistress Ford: He'll look there, I promise you. There isn't a cupboard, a chest, a box, a trunk, a well or a cellar that he hasn't got on a list, so that he can remember them, and he goes through them one by one. There's no hiding you in the house.
+> Falstaff: (Trapped) Then I'll go out.
+@ 31-39
+> Mistress Page: If you go out looking like yourself, you're dead, Sir John. Unless you go out in disguise...
+> Mistress Ford: How could we disguise him?
+> Mistress Page: Oh, goodness! I don't know! There isn't a woman's dress that's big enough for him. Otherwise he could put on a hat, and a scarf over his face, and one over his head, and get away like that.
+> Falstaff: Dear hearts, think of something. I'll do anything, so long as I don't get hurt.
+> Mistress Ford: My maid's aunt, the fat woman from Brentford, has got a dress upstairs.
+> Mistress Page: I'm sure that it'll fit him. She's as big as he is. And her fringed hat's there, and her scarf too. Run upstairs, Sir John.
+> Mistress Ford: Go, go, sweet Sir John. Mistress Page and I will look for some cloth for your head.
+> Mistress Page: Quick, quick! We'll come and dress you in a minute. Put the dress on while you're waiting.
+> Falstaff goes.
+@ 40-50
+> Mistress Ford: I wish that my husband would meet him like that. He can't stand the old woman from Brentford. He swears that she's a witch. He's told her not to come into my house, and he's said that he'll beat her.
+> Mistress Page: Heaven bring him to your husband's stick, and then the devil can guide the stick!
+> Mistress Ford: But is my husband coming?
+> Mistress Page: Yes, he really is. And he's talking about the basket, too, however he found out about it.
+> Mistress Ford: We'll find out. I'll tell my men to carry the basket again, and meet him at the door with it, like last time.
+> Mistress Page: No, but he'll be here in a minute. Let's go and dress him up like the witch of Brentford.
+> Mistress Ford: First I'll tell my men what to do with the basket. You go up. I'll bring some cloth for him right away.
+> Mistress Page: Hang him, the dirty rascal! We can't treat him badly enough.
+> Mistress Ford goes.
+> Mistress Page: We'll leave some proof, by what we're going to do, that wives can have some fun, and still be true. We only joke and laugh, we don't do wrong. It's "quiet pigs that eat the lot", all along.
+> She goes.
+@ 51-56
+> Mistress Ford comes back, with two servants.
+> Mistress Ford: Come on, men, take the basket on your shoulders again. Your master's almost at the door. If he tells you to put it down, do what he says. Quickly, hurry up.
+> Mistress Ford gets some cloth from a cupboard, and goes.
+> First Servant: Come on, come on, pick it up.
+> Second Servant: Please, heaven, don't let it be full of knight again.
+> First Servant: I hope it isn't. I'd just as soon carry that much lead. (They lift the basket.)
+@ 57-70
+> Ford comes in, with Page, Shallow, Caius and Evans.
+> Ford: Yes, but if it turns out to be true, Master Page, have you got any way to stop me being a fool, then? (He sees the basket.) Put that basket down, you crook! Somebody call my wife. A lover in a basket! Oh, you rascals, you helped them! There's a gang, a mob, a pack, a plot against me. Now the devil's going to be shown up. (He chokes.) Hey, wife, I say! Come on, come out here! Look at what nice clean clothes you're sending out to be washed!
+> Page: Why, this is too much, Master Ford! You mustn't go around loose any longer. You'll have to be tied up.
+> Evans: Why, this is lunacy! This is as mad as a mad dog.
+> Shallow: Really, Master Ford, this isn't right, really.
+> Ford: That's what I say too, sir.
+> Mistress Ford comes back.
+> Ford: Come here, Mistress Ford, (pointing at her) the honest woman, the modest wife, the good creature, with the jealous fool for a husband! (She stands in front of him.) I suspect you for no reason, do I, my lady?
+> Mistress Ford: (Calmly) Heaven knows that you do, if you suspect me of anything bad.
+> Ford: Well said, you with the brass face! Keep it up. Come out of there, you! (Furious, he pulls the clothes out of the basket.)
+> Page: This is too much!
+> Mistress Ford: Aren't you ashamed? Leave the clothes alone.
+> Ford: I'll find you in a minute.
+> Evans: This is unreasonable. Are you going to pull up your wife's clothes? (To the others) Come away.
+@ 71-80
+> Ford: (To the servants) Empty the basket, I say!
+> Mistress Ford: Why, man, why?
+> Ford: Master Page, as I'm a man, somebody was carried out of my house yesterday in this basket. Why couldn't he be in there again? I'm sure that he's in my house. My information's true. My jealousy's reasonable. Pull out all the washing for me. (Page helps him.)
+> Mistress Ford: If you find a man in there, he's small enough to squash like a flea.
+> Page: There's no man here. (He turns the empty basket over.)
+> Shallow: On my word, this isn't right, Master Ford. You're making yourself look bad.
+> Evans: Master Ford, you've got to pray, and not follow the ideas in your own heart. This is jealousy.
+> Ford: Well, the one that I'm looking for isn't here.
+> Page: No, and he isn't anywhere else but in your brain.
+> The servants carry the basket away.
+@ 81-90
+> Ford: Help me to search my house this one time. If I don't find what I'm looking for, don't make any excuses for how wild I am. You can laugh about me at the table for ever. People can say about me, "As jealous as Ford, who looked inside a walnut for his wife's lover." Do what I ask once more. Search with me once more.
+> Mistress Ford: Hey there, Mistress Page! Come down, you and the old woman. My husband's going to come into the bedroom.
+> Ford: Old woman? What old woman's that?
+> Mistress Ford: Why, it's my maid's aunt from Brentford.
+> Ford: A witch, a slut, an old cheating slut! Haven't I told her not to come into my house? She's running errands, is she? We're simple men. We don't know what goes on when people say that they're telling fortunes. She does it with charms, with spells, with numbers and stars, and trickery like that, that's over our heads. We don't know anything. (He takes his stick down from the wall.) Come down, you witch, you hag, you. Come down, I say!
+> Mistress Ford: No, good sweet husband! Good gentlemen, don't let him hit the old woman.
+> Falstaff comes in, in woman's clothes, with Mistress Page leading him. He stops.
+> Mistress Page: Come on, Mother Prat. Come on, give me your hand.
+> Ford: I'll prat her! (Falstaff runs. Ford hits him with the stick.) Get out of my door, you witch, you rag, you bag, you polecat, you mangy thing! Out, out! I'll do some magic on you, I'll tell your fortune.
+> Falstaff goes.
+@ 91-97
+> Mistress Page: Aren't you ashamed? I think you've killed the poor woman.
+> Mistress Ford: No, he'll do it one day. That's something to be proud of.
+> Ford: Hang her, the witch!
+> Evans: Well, to tell the truth, I think that the woman really is a witch. I don't like it when a woman's got a big beard. I can see a big beard under her scarf.
+> Ford: Will you come with me, gentlemen? I beg you, come with me. Just see how my jealousy turns out. If I'm barking like this when there's no scent, never trust me when I open my mouth again.
+> Page: Let's go along with him a bit further. Come on, gentlemen.
+> Ford, Page, Shallow, Caius and Evans go.
+@ 98-107
+> Mistress Page: Believe me, he beat him pitifully.
+> Mistress Ford: No, by God, he didn't. I thought he beat him without any pity at all.
+> Mistress Page: I'll have the stick blessed, and hung over the altar. It's done a very good deed.
+> Mistress Ford: What do you think? We're women, and our conscience is clear. Can we take any more revenge on him?
+> Mistress Page: I'm sure that all the naughtiness has been scared out of him. Unless the devil owns him completely, with all the legal papers, I don't think that he'll ever try to do us any harm again.
+> Mistress Ford: Shall we tell our husbands what we've done to him?
+> Mistress Page: Yes, of course, if it's only to scrape the pictures out of your husband's brain. If they can bear to let the poor bad fat knight suffer any more, then we two will still be the ones to do it.
+> Mistress Ford: I'm sure that they'll want him shamed in front of everybody. And I don't think that there'd be a proper end to the joke if he wasn't.
+> Mistress Page: Come on, then, take it to the forge. Let's hammer it into shape. I don't want things to go cold.
+> They go.
+== 4.3
+WHERE|c|A room in the Garter Inn.
+WHO|The landlord, and Bardolph.
+WANT|He's got some rich German guests, and he wants to charge them a lot.
+BEFORE|Two people have got a reason to play a trick on him.
+@ 0-5
+> The Host and Bardolph come in.
+> Bardolph: Sir, the Germans would like to have three of your horses. The duke himself will be at court tomorrow, and they're going to meet him.
+> Host: What duke could it be, who's coming so secretly? I haven't heard about him at court. Let me talk to the gentlemen. Do they speak English?
+> Bardolph: Yes, sir. I'll call them for you.
+> Host: They can have my horses, but I'll make them pay. I'll make it hot for them. They've had my inn all to themselves for a week. I've turned away my other guests. They've got to pay up. I'll make it hot for them. Come on.
+> They go.
+== 4.4
+WHERE|a|A room in Ford’s house.
+WHO|The two husbands and the two wives, and the parson. The wives have told their husbands everything.
+WANT|One more trick, and this time everybody's in it.
+BEFORE|Ford's seen the letters. Now he knows.
+@ 0-10
+> Page, Ford, Mistress Page, Mistress Ford and Evans come in.
+> Evans: She's one of the wisest women that I ever looked at.
+> Page: And did he send you both these letters at the same time?
+> Mistress Page: Within a quarter of an hour.
+> Ford: (Kneeling) Forgive me, wife. From now on, do whatever you want.
+> Ford: I'll sooner think that the sun is cold than think that you're unfaithful. Now your honor stands as firm as a rock, in the mind of a man who used not to believe in it.
+> Page: That's fine, that's fine. No more. Don't go as far in saying sorry as you did in doing wrong. But let's go on with our plan. Let our wives fix up a meeting with this old fat fellow one more time, to give us all some fun, somewhere where we can catch him, and shame him for it.
+> Ford: There's no better way than the one that they talked about.
+> Page: What? To send him a message that they'll meet him in the park at midnight? No, no! He'll never come!
+> Evans: You say that he's been thrown in the river, and that he's been badly beaten as an old woman. I think that he must be so terrified that he won't come. I think that his flesh has been punished, and he won't have any desires.
+> Page: I think so too.
+@ 11-12
+> Mistress Ford: You just think about what you'll do to him when he comes, and let the two of us think how to bring him there.
+> Mistress Page: There's an old story that Herne the hunter, who was once a gamekeeper here in Windsor Forest, walks around and around an oak tree all through the winter, in the silence of midnight, with great jagged horns. He kills the tree there, and puts a spell on the cattle, and makes the milk cows give blood, and shakes a chain in the most horrible, frightening way. You've heard about this ghost. And you know very well that people in the old days, who were silly and superstitious, believed this story of Herne the hunter, and handed it down to us as the truth.
+@ 13-15
+> Page: Why, there are still plenty of people who are scared to walk past this oak of Herne's at dead of night. But what about it?
+> Mistress Ford: Well, this is our plan. Falstaff's going to meet us at that oak, dressed up as Herne, with huge horns on his head.
+> Page: Well, let's not doubt that he'll come, and in that costume. When you've got him there, what are you going to do with him? What's your plot?
+@ 16-18
+> Mistress Page: We've thought about that too, and it goes like this. My daughter Nan Page, and my little son, and three or four more about their size, will be dressed up like goblins, and elves, and fairies, in green and white, with crowns of wax candles on their heads, and rattles in their hands. All of a sudden, just when Falstaff and she and I have met, they'll all rush out of a sawpit together, with some wild song. When we see them, the two of us will be amazed, and run away. Then they'll all make a circle around him, and pinch the dirty knight, like fairies do. And they'll ask him how he dares to walk on their holy paths, at the time when the fairies are having their party, in such an unholy shape.
+> Mistress Ford: And until he tells the truth, the pretend fairies will pinch him hard, and burn him with their candles.
+> Mistress Page: When the truth's out, we'll all come forward, and take the horns off the ghost, and laugh at him all the way home to Windsor.
+@ 19-26
+> Ford: The children have got to practice this well, or they'll never do it.
+> Evans: I'll teach the children how to behave. And I'll be like a monkey too, and burn the knight with my candle.
+> Ford: That'll be excellent. I'll go and buy masks for them.
+> Mistress Page: My Nan's going to be the queen of all the fairies, beautifully dressed in a white robe.
+> Page: I'll go and buy the silk. (To himself) And while that's going on, Master Slender's going to steal my Nan away, and marry her at Eton. (Out loud) Go on, send a message to Falstaff right away.
+> Ford: No, I'll go to him again, calling myself Brook. He'll tell me everything that he's planning. I'm sure that he'll come.
+> Mistress Page: Don't worry about that. Go and get us costumes and things for our fairies.
+> Evans: Let's get started. It's wonderful fun, and it's very honest mischief.
+@ 27-31
+> Page, Ford and Evans go.
+> Mistress Page: Go on, Mistress Ford. Send Mistress Quickly to Sir John, to find out what he thinks.
+> Mistress Ford goes.
+> Mistress Page: I'll go to the doctor. He's got my blessing, and nobody but him, to marry Nan Page. That Slender's got plenty of land, but he's an idiot. And he's the one that my husband likes best. The doctor's got plenty of money, and his friends are powerful at court. He'll have her, and nobody but him, if twenty thousand better men came to beg for her.
+> She goes.
+== 4.5
+WHERE|c|A room in the Garter Inn.
+WHO|The landlord, and Slender's servant. Then Falstaff, who's just gotten out of a dress.
+WANT|Simple's got a question for the wise woman of Brentford.
+BEFORE|Somebody saw a very fat old lady go up to Falstaff's room.
+@ 0-8
+> The Host and Simple come in.
+> Host: What do you want, peasant? What is it, thickhead? Speak, breathe, talk. Brief, short, quick, snap.
+> Simple: Please, sir, I've come to speak with Sir John Falstaff, from Master Slender.
+> Host: (Pointing) There's his room, his house, his castle, his big bed, and his little bed that slides under it. It's got the story of the prodigal son painted all around it, fresh and new. Go and knock, and call. He'll talk to you like a man-eater. Knock, I say.
+> Simple: There's an old woman, a fat woman, who's gone up to his room. I'll be so bold as to wait, sir, till she comes down. It's really her that I've come to talk to.
+> Host: What! A fat woman? The knight might get robbed. I'll call him. Great knight! Great Sir John! Speak from your soldier's lungs. Are you there? It's your landlord, your old pal, calling.
+> Falstaff: (Upstairs) What is it, my landlord?
+> Host: Here's a wild man from the far east who's waiting for your fat woman to come down. Let her come down, great man, let her come down. My rooms are respectable. Shame! Private meetings? Shame!
+> Falstaff comes in.
+@ 9-17
+> Falstaff: Landlord, there was an old fat woman with me just now, but she's gone.
+> Simple: Please, sir, wasn't it the wise woman of Brentford?
+> Falstaff: Yes, it was, you empty shell. What do you want with her?
+> Simple: My master, sir, my Master Slender, saw her going through the streets, and sent me to her to find out, sir, whether somebody called Nym, sir, who cheated him out of a chain, had got the chain or not.
+> Falstaff: I spoke to the old woman about it.
+> Simple: And what does she say, please, sir?
+> Falstaff: Why, she says that the very same man who cheated Master Slender out of his chain, tricked him out of it.
+> Simple: I wish that I could've talked to the woman myself. I had some other things to talk to her about too, from him.
+> Falstaff: What are they? Tell us.
+@ 18-28
+> Host: Yes, come on. Quick.
+> Simple: I can't hide them, sir.
+> Falstaff: (Threatening him) Hide them, or you die.
+> Simple: Why, sir, they were only about Miss Anne Page. He wants to know if it's my master's luck to have her or not.
+> Falstaff: It is, it is his luck.
+> Simple: What is, sir?
+> Falstaff: To have her, or not. Go and say that the woman told me so.
+> Simple: Can I be so bold as to say so, sir?
+> Falstaff: Yes, Sir Dog. As bold as anybody.
+> Simple: Thank you, your worship. I'll make my master happy with this news.
+> Simple goes.
+@ 29-35
+> Host: You're a clever scholar, you're a clever scholar, Sir John. Was there a wise woman with you?
+> Falstaff: Yes, there was, my landlord. She taught me more sense than I ever learned in my life before. And I didn't pay anything for it, either. I got paid for learning it.
+> Bardolph comes in, covered with mud, and out of breath.
+> Bardolph: Oh, help, sir! Cheated, completely cheated!
+> Host: Where are my horses? Tell me something good about them, you rascal.
+> Bardolph: They've run away, with the cheats. As soon as I got past Eton, they threw me off, from behind one of them, into a pool of mud. And they dug in their spurs, and away they went, like three German devils, three Doctor Faustuses.
+> Host: They've only gone to meet the duke, you fool. Don't say that they've run away. Germans are honest men.
+@ 36-47
+> Sir Hugh Evans comes in.
+> Evans: Where's my landlord?
+> Host: What's the matter, sir?
+> Evans: Be careful who you let stay with you. A friend of mine's come to town, and he tells me that there are three German cousins, who've cheated all the landlords in Reading, and Maidenhead, and Colnbrook, out of horses and money. I'm telling you as a friend, you see. You're clever, and full of jokes and making fun of people, and it wouldn't be right for you to get cheated. Goodbye.
+> Sir Hugh Evans goes.
+> Doctor Caius comes in.
+> Caius: Vere's my landlord of ze Garter?
+> Host: Here, master doctor, in a mess, and not knowing what to do.
+> Caius: I don't know vat zat is. But somebody tells-a me zat you're getting everything ready for a duke of Germany. On my word, ze court doesn't know about any duke zat's coming. I'm telling you as a friend. Goodbye.
+> Doctor Caius goes.
+> Host: Stop thief! Go, you fool! Help me, knight. I'm ruined. Hurry, run, stop thief, you fool. I'm ruined!
+> The Host and Bardolph go.
+@ 48-57
+> Falstaff: I wish that the whole world would get cheated, because I've been cheated, and beaten too. If the court ever hears about how I got changed, and how I was washed and beaten when I was, they'd melt the fat out of me, drop by drop, and grease fishermen's boots with it. I bet that they'd whip me with their clever jokes till I was as wrinkled as a dried pear. I've never had any luck since I cheated at that card game. Well, if I only had enough breath to say my prayers, I'd say sorry.
+> Mistress Quickly comes in.
+> Falstaff: Now! Where have you come from?
+> Mistress Quickly: From the two of them, sir.
+> Falstaff: The devil can take one of them, and his mother can take the other! Then they'll both be taken care of. I've suffered more because of them than any man, with his wicked weak nature, can stand.
+> Mistress Quickly: And haven't they suffered? Yes, I promise you. Especially one of them. Mistress Ford, poor thing, has been beaten black and blue. You can't see a white spot on her.
+> Falstaff: Why are you telling me about black and blue? I got beaten into all the colors of the rainbow myself. And I was nearly arrested for being the witch of Brentford. If my wonderful quick thinking, and my acting like an old woman, hadn't saved me, that rascal of a policeman would've put me in the stocks, in the common stocks, as a witch.
+> Mistress Quickly: Sir, let me talk to you in your room. You'll hear how things are going, and I promise that you'll like it. Here's a letter that'll tell you something. Dear hearts, what a lot of trouble it is to bring you together! One of you can't be serving heaven properly, for you to have such bad luck.
+> Falstaff: Come up to my room.
+> They go.
+== 4.6
+WHERE|c|Another room in the Garter Inn.
+WHO|Fenton, and the landlord, who's just lost his horses.
+WANT|Fenton needs a priest at midnight.
+BEFORE|Anne's written him a letter.
+@ 0-3
+> Fenton and the Host come in.
+> Host: Master Fenton, don't talk to me. My heart's heavy. I'm giving up everything.
+> Fenton: But listen to me. Help me with what I want to do, and, as I'm a gentleman, I'll give you a hundred pounds in gold, more than what you lost.
+> Host: I'll listen, Master Fenton. And I'll keep your secret, at least.
+@ 4:0-4:9
+> Fenton: I've told you, from time to time, about how dearly I love beautiful Anne Page. And she's loved me back, as much as she's able to choose for herself, just as I'd want. I've got a letter from her, and what's in it will surprise you. The joke in it is so mixed up with my own business that I can't tell you about the one without the other. Fat Falstaff gets a big scare in it. I'll show you all about the joke. (He looks at the letter.)
+@ 4:10-4:18
+> Listen, my good landlord. Tonight, at Herne's oak, just between twelve and one, my sweet Nan's got to play the fairy queen. The reason why is in here. While she's in that costume, and while the other jokes are going on all around, her father's told her to slip away with Slender, and marry him at Eton right away. She's said yes.
+@ 4:19-4:27
+> Now, sir. Her mother's always been against that marriage, and all for Doctor Caius. She's fixed it for him to sneak her away too, while everybody's busy with the other fun, and marry her right away at the deanery, where there's a priest waiting. She's pretended to obey this plot of her mother's, and she's made a promise to the doctor as well. So now it's like this.
+@ 4:28-4:38
+> Her father wants her to be all in white. And in those clothes, when Slender sees his chance to take her by the hand, and tell her to go, she'll go with him. Her mother's planned for her to be loosely dressed in pretty green, to show the doctor which one she is, because they've all got to wear masks. She'll have ribbons hanging down, and flying around her head. And when the doctor sees that the time's right, he'll pinch her hand. And at that sign, the girl's agreed to go with him.
+@ 5-9
+> Host: Which one does she mean to trick, her father or her mother?
+> Fenton: Both of them, my good landlord, and go with me. And what's left is this: that you get the vicar to wait for me at the church, between twelve and one, and join our hearts together properly, in lawful marriage.
+> Host: Well, look after your plan. I'll go to the vicar. You bring the girl, and you won't be short of a priest.
+> Fenton: Then I'll be grateful to you for ever. And besides, I'll pay you something right now.
+> They go.

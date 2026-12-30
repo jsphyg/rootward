@@ -1,0 +1,365 @@
+== 5.1
+WHERE|c|A room in the Garter Inn.
+WHO|Falstaff, who's going to try again. Mistress Quickly. Then Ford, who's "Brook" one last time.
+WANT|Third time lucky.
+BEFORE|Mistress Quickly's talked him into it.
+@ 0-5
+> Falstaff and Mistress Quickly come in.
+> Falstaff: Please, no more chatter. Go away. I'll be there. This is the third time. I hope that good luck lies in odd numbers. Off you go! They say that there's something holy about odd numbers, for being born, or for luck, or for dying. Off you go!
+> Mistress Quickly: I'll find you a chain, and I'll do what I can to get you a pair of horns.
+> Falstaff: Go away, I say. Time's passing. Hold your head up, and take little steps.
+> Mistress Quickly goes.
+> Ford comes in, dressed as Brook.
+o|prattling|Chatter.
+o|I’ll hold|I'll keep the date.
+o|divinity|Something holy.
+o|nativity|Birth.
+o|mince|Walk with little steps.
+@ 6-9
+> Falstaff: Hello, Master Brook! Master Brook, it'll be tonight, or it'll be never. You be in the park at about midnight, at Herne's oak, and you'll see wonders.
+> Ford: Didn't you go to her yesterday, sir, when you told me that you'd arranged to?
+> Falstaff: I went to her, Master Brook, like a poor old man, as you can see. But I came away from her, Master Brook, like a poor old woman. That same rascal Ford, her husband, has got the finest mad devil of jealousy in him, Master Brook, that ever drove anybody crazy. I'll tell you, he beat me badly while I was shaped like a woman. When I'm shaped like a man, Master Brook, I'm not afraid of Goliath with his great spear, because I know that life goes by fast. I'm in a hurry. Walk along with me, and I'll tell you everything, Master Brook. (He puts his coat on.) Since I was a boy, and pulled feathers out of geese, and skipped school, and played with a spinning top, I haven't known what it was to be beaten, till now. (At the door) Follow me. I'll tell you strange things about this rascal Ford. I'm going to get my revenge on him tonight, and I'll put his wife in your hands. Follow me. There are strange things coming, Master Brook! Follow me.
+> They go.
+w|Be you in the Park about midnight|He's telling the husband himself. He's done it three times now.
+o|governed|Drove, was in charge of.
+o|frenzy|Madness.
+b|Goliath with a weaver’s beam|He was a giant in the Bible. His spear was as thick as the big bar on a weaving machine.
+p|life is a shuttle|A shuttle's the part that flies back and forth on a weaving machine. It's from the Bible, too. Life goes that fast.
+o|whipped top|Played with a spinning top. You kept it going with a little whip.
+?|Why does he keep going back?|He's been drowned and beaten. He's said that he'd say sorry, if he had the breath. And one letter's all it takes. He doesn't love either of them. He needs the money. But I think that it's more than that. He can't believe that two women could've looked at him, and laughed. So it's got to be bad luck, and bad luck runs out.
+EXPLAIN|Falstaff's decided to try one more time. He tells "Brook" about being beaten in a dress. He says that tonight, at midnight, under the oak in the park, it's really going to happen.
+== 5.2
+WHERE|d|The outskirts of Windsor Park; night.
+WHO|Anne's father, Slender and Shallow, with a lantern.
+WANT|They want to be sure that Slender takes the right girl.
+BEFORE|It's just after ten o'clock.
+@ 0-5
+> Page, Shallow and Slender come in, with a lantern.
+> Page: Come on, come on. We'll hide in the castle ditch till we see our fairies' lights. Remember, my son Slender, my daughter...
+> Slender: Yes, of course. I've talked to her, and we've got a password, so that we'll know each other. I go up to her, in white, and I say "mum", and she says "budget", and that's how we'll know each other.
+> Shallow: That's good too. But why do you need your "mum", or her "budget"? The white will show you well enough which one she is. It's struck ten o'clock.
+> Page: It's a dark night. Lights and ghosts will suit it well. Heaven help our fun! Nobody means any harm but the devil, and we'll know him by his horns. Let's go. Follow me.
+> They go.
+o|couch|Hide.
+o|nay-word|Password.
+j|cry “mum”; she cries “budget,”|"Mumbudget" was a word for keeping quiet. It was a children's game. It's just the password that Slender would think of.
+o|decipher|Show.
+o|become|Suit.
+o|prosper|Help.
+j|we shall know him by his horns|The devil's got horns. So has Falstaff tonight. So has a man whose wife cheats.
+?|What's he hiding?|He's happy, and he's excited, and he's telling a silly young man how to run away with his daughter. His wife's a hundred yards away, and she's got no idea. He's just had to stand and watch his friend find out what it's like not to trust your wife. It hasn't crossed his mind that he isn't being very honest with his own.
+EXPLAIN|Anne's father hides near the park with Slender. She'll be in white. He'll say "mum", and she'll say "budget", and then he'll take her away and marry her.
+== 5.3
+WHERE|d|The street in Windsor.
+WHO|The two wives, and the doctor.
+WANT|Anne's mother wants to be sure that the doctor takes the right girl.
+BEFORE|It's nearly midnight.
+@ 0-13
+> Mistress Page, Mistress Ford and Doctor Caius come in.
+> Mistress Page: Master doctor, my daughter's in green. When you see your chance, take her by the hand, go off with her to the deanery, and get it done quickly. Go into the park ahead of us. The two of us have got to go together.
+> Caius: I know vat I've got to do. Goodbye.
+> Mistress Page: Goodbye, sir.
+> Doctor Caius goes.
+> Mistress Page: My husband won't be as happy about tricking Falstaff as he'll be angry about the doctor marrying my daughter. But it doesn't matter. A bit of telling-off is better than a lot of heartbreak.
+> Mistress Ford: Where's Nan now, with her gang of fairies, and Hugh, the Welsh devil?
+> Mistress Page: They're all hiding in a pit close by Herne's oak, with their lights covered up. The very moment that Falstaff meets us, they'll all show them to the night at once.
+> Mistress Ford: That can't help scaring him.
+> Mistress Page: If he isn't scared, we'll make fun of him. If he is scared, we'll make fun of him in every way.
+> Mistress Ford: We'll trick him beautifully.
+> Mistress Page: With dirty old men like that, and what they want to do, it isn't wrong to trick them if you do.
+> Mistress Ford: It's nearly time. To the oak, to the oak!
+> They go.
+o|dispatch|Get it done.
+o|abuse|Tricking.
+o|chafe|Be angry.
+o|chiding|Telling-off.
+o|troop|Gang.
+o|couched|Hidden.
+o|hard by|Close by.
+o|obscured|Covered.
+o|cannot choose but|Can't help.
+o|amaze|Terrify, confuse.
+o|betray|Trick, catch.
+o|lewdsters|Dirty-minded men.
+o|lechery|Lust.
+o|treachery|Betraying.
+?|Is she any better than her husband?|She's doing exactly what he's doing. She says that a telling-off's better than a broken heart. But it's her own heart that she means. Her daughter's told her to her face that she'd sooner be buried alive. She's so clever about Falstaff, and she's got a blind spot as big as a house.
+EXPLAIN|Anne's mother tells the doctor that her daughter's in green. He's to take her to the church and marry her. Then the two wives set off for the oak.
+== 5.4
+WHERE|d|Windsor Park.
+WHO|The parson, with horns on, and a lot of children dressed as fairies.
+WANT|He wants everybody to remember their words.
+BEFORE|He's been teaching them.
+@ 0-2
+> The fairies come in, dancing, with their lights covered. Sir Hugh Evans is dressed as a wild man of the woods, in rough wool, with horns. Pistol's Puck, and Mistress Quickly's in white, as the fairy queen. Anne Page is there with William, and lots of others, in red, black, gray, green and white.
+> Evans: Trot, trot, fairies. Come on, and remember your parts. Please be bold. Follow me into the pit. And when I give you the password, do what I tell you. Come on, come on, trot, trot.
+> They go.
+o|Trib|Trip, dance along.
+j|Be pold|"Be bold."
+w|when I give the watch-ords|He's nervous. It's the school play. He's written it, and he's directing it, and he's in it.
+?|Who's dressed up as what?|Look at the list at the top. The worst gossip in town is the queen of the fairies. Pistol, who's a thief, is Puck. The parson's got horns on. And somewhere in the middle there's Anne, who's only one more fairy in a mask. Everybody's told her what to wear. Nobody can see what she's got on.
+EXPLAIN|The parson leads a crowd of children, dressed up as fairies, into a pit near the oak. He reminds them of their parts.
+== 5.5
+WHERE|d|Beneath a mighty oak in another part of the park.
+WHO|Falstaff, alone in the dark, with a deer's head on. Then everybody.
+WANT|He thinks that he's going to get both women at once.
+BEFORE|It's midnight.
+@ 0-5
+> Falstaff comes in, dressed as Herne the hunter, with a stag's head on.
+> Falstaff: The Windsor bell has struck twelve. It's nearly time. Now, hot-blooded gods, help me! Remember, Jove, that you were a bull, for your Europa. Love put horns on you. Oh, powerful love! In some ways it makes an animal into a man, and in other ways a man into an animal. You were also a swan, Jupiter, for the love of Leda. Oh, all-powerful love! How near the god came to looking like a goose! The first time you did wrong as an animal. Oh, Jove, that was beastly! And then another time, looking like a bird. Think about it, Jove, that was a fowl thing to do! When gods are that hot, what are poor men supposed to do? As for me, here I am, a Windsor stag, and the fattest one, I think, in the forest. Send me a cool mating season, Jove, or who can blame me for peeing my fat away? Who's this? Is it my doe?
+> Mistress Ford and Mistress Page come in.
+> Mistress Ford: Sir John! Are you there, my dear? My male deer?
+> Falstaff: My doe with the black tail! Let the sky rain sweet potatoes. Let it thunder to the tune of "Greensleeves". Let it hail sweets for the breath, and snow sugared roots. Let there be a storm of everything that makes you want to. I'll shelter here.
+> He puts his arms around her.
+b|thou wast a bull for thy Europa|Jove was the king of the Greek and Roman gods. He turned himself into a bull to carry off a girl called Europa.
+b|the love of Leda|Jupiter's the same god. He turned himself into a swan for her.
+o|complexion|Look.
+o|semblance|Shape.
+j|a foul fault|"Fowl", a bird.
+w|When gods have hot backs|He's an old fat man in a wood, with a dead deer on his head. And he's comparing himself with a god. It's silly, and it's rather grand.
+o|rut-time|Mating season.
+j|piss my tallow|Stags got thin in the mating season. People thought that they peed out the fat.
+o|doe|Female deer.
+j|my male deer|"Deer" and "dear".
+o|scut|Short tail. He's being rude.
+b|rain potatoes|Sweet potatoes. They were new, and people thought that they put you in the mood for love.
+o|kissing-comfits|Sweets to make your breath smell nice.
+o|eringoes|Sugared roots of a seaside plant. They were for the same thing as the potatoes.
+o|provocation|Things that turn you on.
+?|What's he got on his head?|A pair of antlers, and maybe a whole stag's head. Two acts ago he promised to put horns on Ford. He's gone out and put them on himself, and walked across a park in them. He even makes jokes about it. He hasn't noticed what it means.
+@ 6-15
+> Mistress Ford: Mistress Page has come with me, sweetheart.
+> Falstaff: Cut me up like a stolen deer, and have a leg each. I'll keep my sides for myself, and my shoulders for the man who looks after this part of the wood. And I'll leave my horns to your husbands. Am I a good hunter, eh? Do I talk like Herne the hunter? Why, now Cupid's got a conscience. He's paying me back. As I'm a real ghost, welcome!
+> There's a noise.
+> Mistress Page: Oh, no! What's that noise?
+> Mistress Ford: Heaven forgive our sins!
+> Falstaff: What could it be?
+> Mistress Ford: Run, run!
+> Mistress Page: Run, run!
+> They run away.
+> Falstaff: I think that the devil doesn't want me damned, in case all the oil in me sets hell on fire. Or he'd never get in my way like this.
+o|brib’d buck|Stolen deer. You'd cut it up quickly, to get rid of it.
+o|haunch|Back leg.
+o|fellow of this walk|The keeper of this part of the wood. He got the shoulders of a dead deer.
+o|bequeath|Leave, in my will.
+o|woodman|Hunter. Also a man who chases women.
+j|a child of conscience|Cupid's finally being fair. He owes him two women, and he's sent him two.
+o|restitution|Repayment.
+j|lest the oil that’s in me should set hell on fire|He's so fat that he'd be a fire risk.
+o|cross|Block, stop.
+@ 16-20
+> Suddenly there's a blaze of light. The fairies come in, with crowns of fire, and rattles in their hands. Evans is leading them, as the wild man, with a candle. Pistol's Puck, and Mistress Quickly's the fairy queen, and Anne Page is a fairy. They dance toward Falstaff, singing.
+> Mistress Quickly: Fairies black, and gray, and green, and white, who dance by moonlight, and are shades of night, you orphans who'll do what fate's told you to, look to your jobs, and what you've got to do. Hobgoblin, call them all to hear.
+> Pistol: Elves, hear your names. You airy things, keep quiet. Cricket, jump up to every Windsor chimney. If you find fires that weren't put out at night, and hearths that nobody's swept, pinch the maids as blue as blueberries. Our shining queen hates mess and messy people.
+> Falstaff: They're fairies. Anybody who talks to them will die. I'll shut my eyes, and hide. No man's allowed to see what they do.
+> He lies down on his face, under the oak.
+o|orphan heirs|unsure Children with no parents, maybe because fairies weren't born like us.
+o|Attend|Look to.
+o|quality|Job.
+o|Crier|Town crier, a man who shouted out the news.
+o|oyes|"Hear ye!" It's what the crier shouted. It's old French.
+o|list|Listen for.
+o|unrak’d|Not covered up for the night.
+o|bilberry|A small blue berry.
+j|sluts and sluttery|Messy people and mess. It didn't have to mean anything about sex.
+j|he that speaks to them shall die|He really believes it. He's lying on his face, with his horns sticking up.
+o|wink and couch|Shut my eyes and lie down.
+@ 21
+> Evans: Where's Bead? Go and find any girl who's said her prayers three times before she sleeps. Give her good dreams, and let her sleep as deeply as a baby without a care. But the ones who sleep, and don't think about their sins, pinch them, on their arms, legs, backs, shoulders, sides and shins.
+o|Rein up the organs of her fantasy|unsure Lift up her imagination, or keep it under control. Give her good dreams.
+w|But those as sleep and think not on their sins|It's the parson's sermon. He couldn't help putting one in.
+@ 22:0-22:9
+> Mistress Quickly: Get to it, get to it! Search Windsor Castle, elves, inside and out. Scatter good luck, elves, in every holy room, so that it'll stand until the end of the world, as healthy as it's right for it to be, and good enough for its owner, and its owner good enough for it. Take care that you scrub all the chairs of the Order, with sweet-smelling juice, and every precious flower. And may every seat, and coat of arms, and helmet, with its loyal badges, be blessed for ever!
+o|About|Get going.
+o|ouphes|Elves.
+o|perpetual doom|End of the world.
+o|wholesome|Healthy.
+o|’tis fit|It's right.
+w|Worthy the owner|The castle's owner was the queen. This part's a compliment to her, and she may have been sitting there.
+b|The several chairs of order|In the castle chapel every Knight of the Garter's got his own seat, with his helmet and his flag above it. It's still like that.
+o|scour|Scrub.
+o|balm|A sweet-smelling plant.
+o|instalment|Seat.
+o|several crest|Each badge on a helmet.
+o|blazon|Coat of arms.
+@ 22:10-22:21
+> And every night, meadow fairies, see that you sing in a ring, like the circle of the Garter. Let the mark that it leaves be green, richer and fresher than the rest of the field. And write "Shame on anybody who thinks badly of this" in emerald tufts, and purple, blue and white flowers, like the sapphires, and pearls, and rich embroidery that's buckled under the bending knee of a fine knight. Fairies use flowers for their writing. Go on, scatter! But, until it's one o'clock, don't let us forget to do our usual dance around the oak of Herne the hunter.
+o|compass|Circle.
+p|in a ring|Dark green rings of grass come up by themselves in fields. They're made by mushrooms. People said that fairies danced there.
+o|expressure|Mark, picture.
+b|Honi soit qui mal y pense|It's what's written on the Garter. It's French. "Shame on anybody who thinks badly of it."
+b|Buckled below fair knighthood’s bending knee|The Garter was a blue band that a knight wore under his knee.
+o|charactery|Writing.
+?|Why does it suddenly go so solemn?|The funny voices stop. It's a blessing on Windsor Castle, and on the Knights of the Garter. Most people think that the play was written for a party for the new knights. So the actors turned to the real queen, and gave her a present. And then they went back to pinching Falstaff.
+@ 23-32
+> Evans: Please, hold hands, and get yourselves in order. (The fairies make a ring around the oak.) And twenty glowworms will be our lanterns, to light our dance around the tree. But wait. I smell a human being.
+> Falstaff: Heaven save me from that Welsh fairy, in case he turns me into a piece of cheese!
+> Pistol: You nasty worm, there was a spell on you from the day you were born.
+> Anne: Touch the end of his finger with the testing fire. If he's pure, the flame will go back down, and it won't hurt him. But if he jumps, it's the flesh of a rotten heart.
+> Pistol: A test! Come on.
+> Evans: (Setting his candles to the stag's horns) Come on, will this wood catch fire?
+> They burn him with their candles.
+> Falstaff: Oh, oh, oh!
+> Anne: Rotten, rotten, and dirty in what he wants! Get around him, fairies. Sing a rhyme to mock him. And as you dance, keep pinching him in time.
+> The fairies dance around him, and sing.
+o|measure|Dance.
+o|middle-earth|The world where people live, between heaven and hell.
+j|lest he transform me to a piece of cheese|People said that the Welsh would do anything for toasted cheese. Even now, with his eyes shut, he's noticed the accent.
+o|Vile|Nasty.
+o|o’erlook’d|Bewitched.
+b|trial-fire|People believed that fire wouldn't hurt you if you were innocent.
+o|chaste|Pure.
+o|start|Jump.
+o|tainted|Dirty.
+o|trip|Dance.
+@ 33-35
+> All: Shame on wicked fantasies! Shame on lust and luxuries! Lust is only fire in the blood. It's lit by wanting what's no good, and it's fed in the heart, and its flames blow higher, as thinking about it fans the fire. Pinch him, fairies, everyone. Pinch him for the wrong he's done. Pinch him, and burn him, and turn him about, till the candles and starlight and moonlight go out.
+> While they're singing, the fairies pinch Falstaff. Doctor Caius comes from one side, and sneaks away with a fairy in green. Slender comes from another side, and takes a fairy in white. And Fenton comes, and sneaks away with Anne Page. There's a sound of hunting horns, and all the fairies run away. Falstaff pulls off his stag's head, and tries to escape.
+> Page, Ford, Mistress Page and Mistress Ford come in, and grab Falstaff.
+o|luxury|Lust.
+o|aspire|Rise.
+o|mutually|All together.
+?|What's it like, for him?|He's an old man, lying on the ground in the dark, being burned and pinched by children. It's a party, and it's cruel. People have done this in villages for a very long time. If somebody broke the rules, the neighbors dressed up, and made a noise, and gave him a bad night. And then they'd have him in for a drink. Does it feel like fun, or does it go too far? You'll get a different answer at every theater.
+@ 36-44
+> Page: No, don't run away. I think that we've caught you now.
+> Falstaff tries to hide his face in the stag's head again.
+> Page: Won't anybody but Herne the hunter do for you?
+> Mistress Page: Come on, please, let's stop the joke here. (Falstaff throws the stag's head away.) Now, good Sir John, how do you like the wives of Windsor? (She points at the horns.) Do you see these, husband? Don't these pretty things look better in the forest than in the town?
+> Ford: Now, sir, who's the cuckold now? (Doing the voice) "Master Brook, Falstaff's a rascal, a cuckold of a rascal. Here are his horns, Master Brook." And, Master Brook, the only things of Ford's that he's enjoyed are his laundry basket, his stick, and twenty pounds of money, that he's got to pay back to Master Brook. His horses have been taken for it, Master Brook.
+> Mistress Ford: Sir John, we've had bad luck. We never could manage to meet. I won't ever have you for my love again. But you'll always be my deer.
+> Falstaff: I'm beginning to see that I've been made an ass of.
+> Ford: Yes, and an ox too. We've got the proof of both of them right here.
+> Falstaff: And these aren't fairies? Three or four times I thought that they weren't fairies. But I felt so guilty, and I was so surprised that I couldn't think, so I swallowed the whole silly trick, and believed that they were fairies, when there wasn't any rhyme or reason to it. You see how a clever man can be made into a puppet, when he uses his brains for something bad!
+o|watch’d you|Caught you in the act.
+o|hold up the jest|Keep the joke going.
+p|these fair yokes|The horns. They look like the wooden bar that goes over the necks of two oxen.
+o|Become|Suit.
+j|Now, sir, who’s a cuckold now|He's doing Falstaff's voice. He's counted the "Master Brooks". He's waited a long time for this.
+o|arrested|Taken away until he pays.
+j|I will always count you my deer|It's the gentlest joke in the whole scene.
+j|an ox too|Oxen have got horns.
+o|extant|Here for everybody to see.
+o|powers|Mind.
+o|grossness of the foppery|How silly and obvious the trick was.
+o|a received belief|Something that I took to be true.
+o|in despite of the teeth of|Against all.
+o|Jack-a-Lent|A puppet that people threw things at.
+o|upon ill employment|Being used for something bad.
+?|Do you still like him?|He could've been angry, or he could've blamed somebody. He says it straight out. "I do begin to perceive that I am made an ass." He knew that they weren't fairies, and he was so guilty that he believed it. It's honest, and it's funny. He's lost everything except his way with words. In the Henry plays, he never once admitted that he'd been beaten.
+@ 45-52
+> Sir Hugh Evans comes in, without his mask.
+> Evans: Sir John Falstaff, serve God, and give up your desires, and fairies won't pinch you.
+> Ford: Well said, fairy Hugh.
+> Evans: And you give up your jealousy too, please.
+> Ford: I'll never suspect my wife again, till you can court her in good English.
+> Falstaff: Have I left my brain out in the sun, and dried it up, so that there isn't enough of it to stop such an obvious trick as this? Is a Welsh goat riding on my back as well? Am I going to have a fool's cap made of Welsh wool? It's time for me to be choked with a bit of toasted cheese.
+> Evans: Cheese isn't good to give to butter. Your belly's all butter.
+> Falstaff: "Seese" and "putter"! Have I lived to be laughed at by a man who makes pancakes out of the English language? It's enough to put a stop to lust, and to staying out late, all over the country.
+j|leave you your jealousies too|He's the only one who thinks that there are two people here who need telling off.
+j|till thou art able to woo her in good English|Never, then.
+o|wants matter|Hasn't got the stuff.
+o|gross o’er-reaching|Obvious cheating.
+o|coxcomb of frieze|Fool's cap, made of rough Welsh wool.
+j|makes fritters of English|He chops it up and fries it.
+o|late-walking|Going out at night to find women.
+?|What hurts the most?|He can stand being burned, and he can stand being an ass. But now he's getting a sermon from a man who can't say "cheese". Words are the only thing that he's got left, and he's being beaten by somebody who can't use them. He says that it's enough to put anybody off sin for ever.
+@ 53-61
+> Mistress Page: Why, Sir John, even if we'd pushed all the goodness out of our hearts, head first, and given ourselves to hell without a second thought, do you think that the devil could ever have made us want you?
+> Ford: What, a fat sausage? A sack of wool?
+> Mistress Page: A blown-up man?
+> Page: Old, and cold, and wrinkled, with guts that nobody could bear?
+> Ford: And who tells lies about people like Satan?
+> Page: And who's as poor as Job?
+> Ford: And as wicked as Job's wife?
+> Evans: And who's always going with women, and in taverns, and drinking sherry and wine and mead, and drinking, and swearing, and staring, and squabbling?
+> Falstaff: Well, I'm the subject. You've got the better of me. I'm down. I can't even answer this Welsh rag. Stupidity itself is over my head. Do what you like with me.
+o|scruple|Worry, second thought.
+o|hodge-pudding|A big sausage with all sorts of things in it.
+o|flax|The fluffy stuff that linen's made from.
+o|intolerable entrails|Guts that nobody could bear.
+o|slanderous|Telling lies about people.
+b|as poor as Job|A man in the Bible who lost everything. His wife told him to curse God.
+o|metheglins|Strong drinks, made from honey, from Wales.
+o|dejected|Brought down.
+o|flannel|Woolen cloth. It came from Wales.
+o|plummet|unsure A lead weight on a string, for measuring how deep water is. He's so low that even stupid people are above him.
+@ 62-66
+> Ford: Well, sir, we'll take you to Windsor, to a Master Brook. You cheated him out of some money, and you were going to find him a woman. I think that paying that money back will hurt you more than everything else that you've suffered.
+> Mistress Ford: No, husband, let him keep it, to make up for things. Forget about that money, and we'll all be friends.
+> Ford: Well, here's my hand. Everything's forgiven at last.
+> Page: But cheer up, knight. You'll have a hot drink at my house tonight. And there I'd like you to laugh at my wife, who's laughing at you now. Tell her that Master Slender's married her daughter.
+> Mistress Page: (To herself) Not everybody's so sure of that. If Anne Page is my daughter, she's Doctor Caius's wife by now.
+o|cozened|Cheated.
+o|pander|Go-between, pimp.
+o|make amends|Make it up to him.
+o|posset|A hot drink, with milk and wine.
+w|laugh at my wife|He's so pleased with himself. And she's saying the same thing, to herself, about him.
+j|Doctors doubt that|It means "Clever people aren't so sure". And it's about a doctor.
+@ 67-80
+> Slender's shouting in the wood.
+> Slender: Hey! Hello! Hello! Father Page!
+> Page: Son, hello! Hello, son! Have you done it?
+> Slender comes in.
+> Slender: Done it! I'll tell the best men in Gloucestershire about this, or I'll be hanged!
+> Page: About what, son?
+> Slender: I went over there to Eton to marry Miss Anne Page, and she's a great big clumsy boy. If it hadn't been in the church, I'd have thrashed him, or he'd have thrashed me. If I didn't think that it was Anne Page, may I never move again! And it's the post office man's boy.
+> Page: On my life, then, you took the wrong one.
+> Slender: You don't need to tell me that. I know I did, when I took a boy for a girl. If I'd been married to him, I wouldn't have wanted him, even if he was in woman's clothes.
+> Page: Why, this is because of your own stupidity. Didn't I tell you how to know my daughter by her clothes?
+> Slender: I went up to her, in white, and I said "mum", and she said "budget", the way that Anne and I had arranged it. And still it wasn't Anne, but the post office man's boy.
+> Evans: Jesus! Master Slender, can't you tell that you're marrying boys?
+> Page: Oh, I'm upset right to my heart. What am I going to do?
+> Mistress Page: Good George, don't be angry. I knew what you were planning. I put my daughter in green. And really, she's with the doctor at the deanery now, and they're married there.
+o|dispatched|Finished it.
+o|lubberly|Big and clumsy.
+o|swinged|Beaten.
+o|postmaster|The man who looked after the horses for carrying the mail.
+j|If I had been married to him|He's thought about it carefully, and he's decided that he wouldn't have liked it.
+j|cannot you see put marry poys|"Can't you see that you're marrying boys?"
+?|What went wrong?|He did just what he was told. She was in white. He said "mum", and the answer came back, "budget". So somebody taught the boy the password. There's only one other person who knew it. Anne never says a word about it.
+@ 81-92
+> Doctor Caius comes in.
+> Caius: (Furious) Vere's Mistress Page? By God, I've been cheated. I've married un garçon, a boy. Un paysan, by God, a boy. It isn't Anne Page. By God, I've been cheated.
+> Mistress Page: Why, did you take the one in green?
+> Caius: Yes, by God, and it's a boy. By God, I'll get all of Vindsor out of bed.
+> Doctor Caius goes, shaking his fist.
+> Ford: This is strange. Who's got the right Anne?
+> Page: I've got a bad feeling. Here comes Master Fenton.
+> Fenton and Anne Page come in, arm in arm.
+> Page: Now then, Master Fenton!
+> Anne: (Kneeling) Forgive me, good father! My good mother, forgive me!
+> Page: Now, miss, how come you didn't go with Master Slender?
+> Mistress Page: Why didn't you go with master doctor, girl?
+j|did you take her in green|She still can't believe it.
+b|un garçon|"A boy", in French. "Un paysan" is a peasant.
+o|raise all Windsor|Wake up the whole town.
+o|misgives me|Tells me that something's wrong.
+?|Is the doctor all right?|He's married a boy, in a church, and he's gone off to wake up the whole town. We don't see him again. He's been teased all through the play, for his voice and his temper, and nobody asks him home to supper. You might feel a bit sorry for him.
+@ 93-97
+> Fenton: You're confusing her. Listen to the truth. You'd have married her in a really shameful way, with no love to match on both sides. The truth is that she and I were promised to each other a long time ago, and now we're so firmly joined that nothing can undo it. The wrong that she's done is a holy one. You can't call this trick sly, or disobedient, or disrespectful, because by doing it she's gotten away from a thousand wicked, cursed hours, that being forced into a marriage would've brought her.
+> Ford: Don't stand there amazed. There's nothing that you can do about it. In love, it's heaven that's in charge. You can buy land with money, but wives are sold by fate.
+> Falstaff: You took such care to find a good place to shoot at me from. I'm glad that your arrow's bounced off, and hit you.
+> Page: Well, what can we do? Fenton, heaven make you happy! What you can't avoid, you've got to put your arms around.
+> Falstaff: When dogs run at night, all kinds of deer get chased.
+o|proportion held in love|Love that was the same on both sides.
+o|contracted|Promised to each other.
+o|sure|Firmly joined. They're married.
+o|craft|Slyness.
+o|unduteous|Not respecting your parents.
+o|evitate|Avoid.
+w|forcèd marriage|It's the most serious thing that anybody says all night. In a play where everybody's worried about cheating, he says that marrying her off without love would've been the real sin.
+o|guide the state|Are in charge.
+o|stand|A hiding place for shooting deer.
+p|your arrow hath glanced|You shot at me, and it bounced off, and it's hit you. He isn't the only fool here, and he's delighted.
+o|eschew’d|Avoided.
+j|all sorts of deer are chas’d|You've caught more than you were hunting for.
+@ 98-100
+> Mistress Page: Well, I won't grumble any more. Master Fenton, heaven give you many, many merry days! Good husband, let's all go home, and laugh about this over a country fire. Sir John, and everybody.
+> Ford: Let's do that. Sir John, you'll still keep your promise to Master Brook. Because tonight he's going to sleep with Mistress Ford.
+> They go.
+o|muse|Grumble.
+w|And laugh this sport o’er by a country fire|She lost. She laughs, and she asks everybody home, the man who tried to rob her as well. It's the nicest thing about these people.
+o|hold your word|Keep your promise.
+j|shall lie with Mistress Ford|He promised that Brook would sleep with Ford's wife. Well, tonight he will.
+?|Who won?|The parents tricked Falstaff, and their daughter tricked them. The jealous man was wrong, and the man who wasn't jealous was wrong about something else. Nobody's as clever as they thought. And nobody's thrown out for it. There aren't any kings in this play, or any shipwrecks, or magic. It's just a town, where people do silly things, and get found out, and go home for supper.
+EXPLAIN|Falstaff waits under the oak at midnight, with horns on. Then the fairies come. They pinch him, and burn him with candles. When he takes off the horns, everybody's there, laughing. Slender comes back and says that he's married a boy. So does the doctor. Then Anne comes in, and she's married Fenton. Her parents make the best of it, and they all go home together, and Falstaff goes too.
