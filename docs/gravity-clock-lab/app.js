@@ -129,7 +129,7 @@
     const start = performance.now(), noon = 12 * 3600;
     $('faces').hidden = false;
     const step = t => {
-      const k = Math.min(1, (t - start) / 4000);
+      const k = Math.max(0, Math.min(1, (t - start) / 4000));
       face($('f-real'), noon + k * days * 86400); face($('f-yours'), noon + k * (days * 86400 + drift));
       $('runtext').textContent = 'Day ' + (k * days).toFixed(1) + ': ' + off(Math.abs(drift * k)) + (drift > 0 ? ' fast' : ' slow');
       if (k < 1) runId = requestAnimationFrame(step);
