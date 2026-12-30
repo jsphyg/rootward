@@ -56,6 +56,8 @@ mkdir -p docs/small-hours
 cp -R subjects/small-hours/site/. docs/small-hours/
 mkdir -p docs/by-ear
 cp -R subjects/by-ear/site/. docs/by-ear/
+mkdir -p docs/marble-run
+cp -R subjects/marble-run/site/. docs/marble-run/
 mkdir -p docs/pencil-steps
 cp -R subjects/pencil-steps/site/. docs/pencil-steps/
 mkdir -p docs/star-map
