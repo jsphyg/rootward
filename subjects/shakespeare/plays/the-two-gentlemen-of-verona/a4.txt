@@ -1,0 +1,452 @@
+== 4.1
+WHERE|d|The frontiers of Mantua. A forest.
+WHO|A gang of outlaws. Then Valentine and Speed.
+WANT|The outlaws want money. Then they have a better idea.
+BEFORE|Valentine and Speed have left Milan, on foot.
+@ 0-8
+> Some outlaws come in.
+> First Outlaw: Stand still, boys. I can see somebody coming.
+> Second Outlaw: Even if there are ten of them, don't back off. Get them!
+> Valentine and Speed come in.
+> Third Outlaw: Stand there, sir, and throw us what you've got on you. If you don't, we'll make you sit down, and search you.
+> Speed: Sir, we're finished! These are the crooks that all the travelers are so afraid of.
+> Valentine: My friends...
+> First Outlaw: No, we aren't, sir. We're your enemies.
+> Second Outlaw: Quiet! We'll listen to him.
+o|passenger|Traveler.
+o|shrink|Back off.
+j|we’ll make you sit|"Stand!" was what robbers said. If you don't stand, they'll sit you down.
+o|rifle|Search and rob.
+o|undone|Ruined.
+j|we are your enemies|"My friends," he starts. They'd like to get that straight.
+@ 9-19
+> Third Outlaw: Yes, by my beard, we will, because he's a good-looking man.
+> Valentine: Then you ought to know that I haven't got much to lose. I'm a man who's had a lot of bad luck. All that I own is these poor clothes, and if you take them off me, you're taking every single thing that I've got.
+> Second Outlaw: Where are you going?
+> Valentine: To Verona.
+> First Outlaw: Where have you come from?
+> Valentine: From Milan.
+> Third Outlaw: Did you live there for long?
+> Valentine: About sixteen months. And I might have stayed longer, if bad luck hadn't got in my way.
+> First Outlaw: What, were you banished?
+> Valentine: I was.
+> Second Outlaw: What for?
+o|proper|Good-looking.
+o|cross’d with adversity|Who's had a lot of bad luck.
+o|habiliments|Clothes.
+o|disfurnish|Strip.
+o|Whither|Where to.
+o|Whence|Where from.
+o|sojourned|Stayed.
+w|To Verona|The duke said that he was banished, and he's going home. But he never gets there.
+o|thwarted|Blocked.
+@ 20-28
+> Valentine: For something that it hurts me to say. I killed a man, and I'm very sorry that he's dead. But I killed him bravely, in a fight, and I didn't cheat, or play any low tricks.
+> First Outlaw: Why, never be sorry for it, if it was done like that. But were you banished for such a small thing?
+> Valentine: I was, and I thought that I was lucky to get off with that.
+> Second Outlaw: Can you speak other languages?
+> Valentine: Traveling when I was young did me that good, or else I'd often have been in trouble.
+> Third Outlaw: By the bald head of Robin Hood's fat friar, this man would make a king for our wild gang!
+> First Outlaw: We'll have him. Boys, a word. (They talk quietly.)
+> Speed: Master, join them. It's an honorable kind of stealing.
+> Valentine: Be quiet, you rascal!
+o|rehearse|Tell.
+w|I kill’d a man|No, he didn't. He's surrounded by robbers, and he's thought fast. If he says that he was banished for a rope ladder, they'll laugh at him.
+o|vantage|Advantage.
+o|treachery|Cheating.
+j|for so small a fault|Only a murder.
+o|doom|Sentence.
+j|Have you the tongues|They're holding a job interview. Have you killed anybody? Do you speak French?
+b|Robin Hood’s fat friar|Friar Tuck. Everybody knew the stories about Robin Hood, who robbed the rich in Sherwood Forest.
+o|faction|Gang.
+j|honourable kind of thievery|Speed's got a feeling about how this is going to go, if they say no.
+?|What would you have said to them?|He's got no money, no home, no girl, and robbers all around him. He could've begged. He makes himself sound a bit more dangerous than he is, and he stays polite. Then he says yes, and gives them a rule. It's the first time in the play that he's been clever when it mattered.
+@ 29-33
+> Second Outlaw: Tell us this. Have you got anything to live on?
+> Valentine: Nothing but my luck.
+> Third Outlaw: Then you ought to know that some of us are gentlemen, who did wild things when we were young, and got thrown out by respectable people. I was banished from Verona myself, for trying to run off with a lady. She was going to inherit a lot, and she was a close relation of the duke's.
+> Second Outlaw: And I'm from Mantua. It was because of a gentleman that I lost my temper with, and stabbed in the heart.
+> First Outlaw: And mine was for small crimes like those. But let's get to the point. We're telling you what we did wrong so that you'll see why we live like outlaws. And also, since you've got such a fine figure, and you say yourself that you can speak languages, and you're just the sort of perfect man that we really need in our business...
+o|any thing to take to|Any way to live.
+o|ungovern’d|Wild.
+o|awful|Respectable. The kind that you're in awe of.
+o|practising|Plotting.
+o|allied|Related.
+w|to steal away a lady|It's just what Valentine did. He'd have a lot to talk about with him.
+o|mood|Temper.
+j|petty crimes|Small ones, like stabbing somebody in the heart.
+o|cite|Mention.
+o|linguist|Somebody who can speak languages.
+o|quality|Profession.
+o|want|Need.
+@ 34-39
+> Second Outlaw: In fact, it's mostly because you're a banished man that we're making this offer to you. Would you be happy to be our general? You'd be making the best of what you can't help, and living in this wild place like we do.
+> Third Outlaw: What do you say? Will you join our gang? Say yes, and be the captain of all of us. We'll bow to you, and do what you tell us, and love you as our commander and our king.
+> First Outlaw: But if you turn up your nose at our good manners, you're dead.
+> Second Outlaw: You won't live to boast about what we've offered you.
+> Valentine: I'll take your offer, and I'll live with you, as long as you don't do anything terrible to helpless women, or poor travelers.
+> Third Outlaw: No, we hate nasty, low things like that. Come on, go with us, and we'll take you to our gangs, and show you all the treasure that we've got. It's all yours to do what you like with, and so are we. (They go.)
+o|parley|Talk.
+o|a virtue of necessity|Make the best of what you can't help. People still say it.
+o|consort|Gang.
+o|homage|Respect, like you'd show to a king.
+o|brag|Boast.
+o|outrages|Violent things.
+o|silly|Helpless.
+o|detest|Hate.
+o|at thy dispose|For you to use.
+?|How seriously can you take these robbers?|Not very. They're gentlemen. They want a leader who's good-looking, and speaks languages. They ask very politely, and then they say that they'll kill him if he won't. It's like something that a boy might make up. But there's something underneath it. Everybody at court's been polite as well, and look what they did to him.
+EXPLAIN|Some outlaws stop Valentine in the forest. He hasn't got any money, but they like the look of him. He tells them that he's killed a man. They ask him to be their captain, and they'll kill him if he won't. He says yes, as long as they don't hurt women or poor people.
+== 4.2
+WHERE|d|Milan. Outside the Duke’s palace, under Silvia’s chamber.
+WHO|Proteus, Thurio, and some musicians, under Silvia's window. Julia, dressed as a boy, watching with the man who runs her inn. Then Silvia, above.
+WANT|Proteus wants Silvia. Julia wants to find Proteus.
+BEFORE|Julia's just gotten to Milan. She asked where Proteus was.
+@ 0-1
+> Proteus comes in.
+> Proteus: I've already cheated Valentine, and now I've got to be just as unfair to Thurio. I pretend that I'm praising him, and that gets me in to talk about my own love. But Silvia's too good, and too true, and too holy, for my worthless presents to spoil her. When I swear that I'll be true to her, she throws it in my face that I was false to my friend. When I offer my promises to her beauty, she tells me to think how I've broken my word to Julia, that I loved. And all her sharp little answers, and the smallest of them would be enough to kill a lover's hopes, don't stop me. I'm like a spaniel. The more she kicks my love, the more it grows, and goes on crawling up to her. But here comes Thurio. Now we've got to go to her window, and play her some evening music.
+o|colour|Pretense.
+o|commending|Praising.
+o|prefer|Put forward.
+o|protest|Swear.
+o|twits|Teases, tells off.
+o|forsworn|Guilty of breaking my word.
+o|notwithstanding|In spite of.
+o|quips|Sharp answers.
+o|quell|Kill.
+o|spurns|Kicks.
+o|fawneth|Crawls up to her, wagging.
+?|What dog is he?|He says it himself. He's a spaniel. If you kick it, it comes back and licks you. We've met a dog already, who doesn't care about anybody. And we're going to hear about what that one's been up to. Launce's dog behaves badly, and Launce pays for it. That's going on up here too, with better manners.
+@ 2-9
+> Thurio and some musicians come in.
+> Thurio: Well, Sir Proteus! Have you crept here ahead of us?
+> Proteus: Yes, gentle Thurio. Because you know that love will creep to help, when it can't walk.
+> Thurio: Yes, but I hope, sir, that you don't love anybody here.
+> Proteus: I do, sir, or else I wouldn't be here.
+> Thurio: Who? Silvia?
+> Proteus: Yes, Silvia. For your sake.
+> Thurio: I thank you for your own sake. Now, gentlemen, let's tune up, and then get to it with a will.
+j|creep in service where it cannot go|"Love will creep where it can't walk" was a saying.
+o|hence|Away from here.
+j|for your sake|He can say it with a straight face.
+?|How many people is he cheating now?|There's Julia, and Valentine. There's Thurio, who's paying for the music. There's the duke, who trusts him. He says it himself in the first two lines, like somebody going through a shopping list. The odd thing's that he isn't enjoying it. She won't have him, and he can't stop.
+@ 10-20
+> The host of the inn comes in, some way off, with Julia, dressed as a boy.
+> Host: Now, my young guest, I think that you're allycholly. Tell me, why's that?
+> Julia: Well, my host, because I can't be cheerful.
+> Host: Come on, we'll cheer you up. I'll take you where you'll hear some music, and see the gentleman that you asked about.
+> Julia: But will I hear him talk?
+> Host: Yes, you will.
+> Julia: That'll be music. (The music plays.)
+> Host: Listen, listen!
+> Julia: Is he with them?
+> Host: Yes. But quiet! Let's hear them.
+> They sing.
+j|allycholly|He means "melancholy", which is sad.
+o|Marry|Well.
+w|see the gentleman that you asked for|She's come all that way. She's asked for him by name. The nice man from the inn thinks that he's giving her a treat.
+@ 21
+> Song: Who's Silvia? What is she, that all our young men praise her? She's holy, and beautiful, and wise. Heaven gave her that kind of grace, so that people would admire her. Is she as kind as she's beautiful? Because beauty can't live without kindness. Love goes to visit her eyes, to cure him of being blind. And when he's cured, he stays there. So let's sing to Silvia, that Silvia's the best. She's better than every living thing on this dull earth. Let's bring her crowns of flowers.
+o|swains|Young men in love.
+o|repair|Go.
+j|To help him of his blindness|Love's supposed to be blind. He goes to Silvia, to borrow her eyes.
+o|inhabits|Lives.
+o|mortal|Living, and going to die.
+o|garlands|Rings of flowers.
+?|What do you make of the song?|It's one of the loveliest things that he ever wrote, and people still sing it. A German called Schubert set it to music two hundred years ago. It asks if Silvia's kind, because beauty's nothing without that. And we're listening to it next to a girl who's just found out where her boyfriend spends his evenings. They're both true, at the same time.
+@ 22-34
+> Host: What's this? Are you sadder than you were before? What's up, lad? You don't like the music.
+> Julia: You've got it wrong. It's the musician who doesn't like me.
+> Host: Why, my pretty young man?
+> Julia: He plays false, old man.
+> Host: What do you mean? Is he out of tune on the strings?
+> Julia: No. But he's so false that he hurts the strings of my heart.
+> Host: You've got a quick ear.
+> Julia: Yes, I wish that I was deaf. It gives me a slow, heavy heart.
+> Host: I can see that you don't enjoy music.
+> Julia: Not one bit, when it's such a horrible noise.
+> Host: Listen, what a lovely change there is in the music!
+> Julia: Yes, that change is what hurts.
+> Host: Would you want them to play only one thing all the time?
+o|likes you not|Doesn't please you.
+j|the musician likes me not|"The music doesn't please me." "The musician doesn't."
+j|plays false|He plays the wrong notes. He also cheats.
+j|heart-strings|People really thought that your heart was held up by strings.
+j|slow heart|"Quick" is fast, and "slow" is heavy.
+o|jars|Is out of tune.
+j|that change is the spite|The change in the music, and the change in him. It hurts.
+?|Why's this so good?|The host's talking about a fiddle, and she's talking about her life, and they're using the same words. He's kind. He's trying to cheer up a boy. She answers every question truthfully, and he doesn't understand one of them. She can't cry, or he'll guess. So she makes jokes, and it's the jokes that hurt you.
+@ 35-43
+> Julia: I'd always want one person to play only one thing. But, my host, does this Sir Proteus that we're talking about often come to see this lady?
+> Host: I'll tell you what Launce told me, his servant. He's crazy about her.
+> Julia: Where's Launce?
+> Host: He's gone to look for his dog. Tomorrow he's got to take it to his master's lady, for a present. It's his master's orders.
+> Julia: Quiet! Stand back. They're breaking up.
+> Proteus: Don't you be afraid, Sir Thurio. I'll speak up so well for you that you'll say that my clever plan's the best there is.
+> Thurio: Where shall we meet?
+> Proteus: At Saint Gregory's well.
+> Thurio: Goodbye. (Thurio and the musicians go.)
+o|resort|Go to visit.
+o|out of all nick|More than you could count. A barman kept your bill by cutting nicks in a stick.
+o|drift|Plan.
+@ 44-52
+> Silvia comes in above.
+> Proteus: Madam, good evening to your ladyship.
+> Silvia: Thank you for your music, gentlemen. Who's that who spoke?
+> Proteus: Somebody, lady, that you'd soon learn to know by his voice, if you knew how true his pure heart is.
+> Silvia: Sir Proteus, I think.
+> Proteus: Sir Proteus, gentle lady, and your servant.
+> Silvia: What do you want?
+> Proteus: To get you to want what I want.
+> Silvia: Then you've got your wish. This is what I want: that you go straight home to bed. You sly, false, disloyal man, you've broken your promises! Do you think that I'm so shallow, and so stupid, that you can win me with your flattery, when you've cheated so many people with your promises? Go back, go back, and make it up to your own love. As for me, I swear by this pale moon, I'm so far from giving you what you're asking for, that I despise you for asking it, when it's so wrong. And in a minute I'm going to tell myself off, just for the time that I'm spending talking to you.
+o|presently|Right away.
+o|compass|Get, win.
+o|hie|Hurry.
+o|subtle|Sly.
+o|perjured|Who's broken his word.
+o|conceitless|Stupid.
+o|amends|Something to make up for it.
+b|queen of night|The moon. She was also Diana, the goddess of girls who'd never marry.
+o|wrongful suit|Wicked courting.
+o|chide|Tell off.
+@ 53-60
+> Proteus: It's true, sweet love, that I did love a lady. But she's dead.
+> Julia: (To herself) It'd be a lie, even if I said it. Because I'm sure that she isn't buried.
+> Silvia: Say that she is. Your friend Valentine's still alive, and you know yourself that I'm engaged to him. Aren't you ashamed to do him wrong, by pestering me?
+> Proteus: I've heard that Valentine's dead, too.
+> Silvia: Then you can take it that I am as well. Because you can be sure that my love's buried in his grave.
+> Proteus: Sweet lady, let me dig it up out of the earth.
+> Silvia: Go to your lady's grave, and call her love out of there. Or, at least, bury yours in hers.
+> Julia: (To herself) He didn't hear that.
+w|But she is dead|He says it as easily as "it's raining". She's standing in the dark, about twenty feet away.
+o|Survives|Is alive.
+o|betroth’d|Engaged.
+o|importunacy|Pestering.
+j|I likewise hear that Valentine is dead|"Oh, he's dead too." You can hear him running out of ideas.
+o|sepulchre|Bury.
+?|What's Silvia like?|She's got nobody to help her. Her father's locked her up, and the man that she loves is gone. And she's up there at a window, and she takes him to pieces. She doesn't shout. She just goes on coming back to the truth. "You had a girl. You had a friend. Go home." She's never met Julia, and she's on her side.
+@ 61-69
+> Proteus: Madam, if your heart's so hard, then at least give me your picture, for my love's sake. The picture that's hanging in your room. I'll talk to that, and I'll sigh and cry to that. Because since your real, perfect self is promised somewhere else, I'm nothing but a shadow. And I'll give my true love to your shadow.
+> Julia: (To herself) If it was real, I'm sure that you'd cheat it, and turn it into a shadow, like I am.
+> Silvia: I really don't want to be your idol, sir. But since you're so false, it'll suit you to worship shadows, and fall in love with fakes. So send somebody to me in the morning, and I'll send it. And so, sleep well.
+> Proteus: Like poor men do, the night before they're hanged. (Proteus and Silvia go, different ways.)
+> Julia: Host, shall we go?
+> Host: Bless my soul, I was fast asleep.
+> Julia: Please, where's Sir Proteus staying?
+> Host: Why, at my house. Believe me, I think it's nearly day.
+> Julia: No, it isn't. But it's been the longest night that I've ever stayed awake, and the saddest. (They go.)
+o|obdurate|Hard.
+o|Vouchsafe|Give me, please.
+o|substance|Real thing.
+o|else devoted|Promised to somebody else.
+o|loath|Unwilling.
+j|worship shadows|"Shadow" meant a picture. She'll send him one. It's the right sort of girlfriend for somebody who isn't real himself.
+o|halidom|Everything holy.
+j|I was fast asleep|He's missed the whole thing.
+o|lies|Is staying.
+o|watch’d|Stayed awake.
+?|Why does she give him the picture?|It might be to get rid of him. It might be a kind of insult: you're a fake, so have a fake. She doesn't want to, and she says so. Whatever her reason is, it means that he'll send somebody to fetch it. And we know who's looking for work.
+EXPLAIN|Proteus and Thurio sing to Silvia under her window. When Thurio goes, Proteus tells her that he loves her. He says that Julia's dead, and so's Valentine. Silvia tells him what she thinks of him. And Julia's there, dressed as a boy, and she's heard every word.
+== 4.3
+WHERE|e|The same.
+WHO|Sir Eglamour, an old friend. Then Silvia, at her window.
+WANT|Silvia's going to run away and find Valentine. She doesn't want to go alone.
+BEFORE|It's very early in the morning.
+@ 0-6
+> Eglamour comes in.
+> Eglamour: This is the time when Madam Silvia begged me to call, and find out what she wants. There's something important that she'd like me to do for her. Madam, madam!
+> Silvia comes in above.
+> Silvia: Who's calling?
+> Eglamour: Your servant, and your friend. Somebody who's waiting for your ladyship's orders.
+> Silvia: Sir Eglamour, a thousand good mornings.
+> Eglamour: And as many to you, noble lady. I've come this early because your ladyship told me to, to find out what you'd like me to do for you.
+o|Entreated|Begged.
+o|employ|Use.
+o|attends|Waits for.
+o|morrow|Morning.
+o|impose|Order.
+@ 7
+> Silvia: Oh, Eglamour, you're a gentleman. Don't think that I'm flattering you, because I swear that I'm not. You're brave, and wise, and kind, and good at everything. You know how much I love banished Valentine, and how my father wants to force me to marry silly Thurio, that I hate with my whole soul. You've been in love yourself. And I've heard you say that nothing ever hurt your heart so much as when your lady, your true love, died, and you swore on her grave that you'd never marry anybody. Sir Eglamour, I want to go to Valentine, to Mantua, where I hear that he's living. And because the roads are dangerous, I'd like you to go with me, noble sir. I trust your word and your honor. Don't talk about how angry my father will be, Eglamour. Think about how sad I am, how sad a lady is, and how right it is for me to run away from here, to save myself from a very wicked marriage. Heaven and luck always punish those. I'm asking you, from a heart that's as full of sadness as the sea's full of sand, to keep me company, and go with me. If you won't, then hide what I've said to you, so that I can take a chance, and go alone.
+o|remorseful|Kind, full of pity.
+o|enforce|Force.
+o|abhors|Hates.
+o|pure chastity|That you'd never be with anybody else.
+o|makes abode|Lives.
+o|repose|Rely.
+o|Urge not|Don't talk to me about.
+o|match|Marriage.
+o|venture|Take the risk.
+?|Why pick him?|She's gone through everybody that she knows. He's brave, and he's kind. He was in love once, and she died, and he's never looked at anybody since. So he won't try anything, and he'll understand. It's a very sensible choice. Keep an eye on "brave".
+?|How's this different from Julia's plan?|Julia dressed up as a boy, and just went. She had a lovely time planning it. Silvia hasn't got anybody to laugh with. She's worked out who she can trust, and why, and she asks him straight out. She says that if he won't come, she'll go alone. They're both going to walk a long way through a forest for a man. You could ask what the men have walked for.
+@ 8-13
+> Eglamour: Madam, I'm very sorry for your troubles. And since I know that they come from something good, I'll go with you. I care as little what happens to me as I care a lot that everything goes well for you. When do you want to go?
+> Silvia: This evening.
+> Eglamour: Where shall I meet you?
+> Silvia: At Friar Patrick's room. I'm going to go to confession there.
+> Eglamour: I won't let your ladyship down. Good morning, gentle lady.
+> Silvia: Good morning, kind Sir Eglamour. (They go, different ways.)
+o|grievances|Troubles.
+o|virtuously are placed|Come from something good.
+o|Recking|Caring.
+o|befortune|Happen to.
+o|cell|A monk's room.
+o|confession|You tell your sins to a priest.
+EXPLAIN|Silvia asks Sir Eglamour to help her run away. She wants to find Valentine. He was in love once, and the lady died, so he knows how she feels. He says yes. They're going tonight.
+== 4.4
+WHERE|e|The same.
+WHO|Launce and his dog. Then Proteus, with a new servant called Sebastian, who's really Julia. Then Silvia.
+WANT|Proteus wants Silvia's picture. He sends Julia to get it.
+BEFORE|Launce was told to take a little dog to Silvia, for a present.
+@ 0-1
+> Launce comes in, with his dog.
+> Launce: When a man's servant acts like a mutt to him, you see, it's hard. And one that I brought up from a puppy! One that I saved from being drowned, when three or four of his blind brothers and sisters went that way. I've taught him so well that anybody would say, "That's just how I'd teach a dog." I was sent to give him as a present to Mistress Silvia, from my master. And no sooner had I got into the dining room, than he goes up to her plate, and steals her chicken leg. Oh, it's a terrible thing when a mutt can't behave himself in company! I'd like to have one, you might say, that sets out to be a real dog, and to be, so to speak, a dog at everything. If I hadn't got more sense than he has, and taken the blame for something that he did, I truly think that he'd have been hanged for it. As sure as I'm alive, he'd have paid for it. You can judge. He pushes his way in with three or four gentleman-like dogs, under the duke's table. He hadn't been there, excuse me, for as long as it takes to pee, before the whole room could smell him. "Get that dog out!" says one of them. "What mutt's that?" says another. "Whip him out of here," says the third. "Hang him," says the duke. I'd met that smell before, and I knew that it was Crab, so I go up to the man who whips the dogs. "Friend," I say, "do you mean to whip the dog?" "Yes, I do," he says. "Then you're doing him wrong," I say. "It was me who did the thing that you know about." He doesn't say another word, but he whips me out of the room. How many masters would do that for their servant? No, I'll swear to it, I've sat in the stocks for puddings that he's stolen, or he'd have been put to death. I've stood in the pillory for geese that he's killed, or he'd have paid for it. (To the dog) You don't think about that now. No, I remember the trick that you played on me when I said goodbye to Madam Silvia. Didn't I tell you to always watch me, and do what I do? When did you ever see me lift up my leg, and pee on a lady's skirt? Did you ever see me do a trick like that?
+o|cur|Mutt.
+o|precisely|Exactly.
+o|trencher|Plate.
+o|capon’s|Chicken's.
+o|keep himself|Behave.
+o|verily|Truly.
+j|gentlemanlike dogs|He's moving in high society now.
+o|bless the mark|Excuse me for saying so.
+j|a pissing while|It means a very short time. In this case it means what it says.
+j|having been acquainted with the smell before|He knows him anywhere.
+o|quoth|Said.
+o|wot of|Know about.
+o|ado|Fuss.
+o|stocks|Wooden boards that locked your legs, so that people could throw things at you.
+o|pillory|The same, but for your neck and hands. You had to stand.
+o|still mark me|Always watch me.
+o|make water|Pee.
+o|farthingale|Wide, hooped skirt.
+?|Is it only a joke?|If you stole a goose, they really could lock you up in the street for people to throw things at. He's a poor man, and he's been hurt for this dog. He tells it as a funny story, because that's how he tells everything. The dog's looking the other way.
+?|Who's the best lover in this play?|Launce took a whipping for a dog. The dog didn't say thank you. The dog didn't even notice. And he'd do it again. Nobody's told us that this is what love is, and he'd be amazed if you said it to him. But then the next man who walks in is Proteus.
+@ 2-12
+> Proteus comes in, with Julia dressed as a boy.
+> Proteus: So your name's Sebastian? I like you a lot, and I'll have a job for you right away.
+> Julia: Whatever you like. I'll do what I can.
+> Proteus: I hope you will. (To Launce) What's this, you damned peasant! Where have you been hanging around for the last two days?
+> Launce: Why, sir, I took Mistress Silvia the dog, like you told me to.
+> Proteus: And what does she say to my little jewel?
+> Launce: Why, she says that your dog was a mutt, and she tells you that a growl's enough thanks for a present like that.
+> Proteus: But did she take my dog?
+> Launce: No, she really didn't. I've brought him back again.
+> Proteus: What, did you offer her this one, from me?
+> Launce: Yes, sir. The other little squirrel was stolen from me by some gallows boys in the market place. So then I offered her my own. He's a dog who's as big as ten of yours, so it's a bigger present.
+w|Sebastian is thy name|It's Julia. She's got herself a job with him. He's looking right at her, and he doesn't know.
+o|employ|Use.
+o|loitering|Hanging about.
+j|currish thanks|Thanks fit for a dog. She didn't like him, after the skirt.
+j|squirrel|It was a tiny lapdog. He's calling it a squirrel because it was so small.
+o|hangman boys|Boys who'll end up being hanged.
+j|the gift the greater|You get more dog.
+@ 13-20
+> Proteus: Get out of here, and find my dog again, or never let me see you again! Get away, I say! Are you staying here to make me angry? (Launce goes.) He's a slave, who's always making me look bad! Sebastian, I've taken you on, partly because I need a young man like you, who can do my business with a bit of sense, because you can't trust that stupid lout. But it's mostly for your face, and how you behave. If I'm any good at reading the signs, they show that you've been well brought up, and that you're lucky, and honest. So you ought to know that that's why I've taken you on. Go right away, and take this ring with you, and give it to Madam Silvia. The person who gave it to me loved me well.
+> Julia: It seems that you didn't love her, if you're giving away her present. Is she dead, perhaps?
+> Proteus: No. I think she's alive.
+> Julia: Oh dear!
+> Proteus: Why are you saying "oh dear"?
+> Julia: I can't help feeling sorry for her.
+> Proteus: Why should you feel sorry for her?
+> Julia: Because I think that she loved you as much as you love your lady Silvia. She dreams about the man who's forgotten her love. You're crazy about the woman who doesn't care for yours. It's a shame that love goes so wrong. And thinking about it made me say "oh dear!"
+o|vex|Annoy.
+o|still an end|All the time.
+o|entertained|Hired.
+o|discretion|Good sense.
+o|lout|Clumsy idiot.
+o|augury|Telling the future from signs.
+j|Witness good bringing up|He's so good at judging people by their faces.
+w|take this ring with thee|It's hers. She gave it to him, with a kiss, and he swore on it.
+o|token|Something to remember you by.
+o|belike|Perhaps.
+w|Not so; I think she lives|Last night he said that she was dead. He's forgotten that he said it.
+o|dote|Are crazy about.
+o|contrary|The wrong way around.
+@ 21-22
+> Proteus: Well, give her that ring, and this letter with it. That's her room. Tell my lady that I want the heavenly picture that she promised me. When you've given her your message, hurry back to my room. You'll find me there, sad, and all alone. (He goes.)
+> Julia: How many women would take a message like that? Oh dear, poor Proteus! You've hired a fox to look after your lambs. Oh dear, poor fool! Why am I feeling sorry for him, when he looks down on me with his whole heart? He looks down on me because he loves her. And I've got to be sorry for him, because I love him. I gave him this ring when he left me, so that he'd have to remember that I cared. And now I'm the unlucky messenger who's got to beg for something that I don't want to get, and carry something that I'd like her to say no to, and praise how true he is, when I'd like to run it down. I'm my master's true love, and I've promised. But I can't be a true servant to my master, unless I cheat myself. But I'll court her for him. But I'll do it so coldly, because, heaven knows, I don't want him to win.
+o|therewithal|With it.
+o|solitary|Alone.
+o|plead|Beg.
+o|true-confirmed|Promised for sure.
+o|speed|Do well.
+?|How would you feel?|He's hired her to carry love letters to somebody else, and he's given her own ring to take. She could say, "It's me." She doesn't. She's sorry for him. She even says so, and then she's cross with herself about it. "Because I love him I must pity him." It isn't sensible. But she isn't stupid, and she can see exactly what's going on.
+@ 23-31
+> Silvia comes in, with her servants.
+> Julia: Lady, good day! Please, will you help me to get to talk to Madam Silvia?
+> Silvia: What would you want with her, if I was her?
+> Julia: If you're her, please be patient, and listen to the message that I've been sent with.
+> Silvia: Who from?
+> Julia: From my master, Sir Proteus, madam.
+> Silvia: Oh, he's sent you for a picture.
+> Julia: Yes, madam.
+> Silvia: Ursula, bring me my picture. (The servant brings it.) Go and give your master this. Tell him from me that one Julia, that his changing thoughts have forgotten, would look better in his room than this shadow.
+o|mean|Way, help.
+j|if that I be she|Neither of them's saying who she is.
+w|From my master, Sir Proteus|They've never met. They've each heard a lot about the other one.
+@ 32-40
+> Julia: Madam, please read this letter. (She gives her one, and then takes it back.) I'm sorry, madam. I wasn't thinking, and I've given you a paper that I shouldn't have. This is the letter for your ladyship. (She gives her another one.)
+> Silvia: Please, let me look at that one again.
+> Julia: I can't do that. Good madam, forgive me.
+> Silvia: There, take it! I won't look at what your master's written. I know that it's stuffed with promises, and full of oaths that he's just thought up. And he'll break them as easily as I'm tearing up his paper. (She tears it.)
+> Julia: Madam, he sends your ladyship this ring.
+> Silvia: He ought to be all the more ashamed for sending it to me. Because I've heard him say a thousand times that his Julia gave it to him when he left. His false finger may have insulted the ring, but mine isn't going to do his Julia a wrong like that.
+> Julia: She thanks you.
+> Silvia: What did you say?
+> Julia: I'm thanking you, madam, for being kind about her. Poor lady! My master's treating her very badly.
+o|peruse|Read.
+o|unadvised|Without thinking.
+w|This is the letter to your ladyship|She gave her one of her own letters first, by mistake. It's an old one, from when he loved her. Or perhaps it wasn't a mistake.
+o|protestations|Promises.
+o|profaned|Insulted something holy.
+w|She thanks you|It just comes out.
+o|tender|Care about.
+@ 41-47
+> Silvia: Do you know her?
+> Julia: Nearly as well as I know myself. I promise you, I've cried a hundred separate times, thinking about how sad she is.
+> Silvia: I suppose she thinks that Proteus has left her.
+> Julia: I think she does. And that's why she's so sad.
+> Silvia: Isn't she very beautiful?
+> Julia: She's been more beautiful than she is now, madam. When she thought that my master loved her, I think that she was as beautiful as you are. But since she's stopped looking in her mirror, and thrown away the mask that kept the sun off, the air's killed the roses in her cheeks, and pinched the lily color out of her face. So now she's turned as dark as I am.
+> Silvia: How tall was she?
+o|woes|Sadness.
+o|forsook|Left.
+o|passing|Very.
+p|sun-expelling mask|Ladies wore masks outdoors, so that they wouldn't get a tan.
+o|starved|Killed with cold.
+o|lily-tincture|White color.
+o|black|Dark, sunburned.
+@ 48-49
+> Julia: About as tall as me. Because at Pentecost, when we put on all our plays for fun, the young people got me to play the woman's part, and I was dressed up in Madam Julia's dress. Everybody said that it fitted me as well as if it had been made for me. So I know that she's about my height. And I made her really cry that time, because I was playing a sad part. Madam, it was Ariadne, crying because Theseus had broken his promise, and cruelly run away from her. I acted it so well, with my own tears, that my poor mistress was moved by it, and cried bitterly. And may I drop dead, if I didn't feel her sadness as if it was my own!
+> Silvia: She owes you a lot, gentle boy. Oh dear, the poor lady, left all alone! I'm crying myself, thinking about what you've said. Here, boy, there's my purse. I'm giving you this for your sweet mistress's sake, because you love her. Goodbye. (Silvia and her servants go.)
+o|stature|Height.
+b|Pentecost|A church holiday, seven weeks after Easter. Towns put on plays.
+j|got me to play the woman’s part|It's a boy actor, who's playing a girl, who's pretending to be a boy, who says that he once played a girl.
+o|trimm’d|Dressed up.
+o|agood|A lot.
+o|lamentable|Sad.
+b|Ariadne|In a Greek story she saved Theseus's life, and ran away with him. He left her asleep on an island, and sailed off.
+o|passioning|Crying her heart out.
+o|perjury|Breaking his promise.
+o|lively|In a lifelike way.
+o|beholding|Grateful.
+o|desolate|All alone.
+?|What's she doing, telling this story?|She can't say, "I'm Julia, and he's broken my heart." So she makes up a play. She says that a boy put on Julia's dress, and played a girl who'd been left, and that Julia watched him, and cried. All of it's a lie, and all of it's true. It's the first time that Shakespeare did this. He'd use it again for Viola, in "Twelfth Night".
+?|Should they be enemies?|You'd think so. They're both in the way. But Silvia won't touch the ring. She cries for a girl that she's never met, and gives the boy her purse. And Julia came to find a rival, and she's found somebody that she likes. The two gentlemen have been friends since they were babies. These two have been friends for about ten minutes, and they're doing better.
+@ 50:0-50:14
+> Julia: And she'll thank you for it, if you ever meet her. She's a good lady, and gentle, and beautiful! I hope that my master won't get anywhere with her, since she thinks so much of my mistress's love. Oh, how love can play games with itself! Here's her picture. Let me see. I think that if I had a headdress like that, this face of mine would be every bit as lovely as hers. And the painter flattered her a little, unless I'm flattering myself too much. Her hair's reddish brown, and mine's pure yellow. If that's all that makes him love her and not me, I'll get myself a wig that color. Her eyes are gray as glass, and so are mine. Yes, but her forehead's low, and mine's high.
+o|suit|Courting.
+o|respects|Cares about.
+o|tire|Headdress.
+o|auburn|Reddish brown.
+o|periwig|Wig.
+j|her forehead’s low|High foreheads were the fashion. Some ladies plucked their hair to get one.
+?|What's she looking for in the picture?|She wants to find out what it's got that she hasn't. The hair? She could buy a wig. The eyes are the same. The forehead's worse. She can't find it, because it isn't there. He didn't leave her because of anything that she could fix. People still do this, with photographs.
+@ 50:15-50:26
+> Julia: What can it be that he likes so much in her, that I couldn't make him like in me, if this silly Love wasn't a blind god? Come on, shadow, come and pick up this shadow, because it's your rival. Oh, you thing with no feeling, he's going to worship you, and kiss you, and love you, and adore you! And if there was any sense in how he worships idols, it'd be the real me who was his statue, and not you. I'll be kind to you for your mistress's sake, because she was kind to me. If it wasn't for that, I swear to God, I'd have scratched out your eyes that can't see, to make my master stop loving you! (She goes.)
+o|respective|Worth caring about.
+o|shadow|She's one, and it's one. They're both only pictures now.
+o|senseless|Without feeling.
+o|idolatry|Worshiping idols.
+o|in thy stead|In place of you.
+o|by Jove|By the king of the gods.
+EXPLAIN|Launce tells us how he got whipped for something that his dog did. Then Julia, dressed as a boy, gets a job with Proteus. He sends her to give Silvia a ring, and it's the ring that Julia gave him. Silvia won't take it. She feels sorry for Julia. And Julia likes her, even though she doesn't want to.

@@ -68,6 +68,7 @@ for k,r,i,j in cfg.get('merge',[]):   # a letter's signature that came out as se
     L=S[k]['rows'][r]['lines'];L[i:j+1]=[re.sub(r' ([!?.,;])(?=[\s”\[]|$)',r'\1',re.sub('^“ ','“',' '.join(L[i:j+1])))]
 for k,r,i,a,b in cfg.get('fix',[]):
     L=S[k]['rows'][r]['lines'];assert L[i].count(a)==1,(k,r,i,L[i]);L[i]=L[i].replace(a,b)
+    if '\n' in L[i]: L[i:i+1]=L[i].split('\n')   # a line that the source left out
 os.makedirs(PLAY,exist_ok=True)
 json.dump(S,open(os.path.join(PLAY,'source.json'),'w'),ensure_ascii=False,indent=0)
 import collections

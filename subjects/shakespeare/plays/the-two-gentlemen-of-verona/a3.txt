@@ -1,0 +1,411 @@
+== 3.1
+WHERE|a|Milan. The Duke’s palace.
+WHO|The duke and Proteus. Then Valentine, with a ladder under his coat. Then the servants.
+WANT|Proteus wants Valentine out of the way. The duke wants to catch him.
+BEFORE|It's the day that Valentine and Silvia are going to run away.
+@ 0-2
+> The duke comes in, with Thurio and Proteus.
+> Duke: Sir Thurio, please leave us for a while. We've got some private things to talk about. (Thurio goes.) Now, tell me, Proteus, what do you want with me?
+> Proteus: My good lord, the law of friendship tells me to hide what I'd like to tell you. But when I remember how kind you've been to me, though I don't deserve it, my duty pushes me to say something that nothing else in the world could drag out of me. You ought to know, good prince, that Sir Valentine, my friend, is planning to steal your daughter away tonight. I'm one of the people that he's told about the plot. I know that you've decided to give her to Thurio, and that your gentle daughter hates him. And if she got stolen from you like this, it'd be very hard on you, at your age. So because it's my duty, I chose to spoil my friend's plan, sooner than hide it, and heap a pile of sadness on your head that'd push you down, if nobody stopped it, into an early grave.
+o|give us leave|Leave us alone.
+o|confer|Talk.
+o|discover|Tell, show.
+o|conceal|Hide.
+o|pricks me on|Pushes me.
+o|made privy to|Told about.
+o|bestow|Give in marriage.
+o|vexation|Upset.
+o|drift|Plan.
+o|timeless|Too early.
+?|Why doesn't he just say "I promised not to tell"?|Because then he'd have to stop. So he says that friendship's got a law, and that he's breaking it, and how much it hurts him. He's confessed to it before anybody can accuse him. People who do that want you to feel sorry for them.
+?|How good's his act?|It's very good. He's so sorry to have to say it. He's torn between his friend and his duty. He's only thinking of the duke's old age. And there isn't one word in it about Silvia, and what he wants. The duke thinks that he's the most honest young man that he's ever met.
+@ 3
+> Duke: Proteus, thank you for being so honest, and caring so much. To pay you back, ask me for anything, for as long as I live. I've often seen this love of theirs myself, maybe when they thought that I was fast asleep. And I've often meant to forbid Sir Valentine to see her, or come to my court. But I was afraid that my suspicions might be wrong, and I'd shame the man when he didn't deserve it, and I've always tried not to be hasty like that. So I looked at him kindly, so that I could find out the thing that you've just told me yourself. And so that you can see how afraid of this I was, because I know that tender young people are easily tempted, I put her to bed every night in a high tower. I've always kept the key myself. And nobody can take her away from there.
+o|requite|Pay back.
+o|Haply|Perhaps.
+o|purposed|Meant.
+o|jealous aim|Suspicious guess.
+o|err|Be wrong.
+o|rashness|Doing things in a hurry.
+o|suggested|Tempted.
+o|convey’d|Taken.
+@ 4-6
+> Proteus: You ought to know, my noble lord, that they've thought of a way for him to climb up to her bedroom window, and get her down with a rope ladder. The young lover's gone to get it now, and he's coming this way with it any minute. If you like, you could catch him here. But, my good lord, do it so cleverly that nobody guesses that I told you. Because it's love for you, and not hate for my friend, that's made me tell this plan.
+> Duke: Upon my honor, he'll never know that I found out anything about it from you.
+> Proteus: Goodbye, my lord. Sir Valentine's coming. (He goes.)
+o|corded|Rope.
+o|intercept|Stop.
+o|be not aimed at|Isn't guessed.
+o|publisher of this pretence|The one who told you about this plan.
+o|light|Information.
+@ 7-15
+> Valentine comes in, in a long cloak.
+> Duke: Sir Valentine, where are you going so fast?
+> Valentine: If your grace please, there's a messenger who's waiting to take my letters to my family, and I'm going to give them to him.
+> Duke: Are they very important?
+> Valentine: They only say that I'm well, and that I'm happy at your court.
+> Duke: Well then, it doesn't matter. Stay with me for a while. There's something that I want to talk to you about, that's close to my heart, and you've got to keep it secret. You know that I've been trying to marry my friend Sir Thurio to my daughter.
+> Valentine: I know it very well, my lord. And certainly it'd be a rich, honorable marriage. And besides, the gentleman's full of goodness, and generosity, and worth, and the qualities that'd suit a wife like your beautiful daughter. Can't your grace talk her into liking him?
+> Duke: No, believe me. She's bad-tempered, and sulky, and awkward, and proud, and disobedient, and stubborn, and she doesn't know her duty. She doesn't remember that she's my child, and she isn't afraid of me, like you'd be of a father. And, let me tell you, now that I've thought about it, this pride of hers has made me stop loving her. I used to think that I'd be looked after by a dutiful child for the rest of my life. But now I've quite decided to get married, and turn her out, for anybody who'll take her in. Then her beauty can be her wedding money, because she doesn't think anything of me, or what I own.
+> Valentine: What would your grace like me to do about it?
+o|import|Importance.
+o|tenour|General meaning.
+o|break with thee|Tell you.
+o|match|Marry.
+o|bounty|Generosity.
+o|Beseeming|Suiting.
+w|Cannot your Grace win her to fancy him|He's got the ladder on him. He's working so hard to sound natural.
+o|peevish|Bad-tempered.
+o|froward|Awkward.
+o|Upon advice|After thinking it over.
+o|cherish’d|Looked after.
+o|dower|Money that comes with a bride.
+o|esteems|Values.
+?|Is any of that true about Silvia?|She won't marry Thurio, and that's all. Her father says that she's bad-tempered, and proud, and that he doesn't love her any more. He might be making it up, to get Valentine to talk. But it comes out very easily.
+@ 16-21
+> Duke: There's a lady here in the city that I like. But she's hard to please, and shy, and doesn't think anything of an old man's fine words. So I'd like to have you for my teacher. Because I forgot how to court somebody a long time ago, and besides, the fashion's changed. What should I do, and how should I behave, so that her bright eyes will notice me?
+> Valentine: Win her with presents, if she doesn't care about words. Jewels can't talk, but in their silent way they often move a woman's mind more than lively words do.
+> Duke: But she turned up her nose at a present that I sent her.
+> Valentine: Sometimes a woman turns up her nose at what makes her happiest. Send her another one. Never give up on her. If she looks down on you at first, she'll love you all the more later. If she frowns, it isn't because she hates you. It's to make you love her more. If she tells you off, it isn't to make you go away. Because, you see, the silly things go crazy if they're left alone. Don't let her put you off, whatever she says. Because when she says "get out", she doesn't mean "go away". Flatter them, and praise them, and tell them how charming they are. However dark they are, say that they've got angels' faces. I say that a man who's got a tongue isn't a man, if he can't win a woman with his tongue.
+> Duke: But the one that I mean has been promised by her family to a young gentleman of good birth. And she's kept strictly away from men, so nobody can get to her by day.
+> Valentine: Why, then I'd go to her at night.
+b|in Verona here|They're in Milan. It's one of the slips in this play. The duke's city changes its name three times. Shakespeare never went back to fix it.
+o|affect|Love.
+o|nice and coy|Hard to please, and shy.
+o|eloquence|Fine talking.
+o|agone|Ago.
+o|kind|Way.
+o|contents|Pleases.
+o|beget|Make.
+o|chide|Tell off.
+o|repulse|No for an answer.
+w|For “get you gone,” she doth not mean “away!”|It sounds like good advice from a man of the world. It isn't. It's what men tell each other. Silvia says "get out" to somebody later on, and she means it.
+o|commend, extol|Praise.
+o|resort|Visits.
+?|What's the duke up to?|He knows all of it. He could have him searched. But he's enjoying himself. He says that he's in love, at his age, and asks for lessons. And Valentine, who's been in love for about three weeks, turns into a professor. He's so flattered that he's asked. He walks right up to the trap, and explains how it works.
+@ 22-35
+> Duke: Yes, but the doors are locked, and the keys are kept safe, so nobody can get to her at night.
+> Valentine: What's to stop you getting in at her window?
+> Duke: Her room's high up, a long way from the ground, and the wall sticks out, so nobody can climb it without a clear risk to his life.
+> Valentine: Why then, a ladder, cleverly made of rope, that you can throw up, with a pair of hooks to hold it, would do to climb another Hero's tower, if a bold Leander dared to try it.
+> Duke: Now, as you're a gentleman by birth, tell me where I can get a ladder like that.
+> Valentine: When would you want to use it? Please, sir, tell me that.
+> Duke: This very night. Because Love's like a child, who's longing for everything that he can get.
+> Valentine: By seven o'clock I'll get you a ladder like that.
+> Duke: But listen. I'm going to her alone. How can I best take the ladder there?
+> Valentine: It'll be light, my lord, so you can carry it under a cloak, if it's a long one.
+> Duke: Would a cloak as long as yours do?
+> Valentine: Yes, my good lord.
+> Duke: Then let me see your cloak. I'll get one that's the same length.
+> Valentine: Why, any cloak will do, my lord.
+o|recourse|A way.
+o|lets|Stops.
+o|aloft|High up.
+o|shelving|Sticking out.
+o|apparent hazard|Clear danger.
+o|quaintly|Cleverly.
+o|scale|Climb.
+b|another Hero’s tower|Leander again, the man who swam to his girl. In the first scene Valentine thought that it was a silly story.
+o|gentleman of blood|Gentleman from a good family.
+j|A cloak as long as thine|You can see him go cold. He's got one minute left.
+o|serve the turn|Do the job.
+?|How does Shakespeare make this so funny?|He lets us see it coming. The ladder, how to carry it, how long the cloak ought to be. Valentine answers every question himself. He could've said, "I don't know, sir," and gone home. He walks all the way down the plank, and then he jumps.
+@ 36:0-36:17
+> Duke: How should I wear a cloak? Please, let me feel what yours is like on me. (He pulls it off him. A letter and a rope ladder fall out.) What letter's this? What's this? "To Silvia"! And here's a gadget that's just right for my plan. I'll be so bold as to open it, for once. (He reads.) "My thoughts stay with my Silvia every night. They're my slaves, and I send them flying to her. Oh, if their master could come and go as easily, he'd stay himself where they're lying, though they can't feel it! My thoughts are my messengers, and they rest in your pure heart, while I, their king, who sent them there, curse the good luck that they've had, because I haven't had my servants' luck. I curse myself, because I sent them to stay where their lord ought to be." What's this? "Silvia, tonight I'll set you free." So it's true, and here's the ladder for it.
+o|engine|Gadget. It's the ladder.
+o|harbour|Stay.
+o|senseless|Without feeling it.
+o|herald|Messenger.
+o|importune|Send, order.
+o|want|Don't have.
+o|enfranchise|Set free.
+@ 36:18-36:34
+> Duke: Why, you're like that boy who wanted to drive the sun's carriage across the sky, and was so daring and stupid that he burned up the world! Do you want to reach the stars, because they shine on you? Get out, you low intruder! You puffed-up slave! Save your crawling smiles for people of your own class. And you'd better understand that it's because I'm patient, and not because you deserve it, that I'm letting you leave here. Thank me for that more than for all the kindness that I've shown you, and it was all too much. But if you hang around in my country for longer than it takes to leave our royal court at top speed, then by heaven, my anger's going to be a lot bigger than the love that I ever had for my daughter, or for you. Get out! I won't listen to your silly excuses. If you love your life, hurry up and go. (He goes.)
+b|Phaeton|The sun god's son. He begged to drive his father's chariot across the sky. He couldn't hold the horses, and he set the world on fire.
+o|aspire|Try.
+o|intruder|Somebody who's come in where he isn't wanted.
+o|overweening|Puffed-up.
+o|fawning|Crawling.
+o|equal mates|People of your own class.
+o|desert|What you deserve.
+o|expedition|Speed.
+o|wrath|Anger.
+o|vain|Useless.
+?|What's the duke really angry about?|He doesn't say, "You've broken my daughter's heart." He says that Valentine's a slave, and an intruder, and that he's reached for the stars. It's about who's good enough for whom. Valentine's a gentleman. But he isn't as rich as Thurio.
+@ 37
+> Valentine: And why not death, sooner than a living torture? To die is to be banished from myself, and Silvia is myself. If I'm banished from her, I'm banished from me. It's a deadly banishment! What light's light, if I can't see Silvia? What joy's joy, if Silvia isn't there? Unless I imagine that she's there, and live on the shadow of something perfect. If I'm not with Silvia at night, there isn't any music in the nightingale. If I can't look at Silvia in the day, there isn't any day for me to look at. She's what I'm made of. I stop existing, if her lovely light isn't on me, to feed me, and light me up, and look after me, and keep me alive. I'm not running away from death if I run away from his deadly sentence. If I stay here, I'm only waiting for death. But if I run away from here, I'm running away from life.
+w|To die is to be banish’d from myself|He used to say that love was foolishness. Now he can't find any part of himself that hasn't got her in it.
+o|Except|Unless.
+o|essence|What I'm made of.
+o|influence|Power, like a star's.
+o|Foster’d, illumined|Fed, lit up.
+o|doom|Sentence.
+o|Tarry|Stay.
+o|attend on|Wait for.
+?|Is he being dramatic?|He's nineteen or so, and he's lost everything in five minutes. He goes on about light, and nightingales, and it's all a bit much. But one line in it is as plain as anything. "What joy is joy, if Silvia be not by?" People who've lost somebody say that. It's what's left when you take the poetry away.
+@ 38-56
+> Proteus and Launce come in.
+> Proteus: Run, boy, run, run, and find him.
+> Launce: Tally-ho, tally-ho!
+> Proteus: What can you see?
+> Launce: The one that we're looking for. There isn't a hair on his head that isn't a valentine.
+> Proteus: Valentine?
+> Valentine: No.
+> Proteus: Who is it, then? His ghost?
+> Valentine: Not that, either.
+> Proteus: What, then?
+> Valentine: Nothing.
+> Launce: Can nothing talk? Master, shall I hit it?
+> Proteus: Who do you want to hit?
+> Launce: Nothing.
+> Proteus: Stop it, you rascal.
+> Launce: Why, sir, I'll hit nothing. Please...
+> Proteus: Stop it, I say. Valentine, my friend, a word with you.
+> Valentine: My ears are blocked up. They can't hear any good news, because they're so full of bad.
+> Proteus: Then I'll bury mine in silence, because it's harsh, and it's out of tune, and it's bad.
+j|Soho|It's what you shouted when you saw a hare.
+j|there’s not a hair on’s head|A hare, and a hair.
+j|Can nothing speak|"I'm nothing," says Valentine. So Launce wants to know if he can hit it.
+o|forbear|Stop.
+o|untuneable|Out of tune.
+w|a word|This is the man who's done it to him. He's come running, to comfort him.
+@ 57-65
+> Valentine: Is Silvia dead?
+> Proteus: No, Valentine.
+> Valentine: No Valentine, it's true, for holy Silvia. Has she given me up?
+> Proteus: No, Valentine.
+> Valentine: No Valentine, if Silvia's given me up. What's your news?
+> Launce: Sir, there's an announcement that you've been vanished.
+> Proteus: That you've been banished. Oh, that's the news! From here, from Silvia, and from me, your friend.
+> Valentine: Oh, I've already eaten that sadness, and any more of it will make me sick. Does Silvia know that I've been banished?
+> Proteus: Yes, yes. And if nobody changes that sentence, it stands. She offered a sea of melting pearls for it, that some people call tears. She laid them down at her rude father's feet, and she laid herself down with them, humbly, on her knees. She wrung her hands, and they looked so lovely, they were so white, as if they'd only just turned pale with sadness. But bending her knees, and holding up her pure hands, and sad sighs, and deep groans, and silver tears couldn't get through to her heartless father. If Valentine's caught, he's got to die. And besides, it made him so angry when she begged him to let you come back, that he's ordered her to be shut up in prison, and he's made a lot of bitter threats that she'll stay there.
+j|vanished|He means "banished". It's nearly right.
+o|surfeit|Sick from eating too much.
+o|effectual force|Full power.
+o|churlish|Rude.
+o|tender’d|Offered.
+o|waxed|Turned.
+o|penetrate|Get through to.
+o|uncompassionate sire|Heartless father.
+o|intercession chafed|Begging annoyed.
+o|repeal|Being called back.
+o|suppliant|Begging.
+o|biding|Staying.
+?|Why put a clown in the middle of this?|Valentine's just said that he's dead without her. Then on come two people shouting as if they were chasing a rabbit. You laugh, and then you feel bad about it. It also stops the scene from drowning. Shakespeare never quite trusted a scene that was only sad.
+@ 66-70
+> Valentine: No more, unless the next word that you say has got some evil power over my life. If it has, please, breathe it into my ear, as the last song of my endless pain.
+> Proteus: Stop crying about what you can't help, and look for some help for what you're crying about. Time's the nurse and the mother of everything good. If you stay here, you can't see your love. And besides, staying will cut your life short. Hope's a lover's walking stick. Walk away with that, and use it to fight off the thoughts that make you give up. Your letters can be here, though you're far away. Write them to me, and they'll be delivered right to the milk-white chest of your love. There isn't time to talk about it now. Come on, I'll get you out through the city gate. And before I leave you, we'll talk about everything that's to do with your love. Since you love Silvia, even if it isn't for your own sake, think of your danger, and come with me!
+> Valentine: Please, Launce, if you see my boy, tell him to hurry, and meet me at the North Gate.
+> Proteus: Go on, you, find him. Come on, Valentine.
+> Valentine: Oh, my dear Silvia! Unlucky Valentine! (Valentine and Proteus go.)
+o|malignant|Evil.
+o|anthem|Holy song.
+o|dolour|Pain.
+o|lament|Cry.
+o|abridge|Shorten.
+o|expostulate|Discuss it.
+o|confer at large|Talk as long as we like.
+o|Hapless|Unlucky.
+?|What's the worst thing that he does here?|He tells him what Silvia did, how she knelt, and how white her hands were. He's looked at her very carefully. Then he says, "Write to me, and I'll give her your letters." So now he'll have those, too. And he walks him to the gate, to make sure that he goes. Valentine thinks that he's never had such a good friend.
+@ 71
+> Launce: I'm only a fool, you see, and still I've got enough brains to think that my master's a bit of a crook. But it doesn't matter, if he's only one kind of crook. There isn't anybody alive who knows that I'm in love. But I am in love. But a team of horses couldn't pull that out of me, or who it is that I love. But it's a woman. But what woman, I won't even tell myself. But it's a milkmaid. But she isn't a maid, because she's had a baby. But she is a maid, because she's her master's maid, and works for wages. She's got more good points than a hunting dog, and that's a lot, for a plain Christian. (He pulls out a paper.) Here's the cat-log of what she's like. "First: She can fetch and carry." Why, a horse can't do more than that. No, a horse can't fetch, it can only carry. So she's better than an old horse. "Also: She can milk." You see, that's a sweet thing in a maid with clean hands.
+w|my master is a kind of a knave|He's worked it out. Nobody else in the play has. He's the one that everybody calls a fool.
+o|all one|All the same.
+j|’tis not a maid, for she hath had gossips|"Maid" means a virgin, and a servant. "Gossips" were the women who came when you had a baby. She isn't the one, and she is the other.
+o|qualities|Skills.
+o|water-spaniel|A clever kind of hunting dog.
+j|cate-log|A list, a catalog.
+o|Imprimis|"First", in Latin.
+o|jade|Worn-out horse.
+o|Item|"Also."
+@ 72-86
+> Speed comes in.
+> Speed: Hello, Signor Launce! What's the news with your mastership?
+> Launce: With my master's ship? Why, it's at sea.
+> Speed: Well, that's your old bad habit, twisting the word. What news is there in your paper, then?
+> Launce: The blackest news that you ever heard.
+> Speed: Why, man, how black?
+> Launce: Why, as black as ink.
+> Speed: Let me read it.
+> Launce: Get away, you blockhead! You can't read.
+> Speed: You're lying. I can.
+> Launce: I'll test you. Tell me this. Who was your father?
+> Speed: Why, the son of my grandfather.
+> Launce: Oh, you ignorant layabout! He was the son of your grandmother. That proves that you can't read.
+> Speed: Come on, fool, come on. Test me on your paper.
+> Launce: There. And Saint Nicholas help you!
+j|master’s ship|"Mastership."
+o|vice|Bad habit.
+o|jolt-head|Blockhead.
+o|begot|Fathered.
+o|illiterate|Who can't read.
+b|Saint Nicholas|The saint who looked after scholars.
+?|Can he read, or can't he?|He can't. That's why he wants Speed to do it. But he isn't going to say so. He says that Speed can't, and makes him prove it. So Speed reads the whole list out for him, and thinks that he's won.
+@ 87-104
+> Speed: (Reading) "First: She can milk."
+> Launce: Yes, she can.
+> Speed: "Also: She brews good beer."
+> Launce: And that's where the saying comes from, "Bless your heart, you brew good beer."
+> Speed: "Also: She can sew."
+> Launce: That's as good as saying, "Can she? So."
+> Speed: "Also: She can knit."
+> Launce: Why would a man want money with a girl, when she can knit him a stocking?
+> Speed: "Also: She can wash and scrub."
+> Launce: That's a special good point, because then nobody's got to wash and scrub her.
+> Speed: "Also: She can spin."
+> Launce: Then I can take it easy, when she can spin for a living.
+> Speed: "Also: She's got a lot of good points without names."
+> Launce: That's as good as saying bastards. They don't know who their fathers are, so they haven't got any names.
+> Speed: "Here are her bad points."
+> Launce: Right on the heels of her good ones.
+> Speed: "Also: Don't kiss her before breakfast, because of her breath."
+> Launce: Well, you can fix that with a breakfast. Read on.
+b|Blessing of your heart, you brew good ale|A saying. She'd be able to make money.
+j|Can she so|"Sew" and "so".
+j|a stock|Money that a bride brought with her. It's also a stocking.
+o|scour|Scrub.
+j|set the world on wheels|Take it easy. She'll be turning the spinning wheel.
+o|nameless|That I can't name.
+o|fasting|Before breakfast.
+@ 105-121
+> Speed: "Also: She's got a sweet mouth."
+> Launce: That makes up for her sour breath.
+> Speed: "Also: She talks in her sleep."
+> Launce: That doesn't matter, as long as she doesn't sleep when she talks.
+> Speed: "Also: She doesn't say much."
+> Launce: Oh, what a crook, who put that down as one of her bad points! Not saying much is the only good thing in a woman. Please, cross it out, and put it down as her best point.
+> Speed: "Also: She's proud."
+> Launce: Cross that out too. Eve left it to her, and you can't take it away.
+> Speed: "Also: She hasn't got any teeth."
+> Launce: I don't mind that, either, because I like the crusts.
+> Speed: "Also: She's bad-tempered."
+> Launce: Well, the best thing about that is that she hasn't got any teeth to bite with.
+> Speed: "Also: She'll often praise her drink."
+> Launce: If her drink's good, she should. If she won't, I will. Because good things ought to be praised.
+> Speed: "Also: She's too free."
+> Launce: Not with her tongue, she isn't, because it's written down that she's slow with that. Not with her money, because I'll keep that shut. Now, she could be with another thing, and I can't help that. Well, go on.
+> Speed: "Also: She's got more hair than brains, and more faults than hairs, and more money than faults."
+j|a sweet mouth|It means that she likes sweet things, or that she's greedy for something else.
+b|a woman’s only virtue|There were hundreds of jokes like this, and they weren't new then. He's got a way of making it about himself, though. He's going to take her whatever it says.
+o|legacy|Something that's left to you by somebody who's died.
+j|I love crusts|She can't eat them. So he gets them all.
+o|curst|Bad-tempered.
+o|liberal|Free.
+@ 122-136
+> Launce: Stop there. I'll have her. She was mine, and not mine, two or three times in that last one. Say it once more.
+> Speed: "Also: She's got more hair than brains..."
+> Launce: More hair than brains? She may have. I'll prove it. The lid of the salt pot hides the salt, so there's more of it than there is of the salt. The hair that covers the brains is more than the brains, because the bigger thing hides the smaller one. What's next?
+> Speed: "And more faults than hairs..."
+> Launce: That's horrible. Oh, I wish that that was crossed out!
+> Speed: "And more money than faults."
+> Launce: Why, that word makes the faults look lovely. Well, I'll have her. And if we get married, because nothing's impossible...
+> Speed: What then?
+> Launce: Why, then I'll tell you that your master's waiting for you at the North Gate.
+> Speed: For me?
+> Launce: For you! Yes, who are you? He's waited for better men than you.
+> Speed: And have I got to go to him?
+> Launce: You've got to run to him, because you've stayed so long that walking will hardly do.
+> Speed: Why didn't you tell me sooner? A plague on your love letters! (He goes.)
+> Launce: Now he'll get a beating for reading my letter. What a rude slave, poking his nose into secrets! I'll go after him, and enjoy the boy getting what he deserves. (He goes.)
+o|article|Thing on the list.
+o|Rehearse|Say.
+j|The cover of the salt hides the salt|He's doing logic. He's proved that she's got no brains, and he's quite pleased.
+o|gracious|Lovely.
+j|more wealth than faults|That does it.
+o|stays|Waits.
+j|going will scarce serve|"Going" was walking. He's kept him talking all this time, on purpose.
+o|swinged|Beaten.
+o|correction|Punishment.
+?|Is he in love, or isn't he?|He says so. And then he's got a list, like you'd have for buying a horse. Her breath smells, and she's got no teeth. He finds something nice to say about every single thing. Think about what the gentlemen say about Silvia. She's holy, she's a saint, she's a sun. Launce is the only man in the play who's looked at what he's getting, and he still wants it.
+EXPLAIN|Proteus tells the duke that Valentine's going to run off with Silvia. The duke catches Valentine, with the ladder under his cloak, and sends him away for ever. Valentine thinks that Proteus is helping him. Then Launce comes on. He's in love too, and he's got a list of the good and bad things about her.
+== 3.2
+WHERE|a|The same. The Duke’s palace.
+WHO|The duke and Thurio. Then Proteus, who's helping them. He says.
+WANT|They want Silvia to stop loving Valentine.
+BEFORE|Valentine's gone. Silvia's crying.
+@ 0-10
+> The duke and Thurio come in.
+> Duke: Sir Thurio, don't be afraid that she won't love you, now that Valentine's banished, and she can't see him.
+> Thurio: Since he was sent away, she's hated me more than anything. She won't sit with me, and she shouts at me, so that I've given up hope of getting her.
+> Duke: This weak mark that love's made is like a shape that's cut in ice. It melts into water in an hour of heat, and loses its shape. A little time will melt her frozen thoughts, and she'll forget worthless Valentine.
+> Proteus comes in.
+> Duke: Hello, Sir Proteus! Has your friend gone, like we announced?
+> Proteus: He's gone, my good lord.
+> Duke: My daughter's very upset about it.
+> Proteus: A little time, my lord, will kill that sadness.
+> Duke: I think so too, but Thurio doesn't. Proteus, I think well of you, because you've shown that you deserve it, and that makes me want to talk to you.
+> Proteus: If I'm ever not loyal to your grace, don't let me live to look at your grace.
+o|exile|Being sent away.
+o|Forsworn|Given up.
+o|rail’d|Shouted.
+o|desperate|Without hope.
+o|impress|Mark.
+p|Trenched in ice|Cut into ice. When it melts, the picture goes.
+o|grievously|Very badly.
+o|conceit|Opinion.
+@ 11-22
+> Duke: You know how much I'd like Sir Thurio and my daughter to get married.
+> Proteus: I do, my lord.
+> Duke: And I think you also know how she fights against what I want.
+> Proteus: She did, my lord, when Valentine was here.
+> Duke: Yes, and she stubbornly goes on doing it. What could we do to make the girl forget that she loves Valentine, and love Sir Thurio?
+> Proteus: The best way is to say bad things about Valentine: that he's a liar, and a coward, and comes from a poor family. Women really hate those three things.
+> Duke: Yes, but she'll think that it's said out of hate.
+> Proteus: Yes, if his enemy says it. So it's got to be said, with all the details, by somebody that she thinks is his friend.
+> Duke: Then you'll have to take it on, and say it.
+> Proteus: And I won't like doing that, my lord. It's a nasty job for a gentleman, and especially against his own true friend.
+> Duke: If you can't do him any good by saying good things, you can't do him any harm by saying bad ones. So it isn't good or bad, since your friend's asked you to do it.
+> Proteus: You win, my lord. If I can do it by anything that I say against him, she won't go on loving him for long. But say that this does pull up her love for Valentine like a weed. It doesn't mean that she'll love Sir Thurio.
+o|effect|Make happen.
+o|perversely|Stubbornly.
+o|slander|Tell nasty lies about.
+o|descent|Family.
+o|circumstance|Details.
+o|loath|Unwilling.
+o|very|True.
+o|advantage|Help.
+o|endamage|Hurt.
+o|indifferent|Neither good nor bad.
+o|entreated|Asked.
+o|aught|Anything.
+o|dispraise|Criticism.
+?|What do they never think of doing?|There are three men in the room, planning what Silvia's going to feel. She'll forget him. She'll melt. She can be shaped, like wax. Nobody says, "Let's ask her." Keep count of how often the men in this play decide something about her while she's somewhere else.
+?|How does he get them to ask him?|He's thought of a way to get into Silvia's room. But he can't suggest it. So he says, "It ought to be a friend of his who says it." And he waits. The duke says, "Then it'll have to be you." Oh, no, says Proteus, I couldn't. He's very good at this. He's been practicing for about a day.
+@ 23-26
+> Thurio: So when you unwind her love from him, you'll have to wind it onto me, in case it gets tangled, and it's no good to anybody. And you'll do that by praising me, as much as you run down Sir Valentine.
+> Duke: And, Proteus, we can dare to trust you with this. Because we know, from what Valentine's said, that you're already firmly in love with somebody else, and you can't change your mind so soon. So because of that, you can go wherever you can talk to Silvia as long as you like. She's dull, and heavy, and gloomy, and she'll be glad to see you, for your friend's sake. There you can shape her, by talking her into it, to hate young Valentine, and love my friend.
+> Proteus: I'll do as much as I can. But you, Sir Thurio, aren't keen enough. You've got to put down some glue, to catch her wishes in, with sad poems, and their careful rhymes ought to be packed full of promises to serve her.
+> Duke: Yes, poetry comes from heaven, and it's got a lot of power.
+o|ravel|Tangle.
+p|bottom it on me|You wound thread onto a little spool, called a bottom.
+j|Love’s firm votary|He's safe, says the duke. He's already in love with somebody. He'd never change his mind.
+o|warrant|Guarantee.
+o|lumpish|Dull, low.
+o|temper|Shape, like wax.
+p|lay lime|You put sticky stuff on twigs, to catch birds.
+o|wailful|Sad.
+o|full-fraught|Loaded.
+o|serviceable|Offering to serve.
+o|poesy|Poetry.
+@ 27-32
+> Proteus: Say that you're giving up your tears, your sighs and your heart on the altar of her beauty. Write till your ink's dry, and make it wet again with your tears. And make up some line that's full of feeling, that'll show how true you are. The strings on Orpheus's harp were made out of poets' nerves, and when he touched them, with his golden touch, it could make steel and stones soft, and tigers tame, and make huge sea monsters leave the bottomless ocean, and come and dance on the sand. After your terribly sad poems, visit your lady's bedroom window at night with some sweet music. Sing a sad song to their instruments. The dead silence of the night will really suit a sweet, sad complaint like that. If this doesn't win her, nothing will.
+> Duke: This teaching shows that you've been in love.
+> Thurio: And I'll put your advice into practice tonight. So, sweet Proteus, my guide, let's go into the city right away, and pick out some gentlemen who are good at music. I've got a poem that'll do to start off with your good advice.
+> Duke: Get on with it, gentlemen!
+> Proteus: We'll stay with your grace till after supper, and then we'll decide what we're going to do.
+> Duke: Do it right now! I'll excuse you. (They go.)
+o|altar|The table in a church where you give things to God.
+o|integrity|Being true.
+b|Orpheus’ lute|A man in the Greek stories who played so well that trees and animals came to listen.
+o|sinews|Nerves, or the strong strings in your body.
+o|leviathans|Sea monsters, or whales.
+o|dire-lamenting elegies|Very sad poems.
+o|concert|Music.
+o|deploring dump|Sad song.
+o|inherit|Win.
+o|discipline|Teaching.
+o|sort|Pick out.
+o|onset|Start.
+j|I will pardon you|The duke's in such a hurry that he won't even give them supper.
+?|Does he mean any of it?|It's a lovely speech about poetry. It could make you believe in it. He's saying it to a man that he's cheating, to help him to win a girl that he wants for himself. So does it matter who says it? He knows just how love sounds. He's always known. That's what's so frightening about him, and it's what Julia fell for.
+EXPLAIN|The duke and Thurio want Silvia to forget Valentine. Proteus says that a friend of Valentine's should tell her bad things about him. So they send him. He tells Thurio to write her a poem, and sing to her tonight under her window. They think that he's helping.

@@ -1,0 +1,209 @@
+{
+ "title": "The Two Gentlemen of Verona",
+ "slug": "the-two-gentlemen-of-verona",
+ "src": "the-two-gentlemen-of-verona",
+ "sp": [],
+ "fix": [
+  [
+   "1.2",
+   47,
+   1,
+   "interpeter",
+   "interpreter"
+  ],
+  [
+   "1.2",
+   66,
+   13,
+   "“Proteus’ written",
+   "“Proteus” written"
+  ],
+  [
+   "5.4",
+   46,
+   2,
+   "one boom",
+   "one boon"
+  ],
+  [
+   "1.2",
+   31,
+   4,
+   "fit for the place.",
+   "fit for the place.\nThere, take the paper: see it be return’d;"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "One goes, one stays",
+  "1.2": "The torn letter",
+  "1.3": "A small lie",
+  "2.1": "The letter to himself",
+  "2.2": "Two rings",
+  "2.3": "The dog that wouldn't cry",
+  "2.4": "One nail drives out another",
+  "2.5": "Off to the pub",
+  "2.6": "I come first",
+  "2.7": "Dressed as a boy",
+  "3.1": "What's under the cloak?",
+  "3.2": "How to write a love song",
+  "4.1": "Robbers need a captain",
+  "4.2": "Who is Silvia?",
+  "4.3": "The one man she trusts",
+  "4.4": "The dog, and the ring",
+  "5.1": "Out by the back gate",
+  "5.2": "Everybody after her",
+  "5.3": "Caught",
+  "5.4": "In the forest"
+ },
+ "pitch": "Two best friends love the same girl, and one of them will do anything to get her. It's one of the first plays that Shakespeare ever wrote, and maybe the very first. It's short, and it's easy to follow, and it's got the best dog in all of his plays. It's also got an ending that people have been cross about for three hundred years. We won't pretend that it works.",
+ "ask": "If a friend does something terrible, is saying sorry enough?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“interpreter” (1.2)",
+  "“see it be return’d” (1.2, a line that had dropped out)",
+  "“one boon” (5.4)"
+ ],
+ "words": [
+  [
+   "forsworn",
+   "having broken your word"
+  ],
+  [
+   "perjured",
+   "having broken your promise"
+  ],
+  [
+   "wit",
+   "cleverness, sense"
+  ],
+  [
+   "folly",
+   "foolishness"
+  ],
+  [
+   "suit",
+   "courting somebody"
+  ],
+  [
+   "presently",
+   "right away"
+  ],
+  [
+   "cur",
+   "mutt, bad dog"
+  ],
+  [
+   "token",
+   "something to remember a person by"
+  ],
+  [
+   "constant",
+   "true, not changing"
+  ],
+  [
+   "hence, thence, whence",
+   "from here, from there, from where"
+  ],
+  [
+   "marry",
+   "well, or by Mary; it's only for emphasis"
+  ],
+  [
+   "fair",
+   "beautiful"
+  ]
+ ],
+ "who": [
+  [
+   "Valentine",
+   "",
+   "A young gentleman from Verona, who laughs at love. Then he meets Silvia."
+  ],
+  [
+   "Proteus",
+   "PRO-tee-us",
+   "His best friend. He's named after a sea god who could turn into anything."
+  ],
+  [
+   "Julia",
+   "",
+   "A girl in Verona. Proteus loves her, when it starts."
+  ],
+  [
+   "Silvia",
+   "",
+   "The duke's daughter, in Milan. She's clever, and she's brave, and she doesn't change her mind."
+  ],
+  [
+   "Launce",
+   "lance",
+   "Proteus's servant. People call him a fool, and he isn't one."
+  ],
+  [
+   "Crab",
+   "",
+   "Launce's dog. He doesn't say anything."
+  ],
+  [
+   "Speed",
+   "",
+   "Valentine's servant, quick with a joke, and slow with anything else."
+  ],
+  [
+   "Lucetta",
+   "loo-CHET-uh",
+   "Julia's maid, and her friend."
+  ],
+  [
+   "The Duke of Milan",
+   "mi-LAN",
+   "Silvia's father. He wants her to marry money."
+  ],
+  [
+   "Thurio",
+   "THOOR-ee-oh",
+   "The money. He's rich, and dull, and a bit of a coward."
+  ],
+  [
+   "Sir Eglamour",
+   "EG-luh-moor",
+   "An old friend that Silvia trusts."
+  ],
+  [
+   "Antonio and Panthino",
+   "",
+   "Proteus's father, and his servant."
+  ],
+  [
+   "The outlaws",
+   "",
+   "Robbers in the forest, with very good manners."
+  ]
+ ],
+ "who_fix": [
+  [
+   "3.2",
+   5,
+   "Duke"
+  ],
+  [
+   "4.2",
+   21,
+   "Song"
+  ],
+  [
+   "4.4",
+   24,
+   "Julia"
+  ],
+  [
+   "5.1",
+   3,
+   "Eglamour"
+  ]
+ ]
+}
