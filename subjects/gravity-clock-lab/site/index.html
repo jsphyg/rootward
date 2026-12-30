@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gravity Clock Lab</title>
+<meta name="claude:search" content="An invention lab for clocks driven by a falling weight. Pick the brake, the display and the build, watch the machine run, and see how long it lasts, how far off it gets and how hard it would be to make. Includes challenges and a notebook of saved designs.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#241811;--stage:#1b110b;--raise:#33241a;--ink:#f4e7b8;--muted:#c9b88f;--line:#4d3822;--accent:#86c9bd;--warm:#eda25e;--brass:#dfb255}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Roboto,Arial,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:0 14px 60px}
+h1{font-size:21px;margin:14px 0 2px}h2{font-size:17px;margin:26px 0 8px}
+p{margin:6px 0}.muted{color:var(--muted);font-size:14px}
+.top{position:sticky;top:0;background:var(--bg);z-index:2;padding:6px 0;border-bottom:1px solid var(--line)}
+canvas{display:block;width:100%;height:180px;background:var(--stage);border-radius:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.stat{background:var(--raise);border-radius:10px;padding:6px 8px}.stat b{display:block;font-size:17px;line-height:1.25}.stat span{font-size:12px;color:var(--muted)}
+.stat.bad b{color:var(--warm)}.stat.good b{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:inherit;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--brass);color:#1f140d;border-color:var(--brass);font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.go{width:100%;background:var(--accent);color:#1f140d;border:0;font-weight:700;margin-top:8px}
+label.f{display:block;margin:12px 0 4px;font-size:14px;color:var(--muted)}label.f b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--brass);height:32px}
+.bar{height:8px;background:var(--brass);border-radius:4px;margin:2px 0 8px}
+.card{background:var(--raise);border-radius:12px;padding:10px 12px;margin:8px 0}
+.done{border:1px solid var(--accent)}
+ul{margin:6px 0;padding-left:20px}
+.faces{display:flex;gap:12px;justify-content:center;text-align:center;font-size:13px;color:var(--muted)}
+.faces canvas{width:130px;height:130px;background:none;margin:auto}
+input[type=text]{width:100%;font:inherit;color:inherit;background:var(--stage);border:1px solid var(--line);border-radius:10px;padding:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p style="margin:12px 0 0"><a href="../" style="color:var(--accent)">← Atlas</a></p>
+<h1>Gravity Clock Lab</h1>
+<p class="muted">A falling weight gives the push. You invent how to let it out slowly and evenly.</p>
+<div class="top">
+  <canvas id="machine" role="img" aria-label="Drawing of your clock"></canvas>
+  <div class="stats" aria-live="polite">
+    <div class="stat" id="s-run"><span>Runs for</span><b></b></div>
+    <div class="stat" id="s-err"><span>Off per day, about</span><b></b></div>
+    <div class="stat" id="s-hard"><span>To build</span><b></b></div>
+  </div>
+</div>
+<p id="advice" class="card"></p>
+
+<h2>1. The brake</h2><div class="chips" id="c-brake"></div><p class="muted" id="blurb"></p>
+<div id="extras"></div>
+<h2>2. The display</h2><div class="chips" id="c-display"></div><p class="muted" id="read"></p>
+<h2>3. The build</h2>
+<label class="f" for="mass">Weight: <b id="v-mass"></b></label><input id="mass" type="range" min="0.25" max="8" step="0.25">
+<label class="f" for="drop">Drop height: <b id="v-drop"></b></label><input id="drop" type="range" min="0.3" max="2.5" step="0.1">
+<label class="f">I want to wind (or refill) it</label><div class="chips" id="c-wind"></div>
+<label class="f">How well it's made</label><div class="chips" id="c-quality"></div>
+<label class="f">Where it lives</label><div class="chips" id="c-room"></div>
+
+<h2>Run it for a week</h2>
+<button class="go" id="run">Run it</button>
+<div class="faces" id="faces" hidden><div><canvas id="f-real"></canvas>Real time</div><div><canvas id="f-yours"></canvas>Your clock</div></div>
+<p id="runtext" role="status" aria-live="polite"></p>
+
+<h2>What throws it off</h2><div id="causes"></div>
+<p class="muted">The causes don't simply add up. Some push fast and some slow, so the total is smaller than the sum.</p>
+
+<h2>To build this one</h2><div class="card"><ul id="parts"></ul></div>
+
+<h2>Challenges</h2><div id="challenges"></div>
+
+<h2>Inventor's notebook</h2>
+<input type="text" id="name" maxlength="40" placeholder="Name your invention" aria-label="Name your invention">
+<button class="go" id="save">Save this design</button>
+<div id="notebook"></div>
+
+<h2>How far to trust the numbers</h2>
+<div class="card muted">
+<p><b>Solid physics:</b> the energy in the weight (mass × gravity × height), how heat stretches a pendulum rod, and how a pendulum's swing time depends on its length.</p>
+<p><b>Published findings:</b> weight on top of draining grains barely changes the flow. A museum expects its rolling ball clock to be within about 15 minutes a day in good conditions.</p>
+<p><b>My estimates:</b> friction, losses, dust, the difficulty rating and most "off per day" figures. Treat them as good for comparing designs, not as promises. A real first build could easily do worse.</p>
+<p><b>Safety:</b> hang heavy weights from a wall stud or a frame that can't tip, and keep feet, kids and pets out from under them.</p>
+</div>
+</div>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
