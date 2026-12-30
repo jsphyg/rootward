@@ -142,5 +142,11 @@
   "title": "Love's Labour's Lost",
   "kind": "Comedy, full of wordplay",
   "about": "Four young men swear off women for three years, on the same day that four women come to visit."
+ },
+ {
+  "slug": "the-two-gentlemen-of-verona",
+  "title": "The Two Gentlemen of Verona",
+  "kind": "Comedy, an early one",
+  "about": "Two best friends want the same girl, and one of them will cheat everybody to get her."
  }
 ]
