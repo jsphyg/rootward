@@ -172,5 +172,11 @@
   "title": "Cymbeline",
   "kind": "Romance, a strange fairy tale",
   "about": "A bet, a trunk, a runaway princess, and two lost princes in a cave."
+ },
+ {
+  "slug": "troilus-and-cressida",
+  "title": "Troilus and Cressida",
+  "kind": "Dark comedy about a war",
+  "about": "The Trojan War with the shine rubbed off, and a love story that gets one night."
  }
 ]
