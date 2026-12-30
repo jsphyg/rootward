@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marble Run Maker</title>
+<meta name="claude:search" content="Build your own marble run on a tall pegboard. Add ramps, spinners, seesaws, bumpers, tipping cups and chimes across up to eight themed levels, drop in up to 60 marbles that bump into each other, and follow them down with the camera before a lift takes them back to the top. A toy physics sandbox and marble machine.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:#3a2a1c;color:#3a2a1c;font:600 14px system-ui,sans-serif;overscroll-behavior:none}
+body{display:flex;flex-direction:column;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;border:0;border-radius:12px;background:#fff3dc;min-height:40px;min-width:40px;padding:0 10px;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.4}
+button:focus-visible{outline:3px solid #2f7de1}
+header{display:flex;gap:6px;padding:6px;justify-content:center;align-items:center}
+.counter{display:flex;align-items:center;background:#fff3dc;border-radius:12px}
+.counter b{min-width:24px;text-align:center}
+.counter span{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#2f7de1 45%);margin-right:2px}
+#counterwrap{padding-left:2px}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+#board{display:block;touch-action:none;border-radius:10px}
+#stage{position:relative}
+#nav{position:absolute;right:6px;bottom:8px;display:flex;flex-direction:column;align-items:center;gap:2px;background:#fff3dccc;border-radius:14px;padding:2px;font-size:12px}
+#nav button{min-height:36px;background:none;padding:0}
+#follow{position:absolute;left:8px;bottom:8px;background:#ffcf33}
+body.watch #nav,body.watch #follow{display:none}
+#speed{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);display:flex;align-items:center;background:#fff3dce8;border-radius:14px;font-size:13px}
+#speed b{min-width:62px;text-align:center}
+#speed button{background:none;font-size:20px}
+body.watch #speed{left:10px;bottom:10px;transform:none;opacity:.9;position:fixed}
+#view{display:none;position:fixed;left:50%;bottom:10px;transform:translateX(-50%);opacity:.9}
+body.watch #view{display:block}
+body.watch,body.watch html{background:#000}
+body.watch #board{border-radius:0}
+body.watch:not(.peek),body.watch:not(.peek) #board{cursor:none}
+body.watch:not(.peek) #speed,body.watch:not(.peek) #view,body.watch:not(.peek) #build{visibility:hidden}
+body.rec #view,body.rec #speed{display:none}
+#recbar{position:fixed;top:8px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:#fff3dc;border-radius:14px;padding:4px 4px 4px 14px;z-index:3;cursor:auto}
+#recbar button{background:#e5484d;color:#fff}
+body.watch:not(.peek) #recbar{opacity:.01}
+#out{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(340px,92vw);background:#fff3dc;border-radius:16px;box-shadow:0 8px 30px #0008;padding:16px;display:flex;flex-direction:column;gap:10px;text-align:center;z-index:3}
+#outsave{background:#ffcf33}
+#recrow{display:flex;gap:6px;align-items:center}
+#recrow span{flex:1;font-size:12px}
+footer{height:100px;display:flex;align-items:center}
+#tray{display:flex;gap:6px;overflow-x:auto;padding:6px;width:100%;max-width:640px;margin:0 auto}
+.part{flex:0 0 68px;height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;font-size:12px}
+.part canvas{width:52px;height:52px;pointer-events:none}
+#tools{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:center;width:100%;padding:4px;color:#fff3dc}
+#tools button{color:#3a2a1c;min-width:40px;padding:0 9px}
+#selrow{width:100%;display:flex;gap:10px;align-items:center;justify-content:center}
+#selrow button{min-height:36px;padding:0 18px}
+#selname{font-size:13px}
+#done{background:#ffcf33}
+#build{display:none;position:fixed;right:10px;bottom:10px;opacity:.85}
+body.watch header,body.watch footer{display:none}
+body.watch #build{display:block}
+#say{position:fixed;left:50%;transform:translateX(-50%);top:58px;background:#17365f;color:#fff;padding:8px 14px;border-radius:12px;width:max-content;max-width:90vw;text-align:center;pointer-events:none}
+#sheet{position:fixed;right:6px;top:52px;background:#fff3dc;border-radius:16px;box-shadow:0 8px 30px #0008;padding:10px;display:flex;flex-direction:column;gap:6px;width:250px;max-height:calc(100% - 60px);overflow:auto;z-index:2}
+#sheet button{background:#f0d9ae}
+#home{color:#3a2a1c;padding:6px 4px}
+.slot{display:flex;gap:6px;align-items:center}
+.slot span{flex:1;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+ <div class="counter" id="counterwrap" aria-label="Number of marbles"><button id="less" aria-label="Fewer marbles">−</button><span></span><b id="count">14</b><button id="more" aria-label="More marbles">+</button></div>
+ <button id="surprise">Surprise</button>
+ <button id="watch">Watch</button>
+ <button id="undo" disabled aria-label="Undo">↶</button>
+ <button id="menu" aria-label="Menu">☰</button>
+</header>
+<main id="stage"><canvas id="board" aria-label="Marble run tower. Drag pieces to move them, or drag the background to scroll."></canvas>
+ <div id="nav"><button id="up" aria-label="Level up">▲</button><b id="lv">1/5</b><button id="down" aria-label="Level down">▼</button></div>
+ <button id="follow" hidden>Follow</button>
+ <button id="view">View</button>
+ <div id="speed" role="group" aria-label="Speed"><button id="slower" aria-label="Slower">−</button><b id="pace" aria-live="polite">Calm</b><button id="faster" aria-label="Faster">+</button></div></main>
+<footer>
+ <div id="tray"></div>
+ <div id="tools" hidden>
+  <div id="selrow"><span id="selname"></span><button id="done">Done</button></div>
+  <button id="turnl" aria-label="Turn left">⟲</button><button id="turnr" aria-label="Turn right">⟳</button>
+  <button id="flip">Flip</button><button id="small" aria-label="Smaller">−</button><button id="big" aria-label="Bigger">+</button>
+  <button id="copy">Copy</button><button id="del">Delete</button>
+ </div>
+</footer>
+<button id="build">Back to building</button>
+<div id="say" role="status" hidden></div>
+<div id="recbar" hidden><b id="rectime"></b><button id="stoprec">Stop</button></div>
+<div id="out" role="dialog" hidden><div id="outtext"></div><button id="outsave">Save video</button><button id="outclose">Close</button></div>
+<div id="sheet" hidden>
+ <a id="home" href="../">← Atlas</a>
+ <button id="shape">Switch to wide (TV)</button>
+ <div id="recrow"><span>Record a video</span><button id="rec1">1 min</button><button id="rec3">3 min</button><button id="rec5">5 min</button></div>
+ <button id="snd">Sound: on</button><button id="again">Pour the marbles again</button>
+ <div class="slot"><span id="name1"></span><button id="save1">Save</button><button id="load1">Open</button></div>
+ <div class="slot"><span id="name2"></span><button id="save2">Save</button><button id="load2">Open</button></div>
+ <div class="slot"><span id="name3"></span><button id="save3">Save</button><button id="load3">Open</button></div>
+ <button id="addlv">Add a level</button><button id="remlv">Remove the last level</button><button id="starter">First tower</button><button id="clear">Empty board</button><button id="close">Close</button>
+</div>
+<script>
+/*ENGINE*/
+/*UI*/
+</script>
+</body>
+</html>
