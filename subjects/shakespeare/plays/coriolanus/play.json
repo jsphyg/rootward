@@ -1,0 +1,414 @@
+{
+ "title": "Coriolanus",
+ "slug": "coriolanus",
+ "src": "coriolanus",
+ "sp": [],
+ "fix": [
+  [
+   "1.3",
+   3,
+   0,
+   "voluptuously surfeit out of action",
+   "voluptuously surfeit out of action."
+  ],
+  [
+   "2.1",
+   48,
+   0,
+   "former deeds doubly",
+   "former deeds doubly."
+  ],
+  [
+   "2.3",
+   20,
+   2,
+   "You know the cause, air,",
+   "You know the cause, sir,"
+  ],
+  [
+   "2.1",
+   94,
+   3,
+   "The blind to bear him speak",
+   "The blind to hear him speak"
+  ],
+  [
+   "3.1",
+   64,
+   21,
+   "For the in which doth",
+   "For the ill which doth"
+  ],
+  [
+   "3.3",
+   11,
+   1,
+   "when they bear me say",
+   "when they hear me say"
+  ],
+  [
+   "4.6",
+   1,
+   7,
+   "tradesmen with in their shops",
+   "tradesmen singing in their shops"
+  ],
+  [
+   "5.3",
+   26,
+   44,
+   "holds up bands for fellowship",
+   "holds up hands for fellowship"
+  ],
+  [
+   "5.6",
+   1,
+   7,
+   "To purge herself with words",
+   "To purge himself with words"
+  ],
+  [
+   "5.6",
+   53,
+   4,
+   "Trail your steel spikes.",
+   "Trail your steel pikes."
+  ]
+ ],
+ "show": {
+  "Titus": "Lartius",
+  "First Servingman Second Servingman": "First and Second Servingmen",
+  "Volumnia Virgilia": "Volumnia and Virgilia"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "The belly and the toe",
+  "1.2": "The other side",
+  "1.3": "His mother sews",
+  "1.4": "Alone in the city",
+  "1.5": "Spoons",
+  "1.6": "Red paint",
+  "1.7": "The gates",
+  "1.8": "Face to face",
+  "1.9": "A new name",
+  "1.10": "Five times beaten",
+  "2.1": "The hero comes home",
+  "2.2": "He can't sit still",
+  "2.3": "Asking nicely",
+  "3.1": "Not now, not now",
+  "3.2": "Mildly",
+  "3.3": "I banish you",
+  "4.1": "Goodbye at the gate",
+  "4.2": "His mother meets the tribunes",
+  "4.3": "Two spies",
+  "4.4": "The enemy's front door",
+  "4.5": "The worst-dressed guest",
+  "4.6": "Bad news, a bit at a time",
+  "4.7": "Aufidius waits",
+  "5.1": "He hadn't had his dinner",
+  "5.2": "The old friend",
+  "5.3": "Mother",
+  "5.4": "Waiting to die",
+  "5.5": "Welcome, ladies",
+  "5.6": "Boy"
+ },
+ "pitch": "The bravest soldier in Rome can beat a whole city by himself, and he can't be polite for ten minutes. The people are hungry, and he despises them, and he tells them so. Then he needs their votes. It's about politics, and pride, and a boy and his mother, and it could've been written last week. You probably won't like him. You may be surprised by how much you mind what happens to him.",
+ "ask": "If somebody saves your country, does he have to be nice to you as well?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“sir” in “You know the cause, sir” (2.3)",
+  "“The blind to hear him speak” (2.1)",
+  "“For the ill which doth control’t” (3.1)",
+  "“when they hear me say” (3.3)",
+  "“tradesmen singing in their shops” (4.6)",
+  "“holds up hands for fellowship” (5.3)",
+  "“To purge himself with words” and “your steel pikes” (5.6)",
+  "two missing full stops (1.3 and 2.1)"
+ ],
+ "words": [
+  [
+   "tribune",
+   "an officer who speaks for the ordinary people"
+  ],
+  [
+   "patrician",
+   "one of the rich old families"
+  ],
+  [
+   "plebeian",
+   "an ordinary person"
+  ],
+  [
+   "consul",
+   "the top job in Rome, for one year"
+  ],
+  [
+   "voices",
+   "votes"
+  ],
+  [
+   "Volsces",
+   "the people that Rome's fighting"
+  ],
+  [
+   "choler",
+   "anger"
+  ],
+  [
+   "cur",
+   "dog"
+  ],
+  [
+   "knave",
+   "rascal"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "hence, thence, whence",
+   "from here, from there, from where"
+  ],
+  [
+   "meet",
+   "right, proper"
+  ]
+ ],
+ "who": [
+  [
+   "Caius Marcius, later Coriolanus",
+   "KY-us MAR-shus; cor-ee-oh-LAY-nus",
+   "Rome's best soldier. He gets the second name in Act 1."
+  ],
+  [
+   "Volumnia",
+   "vuh-LUM-nee-uh",
+   "His mother. She's prouder of him than anybody."
+  ],
+  [
+   "Virgilia",
+   "ver-JILL-ee-uh",
+   "His wife. She doesn't say much."
+  ],
+  [
+   "Young Marcius",
+   "",
+   "Their little boy."
+  ],
+  [
+   "Valeria",
+   "",
+   "A friend of the family, who likes a chat."
+  ],
+  [
+   "Menenius Agrippa",
+   "meh-NEE-nee-us",
+   "An old lord who likes wine, and jokes, and Marcius."
+  ],
+  [
+   "Cominius",
+   "kuh-MIN-ee-us",
+   "The general, and consul."
+  ],
+  [
+   "Titus Lartius",
+   "LAR-shus",
+   "Another general. He's old, and he's tough."
+  ],
+  [
+   "Sicinius and Brutus",
+   "sih-SIN-ee-us",
+   "The two tribunes. This isn't the Brutus who killed Caesar."
+  ],
+  [
+   "Tullus Aufidius",
+   "aw-FID-ee-us",
+   "General of the Volsces, and Marcius's great enemy."
+  ],
+  [
+   "The citizens",
+   "",
+   "The people of Rome. They're hungry."
+  ],
+  [
+   "Aedile",
+   "EE-dile",
+   "An officer who works for the tribunes."
+  ],
+  [
+   "The servingmen",
+   "",
+   "Three servants in Aufidius's house."
+  ],
+  [
+   "The sentinels",
+   "",
+   "Two guards."
+  ]
+ ],
+ "who_fix": [
+  [
+   "1.1",
+   50,
+   "Menenius"
+  ],
+  [
+   "1.4",
+   14,
+   "Marcius"
+  ],
+  [
+   "1.4",
+   23,
+   "Marcius"
+  ],
+  [
+   "1.6",
+   3,
+   "Cominius"
+  ],
+  [
+   "2.1",
+   31,
+   "Menenius"
+  ],
+  [
+   "2.3",
+   13,
+   "Third Citizen"
+  ],
+  [
+   "2.3",
+   47,
+   "Coriolanus"
+  ],
+  [
+   "3.1",
+   15,
+   "Coriolanus"
+  ],
+  [
+   "3.1",
+   72,
+   "Brutus"
+  ],
+  [
+   "3.2",
+   5,
+   "Coriolanus"
+  ],
+  [
+   "3.3",
+   3,
+   "Brutus"
+  ],
+  [
+   "4.4",
+   3,
+   "Coriolanus"
+  ],
+  [
+   "5.3",
+   5,
+   "Coriolanus"
+  ],
+  [
+   "5.6",
+   3,
+   "Aufidius"
+  ],
+  [
+   "5.2",
+   1,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   4,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   6,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   9,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   11,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   15,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   17,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   21,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   30,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   32,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   35,
+   "First Sentinel"
+  ],
+  [
+   "5.2",
+   2,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   7,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   13,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   19,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   31,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   33,
+   "Second Sentinel"
+  ],
+  [
+   "5.2",
+   36,
+   "Second Sentinel"
+  ]
+ ]
+}
