@@ -1,0 +1,566 @@
+== 3.1
+WHERE|a|A room in Lucullus’ house.
+WHO|Flaminius, who works for Timon, and Lord Lucullus.
+WANT|Flaminius wants fifty talents for Timon. Lucullus thinks that he's getting a present.
+BEFORE|Timon's sent people out to his friends, to borrow money.
+@ 0-9
+> Flaminius is waiting. A servant comes in to him.
+> Servant: I've told my lord that you're here. He's coming down to you.
+> Flaminius: Thank you, sir.
+> Lucullus comes in.
+> Servant: Here's my lord.
+> Lucullus: (To himself) One of Lord Timon's men? I bet that it's a present. Why, that's just right. I dreamed about a silver bowl and jug last night. Flaminius, honest Flaminius, you're very respectfully welcome, sir. Bring me some wine. (The servants go.) And how's that honorable, perfect, generous gentleman of Athens, your very kind, good lord and master?
+> Flaminius: He's in good health, sir.
+> Lucullus: I'm so glad that he's in good health, sir. And what have you got there, under your cloak, my pretty Flaminius?
+> Flaminius: Honestly, it's just an empty box, sir. I've come to ask your honor to fill it, for my lord. He needs fifty talents, badly, right now, and he's sent to your lordship for it. He hasn't got any doubt that you'll help him.
+> Lucullus: La, la, la, la! "Hasn't got any doubt," does he say? Oh dear, the good lord! He's a noble gentleman, if he just didn't have so many parties. I've had lunch with him many times, and told him about it, and come back to have supper with him, on purpose to get him to spend less. And still he wouldn't take any advice, or be warned by my coming. Every man's got a fault, and his is being too generous. I've told him about it, but I could never get him off it.
+o|I warrant|I bet.
+o|hits right|Is just what I wanted.
+o|ewer|Jug.
+o|to-night|Last night.
+o|respectively|Respectfully.
+o|complete|Perfect.
+j|what hast thou there under thy cloak|He can't keep his eyes off it. He's being so nice to it.
+j|nothing but an empty box|It's a wonderful line, and you can hear his face drop.
+o|entreat|Beg.
+o|supply|Fill.
+o|instant occasion|Sudden need.
+o|furnish|Give.
+o|nothing doubting|Being quite sure of.
+o|keep so good a house|Give so many parties.
+j|of purpose to have him spend less|He went to dinner, and told him not to give dinners. Then he went back for supper, and told him again.
+o|embrace no counsel|Take any advice.
+o|honesty|Being generous.
+@ 10-17
+> A servant comes back, with wine.
+> Servant: If it please your lordship, here's the wine.
+> Lucullus: Flaminius, I've always noticed how wise you are. Here's to you.
+> Flaminius: Your lordship's being kind.
+> Lucullus: I've always noticed that you're quick, and helpful, and I'll give you that, and that you know what makes sense. And you can use a chance when you get one. You've got good things in you. (To the servant) Go away, you. (The servant goes.) Come closer, honest Flaminius. Your lord's a generous gentleman. But you're wise. And you know well enough, though you've come to me, that this isn't a time to lend money, especially just for friendship, with nothing to back it up. Here are three coins for you. Good boy, shut your eye to me, and say that you didn't see me. Goodbye.
+> Flaminius: Can the world really have changed so much, and we're still alive, who were living then? Fly, you damned, filthy stuff, back to the man who worships you! (He throws the money back.)
+> Lucullus: Ha! Now I see that you're a fool, and just right for your master. (He goes.)
+> Flaminius: May these be added to the ones that'll burn you! I hope that they pour melted coins down you in hell, you sickness of a friend, and not a friend! Is friendship's heart so weak and milky that it goes sour in less than two nights? Oh, you gods, I can feel how angry my master will be! This slave's still got my lord's food inside him, that he was given as an honor. Why should it do him good, and feed him, when he's turned into poison? Oh, may it only make him ill! And when he's so ill that he's dying, don't let the part of him that my lord paid for have any power to drive out the sickness. Just let it make him take longer to die! (He goes.)
+o|noted|Noticed.
+o|speaks your pleasure|Is kind enough to say so.
+o|towardly prompt|Quick and helpful.
+o|parts|Qualities.
+o|sirrah|You. It's how you talked to a servant.
+o|bare|Just.
+o|security|Something that you'd get if you weren't paid back.
+b|solidares|Little coins. Nobody's found the word anywhere else.
+o|wink at me|Shut your eyes, and pretend.
+o|differ|Change.
+o|baseness|Dirty stuff.
+p|moulten coin|They said that greedy people got melted gold poured down their throats in hell.
+p|It turns in less than two nights|Milk turns when it goes sour. It's been two days.
+o|passion|Anger.
+o|meat|Food.
+o|nutriment|Something that feeds you.
+o|expel|Drive out.
+o|prolong|Make longer.
+?|What's the wine for?|It was for a man who'd brought a present. By the time it comes, he knows that he hasn't. So he uses it. "You're clever, aren't you, Flaminius? You're a good boy." He's pouring it into him before he tells him what he wants. It's how you do it, when you're about to ask somebody to lie.
+?|What's he paying him for?|"Go home, and say that I was out." He doesn't even want to say no. It'd be embarrassing. It's three small coins to a man that he thinks is worth nothing. The servant throws them at him. The servants in this play are all better than the lords, and I don't think that it's an accident.
+EXPLAIN|Lucullus sees Timon's servant, and thinks that he's getting a present. When he hears that Timon needs money, he says that he always warned him. He tries to pay the servant to say that he wasn't at home. The servant throws the money at him.
+== 3.2
+WHERE|d|A public place.
+WHO|Lord Lucius, another friend of Timon's. Three strangers, who are only visiting.
+WANT|Servilius wants money for Timon.
+BEFORE|Lucullus has said no, and people are talking.
+@ 0-7
+> Lucius comes in, with three strangers.
+> Lucius: Who, Lord Timon? He's my very good friend, and an honorable gentleman.
+> First Stranger: We've heard so, though we don't know him. But I can tell you one thing, my lord, that I hear people saying. Lord Timon's happy days are over, and his money's shrinking away from him.
+> Lucius: Nonsense, no, don't believe it. He can't be short of money.
+> Second Stranger: But you can believe this, my lord. Not long ago, one of his men went to Lord Lucullus, to borrow a lot of money. He really pushed for it, and showed how much it was needed. And still, he was turned down.
+> Lucius: What!
+> Second Stranger: I'm telling you, turned down, my lord.
+> Lucius: What a strange thing! Now, in front of the gods, I'm ashamed of it. They turned down that honorable man! There wasn't much honor in that. As for me, I've got to confess that I've had some small presents from him, like money, and silver, and jewels, and little things like that, nothing next to what he's had. But if he'd come to me by mistake, and not to him, I'd never have refused him that much money when he needed it.
+o|rumours|Stories.
+o|estate|Money.
+o|want for|Be short of.
+o|urged extremely|Pushed very hard.
+o|what necessity belonged to’t|How badly he needed it.
+o|denied|Turned down.
+o|plate|Silver dishes.
+j|such-like trifles|"Oh, just money. And silver. And jewels. Nothing, really."
+o|mistook him|Made a mistake.
+o|occasion|Need.
+@ 8-20
+> Servilius comes in.
+> Servilius: Look, what luck, there's my lord. I've been sweating to find his honor. My honored lord... (To Lucius)
+> Lucius: Servilius! It's nice to see you, sir. Goodbye. Give my best wishes to your honorable, good lord, my very special friend.
+> Servilius: If it please your honor, my lord's sent...
+> Lucius: Ha! What's he sent? I owe that lord so much. He's always sending things. How can I thank him, do you think? And what's he sent now?
+> Servilius: He's only sent what he needs, now, my lord. He's asking your lordship to let him have that much money, right away.
+> Lucius: I know that his lordship's just joking with me. He can't be short of fifty times five hundred talents.
+> Servilius: But for now, he's short of less than that, my lord. If he didn't need it for a good reason, I wouldn't push for it half so hard.
+> Lucius: Are you serious, Servilius?
+> Servilius: I swear on my soul, it's true, sir.
+> Lucius: What a wicked beast I was, to leave myself without any, just when such a good chance was coming to show how honorable I am! How unlucky it is that only yesterday I bought a little something, and now I've lost a lot of honor! Servilius, now, in front of the gods, I can't do it. I'm all the more of a beast, I say. I was going to send to Lord Timon to borrow something myself, and these gentlemen can tell you so! But I wouldn't want to have done it now, for all the money in Athens. Give his good lordship all my best wishes. And I hope that his honor won't think badly of me, because I'm not able to be kind. And tell him this from me, that it's one of the saddest things in my life that I can't please such an honorable gentleman. Good Servilius, will you be so kind as to tell him that, in my own words?
+> Servilius: Yes, sir, I will.
+> Lucius: I'll look out for something nice for you, Servilius. (Servilius goes.) It's true, what you said, Timon's shrunk. And a man who's been refused once won't get far. (He goes.)
+o|by good hap|What luck.
+o|exquisite|Special.
+j|Ha! what has he sent|He jumps at it. He's said goodbye already, and he turns straight around.
+o|endeared|In debt, for being so loved.
+j|Has only sent his present occasion|"He's sent you something." "What?" "He's sent you his problem."
+o|requesting|Asking.
+o|merry|Joking.
+b|fifty five hundred|It's some silly number. The numbers in this play are all over the place. It's one of the reasons that people think it was never finished. Most experts also think that Shakespeare didn't write it all himself, and that a younger man, Thomas Middleton, wrote some of the scenes.
+o|virtuous|Good.
+o|disfurnish|Leave without any.
+j|purchase the day before|"Oh, if only you'd come yesterday! I've just bought something."
+o|conceive the fairest|Think the best.
+o|afflictions|Sorrows.
+o|pleasure|Please.
+j|use mine own words to him|He's so pleased with it. He wants it passed on just as he said it.
+o|a good turn|Something nice.
+o|speed|Do well.
+?|How long does it take him to think of it?|Watch him. First it's, "He's joking." Then it's, "Are you serious?" That's him playing for time. Then out it all comes, and he can't stop. "I'm a beast! I spent it yesterday! I was going to ask him!" When there are three excuses, none of them's true.
+?|How's he different from Lucullus?|Lucullus was mean, and in a corner. Lucius does it out loud, in the street, with tears in his voice. Two minutes ago he said that he'd never have refused. He's got three people watching. He's a much better actor. I'd honestly rather have the first one. At least that one knew that he was doing something wrong.
+@ 21-25
+> First Stranger: Did you see that, Hostilius?
+> Second Stranger: Yes, too well.
+> First Stranger: Why, that's what the world's soul is like, and every flatterer's cut from the same cloth. Who can say that a man's his friend, just because he dips his bread in the same dish? I know that Timon's been like a father to this lord. He's kept up his good name with his own purse, and held up his house. Why, it's Timon's money that's paid his servants. He never takes a drink but Timon's silver touches his lip. And still, oh, look what a monster a man is when he turns ungrateful, he refuses him something that's no more to him than what kind men give to beggars.
+> Third Stranger: Religion groans at it.
+> First Stranger: As for me, I've never in my life had anything from Timon. None of his presents ever came my way, to mark me as his friend. But I swear, because he's got such a noble mind, and he's so good, and he behaves so well, if he'd needed to use me, I'd have given up all my money, and he'd have had the best half of it. That's how much I love his heart. But I can see that people have got to learn to do without pity now. Being clever sits higher up than being good. (They go.)
+o|observe|Notice.
+o|of the same piece|Cut from the same cloth.
+p|dips in the same dish|It's from the Bible again. It's Jesus's friend Judas, who sold him.
+o|kept his credit|Kept up his good name.
+p|Timon’s silver treads upon his lip|He drinks out of a cup that Timon gave him. Every time.
+o|in respect of his|Compared with what he's got.
+o|afford|Give.
+b|I never tasted Timon|There it is again. Everybody's been eating him.
+o|bounties|Presents.
+o|protest|Swear.
+o|illustrious|Shining.
+o|carriage|Behavior.
+o|put my wealth into donation|Given my money away.
+o|dispense|Do without.
+o|policy|Being clever, and looking after yourself.
+?|Do you believe him?|He says that he'd have given Timon half of everything. He means it kindly. But he can say it for free. Nobody's asked him. Lucius said just the same, a minute before somebody did ask him. I'm not saying that he's lying. I'm saying that you never know, till it's your turn. That goes for you and me.
+EXPLAIN|Lucius says that he's shocked that anybody would refuse Timon. Then Timon's servant asks him for money, and he refuses. He says that he spent it all yesterday, and he's so sorry. Three strangers watch him do it. They say that it's how the world is.
+== 3.3
+WHERE|a|A room in Sempronius’ house.
+WHO|Sempronius, a third friend, and one of Timon's servants.
+WANT|The servant wants money for Timon. He's the last hope.
+BEFORE|Lucius, Lucullus and Ventidius have all said no.
+@ 0-4
+> Sempronius comes in, with a servant of Timon's.
+> Sempronius: Does he have to bother me with it, hmm, more than anybody else? He could have tried Lord Lucius, or Lucullus. And now Ventidius is rich too, and he bought him out of prison. They all owe what they've got to him.
+> Servant: My lord, they've all been tested, and they weren't gold. They've all refused him.
+> Sempronius: What! They've refused him? Ventidius and Lucullus have refused him? And he's sending to me? All three of them? Hmm! That doesn't show much love, or good sense. Do I have to be his last hope? His friends are like doctors. They get rich, and then they give him up. Do I have to be the one to cure him? He's insulted me very much by this. I'm angry with him. He ought to have known where I stood. I can't see any reason for it, except that he ought to have asked me first. Because honestly, I was the first man who ever got a present from him. And does he think so little of me now that I'm the last one that he expects to pay him back? No. It could make the others laugh, and the lords would all think that I was a fool. I'd rather have had him send to me first, just for my own feelings, than have three times that much money. I was so ready to help him. But go back now, and add this answer to their weak ones. If you take something off my honor, you won't see my money. (He goes.)
+> Servant: Wonderful! Your lordship's a fine, big crook. The devil didn't know what he was doing when he made people clever. He did himself down. And I can't help thinking that in the end, people will be so wicked that he'll look innocent. How beautifully this lord tries to look ugly! He copies good people, so that he can be bad, like the ones who are so on fire for God that they'd burn whole countries down. That's what his clever kind of love's like. He was my lord's best hope. Now they've all run away, except the gods. Now that his friends are dead, doors that haven't been locked for so many generous years have got to be used to keep their master safe. And that's all that you get for being generous. If you can't keep your money, you've got to keep to your house. (He goes.)
+o|Must he needs|Does he really have to.
+o|redeem’d|Bought back.
+b|touch’d and found base metal|You tested gold by rubbing it on a special stone. If it wasn't gold, it was "base metal". So now you know about Ventidius. It's just slipped in, and they don't even bother to show it to you.
+o|refuge|Hope.
+o|Thrive, give him over|Get rich, and give him up.
+o|occasion|Need.
+o|woo’d|Asked.
+o|backwardly|Badly.
+o|requite its last|Pay it back last.
+o|argument of laughter|Thing to laugh at.
+o|for my mind’s sake|For my own feelings.
+o|courage|Wish.
+o|faint|Weak.
+o|bates|Takes away from.
+o|goodly|Fine.
+o|politic|Clever.
+o|crossed|Got in his own way.
+o|set him clear|Make him look innocent.
+o|strives|Tries.
+o|virtuous copies|Good people to copy.
+o|zeal|Love of God.
+b|set whole realms on fire|A realm's a country. Around the time of this play, some people tried to blow up the king and his government, because of religion. Shakespeare may have been thinking of it.
+o|wards|Locks.
+o|liberal course|Generous life.
+j|Who cannot keep his wealth must keep his house|If you can't keep your money, you've got to keep indoors. Out in the street, they could arrest him.
+?|Which one's the worst?|You've had three. One tried to bribe the servant. One cried. This one's insulted. They're all saying the same thing, and not one of them says it. Think of the last time that you didn't want to lend somebody something. Which one were you? I know which one I was.
+?|Why's the servant saying all this to us?|There's nobody else left. He's standing on somebody's front step, with an empty box. He's almost enjoying it, because it's so perfectly bad. Then in the last few lines it stops being funny, and he thinks about the locks on the door.
+EXPLAIN|The last friend says that he's insulted, because Timon didn't ask him first. So he won't give him anything. Ventidius has refused too, though we never see it. Nobody at all has helped Timon. Now he's got to lock his doors.
+== 3.4
+WHERE|a|The same. A hall in Timon’s house.
+WHO|A crowd of servants, sent by the people that Timon owes. Then Timon.
+WANT|They've been told to stay there till they're paid.
+BEFORE|It's morning. Timon hasn't come out of his room.
+@ 0-16
+> Two of Varro's servants and Lucius's servant come in, and meet Titus, Hortensius and other servants of people that Timon owes. They're all waiting for him to come out.
+> Varro's First Servant: Nice to see you. Good morning, Titus and Hortensius.
+> Titus: The same to you, kind Varro.
+> Hortensius: Lucius! What, are we all here together?
+> Lucius' Servant: Yes, and I think that we're all here for the same thing. I'm here for money.
+> Titus: So are they, and so are we.
+> Philotus comes in.
+> Lucius' Servant: And Sir Philotus too!
+> Philotus: Good day to you all.
+> Lucius' Servant: Welcome, good brother. What time do you think it is?
+> Philotus: It's getting on for nine.
+> Lucius' Servant: So late?
+> Philotus: Hasn't anybody seen my lord yet?
+> Lucius' Servant: Not yet.
+> Philotus: I'm surprised. He used to shine at seven.
+> Lucius' Servant: Yes, but his days have gotten shorter. You've got to remember that a man who spends too much goes down like the sun. But he doesn't come up again. I'm afraid that it's the middle of winter in Lord Timon's purse. I mean, you can reach down as deep as you like, and not find much.
+> Philotus: I'm afraid of that too.
+o|at once|To all of you.
+o|Labouring for|Getting on for.
+o|was wont to shine|Used to get up, like the sun.
+o|wax’d|Grown.
+o|prodigal|Money-wasting.
+o|recoverable|Able to come back.
+p|’tis deepest winter in Lord Timon’s purse|It's the middle of January in there.
+@ 17-25
+> Titus: I'll show you something strange. Your lord's sending for money now.
+> Hortensius: That's true, he is.
+> Titus: And he's wearing jewels now that Timon gave him, and I'm waiting for the money for them.
+> Hortensius: I don't like it.
+> Lucius' Servant: Look how strange that is. Timon's got to pay more than he owes. It's just as if your lord was wearing rich jewels, and sending to be paid for wearing them.
+> Hortensius: I'm sick of this job, the gods know it. I know that my lord's spent plenty of Timon's money, and now it's worse than stealing, because it's ungrateful.
+> Varro's First Servant: Yes. Mine's three thousand. What's yours?
+> Lucius' Servant: Mine's five thousand.
+> Varro's First Servant: That's a lot. It looks from that as if your master trusted him more than mine did. Otherwise, I'm sure that it would've been the same.
+o|event|Thing.
+w|he wears jewels now of Timon’s gift|Work it out. Timon borrowed money to buy a jewel. He gave it to a lord. Now that same lord wants the money back, and he's wearing the jewel.
+o|against my heart|Something that I hate doing.
+o|charge|Job.
+o|stealth|Stealing.
+o|above mine|More than my master's.
+?|Couldn't they just go home?|One of them could say, "I'm not doing this." He'd be sacked, and they'd send another man, and Timon would still owe the money. So he stays, and feels bad about it. I don't think that feeling bad about it's worth nothing. I don't think that it's worth much.
+@ 26-42
+> Flaminius comes in.
+> Titus: It's one of Lord Timon's men.
+> Lucius' Servant: Flaminius! Sir, a word. Please, is my lord ready to come out?
+> Flaminius: No, he really isn't.
+> Titus: We're waiting for his lordship. Please, tell him so.
+> Flaminius: I don't need to tell him. He knows that you're far too hardworking. (He goes.)
+> Flavius comes in, wrapped up in a cloak, with his face hidden.
+> Lucius' Servant: Ha! Isn't that his steward, all wrapped up? He's going off in a cloud. Call him, call him.
+> Titus: Can you hear us, sir?
+> Varro's Second Servant: Excuse me, sir...
+> Flavius: What do you want from me, my friend?
+> Titus: We're waiting for certain money here, sir.
+> Flavius: Yes, if the money was as certain as your waiting, it'd be safe enough. Why didn't you bring out your bills when your lying masters were eating my lord's food? Then they could smile, and creep around him while he was running up debts, and swallow the interest down their greedy throats. You're only hurting yourselves by making me angry. Let me go by quietly. Believe me, my lord and I have finished. I've got no more to count, and he's got no more to spend.
+> Lucius' Servant: Yes, but that answer won't serve.
+> Flavius: If it won't serve, it's not as low as you are. You serve crooks. (He goes.)
+> Varro's First Servant: What! What's his worship muttering, now that he's lost his job?
+> Varro's Second Servant: It doesn't matter. He's poor, and that's revenge enough. Who can speak more freely than somebody who hasn't got a house to put his head in? People like that can shout at great buildings.
+o|attend|Are waiting for.
+o|signify|Say.
+o|diligent|Hardworking.
+o|muffled|Wrapped up.
+j|certain money|"Certain" is "some". Flavius uses it as "sure".
+o|preferr’d|Brought out.
+o|fawn|Creep around somebody, like a dog.
+o|maws|Stomachs.
+o|reckon|Count.
+j|If ’twill not serve|"It won't serve" is "it's not good enough". "You serve crooks." He's been wanting to say it for years.
+o|cashiered|Sacked.
+o|rail|Shout.
+o|broader|More freely.
+@ 43-67
+> Servilius comes in.
+> Titus: Oh, here's Servilius. Now we'll get some sort of answer.
+> Servilius: Gentlemen, if I could beg you to come back some other time, it'd help me a lot. Because, I swear on my soul, my lord's terribly low. He used to be so cheerful, and it's all left him. He's very ill, and he's staying in his room.
+> Lucius' Servant: Lots of people stay in their rooms who aren't ill. And if he's that far gone, I think that he ought to pay his debts all the sooner, and clear his way to the gods.
+> Servilius: Good gods!
+> Titus: We can't take that for an answer, sir.
+> Flaminius: (Outside) Servilius, help! My lord! My lord!
+> Timon comes in, wild with anger. Flaminius is behind him.
+> Timon: What, are my own doors against me? I've always been free, and does my house have to be the enemy that holds me in, my jail? I've had feasts in this place. Is it showing me an iron heart now, like all people do?
+> Lucius' Servant: Go in now, Titus.
+> Titus: My lord, here's my bill.
+> Lucius' Servant: Here's mine.
+> Hortensius: And mine, my lord.
+> Both Varro's Servants: And ours, my lord.
+> Philotus: All our bills.
+> Timon: Knock me down with them. Split me down to my belt.
+> Lucius' Servant: Oh dear, my lord...
+> Timon: Cut up my heart into money.
+> Titus: Mine's fifty talents.
+> Timon: Count it out in my blood.
+> Lucius' Servant: Five thousand, my lord.
+> Timon: Five thousand drops pays that. What's yours? And yours?
+> Varro's First Servant: My lord...
+> Varro's Second Servant: My lord...
+> Timon: Tear me, take me, and may the gods fall on you! (He goes.)
+o|repair|Come back.
+o|derive|Get.
+o|discontent|Unhappiness.
+o|comfortable temper|Cheerful nature.
+o|chamber|Bedroom.
+o|clear way|He means before he dies.
+o|opposed|Against me.
+o|retentive|That keeps me in.
+o|gaol|Jail.
+j|Knock me down with ’em|A "bill" was a sheet of paper that said what you owed. It was also a long axe that soldiers carried. So he says, "Hit me with it."
+o|cleave me to the girdle|Split me down to my belt.
+o|Tell out|Count out.
+w|Tear me, take me|There it is. It's what Apemantus saw at the dinner. They've come to eat him. This time he can see it too.
+?|Do these men want to be here?|No. Hortensius says so. "I know that my master spent Timon's money." They can see just how rotten it is. They've still come, at nine in the morning, with a piece of paper. They'd lose their jobs. It's a crowd of people who all think that it's wrong, and it's still a crowd.
+?|Why does a locked door upset him so much?|Nobody's ever locked a door in that house. It's the whole point of it. Anybody could walk in. Now it's shut, to keep people out, and he's the one who's stuck inside. He's banging on it from the wrong side.
+@ 68-78
+> Hortensius: Honestly, I can see that our masters can throw their hats after their money. You could really call these debts hopeless, because it's a madman who owes them. (They go.)
+> Timon and Flavius come back.
+> Timon: They've taken my breath away, the slaves. People that I owe? Devils!
+> Flavius: My dear lord...
+> Timon: What if I did that?
+> Flavius: My lord...
+> Timon: I'll do it. My steward!
+> Flavius: Here, my lord.
+> Timon: Just when I want you? Go and invite all my friends again, Lucius, Lucullus and Sempronius. All of them, man, all of them. I'll give the crooks one more feast.
+> Flavius: Oh, my lord, it's just your poor mad soul talking. There isn't enough left for even a small dinner.
+> Timon: Don't you worry about that. Go on. I'm ordering you, invite them all. Let in the flood of crooks one more time. My cook and I will provide. (They go.)
+o|throw their caps at|Give up on.
+o|desperate|Hopeless. And mad.
+o|e’en put|Just taken.
+o|fitly|Just at the right time.
+o|bid|Invite.
+o|distracted|Mad.
+o|furnish out|Put on.
+o|moderate|Small.
+o|charge|Order.
+?|What's he up to?|He's just stopped, in the middle of all that shouting, and said, "What if I did that?" Did what? He doesn't tell Flavius. He's gone quiet. "My cook and I will provide." There's nothing in the kitchen. I'd be more scared of him now than when he was yelling.
+EXPLAIN|A crowd of servants has come for money, and they won't go away. Some of them are ashamed, because their masters are still wearing Timon's presents. Timon goes wild, and tells them to cut it out of his body. Then he has an idea. He tells Flavius to invite all his friends to one more dinner.
+== 3.5
+WHERE|a|The same. The senate-house.
+WHO|The senators of Athens, and Alcibiades, the soldier.
+WANT|Alcibiades wants them to spare his friend's life.
+BEFORE|His friend's killed somebody in a fight. We never find out his name.
+@ 0-7
+> The senators are sitting.
+> First Senator: My lord, I'm voting with you. There's blood in it. He's got to die. Nothing makes crime so bold as mercy does.
+> Second Senator: Very true. The law will crush him.
+> Alcibiades comes in, with some followers.
+> Alcibiades: Honor, health and pity to the senate!
+> First Senator: Well, captain?
+> Alcibiades: I've come to beg you, because you're good. Pity's the best part of the law, and only tyrants use it cruelly. Time and luck are lying heavily on a friend of mine. In hot blood, he stepped into the law, and it's too deep for people who jump in without looking. Leave aside what's happened to him, and he's a man with some lovely qualities. And he didn't do it like a coward, and that's an honor that makes up for what he did. He could see that his good name was hurt, deadly hurt, and he stood up to his enemy with a noble anger, and a fair spirit. And he kept his anger in so quietly, and so calmly, till it was over, that you'd think that he'd only been having a discussion.
+> First Senator: You've taken on something that can't be done, trying to make an ugly thing look nice. You've worked so hard with your words, as if you wanted to make killing a man look proper, and fighting look like courage. It's really a bastard kind of courage, and it came into the world when people first started ganging up. A truly brave man's one who's wise enough to put up with the worst that anybody can say. He wears it on the outside, like his clothes, and doesn't care, and he never lets it get to his heart, and put his heart in danger. If being insulted's bad, and it makes us kill, then how silly to risk your life for something bad!
+w|My lord, you have my voice to it|We've jumped to somebody else's trouble, and nobody's told us about it. It's the same Athens, though. It's another man who's done everything for these people, and wants one thing back.
+o|emboldens|Makes bold.
+o|suitor|Person asking for something.
+o|virtue|Best part.
+o|tyrants|Cruel rulers.
+o|past depth|Too deep.
+o|heed|Care.
+o|setting his fate aside|If you don't count what's happened.
+o|comely|Lovely.
+o|fact|Crime.
+o|buys out|Pays for.
+o|touch’d to death|Terribly hurt.
+o|unnoted|Quiet.
+o|behave|Control.
+o|spent|Over.
+o|undergo too strict a paradox|Try to prove something that can't be true.
+o|form|Something proper.
+o|valour|Courage.
+o|misbegot|Born a bastard.
+o|sects and factions|Groups and gangs.
+o|breathe|Say.
+o|raiment|Clothes.
+o|prefer his injuries|Bring what hurt him.
+o|hazard|Risk.
+?|Did his friend do it?|Yes. He got insulted, and he killed a man. Nobody says that he didn't. Alcibiades keeps calling it noble, and brave, and he's working very hard. The senator says that it was murder, with a nice coat on. He's right. I wish that I liked him more.
+@ 8-16
+> Alcibiades: My lord...
+> First Senator: You can't make big sins look clean. It isn't brave to take revenge. It's brave to bear it.
+> Alcibiades: My lords, then, please, excuse me if I talk like a captain. Why are people silly enough to go into battle, and not put up with every threat? Why don't they sleep on it, and let the enemy quietly cut their throats, without fighting back? If it's so brave to bear things, what are we doing out there? Why, then women are braver, because they stay at home, if bearing's what counts. And the donkey's more of a captain than the lion. And the thief who's loaded with chains is wiser than the judge, if it's wise to suffer. Oh, my lords, you're great, so be good, and have pity. Anybody can blame somebody for being hasty, when his own blood's cold. I agree that killing's the worst sin there is. But if it's to defend yourself, then in mercy, it's very fair. It's wicked to be angry. But who's a man, and isn't ever angry? Just weigh up the crime with that.
+> Second Senator: You're wasting your breath.
+> Alcibiades: Wasting it! What he's done for you at Sparta and Byzantium ought to be enough to buy his life.
+> First Senator: What's that?
+> Alcibiades: I say, my lords, he's done good work, and killed many of your enemies in battle. How bravely he behaved in the last fight, and what a lot of wounds he made!
+> Second Senator: He's done too well out of them. He's a drunk, through and through. He's got a sin that often drowns him, and takes his courage prisoner. If he didn't have any enemies, that'd be enough to beat him. When he's in that beastly state, people have known him to do terrible things, and start fights. We've been told that he lives a dirty life, and that he's dangerous when he drinks.
+> First Senator: He dies.
+o|gross|Big.
+o|bear|Put up with it.
+o|under favour|If you'll excuse me.
+o|fond|Silly.
+o|repugnancy|Fighting back.
+o|Abroad|Out there.
+j|women are more valiant|"Bearing" is putting up with things. It's also having babies.
+o|felon|Criminal.
+o|Loaden with irons|Loaded with chains.
+o|condemn rashness|Blame somebody for being hasty.
+o|gust|Taste, or blast.
+o|impiety|A sin.
+o|briber|Payment.
+o|conflict|Battle.
+o|sworn rioter|Real drunk.
+o|cherish|Encourage.
+o|inferr’d|Said.
+?|Who's right?|The senator says that it's brave to walk away. Alcibiades says, "Then why did you send us to war?" They're both right. That's why it's a good argument. But nobody's really arguing. The senator knew what he was going to say when he sat down. "He dies." It's two words, and he says them as if he was closing a window.
+@ 17-27
+> Alcibiades: That's hard! He could have died in the war. My lords, if you won't do it for anything good in him, though his right arm ought to buy him the rest of his life, and not owe anybody for it, then to move you more, take what I've earned, and put it with his, and add them up. And because I know that old people like you want something to hold on to, I'll pawn my victories, and all my honors, to you, as a promise that he'll be good. If he owes the law his life for this crime, why, let the war have it, in brave blood. The law's strict, and war's just the same.
+> First Senator: We're for the law. He dies. Don't push it any more, or we'll be very angry. If somebody spills another man's blood, he loses his own, whether he's a friend or a brother.
+> Alcibiades: Does it have to be like that? It mustn't be. My lords, I beg you, remember who I am.
+> Second Senator: What!
+> Alcibiades: Think back to who I am.
+> Third Senator: What!
+> Alcibiades: I can't help thinking that you're so old, you've forgotten me. Otherwise I couldn't have sunk so low that I'd beg for an ordinary kindness like this, and be refused. You make my wounds ache.
+> First Senator: Do you dare to make us angry? It's only a few words, but they've got a lot in them. We banish you forever.
+> Alcibiades: Banish me! Banish your own silly old age. Banish the moneylending that makes the senate ugly.
+> First Senator: If you're still in Athens in two days, wait for something worse from us. And, so that we don't get any angrier, he'll be put to death right now. (The senators go.)
+> Alcibiades: Now, may the gods keep you alive so long that you're nothing but bones, and nobody can bear to look at you! I'm worse than mad. I've kept their enemies back while they counted their money, and lent it out for a lot of interest. And all that I'm rich in is big wounds. Was all that for this? Is this the ointment that this moneylending senate pours on its captains' wounds? Banished! That's not so bad. I don't mind being banished. It gives me a good reason to be angry, so that I can hit back at Athens. I'll cheer up my unhappy soldiers, and win their hearts. It's an honor to be against most countries. Soldiers shouldn't put up with insults, any more than gods do. (He goes.)
+o|purchase his own time|Buy himself a natural death.
+o|deserts|What I've earned.
+o|security|Something to hold on to, when you lend money.
+p|I’ll pawn my victories|He knows who he's talking to. They're moneylenders. So he offers them a deal, in their own words.
+o|good returns|Good behavior. It's also a word about money.
+o|gore|Blood.
+o|On height of our displeasure|Or we'll be as angry as we can be.
+o|forfeits|Loses.
+o|remembrances|Memories.
+o|sue|Beg.
+o|common grace|Ordinary kindness.
+o|spacious in effect|Big in what they do.
+o|dotage|Silly old age.
+o|usury|Lending money for a lot of interest.
+o|Attend our weightier judgment|Expect a heavier punishment.
+o|swell our spirit|Make ourselves angrier.
+o|presently|Right now.
+o|only in bone|As skeletons.
+o|told|Counted.
+j|Rich only in large hurts|They've got large interest. He's got large holes in him.
+o|balsam|Ointment.
+o|spleen|Anger.
+o|lay for|Try to win.
+o|brook|Put up with.
+?|What makes them banish him?|He didn't threaten them. He only said, "Remember who I am." It's what you say when you think that somebody owes you something. They do owe him, and it's the one thing that they can't stand to hear. You'll have noticed that by now, in this play.
+?|What did they think would happen?|They've got a general, with his own army, who's saved them again and again. He's asked for one thing. They've said no, and killed his friend, and thrown him out. Then they've gone to lunch. They gave him two days. You'd be amazed how often people in charge do this.
+EXPLAIN|Alcibiades asks the senate to spare a soldier who's killed a man. They say no. He says that he's bled for them, and they ought to listen. So they banish him, and have his friend put to death at once. He says that he'll be back, with his army.
+== 3.6
+WHERE|a|The same. A banqueting-room in Timon’s house.
+WHO|All Timon's friends, again. Timon.
+WANT|They want to be back on the right side of him.
+BEFORE|He's sent out invitations to another great dinner.
+@ 0-13
+> There's music. The tables are laid. Servants are waiting. Lords, senators and others come in, through different doors.
+> First Lord: Good day to you, sir.
+> Second Lord: And to you. I think that this honorable lord was only testing us the other day.
+> First Lord: That's just what I was thinking when we met. I hope that he's not as badly off as he made out when he was trying his friends.
+> Second Lord: He can't be, to judge by this new feast.
+> First Lord: I'd think so. He's sent me such a warm invitation. I had a lot of urgent things to do, and they made me want to put it off. But he begged me so hard that I've got to be here.
+> Second Lord: It was the same with me. I owed it to my pressing business, but he wouldn't listen to my excuse. I'm sorry that when he sent to borrow from me, I'd run out.
+> First Lord: I'm sick about that too, now that I understand how things are.
+> Second Lord: Everybody here is. How much did he want to borrow from you?
+> First Lord: A thousand coins.
+> Second Lord: A thousand!
+> First Lord: How much from you?
+> Second Lord: He sent to me, sir... Here he comes.
+> Timon comes in, with some servants.
+o|try|Test.
+o|tiring|Busy. It's how a hawk pulls at its meat.
+o|several|Different.
+o|persuasion|Evidence.
+o|earnest inviting|Warm invitation.
+o|near occasions|Urgent business.
+o|conjured|Begged.
+o|importunate|Pressing.
+o|my provision was out|I'd run out.
+o|pieces|Gold coins.
+?|Why do they all believe him?|Because they want to. If he's still rich, then they didn't let down a friend. They only failed a silly test, and they can say sorry, and it'll all go back to how it was. It's such a nice thing to believe. They've even got their hats on for it.
+@ 14-25
+> Timon: With all my heart, both you gentlemen. And how are you?
+> First Lord: Always at our best when we hear that your lordship's well.
+> Second Lord: A swallow doesn't follow summer more gladly than we follow your lordship.
+> Timon: (To himself) And it isn't more glad to leave winter. People are summer birds like that. Gentlemen, our dinner won't make up for this long wait. Feast your ears on the music for a while, if they can eat something so rough as a trumpet. We'll start soon.
+> First Lord: I hope that your lordship doesn't mind that I sent your messenger back empty.
+> Timon: Oh, sir, don't let it worry you.
+> Second Lord: My noble lord...
+> Timon: Ah, my good friend, how are you?
+> Second Lord: My most honorable lord, I'm sick with shame that when your lordship sent to me the other day, I was unlucky enough to be a beggar.
+> Timon: Don't think about it, sir.
+> Second Lord: If you'd only sent two hours earlier...
+> Timon: Don't let it get in the way of nicer things to remember. (They bring in the feast.) Come on, bring it all in together.
+o|willing|Gladly.
+p|such summer-birds are men|Swallows come when it's warm, and go when it's cold. The lord's just said that he's a swallow. He hasn't thought it through.
+o|recompense|Make up for.
+o|fare|Eat.
+o|presently|Soon.
+o|unkindly|Badly.
+o|cheer|News, or food.
+j|If you had sent but two hours before|"If you'd only come two hours earlier!" They've all got the same excuse. You could run a clock by it.
+o|cumber|Get in the way of.
+?|Is he enjoying himself?|I'm afraid so. "Oh, don't think about it, sir. Don't worry." He's never been so polite. He's got it all planned, and he's watching them say sorry, one by one. He could stop it. If he did, he'd just be a man who'd had some bad news. He'd rather have the big finish.
+@ 26-40
+> Second Lord: The dishes are all covered!
+> First Lord: It's food for a king, I bet.
+> Third Lord: No doubt about it, if it's something that money can buy at this time of year.
+> First Lord: How are you? What's the news?
+> Third Lord: Alcibiades has been banished. Have you heard about it?
+> First and Second Lords: Alcibiades, banished!
+> Third Lord: He has, you can be sure of it.
+> First Lord: What! What!
+> Second Lord: Please, what for?
+> Timon: My good friends, will you come closer?
+> Third Lord: I'll tell you more about it soon. There's a fine feast coming.
+> Second Lord: This is the same old Timon.
+> Third Lord: Will it last? Will it last?
+> Second Lord: It's lasting now. But time will tell, and so...
+> Third Lord: I understand.
+w|All covered dishes|They're all watching the lids. So are you.
+o|yield|Give.
+o|upon what|For what.
+o|toward|On the way.
+o|still|Always.
+o|conceive|Understand.
+@ 41-44
+> Timon: Everybody to his stool, as fast as you'd go to kiss your girlfriend. You'll get the same food wherever you sit. Don't make it into a city dinner, where the meat goes cold before we can agree who sits at the top. Sit down, sit down. We've got to thank the gods. You great gods, who give us so much, sprinkle us with thankfulness. Get yourselves praised for what you give. But always keep something back, in case people look down on you. Lend everybody enough that nobody has to lend to anybody else. Because if you gods had to borrow from people, people would drop the gods. Make people love the food more than the man who gives it to them. Don't let twenty men get together without there being twenty crooks. If there are twelve women sitting at a table, let a dozen of them be... what they are. As for the rest of the people who owe you, oh gods, the senators of Athens, and all the common crowd behind them, whatever's wrong with them, you gods, make them ready to be destroyed. As for these friends of mine who are here, they're nothing to me, so bless them with nothing, and they're welcome to nothing. Take off the lids, you dogs, and lap it up. (They take off the lids, and the dishes are full of warm water.)
+> Some Guests: What does his lordship mean?
+> Some Others: I don't know.
+> Timon: May you never see a better feast than this, you gang of friends for as long as there's food! Steam and lukewarm water are just what you're like. This is Timon's last one. You stuck your flattery all over him, like glitter, and now he's washing it off, and sprinkling your stinking wickedness in your faces. (He throws the water in their faces.) Live a long time, and be hated, you smiling, smooth, horrible bloodsuckers, polite killers, friendly wolves, gentle bears, fools for luck, dinner friends, summer flies, you slaves with your caps off and your knees bent, you puffs of steam, you men who change with the clock! May every sickness of men and animals cover you all over with scabs! What, are you going? Slow down! Take your medicine first. You too. And you. Wait, I'll lend you money, I won't borrow any. (He throws the dishes at them, and chases them out.) What, are you all moving? From now on, let there be no feast where a crook isn't a welcome guest. Burn, house! Sink, Athens! From now on, Timon hates men, and everybody human! (He goes.)
+o|spur|Speed.
+o|diet|Food.
+b|city feast|The rich men of London were famous for arguing about who sat where.
+o|benefactors|Givers.
+o|reserve still to give|Always keep something back.
+o|deities|Gods.
+j|Make the meat be beloved|It starts off like a proper prayer. Listen to it going bad. Nobody at the table's noticed yet.
+o|a score|Twenty.
+o|lag|Bottom end.
+o|amiss|Wrong.
+w|in nothing bless them|He's been so polite. You can feel it coming up the stairs.
+o|lap|Drink like dogs.
+o|behold|See.
+o|knot of mouth-friends|Gang of friends who are only there for the food.
+j|Is your perfection|"This is just what you are."
+o|spangled|Covered in sparkles.
+o|reeking|Steaming, and stinking.
+o|parasites|Things that live on you, and suck your blood.
+o|affable|Friendly.
+o|meek|Gentle.
+o|trencher-friends|Plate friends.
+o|time’s flies|Flies that only come in summer.
+o|Cap and knee|Always bowing.
+o|vapours|Steam.
+o|minute-jacks|Little figures that hit the bell on a clock. They change every minute.
+o|infinite malady|Every sickness.
+o|Soft|Wait.
+o|physic|Medicine.
+j|I will lend thee money|He's throwing plates at them.
+o|Henceforth|From now on.
+w|Of Timon man and all humanity|He's done it. This is where he crosses over. An hour ago he loved everybody. Nobody told him that there was anything in between.
+?|What's in the dishes?|Hot water. That's all. They've been sitting there, sniffing. It's steam, and warm water, and it's just what they gave him. It's cruel, and it's very funny, and everybody who's ever been let down has wanted to do it. But he's still a rich man doing a big, clever show for his guests. It's his last party.
+?|What did they do, really?|They ate his food, and took his presents, and didn't lend him any money. It's shabby. It's not murder. Listen to what he calls them, though, wolves, and bears, and killers. He's got the right people, and he's got the size of it all wrong. It happens when you're very hurt.
+@ 45-57
+> The lords, the senators and the others come back.
+> First Lord: Well, my lords!
+> Second Lord: Do you know what sort of a temper Lord Timon's in?
+> Third Lord: Oh! Did you see my cap?
+> Fourth Lord: I've lost my gown.
+> First Lord: He's just a mad lord, and nothing moves him but his moods. He gave me a jewel the other day, and now he's knocked it out of my hat. Did you see my jewel?
+> Third Lord: Did you see my cap?
+> Second Lord: Here it is.
+> Fourth Lord: Here's my gown.
+> First Lord: Let's not hang around.
+> Second Lord: Lord Timon's mad.
+> Third Lord: I can feel it in my bones.
+> Fourth Lord: One day he gives us diamonds, the next day stones. (They go.)
+o|quality|Kind.
+o|Push|Oh. It's like "Pooh."
+j|did you see my cap|They've just been called every name there is. They're looking for their hats.
+o|nought but humour sways him|He only goes by his moods.
+o|stay|Delay.
+j|next day stones|He threw stones, or something as hard as them. Diamonds are stones, too.
+?|Have they learned anything?|He's told them just what they are, to their faces. "He's mad," they say. "Did you see my jewel?" It's bounced right off. It's one of the sad things about telling people off. It only really works on people who didn't need it much. Flavius would've cried for a week.
+EXPLAIN|The friends all come back, because they think that he's rich again. They tell him how sorry they are. The dishes come in, with lids on. Timon says a prayer that turns into an insult. Then they take off the lids, and there's just hot water. He throws it in their faces, and chases them out. He says that he hates everybody now.

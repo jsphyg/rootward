@@ -1,0 +1,295 @@
+== 2.1
+WHERE|a|A Senator’s house.
+WHO|A senator, and Caphis, who works for him.
+WANT|The senator wants his money back, now.
+BEFORE|Timon owes money all over Athens.
+@ 0-3
+> A senator comes in, holding some papers.
+> Senator: And five thousand just lately. He owes nine thousand to Varro and Isidore. And there's what he owed me before, and that makes it twenty-five. And he's still rushing along, wasting it like a madman? It can't last. It won't. If I want gold, I've only got to steal a beggar's dog, and give it to Timon. Why, the dog turns into gold. If I'd like to sell my horse, and buy twenty more that are better than him, why, I give my horse to Timon. I don't ask for anything, I just give it to him. And he has babies for me right away, and they're all good horses. He hasn't got a man at the gate to keep people out. He's got one who smiles, and keeps inviting everybody in who goes by. It can't last. Nobody with any sense could think that his money's safe. Hey, Caphis! Caphis, I say!
+> Caphis comes in.
+> Caphis: Here, sir. What would you like?
+o|five and twenty|Twenty-five thousand.
+o|raging|Mad.
+j|the dog coins gold|"I give him a flea-bitten dog, and he gives me gold." He's joking, but he's done the sum.
+o|foals|A mare foals when she has a baby. He means that he'd get more horses back.
+o|straight|Right away.
+o|porter|Man at the gate, who keeps people out.
+o|found his state in safety|Say that his money's safe.
+@ 4-8
+> Senator: Put on your cloak, and hurry over to Lord Timon. Keep asking him for my money. Don't be stopped by a weak excuse, and don't shut up when he says, "Give your master my best wishes," and waves his cap in his right hand, like this. Tell him that I need it badly. I've got to use my own money for my own needs. He's gone past the day when he promised to pay, and I was relying on him, and now nobody trusts me to pay either. I love him, and I honor him, but I can't break my back to heal his finger. I need it right now, and I don't want to be thrown words back, like a ball. I want it straight away. Off you go. Put on a really pushy look, and the face of a man who wants paying. Because I'm afraid that when every feather's gone back to the wing that it came from, Lord Timon will be a bald little bird, and now he looks like a phoenix. Off you go.
+> Caphis: I'm going, sir.
+> Senator: "I'm going, sir!" Take the papers that he signed with you, and make sure that you've got the dates.
+> Caphis: I will, sir.
+> Senator: Go. (They go.)
+o|Importune|Keep asking.
+o|moneys|Money that he owes me.
+o|ceased|Stopped.
+o|slight denial|A weak excuse.
+p|the cap|He's acting it out. He takes off a cap that isn't there, and waves it about. He's seen Timon do it.
+o|uses|Needs.
+o|serve my turn|Do what I need to.
+o|reliances|Trust.
+o|fracted|Broken.
+o|smit my credit|Hurt my good name, so that nobody will lend to me.
+o|heal his finger|Fix his little problem.
+o|supply|Money.
+o|aspect|Look.
+o|visage of demand|Face that says, "Pay me."
+p|When every feather sticks in his own wing|Picture a bird that's stuck on everybody else's feathers. When they've all taken them back, there's a bald little seagull standing there.
+j|naked gull|A gull's a seabird, and a baby bird with no feathers. It's also somebody who's easily fooled.
+b|a phoenix|A magic bird that burns up, and is born again. There's only ever one of them.
+o|bonds|Signed promises to pay.
+o|in compt|Counted up. The old book says, "And have the dates in. Come." Nobody's sure what it ought to be.
+?|Has he done this before?|He knows just what Timon's going to say, and which hand he'll have his hat in. He's rehearsing his servant, like a play. "Now, he'll be charming. Don't fall for it." You can tell how often it's worked on him.
+?|Is the senator wrong to want his money?|No. He lent it, and it's late, and he needs it. But look at what else he says. He's been giving Timon a horse, and getting twenty back. He laughed about it. As soon as he can tell that the horses are going to stop, he's got his cloak on. Well, he's got somebody else's cloak on.
+EXPLAIN|A senator looks at how much Timon owes. He can tell that the money's going to run out. So he sends his servant to get his own back first, and not to take no for an answer.
+== 2.2
+WHERE|a|The same. A hall in Timon’s house.
+WHO|Flavius, then some men who've come for money, then Timon.
+WANT|Everybody that Timon owes wants to be paid, all on the same day.
+BEFORE|Timon's been out hunting.
+@ 0-10
+> Flavius comes in, with a lot of bills in his hand.
+> Flavius: He doesn't care, and he doesn't stop! He's so senseless about money that he won't find out how he can keep it up, and he won't stop the flood of parties either. He doesn't notice how it's going, and he doesn't care how it's going to go on. Nobody was ever made to be so silly, just by being so kind. What can I do? He won't listen till he feels it. I've got to be blunt with him, now that he's coming in from hunting. Oh, dear, oh, dear!
+> Caphis comes in, and the servants of Isidore and Varro.
+> Caphis: Good evening, Varro. What, have you come for money?
+> Varro's Servant: Isn't that why you're here too?
+> Caphis: It is. And you too, Isidore?
+> Isidore's Servant: Yes.
+> Caphis: I wish that we'd all been paid!
+> Varro's Servant: I'm afraid that we won't be.
+> Caphis: Here comes the lord.
+> Timon comes in, with Alcibiades, some lords, and others.
+o|senseless of expense|Careless about what he's spending.
+o|maintain|Keep up.
+o|riot|Wild parties.
+o|resumes no care|Doesn't bother.
+o|mind|Person.
+o|round|Blunt.
+o|Good even|Good evening.
+j|Varro|He's really Varro's servant. They call each other by their masters' names.
+o|discharged|Paid.
+?|Why have they all come on the same day?|One of them got worried. Then the next one heard that he was worried. It's how a bank goes bust. If everybody waits, everybody might be fine. But nobody wants to be the last in the line, so they all run.
+@ 11-28
+> Timon: As soon as dinner's over, we'll go out again, my Alcibiades. Is it me that you want? What would you like?
+> Caphis: My lord, here's a note of what you owe.
+> Timon: Owe! Where are you from?
+> Caphis: From here in Athens, my lord.
+> Timon: Go to my steward.
+> Caphis: If it please your lordship, he's put me off, one day after another, all this month. Something important's come up, and my master needs his own money. He humbly begs that you'll be as noble about this as you are about everything else, and give him what's his.
+> Timon: My honest friend, please, come back to me tomorrow morning.
+> Caphis: No, my good lord...
+> Timon: Calm down, good friend.
+> Varro's Servant: I'm from Varro, my good lord...
+> Isidore's Servant: From Isidore. He humbly begs you to pay quickly.
+> Caphis: If you knew, my lord, how badly my master needs it...
+> Varro's Servant: It was due six weeks ago, my lord, and more, or you'd lose what you promised.
+> Isidore's Servant: Your steward puts me off, my lord, and I've been sent specially to your lordship.
+> Timon: Let me breathe. Please, my good lords, go on ahead. I'll be with you right away. (Alcibiades and the lords go.) (To Flavius) Come here. Please, what's going on? Why have these people come at me, shouting about broken promises, and debts that should have been paid long ago? It's against my honor.
+> Flavius: Please, gentlemen, this isn't a good time for that. Stop pushing till after dinner, so that I can make his lordship understand why you haven't been paid.
+> Timon: Do that, my friends. See that they're well looked after. (He goes.)
+> Flavius: Please, come this way. (He goes.)
+o|forth|Out.
+o|dues|Debts.
+o|Whence|From where.
+o|the succession of new days|One day after another.
+o|great occasion|An important need.
+o|repair|Come back.
+o|Contain thyself|Calm down.
+o|on forfeiture|Or you'd lose the land that you'd promised.
+o|expressly|Specially.
+w|Give me breath|He's never been asked for money in his life. Look at him. He hasn't got any idea what to do with his face.
+o|clamourous|Noisy.
+o|date-broke bonds|Promises that are past their date.
+o|detention|Keeping back.
+o|unagreeable|Not right.
+o|importunacy|Pushing.
+o|Wherefore|Why.
+@ 29-48
+> Apemantus and a fool come in.
+> Caphis: Wait, wait, here comes the fool, with Apemantus. Let's have some fun with them.
+> Varro's Servant: Hang him, he'll insult us.
+> Isidore's Servant: A plague on him, the dog!
+> Varro's Servant: How are you, fool?
+> Apemantus: Are you talking to your own shadow?
+> Varro's Servant: I'm not talking to you.
+> Apemantus: No, you're talking to yourself. (To the fool) Come away.
+> Isidore's Servant: There's the fool, hanging on your back already.
+> Apemantus: No, you're standing by yourself. You're not on him yet.
+> Caphis: Where's the fool now?
+> Apemantus: He's the one who just asked. You poor crooks, moneylenders' men! You're pimps, between gold and people who need it!
+> All Servants: What are we, Apemantus?
+> Apemantus: Asses.
+> All Servants: Why?
+> Apemantus: Because you're asking me what you are, and you don't know it yourselves. Talk to them, fool.
+> Fool: How are you, gentlemen?
+> All Servants: Many thanks, good fool. How's your mistress?
+> Fool: She's just putting some water on to boil, to scald chickens like you. I wish that we could see you at our place!
+> Apemantus: Good! Many thanks.
+b|the fool with Apemantus|He's a professional joker. He works in a house full of women. It's that kind of house. Some people think that Shakespeare never finished this bit, because nobody says so, and he never comes back.
+o|abuse|Insult.
+j|Dost dialogue with thy shadow|"You said, how are you, fool. Who are you talking to? Yourself?"
+j|hangs on your back|"You're a fool too." He gets it back in one second.
+o|usurers’ men|Servants of people who lend money for a lot of interest.
+p|bawds between gold and want|A bawd's somebody who runs whores. He says that they take needy people to the money, for a cut.
+j|That you ask me what you are|It's an old one. It's still good.
+o|Gramercies|Many thanks.
+j|setting on water to scald|You pour boiling water on a chicken, to get the feathers off. They sweated you in hot tubs too, if you'd caught something in a house like hers.
+b|Corinth|It was famous for whores. It's what he calls the house.
+@ 49-62
+> A page comes in.
+> Fool: Look, here comes my mistress's page.
+> Page: (To the fool) Well, how are you, captain! What are you doing with this wise bunch? How are you, Apemantus?
+> Apemantus: I wish that I had a stick in my mouth, so that I could give you an answer that would do you good.
+> Page: Please, Apemantus, read me what's written on the outside of these letters. I don't know which is which.
+> Apemantus: Can't you read?
+> Page: No.
+> Apemantus: Then we won't lose much learning on the day when they hang you. This one's for Lord Timon. This one's for Alcibiades. Go on. You were born a bastard, and you'll die a pimp.
+> Page: You were born a puppy, and you'll starve to death like a dog. Don't answer. I'm gone. (He goes.)
+> Apemantus: That's just how you run away from being good. Fool, I'll go with you to Lord Timon's.
+> Fool: Will you leave me there?
+> Apemantus: If Timon's at home. Do you three work for three moneylenders?
+> All Servants: Yes. I wish that they worked for us!
+> Apemantus: So do I. It'd be as good a turn as a hangman ever did a thief.
+o|page|Boy who runs errands.
+o|rod|Stick, for beating.
+o|superscription|What's on the outside of a letter.
+j|There will little learning die|"If they hang you, we won't have lost anybody clever."
+o|whelped|Born, like a puppy.
+o|famish|Starve to death.
+o|outrunnest grace|Run away from heaven.
+j|If Timon stay at home|"Will you leave me there?" "There'll be a fool there, as long as Timon's in."
+o|as good a trick|He'd like to see them all hanged.
+@ 63-77
+> Fool: Are you three moneylenders' men?
+> All Servants: Yes, fool.
+> Fool: I think that every moneylender's got a fool for a servant. My mistress is one, and I'm her fool. When people come to borrow from your masters, they arrive sad, and go away happy. But they go into my mistress's house happy, and they go away sad. Why's that?
+> Varro's Servant: I could tell you why.
+> Apemantus: Do it, then, so that we'll know that you go to whores, and that you're a crook. But we won't think any less of you for it.
+> Varro's Servant: What's a man who goes to whores, fool?
+> Fool: A fool in good clothes, and he's something like you. He's a ghost. Sometimes he looks like a lord. Sometimes like a lawyer. Sometimes like a philosopher, with two more stones than his magic one. He's very often like a knight. And mostly, this ghost walks about in every shape that a man goes up and down in, from eighty to thirteen.
+> Varro's Servant: You aren't completely a fool.
+> Fool: And you aren't completely a wise man. However much silliness I've got, that's how much sense you're missing.
+> Apemantus: That's an answer that Apemantus could have been proud of.
+> All Servants: Move over, move over, here comes Lord Timon.
+> Timon and Flavius come back.
+> Apemantus: Come with me, fool, come on.
+> Fool: I don't always follow lovers, and older brothers, and women. Sometimes I follow the philosopher. (Apemantus and the fool go.)
+> Flavius: Please, stay close by. I'll talk to you soon. (The servants go.)
+j|they enter my mistress’ house merrily|They come out poorer, and some of them have caught something.
+o|render|Give.
+o|account|Think.
+o|whoremaster|Man who goes to whores.
+o|notwithstanding|Even so.
+j|two stones moe than’s artificial one|"Moe" is more. The magic stone turned things into gold. The other two stones are what a man keeps in his trousers.
+o|fourscore|Eighty.
+o|foolery|Silliness.
+o|become|Suited.
+o|sometime the philosopher|That's Apemantus.
+?|What's a fool doing here?|They laugh at him, and he does a sum for them. People go to your masters sad, and come out happy. They go to my mistress happy, and come out sad. It's the same trade. You're both selling somebody something that'll hurt later. It's a silly scene, and there's a hard little stone in it.
+@ 78-86
+> Timon: You amaze me. Why didn't you ever put all this in front of me before now, so that I could have fitted my spending to what I'd got?
+> Flavius: You wouldn't listen to me. I tried, many times, when you had a moment.
+> Timon: Come on. Perhaps you picked some odd moments, when I wasn't in the mood, and I sent you away. And you're using that as your excuse.
+> Flavius: Oh, my good lord, I've brought in my accounts many times, and laid them in front of you. You'd push them away, and say that my honesty was all the accounts that you needed. When somebody gave you some little present, and you told me to give a huge one back, I shook my head, and cried. Yes, I've begged you to keep your hand more closed, when it wasn't good manners. I've often been told off, and not gently, when I reminded you that your money was going out, like the tide, and your debts were rushing in. My dear lord, you're listening now, and it's too late, but now's still a time. If you counted up everything that you've got, it'd only pay half of what you owe right now.
+> Timon: Sell all my land.
+> Flavius: It's all been promised to people. Some of it's been lost already, and it's gone. And what's left will hardly shut the mouths of the people that you owe today. The rest of them are coming fast. What's going to keep us going until then? And how will it all add up in the end?
+> Timon: My land went all the way to Sparta.
+> Flavius: Oh, my good lord, the world's just a word. If it was all yours, and you could give it away in one breath, how quickly it'd be gone!
+> Timon: It's true, what you say.
+o|laid my state|Shown me how much I had.
+o|rated|Worked out.
+o|leave of means|Enough to allow it.
+o|leisures|Free times.
+o|Perchance|Perhaps.
+o|vantages|Moments.
+o|indisposition|Not being in the mood.
+o|minister|Excuse.
+w|You would not hear me|You've seen him do it. You were there. Timon still tries to put it on Flavius. It's the only mean thing that he's said so far.
+o|found them in mine honesty|Trusted me, so they must be right.
+o|’gainst the authority of manners|When it was rude to.
+o|seldom|Rarely.
+o|checks|Tellings-off.
+o|ebb|Going out, like the tide.
+o|lacks a half|Is only half enough.
+o|engaged|Promised to somebody.
+o|forfeited|Lost, for not paying.
+o|apace|Fast.
+o|the interim|The time between.
+o|reckoning|Sum.
+b|Lacedaemon|It's another name for Sparta, a long way away.
+?|Whose job was it to say no?|Flavius says that he shook his head, and cried, and begged. Timon says, "You should have told me properly." I think that he honestly doesn't remember. He'll have heard a kind voice, saying something dull, and he'll have patted it on the arm, and gone in to dinner.
+@ 87-91
+> Flavius: If you think that I've managed it badly, or cheated, call me up in front of the strictest people who check accounts, and put me to the test. The gods bless me, when all our kitchens were packed with people stuffing themselves, and our cellars cried with the wine that drunks had spilled, and every room was blazing with lights, and screaming with music, I've gone off by myself and sat by a tap that somebody had left running, and let my eyes run too.
+> Timon: Please, stop.
+> Flavius: Heavens, I said, how generous this lord is! How much good food, all wasted, have slaves and peasants swallowed tonight! Who doesn't belong to Timon? Is there any heart, any head, any sword, any strength, any money, that isn't Lord Timon's? Great Timon, noble, good, royal Timon! Oh, when the money's gone that buys this praise, the breath's gone that the praise is made of. If you win them with a feast, you lose them when the food stops. One cloud of winter rain, and these flies have gone to bed.
+> Timon: Come on, don't preach at me any more. I've never given anything for a bad reason. I've given it stupidly, but not shamefully. Why are you crying? Have you got so little sense that you think that I'll have no friends? Don't worry. If I wanted to open up the barrels of my love, and find out what's in people's hearts, by borrowing, I could use men, and what they've got, as freely as I can tell you to speak.
+> Flavius: I hope that you're right!
+o|husbandry|Looking after money.
+o|auditors|People who check accounts.
+o|on the proof|To the test.
+o|offices|Kitchens.
+o|riotous feeders|Wild guests.
+o|vaults|Cellars.
+o|spilth|Spilling.
+o|bray’d with minstrelsy|Roared with music.
+p|a wasteful cock|A cock's a tap. Somebody's left the barrel running, and the wine's going down the drain. He's sitting on the floor next to it, crying.
+o|prodigal bits|Wasted bites of food.
+o|englutted|Swallowed.
+o|Feast-won, fast-lost|To fast is to go without food. It's "won with a dinner, lost without one."
+p|These flies are couch’d|Flies are only there when it's sunny. When it rains, they're gone.
+o|sermon|Preach at.
+o|ignobly|Shamefully.
+o|Secure|Calm.
+p|broach the vessels of my love|To broach a barrel's to knock a hole in it, to let the wine out. He thinks that his friends are all full.
+o|argument of hearts|What's in people's hearts.
+o|frankly|Freely.
+o|Assurance|I hope that you're sure.
+?|What does "unwisely, not ignobly" mean?|"I've been stupid, but I haven't been bad." He gave it to people because he liked them. He didn't do it to get power, or to hide something. It's fair. It's also a very comfortable thing to say to the man who's got to find the money.
+@ 92-101
+> Timon: And in a way, this trouble of mine's a crown. I think of it as a blessing, because it lets me test my friends. You'll see how wrong you are about my money. I'm rich in friends. Hey, in there! Flaminius! Servilius!
+> Flaminius, Servilius and other servants come in.
+> Servants: My lord? My lord?
+> Timon: I'll send you off, one by one. You go to Lord Lucius. You go to Lord Lucullus. I was hunting with his honor today. You go to Sempronius. Give them my love, and say that I'm proud that I've got a chance to use them for some money. Ask for fifty talents.
+> Flaminius: We'll say just that, my lord.
+> Flavius: (To himself) Lord Lucius and Lucullus? Hmm!
+> Timon: You, sir, go to the senators. I've done so much for the good of the state that they ought to listen to me. Tell them to send me a thousand talents, right now.
+> Flavius: I've already been so bold as to use your ring, and your name, with them, because I knew that it was the most usual way. But they shake their heads, and I've come back no richer.
+> Timon: Is it true? Can it be?
+> Flavius: They all answer with one voice, that they're low just now, and there's no money, and they can't do what they'd like. They're sorry. You're honorable. But still, they could have wished... They don't know... Something's gone wrong... A noble nature can get a twist... They wish that everything was well... It's a pity. And so they pretended to have other serious business. And after some nasty looks, and these hard little bits of sentences, and half lifting their caps, and some cold nods, they froze me till I couldn't speak.
+o|sort|Way.
+o|Shall I try friends|I'll test my friends.
+o|dispatch you severally|Send you off, one by one.
+o|occasions|Needs.
+j|Lord Lucius and Lucullus? hum|He's only got one word for it.
+o|the state’s best health|He's fought for Athens, or paid for it, and saved it.
+o|signet|Ring with a stamp on it, to sign letters.
+o|general|Usual.
+o|joint and corporate|All together.
+o|at fall|Low.
+o|want treasure|Haven't got money.
+w|are sorry—you are honourable|Read it out loud. It's the best thing in the scene. Nobody finishes one sentence. You've heard this, from a bank, or a boss, or somebody's dad.
+o|catch a wrench|Get twisted.
+o|intending|Pretending to have.
+o|fractions|Bits.
+o|half-caps|They lift their hats halfway.
+o|cold-moving|Chilly.
+?|How can he still be so sure?|Because he'd do it. If any one of them knocked at his door, he'd give them the lot. He isn't boasting. He's looking at them, and he sees himself. It's why it's going to hurt so much. If you're a crook, you expect it. You can see Flavius trying to find something to say.
+@ 102-103
+> Timon: Gods, pay them for it! Please, man, cheer up. These old fellows were born ungrateful. Their blood's gone thick, and cold, and it hardly runs. They're not kind because they haven't got any warmth in them. When people start growing back down toward the earth, they get ready for the journey, and turn dull and heavy. (To a servant) Go to Ventidius. (To Flavius) Please, don't be sad. You're true, and honest. I'm saying it openly, none of this is your fault. (To the servant) Ventidius has just buried his father, and with that he's stepped into a lot of money. When he was poor, and in prison, and short of friends, I got him out, with five talents. Say hello to him from me. Tell him to imagine that his friend really needs something, and would like those five talents to be remembered. (The servant goes.) (To Flavius) When you've got them, give them to these fellows who are due to be paid now. Never say, and never think, that Timon can sink, when he's got friends.
+> Flavius: I wish that I couldn't think it. That's the enemy of generous people. They're open-handed, so they think that everybody is. (They go.)
+o|cheerly|Cheerful.
+o|hereditary|From their parents. They were born with it.
+o|caked|Gone thick.
+o|kindly|Natural, and kind.
+p|as it grows again toward earth|Old people bend over. They're getting ready for the ground.
+o|ingeniously|Openly.
+o|estate|Lot of money.
+o|scarcity|Shortage.
+o|clear’d him|Got him out.
+o|craves|Begs.
+o|foe|Enemy.
+w|Being free itself|"Good people think that everybody's good." He says it so gently. He's just told him that he's going to be let down.
+?|He's being very funny about old men, isn't he?|He is, and it's a clue. They've just turned him down, and he's making jokes about how cold they are. "They're old, their blood's gone thick." So it isn't that people let you down. It's only that those people do. He's shut one door in his head, and he's gone happily off to the next one.
+?|Do you think that Ventidius will pay?|You were at that dinner. He had it in his hand. He offered to give it back twice over, and Timon said, "I gave it to you for good." So he doesn't owe him anything. Will he remember that he does? You could stop reading, and bet somebody.
+EXPLAIN|Servants come for money from all over town. Timon's shocked. Flavius shows him that he hasn't got half of what he owes. He says that he's tried to tell him, again and again. Timon isn't frightened. He says that he's rich in friends, and now he'll find out how good they are. The senate's said no already. So he sends to four of his friends to borrow money.
