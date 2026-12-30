@@ -166,5 +166,11 @@
   "title": "Coriolanus",
   "kind": "Tragedy, about politics",
   "about": "Rome's best soldier needs people's votes, and he can't stand people."
+ },
+ {
+  "slug": "cymbeline",
+  "title": "Cymbeline",
+  "kind": "Romance, a strange fairy tale",
+  "about": "A bet, a trunk, a runaway princess, and two lost princes in a cave."
  }
 ]
