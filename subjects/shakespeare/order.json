@@ -160,5 +160,11 @@
   "title": "Titus Andronicus",
   "kind": "Tragedy, very violent",
   "about": "Shakespeare's horror story. A general and a queen take revenge on each other's children. There's rape in it, and a lot of blood."
+ },
+ {
+  "slug": "coriolanus",
+  "title": "Coriolanus",
+  "kind": "Tragedy, about politics",
+  "about": "Rome's best soldier needs people's votes, and he can't stand people."
  }
 ]

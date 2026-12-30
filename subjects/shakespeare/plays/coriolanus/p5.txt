@@ -1,0 +1,234 @@
+== 5.1
+WHERE|d|Rome. A public place.
+WHO|Menenius, Cominius, and the two tribunes.
+WANT|The tribunes want Menenius to go and beg.
+BEFORE|Coriolanus is outside Rome, with an army. Cominius has just come back from talking to him.
+@ 0-6
+> Menenius comes in, with Cominius, Sicinius, Brutus, and others.
+> Menenius: No, I won't go. You've heard what he said to the man who used to be his general, and who loved him so dearly. He called me Father. But what about it? You go, you who banished him. A mile before you get to his tent, fall down, and crawl on your knees to his mercy. No, if he wasn't keen to hear Cominius speak, I'll stay at home.
+> Cominius: He wouldn't let on that he knew me.
+> Menenius: Do you hear?
+> Cominius: But one time he did call me by my name. I talked about how long we've known each other, and the blood that we've shed together. He wouldn't answer to "Coriolanus". He wouldn't have any name at all. He was a kind of nothing, with no title, till he'd made himself a name in the fire of burning Rome.
+> Menenius: Well, there you are. You've done a good job! A pair of tribunes who've worked so hard for Rome, to make coal cheap. What a noble thing to be remembered for!
+> Cominius: I reminded him how like a king it is to forgive people when they don't expect it. He answered that it was a cheap thing for a state to beg from a man that it had punished.
+@ 7-17
+> Menenius: Very good. Could he say any less?
+> Cominius: I tried to get him to think of his own friends. His answer was that he couldn't stop to pick them out of a heap of stinking, moldy husks. He said that it was silly, for one poor grain or two, to leave it all unburned, and go on smelling it.
+> Menenius: For one poor grain or two! I'm one of those. So's his mother, and his wife, and his child, and this fine man too. We're the grains. You're the moldy husks, and people can smell you past the moon. We've got to be burned because of you.
+> Sicinius: No, please, be patient. If you won't help us, when we've never needed help so much, at least don't scold us in our trouble. But really, if you'd beg for your country, your good tongue might stop our countryman, better than any army that we can raise right now.
+> Menenius: No, I won't get mixed up in it.
+> Sicinius: Please, go to him.
+> Menenius: What would I do?
+> Brutus: Only try what your love can do for Rome, with Marcius.
+> Menenius: Well, and suppose that Marcius sends me back, like Cominius was sent back, and he hasn't listened? What then? What if I'm only one more unhappy friend, with a broken heart because he was unkind? What if that's how it is?
+> Sicinius: Rome will still have to thank you for being willing, just as much as you meant well.
+> Menenius: I'll try it. I think that he'll listen to me. But it really takes the heart out of me, that he bit his lip, and went "hm" at good Cominius. They didn't catch him at the right time. He hadn't had his dinner. When our veins aren't filled, our blood's cold, and then we sulk at the morning, and we don't feel like giving, or forgiving. But when we've stuffed these pipes that our blood goes through with wine and food, we've got softer souls than when we're fasting like priests. So I'll watch him till he's been fed into the right mood for what I'm asking, and then I'll go for him.
+@ 18-22
+> Brutus: You know the straight road into his kindness, and you can't lose your way.
+> Menenius: Honestly, I'll try him, whatever happens. I'll know before long how I've done. (He goes.)
+> Cominius: He'll never listen to him.
+> Sicinius: He won't?
+> Cominius: I'm telling you, he sits there in gold, and his eye's so red that it looks as if it'd burn Rome. The wrong that's been done to him's a jailer, and it's got his pity locked up. I kneeled in front of him. He said "Get up", very quietly, and sent me away, like this, with his hand, and no words. He sent me a letter afterward about what he'd do, and what he wouldn't, and he's bound by an oath that we've got to give in to his terms. So there isn't any hope, except for his noble mother, and his wife. I hear that they mean to beg him for mercy on his country. So let's go, and ask them nicely, and hurry them up. (They go.)
+== 5.2
+WHERE|d|Entrance of the Volscian camp before Rome. Two Sentinels on guard.
+WHO|Two guards, and Menenius. Then Coriolanus.
+WANT|Menenius wants to get in. The guards have got their orders.
+BEFORE|He's sure that his old friend will be glad to see him.
+@ 0-10
+> Menenius comes up to them.
+> First Sentinel: Stop. Where are you from?
+> Second Sentinel: Stand still, and go back.
+> Menenius: You guard like real men. That's good. But, if you don't mind, I'm an officer of state, and I've come to talk to Coriolanus.
+> First Sentinel: From where?
+> Menenius: From Rome.
+> First Sentinel: You can't go through. You've got to go back. Our general won't hear any more from there.
+> Second Sentinel: You'll see your Rome hugged by fire before you'll talk to Coriolanus.
+> Menenius: My good friends, if you've heard your general talk about Rome, and his friends there, I'll bet you anything that my name's come to your ears. It's Menenius.
+> First Sentinel: Maybe so. Go back. The power of your name's no good for getting through here.
+> Menenius: I tell you, man, the general's my dear friend. I've been the book where his good deeds are written, and men have read in it that nobody's as famous as he is, and maybe I've made it a bit bigger. Because I've always backed up my friends, and he's the best of them, as hugely as the truth would let me, without falling over. No, sometimes, like a ball on tricky ground, I've rolled past where I was aiming, and in praising him I've almost told a lie, and stamped it true. So, man, I've got to be let through.
+@ 11-22
+> First Sentinel: Honestly, sir, if you'd told as many lies for him as you've said words for yourself, you still wouldn't get through here. No, not even if lying was as good as living like a monk. So go back.
+> Menenius: Please, man, remember that my name's Menenius, and I've always been on your general's side.
+> Second Sentinel: However much you've been his liar, like you say you have, I'm a man who tells the truth under him, and I've got to say that you can't go through. So go back.
+> Menenius: Has he had his dinner, can you tell me? Because I don't want to talk to him till after dinner.
+> First Sentinel: You're a Roman, are you?
+> Menenius: I am, like your general is.
+> First Sentinel: Then you ought to hate Rome, like he does. You pushed the very man who defended you out of your gates, and in a stupid, violent fit, the people gave their own shield to the enemy. And now do you think that you can stand up to his revenge with the easy groans of old women, or your young daughters holding up their hands, or a shaky old fool who's falling to bits, like you seem to be, begging for you? Do you think that you can blow out the fire that your city's about to go up in, with weak breath like this? No, you're wrong. So go back to Rome, and get ready to be put to death. You've been sentenced. Our general's sworn that there'll be no delay for you, and no pardon.
+> Menenius: You, if your captain knew that I was here, he'd treat me with respect.
+> Second Sentinel: Come on, my captain doesn't know you.
+> Menenius: I mean, your general.
+> First Sentinel: My general doesn't care about you. Back, I say, go, or I'll let out your half pint of blood. Back, that's as far as you're going to get. Back.
+> Menenius: No, but, man, man...
+@ 23-29
+> Coriolanus and Aufidius come in.
+> Coriolanus: What's the matter?
+> Menenius: Now, you, I'll give somebody a message about you. Now you'll find out that people respect me. You'll see that a rascal of a guard can't order me away from my son Coriolanus. Just guess, from how he treats me, if you aren't about to be hanged, or have some kind of death that takes longer to watch, and hurts more. Look at this now, right now, and faint at what's coming to you. (To Coriolanus) I hope that the glorious gods sit in a meeting every hour about how to bring you luck, and that they love you as much as your old father Menenius does! Oh, my son, my son! You're getting a fire ready for us. Look, here's some water to put it out. It was hard to get me to come to you. But I was sure that nobody but me could move you, and so our people's sighs have blown me out of the gates. And I beg you to forgive Rome, and your countrymen, who are asking you to. The good gods calm your anger, and tip the last drops of it on this rascal here, this one, who stood here like a lump of wood, and wouldn't let me in to you.
+> Coriolanus: Go away!
+> Menenius: What! Go away?
+> Coriolanus: Wife, mother, child, I don't know them. What I do now belongs to other people. My revenge is my own, but forgiving you is up to the Volscians. We've been good friends. Being ungrateful, and forgetting it, will poison that, before pity gets to notice how good. So go away. My ears are stronger against your begging than your gates are against my army. But because I loved you, take this along with you. I wrote it for your sake, (he gives him a letter) and I'd have sent it. I won't hear you say one more word, Menenius. This man, Aufidius, was my dearest friend in Rome. But you can see!
+> Aufidius: You stay just the same. (Coriolanus and Aufidius go.)
+@ 30-36
+> First Sentinel: Now, sir, is your name Menenius?
+> Second Sentinel: It's a magic word with a lot of power, you see. You know the way home again.
+> First Sentinel: Did you hear how we got told off for keeping your greatness out?
+> Second Sentinel: What reason do you think I've got to faint?
+> Menenius: I don't care about the world, or your general. As for things like you, I can hardly believe that you exist, you're so small. Anybody who's willing to die by himself isn't afraid of somebody else doing it. Let your general do his worst. As for you, go on being what you are for a long time, and may you get more miserable as you get older! I'll say to you what I was told. Go away! (He goes.)
+> First Sentinel: He's a noble man, I bet you.
+> Second Sentinel: The best man is our general. He's a rock, and an oak that the wind can't shake. (They go.)
+== 5.3
+WHERE|e|The tent of Coriolanus.
+WHO|Coriolanus and Aufidius. Then his mother, his wife, his son, and Valeria.
+WANT|He's sworn that nobody's going to change his mind.
+BEFORE|He's just sent his oldest friend away.
+@ 0-3
+> Coriolanus comes in, with Aufidius and others.
+> Coriolanus: Tomorrow we'll camp our army in front of the walls of Rome. My partner in this war, you must tell the Volscian lords how honestly I've done this job.
+> Aufidius: You've only thought about what they want. You've stopped your ears against what the whole of Rome's been begging for. You've never let anybody whisper to you in private, no, not even friends who thought that they were sure of you.
+> Coriolanus: This last old man, that I've sent back to Rome with a cracked heart, loved me more than a father could. No, really, he treated me like a god. Sending him was their last hope. For the sake of his old love, though I looked sour at him, I've offered them the first terms again. They said no to them before, and they can't say yes now. It was only as a favor to him, because he thought that he could do more. I've given in a very little. From now on I won't listen to any more messengers, or any more begging, from the state, or from my own friends. Ha! What's that shouting? (Shouting, off.) Am I going to be tempted to break my oath, right when I've made it? I won't.
+@ 4-9
+> Virgilia comes in, and Volumnia, who's leading young Marcius by the hand, and Valeria, and servants. They're all dressed in black.
+> Coriolanus: My wife's coming first. Then the honored body that this body of mine was made in, and holding her hand is her own blood's grandchild. But out, love! Every tie, and every right of nature, break! Let it be good to be stubborn. What's that curtsy worth? Or those dove's eyes, that could make a god break his word? I'm melting, and I'm not made of stronger clay than other people. My mother's bowing, as if the mountain of the gods nodded to a molehill, and begged. And my little boy's got a look on his face, asking me, and great nature shouts at me, "Don't say no." Let the Volsces plow up Rome, and rake over Italy. I'll never be such a baby goose that I do what I feel like. I'll stand here as if a man could make himself, and had no other family.
+> Virgilia: My lord and husband!
+> Coriolanus: These eyes aren't the same ones that I had in Rome.
+> Virgilia: Being so sad has changed how we look, and that makes you think so.
+> Coriolanus: Like a bad actor, now I've forgotten my part, and I've lost my lines, and I'm completely shamed. You best part of me, forgive me for being so cruel, but don't say, because of that, "Forgive our Romans." Oh, a kiss as long as I've been away, and as sweet as my revenge! Now, by the jealous queen of heaven, I took that kiss with me from you, dear, and my faithful lips have kept themselves pure ever since. You gods! I'm chattering, and I haven't greeted the noblest mother in the world. Sink into the earth, my knee, (he kneels) and show that you've got a deeper duty than ordinary sons.
+@ 10-17
+> Volumnia: Oh, stand up, and be blessed! And I'll kneel in front of you, with nothing softer than the stones for a cushion, and I'll show my duty the wrong way around, as if we'd been wrong all this time about who's the child, and who's the parent. (She kneels.)
+> Coriolanus: What's this? You're on your knees to me? To the son that you taught? Then let the pebbles on the hungry beach flick up at the stars. Let the wild winds knock the tall cedar trees against the fiery sun, and murder what's impossible, and make what can't be into something easy.
+> Volumnia: You're my soldier. I helped to shape you. Do you know this lady?
+> Coriolanus: Publicola's noble sister, the moon of Rome, as pure as the icicle that the frost makes out of the cleanest snow, and that hangs on Diana's temple. Dear Valeria!
+> Volumnia: Here's a poor little copy of you. When time's filled it out, it may look just like you.
+> Coriolanus: May the god of soldiers, and great Jove agrees, fill your thoughts with nobleness, so that nobody can ever hurt you with shame, and may you stand up in the wars like a great lighthouse, against every storm, and save the men who look to you!
+> Volumnia: Kneel, sir.
+> Coriolanus: That's my brave boy!
+@ 18-21
+> Volumnia: He, and your wife, and this lady, and I, we've all got something to ask you.
+> Coriolanus: I beg you, stop. Or if you want to ask, remember this first. If it's a thing that I've sworn not to give you, you mustn't think that I'm saying no to you. Don't tell me to send away my soldiers, or make terms again with Rome's workmen. Don't tell me that I look unnatural. Don't try to cool down my anger, and my revenge, with your cold reasons.
+> Volumnia: Oh, no more, no more! You've said that you won't give us anything, because we've got nothing to ask for except what you've already said no to. But we'll ask, so that if we don't get it, the blame can be on you for being so hard. So listen to us.
+> Coriolanus: Aufidius, and you Volsces, listen. Because we won't hear anything from Rome in private. What do you want to ask?
+@ 22:0-22:17
+> Volumnia: If we stayed silent, and didn't speak, our clothes, and how thin we are, would tell you what kind of life we've had since you were sent away. Think for yourself, how much unhappier we are, coming here, than any other women alive. The sight of you ought to make our eyes run with joy, and our hearts dance and be comforted. But it makes them cry, and shake with fear and sadness. It's making your mother, and your wife, and your child watch their son, and husband, and father tearing out his country's guts. And your hate's deadliest of all to poor us. You're keeping us from praying to the gods, and that's a comfort that everybody's got except us. Because how can we, oh dear, how can we pray for our country, like we ought to, and for you to win, like we ought to too? Oh, we've either got to lose our country, that brought us up, or lose you, who are our comfort in it.
+@ 22:18-22:31
+> Volumnia: Whichever side wins, and even if we got our wish, it'll be a disaster for us. Because either you'll be led through our streets in handcuffs, like a foreign traitor, or else you'll walk over the ruins of your country, a winner, and get the prize for bravely shedding your wife's and children's blood. As for me, son, I'm not going to wait and see how these wars turn out. If I can't talk you into being kind to both sides, and not trying to destroy one of them, then you won't march to attack your country without treading (believe me, you won't) on the body of your mother, that brought you into this world.
+@ 23-25
+> Virgilia: Yes, and on mine, that gave you this boy, to keep your name alive.
+> Young Marcius: He won't tread on me. I'll run away till I'm bigger, but then I'll fight.
+> Coriolanus: If you don't want to go soft like a woman, you mustn't look at a child's face, or a woman's. I've been sitting here too long. (He gets up.)
+@ 26:0-26:22
+> Volumnia: No, don't leave us like this. If we were asking you to save the Romans, and that meant destroying the Volsces that you're serving, you could blame us for poisoning your honor. No. What we're asking is for you to bring them together. Then the Volsces can say, "We showed them this mercy," and the Romans can say, "We were given it." And everybody on both sides will cheer you, and shout, "Bless you for making this peace!" You know, great son, that nobody's sure how a war's going to end. But this is sure. If you conquer Rome, all that you'll get out of it is a name that people will curse every time they say it. And the history books will say, "The man was noble, but he wiped it out with the last thing that he did. He destroyed his country, and people will always hate his name." Speak to me, son. You've always wanted the finest kind of honor, and to be like the gods. They tear the wide cheeks of the air with thunder, but they only load their lightning with enough to split an oak tree. Why don't you speak?
+@ 26:23-26:51
+> Volumnia: Do you think it's honorable for a noble man to go on remembering what was done to him? Daughter, you speak. He doesn't care about you crying. You speak, boy. Maybe being a child will move him more than our reasons can. There's no man in the world who owes his mother more, but he lets me chatter here like somebody locked in the stocks. You've never in your life done anything nice for your dear mother. And she, poor hen, never wanted any more chicks, and she's clucked you off to the wars, and safely home again, loaded with honor. Say that what I'm asking isn't fair, and kick me out. But if it is fair, then you aren't honest, and the gods will punish you for keeping back from me the duty that a mother ought to have. He's turning away. Down, ladies. Let's shame him with our knees. His last name, Coriolanus, has got more pride in it than pity for our prayers. Down. That's it. This is the last time. And so we'll go home to Rome, and die with our neighbors. No, look at us! This boy can't say what he wants, but he's kneeling, and holding up his hands to keep us company, and he's got a better reason for you to say yes than you've got for saying no. Come on, let's go. This man had a Volscian for a mother. His wife's in Corioli, and it's only by chance that his child looks like him. But tell us that we can go. I'll be quiet till our city's on fire, and then I'll say a little. (He takes her by the hand, and he's silent.)
+@ 27-31
+> Coriolanus: Oh, Mother, Mother! What have you done? Look, the heavens are opening, and the gods are looking down, and they're laughing at this unnatural scene. Oh, my mother, Mother! Oh! You've won a happy victory for Rome. But as for your son, believe it, oh, believe it, you've beaten him in a way that's very dangerous to him, if it doesn't kill him. But let it come. Aufidius, I can't fight the war that I promised, but I'll make a good peace. Now, good Aufidius, if you were me, would you have listened to your mother any less? Or given her any less, Aufidius?
+> Aufidius: It moved me.
+> Coriolanus: I dare swear that it did. And, sir, it isn't a little thing to make my eyes sweat with pity. But, good sir, tell me what kind of peace you want to make. As for me, I won't go to Rome. I'll go back with you. And please, stand by me in this. Oh, Mother! Wife!
+> Aufidius: (To himself) I'm glad that you've set your mercy and your honor against each other. I'll use it to get my old luck back. (The ladies make signs to Coriolanus.)
+> Coriolanus: Yes, in a minute. (To Volumnia, Virgilia, and the others) But we'll have a drink together. And you'll take back something better than words to prove it. We'll have it all signed and sealed, on the same terms. Come on, come in with us. Ladies, you deserve to have a temple built for you. All the swords in Italy, and all her friends' armies, couldn't have made this peace. (They go.)
+== 5.4
+WHERE|d|Rome. A public place.
+WHO|Menenius and Sicinius, waiting.
+WANT|They're waiting to find out if they're going to die.
+BEFORE|They don't know yet what his mother's done.
+@ 0-7
+> Menenius and Sicinius come in.
+> Menenius: Do you see that corner of the Capitol over there, that cornerstone?
+> Sicinius: Why, what about it?
+> Menenius: If you can push it out with your little finger, then there's some hope that the ladies of Rome, and his mother most of all, can win him over. But I tell you, there's no hope of it. Our throats have been sentenced, and they're waiting to be cut.
+> Sicinius: Is it possible that a man can change what he's like in such a short time?
+> Menenius: There's a difference between a grub and a butterfly, but your butterfly was a grub once. This Marcius has grown from a man into a dragon. He's got wings. He's more than a crawling thing.
+> Sicinius: He loved his mother dearly.
+> Menenius: He loved me too. And he doesn't remember his mother now any more than an eight-year-old horse does. The sour look on his face would turn ripe grapes. When he walks, he moves like a war machine, and the ground shrinks from under his feet. He can pierce armor with his eye. He talks like a funeral bell, and when he goes "hm" it's like cannons. He sits in his chair as if he was a statue of Alexander the Great. When he orders something, it's done as soon as he's ordered it. The only things that he's short of, to be a god, are living for ever, and a heaven to have his throne in.
+@ 8-15
+> Sicinius: Yes, and mercy, if you're describing him right.
+> Menenius: I'm painting him the way he is. Just see what mercy his mother brings back from him. There's no more mercy in him than there's milk in a male tiger. Our poor city's going to find that out. And it's all because of you.
+> Sicinius: The gods be good to us!
+> Menenius: No, this time the gods won't be good to us. When we banished him, we didn't respect them, and now that he's coming back to break our necks, they don't respect us.
+> A messenger comes in.
+> Messenger: Sir, if you want to save your life, run to your house. The people have got hold of the other tribune, and they're dragging him up and down, and they're all swearing that if the Roman ladies don't bring good news home, they'll kill him an inch at a time.
+> A second messenger comes in.
+> Sicinius: What's the news?
+@ 16-24
+> Second Messenger: Good news, good news! The ladies have won him over. The Volscians have moved out, and Marcius has gone. Rome's never seen a happier day, no, not even when we threw out the Tarquins.
+> Sicinius: Friend, are you certain that this is true? Is it really certain?
+> Second Messenger: As certain as I know that the sun's made of fire. Where have you been hiding, that you're in any doubt about it? The tide with the wind behind it never rushed so fast through an arch as the people did through the gates, when they'd been cheered up. Why, listen! (Trumpets, pipes and drums, all together.) The trumpets, and trombones, and harps, and flutes, and little drums, and cymbals, and the Romans shouting, are making the sun dance. Listen! (Shouting, off.)
+> Menenius: This is good news. I'll go and meet the ladies. This Volumnia's worth a whole city full of consuls, and senators, and lords, and a sea and a land full of tribunes like you. You've done some good praying today. This morning I wouldn't have given a penny for ten thousand of your throats. Listen to how happy they are! (There's still music, and shouting.)
+> Sicinius: First, the gods bless you for your news. And next, thank you.
+> Second Messenger: Sir, we've all got a big reason to say a big thank you.
+> Sicinius: Are they near the city?
+> Second Messenger: They're just about to come in.
+> Sicinius: We'll meet them, and help everybody to be happy. (They go.)
+== 5.5
+WHERE|d|The same. A street near the gate.
+WHO|The ladies, and all of Rome.
+WANT|They want to say thank you.
+BEFORE|The army's gone home, and Rome's safe.
+@ 0-2
+> Two senators come in with Volumnia, Virgilia, Valeria and others, and cross the stage. Lords and others are following them.
+> First Senator: Look, here's the woman who's saved us, the life of Rome! Call all your tribes together, and praise the gods, and light bonfires. Throw flowers in front of them. Shout louder than you did when you banished Marcius. Call him back by welcoming his mother. Shout "Welcome, ladies, welcome!"
+> All: Welcome, ladies, welcome! (Drums and trumpets. They go.)
+== 5.6
+WHERE|d|Antium. A public place.
+WHO|Aufidius, and some men who are in it with him. Then the lords of the city. Then Coriolanus.
+WANT|Aufidius has got the excuse that he wanted.
+BEFORE|Coriolanus is coming back, to tell the Volsces about the peace.
+@ 0-5
+> Tullus Aufidius comes in, with servants.
+> Aufidius: Go and tell the lords of the city that I'm here. Give them this paper. When they've read it, ask them to come to the market place. I'll swear to them there, where the people can hear too, that it's true. The man that I'm accusing has come in through the city gates by now, and he means to stand up in front of the people, and he's hoping to clear himself with words. Hurry up. (The servants go.)
+> Three or four plotters come in, who are on Aufidius's side.
+> Aufidius: You're very welcome!
+> First Conspirator: How's our general?
+> Aufidius: Just like a man who's been poisoned by what he gave to a beggar, and killed by his own kindness.
+@ 6-12
+> Second Conspirator: Most noble sir, if you still mean to do what you wanted us to help with, we'll get you out of this great danger.
+> Aufidius: Sir, I can't say. We've got to go by how we find the people.
+> Third Conspirator: The people won't be sure while there's a quarrel between you. But when one of you falls, the other one gets everything.
+> Aufidius: I know it. And my excuse for hitting out at him will look good. I brought him up in the world, and I pawned my honor that he'd be true. And when he'd gotten so high, he watered his new plants with flattery, and stole my friends that way. And to do it, he bent his own nature. Nobody had ever known him to be anything but rough, and stubborn, and free.
+> Third Conspirator: Sir, he was so stiff, when he stood for consul, and he lost it because he wouldn't bend...
+> Aufidius: I was going to talk about that. He was banished for it, and he came to my fireplace, and offered his throat to my knife. I took him in. I made him my partner. I let him have everything that he wanted. No, I let him choose my best and freshest men out of my own troops, to do what he'd planned. I helped him with his plans myself. I helped to cut the corn, and he took the whole harvest of fame. And I was even proud of doing myself that wrong. Till at last I looked like his servant, and not his partner, and he paid me with looks, as if I was a hired soldier.
+> First Conspirator: He did, my lord. The army was amazed at it. And in the end, when he'd as good as won Rome, and we were looking forward to treasure as well as glory...
+@ 13-20
+> Aufidius: That was it. That's what I'll use all my muscles against him for. For a few drops of women's tears, and they're as cheap as lies, he sold the blood and the hard work of our great war. So he's going to die, and I'll be new again when he falls. But listen! (Drums and trumpets, and the people shouting loudly.)
+> First Conspirator: You came into the town where you were born like a mailman, and nobody welcomed you home. But he comes back, and the air's splitting with the noise.
+> Second Conspirator: And patient fools, whose children he's killed, are tearing their filthy throats to give him glory.
+> Third Conspirator: So, take your chance. Before he can explain himself, or move the people with what he wants to say, let him feel your sword, and we'll back you up. When he's stretched out, you can tell his story your way, and that'll bury his reasons along with his body.
+> Aufidius: Don't say any more. Here come the lords.
+> The lords of the city come in.
+> All the Lords: You're very welcome home.
+> Aufidius: I haven't earned it. But, good lords, have you read carefully what I wrote to you?
+@ 21-29
+> Lords: We have.
+> First Lord: And we're sad to hear it. Whatever he did wrong before this last thing, I think that he might've gotten off with an easy fine. But to stop where he ought to have started, and give away what we raised an army to get, and pay us back with nothing but our own expenses, and make a deal where they were giving in, there's no excuse for that.
+> Aufidius: He's coming. You'll hear him.
+> Coriolanus comes in, marching, with a drum and flags. The ordinary people are with him.
+> Coriolanus: Greetings, lords! I've come back as your soldier. I haven't caught any more love for my country than I had when I went away from here, and I'm still under your great command. You ought to know that I've done well in what I tried, and I've led your war, by a bloody road, right up to the gates of Rome. The things that we've won and brought home are worth more than the cost of the war by a good third. We've made peace, and it's as much of an honor for Antium as it's a shame for Rome. And here I'm handing you what we've agreed on, signed by the consuls and lords, and with the senate's seal on it.
+> Aufidius: Don't read it, noble lords. Just tell the traitor that he's abused your power in the worst possible way.
+> Coriolanus: Traitor! What's this?
+> Aufidius: Yes, traitor, Marcius!
+> Coriolanus: Marcius!
+@ 30-36
+> Aufidius: Yes, Marcius, Caius Marcius. Do you think that I'll honor you with that robbery, that name you stole, Coriolanus, in Corioli? You lords, and heads of the state, he's falsely betrayed your business, and for a few salty drops he's given up your city, Rome (I say "your city"), to his wife and his mother. He broke his oath, and what he'd decided on, like a twist of rotten silk. He never asked for a council of war. When his nurse cried, he whined and roared away your victory, so that even the servant boys blushed for him, and brave men looked at each other and wondered.
+> Coriolanus: Do you hear this, god of war?
+> Aufidius: Don't name the god, you boy full of tears!
+> Coriolanus: Ha!
+> Aufidius: That's all.
+> Coriolanus: You liar beyond measuring, you've made my heart too big for my chest. Boy! Oh, you slave! Forgive me, lords, it's the first time that I've ever been made to shout at somebody. When you judge this, my serious lords, you'll have to call this dog a liar. And he knows it himself. He's got my stripes printed on him, and he'll carry my beating to his grave. He'll join in, and push the lie back down his own throat.
+> First Lord: Quiet, both of you, and listen to me.
+@ 37-45
+> Coriolanus: Cut me to pieces, Volsces. Men and boys, stain all your blades on me. Boy! You lying dog! If you've written your history books truly, then it's in there, that I fluttered your Volscians in Corioli like an eagle in a pigeon house. I did it alone. Boy!
+> Aufidius: Why, noble lords, will you let this unholy show-off remind you, right in front of your own eyes and ears, of his blind luck, that was your shame?
+> All Conspirators: Let him die for it.
+> All the People: "Tear him to pieces." "Do it now." "He killed my son." "My daughter." "He killed my cousin Marcus." "He killed my father."
+> Second Lord: Quiet, there! No violence. Quiet! The man's noble, and he's famous all around this earth. The last thing that he did to us will be judged properly. Stop, Aufidius, and don't disturb the peace.
+> Coriolanus: Oh, I wish that I had him, and six Aufidiuses, or more, his whole tribe, so that I could use my sword the lawful way!
+> Aufidius: You rude villain!
+> All Conspirators: Kill, kill, kill, kill, kill him! (The plotters pull out their swords, and kill Coriolanus. Aufidius stands on his body.)
+> Lords: Stop, stop, stop, stop!
+@ 46-53
+> Aufidius: My noble masters, let me speak.
+> First Lord: Oh, Tullus...
+> Second Lord: You've done something that'll make courage itself cry.
+> Third Lord: Don't tread on him. All of you, be quiet. Put away your swords.
+> Aufidius: My lords, you can't understand it while everybody's in this rage, that he started. But when you know what great danger you were in while he was alive, you'll be glad that he's been cut down like this. If your honors would call me to your senate, I'll show you that I'm your loyal servant, or else I'll take your heaviest punishment.
+> First Lord: Carry his body away from here, and be sad for him. Let people honor him as the noblest dead man that a herald ever followed to his grave.
+> Second Lord: He was so impatient himself that it takes away a lot of the blame from Aufidius. Let's make the best of it.
+> Aufidius: My anger's gone, and I'm struck with sadness. Lift him up. Help me, three of the most important soldiers. I'll be one of them. Beat the drum, and make it sound sad. Let the points of your spears drag along the ground. Though he's made plenty of widows in this city, and taken away plenty of children, and they're still crying over it now, people are going to remember him nobly. Help me. (They go, carrying Coriolanus's body. A funeral march is played.)

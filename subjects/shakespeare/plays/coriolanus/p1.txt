@@ -1,0 +1,368 @@
+== 1.1
+WHERE|d|Rome. A street.
+WHO|A crowd of hungry people, with sticks and clubs. Then Menenius, an old lord. Then Marcius, a soldier.
+WANT|The people want food. They say that the rich are hiding it.
+BEFORE|There isn't enough corn, and people are starving.
+@ 0-8
+> A crowd of angry citizens comes in, with sticks, clubs, and other weapons.
+> First Citizen: Before we go any further, listen to me.
+> All: Speak, speak.
+> First Citizen: You've all made up your minds that you'd rather die than starve?
+> All: We have, we have.
+> First Citizen: First, you know that Caius Marcius is the worst enemy that the people have got.
+> All: We know it, we know it.
+> First Citizen: Let's kill him, and then we'll have corn at our own price. Are we agreed?
+> All: No more talking about it. Let's do it. Come on, come on!
+@ 9-13
+> Second Citizen: One word, good citizens.
+> First Citizen: They call us poor citizens, and they call the lords good ones. What the people in charge stuff themselves with would save us. If they'd only give us what's left over, while it was still fit to eat, we might think that they were helping us because they were kind. But they think that we cost too much. We're so thin, and so miserable to look at, that we're like a list that shows them how much they've got. Our suffering's a profit to them. Let's take revenge for this with our pitchforks, before we get as thin as rakes. The gods know that I say this because I'm hungry for bread, and not because I'm thirsty for revenge.
+> Second Citizen: Would you go for Caius Marcius most of all?
+> All: Him first. He's a real dog to the ordinary people.
+> Second Citizen: Have you thought about what he's done for his country?
+@ 14-20
+> First Citizen: Very well, and I'd be happy to say good things about him for it, except that he pays himself for it, by being proud.
+> Second Citizen: No, come on, don't be spiteful.
+> First Citizen: I'm telling you, all the famous things that he's done, he did for that. Soft-hearted people may be happy to say that it was for his country. But he did it to please his mother, and partly to be proud. And he is proud, right up to the top of his courage.
+> Second Citizen: You're blaming him for something in his nature that he can't help. You can't ever say that he's greedy.
+> First Citizen: If I can't, I still won't run out of things to say. He's got more than enough faults. You'd get tired before you got to the end of the list. (Shouting, off.) What's that shouting? The other side of the city's up. Why are we standing here chattering? To the Capitol!
+> All: Come on, come on.
+> First Citizen: Wait! Who's this coming?
+@ 21-28
+> Menenius Agrippa comes in.
+> Second Citizen: Good Menenius Agrippa. He's always loved the people.
+> First Citizen: He's honest enough. I wish that all the rest were like him!
+> Menenius: What are you doing, my countrymen? Where are you going, with bats and clubs? What's the matter? Tell me, please.
+> First Citizen: The senate knows what our business is. They've had some idea for the last two weeks of what we mean to do, and now we'll show them by doing it. They say that poor people who ask for things have got strong breath. They'll find out that we've got strong arms too.
+> Menenius: Why, sirs, my good friends, my honest neighbors, are you going to ruin yourselves?
+> First Citizen: We can't, sir. We're ruined already.
+> Menenius: I'm telling you, friends, the lords care for you most kindly. You're in need, and you're suffering in this famine. But you might as well hit the sky with your sticks as lift them against the Roman state. It'll keep on going its own way, and it'll break ten thousand chains that are stronger than anything you could ever put in front of it. As for the famine, it's the gods that made it, not the lords, and it's your knees that'll help you with them, not your weapons. Oh, dear, your troubles are carrying you off to a place where there are more of them. And you're telling lies about the men who steer the state. They care for you like fathers, and you curse them like enemies.
+@ 29-32
+> First Citizen: Care for us! Oh, yes, sure! They've never cared for us yet. They let us starve, and their storehouses are crammed with grain. They make laws about lending money, to help the money-lenders. Every day they get rid of some good law that was made against the rich, and every day they make sharper ones, to chain up the poor and hold them down. If the wars don't eat us up, they will. And that's all the love that they've got for us.
+> Menenius: Either you've got to admit that you're being terribly spiteful, or people will call you fools. I'll tell you a nice story. Maybe you've heard it. But since it suits me, I'll risk making it a bit staler.
+> First Citizen: Well, I'll listen to it, sir. But you mustn't think that you can put us off, when we've been treated like this, with a story. But go ahead, if you like.
+> Menenius: There was a time when all the parts of the body rebelled against the belly, and this is what they said was wrong with it. That it just sat in the middle of the body like a big hole, lazy, and doing nothing, always putting away the food, and never doing any work like the rest of them. The other parts did the seeing, and hearing, and planning, and teaching, and walking, and feeling, and they all did their share, and looked after what the whole body needed and wanted. The belly answered...
+@ 33-41
+> First Citizen: Well, sir, what did the belly answer?
+> Menenius: Sir, I'll tell you. With a kind of smile, that didn't come from the lungs, but just like this (because, look, I can make the belly smile, as well as speak), it teased them back, those grumbling parts, the rebels who were jealous of what it got. Just like you hate our senators because they aren't like you.
+> First Citizen: Your belly's answer? What! The head, that wears the crown like a king, the watchful eye, the heart, that gives advice, the arm, our soldier, the leg, our horse, the tongue, our trumpet player, and all the other tools and little helpers in this body of ours, if they...
+> Menenius: What then? My word, this fellow can talk! What then? What then?
+> First Citizen: Should be held back by the greedy belly, that's the body's drain...
+> Menenius: Well, what then?
+> First Citizen: If those workers complained, what could the belly answer?
+> Menenius: I'll tell you. If you'll give me a little patience for a while, and a little's all you've got, you'll hear the belly's answer.
+> First Citizen: You're taking your time about it.
+@ 42-48
+> Menenius: Now mark this, good friend. Your solemn belly took its time. It wasn't in a hurry, like the ones who were blaming it, and it answered like this. "It's true, my friends, who are all one body with me," it said, "that I get all the food that you live on first. And that's right, because I'm the storehouse and the workshop of the whole body. But, if you'll remember, I send it out through the rivers of your blood, right to the heart, that's the court, and to the brain, that's the throne. And through all the winding ways and rooms of a man, the strongest muscles, and the little small veins, get from me the natural supply that they live on. And though all of you at once, my good friends..." It's the belly saying this, mark me...
+> First Citizen: Yes, sir. Well, well.
+> Menenius: "...though you can't all see at once what I hand out to each of you, I can still show you my accounts, and they'll say that everybody gets the flour from me, and only leaves me the husks." What do you say to that?
+> First Citizen: It was an answer. How does it fit us?
+> Menenius: The senators of Rome are this good belly, and you're the rebellious parts. Because if you look at their plans, and all the trouble they take, and if you take things in properly, about what's good for everybody, you'll find that every public good that you get comes from them to you, and none of it comes from yourselves. What do you think, you, the big toe of this meeting?
+> First Citizen: I'm the big toe! Why the big toe?
+> Menenius: Because you're one of the lowest, commonest, poorest men in this very wise rebellion, and you're out in front. You worthless dog, you're in the worst shape to run, and you lead the pack to get something out of it. But get your stiff bats and clubs ready. Rome and her rats are just about to fight, and one side's got to get hurt.
+@ 49-53
+> Caius Marcius comes in.
+> Menenius: Hello, noble Marcius!
+> Marcius: Thanks. What's the matter, you quarrelsome rascals? You keep on scratching the poor itch of your opinions, till you've made yourselves into scabs.
+> First Citizen: We always get a kind word from you.
+> Marcius: Anybody who gives you kind words is a flatterer, and that's lower than disgusting. What do you want, you dogs? You don't like peace, and you don't like war. One of them frightens you, and the other one makes you cocky. If somebody trusts you, then when he ought to find that you're lions, he finds that you're rabbits. When you ought to be foxes, you're geese. You're no more reliable than a hot coal on ice, or a hailstone in the sun. What you're good at is making a hero of a man who's been punished for a crime, and cursing the justice that did it. Whoever deserves to be great deserves to be hated by you. The things that you like are like the things that a sick man wants to eat. He wants most of all what'll make him worse. Anybody who depends on you liking him is swimming with fins made of lead, and chopping down oak trees with grass. Hang you! Trust you? You change your mind every minute, and you call a man noble when you hated him just now, and you call a man filthy when he was your hero. What's the matter? Why are you shouting in all these different parts of the city against the noble senate? It's them, under the gods, who keep you in order, or else you'd eat each other. (To Menenius) What do they want?
+@ 54-57
+> Menenius: Corn at their own price. They say that the city's got plenty of it.
+> Marcius: Hang them! They say! They sit by the fire, and think that they know what goes on in the Capitol. Who's likely to go up in the world, who's doing well, and who's going down. They take sides, and they tell people about marriages that they've made up, and they make one lot strong, and push the ones they don't like down under their patched shoes. They say there's enough grain! If the nobles would put away their pity, and let me use my sword, I'd make a heap of thousands of these slaves, cut in quarters, as high as I could throw my spear.
+> Menenius: No, these ones are nearly talked around already. They haven't got much sense at all, but they're very great cowards. But tell me, please, what does the other crowd say?
+> Marcius: They've broken up. Hang them! They said that they were hungry, and they sighed out proverbs. That hunger breaks stone walls, that even dogs have to eat, that food was made for mouths, that the gods didn't send corn just for rich men. They let out their complaints in scraps like that. And they got an answer, and they were given what they were asking for, and it's a strange thing. It'll break the nobles' hearts, and make bold power look pale. And they threw up their hats as if they wanted to hang them on the horns of the moon, and tried to see who could shout the loudest.
+@ 58-66
+> Menenius: What have they been given?
+> Marcius: Five tribunes, to stand up for their vulgar wisdom, and they get to pick them themselves. One's Junius Brutus, there's Sicinius Velutus, and I don't know who... By God's death! The mob would've had to pull the roofs off the city before they'd have gotten that from me. In time it'll get the better of the people in charge, and give the rebels bigger things to fight about.
+> Menenius: This is strange.
+> Marcius: Go on, get home, you leftovers!
+> A messenger comes in, in a hurry.
+> Messenger: Where's Caius Marcius?
+> Marcius: Here. What's the matter?
+> Messenger: The news is, sir, that the Volsces have got an army up.
+> Marcius: I'm glad to hear it. Then we'll have a way to get rid of our moldy leftovers. Look, here are our best old men.
+@ 67-76
+> Cominius, Titus Lartius and other senators come in, and Junius Brutus and Sicinius Velutus.
+> First Senator: Marcius, what you told us lately is true. The Volsces have got an army up.
+> Marcius: They've got a leader, Tullus Aufidius, who'll give you some trouble. It's a sin, but I envy him for being so noble. And if I was anybody except what I am, he's the only one that I'd wish to be.
+> Cominius: You've fought each other.
+> Marcius: If half the world was fighting the other half, and he was on my side, I'd change sides, just to make war on him. He's a lion that I'm proud to hunt.
+> First Senator: Then, good Marcius, go with Cominius to this war.
+> Cominius: You promised before that you would.
+> Marcius: Sir, I did, and I keep my word. Titus Lartius, you'll see me hit out at Tullus's face once more. What, are you stiff? Are you staying out of it?
+> Lartius: No, Caius Marcius. I'll lean on one crutch, and fight with the other one, before I'd stay behind from this job.
+> Menenius: Oh, there's a real Roman!
+@ 77-81
+> First Senator: Come along to the Capitol. I know that our greatest friends are waiting for us there.
+> Lartius: (To Cominius) You go first. (To Marcius) Follow Cominius, and we've got to follow you. You really ought to go before us.
+> Cominius: Noble Marcius!
+> First Senator: (To the citizens) Off to your homes. Go!
+> Marcius: No, let them come along. The Volsces have got lots of corn. Take these rats there, to gnaw at their barns. My honorable rebels, your courage is coming out nicely. Please, follow us. (The citizens creep away. Everybody goes, except Sicinius and Brutus.)
+@ 82-88
+> Sicinius: Was there ever a man as proud as this Marcius?
+> Brutus: There's nobody like him.
+> Sicinius: When we were chosen to be tribunes for the people...
+> Brutus: Did you see his lip, and his eyes?
+> Sicinius: No, but I heard his sneers.
+> Brutus: When he's angry, he'd even make fun of the gods.
+> Sicinius: And laugh at the shy moon.
+@ 89-95
+> Brutus: I hope this war eats him up! He's gotten too proud of being so brave.
+> Sicinius: When somebody like that's excited by winning, he scorns even the shadow that he treads on at noon. But I'm surprised that he's so rude and can still stand to take orders from Cominius.
+> Brutus: What he wants is to be famous, and he already is. And the best way to keep that, or get more of it, is to be just below the top. Because if anything goes wrong, it'll be the general's fault, even if he does everything that a man can do. And then silly people will shout about Marcius, "Oh, if only he'd been in charge!"
+> Sicinius: And besides, if things go well, people think so much of Marcius that they'll rob Cominius of what he's earned.
+> Brutus: Come on. Marcius gets half of all Cominius's honors, though he didn't earn them. And all of Cominius's mistakes will be honors for Marcius, though he really doesn't deserve anything.
+> Sicinius: Let's go, and hear how they're sending them off, and how he's going into this fight, apart from being his usual odd self.
+> Brutus: Let's go along. (They go.)
+== 1.2
+WHERE|b|Corioli. The Senate-house.
+WHO|Tullus Aufidius, the Volsces' general, and their senators.
+WANT|They wanted to catch Rome by surprise.
+BEFORE|They've been getting an army together in secret.
+@ 0-2
+> Tullus Aufidius comes in, with some senators.
+> First Senator: So what you think, Aufidius, is that Rome's found out our plans, and knows what we're doing.
+> Aufidius: Don't you think so? What have we ever thought of in this state that we could actually do, before Rome had found a way around it? It isn't four days since I heard from there. These are the words. I think I've got the letter here. Yes, here it is. (He reads.) "They've called up an army, but nobody knows if it's going east or west. The famine's very bad, and the people are rebelling. And there's a story that Cominius, and Marcius, your old enemy, who's hated worse by Rome than by you, and Titus Lartius, a very brave Roman, these three, are leading this army to wherever it's going. It's most likely that it's going to you. Think about it."
+@ 3-6
+> First Senator: Our army's in the field. We never doubted that Rome was ready to fight us back.
+> Aufidius: And you didn't think that it was silly to keep your big plans covered up till they just had to be seen. But while they were still hatching, it seems, Rome saw them. Now that they've been found out, we won't get as much as we were aiming at. We were going to take a lot of towns almost before Rome knew that we were on our feet.
+> Second Senator: Noble Aufidius, take your orders, and hurry to your men. Leave us by ourselves to guard Corioli. If they camp in front of us, bring your army up, to get them to move. But I think you'll find that they haven't gotten ready for us.
+> Aufidius: Oh, don't doubt it. I know this for certain. And what's more, some bits of their army are out already, and they're coming straight here. I'll leave your honors. If we happen to meet Caius Marcius, he and I have sworn that we'll go on fighting till one of us can't any more.
+@ 7-11
+> All: The gods help you!
+> Aufidius: And keep your honors safe!
+> First Senator: Goodbye.
+> Second Senator: Goodbye.
+> All: Goodbye. (They go.)
+== 1.3
+WHERE|a|Rome. A room in Marcius’ house.
+WHO|Volumnia, Marcius's mother, and Virgilia, his wife. Then their friend Valeria.
+WANT|His mother wants him covered in glory. His wife wants him home.
+BEFORE|He's gone to the war.
+@ 0-3
+> Volumnia and Virgilia come in. They sit down on two low stools, and sew.
+> Volumnia: Please, daughter, sing, or show that you're a bit more cheerful. If my son was my husband, I'd be happier that he'd gone away and won some honor than I'd be when he hugged me in bed, when he'd be showing me the most love. When he was still soft and little, and the only son I'd had, when he was so young and good-looking that everybody stared at him, when a king could've begged a mother all day, and she wouldn't have sold him one hour of her boy where she couldn't see him, I thought about how well honor would suit somebody like that. I thought that he'd be no better than a picture, hanging on the wall, if he didn't get up and do something to be famous. So I was happy to let him go and look for danger, where he was likely to find fame. I sent him to a cruel war, and he came back from it with a crown of oak leaves on his head. I tell you, daughter, I didn't jump for joy more when I first heard that he was a boy than I did when I first saw that he'd proved he was a man.
+> Virgilia: But if he'd died in that business, madam? What then?
+> Volumnia: Then his good name would've been my son. That would've been my child. Listen to me, I'm telling you honestly. If I had a dozen sons, and I loved every one of them the same, and none of them less than I love your good Marcius, and mine, I'd rather have eleven of them die nobly for their country than have one of them stay out of the fight, and get fat on pleasure.
+@ 4-9
+> A lady-in-waiting comes in.
+> Gentlewoman: Madam, the Lady Valeria's come to see you.
+> Virgilia: Please let me go to my room.
+> Volumnia: No, you certainly won't. I feel as if I can hear your husband's drum from here, and see him pulling Aufidius down by the hair, and the Volsces running away from him like children from a bear. I feel as if I can see him stamping, like this, and shouting, like this. "Come on, you cowards! You were born in Rome, but your fathers were scared when they made you!" Then he wipes his bloody forehead with his iron glove, and he goes on, like a harvest worker who's got to mow the whole field, or lose his pay.
+> Virgilia: His bloody forehead! Oh, Jupiter, no blood!
+> Volumnia: Get away, you fool! It looks better on a man than gold does on his statue. When Hecuba fed Hector, her breasts didn't look lovelier than Hector's forehead did, when it spat blood at the Greek swords, and scorned them. Tell Valeria that we're ready to welcome her. (The lady-in-waiting goes.)
+@ 10-15
+> Virgilia: Heaven keep my lord safe from cruel Aufidius!
+> Volumnia: He'll beat Aufidius's head down below his knee, and tread on his neck.
+> Valeria comes in, with a servant and a lady-in-waiting.
+> Valeria: My ladies, good day to you both.
+> Volumnia: Sweet madam.
+> Virgilia: I'm glad to see your ladyship.
+@ 16-22
+> Valeria: How are you both? You're obviously stay-at-homes. What are you sewing here? It's a nice pattern, it really is. How's your little son?
+> Virgilia: Thank you, your ladyship. He's well, good madam.
+> Volumnia: He'd rather look at swords, and hear a drum, than look at his teacher.
+> Valeria: On my word, he's his father's son. I swear, he's a very pretty boy. Honestly, I watched him on Wednesday for half an hour. He's got such a determined look. I saw him run after a golden butterfly. And when he caught it, he let it go again, and went after it again, and over and over he went, and up again, and caught it again. And I don't know if it was falling over that made him angry, or what it was, but he clenched his teeth, like this, and tore it. Oh, I tell you, he ripped it to shreds!
+> Volumnia: That's one of his father's moods.
+> Valeria: Yes, really, he's a noble child.
+> Virgilia: He's a rascal, madam.
+@ 23-31
+> Valeria: Come on, put away your sewing. You've got to be a lazy housewife with me this afternoon.
+> Virgilia: No, good madam. I won't go out.
+> Valeria: Not go out!
+> Volumnia: She will, she will.
+> Virgilia: No, really, if you don't mind. I won't go over the doorstep till my lord comes back from the war.
+> Valeria: Oh, come on, there's no sense in shutting yourself up like that. Come on, you've got to visit the good lady who's about to have her baby.
+> Virgilia: I'll wish her a quick recovery, and I'll visit her with my prayers. But I can't go there.
+> Volumnia: Why not, may I ask?
+> Virgilia: It's not to save myself trouble, and it isn't that I don't love her.
+@ 32-38
+> Valeria: You want to be another Penelope. But they say that all the yarn that she spun while Ulysses was away only filled Ithaca with moths. Come on. I wish your cloth could feel like your finger can, and then you might stop pricking it, because you'd be sorry for it. Come on, you're coming with us.
+> Virgilia: No, good madam, forgive me. I really won't go out.
+> Valeria: No, really, come with me, and I'll tell you some excellent news about your husband.
+> Virgilia: Oh, good madam, there can't be any yet.
+> Valeria: Truly, I'm not joking. There was news from him last night.
+> Virgilia: Really, madam?
+> Valeria: Seriously, it's true. I heard a senator say it. It's like this. The Volsces have got an army out, and General Cominius has gone to meet it, with one part of our Roman army. Your lord and Titus Lartius are camped in front of their city, Corioli. They're quite sure that they'll win, and make it a short war. This is true, on my honor. And so, please, come with us.
+@ 39-43
+> Virgilia: Excuse me, good madam. I'll do anything you say, after this.
+> Volumnia: Leave her alone, lady. The way she is now, she'll only spoil our fun.
+> Valeria: Yes, really, I think she would. Goodbye, then. Come on, good sweet lady. Please, Virgilia, throw your gloominess out of the door, and come along with us.
+> Virgilia: No, in one word, madam. I really mustn't. I hope you have lots of fun.
+> Valeria: Well, goodbye, then. (They go.)
+== 1.4
+WHERE|d|Before Corioli.
+WHO|Marcius, Titus Lartius, and their soldiers.
+WANT|They want to take the city.
+BEFORE|Cominius is a mile and a half away, facing the enemy's main army.
+@ 0-11
+> Marcius comes in with Titus Lartius, captains, and soldiers, with a drum and flags. A messenger comes to them.
+> Marcius: There's some news coming. I'll bet you that they've met.
+> Lartius: My horse against yours, they haven't.
+> Marcius: Done.
+> Lartius: Agreed.
+> Marcius: Say, has our general met the enemy?
+> Messenger: They're in sight of each other, but they haven't started yet.
+> Lartius: So the good horse is mine.
+> Marcius: I'll buy him from you.
+> Lartius: No, I won't sell him, and I won't give him away. I'll lend him to you, for fifty years. Call to the town.
+> Marcius: How far off are these armies?
+> Messenger: Less than a mile and a half.
+@ 12-17
+> Marcius: Then we'll hear their trumpets, and they'll hear ours. Now, god of war, please, make us quick at our work, so that we can march away from here with our swords still smoking, and help our friends in the field! Come on, blow the trumpet.
+> They blow a trumpet, for a talk. Two senators come out on the walls, with others.
+> Marcius: Is Tullus Aufidius inside your walls?
+> First Senator: No, and nobody here's afraid of you any more than he is, and that's less than a little. (Drums, far off.) Listen! Our drums are bringing out our young men. We'll break down our own walls, before we let them shut us in like animals. Our gates look shut, but we've only pinned them with straws. They'll open by themselves. (Sounds of fighting, far off.) Listen, far away! There's Aufidius. Hear what he's doing to your army. He's split it in half.
+> Marcius: Oh, they're at it!
+> Lartius: Let their noise teach us. Ladders, here!
+@ 18-21
+> The army of the Volsces comes out.
+> Marcius: They aren't afraid of us. They're coming out of their city. Now put your shields in front of your hearts, and fight with hearts that are tougher than shields. Go forward, brave Titus. They scorn us much more than we thought, and it makes me sweat with anger. Come on, lads. If anybody backs off, I'll think that he's a Volsce, and he'll feel the edge of my sword.
+> There's fighting. The Romans are beaten back to their ditches. Marcius comes back, cursing.
+> Marcius: I hope you catch every disease in the south, you shames of Rome! You herd of... I hope you get boils and sores all over you, so that people hate you before they can even see you, and you give it to each other a mile away, against the wind! You're geese inside, in the shape of men, and how you ran away from slaves that monkeys could beat! Pluto, and hell! All of you are hurt in the back. Your backs are red, and your faces are pale, from running, and shaking with fear! Pull yourselves together, and charge right in, or by the fires of heaven, I'll leave the enemy, and fight against you. Watch out. Come on. If you'll stand firm, we'll beat them back to their wives, like they chased us to our ditches.
+@ 22-31
+> There's more fighting. The Volsces run away, and Marcius chases them to the gates.
+> Marcius: So, now the gates are open. Now show that you're good helpers. Luck's opening them wide for the men who are chasing, not for the men who are running away. Watch me, and do the same. (He goes in through the gates.)
+> First Soldier: That's crazy. Not me.
+> Second Soldier: Nor me. (The gates shut, with Marcius inside.)
+> First Soldier: Look, they've shut him in.
+> All: He's for the cooking pot, I bet you. (The fighting goes on.)
+> Titus Lartius comes back.
+> Lartius: What's happened to Marcius?
+> All: He's dead, sir, there's no doubt about it.
+> First Soldier: He was right at the heels of the ones who were running, and he went in with them. And all of a sudden they slammed their gates. He's all by himself, against the whole city.
+@ 32-35
+> Lartius: Oh, noble man! He's got feelings, and he's braver than his sword, that hasn't got any, and when it bends, he stands up. You've been left behind, Marcius. A perfect ruby as big as you are wouldn't be such a rich jewel. You were just the soldier that Cato would've wanted. It wasn't only that you hit fierce and hard. You had such grim looks, and your voice crashed like thunder, and you made your enemies shake, as if the world had a fever, and was trembling.
+> Marcius comes back, bleeding, with the enemy attacking him.
+> First Soldier: Look, sir.
+> Lartius: Oh, it's Marcius! Let's go and get him out, or stay there with him. (They fight, and they all go into the city.)
+== 1.5
+WHERE|d|Corioli. A street.
+WHO|Some Romans, stealing things. Then Marcius and Lartius.
+WANT|Marcius wants more fighting.
+BEFORE|They've taken the city.
+@ 0-5
+> Some Romans come in, with things that they've stolen.
+> First Roman: I'm going to take this to Rome.
+> Second Roman: And I'm taking this.
+> Third Roman: Damn it! I thought that this was silver. (The fighting's still going on, far off.)
+> Marcius and Titus Lartius come in, with a trumpet player.
+> Marcius: Look at these men on the move. Their time's worth a cracked penny to them! Cushions, lead spoons, scraps of iron that are worth nothing, clothes so bad that the hangman would bury them with the people who wore them. These filthy slaves are packing up before the fight's finished. Down with them! And listen, what a noise the general's making! Go to him! There's the man that my soul hates, Aufidius, cutting into our Romans. So, brave Titus, take as many men as you need to hold the city, and I'll hurry with the ones who've got the spirit for it, and help Cominius.
+@ 6-10
+> Lartius: Good sir, you're bleeding. You've worked too hard to go back for a second helping of fighting.
+> Marcius: Sir, don't praise me. My work hasn't warmed me up yet. Goodbye. Losing this blood's more like medicine to me than dangerous. This is how I'll look when Aufidius sees me, and I'll fight.
+> Lartius: Now I hope that the beautiful goddess, Fortune, falls deep in love with you, and that her strong spells turn away your enemies' swords! Bold gentleman, let good luck be your servant!
+> Marcius: And your friend, as much as she is to the people that she puts at the top! So, goodbye.
+> Lartius: You splendid Marcius! (Marcius goes.) Go and blow your trumpet in the market place. Call all the officers of the town there, and we'll tell them what we want. Off you go! (They go.)
+== 1.6
+WHERE|d|Near the camp of Cominius.
+WHO|Cominius, and his tired soldiers. Then Marcius.
+WANT|Marcius wants to get at Aufidius.
+BEFORE|Cominius has had to pull back for a while.
+@ 0-3
+> Cominius comes in, as if he's backing off, with soldiers.
+> Cominius: Get your breath, my friends. You fought well. We've come away like Romans. We weren't silly when we stood, and we weren't cowards when we pulled back. Believe me, sirs, they'll charge us again. While we've been fighting, we've heard our friends charging, now and then, when the wind carried it. You Roman gods! Let them win, like we want to win ourselves, so that both our armies meet with smiling faces, and give you a sacrifice to say thank you.
+> A messenger comes in.
+> Cominius: What's your news?
+@ 4-8
+> Messenger: The people of Corioli came out, and fought with Lartius and Marcius. I saw our side chased back to their ditches, and then I came away.
+> Cominius: It may be true, but I don't think that it's good. How long ago was that?
+> Messenger: More than an hour, my lord.
+> Cominius: It isn't even a mile. We heard their drums just now. How could you waste an hour on a mile, and bring your news so late?
+> Messenger: Volscian spies chased me, and I had to go three or four miles around. Or else, sir, I'd have brought my report half an hour ago.
+@ 9-15
+> Cominius: Who's that over there, who looks as if he's been skinned? Oh, gods! He's got the look of Marcius, and I've seen him like this before.
+> Marcius: (Off) Have I come too late?
+> Cominius: A shepherd knows thunder from a little drum. And I know the sound of Marcius's voice from any ordinary man's, just as well.
+> Marcius comes in.
+> Marcius: Have I come too late?
+> Cominius: Yes, if that isn't other people's blood that you're wearing, and it's your own.
+> Marcius: Oh, let me hug you, with arms as strong as when I was courting, and a heart as happy as when our wedding day was over, and the candles were lighting us to bed!
+@ 16-19
+> Cominius: You flower of soldiers, how's Titus Lartius?
+> Marcius: Like a man who's busy giving orders. He's sentencing some people to death, and some to be sent away. He's taking money for one, and letting one off, and threatening another. He's holding Corioli in the name of Rome, like a crawling greyhound on a lead, that he can let go whenever he likes.
+> Cominius: Where's that slave who told me that they'd beaten you back to your ditches? Where is he? Call him here.
+> Marcius: Leave him alone. He told you the truth. But as for our gentlemen, the ordinary soldiers... damn it! And they get tribunes!... no mouse ever ran from a cat like they ran from rascals who were worse than they are.
+@ 20-26
+> Cominius: But how did you win?
+> Marcius: Is there time to tell you? I don't think so. Where's the enemy? Have you won the field? If you haven't, why have you stopped before you have?
+> Cominius: Marcius, we were fighting where they had the better of us, and we pulled back so that we could win.
+> Marcius: How are they lined up? Do you know which side they've put their best men on?
+> Cominius: I'd guess, Marcius, that the men in front are the ones from Antium. They trust them the most. And Aufidius is in charge of them. He's the heart of all their hopes.
+> Marcius: I beg you, by all the battles that we've fought in, and by the blood that we've shed together, and by our promises to stay friends, put me straight up against Aufidius, and his men from Antium. And don't let this moment go by. Let's fill the air with swords and spears, and try our luck this very hour.
+> Cominius: I wish that you could be taken to a nice warm bath, and have ointment put on you. But I never dare to say no to you. Choose whichever men can help you best.
+@ 27:0-27:9
+> Marcius: The best ones are the ones who most want to. If there's anybody here (and it'd be a sin to doubt it) who likes this red paint that you see smeared on me, if there's anybody who's less afraid for himself than of what people will say about him, if anybody thinks that a brave death's better than a bad life, and that his country's dearer than he is, then let him, just him, or as many as think so, wave like this, to show how he feels, and follow Marcius. (They all shout, and wave their swords, and lift him up in their arms, and throw up their hats.)
+@ 27:10-28:*
+> Marcius: Oh, just me! Are you making me your sword? If this isn't only a show, which of you isn't worth four Volsces? There's not one of you who can't hold up a shield as hard as his, against great Aufidius. I thank you all, but I've got to pick out some of you. The rest will do the work in some other fight, whenever we need them. Please, march, and four of you can quickly choose my troop for me, the men who are keenest.
+> Cominius: March on, lads. Show that you meant it, and you'll all have your share with us. (They go.)
+== 1.7
+WHERE|d|The gates of Corioli.
+WHO|Titus Lartius, and some soldiers.
+WANT|He's leaving guards, and going to join the others.
+BEFORE|They've taken the city. The main battle's still going on, a mile and a half away.
+@ 0-3
+> Titus Lartius has put a guard on Corioli. He's going, with a drum and a trumpet, to join Cominius and Caius Marcius. He comes in with a lieutenant, other soldiers, and a scout.
+> Lartius: So, have the gates guarded. Do your jobs the way I've told you. If I send for them, hurry those hundreds of men out to help us. The rest will be enough to hold it for a short time. If we lose the battle, we can't keep the town.
+> Lieutenant: Don't worry, sir, we'll take care of it.
+> Lartius: Off you go, and shut your gates behind us. Come on, guide. Take us to the Roman camp. (They go.)
+== 1.8
+WHERE|d|A field of battle.
+WHO|Marcius and Aufidius, at last.
+WANT|Each of them wants to kill the other one.
+BEFORE|Marcius asked to be put opposite him.
+@ 0-6
+> Sounds of a battle. Marcius and Aufidius come in from opposite sides.
+> Marcius: I won't fight with anybody but you, because I hate you worse than a man who breaks his promises.
+> Aufidius: We hate each other just the same. There isn't a snake in Africa that I hate more than you being famous, and spiteful. Stand your ground.
+> Marcius: The first one to move, let him die the other one's slave, and the gods can damn him afterward!
+> Aufidius: If I run, Marcius, chase me and shout, like you would at a rabbit.
+> Marcius: In the last three hours, Tullus, I fought by myself inside your walls at Corioli, and I did just what I liked. This isn't my blood that you can see all over my face. If you want your revenge, wind yourself up as high as you can go.
+> Aufidius: If you were Hector himself, who was the whip that your boasting family used, you wouldn't get away from me here. (They fight, and some Volsces come to help Aufidius. Marcius fights till they're all driven in, out of breath.) You're busybodies, and you're not brave. You've shamed me with your damned help. (They go.)
+== 1.9
+WHERE|d|The Roman camp.
+WHO|Cominius, Lartius, Marcius, and the army.
+WANT|Everybody wants to praise Marcius. He hates it.
+BEFORE|Rome's won.
+@ 0-4
+> Trumpets. Sounds of fighting, and then the signal to stop. More trumpets. Cominius comes in from one side, with the Romans. From the other side comes Marcius, with his arm in a sling.
+> Cominius: If I told you about everything that you've done today, you wouldn't believe that you'd done it. But I'll tell it in Rome, where the senators will laugh and cry at the same time, where great lords will listen, and shrug, and be amazed in the end, where ladies will be scared, and love shaking with fright, and ask for more. Where the gloomy tribunes, who hate your honors, like the smelly people do, will have to say, though it hurts them, "We thank the gods that our Rome's got such a soldier." And you only came to a bite of this feast. You'd had a whole dinner already.
+> Titus Lartius comes in, with his army, from chasing the enemy.
+> Lartius: Oh, General, here's the horse, and we're only the saddle. If you'd seen...
+> Marcius: Please, now, no more. My mother's got the right to praise her own blood, and when she praises me it hurts me. I've done what you've done, and that's what I can. I did it for the same reason that you did, for my country. Anybody who's done the best he could has done better than me.
+@ 5-7
+> Cominius: You won't be allowed to bury what you deserve. Rome's got to know how much her own man's worth. If we hid it, it'd be worse than stealing, and no better than telling lies about you, to hide what you've done, and be silent about it. If we praised it right up to the very top, it'd still sound modest. So I beg you, let me talk to you in front of our army, to show what you are, and not to pay you for what you've done.
+> Marcius: I've got some wounds, and they hurt when they hear people talking about them.
+> Cominius: If people didn't, they might well go bad, because we'd been so ungrateful, and only death would clean them out. We've taken good horses, and lots of them. And out of all of them, and all the treasure that we've won on this field, and in the city, we'll give you a tenth. You can take whatever you choose, before we share it out to everybody.
+@ 8-9
+> Marcius: Thank you, General. But I can't make my heart agree to take a bribe, to pay my sword. I say no to it. I'll have my ordinary share, with the men who saw it done. (A long blast of trumpets. They all shout "Marcius! Marcius!", and throw up their hats and spears. Cominius and Lartius take off their hats.)
+> Marcius: Those are army trumpets, and you're using them wrong. I hope that they never make another sound! When drums and trumpets turn into flatterers on the battlefield, then let courts and cities be nothing but lying and smooth talk! When steel gets as soft as a flatterer's silk, then let's have silk for our armor in the wars! No more, I tell you! Just because I haven't washed my bleeding nose, or because I've beaten some weak wretch, and lots of other people here have done that, and nobody noticed, you shout about me, and praise me to the skies, as if I'd like my little bit to be fed on praise with lies for a sauce.
+@ 10-15
+> Cominius: You're too modest. You're crueler to your good name than you are grateful to us, when we're describing you truthfully. If you don't mind, if you're so angry with yourself, we'll put you in handcuffs, like a man who wants to hurt himself, and then it'll be safe to talk to you. So, let all the world know, and us too, that Caius Marcius is the winner of this war. As a sign of it I give him my noble horse, that the whole camp knows, with everything that goes with him. And from now on, because of what he did at Corioli, let the whole army clap and shout, and call him Caius Marcius Coriolanus! And may you always wear that name nobly! (Trumpets and drums.)
+> All: Caius Marcius Coriolanus!
+> Coriolanus: I'll go and wash. And when my face is clean, you'll be able to see if I'm blushing or not. All the same, thank you. I mean to ride your horse, and I'll always try to live up to the good name that you've given me, as well as I can.
+> Cominius: So, to our tent. Before we rest, we'll write to Rome about how we've won. You, Titus Lartius, have to go back to Corioli. Send their most important people to us at Rome, and we'll make terms with them, for their own good, and for ours.
+> Lartius: I will, my lord.
+> Coriolanus: The gods are starting to make fun of me. I've just said no to gifts fit for a prince, and now I've got to beg my lord General for something.
+@ 16-21
+> Cominius: Take it. It's yours. What is it?
+> Coriolanus: I once stayed here in Corioli, at a poor man's house. He was kind to me. He called out to me, and I saw that he was a prisoner. But just then I could see Aufidius, and my anger drowned my pity. I'm asking you to set my poor host free.
+> Cominius: Oh, that's a good thing to beg for! If he'd butchered my own son, he'd be as free as the wind. Let him go, Titus.
+> Lartius: Marcius, what's his name?
+> Coriolanus: By Jupiter, I've forgotten! I'm tired. Yes, my memory's worn out. Haven't we got any wine here?
+> Cominius: Let's go to our tent. The blood on your face is drying. It's time somebody looked at it. Come on. (They go.)
+== 1.10
+WHERE|d|The camp of the Volsces.
+WHO|Aufidius, covered in blood, and a few soldiers.
+WANT|He'll do anything now to beat Marcius.
+BEFORE|The Volsces have lost.
+@ 0-3
+> A trumpet call. Tullus Aufidius comes in, covered in blood, with two or three soldiers.
+> Aufidius: They've taken the town!
+> First Soldier: They'll give it back, in good condition.
+> Aufidius: Condition! I wish that I was a Roman, because as a Volsce I can't be what I am. Condition! What good condition can there be in a deal, when one side's at the other one's mercy? Five times, Marcius, I've fought with you, and every time you've beaten me, and I think you'd do it if we met as often as we eat. By earth, air, fire and water, if I ever meet him face to face again, he's mine, or I'm his. The way I want to beat him hasn't got the honor in it that it used to have. I thought that I'd crush him in a fair fight, one honest sword against another. Now I'll poke at him any way I can. Anger may get him, or else tricks will.
+@ 4-8
+> First Soldier: He's the devil.
+> Aufidius: He's bolder, but he isn't so clever. My courage has been poisoned, just by having him blot it. It'll stop being itself, to get at him. Sleep won't protect him, or a holy place, or being naked, or sick, or a temple, or the Capitol, or priests' prayers, or the time of a sacrifice. All those things are supposed to hold back fury. But they won't lift up their rotten old rights and customs to stop my hate for Marcius. Wherever I find him, even if it was in my own home, with my own brother guarding him, even there, against every law about guests, I'd wash my angry hand in his heart. You go to the city. Find out how they're holding it, and who's got to go to Rome as a hostage.
+> First Soldier: Aren't you going?
+> Aufidius: They're waiting for me at the cypress wood. Please, it's south of the city mills, bring me word there how things are going, so that I can keep up with them, and hurry along.
+> First Soldier: I will, sir. (They go.)

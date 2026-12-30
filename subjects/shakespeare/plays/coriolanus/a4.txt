@@ -1,0 +1,698 @@
+== 4.1
+WHERE|d|Rome. Before a gate of the city.
+WHO|Coriolanus, his family, and his friends.
+WANT|They're all crying. He wants them to stop.
+BEFORE|He's been banished, and he's got to go now.
+@ 0-5
+> Coriolanus comes in, with Volumnia, Virgilia, Menenius, Cominius, and the young lords of Rome.
+> Coriolanus: Come on, stop crying. Let's say a quick goodbye. The animal with all the heads is butting me out. No, mother, where's that old courage of yours? You always used to say that hard times are what test people. That common people can put up with common troubles. That when the sea's calm, all the boats look as if they're good at floating. But when bad luck hits you hard, it takes some noble skill to be wounded like a gentleman. You used to load me up with sayings that would make anybody who learned them impossible to beat.
+> Virgilia: Oh, heavens! Oh, heavens!
+> Coriolanus: No, please, woman...
+> Volumnia: Now let the red plague hit every trade in Rome, and all the workers die!
+> Coriolanus: What, what, what! They'll love me when they haven't got me. No, mother, get back that spirit that you had when you used to say that if you'd been Hercules's wife, you'd have done six of his jobs, and saved your husband all that sweat. Cominius, don't be so down. Goodbye. Goodbye, my wife, and my mother. I'll do well yet. You old and loyal Menenius, your tears are saltier than a younger man's, and they're like poison to your eyes. You were my general, and I've seen you be hard, and you've often watched things that make your heart go hard. Tell these sad women that it's as silly to wail about blows that you can't get away from as it is to laugh at them. Mother, you know very well that my dangers have always been your comfort. And believe this, and don't take it lightly. Though I'm going alone, like a lonely dragon, that people talk about and fear more than they see, because of the swamp that it lives in, your son will either do more than ordinary men can, or be caught by tricks and sneaky traps.
+p|the beast|The crowd. He's still on about the monster with all the heads.
+o|ancient|Old.
+o|extremity|Hard times.
+o|trier|Tester.
+o|chances|Troubles.
+p|when the sea was calm all boats alike|Anybody can sail on a nice day.
+o|craves|Needs.
+o|cunning|Skill.
+o|precepts|Wise sayings.
+o|invincible|Impossible to beat.
+o|conn’d|Learned by heart.
+b|the red pestilence|A plague that gave you red spots.
+o|occupations|Jobs. She means the men who do them.
+o|lack’d|Missed.
+o|Resume|Get back.
+o|wont|Used.
+b|the wife of Hercules|He was the strongest man in the old stories, and he had twelve impossible jobs to do. She said that she'd have done half of them.
+o|Droop|Sag, be sad.
+o|adieu|Goodbye.
+o|venomous|Poisonous.
+o|sometime|Former.
+o|spectacles|Sights.
+o|fond|Silly.
+o|inevitable|That you can't get out of.
+o|wot|Know.
+o|hazards|Dangers.
+o|solace|Comfort.
+p|Like to a lonely dragon|People are more scared of a dragon that they can't see. A fen's a swamp.
+o|Will or exceed the common|Will either do better than ordinary men.
+o|cautelous|Sly.
+o|practise|Tricks.
+?|What does he think's going to happen to him?|He says that he'll do something amazing, or else somebody will trick him, and catch him. He never thinks of just going somewhere, and living there. It's a pity. Nobody else thinks of it for him, either.
+?|Who's looking after who?|Everybody's in tears, and he's giving them her old speeches back. "You used to tell me that it's hard times that test you." He's kinder here than he's been in the whole play. He makes little jokes. He's better at being thrown out than he was at being elected.
+@ 6-11
+> Volumnia: My first son, where will you go? Take good Cominius with you for a while. Decide on somewhere to go, and don't just throw yourself at whatever jumps out in front of you.
+> Coriolanus: Oh, the gods!
+> Cominius: I'll come with you for a month, and work out with you where you're going to stay, so that you can hear from us, and we can hear from you. So if time turns up a reason for calling you back, we won't have to search the whole huge world for one man, and lose our chance. Chances always go cold when the man who needs them isn't there.
+> Coriolanus: Goodbye to you. You're getting old, and you've had too much of the wars to go wandering with somebody who hasn't been bruised yet. Just take me out of the gate. Come on, my sweet wife, my dearest mother, and my friends who are true gold. When I'm outside, say goodbye to me, and smile. Please, come on. As long as I'm above the ground, you'll always hear from me, and you'll never hear anything about me that isn't like what I was before.
+> Menenius: That's as fine as any ear could hear. Come on, let's not cry. If I could only shake seven years off these old arms and legs, by the good gods, I'd be with you every foot of the way.
+> Coriolanus: Give me your hand. Come on. (They go.)
+o|Whither|Where.
+o|determine on|Decide.
+o|exposture|Being left out in the open.
+o|starts|Jumps up.
+o|devise|Work out.
+o|repeal|Calling back.
+o|advantage|A good chance.
+o|surfeits|Too much of something.
+o|rove|Wander.
+p|of noble touch|You tested gold by rubbing it on a stone. They've passed.
+o|aught|Anything.
+w|But what is like me formerly|He promises that they'll never hear anything of him that isn't just like him. Keep hold of that.
+o|weep|Cry.
+EXPLAIN|Coriolanus says goodbye at the city gate. His mother and his wife are crying, and he tries to cheer them up. He won't let anybody go with him. He says that they'll always hear from him.
+== 4.2
+WHERE|d|The same. A street near the gate.
+WHO|The two tribunes. Then Volumnia, Virgilia and Menenius.
+WANT|The tribunes would like to get past without being seen.
+BEFORE|She's just said goodbye to her son.
+@ 0-9
+> Sicinius and Brutus come in, with an officer.
+> Sicinius: Tell them all to go home. He's gone, and we won't go any further. The nobles are upset. We could see that they were on his side.
+> Brutus: Now that we've shown our power, let's look humbler after it's done than we did while we were doing it.
+> Sicinius: Tell them to go home. Say that their great enemy's gone, and they've got their old strength back.
+> Brutus: Send them home. (The officer goes.) Here comes his mother.
+> Sicinius: Let's not meet her.
+> Brutus: Why?
+> Sicinius: They say she's mad.
+> Brutus: They've seen us. Keep on going.
+> Volumnia, Virgilia and Menenius come in.
+o|vex’d|Upset.
+o|behalf|Side.
+j|Let us seem humbler|"We've won. Now let's look sorry."
+j|They say she’s mad|Two grown men are trying to hide from somebody's mother.
+o|ta’en note|Noticed.
+@ 10-19
+> Volumnia: Oh, how nice to meet you. I hope that the gods pay you back for your love, with all the plagues that they've been saving up!
+> Menenius: Quiet, quiet. Don't be so loud.
+> Volumnia: If I could speak for crying, you'd hear... no, and you will hear some of it. (To Brutus) Do you want to go?
+> Virgilia: (To Sicinius) You'll stay too. I wish that I had the power to say that to my husband.
+> Sicinius: Are you a man?
+> Volumnia: Yes, fool, is that something to be ashamed of? Just look at this fool. Wasn't my father a man? Were you such a fox that you could banish a man who'd struck more blows for Rome than you've spoken words?
+> Sicinius: Oh, holy heavens!
+> Volumnia: More noble blows than you've ever said wise words, and for Rome's good. I'll tell you what... but go. No, you'll stay too. I wish that my son was in Arabia, with your tribe in front of him, and his good sword in his hand.
+> Sicinius: What then?
+> Virgilia: What then! He'd put an end to your whole family.
+o|hoarded|Saved up.
+o|Requite|Pay back.
+o|Are you mankind|He means, are you a woman who acts like a man? She takes it to mean, are you human?
+o|foxship|Being as sly as a fox.
+o|thy tribe|All your family.
+o|posterity|Children, and grandchildren.
+?|What's happened to Virgilia?|She's said about ten things in three acts, and most of them were "no". Now she's caught a tribune by the sleeve, and she's telling him that her husband would wipe out his family. Quiet people have generally got one of these saved up.
+@ 20-29
+> Volumnia: Bastards and all. My good man, think of the wounds that he's got for Rome!
+> Menenius: Come on, come on, quiet.
+> Sicinius: I wish that he'd gone on being to his country what he started as, and hadn't untied the noble knot that he'd made himself.
+> Brutus: I wish he had.
+> Volumnia: "I wish he had!" It was you who got the mob so angry. Cats! You can judge how good he is as well as I can judge the secrets that heaven won't let the earth know.
+> Brutus: Please, let's go.
+> Volumnia: Now, please, sir, go away. You've done a very brave thing. Before you go, hear this. As much as the Capitol's better than the poorest house in Rome, that's how much my son (this lady's husband here, this one, do you see?), the man you've banished, is better than all of you.
+> Brutus: Well, well, we'll leave you.
+> Sicinius: Why are we standing here, being barked at by somebody who's lost her mind?
+> Volumnia: Take my prayers with you. (The tribunes go.) I wish that the gods had nothing else to do except make my curses come true! If I could meet them just once a day, it'd clear my heart of what's lying heavy on it.
+o|unknit|Untied.
+o|incensed|Made furious.
+j|Cats|It's about the worst thing that she can think of.
+o|fitly|Well.
+o|Ere|Before.
+o|exceed|Go beyond.
+o|meanest|Poorest.
+o|baited|Attacked, like a bear with dogs.
+o|wants her wits|Has lost her mind.
+o|confirm|Make true.
+o|unclog|Clear out.
+@ 30-32
+> Menenius: You've really told them, and honestly, you've got good reason. Will you have dinner with me?
+> Volumnia: Anger's my food. I'm having myself for dinner, and so I'll starve from eating. Come on, let's go. Stop this feeble whimpering, and be sad like I am, in anger, like Juno. Come on, come on, come on.
+> Menenius: Oh, dear, dear, dear! (They go.)
+o|told them home|Really told them off.
+o|troth|Truth.
+o|sup|Have dinner.
+p|Anger’s my meat|She's eating herself, and the more she eats, the thinner she gets.
+o|puling|Whimpering. She means Virgilia.
+b|Juno-like|Juno was queen of the gods. She was famous for losing her temper.
+?|Is she right to blame them?|They did it. But who told him that the people were only good to buy and sell for pennies? Who taught him that you mustn't ever be sweet to anybody below you? She brought up a man who couldn't live in a city, and now she's surprised that he hasn't got one. She never mentions that. She may be thinking about it.
+EXPLAIN|The tribunes run into Volumnia in the street, and they can't get away. She screams at them. Even quiet Virgilia joins in. Then the two women go home.
+== 4.3
+WHERE|d|A highway between Rome and Antium.
+WHO|Two spies.
+WANT|Each of them's looking for the other one.
+BEFORE|It's a while since Coriolanus left Rome.
+@ 0-9
+> A Roman and a Volsce come in, and meet.
+> Roman: I know you well, sir, and you know me. I think your name's Adrian.
+> Volsce: It is, sir. Honestly, I've forgotten you.
+> Roman: I'm a Roman, and I'm working against them, just like you. Do you know me yet?
+> Volsce: Nicanor? No!
+> Roman: That's me, sir.
+> Volsce: You had more of a beard the last time I saw you, but I can tell from your voice that it's you. What's the news in Rome? I've got a note from the Volscian state to go and find you there. You've saved me a whole day's journey.
+> Roman: There've been strange riots in Rome. The people against the senators, and the lords, and the nobles.
+> Volsce: There've been? Is it over, then? Our state doesn't think so. They're getting ready for a big war, and they're hoping to attack them while they're hot and fighting each other.
+> Roman: The main fire's out, but it wouldn't take much to make it blaze up again. Because the nobles are taking it so much to heart that that fine man, Coriolanus, has been banished, that they're ripe to take all the power from the people, and snatch their tribunes away from them for ever. It's still glowing, I can tell you, and it's nearly ready to break out violently.
+j|I know you well, sir, and you know me|One of them's a spy who doesn't remember the other spy.
+o|favour|Face.
+o|approved|Proved.
+o|insurrections|Rebellions.
+o|division|Quarrel.
+o|blaze|Fire.
+o|ripe aptness|Just ready.
+o|mature|Ripe.
+?|What does the spy think will happen?|He thinks that the lords are so angry about losing Coriolanus that they'll soon take everything back from the people. So Rome's about to fight itself, all over again. It's the perfect time for somebody to attack.
+@ 10-19
+> Volsce: Coriolanus has been banished!
+> Roman: Banished, sir.
+> Volsce: They'll be glad to see you with news like that, Nicanor.
+> Roman: It's a good time for them now. I've heard people say that the best time to steal a man's wife is when she's had a fight with her husband. Your noble Tullus Aufidius will look good in this war, now that his great enemy, Coriolanus, isn't wanted by his country.
+> Volsce: He can't help but do well. I'm very lucky to have met you like this, by accident. You've finished my business for me, and I'll happily go home with you.
+> Roman: Between now and dinner, I'll tell you some very strange things from Rome, and they're all good for its enemies. Did you say that you've got an army ready?
+> Volsce: A really splendid one. The captains and their men are all on the list already, and getting paid, and they can be on their feet an hour after they're told.
+> Roman: I'm happy to hear that they're ready, and I think that I'm the man who'll set them moving right away. So, sir, I'm very glad we met, and very glad of your company.
+> Volsce: That's my line, sir. I've got the most reason to be glad of yours.
+> Roman: Well, let's go together. (They go.)
+o|intelligence|News.
+o|corrupt|Lead astray.
+o|fallen out|Quarreled.
+o|opposer|Enemy.
+o|request|Demand.
+o|cannot choose|Can't help it.
+o|encounter|Meet.
+o|adversaries|Enemies.
+o|centurions and their charges|Officers, and the hundred men that each of them's in charge of.
+o|distinctly billeted|Each written down on a list.
+o|in the entertainment|Being paid.
+o|present|Immediate.
+?|Why's this scene here?|They're nobody, and we never see them again. But look at the Roman. He's got a house, and probably a family, and he's cheerfully selling his city to the enemy, and he's looking forward to dinner. Shakespeare puts him just here, on this road. Who else is walking along it?
+EXPLAIN|A Roman spy meets a Volscian spy on the road. He tells him that Coriolanus has been banished. The Volsces have got an army ready to go. It's very good news for them.
+== 4.4
+WHERE|d|Antium. Before Aufidius’s house.
+WHO|Coriolanus, in poor clothes, with his face covered.
+WANT|He's looking for the man he's fought five times.
+BEFORE|Nobody in Rome knows where he's gone.
+@ 0-8
+> Coriolanus comes in, in poor clothes, in disguise, and all wrapped up.
+> Coriolanus: Antium's a fine city. City, I'm the one who made your widows. In my wars I've heard many of the men who'd have owned these lovely buildings groan, and fall. So don't recognize me, or your wives will kill me with kitchen spits, and your boys will kill me with stones, in some little scuffle.
+> A citizen comes in.
+> Coriolanus: Good day, sir.
+> Citizen: And to you.
+> Coriolanus: Show me, if you would, where great Aufidius lives. Is he in Antium?
+> Citizen: He is, and he's giving a dinner for the nobles of the state at his house tonight.
+> Coriolanus: Which one's his house, please?
+> Citizen: This one, here in front of you.
+o|goodly|Fine.
+o|heir|Person who gets the house, when somebody dies.
+o|edifices|Buildings.
+o|’fore|In front of.
+o|spits|Metal rods for roasting meat on.
+o|puny|Little and weak.
+w|know me not|He killed half the town's husbands. Now he's hoping that the housewives won't notice him.
+o|lies|Lives.
+?|Why's he in disguise?|If anybody recognizes him, he won't get as far as the door. He's killed somebody from nearly every house in that street. He knows it, and he says it, in the same voice that you'd use for saying that it looks like rain.
+@ 9
+> Coriolanus: Thank you, sir. Goodbye. (The citizen goes.) Oh, world, how quickly you slip and turn! There are friends who are sworn to each other now, and they seem to have one heart between two chests, and they're always together, at home, and in bed, and at meals, and at sport. They're like twins, and love won't let them part. And within an hour, over an argument about a penny, they'll break out into bitter hate. And it's the same with the cruelest enemies. They've lost sleep over how angry they are, and how to trap each other. And then by some chance, by some little trick that isn't worth an egg, they'll be dear friends, and marry their children to each other. It's like that with me. I hate the place where I was born, and I love this enemy town. I'll go in. If he kills me, he's only being fair. If he lets me, I'll serve his country. (He goes.)
+o|slippery turns|Quick changes.
+o|fast sworn|Firmly promised.
+o|bosoms|Chests, hearts.
+o|dissension of a doit|Quarrel over a penny.
+o|enmity|Hate.
+o|fellest|Cruelest.
+o|interjoin their issues|Marry their children to each other.
+o|fair justice|What's only fair.
+o|give me way|Let me.
+?|Has he explained it?|He was banished for being a traitor, and he wasn't one. Now he's going to be. You'd expect a big speech. What you get is, "Isn't it funny how people change?" He says that it's over a thing not worth an egg. He never says how it feels. He may not know. He isn't very good at that.
+EXPLAIN|Coriolanus has walked to Antium, the enemy's city. He's in disguise. He finds Aufidius's house. He's going to offer to fight for him, and he doesn't much mind if he gets killed.
+== 4.5
+WHERE|a|The same. A hall in Aufidius’s house.
+WHO|Three servants. Coriolanus. Then Aufidius.
+WANT|The servants want to throw him out.
+BEFORE|There's a big dinner going on in the next room.
+@ 0-14
+> Music, off. A servant comes in.
+> First Servingman: Wine, wine, wine! What kind of service is this! I think that the others are asleep. (He goes.)
+> A second servant comes in.
+> Second Servingman: Where's Cotus? My master's calling for him. Cotus! (He goes.)
+> Coriolanus comes in.
+> Coriolanus: It's a fine house. The dinner smells good. But I don't look like a guest.
+> The first servant comes back.
+> First Servingman: What do you want, friend? Where are you from? This isn't the place for you. Please, go to the door. (He goes.)
+> Coriolanus: I haven't earned a better welcome than this, since I'm Coriolanus.
+> The second servant comes back.
+> Second Servingman: Where are you from, sir? Has the doorman got eyes in his head, to let in fellows like this? Please, get out.
+> Coriolanus: Go away!
+> Second Servingman: Go away? You go away.
+> Coriolanus: Now you're a nuisance.
+> Second Servingman: So you're tough, are you? I'll have somebody talk to you in a minute.
+o|fellows|Fellow servants.
+o|entertainment|Welcome.
+o|whence|From where.
+o|companions|Low people.
+o|brave|Bold, cheeky.
+o|anon|Soon.
+@ 15-27
+> A third servant comes in, and the first one meets him.
+> Third Servingman: Who's this man?
+> First Servingman: He's the strangest one that I ever saw. I can't get him out of the house. Please, call my master to him. (He steps back.)
+> Third Servingman: What are you doing here, you? Please, leave the house.
+> Coriolanus: Just let me stand here. I won't hurt your fireplace.
+> Third Servingman: What are you?
+> Coriolanus: A gentleman.
+> Third Servingman: A wonderfully poor one.
+> Coriolanus: True, I am.
+> Third Servingman: Please, poor gentleman, stand somewhere else. This isn't the place for you. Please, leave. Come on.
+> Coriolanus: Do your job. Go and get fat on cold leftovers. (He pushes him away.)
+> Third Servingman: What, you won't? Please, tell my master what a strange guest he's got here.
+> Second Servingman: I will. (He goes.)
+o|avoid|Leave.
+o|hearth|Fireplace. In those days, if you got to somebody's fireplace, he had to look after you. It was a rule.
+o|station|Place to stand.
+o|function|Job.
+o|batten|Get fat.
+?|Why's this so funny?|They're three waiters, trying to throw out the most dangerous man in the world. They're using their best "I'm sorry, sir" voices. He's being as patient as he's ever been. When they find out, they all say that they knew it from his face.
+@ 28-37
+> Third Servingman: Where do you live?
+> Coriolanus: Under the canopy.
+> Third Servingman: Under the canopy!
+> Coriolanus: Yes.
+> Third Servingman: Where's that?
+> Coriolanus: In the city of hawks and crows.
+> Third Servingman: In the city of hawks and crows! What an ass he is! Then do you live with jackdaws too?
+> Coriolanus: No, I don't work for your master.
+> Third Servingman: What, sir! Are you meddling with my master?
+> Coriolanus: Yes, and it's more honest work than meddling with your mistress. You chatter, and you chatter. Go and serve with your plate. Get away! (He beats him away. The third servant goes.)
+p|Under the canopy|A canopy's a cover over a bed, or a throne. He means the sky. He sleeps out of doors.
+j|the city of kites and crows|Kites are birds that eat dead things. It's a battlefield. The servant hasn't a clue.
+j|dwellest with daws too|A daw's a kind of crow, and a word for a fool. "Do you live with idiots?" "No, I don't work for your boss."
+o|meddle|It means to interfere with, and to go to bed with.
+o|pratest|Chatter.
+o|trencher|Wooden plate.
+@ 38-47
+> Aufidius comes in, with the second servant.
+> Aufidius: Where's this man?
+> Second Servingman: Here, sir. I'd have beaten him like a dog, except that it would've disturbed the lords in there. (He steps back.)
+> Aufidius: Where have you come from? What do you want? What's your name? Why don't you speak? Speak, man. What's your name?
+> Coriolanus: If, Tullus, (he uncovers his face) you don't know me yet, and if, when you see me, you don't think that I'm the man that I am, then I'll have to name myself.
+> Aufidius: What's your name?
+> Coriolanus: A name that isn't music to Volscian ears, and that sounds harsh to yours.
+> Aufidius: Say it, what's your name? You look grim, and there's something in your face that's used to giving orders. Though your sails are torn, you look like a noble ship. What's your name?
+> Coriolanus: Get ready to frown. Do you know me yet?
+> Aufidius: I don't know you. Your name?
+o|Bears a command|Looks like somebody who gives orders.
+p|though thy tackle’s torn|Tackle's the ropes and sails on a ship. You're a wreck, but you were a good ship.
+w|what’s thy name|He's asked six times now. Coriolanus keeps not telling him. Think about it. It's the man that he said he'd kill, even in his own house, by his own fire.
+@ 48:0-48:18
+> Coriolanus: My name's Caius Marcius. I've done great hurt and harm to all the Volsces, and most of all to you. My last name, Coriolanus, can tell you so. For all my hard work, and the terrible danger, and the drops of blood that I've shed for my ungrateful country, that last name's all that I've been paid. It's a good reminder, and a witness of the hate that you ought to have for me. Only that name's left. The people's cruelty and envy have eaten up the rest, and our cowardly nobles, who've all deserted me, let them do it. They let the votes of slaves hoot me out of Rome. Now this desperate trouble's brought me to your fireplace. Don't get me wrong, it isn't because I hope to save my life. If I was afraid to die, of all the men in the world, you're the one that I'd have stayed away from. It's out of pure spite, to pay back in full the men who banished me, that I'm standing here in front of you.
+o|particularly|Most of all.
+o|surname|Last name.
+o|painful|Hard.
+o|requited|Paid.
+o|memory|Reminder.
+o|dastard|Cowardly.
+o|forsook|Left.
+o|devour’d|Eaten up.
+o|suffer’d|Let.
+o|Whoop’d|Hooted.
+o|’voided|Stayed away from.
+o|full quit|Completely even with.
+?|Who does he blame?|The people, of course. But he's angrier with the lords. They were his friends, and they let it happen. He says that they've all deserted him. You saw them crying at the gate. He may not have noticed.
+@ 48:19-48:36
+> Coriolanus: So if you've got a heart that wants revenge, and you'd like to pay back the wrongs that have been done to you, and heal those shameful wounds that people can see all over your country, then hurry up, and put my misery to use. Use it so that my revenge can do you some good. Because I'll fight against my rotten country with the fury of all the devils in hell. But if you don't dare to do this, and you're tired of trying your luck any more, then, in one word, I'm very tired of living any longer too, and here's my throat, for you, and your old hate. If you didn't cut it, you'd only look like a fool, because I've always chased you with my hate, and drawn barrels of blood out of your country's chest. And I can't live without shaming you, unless it's to serve you.
+o|wreak|Revenge.
+o|maims|Bad wounds.
+o|speed thee straight|Hurry up.
+o|serve thy turn|Be useful to you.
+p|my canker’d country|A canker's a sore, or a worm that eats a flower from inside.
+o|spleen|Fury.
+o|under fiends|Devils in hell.
+o|prove more fortunes|Try your luck again.
+o|tuns|Huge barrels.
+?|What's he offering?|He says, "Use me to smash Rome, or cut my throat. I don't mind which." He really doesn't seem to. It's a very brave thing to do, and it's also a sulk. It's like a boy who's been sent out, and he says, "Right, I'll go and live next door, and you'll be sorry."
+@ 49:0-49:20
+> Aufidius: Oh, Marcius, Marcius! Every word you've said has pulled up a root of old hate from my heart. If Jupiter spoke holy things from that cloud over there, and said "It's true", I wouldn't believe him any more than I believe you, noble, noble Marcius. Let me wrap my arms around that body. My ash-wood spear's broken against it a hundred times, and the splinters have scarred the moon. I'm hugging the anvil that my sword hit, and I'm fighting as hotly, and as nobly, for your love as I ever fought with all my strength against your courage. First, you should know that I loved the girl I married. No man ever sighed more truly. But now that I see you here, you noble thing, my heart's dancing with more joy than when I first saw my bride step over my doorstep. Why, you god of war! I tell you, we've got an army on its feet, and I was meaning to have one more try at hacking your shield off your strong arm, or lose my own arm for it.
+o|weeded|Pulled up, like a weed.
+o|yond|That.
+o|twine|Wrap.
+o|grained ash|Spear made of tough wood.
+o|scarr’d the moon|Flew so high that they scratched it.
+o|clip|Hug.
+p|The anvil of my sword|An anvil's the iron block that a blacksmith hammers on. His sword's been banging on this man for years.
+o|contest|Compete.
+o|Contend|Fight.
+o|rapt|Overjoyed.
+o|wedded mistress|Bride.
+o|Bestride my threshold|Step over my doorstep.
+o|power on foot|Army ready to go.
+o|target|Shield.
+o|brawn|Strong arm.
+@ 49:21-49:34
+> Aufidius: You've beaten me twelve different times, and every night since then I've dreamed about fights between you and me. In my sleep we've been down on the ground together, pulling off each other's helmets, with our hands at each other's throats, and I've woken up half dead, over nothing. Good Marcius, if we had no other quarrel with Rome, except that you've been banished from there, we'd call up everybody from twelve years old to seventy, and pour war into the guts of ungrateful Rome, like a wild flood that sweeps over everything. Oh, come on, go in, and shake hands with our friendly senators. They're here now, saying goodbye to me, because I'm ready to go against your land, though not against Rome itself.
+o|several|Different.
+o|encounters|Fights.
+o|’twixt|Between.
+o|Unbuckling|Undoing.
+o|fisting|Grabbing.
+o|thence|From there.
+o|muster|Call up.
+o|bowels|Guts.
+o|o’er-bear|Sweep over everything.
+o|territories|Land.
+?|What's going on here?|He said that he'd wash his hands in this man's heart. Now he can't stop hugging him. He's dreamed about him every night. Some people think that it's love, and some people think that it's what you feel for the one person who's as good as you are. Either way, it's the warmest welcome that Coriolanus has ever had from anybody. It's from somebody who's wanted to kill him for ten years.
+@ 50-51
+> Coriolanus: You're blessing me, gods!
+> Aufidius: So, most perfect sir, if you want to lead your own revenge, take one half of my command. And decide for yourself how you'll do it, since you know best, and you know where your country's strong, and where it's weak. You might knock at the gates of Rome, or you might pay a rough visit to the parts that are far away, to scare them before you destroy them. But come in. Let me first introduce you to the men who'll say yes to what you want. A thousand welcomes! And you're more of a friend than you ever were an enemy, though, Marcius, that was a lot. Your hand. You're very welcome! (Coriolanus and Aufidius go. The two servants come forward.)
+o|absolute|Perfect.
+o|commission|Command.
+o|set down|Decide.
+o|remote|Far away.
+o|commend|Introduce.
+o|yea|Yes.
+j|that was much|"You're a better friend than you were an enemy, and you were a really good enemy."
+@ 52-64
+> First Servingman: Here's a strange change!
+> Second Servingman: On my word, I was going to hit him with a stick. But something told me that his clothes weren't telling the truth about him.
+> First Servingman: What an arm he's got! He spun me around with his finger and thumb, like you'd set a top going.
+> Second Servingman: No, I knew by his face that there was something in him. He had, sir, a kind of face, I thought... I don't know what to call it.
+> First Servingman: He did. He looked, sort of... I'll be hanged if I didn't think that there was more in him than I could think.
+> Second Servingman: So did I, I swear. He's just the most amazing man in the world.
+> First Servingman: I think he is. But there's a greater soldier than him, and you know who.
+> Second Servingman: Who, my master?
+> First Servingman: No, never mind that.
+> Second Servingman: He's worth six of him.
+> First Servingman: No, not that much either. But I think that he's the greater soldier.
+> Second Servingman: Well, look, you can't tell how to put it. For defending a town, our general's excellent.
+> First Servingman: Yes, and for attacking one too.
+o|alteration|Change.
+o|cudgel|Thick stick.
+o|gave me|Told me.
+o|term|Call.
+o|rarest|Most wonderful.
+j|than he, you wot on|"You know who." They're gossiping, and they've both suddenly thought that the boss might be listening.
+o|assault|Attack.
+@ 65-76
+> The third servant comes back.
+> Third Servingman: Oh, you slaves, I've got news for you, news, you rascals!
+> First and Second Servingmen: What, what, what? Let's have some.
+> Third Servingman: Of all the countries, I wouldn't be a Roman. I'd as soon be a man who's going to be hanged.
+> First and Second Servingmen: Why? Why?
+> Third Servingman: Why, here's the man who always used to whack our general, Caius Marcius.
+> First Servingman: Why do you say "whack our general"?
+> Third Servingman: I don't say "whack our general". But he was always good enough for him.
+> Second Servingman: Come on, we're all friends here. He was always too tough for him. I've heard him say so himself.
+> First Servingman: He was too tough for him, straight out, to tell you the truth. In front of Corioli he slashed him and sliced him like a steak.
+> Second Servingman: And if he'd been a cannibal, he could've grilled him, and eaten him too.
+> First Servingman: But what else have you got to tell us?
+o|partake|Have a share.
+o|lieve|Soon.
+o|condemned|Going to be put to death.
+o|Wherefore|Why.
+o|thwack|Whack.
+o|directly|Plainly.
+o|scotched|Slashed.
+o|carbonado|Piece of meat, cut across for grilling.
+o|cannibally given|Fond of eating people.
+o|broiled|Grilled.
+?|What do servants know about it?|More than you'd think. They know that their master's always lost, and they know that they aren't supposed to say so. One of them says "whack our general," and then he looks behind him. They work out the whole plot, while they're clearing the table.
+@ 77-83
+> Third Servingman: Why, they're making such a fuss of him in there, you'd think that he was the war god's son and heir. They've put him at the top end of the table. None of the senators asks him anything without taking their hats off to him. Our general himself treats him like a girlfriend. He touches his hand as if it was something holy, and he rolls up his eyes when he talks. But the main news is that our general's been cut down the middle, and he's only half of what he was yesterday. Because the other man's got half, and the whole table begged for it, and agreed to it. He'll go, he says, and pull the doorman at the gates of Rome by the ears. He'll mow down everything in front of him, and leave his path shaved clean.
+> Second Servingman: And he's as likely to do it as any man that I can think of.
+> Third Servingman: Do it! He will do it. Because look, sir, he's got as many friends as enemies. And those friends, sir, as you might say, didn't dare, look, sir, to show themselves to be, as we call it, his friends, while he's in directitude.
+> First Servingman: Directitude? What's that?
+> Third Servingman: But when they see, sir, that his crest's up again, and he's in good shape, they'll come out of their holes like rabbits after rain, and all have a party with him.
+> First Servingman: But when's this going to start?
+> Third Servingman: Tomorrow. Today. Right now. You'll hear the drum this afternoon. It's a sort of part of their dinner, and it'll be done before they wipe their mouths.
+o|made on|Made a fuss of.
+o|sanctifies|Makes holy.
+o|discourse|Talk.
+o|bottom|Main part.
+o|entreaty|Begging.
+o|sowl|Pull.
+o|polled|Shaved clean.
+o|durst|Dared.
+j|directitude|There's no such word. He probably means "discredit", being in disgrace. Nobody else knows either. He just goes straight on.
+o|his crest up|Feeling proud again, like a cockerel.
+o|in blood|In good shape.
+o|conies|Rabbits.
+o|revel|Have a party.
+o|presently|Right away.
+o|parcel|Part.
+o|executed|Done.
+@ 84-89
+> Second Servingman: Why, then we'll have a lively world again. This peace is only good for making iron go rusty, and more tailors, and bringing up people who write songs.
+> First Servingman: Let me have war, I say. It beats peace like day beats night. It's lively, and awake, and you can hear it, and it's got a good scent. Peace is like having a stroke, or falling into a coma. It's dull, and deaf, and sleepy, and can't feel a thing. It makes more bastard children than war kills men.
+> Second Servingman: That's right. And you could say that war's a bit of a rapist, but you can't say that peace doesn't make a lot of men into cheated husbands.
+> First Servingman: Yes, and it makes men hate each other.
+> Third Servingman: There's a reason for that. It's because they need each other less then. I'd put my money on war. I hope that I'll see Romans going as cheap as Volscians. They're getting up, they're getting up.
+> All: In, in, in, in! (They go.)
+o|stirring|Lively.
+o|breed|Bring up.
+o|exceeds|Beats.
+o|spritely|Lively.
+o|audible|Easy to hear.
+o|full of vent|Full of good smells, like a hunt.
+o|apoplexy|Stroke.
+o|lethargy|Being too sleepy to move.
+o|mulled|Dull. It's what you do to warm wine.
+o|insensible|With no feeling.
+o|getter|Father.
+o|ravisher|Rapist.
+o|cuckolds|Men whose wives cheat on them.
+o|Reason|There's good reason for it.
+?|Do they mean it?|They think that war's marvelous. It's never boring. Peace just makes rust, and babies, and poets. They're waiters. They're going to be carrying plates, not spears. But one of them says something that makes you stop. In peace, people hate each other, because they need each other less. Rome's just shown you that. Would it be true where you live?
+EXPLAIN|The servants try to throw Coriolanus out of Aufidius's house. Aufidius comes, and at first he doesn't know him. Coriolanus tells him who he is, and says that he wants revenge on Rome. Aufidius is overjoyed. He gives him half of his army. The servants say that they knew all along he was somebody special.
+== 4.6
+WHERE|d|Rome. A public place.
+WHO|The two tribunes, feeling pleased. Then one messenger after another.
+WANT|They want it all to stay as nice and quiet as this.
+BEFORE|Nobody in Rome's heard anything of Coriolanus.
+@ 0-9
+> Sicinius and Brutus come in.
+> Sicinius: We don't hear anything of him, and we don't need to be afraid of him. There's nothing that he can do about it, with things so peaceful, and the people so quiet, when they were in such a wild rush before. We're making his friends blush, because everything's going well. They'd rather see quarrelsome crowds blocking up the streets, even if they got hurt by it themselves, than see our workmen singing in their shops, and going about their jobs like friends.
+> Brutus: We stood up for it just in time. (Menenius comes in.) Is this Menenius?
+> Sicinius: It's him, it's him. Oh, he's gotten very friendly lately.
+> Both Tribunes: Hello, sir!
+> Menenius: Hello to you both!
+> Sicinius: Nobody misses your Coriolanus much, except his friends. The state's still standing, and it would be, even if he was angrier with it.
+> Menenius: Everything's fine, and it might've been a lot better, if he could've bent a little.
+> Sicinius: Where is he, have you heard?
+> Menenius: No, I haven't heard anything. His mother and his wife haven't heard anything from him.
+o|remedies|Cures, ways to put it right.
+o|tame|Weak.
+o|Dissentious|Quarrelsome.
+o|pestering|Blocking up.
+o|functions|Jobs.
+o|stood to’t|Stood firm.
+o|commonwealth|State.
+o|temporized|Bent a little, waited for a better time.
+?|What was it like without him?|It was lovely. People were singing in their shops. Rome was a happier place with him gone, and Shakespeare lets you see it. The tribunes were right about that. It's just that they never thought about where he'd gone.
+@ 10-18
+> Three or four citizens come in.
+> Citizens: The gods keep you both safe!
+> Sicinius: Good evening, neighbors.
+> Brutus: Good evening to you all, good evening to you all.
+> First Citizen: We ought to go down on our knees, with our wives and children, and pray for you both.
+> Sicinius: Live, and do well!
+> Brutus: Goodbye, kind neighbors. We wish that Coriolanus had loved you as much as we did.
+> Citizens: Now the gods keep you!
+> Both Tribunes: Goodbye, goodbye. (The citizens go.)
+o|God-den|Good evening.
+w|Are bound to pray for you both|Everybody loves them. It's a sunny day. It lasts for about one more minute.
+o|thrive|Do well.
+@ 19-26
+> Sicinius: This is a happier and nicer time than when these fellows ran around the streets, shouting for everything to be pulled down.
+> Brutus: Caius Marcius was a good officer in the war. But he was rude, and swollen up with pride, and he wanted more than anybody would believe, and he loved himself...
+> Sicinius: And he wanted a throne all to himself, with nobody to share it.
+> Menenius: I don't think so.
+> Sicinius: By now we'd have found out that it was so, and we'd all have been sorry, if he'd gone on and been consul.
+> Brutus: The gods did well to stop it, and Rome's safe and quiet without him.
+> An officer comes in.
+> Aedile: Good tribunes, there's a slave that we've put in prison, who says that the Volsces have come onto Roman land, with two different armies, and they're destroying everything in front of them, with all the cruelty of war.
+o|comely|Pleasant.
+o|insolent|Rude.
+o|affecting|Wanting.
+o|sole|Only.
+o|by this|By now.
+o|lamentation|Sadness.
+o|several powers|Different armies.
+o|malice|Cruelty.
+@ 27-36
+> Menenius: It's Aufidius. He's heard that our Marcius has been banished, and he's poked his horns out into the world again. They were pulled back inside his shell when Marcius stood up for Rome, and he didn't once dare to peep out.
+> Sicinius: Come on, why are you talking about Marcius?
+> Brutus: Go and see that this rumor-spreader gets whipped. It can't be that the Volsces would dare to break our treaty.
+> Menenius: It can't be! We've got it on record that it very well can. There've been three times like this in my lifetime. But talk to the man about where he heard this, before you punish him, or you might happen to be whipping your own news, and beating the messenger who's telling you to look out for something terrible.
+> Sicinius: Don't tell me. I know that this can't be.
+> Brutus: It's not possible.
+> A messenger comes in.
+> Messenger: The nobles are all going to the senate-house, and they look very serious. Some news has come that's changed the look on their faces.
+> Sicinius: It's this slave. Go and whip him, where the people can see. He's started it. It's only his story.
+> Messenger: Yes, good sir, the slave's story's been backed up. And there's more, and it's scarier.
+p|Thrusts forth his horns|He's a snail. When it's safe, he pokes them out.
+o|inshell’d|Pulled back into his shell.
+o|durst|Dared.
+j|Go see this rumourer whipp’d|They stood up for the people. Here's a slave with some bad news, and they want him whipped. It didn't take long.
+o|break|Break the treaty.
+o|record|Proof.
+o|reason with|Talk to.
+o|chance|Happen.
+o|bids|Tells you to.
+o|dreaded|Feared.
+o|turns their countenances|Changes their faces.
+o|raising|Starting it.
+o|seconded|Backed up.
+o|deliver’d|Reported.
+@ 37-44
+> Sicinius: What's scarier?
+> Messenger: A lot of people are saying it openly, and I don't know how likely it is, that Marcius has joined up with Aufidius, and he's leading an army against Rome. And he's sworn a revenge that's as wide as everything from the youngest thing to the oldest.
+> Sicinius: That's very likely!
+> Brutus: They've only started it so that the weaker people will wish that good Marcius was home again.
+> Sicinius: That's exactly the trick.
+> Menenius: This isn't likely. He and Aufidius could no more make friends than the two most opposite things in the world.
+> A second messenger comes in.
+> Second Messenger: They've sent for you to come to the senate. A terrible army, led by Caius Marcius along with Aufidius, is storming over our land. They've already smashed their way through, and burned and taken everything in front of them.
+o|spacious|Wide.
+j|This is most likely|He means the opposite.
+o|Raised|Started.
+o|atone|Agree, be at one.
+o|contrariety|Opposites.
+o|fearful|Terrifying.
+o|O’erborne|Smashed.
+?|How does Shakespeare make this scary?|It comes in bits. First there's a slave with a story. That's silly. Then it's a messenger, and the lords are looking worried. Then it's a rumor, and it's got a name in it. Then it's true. Each time they say that it can't be, and each time the next man's already at the door.
+@ 45-55
+> Cominius comes in.
+> Cominius: Oh, you've done a good job!
+> Menenius: What news? What news?
+> Cominius: You've helped to get your own daughters raped, and to melt the lead from the city's roofs down onto your heads, and to see your wives shamed right under your noses...
+> Menenius: What's the news? What's the news?
+> Cominius: And your temples burned down to the ground, and those rights that you stood up for, squeezed into a hole that you'd make with a drill.
+> Menenius: Please, now, what's your news?... You've done a fine job, I'm afraid... Please, your news?... If Marcius has joined up with the Volscians...
+> Cominius: If! He's their god. He leads them like something that was made by some other god, not nature, one who shapes men better. And they follow him against us brats, and they're as sure of themselves as boys chasing summer butterflies, or butchers killing flies.
+> Menenius: You've done a good job, you and your men in aprons, you who made such a fuss about workers having votes, and the breath of people who eat garlic!
+> Cominius: He'll shake your Rome down around your ears.
+> Menenius: Like Hercules shook down the ripe fruit. You've done a fine job!
+o|holp|Helped.
+o|ravish|Rape.
+o|leads|Lead roofs.
+o|pates|Heads.
+o|in their cement|Down to the ground.
+o|franchises|Rights.
+o|auger’s bore|A hole made by a drill.
+j|If Marcius should be join’d|He's been asking for the news over and over, and he's been too busy telling them off to listen.
+o|deity|God.
+o|brats|Children.
+w|Than boys pursuing summer butterflies|Remember his little boy, and what he did to one.
+o|apron-men|Workers. They wore aprons.
+o|occupation|People who work with their hands.
+o|garlic-eaters|Ordinary people. It's their breath again. Even he does it.
+b|As Hercules|One of his twelve jobs was to steal some golden apples.
+o|mellow|Ripe.
+o|other|Not true.
+?|Is Menenius being fair?|He's frightened, and he's furious, and he's rather enjoying it. "You've done a good job." He says it about six times. He's a rich man, telling working men that it's all because they had a vote. He used to tell them that they were all one body.
+@ 56-64
+> Brutus: But is this true, sir?
+> Cominius: Yes, and you'll go pale before you find that it isn't. All the regions are smiling, and going over to him. And whoever stands up to him gets laughed at for being brave and stupid, and dies a loyal fool. Who can blame him? Your enemies, and his, have found that there's something in him.
+> Menenius: We're all finished, unless the noble man has some mercy.
+> Cominius: Who's going to ask him for it? The tribunes can't, they'd be too ashamed. The people deserve as much pity from him as the wolf does from the shepherds. And as for his best friends, if they said "Be kind to Rome," they'd be asking him just what the people who've earned his hate would ask, and they'd look like his enemies.
+> Menenius: That's true. If he was putting the torch to my house, to burn it down, I wouldn't have the nerve to say "I beg you, stop." You've played a fine hand, you and your crafts! You've been very crafty!
+> Cominius: You've brought a trembling on Rome that's never been so far past help.
+> Both Tribunes: Don't say that we brought it.
+> Menenius: What! Was it us? We loved him. But we were like animals, and cowardly nobles, and we gave way to your mobs, and they hooted him out of the city.
+> Cominius: But I'm afraid that they'll be screaming when he comes back in. Tullus Aufidius, the second greatest name there is, does what he tells him, as if he was his officer. Being desperate is the only plan, and strength, and defense, that Rome's got against them.
+o|revolt|Change sides.
+o|constant|Loyal.
+o|undone|Ruined.
+o|charged|Asked.
+o|brand|Burning torch.
+o|consume|Burn up.
+o|made fair hands|Done a fine job.
+j|you have crafted fair|"Craft" is a trade, and it's being sly.
+o|incapable of|Past.
+o|clusters|Mobs.
+w|cowardly nobles|He's including himself. They all let it happen. It's the only time that anybody says so.
+o|points|Orders.
+o|policy|Plan.
+@ 65-73
+> A troop of citizens comes in.
+> Menenius: Here come the mobs. And is Aufidius with him? You're the ones who made the air stink, when you threw up your smelly, greasy hats, and hooted when Coriolanus was sent away. Now he's coming. And every hair on every soldier's head's going to turn into a whip. He'll knock down as many fools' heads as you threw up hats, and pay you for your votes. It doesn't matter. If he could burn us all into one lump of coal, we've earned it.
+> Citizens: Really, we've heard some terrible news.
+> First Citizen: As for me, when I said "Banish him", I said that it was a pity.
+> Second Citizen: And so did I.
+> Third Citizen: And so did I. And, to tell the truth, so did very many of us. What we did, we did for the best. And though we were happy to agree to have him banished, it was against our will.
+> Cominius: You're fine things, you voters!
+> Menenius: You've done a good job, you and your pack! Shall we go to the Capitol?
+> Cominius: Oh, yes, what else is there? (Cominius and Menenius go.)
+o|unwholesome|Unhealthy.
+o|exile|Being sent away.
+o|coxcombs|Fools' heads. It was the hat that a clown wore.
+j|I said, ’twas pity|They've all got very bad memories. We were there. Nobody said that.
+j|though we willingly consented to his banishment, yet it was against our will|We wanted to do it, but we didn't want to. You've very likely said something like it yourself.
+o|goodly|Fine.
+o|cry|Pack of dogs.
+@ 74-80
+> Sicinius: Go on, my masters, get home. Don't be scared. These people are on the side that'd be glad if this was true, though they make out they're so afraid of it. Go home, and don't look afraid.
+> First Citizen: The gods be kind to us! Come on, my masters, let's go home. I always said that we were wrong when we banished him.
+> Second Citizen: So did we all. But come on, let's go home. (The citizens go.)
+> Brutus: I don't like this news.
+> Sicinius: Nor do I.
+> Brutus: Let's go to the Capitol. I'd give half my money if it'd make this a lie!
+> Sicinius: Please, let's go. (They go.)
+o|dismay’d|Scared.
+?|Whose fault is it?|The lords say that it's the tribunes'. The tribunes say that it's a rumor. The people say that they never wanted it. Everybody's got a finger pointing at somebody. Only one man says "we". And nobody at all says that it might be the fault of the man with the army.
+EXPLAIN|Rome's been peaceful since Coriolanus went, and the tribunes are very pleased with themselves. Then the news comes in, one bit after another. The Volsces are attacking, and Coriolanus is leading them. Menenius and Cominius tell the tribunes that it's all their fault. The people say that they never really wanted to banish him.
+== 4.7
+WHERE|d|A camp, at a small distance from Rome.
+WHO|Aufidius, and one of his officers.
+WANT|Aufidius has started to wish that he hadn't.
+BEFORE|They're winning. Everybody says that it's all because of Coriolanus.
+@ 0-6
+> Aufidius comes in, with his lieutenant.
+> Aufidius: Are they still running after the Roman?
+> Lieutenant: I don't know what witchcraft he's got, but your soldiers treat him like a prayer before they eat, and he's all that they talk about at the table, and they thank him when they've finished. And you've been put in the shade in this war, sir, even by your own men.
+> Aufidius: I can't help it now, unless I do something that'll make our whole plan lame. He's prouder with me, even with me, than I thought he'd be when I first hugged him. But that's what he's like, and he hasn't changed. I've got to put up with what can't be mended.
+> Lieutenant: But I wish, sir, and I mean for your own sake, that you hadn't shared the command with him. Either you should've run it by yourself, or left it to him alone.
+> Aufidius: I understand you very well. And you can be sure that when it comes to adding it all up, he doesn't know what I can say against him. It looks as if he's doing everything well, and he thinks so, and so does everybody. He takes good care of the Volscian state, and he fights like a dragon, and he wins as soon as he pulls out his sword. But there's something that he's left undone, and it'll break his neck, or put mine in danger, whenever we settle up.
+> Lieutenant: Sir, please, do you think that he'll take Rome?
+o|fly|Run.
+p|as the grace ’fore meat|Grace is the prayer that you say before you eat. They're treating him like God.
+o|darken’d|Put in the shade.
+o|means|Some method.
+o|design|Plan.
+w|more proudlier|It was all hugs three weeks ago.
+o|changeling|Somebody who changes.
+o|amended|Mended.
+o|for your particular|For your own sake.
+o|solely|Alone.
+o|account|Settling up, like a bill.
+o|urge|Say.
+o|apparent|Plain.
+o|vulgar|Ordinary.
+o|husbandry|Careful management.
+o|hazard|Risk.
+w|he hath left undone|He doesn't say what. He's saving it.
+o|carry|Win.
+?|What's Aufidius going to do?|He'll wait. He'll let Coriolanus take Rome for him. When it's done, he'll bring out the thing that he's keeping back, whatever it is, and that'll be the end of him. He doesn't sound happy about it. He sounds like a man who's working out a sum.
+@ 7
+> Aufidius: Every place gives up to him before he's even sat down in front of it. And the nobles of Rome are his, and the senators and lords love him too. The tribunes aren't soldiers. And their people will be as quick to call him back as they were to throw him out. I think he'll be to Rome like the osprey is to the fish. It takes it because it was born a king. First he was a noble servant to them, but he couldn't carry his honors steadily. It may have been pride, and a man who's lucky every day always catches that. It may have been bad judgment, and he didn't use the chances that he had. Or it may have been his nature. He could only be one thing, and he couldn't get from the helmet to the cushion. He ruled the peace in the same stern way, and the same clothes, as he ran the war. One of these made him feared, and so he was hated, and so he was banished. He's got a taste of them all. Not all of all of them, I'll dare to clear him of that. But he's so good that it chokes you before you can say the bad part. So how good we are depends on what our times make of it. And power may think very well of itself, but there's no tomb as sure as the chair where it sits and praises what it's done. One fire drives out another fire. One nail drives out another nail. One right's brought down by another right, and strength's beaten by strength. Come on, let's go. When Rome's yours, Caius, you'll be the poorest man of all, and soon after that you'll be mine. (They go.)
+o|sits down|Camps in front of it.
+o|rash|Hasty.
+o|repeal|Calling him back.
+o|expel|Throw out.
+p|As is the osprey to the fish|An osprey's a big bird that catches fish. People said that the fish rolled over, and gave up, when they saw it.
+o|sovereignty|Being king.
+o|even|Steadily.
+o|taints|Spoils.
+o|defect|Fault.
+o|disposing|Using.
+p|From the casque to the cushion|A casque's a helmet. Cushions were for sitting on, in the senate. He couldn't swap one for the other.
+o|austerity and garb|Harshness, and style.
+o|spices|A taste.
+o|merit|Something good.
+b|To choke it in the utterance|Nobody's quite sure about this. It's probably that he's so good, you've got to swallow the rest.
+o|interpretation|What people make of it.
+o|commendable|Worth praising.
+b|Hath not a tomb so evident|This is one of the hardest bits in Shakespeare, and people have argued about it for ages. It may mean that the more you sit there praising your own power, the sooner you'll lose it.
+o|extol|Praise.
+j|One fire drives out one fire|They were old sayings. If you burned your finger, people said to hold it near the fire.
+o|shortly|Soon.
+?|Does he understand him?|Better than anybody. Is it pride? Is it bad judgment? Or is it just that he's only got one way to be, and it's the wrong one for sitting down? He can't make up his mind, and he's fair about it. It's a very clever speech, from a man who's planning a murder. He sees exactly how good he is. It doesn't help.
+EXPLAIN|Aufidius is jealous. His own soldiers love Coriolanus better than him. He says that he'll let him take Rome first, and then he'll get him.
