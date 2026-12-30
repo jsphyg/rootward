@@ -290,6 +290,13 @@ slRegulate.addEventListener('input', () => {
   slLen.value = String(L);
   controller?.setPendulumLength(L);
 });
+document.getElementById('btn-wb-now').addEventListener('click', () => {
+  syncSpeedButtons(1);
+  roScrub.textContent = 'Live';
+  slRegulate.value = slLen.value = '0.9936';
+  roLen.textContent = '99.4 cm';
+  controller?.setToNow();
+});
 document.getElementById('btn-wb-wind').addEventListener('click', () => controller?.windWorkbenchWeight());
 btnWbExplode.addEventListener('click', () => {
   const next = btnWbExplode.getAttribute('aria-pressed') !== 'true';

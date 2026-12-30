@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-home="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum Clock</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23241811' stroke='%23dfb255' stroke-width='2.5'/%3E%3Cpath d='M16 7v9l6 4' stroke='%2386c9bd' stroke-width='2.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<meta name="claude:search" content="An interactive 3D explainer showing how a pendulum clock works. Starts with a working wall clock, pulls it apart into its mechanical groups as you scroll, then rebuilds it piece by piece — weight and ratchet, pendulum, deadbeat anchor escapement, going train, 12:1 motion work, dial and hands — explaining why each part exists. Includes live sliders, slow-motion escapement stepping, X-ray dial view, optional synthesized tick-tock sound, and a final workbench.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="stage-col" aria-label="Interactive 3D pendulum clock">
+    <div class="stage-wrap">
+      <canvas id="clock-canvas" role="img" aria-label="3D model of a weight-driven pendulum clock"></canvas>
+      <div id="label-layer" class="label-layer" aria-hidden="false"></div>
+
+      <header class="topbar">
+        <div class="topbar-left">
+          <a class="home" href="index.html">← Game</a>
+          <span class="brand">Pendulum Clock</span>
+        </div>
+        <div class="topbar-right">
+          <button id="btn-reset-view" class="chip" type="button" hidden>Reset view</button>
+          <button id="btn-sound" class="chip" type="button" aria-pressed="false">Tick-tock: Off</button>
+        </div>
+      </header>
+
+      <div id="part-toast" class="part-toast" hidden role="status" aria-live="polite">
+        <div class="part-toast-body">
+          <strong id="part-name"></strong>
+          <span id="part-note"></span>
+        </div>
+        <div class="part-toast-actions">
+          <button id="part-jump" class="link-btn" type="button">Go to step</button>
+          <button id="part-close" class="icon-btn" type="button" aria-label="Dismiss part note">×</button>
+        </div>
+      </div>
+
+      <div class="stage-hint" id="stage-hint">Drag to turn · Tap any part</div>
+
+      <div id="webgl-fallback" class="webgl-fallback" hidden>
+        <p><strong>3D view is unavailable.</strong> Your browser or device has WebGL turned off, so the interactive model could not start. The written walkthrough beside this panel still covers every part of the clock.</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="story-col" id="story">
+    <nav class="chapter-rail" aria-label="Clock chapters" id="chapter-rail"></nav>
+
+    <section class="step is-active" data-step="0" id="step-0">
+      <div class="eyebrow">Start · The Finished Machine</div>
+      <h1>Pendulum Clock</h1>
+      <p class="lead">Every tick you hear is a steady tug-of-war between gravity, a swinging weight, and a tiny toothed catch.</p>
+      <p>Right now the whole clock is closed and running at real speed. Each half-swing takes one second, so the copper seconds hand at 12 o'clock advances once per beat.</p>
+      <p>Scroll down to pull the clock apart. Then we will rebuild it one problem at a time so every piece earns its place.</p>
+      <div class="readout-line">
+        <span>Clock time <b id="ro-time">--:--:--</b></span>
+        <span>Beat <b>1.000 s</b></span>
+      </div>
+      <div class="scroll-cue">Scroll to pull apart ↓</div>
+    </section>
+
+    <section class="step" data-step="1" id="step-1">
+      <div class="eyebrow">Overview · Pulled Apart</div>
+      <h2>Four Jobs, One Clock</h2>
+      <p>A mechanical clock looks dense when shut, yet its timekeeping parts sort cleanly into four simple jobs. Nothing inside is decoration.</p>
+      <dl class="job-list">
+        <div><dt class="c-brass">1 · Power</dt><dd>A falling brass weight stores energy and turns the first gear.</dd></div>
+        <div><dt class="c-steel">2 · Rhythm</dt><dd>The pendulum swings at one fixed tempo set by its length.</dd></div>
+        <div><dt class="c-copper">3 · The Handshake</dt><dd>The rocking anchor holds the weight back and steals a tiny push.</dd></div>
+        <div><dt class="c-teal">4 · Counting &amp; Face</dt><dd>Two sets of gears turn 1-second beats into minutes and hours.</dd></div>
+      </dl>
+      <p class="note">Drag the view to look between the plates, or tap any labeled piece to inspect it.</p>
+    </section>
+
+    <section class="step" data-step="2" id="step-2">
+      <div class="eyebrow">Step 1 · Power</div>
+      <h2>Gravity &amp; the Weight</h2>
+      <p>A clock needs a steady push to stay moving. Hang a brass weight on a cord wrapped around a drum, and Earth pulls it straight down. That turns the drum and the largest gear, called the <strong>great wheel</strong>.</p>
+      <p><strong>What goes wrong on its own:</strong> with nothing to slow it down, gravity dumps all its energy at once. Watch the weight plummet while the gears spin wildly.</p>
+      <p>When it reaches the bottom, a one-way toothed collar called the <strong>ratchet and click</strong> lets you wind the weight back up without dragging the rest of the clock backward.</p>
+      <div class="controls">
+        <div class="btn-row">
+          <button id="btn-power-wind" class="pill" type="button">Wind back up</button>
+          <button id="btn-power-drop" class="pill" type="button">Drop again</button>
+        </div>
+        <div class="readout-line">
+          <span>Status <b id="ro-power-status">Dropping freely</b></span>
+          <span>Cord unwound <b id="ro-power-pct">14%</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="3" id="step-3">
+      <div class="eyebrow">Step 2 · Rhythm</div>
+      <h2>The Pendulum</h2>
+      <p>To tame the falling weight, we need something that keeps an unshakeable beat. A weight hanging from a flexible steel strip, called a <strong>pendulum</strong>, takes almost the same time for every swing, even as the swing grows smaller. It is only <em>almost</em>: a wide swing takes a little longer than a narrow one, so a good clock keeps the swing small and the same size.</p>
+      <p>Try both sliders. Changing the <strong>rod length</strong> changes the tempo right away. Changing the <strong>bob weight</strong> barely changes the beat at all, because gravity pulls harder on a heavier bob by the same factor it is harder to move.</p>
+      <p><strong>What goes wrong on its own:</strong> friction and air steal a bit of energy every swing. Watch the arc shrink. Without tiny boosts, the pendulum stops.</p>
+      <div class="controls">
+        <label class="slider-row">
+          <span>Rod length <b id="ro-len">99.4 cm</b></span>
+          <input id="sl-len" type="range" min="0.25" max="1.60" step="0.005" value="0.9936">
+        </label>
+        <label class="slider-row">
+          <span>Bob weight <b id="ro-mass">1.8 kg</b></span>
+          <input id="sl-mass" type="range" min="0.5" max="4.0" step="0.1" value="1.8">
+        </label>
+        <div class="btn-row">
+          <button id="btn-push-pend" class="pill" type="button">Give it a push</button>
+        </div>
+        <div class="readout-line">
+          <span>Full swing (period) <b id="ro-period">2.000 s</b></span>
+          <span>Half-swing (beat) <b id="ro-beat">1.000 s</b></span>
+          <span>Arc <b id="ro-amp">10°</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="4" id="step-4">
+      <div class="eyebrow">Step 3 · The Handshake</div>
+      <h2>The Anchor Escapement</h2>
+      <p>This copper pair solves both problems at once. The toothed wheel is the <strong>escape wheel</strong>, driven by the falling weight. The rocking bridge above it is the <strong>anchor</strong>, connected straight to the pendulum.</p>
+      <p>Each beat runs a repeating loop of three moves:</p>
+      <ol class="phase-list">
+        <li data-phase="lock"><strong>Catch (Lock):</strong> One curved tooth tip rests flat on a pallet face. The weight waits.</li>
+        <li data-phase="impulse"><strong>Nudge (Impulse):</strong> As the pendulum crosses center, the angled tip slides across the pallet face, giving a tiny push back to the pendulum.</li>
+        <li data-phase="drop"><strong>Release (Drop):</strong> The opposite pallet drops in front of another tooth, making the sharp <em>tick</em> or <em>tock</em> sound.</li>
+      </ol>
+      <p>With 30 teeth and two pallets, one tooth clears every full left-and-right cycle (2 seconds). One full turn takes exactly 60 seconds.</p>
+      <div class="controls">
+        <div class="btn-row" role="group" aria-label="Escapement speed">
+          <button class="pill small seg-esc" data-esc="0.15" aria-pressed="false" type="button">0.15×</button>
+          <button class="pill small seg-esc" data-esc="0.35" aria-pressed="true" type="button">0.35×</button>
+          <button class="pill small seg-esc" data-esc="1" aria-pressed="false" type="button">1×</button>
+        </div>
+        <div class="btn-row">
+          <button id="btn-step-tick" class="pill" type="button">Step 1 tick</button>
+          <button id="btn-esc-pause" class="pill" type="button" aria-pressed="false">Pause</button>
+          <button id="btn-cues" class="pill" type="button" aria-pressed="true">Force cues: On</button>
+        </div>
+        <div class="readout-line">
+          <span>Stage <b id="ro-esc-stage">Locked</b></span>
+          <span>Active pallet <b id="ro-esc-pallet">Entry (left)</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="5" id="step-5">
+      <div class="eyebrow">Step 4 · Counting</div>
+      <h2>The Going Train</h2>
+      <p>The escape wheel turns once a minute—far too fast for the hour hand, and far too quickly to unwind a weight slowly. A chain of large toothed wheels meshing with tiny shafts called <strong>pinions</strong> divides the speed down.</p>
+      <p>Look at each ratio:</p>
+      <ul class="ratio-list">
+        <li><b>Escape (8t) → Third (64t)</b> — slows speed 8×</li>
+        <li><b>Third (8t) → Center (60t)</b> — slows speed 7.5×</li>
+        <li><b>Total Center → Escape:</b> 8 × 7.5 = <b>60×</b> (1 hr per turn!)</li>
+        <li><b>Great (72t) → Center (12t)</b> — 6× slower barrel so one winding lasts hours</li>
+      </ul>
+      <p>Notice how every meshing pair turns in <em>opposite</em> directions. Using three wheels between barrel and escape wheel flips the rotation so the center shaft and escape shaft both spin clockwise.</p>
+      <div class="controls">
+        <div class="btn-row" role="group" aria-label="Simulation speed">
+          <button class="pill small seg-speed" data-speed="1" aria-pressed="true" type="button">1×</button>
+          <button class="pill small seg-speed" data-speed="10" aria-pressed="false" type="button">10×</button>
+          <button class="pill small seg-speed" data-speed="60" aria-pressed="false" type="button">60×</button>
+          <button class="pill small seg-speed" data-speed="300" aria-pressed="false" type="button">300×</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="6" id="step-6">
+      <div class="eyebrow">Step 5 · Behind the Face</div>
+      <h2>Two Hands, One Post</h2>
+      <p>How do the minute and hour hands spin from the exact same center point at completely different speeds? Tucked directly behind the dial sits a compact gear set called the <strong>motion work</strong>.</p>
+      <p>The center shaft drives the <strong>cannon pinion</strong> (10 teeth), which carries the minute hand. It turns a side wheel (30 teeth) 3× slower. That wheel carries a small pinion (8 teeth) that drives the <strong>hour wheel</strong> (32 teeth) another 4× slower.</p>
+      <p>Multiply them together: 3 × 4 = <strong>12× slower</strong>. The hour wheel rides a hollow brass sleeve wrapped around the minute shaft, letting both hands share one post cleanly.</p>
+      <div class="controls">
+        <label class="slider-row">
+          <span>Turn the hands <b id="ro-scrub">Live</b></span>
+          <input id="sl-scrub" type="range" min="0" max="12" step="0.02" value="0">
+        </label>
+        <div class="btn-row">
+          <button class="pill small seg-speed" data-speed="120" aria-pressed="false" type="button">120×</button>
+          <button class="pill small seg-speed" data-speed="600" aria-pressed="false" type="button">600×</button>
+          <button id="btn-scrub-live" class="pill small" type="button">Back to live</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="7" id="step-7">
+      <div class="eyebrow">Step 6 · Frame &amp; Face</div>
+      <h2>Plates, Dial &amp; Case</h2>
+      <p>Even tiny misalignments make gear teeth bind and stop a clock. Two rigid brass <strong>plates</strong> bolted together with four pillars hold every steel shaft straight and parallel.</p>
+      <p>In front sits the enamel dial—its small 12 o'clock ring sits directly over the escape arbor so the seconds hand needs no extra gears at all. Around everything, the walnut case shields the swinging pendulum from stray room drafts.</p>
+      <div class="controls">
+        <label class="slider-row">
+          <span>Dial X-ray <b id="ro-xray-7">58%</b></span>
+          <input id="sl-xray-7" class="xray-sync" type="range" min="0" max="1" step="0.02" value="0.58">
+        </label>
+      </div>
+    </section>
+
+    <section class="step" data-step="8" id="step-8">
+      <div class="eyebrow">Finish · Interactive Workbench</div>
+      <h2>The Complete Clock</h2>
+      <p>Everything is back together and running on its own. Gravity pulls the weight, the anchor catches and nudges, the pendulum sets the tempo, and the gears count out seconds, minutes, and hours.</p>
+      <p>Fade the dial to X-ray inside, turn up speed to watch the 12:1 hands track together, or nudge the pendulum bob up and down to see how clockmakers regulate a real clock to the second.</p>
+      <div class="controls workbench">
+        <label class="slider-row">
+          <span>Dial X-ray <b id="ro-xray-8">100%</b></span>
+          <input id="sl-xray-8" class="xray-sync" type="range" min="0" max="1" step="0.02" value="1">
+        </label>
+        <label class="slider-row">
+          <span>Regulate bob <b id="ro-drift">0.0 s/day</b></span>
+          <input id="sl-regulate" type="range" min="0.97" max="1.018" step="0.0002" value="0.9936">
+        </label>
+        <div class="btn-row" role="group" aria-label="Workbench speed">
+          <button class="pill small seg-speed" data-speed="1" aria-pressed="true" type="button">1×</button>
+          <button class="pill small seg-speed" data-speed="10" aria-pressed="false" type="button">10×</button>
+          <button class="pill small seg-speed" data-speed="60" aria-pressed="false" type="button">60×</button>
+          <button class="pill small seg-speed" data-speed="600" aria-pressed="false" type="button">600×</button>
+        </div>
+        <div class="btn-row">
+          <button id="btn-wb-now" class="pill" type="button">Set to my time</button>
+          <button id="btn-wb-wind" class="pill" type="button">Wind weight</button>
+          <button id="btn-wb-explode" class="pill" type="button" aria-pressed="false">Explode view</button>
+          <button id="btn-wb-top" class="pill" type="button">Back to top</button>
+        </div>
+        <div class="readout-line">
+          <span>Time <b id="ro-wb-time">--:--:--</b></span>
+          <span>Weight left <b id="ro-wb-weight">84%</b></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="mobile-nav" aria-label="Step navigation">
+      <button id="btn-prev" class="pill small" type="button">← Back</button>
+      <span id="mobile-step-label">1 / 9</span>
+      <button id="btn-next" class="pill small" type="button">Next →</button>
+    </div>
+  </main>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

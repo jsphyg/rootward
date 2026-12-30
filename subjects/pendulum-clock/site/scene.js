@@ -59,10 +59,12 @@ const CALLOUT_DEFS = {
 };
 
 const BASE_ANGLES = computeTrainAngles(0);
-// Initial handsome face reading: 10:09:00
-const INIT_SEC_Z = 0;
-const INIT_MIN_Z = -(9 / 60) * Math.PI * 2;
-const INIT_HOUR_Z = -((10 + 9 / 60) / 12) * Math.PI * 2;
+// Seconds since midnight on this device. The gear ratios are exact, so a beat
+// phase of PI per second puts all three hands on this time.
+function deviceSeconds() {
+  const d = new Date();
+  return d.getHours() * 3600 + d.getMinutes() * 60 + d.getSeconds() + d.getMilliseconds() / 1000;
+}
 
 export function createClockSceneController({ canvas, labelLayer, audio, onState, onSelectPart, onWebGLError }) {
   let renderer;
@@ -125,8 +127,9 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     targetProgress: 0,
     currentProgress: 0,
     activeChapter: 0,
-    beatPhase: 0, // continuous regulated beat phase (PI per beat)
-    lastBeatIndex: 0,
+    beatPhase: deviceSeconds() * Math.PI, // continuous regulated beat phase (PI per beat)
+    lastBeatIndex: Math.floor(deviceSeconds()),
+    live: true, // false once the reader changes the clock's speed, length or hands
     // Interactive parameters
     speed: 1,
     pendulumLength: L_NOMINAL,
@@ -269,9 +272,9 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     const dSec = angles.escapeWheel - BASE_ANGLES.escapeWheel;
     const dMin = angles.centerWheel - BASE_ANGLES.centerWheel;
     const dHour = angles.hourWheel - BASE_ANGLES.hourWheel;
-    refs.secondsHand.rotation.z = INIT_SEC_Z + dSec;
-    refs.minuteHand.rotation.z = INIT_MIN_Z + dMin;
-    refs.hourHand.rotation.z = INIT_HOUR_Z + dHour;
+    refs.secondsHand.rotation.z = dSec;
+    refs.minuteHand.rotation.z = dMin;
+    refs.hourHand.rotation.z = dHour;
 
     const wy = CLOCK.drum.topY + (CLOCK.drum.bottomY - CLOCK.drum.topY) * weightNorm;
     refs.setWeightY(wy);
@@ -294,7 +297,7 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
 
     const period = pendulumPeriod(state.pendulumLength);
     const drift = dailyDriftSeconds(state.pendulumLength);
-    const totalSec = (state.beatPhase / Math.PI) * 1.0 + 10 * 3600 + 9 * 60;
+    const totalSec = state.beatPhase / Math.PI;
     const hh = Math.floor((totalSec / 3600) % 12) || 12;
     const mm = Math.floor((totalSec / 60) % 60);
     const ss = Math.floor(totalSec % 60);
@@ -530,6 +533,9 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
       state.beatPhase += dt * omegaBase * effSpeed;
     }
 
+    // Untouched clock: stay on the device's time (also after the tab was asleep).
+    if (state.live && ch !== 4) state.beatPhase = deviceSeconds() * Math.PI;
+
     const smoothBlend = Math.max(0, Math.min(1, (effSpeed - 6) / 14));
     const escState = evaluateEscapementBeat(state.beatPhase, smoothBlend);
     state.escStage = escState.stage;
@@ -569,7 +575,7 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     if (ch === 2) {
       // Power chapter: runaway weight without an escapement!
       if (state.powerMode === 'running') {
-        state.weightVel = Math.min(1.6, state.weightVel + dt * 0.65);
+        state.weightVel = Math.min(0.45, state.weightVel + dt * 0.15);
         state.weightNorm += state.weightVel * dt * 0.24;
         state.runawayAngle += state.weightVel * dt * 2.1; // CCW positive rotation.z
         if (state.weightNorm >= 1) {
@@ -616,7 +622,7 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
       applyTrainAnglesToMeshes(trainAngles, ch === 5 ? 0.25 : state.workbenchWeight);
       refs.pendulumPivot.rotation.z = escState.pendulumAngle;
       refs.anchorGroup.rotation.z = escState.pendulumAngle;
-      refs.setPendulumVisual(ch === 8 ? state.pendulumLength : L_NOMINAL, state.bobMass);
+      refs.setPendulumVisual(state.pendulumLength, state.bobMass);
     }
 
     // Force cue halos in Chapter 4 (Escapement close-up)
@@ -651,6 +657,7 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     },
     setSpeed(s) {
       state.speed = Number(s) || 1;
+      if (state.speed !== 1) state.live = false;
       emitState(true);
     },
     setEscSpeed(s) {
@@ -677,6 +684,7 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     },
     setPendulumLength(L) {
       state.pendulumLength = Math.max(0.25, Math.min(1.6, Number(L) || L_NOMINAL));
+      state.live = false;
       refs.setPendulumVisual(state.pendulumLength, state.bobMass);
       emitState(true);
     },
@@ -704,12 +712,23 @@ export function createClockSceneController({ canvas, labelLayer, audio, onState,
     },
     setMotionScrub(hours) {
       state.motionScrub = hours === null ? null : Number(hours);
+      // "Back to live" returns to the real time.
+      state.live = hours === null && state.speed === 1 && Math.abs(state.pendulumLength - L_NOMINAL) < 0.0005;
+      if (hours !== null) state.live = false;
     },
     setDialXray(opacity) {
       state.dialXray = Math.max(0, Math.min(1, Number(opacity)));
     },
     setForceExplode(on) {
       state.forceExplode = Boolean(on);
+      emitState(true);
+    },
+    setToNow() {
+      state.speed = 1;
+      state.pendulumLength = L_NOMINAL;
+      state.motionScrub = null;
+      state.live = true;
+      refs.setPendulumVisual(L_NOMINAL, state.bobMass);
       emitState(true);
     },
     windWorkbenchWeight() {
