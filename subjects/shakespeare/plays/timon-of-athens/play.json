@@ -1,0 +1,364 @@
+{
+ "title": "Timon of Athens",
+ "slug": "timon-of-athens",
+ "src": "timon-of-athens",
+ "sp": [],
+ "fix": [
+  [
+   "1.2",
+   22,
+   0,
+   "fatterers",
+   "flatterers"
+  ],
+  [
+   "1.1",
+   78,
+   0,
+   "more satiety",
+   "mere satiety"
+  ],
+  [
+   "1.2",
+   38,
+   4,
+   "from thy tale rise",
+   "from thy table rise"
+  ],
+  [
+   "2.1",
+   6,
+   1,
+   "in contempt",
+   "in compt"
+  ],
+  [
+   "3.1",
+   17,
+   5,
+   "I feel master’s passion",
+   "I feel my master’s passion"
+  ],
+  [
+   "3.2",
+   18,
+   0,
+   "a great deal of honoured!",
+   "a great deal of honour!"
+  ],
+  [
+   "3.2",
+   0,
+   0,
+   "Enter Lucilius, with",
+   "Enter Lucius, with"
+  ],
+  [
+   "4.3",
+   60,
+   8,
+   "live in an the spite",
+   "live in all the spite"
+  ],
+  [
+   "5.1",
+   61,
+   3,
+   "But if be sack",
+   "But if he sack"
+  ],
+  [
+   "1.1",
+   35,
+   3,
+   "the sleepy mount",
+   "the steepy mount"
+  ],
+  [
+   "4.3",
+   73,
+   15,
+   "hive with one winter",
+   "have with one winter"
+  ],
+  [
+   "4.3",
+   105,
+   0,
+   "the fox would eat three:",
+   "the fox would eat thee:"
+  ],
+  [
+   "4.3",
+   131,
+   0,
+   "slender sort of",
+   "slender ort of"
+  ],
+  [
+   "4.3",
+   123,
+   4,
+   "the light foam the sea",
+   "the light foam of the sea"
+  ]
+ ],
+ "show": {
+  "First Lord Second Lord": "First and Second Lords",
+  "Phrynia Timandra": "Phrynia and Timandra",
+  "Some speak": "Some Guests",
+  "Some Other": "Some Others",
+  "Lucilius’ Servant": "Lucius’ Servant",
+  "Banditti": "Bandits",
+  "Both": "Both Together"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "Everybody's got a present",
+  "1.2": "The big dinner",
+  "2.1": "A senator does his sums",
+  "2.2": "The bills",
+  "3.1": "An empty box",
+  "3.2": "If only you'd come yesterday",
+  "3.3": "Why wasn't I asked first?",
+  "3.4": "The waiting room",
+  "3.5": "Two days to leave",
+  "3.6": "The last dinner",
+  "4.1": "Goodbye, Athens",
+  "4.2": "Put out your hands",
+  "4.3": "Gold",
+  "5.1": "More visitors",
+  "5.2": "He isn't coming",
+  "5.3": "A grave",
+  "5.4": "The gates open"
+ },
+ "pitch": "Timon's the kindest man in Athens. He gives everybody everything. Then his money runs out, and he asks his friends for help, and not one of them gives him a penny. So he goes to live in a cave, and hates the whole human race. It's a short, angry, lopsided play, with some of the best insults that Shakespeare ever wrote, and it's got a lot to say about money.",
+ "ask": "If you've been wrong about everybody once, how do you stop yourself from being wrong about everybody again?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“flatterers were thine enemies” (1.2)",
+  "“pleased from thy table rise” (1.2)",
+  "“have the dates in compt” (2.1)",
+  "“I feel my master’s passion” (3.1)",
+  "“a great deal of honour” (3.2)",
+  "“all the spite”, “have with one winter’s brush”, “eat thee”, “the light foam of the sea” and “slender ort” (4.3)",
+  "“if he sack fair Athens” (5.1)",
+  "“steepy mount” and “mere satiety” (1.1)",
+  "the lord in 3.2 is Lucius, not Timon's servant Lucilius"
+ ],
+ "words": [
+  [
+   "talent",
+   "a huge sum of money"
+  ],
+  [
+   "bounty",
+   "being generous, or a present"
+  ],
+  [
+   "steward",
+   "the servant in charge of the house and the money"
+  ],
+  [
+   "want",
+   "often means need, or don't have"
+  ],
+  [
+   "means, estate",
+   "money and land"
+  ],
+  [
+   "bond",
+   "a signed promise to pay"
+  ],
+  [
+   "usurer",
+   "somebody who lends money for a lot of interest"
+  ],
+  [
+   "knave, rascal",
+   "crook"
+  ],
+  [
+   "meat",
+   "any food"
+  ],
+  [
+   "confound",
+   "destroy"
+  ],
+  [
+   "requite",
+   "pay back"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "hence, hither, thither",
+   "from here, to here, to there"
+  ]
+ ],
+ "who": [
+  [
+   "Timon",
+   "TY-mon",
+   "A very rich man in Athens. He gives it all away."
+  ],
+  [
+   "Flavius",
+   "FLAY-vee-us",
+   "His steward. He knows how much is left."
+  ],
+  [
+   "Apemantus",
+   "ap-uh-MAN-tus",
+   "A philosopher who's rude to everybody."
+  ],
+  [
+   "Alcibiades",
+   "al-sih-BY-uh-deez",
+   "A soldier, and a captain of Athens."
+  ],
+  [
+   "The Poet, the Painter, the Jeweller, the Merchant",
+   "",
+   "They've all got something to sell."
+  ],
+  [
+   "Lucullus",
+   "loo-KULL-us",
+   "A lord. He thinks that you've brought him a present."
+  ],
+  [
+   "Lucius",
+   "LOO-shus",
+   "A lord. He's so sorry."
+  ],
+  [
+   "Sempronius",
+   "sem-PROH-nee-us",
+   "A lord. He's insulted."
+  ],
+  [
+   "Ventidius",
+   "ven-TID-ee-us",
+   "A friend that Timon gets out of prison."
+  ],
+  [
+   "Lucilius",
+   "loo-SILL-ee-us",
+   "One of Timon's servants. He's in love."
+  ],
+  [
+   "Flaminius, Servilius",
+   "fluh-MIN-ee-us; ser-VILL-ee-us",
+   "Two more of Timon's servants."
+  ],
+  [
+   "Caphis, Titus, Hortensius, Philotus",
+   "KAY-fis; TY-tus; hor-TEN-shus; fy-LOH-tus",
+   "Servants of the people that Timon owes money to."
+  ],
+  [
+   "The Senators",
+   "",
+   "They run Athens, and they lend money."
+  ],
+  [
+   "Phrynia, Timandra",
+   "FRIN-ee-uh; tih-MAN-druh",
+   "Two women who travel with Alcibiades."
+  ],
+  [
+   "The Bandits",
+   "",
+   "Three thieves in the woods."
+  ]
+ ],
+ "who_fix": [
+  [
+   "1.1",
+   141,
+   "Timon"
+  ],
+  [
+   "1.2",
+   17,
+   "Apemantus"
+  ],
+  [
+   "1.2",
+   32,
+   "Timon"
+  ],
+  [
+   "1.2",
+   70,
+   "Timon"
+  ],
+  [
+   "4.3",
+   55,
+   "Timon"
+  ],
+  [
+   "5.4",
+   3,
+   "Alcibiades"
+  ],
+  [
+   "3.2",
+   1,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   3,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   5,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   7,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   10,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   12,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   14,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   16,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   18,
+   "Lucius"
+  ],
+  [
+   "3.2",
+   20,
+   "Lucius"
+  ]
+ ]
+}

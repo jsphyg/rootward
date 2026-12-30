@@ -178,5 +178,11 @@
   "title": "Troilus and Cressida",
   "kind": "Dark comedy about a war",
   "about": "The Trojan War with the shine rubbed off, and a love story that gets one night."
+ },
+ {
+  "slug": "timon-of-athens",
+  "title": "Timon of Athens",
+  "kind": "Tragedy, about money",
+  "about": "A man gives everything away, and finds out what his friends are worth."
  }
 ]
