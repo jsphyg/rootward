@@ -23,8 +23,8 @@ SP={(a,int(b)):v for a,b,v in C.get('sp',[])}   # speeches that the source print
 PART=[int(x) for x in sys.argv[sys.argv.index('-a')+1].split(',')] if '-a' in sys.argv else None   # -a 1,2 checks only those acts
 SHOW=C.get('show',{});TITLE=C['titles'];WORD={1:'One',2:'Two',3:'Three',4:'Four',5:'Five'}
 NAMES='|'.join(re.escape(x) for x in sorted({r['who'] for s in S.values() for r in s['rows'] if r['who']}|set(SHOW.values())|set(C.get('names',[]))|set('First Second Third Fourth Both All Everyone Servant Messenger'.split()),key=lambda x:-len(x)))
-lab=lambda i:{'P':'Prologue','E':'Epilogue','I1':'Induction 1','I2':'Induction 2'}.get(i[2:],i)
-full=lambda i:{'P':f'Act {i[0]}, Prologue' if i!='1.P' else 'Prologue','E':'Epilogue','I1':'Induction, Scene 1','I2':'Induction, Scene 2'}.get(i[2:],f'Act {i[0]}, Scene {i[2:]}')
+lab=lambda i:{'P':'Prologue','E':'Epilogue','I':'Induction','I1':'Induction 1','I2':'Induction 2'}.get(i[2:],i)
+full=lambda i:{'P':f'Act {i[0]}, Prologue' if i!='1.P' else 'Prologue','E':'Epilogue','I':'Induction','I1':'Induction, Scene 1','I2':'Induction, Scene 2'}.get(i[2:],f'Act {i[0]}, Scene {i[2:]}')
 def parse(txt):
     out=[];cur=g=None
     for ln in txt.split('\n'):

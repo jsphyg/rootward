@@ -1,0 +1,625 @@
+== 1.I
+WHERE|d|Warkworth. Before the castle.
+WHO|Rumour. It's gossip, turned into a person, with tongues painted all over its clothes.
+WANT|To spread a big lie before the truth can get here.
+BEFORE|There's been a battle at Shrewsbury. The rebels lost, and Prince Hal killed Hotspur, who was their hero. Hotspur's father hasn't heard yet.
+@ 0-1:19
+> Rumour comes in, painted all over with tongues.
+> Rumour: Open your ears! Would any of you block them up, when loud Rumour's talking? I go from the east to the setting west, riding on the wind like a fast horse, and I tell everybody about the things that get started on this ball of earth. Lies ride on my tongues, all the time. I tell them in every language, and I stuff people's ears with false stories. I talk about peace, while hidden hatred hurts the world behind a safe smile. And who else but me makes people call up frightened armies and get ready to defend themselves, when the year's swollen up with some other trouble, and everybody thinks that cruel war's got it pregnant, and there's nothing in it at all? Rumour's a pipe, that's blown by guesses and suspicions. It's so easy to play that even the big stupid monster with more heads than you can count, the crowd that never agrees and never stays still, can get a tune out of it.
+b|loud Rumour|It's gossip, walking around on two legs. The actor's costume had tongues painted all over it.
+o|vent of hearing|Your ear-hole.
+o|orient|East.
+o|drooping|Where the sun goes down.
+p|Making the wind my post-horse|A post-horse was the fastest way to send news. You changed to a fresh one every few miles.
+o|still unfold|Always tell people about.
+o|commenced|Started.
+o|slanders|Lies about people.
+o|covert enmity|Hidden hatred.
+o|fearful musters|Frightened calling up of soldiers.
+o|Whiles|While.
+p|big year|The year's like a woman with a big belly. Everybody thinks that war's the father, and that there's a battle on the way.
+o|swoln|Swollen.
+o|no such matter|Nothing of the kind.
+o|surmises, jealousies, conjectures|Guesses and suspicions. "Jealousies" means suspicions here.
+o|stop|One of the holes in a pipe, that you put your fingers on.
+p|blunt monster with uncounted heads|It's the crowd. It's got lots of heads and no brain.
+o|still-discordant|Always arguing.
+?|Why start with a man covered in tongues?|A play about a war usually starts with a king. This one starts with a lie. Everybody in the play's going to act on something that isn't true. The father thinks that his son's alive, the old men think that they were wild once, and Falstaff thinks that he'll be rich. Rumour's telling you how to watch it.
+@ 1:20-39
+> Rumour: But why am I cutting up my own body, to show how it works, here in front of my own family? You all know me. Why am I here? I'm running ahead of King Harry's victory. In a bloody field at Shrewsbury he's beaten young Hotspur and his men, and he's put out the fire of the rebellion with the rebels' own blood. But what am I doing, telling the truth right at the start? My job's to spread it around that Prince Harry was killed by noble Hotspur's angry sword, and that the king had to bow his holy head, as low as death, in front of furious Douglas. I've spread that all through the country towns between the king's battlefield at Shrewsbury and this worm-eaten old castle of rough stone, where Hotspur's father, old Northumberland, is lying there pretending to be sick. The messengers are coming in tired, and not one of them's got any news that he didn't learn from me. They bring sweet, false comfort from Rumour's tongues, and it's worse than bad news that's true.
+> Rumour goes.
+o|anatomize|Cut up, like doctors do, to see how it works.
+j|Among my household|He means us, the audience. He's saying that we're his family, because we all gossip.
+o|field by Shrewsbury|It's where Henry IV, Part 1 ended, with a big battle.
+o|office|Job.
+o|noise abroad|Spread around.
+b|Harry Monmouth|It's Prince Hal. He was born in Monmouth, in Wales.
+b|noble Hotspur|His real name was Harry Percy. He was the rebels' best fighter, and he's dead.
+b|the Douglas|The Earl of Douglas, a Scot, who fought for the rebels.
+o|anointed|Holy. A king had oil put on his head by a bishop.
+o|hold|Castle.
+o|crafty-sick|Pretending to be sick. It's one word, and it tells you everything about him.
+o|posts|Messengers.
+o|tiring|Tiring themselves out.
+w|worse than true wrongs|He's right. If you get bad news, you can start to deal with it. If you get good news that's false, you've got to lose it all over again.
+?|Who's he calling his family?|You. Everybody in the theater. He doesn't need to explain what a rumor is, because everybody there's passed one on. Then he tells us the truth about the battle, by mistake, and he's annoyed with himself. So we know more than anybody in the next scene does. We'll have to sit there and watch a father be told that his son's alive.
+EXPLAIN|Before the story starts, a figure called Rumour comes on, covered with tongues. He says that he's gossip, and that he's just told the whole country a lie. The prince killed Hotspur, and he's told everybody that Hotspur killed the prince. Now he's going to Hotspur's father's castle, to watch it arrive.
+== 1.1
+WHERE|d|The same.
+WHO|The Earl of Northumberland, Hotspur's father. Lord Bardolph, who's a friend of his. Then two men with news, Travers and Morton.
+WANT|Northumberland wants to know if his son's alive.
+BEFORE|He didn't go to the battle. He sent a message that he was sick, and his son fought without him.
+@ 0-8
+> Lord Bardolph comes in.
+> Lord Bardolph: Hey, who's on the gate here?
+> The porter opens the gate.
+> Lord Bardolph: Where's the earl?
+> Porter: Who shall I say you are?
+> Lord Bardolph: Tell the earl that Lord Bardolph's waiting for him here.
+> Porter: His lordship's gone out for a walk in the orchard. If your honor would just knock at the gate, he'll answer it himself.
+> Northumberland comes in.
+> Lord Bardolph: Here's the earl.
+> The porter goes.
+o|attend|Wait for.
+o|Please it your honour|If your honor wouldn't mind.
+@ 9-12
+> Northumberland: What's the news, Lord Bardolph? Every minute now must be the father of something violent. These are wild times. War's like a horse that's been fed too well. It's broken loose, and it's gone mad, and it knocks down everything in front of it.
+> Lord Bardolph: Noble earl, I've got definite news for you from Shrewsbury.
+> Northumberland: Good news, please God!
+> Lord Bardolph: As good as you could wish for. The king's nearly dead of his wounds. And your son's had such good luck that Prince Harry's been killed outright. Douglas has killed both the Blunts. Young Prince John and Westmoreland and Stafford have run away from the field. And Harry Monmouth's fat pig, that great ship Sir John, is your son's prisoner. Oh, there hasn't been a day like it, so well fought, so well finished off and so fairly won, to make people proud of their own times, since Caesar was winning!
+o|stratagem|Violent event.
+o|contention|Fighting.
+p|Full of high feeding|A horse that's had too much rich food goes wild, and you can't hold it.
+o|bears down|Knocks over.
+o|an God will|If God wants it.
+o|in the fortune of|Because of the good luck of.
+b|both the Blunts|One of them, Sir Walter, died because he was dressed as the king.
+o|brawn|Fattened pig. It's Falstaff.
+p|hulk|A great big heavy ship.
+w|Is prisoner to your son|Nearly all of this is wrong. He's repeating what Rumour said.
+o|dignify|Make proud.
+o|fortunes|Successes.
+?|How much of this is true?|Almost nothing. The king isn't wounded. The prince isn't dead. Falstaff isn't a prisoner. Notice how good the story sounds, with its names and its details. A lie that's got a lot of details in it's much easier to believe.
+@ 13-19
+> Northumberland: How do you know this? Did you see the battlefield? Have you come from Shrewsbury?
+> Lord Bardolph: I talked to somebody who'd come from there, my lord. He was a well-brought-up gentleman, with a good name, and he told me this news freely, as the truth.
+> Northumberland: Here's my servant Travers. I sent him out last Tuesday to find out what was going on.
+> Travers comes in.
+> Lord Bardolph: My lord, I passed him on the road. He hasn't got anything definite, beyond what he may have picked up from me.
+> Northumberland: Now, Travers, what good news have you got?
+> Travers: My lord, Sir John Umfrevile told me to turn back, with happy news, and he had a better horse, so he got ahead of me. After him a gentleman came galloping up, nearly dead from going so fast, and he stopped beside me, to let his bleeding horse get its breath. He asked me the way to Chester, and I asked him what the news was from Shrewsbury. He told me that the rebels had had bad luck, and that young Harry Percy's spur was cold. Then he let his good horse go, and he bent forward and kicked his spurs into the poor tired animal's heaving sides, right up to the wheel. And he shot off so fast that he looked as if he was eating up the road. He didn't wait for any more questions.
+o|derived|Known. "Where did you get it from?"
+o|field|Battlefield.
+o|render’d me|Gave me.
+o|listen after|Try to find out.
+o|over-rode|Rode past.
+o|furnish’d with|Given.
+o|certainties|Definite facts.
+t|haply|Maybe. It isn't "happily".
+p|retail|Sell on, like a shop does. It's gossip that's been sold twice.
+o|tidings|News.
+b|Sir John Umfrevile|We never meet him. He may be a leftover from an earlier draft.
+o|better horsed|On a better horse.
+o|spurring hard|Going at top speed.
+o|forspent|Worn out.
+o|breathe|Rest.
+t|demand|Ask. It wasn't rude then.
+p|young Harry Percy’s spur was cold|"Hotspur" was his nickname, because he was always digging his spurs in. If they're cold, he's stopped.
+o|gave his able horse the head|Let his good horse go as fast as it liked.
+o|armed heels|Heels with spurs on.
+o|jade|Tired horse.
+o|rowel-head|The little wheel with spikes, at the end of a spur.
+p|devour the way|Eat up the road.
+o|Staying no longer question|Not waiting to be asked any more.
+@ 20-25
+> Northumberland: Ha! Say that again. Did he say that young Harry Percy's spur was cold? That Hotspur was Coldspur? That the rebels had had bad luck?
+> Lord Bardolph: My lord, I'll tell you what. If my young lord, your son, hasn't won, then I swear on my honor that I'll swap my whole estate for a silk shoelace. Don't even talk about it.
+> Northumberland: Then why would that gentleman who rode past Travers give him such proof that we'd lost?
+> Lord Bardolph: Who, him? He was some worthless man, who'd stolen the horse that he was riding, and I bet my life that he was guessing. Look, here's more news.
+> Morton comes in.
+> Northumberland: Yes, and this man's face is like the first page of a book. It tells you that it's going to be a tragedy. That's how the beach looks, when the proud sea's been all over it, and left its marks. Tell me, Morton, did you come from Shrewsbury?
+j|Of Hotspur Coldspur|It's a pun, and he's saying it about his own son. He isn't laughing.
+o|have not the day|Hasn't won.
+o|for a silken point|In exchange for a silk lace, that you tied your clothes with.
+o|barony|Land and title as a lord.
+o|instances|Proof.
+o|hilding|Worthless.
+o|at a venture|By guessing.
+p|title-leaf|The first page of a book. When a book was sad, it sometimes had a black border.
+o|strand|Beach.
+o|imperious flood|Proud sea.
+o|witness’d usurpation|Proof that it's been there, and taken what wasn't its own.
+?|Why's Lord Bardolph so sure?|He's told somebody that his son's alive, and he can't bear to take it back. So he says that the other man was a thief, and that he was only guessing. He'd bet his whole estate on it. He isn't lying. He heard it from a nice man with good manners, and he liked it, and that was enough. It's how it works now, too.
+@ 26-28
+> Morton: I ran from Shrewsbury, my noble lord. Hateful Death had put on his ugliest mask there, to scare our side.
+> Northumberland: How are my son and my brother? You're shaking. And your white cheeks can tell me your message better than your tongue can. It was a man just like this, so weak, so lifeless, so gloomy, so dead in his looks, so miserable, who pulled back King Priam's curtain in the middle of the night, and wanted to tell him that half his city of Troy had been burned. But Priam found the fire before the man found his tongue, and I've found my Percy's death before you've told me about it. This is what you want to say: "Your son did this and this, your brother did this, and noble Douglas fought like that." You'll fill my greedy ear with the brave things that they did. But in the end, and it'll stop my ear for good, you've got a sigh, that'll blow all this praise away, and it'll end with, "Brother, son, and all of them are dead."
+> Morton: Douglas is alive, and so's your brother, so far. But as for my lord, your son...
+p|his ugliest mask|Death's like an actor, who's dressed up to frighten people.
+o|apter|Better, quicker.
+o|errand|Message.
+o|dull|Gloomy.
+o|woe-begone|Miserable.
+b|Drew Priam’s curtain|Priam was the king of Troy. The Greeks got in at night, hidden in a wooden horse, and burned the city.
+o|ere he his tongue|Before the man could speak.
+o|Stopping|Filling.
+j|to stop my ear indeed|The first time, "stop" means to fill it up. This time it means that he'll never want to hear anything again.
+w|But, for my lord your son|He doesn't have to finish it.
+@ 29-31
+> Northumberland: He's dead, then. Look how quickly fear can talk! When a man's afraid of something that he doesn't want to know, he knows by instinct, from other people's eyes, that it's happened. But say it, Morton. Tell an earl that he's guessed wrong. I'll be happy to be insulted like that, and I'll make you rich for doing me that wrong.
+> Morton: You're too great a man for me to contradict. Your instinct's right, and your fears are too sure.
+> Northumberland: But even so, don't say that Percy's dead. I can see a strange confession in your eye. You're shaking your head, and you think that it's dangerous, or a sin, to tell the truth. If he's been killed, say so. It's no offense to report that he's dead. It's a sin to tell lies about the dead, but not to say that a dead man isn't alive. But the first person to bring bad news has got a losing job, and for ever afterward his voice sounds like a gloomy bell, that people remember ringing for a friend who was dying.
+o|suspicion|Fear, a feeling that something's wrong.
+o|is chanced|Has happened.
+o|his divination lies|He's guessed wrong.
+w|sweet disgrace|If a servant told an earl that he was a liar, he'd be in big trouble. Northumberland's begging to be called one.
+o|gainsaid|Contradicted.
+o|spirit|Instinct.
+o|hold’st it fear|Think that it's dangerous.
+o|belie|Tell lies about.
+o|office|Job.
+o|sullen|Gloomy.
+b|tolling a departing friend|They rang the church bell when somebody was dying, so that people would pray.
+?|What does he feel sorry for, in the middle of all this?|The messenger. He says that nobody forgives the person who brings bad news. For the rest of his life, his voice will sound like a funeral bell. It's true, and it's strange that he can think of it now.
+?|If he knows, why does he keep on talking?|He works it out as soon as he sees the man's face. Then he makes two long speeches. As long as he's talking, nobody can say it. "He is dead" is something that he can bear to say himself, because then somebody might tell him that he's wrong. He even offers money for it. And we know why this is worse for him than for most fathers. He was supposed to be there.
+@ 32-33:13
+> Lord Bardolph: I can't believe that your son's dead, my lord.
+> Morton: I'm sorry that I've got to make you believe something that I wish to God I'd never seen. But I saw him with my own eyes. He was covered with blood, he was hitting back weakly, and he was tired and out of breath. He was fighting Harry Monmouth, and Monmouth's quick anger beat Percy, who'd never been frightened of anything, down to the ground, and he never got up from there alive. To be short: his spirit used to light a fire in the dullest farm boy in his camp. When the news got around that he was dead, it took the fire and the heat out of the bravest men in his army. His metal was what made his whole side into steel. Once that was gone, all the rest of them bent back on themselves, like dull, heavy lead.
+o|state|Condition.
+o|quittance|Hitting back.
+o|out-breathed|Out of breath.
+o|In few|In a few words.
+o|bruited|Talked about.
+o|best-temper’d|Strongest. You "temper" steel, to make it hard.
+j|metal|It means "metal", and also "mettle", which is courage. They were the same word.
+o|party|Side.
+o|abated|Made blunt, or made weaker.
+@ 33:14-30
+> Morton: And just as a heavy thing goes fastest of all when you throw it, our men, who were heavy with losing Hotspur, were so light with fear that arrows never flew faster at a target than our soldiers flew off the field, when what they were aiming at was safety. Then noble Worcester was captured, much too soon. And that furious Scot, bloody Douglas, whose hard-working sword had killed three men who were dressed up as the king, began to lose his courage too. He made the ones who ran away look better, by doing it himself, and he tripped because he was scared, and he was caught. The long and the short of it is that the king's won, and he's sent an army out fast to fight you, my lord. Young Lancaster and Westmoreland are leading it. That's all the news there is.
+o|Upon enforcement|When it's thrown.
+w|heavy in Hotspur’s loss|It's a clever idea about something terrible. They were heavy with sadness, so they flew like something heavy that's been thrown.
+b|noble Worcester|He's Northumberland's brother. The king had him killed after the battle, but they don't know that yet.
+o|well-labouring|Hard-working.
+b|the appearance of the king|The king had several men dressed up like him, to confuse people. Douglas kept on killing the wrong one.
+o|’Gan vail his stomach|Began to lose his courage. "Vail" is to lower.
+o|grace the shame|Make it look less shameful.
+o|power|Army.
+o|conduct|Leading.
+b|young Lancaster|It's Prince John, the king's younger son.
+o|at full|Complete.
+@ 34:0-13
+> Northumberland: I'll have plenty of time to grieve for this. There's medicine in poison. If I'd been well, this news would've made me sick. I'm sick, and it's made me well, a bit. When a poor man's joints are so weak with fever that they fold up under him, like hinges with no strength in them, sometimes he can't stand it any more, and he bursts out of his nurse's arms like a fire. That's how it is with me. My body was weak with one kind of grief. Now it's wild with another kind, and it's three times as strong. So get away from me, you silly little crutch! A steel glove, with scales on it, has got to go on this hand now. And get away, you sick man's cap! You're much too soft a guard for a head that princes want to hit, now that they've tasted winning.
+o|physic|Medicine.
+o|Having been well|If I'd been well.
+o|buckle|Bend.
+o|fit|Attack of fever.
+o|keeper|Nurse.
+w|enraged with grief|The first "grief" is being sick. The second one's being sad.
+o|nice|Silly, for weak people.
+o|gauntlet|Metal glove.
+o|quoif|Tight cap, that sick people wore.
+o|wanton|Soft.
+o|flesh’d with|Excited by. Hunting dogs were given a bit of meat, to make them fiercer.
+@ 34:14-24
+> Northumberland: Put iron around my forehead, and then let the roughest hour that time and hatred can bring come and frown at angry Northumberland! Let the sky kiss the earth! Don't let Nature hold back the wild sea any more! Let order die! And don't let this world be a stage any longer, where the fighting drags on for act after act. Let one spirit rule in every heart, the spirit of Cain, the first son ever born. Then, when every heart's set on blood, this rough scene can finish, and darkness can bury the dead!
+o|ragged’st|Roughest.
+o|feed contention|Keep the fighting going.
+o|a lingering act|He's an actor's character, and he's talking about acts and scenes.
+b|the first-born Cain|In the Bible, he's the first baby ever born. He killed his brother.
+o|rude|Rough.
+?|Do you believe him?|He throws down his crutch, and he asks for the end of the world. It's a magnificent speech. But look at who's giving it. Rumour told us that he was only pretending to be sick. So he didn't need the crutch, and he didn't need to stay at home. If he'd been this angry last week, his son might be alive. Watch what he does next time, and not what he says.
+@ 35-37
+> Travers: You're hurting yourself with these wild feelings, my lord.
+> Lord Bardolph: Dear earl, don't cut off your wisdom from your honor.
+> Morton: The lives of all the friends who love you are leaning on your health. If you give yourself up to these storms, it's bound to break down. You added up what this war might cost, my noble lord, and you worked out the chances, before you said, "Let's raise an army." You'd thought already that when the blows were being handed out, your son might fall. You knew that he was walking along the edge over a long drop, and that he was more likely to fall in than to get across. You knew that he was made of flesh that could be wounded and scarred, and that his bold spirit would take him to where the danger was thickest. And you still said, "Go." You saw all of it very clearly, and none of it could hold you back from doing this, because your mind was made up. So what's happened? What has this bold plan brought, except the thing that was always likely to come?
+o|strained|Overdone.
+o|complices|Friends who are in it with you.
+o|give o’er|Give in.
+o|perforce|Of course, it has to.
+o|cast the event|Worked out how it might end.
+o|make head|Raise an army.
+o|presurmise|Guess beforehand.
+o|dole|Handing out.
+o|advised|Aware.
+o|capable|Able to have, open to.
+o|forward|Bold.
+o|trade|Business.
+o|apprehended|Understood.
+o|stiff-borne|Stubborn.
+o|like to be|Likely to happen.
+@ 38-39:12
+> Lord Bardolph: All of us who are in on this loss knew that we were sailing on a sea so dangerous that it was ten to one against getting out alive. And we still sailed, because what we hoped to win was so big that it choked off any thought about the danger. And now that the ship's gone over, let's sail again. Come on, we'll all put in everything, our bodies and our goods.
+> Morton: It's more than time. And my most noble lord, I've heard for certain, and I'm telling you the truth, that the good Archbishop of York's taken up arms, with a well-equipped army. He's a man who ties his followers to him with a double knot. My lord, your son only had their bodies to fight for him, just shadows, that looked like men. Because of that word "rebellion", what their bodies were doing got cut off from what their souls thought. They fought as if they felt sick, because they had to, like people drink medicine. Only their weapons seemed to be on our side. As for their spirits and souls, that word "rebellion" had frozen them up, like fish in a pond.
+o|engaged to|Tied up in.
+o|wrought our life|Got out alive.
+o|Choked the respect|Stopped us from thinking about.
+o|o’erset|Turned over, like a boat.
+o|put forth|Set sail, or bet.
+o|gentle|Noble.
+o|up|In rebellion.
+o|well-appointed|Well equipped.
+o|surety|Promise, tie.
+o|but the corpse|Only the bodies.
+o|queasiness|Feeling sick.
+p|As men drink potions|You hold your nose, and you get it down.
+?|What does the word "rebellion" do?|It stopped them from fighting properly. They thought that it was a sin, so only their bodies turned up. Morton says that an archbishop will fix that. He'll call the same thing "religion", and then they'll fight. Nothing's changed except the word.
+@ 39:13-40:*
+> Morton: But now the bishop's turning revolt into religion. People think that he's sincere and that his thoughts are holy, so they follow him with their bodies and with their minds. And he makes his rebellion bigger, with the blood of handsome King Richard, scraped off the stones at Pomfret. He says that his quarrel comes from heaven. He tells them that he's standing over a bleeding country, that's gasping for its life under great Bolingbroke. And people of every kind are flocking to follow him.
+> Northumberland: I knew about this before, but to tell you the truth, this grief had wiped it out of my mind. Come in with me, and every one of you, give me your advice about the best way to be safe and to get revenge. Get messengers and letters, and make friends fast. We never had so few of them, and we never needed them more.
+> They all go.
+p|fish are in a pond|It's a cold, exact picture. They were there, and they couldn't move.
+o|insurrection|Revolt.
+o|enlarge his rising|Make his rebellion bigger.
+b|scraped from Pomfret stones|King Richard the Second was murdered in the castle there. The archbishop's carrying some of the dried blood around, like something from a saint.
+o|Derives from|Says that it comes from.
+o|bestride|Stand over, to protect somebody who's fallen.
+b|great Bolingbroke|It's the king. He was called that before he took the crown, and his enemies still call him that.
+o|more and less|Great people and small ones.
+o|aptest|Best.
+EXPLAIN|A lord arrives at Northumberland's castle, with wonderful news. The rebels have won, and Hotspur's killed the prince. Then somebody else hears something different. Then a man comes in who was actually there, and nobody has to ask him. You can see it on his face. Hotspur's dead, and the king's army's on its way here.
+== 1.2
+WHERE|b|London. A street.
+WHO|Sir John Falstaff, the prince's fat old friend, with a very small page boy. And the Lord Chief-Justice, who's the top judge in England.
+WANT|The judge wants to tell Falstaff off. Falstaff wants to borrow money.
+BEFORE|Everybody thinks that Falstaff killed Hotspur, because he said that he did, and the prince let him. So he's a hero now.
+@ 0-2
+> Falstaff comes in, with his page, who's carrying his sword and shield.
+> Falstaff: You there, you giant, what does the doctor say about my pee?
+> Page: He said, sir, that the pee itself was good and healthy, but that whoever owned it might have more diseases than he knew about.
+j|you giant|The page is tiny. The prince picked him, so that the two of them would look funny together.
+o|water|Pee. Doctors looked at it in a bottle, to see what was wrong with you.
+o|owed|Owned.
+@ 3~Men of all
+> Falstaff: All sorts of men are proud of making fun of me. The brain of man, that silly lump of clay, can't invent anything funny, except what I think up, or what they think up about me. I'm not only witty myself, I'm the reason that other men are witty. I'm walking here in front of you like a sow that's squashed all her piglets except one. If the prince gave you to me for any reason except to make me look big, then I'm no judge. You damn little root, you'd be better as a badge in my hat than as a servant walking behind me. I've never had a servant as small as a carving on a ring before. But I won't set you in gold or silver. I'll put you in cheap clothes, and send you back to your master, as a jewel.
+o|gird at|Make fun of.
+o|foolish-compounded clay|Lump of clay that was mixed by a fool. In the Bible, God made man out of clay.
+o|tends to|Leads to.
+w|the cause that wit is in other men|It's the truest thing that he ever says. It's four hundred years later, and people are still making jokes about him.
+j|like a sow that hath overwhelmed all her litter but one|He's the pig, and the page is the one piglet that she hasn't sat on.
+o|set me off|Make me look good.
+o|whoreson|Damn. It's really "son of a whore", but he says it about everything.
+j|mandrake|A root that looks like a little man.
+o|fitter|More suitable.
+o|manned with|Given as a servant.
+o|agate|A stone, with a tiny figure carved on it, for a ring.
+o|vile apparel|Cheap clothes.
+?|Why did the prince give him a tiny servant?|It's a joke that lasts all day. Everywhere he goes, there's a huge man with a very small boy behind him. Falstaff knows it, too, and he makes the joke himself before anybody else can.
+@ 3~the juvenal, the prince
+> Falstaff: Yes, that boy, the prince, your master. He hasn't got any fluff on his chin yet. I'll grow a beard on the palm of my hand sooner than he'll get one on his cheek. And he still isn't shy of saying that he's got a face like a king. God can finish it whenever he likes. There isn't a hair wrong with it yet. He can keep it as the king's face on a coin, because no barber's ever going to earn sixpence out of it. And he struts around as if he'd been a man since his father was a bachelor. He can keep his own grace, but he's nearly out of mine, I can promise him that. What did Master Dombledon say about the satin for my short cloak and my baggy pants?
+j|juvenal|Young man. It sounds a bit like "jewel".
+o|fledged|Covered with feathers, like a young bird.
+o|stick to say|Be shy about saying.
+j|face-royal|A king's face. A "royal" was also a gold coin, with the king's face on it, and a barber can't shave a coin.
+o|amiss|Wrong.
+o|crowing|Boasting, like a rooster.
+o|writ man|Called himself a man.
+j|He may keep his own grace|You called a prince "your grace". It also means being liked.
+o|slops|Wide, baggy pants.
+?|Is he really annoyed with the prince?|He and Hal used to be together every day. Now Hal isn't here, and Falstaff can't stop talking about him. He says that he's a boy with no beard, who thinks too much of himself, and that he's nearly gone off him. You don't say that about somebody unless you're wondering whether they've gone off you. Keep an eye on this. It's what the play's about.
+@ 4-7
+> Page: He said, sir, that you'd have to get him somebody better than Bardolph to promise that he'd be paid. He wouldn't take his signature, or yours. He didn't think that it was safe.
+> Falstaff: Damn him, like the greedy man in the Bible! And I hope to God that his tongue gets hotter! What a dirty traitor! What a sneaky yes-man, to lead a gentleman on, and then insist on security! These short-haired shopkeepers don't wear anything now except high shoes, and bunches of keys on their belts. And if you've agreed on an honest deal with them, then they've got to insist on security! I'd sooner that they put rat poison in my mouth than tried to shut it with "security". I expected him to send me twenty-two yards of satin, as I'm a true knight, and he sends me "security". Well, he can sleep very securely. He's got the horn of plenty, and his wife's bright behavior shines right through it, but he still can't see it, though he's got his own lantern to light him. Where's Bardolph?
+> Page: He's gone to Smithfield to buy your worship a horse.
+> Falstaff: I bought him in St. Paul's, and he'll buy me a horse in Smithfield. If I could just get myself a wife in a brothel, I'd have a servant, a horse and a wife.
+o|procure|Get.
+o|better assurance|A better promise that he'll be paid.
+b|than Bardolph|He's one of Falstaff's friends, with a very red nose. He isn't the Lord Bardolph from the last scene.
+o|band|Bond, a written promise to pay.
+b|like the glutton|In a story from the Bible, a greedy rich man's in hell, and he begs for a drop of water for his tongue.
+b|Achitophel|A man in the Bible who gave King David advice, and then betrayed him.
+j|yea-forsooth knave|A shopkeeper who's too polite to swear. He says "Yes, indeed" to everything, and then he won't give you credit.
+o|bear a gentleman in hand|Lead him on.
+o|stand upon|Insist on.
+o|smooth-pates|Men with short hair. Puritans in business wore it like that.
+o|through with|Agreed with.
+o|taking up|Buying on credit.
+o|as lief|Just as soon.
+o|ratsbane|Rat poison.
+o|looked a’ should|Expected that he'd.
+j|he may sleep in security|He's playing with the word. The man thinks that he's safe, and his wife's cheating on him.
+j|the horn of abundance|A horn full of fruit and flowers, for good luck. But a man whose wife cheated was supposed to grow horns too.
+j|lightness of his wife|Lanterns had windows made of thin horn. "Light" also means sleeping around.
+o|lanthorn|Lantern.
+o|Smithfield|London's horse and cattle market. People got cheated there a lot.
+b|in Paul’s|The big cathedral. Men who were looking for jobs hung around inside it.
+j|a wife in the stews|"Stews" were brothels. There was a saying that you shouldn't get your servant in St. Paul's, your horse in Smithfield, or your wife in a brothel.
+@ 8-21
+> The Lord Chief-Justice comes in, with a servant.
+> Page: Sir, here comes that lord who sent the prince to prison, for hitting him over Bardolph.
+> Falstaff: Keep close. I won't see him.
+> Chief-Justice: Who's that, walking over there?
+> Servant: Falstaff, if it please your lordship.
+> Chief-Justice: The one we wanted to question about the robbery?
+> Servant: Yes, my lord. But he's done good service since, at Shrewsbury. And I hear that he's on his way to Lord John of Lancaster now, with some soldiers.
+> Chief-Justice: What, to York? Call him back here.
+> Servant: Sir John Falstaff!
+> Falstaff: Boy, tell him that I'm deaf.
+> Page: You'll have to talk louder. My master's deaf.
+> Chief-Justice: I'm sure he is, when it's anything good. Go and pull his elbow. I've got to talk to him.
+> Servant: Sir John!
+> Falstaff: What! A young man like you, and begging! Aren't there any wars? Aren't there any jobs? Doesn't the king need men? Don't the rebels need soldiers? It's a shame to be on any side except one. But it's a worse shame to beg than to be on the worst side, even if it was worse than the word "rebellion" could make it.
+b|committed the Prince for striking him|It's an old story. The prince hit the top judge in the country, and the judge sent him to prison. Remember it for the end.
+o|Wait close|Stay near me, keep hidden.
+o|an’t please|If it please.
+o|in question|Being asked about.
+b|the robbery|In Part 1, Falstaff robbed some travelers at Gad's Hill.
+o|charge|Command of soldiers.
+o|pluck|Pull.
+j|What! a young knave, and begging|He knows perfectly well that it's the judge's servant. He's treating him as a beggar.
+o|were it worse than|Even if it were worse than.
+@ 22-28
+> Servant: You've made a mistake about me, sir.
+> Falstaff: Why, sir, did I say that you were an honest man? Forget about my being a knight and a soldier for a minute: if I'd said that, I'd have been a filthy liar.
+> Servant: Then please, sir, do forget about being a knight and a soldier, and let me tell you that you're a filthy liar, if you say that I'm anything except an honest man.
+> Falstaff: Let you tell me that! Lay down something that's grown onto me! If you get any permission from me, hang me. And if you take it for yourself, you'd be better off hanged. You're following the wrong trail. Get out! Go away!
+> Servant: Sir, my lord wants to talk to you.
+> Chief-Justice: Sir John Falstaff, a word with you.
+> Falstaff: My good lord! God give your lordship a good day. I'm glad to see your lordship out and about. I heard that your lordship was sick. I hope your lordship's got the doctor's permission to go out. Your lordship isn't completely past being young, but you've got a slight taste of age about you now, a little flavor of the salt of time. I do beg your lordship to look after your health very carefully.
+j|I had lied in my throat|He's just called the servant dishonest, very politely.
+o|leave|Permission.
+o|grows to me|Is part of me.
+o|hunt counter|Follow the scent backward, like a stupid dog.
+o|avaunt|Get out.
+o|abroad|Out of the house.
+o|by advice|With the doctor's permission.
+o|clean|Completely.
+o|smack|Taste.
+o|relish|Flavor.
+j|the saltness of time|He's telling the most important judge in England that he's old, and going off.
+o|reverent|Respectful.
+?|What's he up to here?|He doesn't want to talk to the judge. So first he's deaf. Then he's shocked to be bothered by a beggar. Then he's insulted. He's making as much noise as he can, about anything at all, except the thing that they want to ask him.
+@ 29-40
+> Chief-Justice: Sir John, I sent for you, before you went off to Shrewsbury.
+> Falstaff: If it please your lordship, I hear that his majesty's come back from Wales feeling rather unwell.
+> Chief-Justice: I'm not talking about his majesty. You wouldn't come when I sent for you.
+> Falstaff: And I also hear that his highness has been hit by that damn apoplexy.
+> Chief-Justice: Well, God make him better! Now please, let me talk to you.
+> Falstaff: As I understand it, this apoplexy's a kind of tiredness, if it please your lordship. It's the blood going to sleep, a damn tingling.
+> Chief-Justice: Why are you telling me about it? Let it be what it is.
+> Falstaff: It comes from too much grief, and from studying, and worry on the brain. I've read about what causes it, in Galen. It's a kind of deafness.
+> Chief-Justice: I think you've caught it yourself, because you don't hear what I'm saying to you.
+> Falstaff: Very good, my lord, very good. Or rather, if it please you, it's the disease of not listening, the sickness of not paying attention, that's bothering me.
+> Chief-Justice: Locking up your heels would cure your ears. And I don't mind being your doctor.
+> Falstaff: I'm as poor as Job, my lord, but I'm not as patient. Your lordship could give me a dose of prison because I'm so poor. But as for my being your patient, and doing what you order, wise men might have a grain of doubt about that, or even a whole spoonful.
+o|discomfort|Bad news, or feeling unwell.
+o|apoplexy|A stroke.
+o|lethargy|Tiredness, a deep sleep.
+o|perturbation|Worry.
+b|Galen|A famous Greek doctor. People still used his books.
+o|marking|Paying attention.
+o|withal|With.
+o|punish you by the heels|Put you in the stocks, or in prison.
+b|as poor as Job|In the Bible, he loses everything, and he puts up with it very patiently.
+j|not so patient|He's the judge's "patient" and he isn't "patient".
+o|minister|Give, like medicine.
+o|in respect of|Because of.
+j|some dram of a scruple|A dram and a scruple were tiny weights that chemists used. A scruple's also a small doubt.
+?|Why does he keep on about the king's health?|Every time the judge says "I sent for you", he changes the subject. He does it five times. The joke is that he's describing deafness, to a man who can't get him to listen.
+@ 41-54
+> Chief-Justice: I sent for you to come and talk to me, when there were charges against you that you could've died for.
+> Falstaff: And I got advice at the time from my lawyer, who knows about the laws for soldiers, and I didn't come.
+> Chief-Justice: Well, the truth is, Sir John, that you've got a very big bad name.
+> Falstaff: Anybody who can do up my belt couldn't have a smaller one.
+> Chief-Justice: You haven't got much to live on, and your waste is great.
+> Falstaff: I wish that it was the other way around. I wish that I had more to live on, and a slimmer waist.
+> Chief-Justice: You've led the young prince astray.
+> Falstaff: The young prince has led me astray. I'm the blind man with the big belly, and he's my dog.
+> Chief-Justice: Well, I don't want to rub a wound that's only just healed. Your day's work at Shrewsbury's put a thin layer of gold over that night's work of yours on Gad's Hill. You can thank these noisy times for letting you get away with that quietly.
+> Falstaff: My lord?
+> Chief-Justice: But since it's all right now, keep it that way. Don't wake a sleeping wolf.
+> Falstaff: Waking a wolf's as bad as smelling a fox.
+> Chief-Justice: What! You're like a candle, with the best part burned away.
+> Falstaff: I'm a big party candle, my lord, all fat. If I said that I was wax, the way that I've grown would prove it.
+o|for your life|That you could be hanged for.
+j|the laws of this land-service|He was a soldier, so the ordinary law couldn't touch him.
+o|infamy|A very bad name.
+j|cannot live in less|He's so fat that he couldn't "live in" anything smaller.
+o|means|Money.
+o|slender|Thin.
+j|my waist slenderer|"Waste" and "waist" sound the same.
+b|the fellow with the great belly|unsure Probably a blind beggar that people knew, whose dog led him around.
+o|gall|Rub, hurt.
+o|gilded over|Covered with a thin layer of gold.
+o|exploit|Deed.
+o|unquiet time|War.
+o|o’er-posting|Getting away with. You ride past it very fast.
+j|smell a fox|Be suspicious. He's calling the judge one, too.
+j|wassail candle|A big candle for a party. They were made of tallow, which is animal fat.
+j|say of wax|Candles are made of wax, and to "wax" also means to grow.
+o|approve|Prove.
+?|Do you like the judge?|It's easy to miss, but he's quite a good comedian himself. He gives Falstaff straight lines, and he keeps his temper. He lets him off the robbery. Most men with that much power would have had him arrested by now. Shakespeare wants you to respect him, for later.
+@ 55-59
+> Chief-Justice: Every white hair on your face ought to make you more grave.
+> Falstaff: More gravy, gravy, gravy.
+> Chief-Justice: You follow the young prince up and down, like his bad angel.
+> Falstaff: Not so, my lord. A bad angel's a coin that's too light, and I hope that anybody who looks at me will accept me without weighing me. But in some ways, I admit, I won't pass. I don't know. Goodness gets so little respect, in these apple-sellers' times, that a really brave man has to look after bears. A quick mind's made into a barman, and wastes its cleverness on adding up bills. All a man's other gifts aren't worth a gooseberry, the way that these mean times bend them. You people who are old don't think about what we who are young can do. You measure the heat in our livers against the bitterness in your own. And those of us who are leading the way in youth are jokers too, I've got to admit.
+> Chief-Justice: Are you putting your name down on the list of the young? You've got "old" written all over you! Haven't you got a watery eye? A dry hand? A yellow cheek? A white beard? A leg that's getting smaller, and a belly that's getting bigger? Isn't your voice cracked? Aren't you short of breath? Haven't you got two chins, and only half a brain? Hasn't age blasted every bit of you? And you still call yourself young? Shame, shame, shame on you, Sir John!
+o|his effect of gravity|Its job, of making you serious.
+j|gravy, gravy, gravy|He's very fat, and he sweats.
+j|your ill angel is light|An "angel" was a gold coin. If it was too light, somebody had been scraping bits off it, and nobody would take it.
+o|cannot go|Can't walk, or can't pass as money.
+o|costermonger|Fruit seller. He means times when everything's about money.
+o|bear-herd|A man who leads a tame bear around.
+o|pregnancy|A quick mind.
+o|tapster|Barman.
+o|reckonings|Bills.
+o|appertinent|Belonging.
+o|livers|People thought that your passions came from there.
+o|galls|Where bitterness came from.
+o|vaward|Front of an army.
+o|wags|Jokers.
+o|characters|Letters, like you write. He means that it's written all over him.
+j|your chin double? your wit single|He's got two chins and one small brain.
+o|blasted|Withered.
+o|Fie|Shame on you.
+?|Who's winning?|The judge has got the law, the facts and the last word. And it doesn't matter. Everything that he throws at Falstaff comes back as a joke. "Waste" turns into "waist", and "gravity" turns into "gravy". You start by thinking that the judge is dull, and by the end you may like him. He's nearly smiling. But he's told the truth in one long list, and Falstaff can't joke it away. He's old.
+@ 60-63
+> Falstaff: My lord, I was born at about three o'clock in the afternoon, with a white head and a rather round belly. As for my voice, I've lost it with shouting to the hounds, and singing hymns. I won't prove that I'm young any more than that. The truth is that I'm only old in my judgment and my understanding. And if anybody wants to have a dancing match with me for a thousand marks, let him lend me the money, and I'll take him on! As for the prince boxing your ears, he did it like a rude prince, and you took it like a sensible lord. I've told him off for it, and the young lion's sorry. Not in ashes and sackcloth, mind you, but in new silk and old wine.
+> Chief-Justice: Well, God send the prince a better friend!
+> Falstaff: God send the friend a better prince! I can't get him off my hands.
+> Chief-Justice: Well, the king's split you and Prince Harry up. I hear that you're going with Lord John of Lancaster, against the Archbishop and the Earl of Northumberland.
+o|something a|Rather a.
+o|halloing|Shouting to the dogs when you're hunting.
+o|anthems|Hymns. He hasn't been inside a church for years.
+o|caper|Dance, jump around.
+o|marks|A mark was about two-thirds of a pound.
+o|have at him|I'll take him on.
+o|box of the ear|Slap on the side of the head.
+o|sensible|Reasonable. Also, able to feel it.
+o|marry|Mind you.
+b|ashes and sackcloth|In the Bible, that's what you put on to show that you're sorry.
+o|sack|Strong, sweet wine. It's nothing like "sackcloth".
+j|God send the companion a better prince|He turns it around in one second.
+o|severed|Separated.
+@ 64-67
+> Falstaff: Yes, and I've got your sweet, pretty brain to thank for it. But all of you who stay at home, kissing my Lady Peace, please pray that our armies don't meet on a hot day. I swear to God that I'm only taking two shirts with me, and I don't plan to sweat any more than usual. If it's a hot day, and I wave anything around except a bottle, I hope I never spit white again. A dangerous job can't stick its head out without me being pushed onto it. Well, I can't last for ever. But it's always been a trick of us English, that if we've got a good thing, we use it too much. If you've got to say that I'm an old man, you ought to let me rest. I wish to God that my name didn't scare the enemy so much. I'd sooner be eaten away by rust than scrubbed down to nothing by never keeping still.
+> Chief-Justice: Well, be honest, be honest. And God bless your journey!
+> Falstaff: Will your lordship lend me a thousand pounds, to get me ready?
+> Chief-Justice: Not a penny, not a penny. You're too impatient to carry a cross. Goodbye. Say hello to my cousin Westmoreland for me.
+> The Chief-Justice and his servant go.
+o|look you pray|Mind that you pray.
+o|spit white|unsure Probably be healthy, or have a drink. Nobody's quite sure.
+o|peep out his head|Show itself.
+o|alway|Always.
+j|to make it too common|To use it so much that it gets worn out.
+o|scoured|Scrubbed.
+o|perpetual|Never stopping.
+j|Will your lordship lend me|He's got nerve. The man wants to put him in prison.
+o|furnish me forth|Get me ready.
+j|to bear crosses|To put up with trouble, or to carry coins. Some coins had a cross on them.
+o|commend me|Give my best wishes.
+?|Does he expect to get the money?|Probably not. But it costs nothing to ask, and you've got to admire it. He's just been told that he's fat, old and a disgrace. A thousand pounds was a fortune. A worker might make ten pounds in a year.
+@ 68-72
+> Falstaff: If I do, flip me like a coin, with a hammer that takes three men to lift. A man can't separate old age from being greedy for money, any more than he can separate young bodies from sex. But gout hurts the old ones, and the pox pinches the young ones, so neither of them needs my curses. Boy!
+> Page: Sir?
+> Falstaff: How much money's in my purse?
+> Page: Two shillings and sixpence.
+> Falstaff: I can't find a cure for this wasting disease in my purse. Borrowing only drags it out, and drags it out, but nobody can cure it. Go and take this letter to my Lord of Lancaster. Take this one to the prince, and this one to the Earl of Westmoreland. And take this one to old Mistress Ursula. I've sworn every week that I'd marry her, since I saw the first white hair on my chin. Get going. You know where to find me.
+> The page goes.
+> Falstaff: To hell with this gout! Or to hell with this pox! One or the other's playing tricks with my big toe. It doesn't matter if I limp. I can blame it on the war, and my pension will look more reasonable. A clever man can use anything. I'll make a profit out of being sick.
+> Falstaff goes.
+o|fillip me|Flip me in the air. Boys did it to toads, by hitting one end of a plank.
+o|three-man beetle|A huge hammer, that three men had to lift.
+o|covetousness|Being greedy for money.
+o|gout|A painful swelling in the feet, that old rich men got.
+o|pox|A disease that you caught from sex.
+o|the degrees|Ages of life.
+o|prevent|Get there before.
+o|groats|A groat was four pennies.
+o|consumption|A disease that made you waste away.
+o|About it|Get on with it.
+o|halt|Limp.
+o|colour|Excuse.
+o|commodity|Profit.
+?|What's he going to do about his sore toe?|He'll say that he was hurt in the war. He's got gout, or something worse, and he's already thinking about his pension. It's funny, and it's not very far from what he did with Hotspur's body. He finds something horrible, and he works out what it's worth. "I will turn diseases to commodity." It's his whole way of life, in six words.
+EXPLAIN|Falstaff's walking down the street, showing off, with a tiny servant behind him. The top judge in England stops him. He wanted to question him about a robbery, but Falstaff's a war hero now, so he tells him off instead. Falstaff pretends to be deaf. Then he pretends to be young. Then he asks him for a thousand pounds.
+== 1.3
+WHERE|a|York. The Archbishop’s palace.
+WHO|The Archbishop of York, and three lords who are on his side: Mowbray, Hastings, and Lord Bardolph.
+WANT|To work out whether they've got enough men to fight the king.
+BEFORE|They've got an army. But they need Hotspur's father too, and he let his own son down.
+@ 0-7
+> The Archbishop comes in, with Lords Hastings, Mowbray and Bardolph.
+> Archbishop: So now you've heard why we're fighting, and you know what we've got to fight with. And now, my most noble friends, please, all of you, tell me plainly what you think of our chances. Lord marshal, you first. What do you say?
+> Mowbray: I agree that we've got good reason to fight. But I'd be happier if I could see how, with what we've got, we can look the king's big army in the eye.
+> Hastings: The men that we've got on our lists now come to twenty-five thousand good soldiers. And for more, we're mostly hoping for great Northumberland. His heart's on fire with the wrongs that he's suffered.
+> Lord Bardolph: Then this is the question, Lord Hastings. Can the twenty-five thousand that we've got now stand up for themselves without Northumberland?
+> Hastings: With him, they can.
+> Lord Bardolph: Yes, well, that's the point. But if we think that we're too weak without him, then in my judgment we shouldn't go too far till we've got his help in our hands. In a business that's as bloody as this, we can't let in guesses and hopes and suppositions about help that isn't certain.
+> Archbishop: That's very true, Lord Bardolph. That's exactly what happened to young Hotspur at Shrewsbury.
+o|means|Resources, the men and the money.
+o|lord marshal|It's Mowbray. His family had the title.
+o|allow the occasion|Agree with the reason.
+o|better satisfied|Told more clearly.
+o|puissance|Strength.
+o|musters|Soldiers that have been called up.
+o|file|List.
+o|men of choice|Good, picked men.
+o|supplies|Extra soldiers.
+o|incensed|Burning.
+o|hold up head|Stand up for ourselves.
+o|marry|Well, indeed.
+o|by the hand|Actually here.
+o|theme|Business.
+o|aids incertain|Help that isn't certain.
+?|Has he learned something?|A few scenes ago he bet his estate on a rumor. Now he's the only careful man in the room. He says that you can't fight a war with guesses and hopes. He's learned it the hard way, and he's right. The trouble is that the man they're all counting on is Northumberland, and they all know what he did last time.
+@ 8-10:16
+> Lord Bardolph: It was, my lord. He padded himself out with hope. He ate air, because he'd been promised more men, and he kidded himself with thoughts of an army that turned out to be much smaller than the smallest one that he'd imagined. And so, with a big imagination, like a madman's got, he led his army to their deaths, and jumped into ruin with his eyes shut.
+> Hastings: But if you'll excuse me, it never hurt anybody to write down what's likely, and what there is to hope for.
+> Lord Bardolph: Yes, it does, in a war like this one, that's happening right now. Hoping's like seeing the buds come out too early in spring. You can't be half as sure that they'll turn into fruit as you can be afraid that the frost's going to kill them. When we want to build, first we look at the land, and then we draw a plan. And when we've seen what the house looks like, we've got to work out what it'll cost. If we find that it's more than we can afford, what do we do? We draw the plan again, with fewer rooms, or in the end we don't build at all. This is a much bigger job. It's nearly pulling down one kingdom and putting up another. So we ought to look at the land and the plan a lot harder, and agree on a solid foundation,
+p|lined himself with hope|Like a coat that's lined with something warm. It was the only thing that he was wearing.
+o|supply|More soldiers.
+o|project|Thinking about.
+o|Proper to|That belongs to.
+t|winking|With his eyes shut. It isn't with one eye, like now.
+o|likelihoods|What's likely.
+w|Yes, if this present quality of war|unsure Something's gone wrong with the words here, and nobody's sure how to fix it. He means that hoping can hurt you, when the war's happening now.
+o|instant|Happening right now.
+o|warrant|Promise.
+p|When we mean to build|It comes from the Bible. Before you build a tower, you sit down and work out if you can pay for it.
+o|plot|Piece of land.
+o|model|Plan.
+o|figure|Design.
+o|rate|Work out.
+o|erection|Building.
+o|ability|What we can afford.
+o|offices|Rooms, above all the kitchens and store rooms.
+o|desist|Stop trying.
+o|Consent|Agree.
+@ 10:17-13:*
+> Lord Bardolph: and ask people who know, and find out what we've really got, and whether it can carry a job like this, and weigh it against what he's got. If we don't, we're building a fort out of paper and numbers, and using the names of men instead of men. It's like somebody who plans a house that he can't afford to build. Half way through, he gives up, and he leaves his expensive half a house standing there naked for the clouds to cry on, and for rough, cruel winter to ruin.
+> Hastings: Suppose that our hopes, that still look as if they'll be born healthy, are born dead. Suppose that we've got every single man already that we can expect. I still think that we're strong enough, just as we are, to be a match for the king.
+> Lord Bardolph: What, has the king only got twenty-five thousand?
+> Hastings: Against us, no more than that. No, not even that many, Lord Bardolph. There's so much fighting now that he's got to split his army in three. One part's against the French, and one's against Glendower, and he's got to use the third part against us. So the shaky king's cut into three, and his treasure chests make a hollow sound, because he's poor, and they're empty.
+o|estate|What we've got.
+o|undergo|Carry.
+o|his opposite|Its enemy.
+p|fortify in paper|Build a castle out of paper. It's an army that's only a list.
+w|the names of men instead of men|It's a good warning for anybody who's ever made a plan. You can't fight with a list.
+o|part-created cost|Expensive thing, that's half made.
+p|weeping clouds|The house hasn't got a roof on. It's half built, and it's raining.
+o|churlish|Rough, bad-tempered.
+o|yet likely|Still looking likely.
+o|utmost man of expectation|Every last man that we can expect.
+o|equal with|Be a match for.
+o|To us|Against us.
+o|brawl|Fight.
+o|heads|Armies.
+b|Glendower|He was leading the Welsh against the king.
+o|perforce|He has to.
+o|take up|Fight.
+o|coffers|Money chests.
+?|Is it good advice?|It's excellent. Work out what you've got. Don't count people who only said that they might come. If you can't afford it, build something smaller, or don't build. Everybody in the room agrees. And then they decide to go ahead without Northumberland, which is just what he's told them not to do.
+?|Are they right about the king?|Partly. He is split three ways, and he is short of money. But they're only looking at the things that help them. Nobody asks who's leading the army that's coming here, and what he's like. They'll find out.
+@ 14-17
+> Archbishop: We don't have to be afraid that he'll pull all his armies together, and come against us with everything he's got.
+> Hastings: If he did that, he'd leave his back with no armor on it, and the French and the Welsh would be barking at his heels. Don't ever worry about that.
+> Lord Bardolph: Who's likely to lead his army here?
+> Hastings: The Duke of Lancaster, and Westmoreland. The king himself and Harry Monmouth are going against the Welsh. But I haven't had any definite news about who's been put in charge against the French.
+o|several strengths|Different armies.
+o|Baying|Barking, like dogs that are hunting something.
+o|like|Likely to.
+o|substituted|Put in charge, instead of the king.
+@ 18-20
+> Archbishop: Let's go ahead, and tell everybody why we're fighting. The country's sick of the man it chose. It loved him so greedily that it ate too much of him. If you build your house on the hearts of the crowd, it'll always be wobbly. Oh, you silly mob, how loudly you beat on heaven's door, asking for blessings on Bolingbroke, before he was what you wanted him to be! And now you've got yourself dressed up in what you wanted, you greedy animal, you're so full of him that you're making yourself sick, to throw him up. That's just how you threw up royal Richard, you common dog, out of your greedy stomach. And now you want to eat up your own dead vomit, and you're howling, because you can't find it. What can you trust, in times like these? The people who wanted Richard dead, when he was alive, are in love with his grave now. You threw dirt on his handsome head, when he came sighing through proud London, behind Bolingbroke, that everybody was cheering. Now you're crying, "Oh, earth, give us that king back, and take this one!" Oh, how damned men's thoughts are! The past and the future always look best, and what we've got now looks worst.
+> Mowbray: Shall we go and get our men together, and set off?
+> Hastings: Time's our master, and time's telling us to go.
+> They all go.
+o|occasion of our arms|Reason for our fighting.
+o|commonwealth|Country.
+o|surfeited|Eaten till it's sick.
+o|giddy|Unsteady.
+o|vulgar heart|Hearts of ordinary people.
+t|fond|Silly.
+o|many|Crowd.
+o|trimm’d|Dressed up.
+o|cast him up|Throw him up.
+o|disgorge|Throw up.
+p|eat thy dead vomit up|It's from the Bible: "As a dog returns to his vomit, so a fool returns to his folly."
+o|enamour’d on|In love with.
+b|threw’st dust upon his goodly head|When Bolingbroke led King Richard through London, people threw dirt on him from the windows.
+o|admired|That everybody was looking at.
+w|Past and to come seems best|Everybody says that things used to be better, and that they'll be better again. Nobody ever likes what they've got.
+o|draw our numbers|Get our men together.
+o|time’s subjects|We've got to do what time tells us.
+?|Isn't he doing the same thing?|He's disgusted with the crowd. They cheered for Bolingbroke, and now they want Richard back. But who's asking them to change their minds again? He is. He's walking around with Richard's blood in a box. He needs the very thing that he hates in them. It's a brilliant speech, and it could be about himself.
+EXPLAIN|The rebels hold a meeting. They've got twenty-five thousand men. Is it enough without Northumberland? One of them says that you shouldn't start to build a house until you've added up the cost, and that Hotspur died from hoping. The others say that the king's got three wars to fight, and no money. So they go ahead. The archbishop says that people always want the king that they haven't got.
