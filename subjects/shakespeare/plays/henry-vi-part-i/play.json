@@ -1,0 +1,357 @@
+{
+ "title": "Henry VI, Part 1",
+ "slug": "henry-vi-part-i",
+ "src": "henry-vi-part-i",
+ "sp": [
+  [
+   "1.5",
+   3,
+   "Talbot"
+  ],
+  [
+   "3.3",
+   10,
+   "Pucelle"
+  ],
+  [
+   "3.3",
+   12,
+   "Pucelle"
+  ],
+  [
+   "4.2",
+   3,
+   "Talbot"
+  ],
+  [
+   "5.3",
+   3,
+   "Pucelle"
+  ],
+  [
+   "5.3",
+   51,
+   "Suffolk"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   2,
+   4,
+   "His sparking eyes",
+   "His sparkling eyes"
+  ],
+  [
+   "1.1",
+   14,
+   10,
+   "dim your horrors new-begot",
+   "dim your honours new-begot"
+  ],
+  [
+   "1.1",
+   18,
+   3,
+   "crowned king of Rheims",
+   "crowned king in Rheims"
+  ],
+  [
+   "1.2",
+   10,
+   1,
+   "stiff to strike on",
+   "still to strike on"
+  ],
+  [
+   "1.3",
+   24,
+   0,
+   "Cardinals’s men",
+   "Cardinal’s men"
+  ],
+  [
+   "1.6",
+   5,
+   8,
+   "rich-jewel’d of Darius",
+   "rich-jewel’d coffer of Darius"
+  ],
+  [
+   "2.5",
+   12,
+   18,
+   "this haughty attempt",
+   "this haughty great attempt"
+  ],
+  [
+   "2.5",
+   12,
+   31,
+   "In whom the tide rested",
+   "In whom the title rested"
+  ],
+  [
+   "4.1",
+   40,
+   33,
+   "together and digest.",
+   "together and digest"
+  ],
+  [
+   "4.6",
+   4,
+   5,
+   "bears me fail and die",
+   "bears me fall and die"
+  ],
+  [
+   "5.4",
+   36,
+   7,
+   "tribute, submit thyself",
+   "tribute, and submit thyself"
+  ],
+  [
+   "5.5",
+   7,
+   0,
+   "Yes, lord, her",
+   "Yes, my lord, her"
+  ],
+  [
+   "5.5",
+   10,
+   4,
+   "And not seek a queen",
+   "And not to seek a queen"
+  ]
+ ],
+ "show": {
+  "Pucelle": "Joan",
+  "King": "King Henry",
+  "John": "Young Talbot",
+  "Cardinal": "Winchester",
+  "Serving-men": "Servants",
+  "First Serving-man": "First Servant",
+  "Second Serving-man": "Second Servant",
+  "Third Serving-man": "Third Servant",
+  "Master-Gunner": "Master Gunner"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "A dead king and bad news",
+  "1.2": "The girl from Lorraine",
+  "1.3": "Blue coats and brown coats",
+  "1.4": "The boy with the cannon",
+  "1.5": "Joan and Talbot",
+  "1.6": "France's saint",
+  "2.1": "In their nightshirts",
+  "2.2": "An invitation",
+  "2.3": "The countess's trap",
+  "2.4": "The rose garden",
+  "2.5": "The old man in the Tower",
+  "3.1": "Shake hands",
+  "3.2": "Four sacks of corn",
+  "3.3": "Burgundy turns",
+  "3.4": "A new earl",
+  "4.1": "The king picks a rose",
+  "4.2": "A herd of deer",
+  "4.3": "York can't help",
+  "4.4": "Somerset can't help",
+  "4.5": "Father and son",
+  "4.6": "Father and son again",
+  "4.7": "The names of Talbot",
+  "5.1": "The red hat",
+  "5.2": "Not so fast",
+  "5.3": "Devils, and a princess",
+  "5.4": "The end of Joan",
+  "5.5": "In love with a description"
+ },
+ "pitch": "A great king dies, and his son's a baby. The English own half of France, and they're about to lose it, partly because of a farm girl called Joan of Arc, and mostly because their own lords can't stand each other. Two of them have a row in a garden, and pick a white rose and a red one, and that's the start of thirty years of trouble. It's one of the first plays that Shakespeare worked on, and it's rough in places. He almost certainly didn't write it by himself. Lots of experts think that somebody else, maybe Thomas Nashe, wrote most of Act 1, and that the rose garden and Talbot's last battle are by Shakespeare. It's unfair to Joan, too, and I'll tell you where.",
+ "ask": "Who really loses France, the people who fought for it or the people who argued?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“sparkling eyes”, “honours new-begot” and “crowned king in Rheims” (1.1)",
+  "“still to strike on” (1.2), and “Cardinal’s men” in a stage direction (1.3)",
+  "“rich-jewel’d coffer of Darius” (1.6)",
+  "“haughty great attempt” and “the title rested” (2.5)",
+  "a stray full stop after “digest” (4.1)",
+  "“bears me fall and die” (4.6)",
+  "“and submit thyself” (5.4)",
+  "“Yes, my lord, her” and “And not to seek” (5.5)"
+ ],
+ "words": [
+  [
+   "Dauphin",
+   "the King of France's oldest son. The English won't call him king"
+  ],
+  [
+   "Pucelle",
+   "a maid, or a virgin. It's what the French called Joan"
+  ],
+  [
+   "regent, protector",
+   "somebody who rules for a king who's too young"
+  ],
+  [
+   "France, Burgundy",
+   "often the king or duke, not the country"
+  ],
+  [
+   "Plantagenet",
+   "York's family name"
+  ],
+  [
+   "maid",
+   "a girl, or a virgin"
+  ],
+  [
+   "yield",
+   "give up"
+  ],
+  [
+   "host, powers",
+   "an army"
+  ],
+  [
+   "dissension",
+   "quarreling"
+  ],
+  [
+   "alarum",
+   "trumpets and drums in a battle"
+  ],
+  [
+   "excursions",
+   "soldiers running across the stage, fighting"
+  ],
+  [
+   "parley",
+   "a talk between enemies"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "base",
+   "low, or cowardly"
+  ]
+ ],
+ "who": [
+  [
+   "King Henry the Sixth",
+   "",
+   "He's a baby when it starts. He grows up gentle and religious."
+  ],
+  [
+   "The Duke of Gloucester",
+   "GLOSS-ter",
+   "The king's uncle Humphrey. He's the Lord Protector, so he runs England."
+  ],
+  [
+   "The Duke of Bedford",
+   "",
+   "The king's other uncle. He runs the war in France."
+  ],
+  [
+   "The Bishop of Winchester",
+   "",
+   "Henry Beaufort, the king's great-uncle. He's rich, and he hates Gloucester. He ends up a cardinal."
+  ],
+  [
+   "The Duke of Exeter",
+   "",
+   "Winchester's brother. He's old, and he can see what's coming."
+  ],
+  [
+   "Lord Talbot",
+   "TALL-but",
+   "The best English soldier. The French are scared of his name."
+  ],
+  [
+   "Young Talbot",
+   "",
+   "John, his son."
+  ],
+  [
+   "Richard Plantagenet, the Duke of York",
+   "plan-TAJ-uh-net",
+   "He's got a white rose, and maybe a claim to the crown."
+  ],
+  [
+   "The Duke of Somerset",
+   "SUM-er-set",
+   "He's got a red rose, and he can't stand York."
+  ],
+  [
+   "The Earl of Suffolk",
+   "",
+   "William de la Pole. He's on Somerset's side, and mostly on his own."
+  ],
+  [
+   "The Earl of Warwick",
+   "WOR-ick",
+   "He's on York's side."
+  ],
+  [
+   "Edmund Mortimer",
+   "",
+   "York's uncle. He's been in prison most of his life."
+  ],
+  [
+   "Salisbury, Lucy, Fastolfe, Gargrave, Glansdale",
+   "SAWLZ-bree",
+   "English soldiers. Fastolfe runs away."
+  ],
+  [
+   "Vernon, Basset, a lawyer",
+   "",
+   "People who take sides over the roses."
+  ],
+  [
+   "Charles, the Dauphin",
+   "DAW-fin",
+   "He says that he's the King of France, and he's right."
+  ],
+  [
+   "Joan la Pucelle",
+   "poo-SELL",
+   "Joan of Arc."
+  ],
+  [
+   "The Duke of Burgundy",
+   "BUR-gun-dee",
+   "A French lord who fights for the English, at first."
+  ],
+  [
+   "Alençon, Reignier, the Bastard of Orleans",
+   "al-EN-son; RAIN-yay",
+   "French lords. Reignier's a king with no money."
+  ],
+  [
+   "Margaret",
+   "",
+   "Reignier's daughter."
+  ],
+  [
+   "The Countess of Auvergne",
+   "oh-VAIRN",
+   "A French lady who sets a trap."
+  ],
+  [
+   "The master gunner of Orleans, and his boy",
+   "",
+   "They've got a cannon."
+  ],
+  [
+   "A shepherd",
+   "",
+   "He says that he's Joan's father."
+  ]
+ ],
+ "checked": "The words of the play were compared with the first printing of 1623. The meanings in the notes have not all been compared with another edition, so some may be wrong."
+}
