@@ -1,0 +1,509 @@
+== 5.1
+WHERE|a|King John’s palace.
+WHO|King John and Pandulph. Then the Bastard.
+WANT|John wants the pope to call off the French. The Bastard wants him to fight them.
+BEFORE|The lords have gone over to the French, and the French are marching across England.
+@ 0-5
+> King John comes in, with Pandulph and others.
+> King John: So I've given the circle of my glory into your hand. (He gives him the crown.)
+> Pandulph: Take your royal greatness and power back, out of my hand, and hold it as a gift from the pope.
+> King John: Now keep your holy promise. Go and meet the French, and use all the power that you get from the pope to stop them marching, before we're all on fire. Our unhappy lands are rebelling. Our people are arguing about obeying us, and they're swearing to be loyal, and give all their love, to a foreign king with strange blood. You're the only one who can calm this flood of bad temper down. So don't wait. We're so ill right now that we need the medicine at once, or we'll be ruined and past curing.
+> Pandulph: It was my breath that blew this storm up, because you were so stubborn with the pope. But now that you've come back to us so nicely, my tongue's going to hush this war, and bring fine weather to your stormy land. It's Ascension Day today. Remember that well. You've sworn to serve the pope, and so I'm going to make the French put down their weapons. (He goes.)
+> King John: Is it Ascension Day? Didn't the prophet say that I'd give up my crown before noon on Ascension Day? And I have. I thought that somebody was going to force me to. But, thank heaven, I only did it because I wanted to.
+p|The circle of my glory|The crown.
+o|as holding of the pope|As something that the pope's letting you have.
+b|Take again|It really happened, in 1213. John gave England to the pope, and the pope gave it back, and John had to pay him rent every year. To Shakespeare's audience, that was the most shameful thing that an English king had ever done.
+o|inflamed|On fire.
+o|discontented counties|Unhappy parts of the country, or the earls who ran them.
+o|love of soul|Deep love.
+o|stranger blood|A foreigner. He means Lewis.
+o|inundation|Flood.
+o|mistemper’d humour|Unhealthy mood.
+o|qualified|Calmed down.
+o|present medicine|Medicine right now.
+o|overthrow incurable|Ruin that nobody can cure.
+o|usage of|Way of treating.
+o|convertite|Somebody who's come back to the faith.
+j|It was my breath that blew this tempest up|He's proud of it. He started the war, and he's going to stop it, and he thinks that it's like blowing on soup.
+j|it is but voluntary|He's very pleased. The prophet said that he'd give up his crown, and he has, but nobody forced him, so it doesn't count. It's a thin sort of comfort.
+o|yielded|Given in.
+?|What happened to the man who called himself supreme head?|It's hardly any time since John was telling the pope that he was only a priest, and that no Italian was going to get a penny out of England. Now he's on his knees, taking his own crown from an Italian as a present. He's so frightened that he doesn't even seem to mind. What he's thinking about is whether the prophet was right.
+@ 6-15
+> The Bastard comes in.
+> Bastard: The whole of Kent's given in. Nothing's holding out there but Dover Castle. London's welcomed the Dauphin and his army like a kind host. Your lords won't listen to you, and they've gone to offer their help to your enemy. Your few friends aren't sure about you, and they're running up and down in a wild panic.
+> King John: Didn't my lords want to come back to me when they heard that young Arthur was alive?
+> Bastard: They found him dead, thrown out in the street. He was an empty box, and some damned hand had robbed it, and taken away the jewel of life.
+> King John: That villain Hubert told me that he was alive.
+> Bastard: He thought that he was, I swear. But why are you drooping? Why do you look sad? Be great in what you do, as you've been in what you think. Don't let the world see fear and sad doubt in a king's eye. Be as busy as the times. Fight fire with fire. Threaten the people who threaten you, and stare Horror in the face when he's showing off. Then ordinary people, who copy how great people behave, will grow great because you are, and put on a fearless, determined spirit. Go on, and shine like the god of war, when he's all dressed up for the battlefield. Show that you're bold and sure of yourself, and aiming high! What, are they going to look for the lion in his den, and scare him there? And make him shake there? Oh, don't let anybody say so! Go out hunting, and run to meet trouble further from your doors, and wrestle with him before he gets this close.
+> King John: The pope's messenger's been with me, and I've made a happy peace with him. He's promised to send away the army that the Dauphin's leading.
+> Bastard: Oh, what a shameful deal! We're standing on our own land. Are we going to send out polite offers, and make a bargain, and creep around, and hold talks, and beg for a truce, when there's an army invading us? Is a boy with no beard, a spoiled, silky brat, going to swagger over our fields, and get his first taste of fighting in a country that knows about war, and laugh at the air with his silly flags spread out, and nobody's going to stop him? Let's get our weapons, my lord. Maybe the cardinal can't make peace for you. Or if he does, let them at least say that they saw that we meant to defend ourselves.
+> King John: You take charge of things for now.
+> Bastard: Come on, then, and cheer up! I do know that our side could easily take on a prouder enemy than this. (They go.)
+o|amazement|Panic.
+o|doubtful|That you can't be sure of.
+p|An empty casket|A jewel box with nothing in it.
+o|for aught he knew|As far as he knew.
+o|wherefore|Why.
+o|droop|Hang your head.
+o|Govern the motion|Control how it moves.
+o|outface the brow|Stare down the face.
+o|bragging|Showing off.
+o|inferior eyes|Ordinary people, who are watching.
+o|dauntless|Fearless.
+o|glister|Shine.
+o|to become the field|To look right on a battlefield.
+o|aspiring|Aiming high.
+p|seek the lion in his den|It's a lion again, and it isn't on anybody's back this time. He's trying to turn John into one.
+o|forage|Go out hunting.
+o|displeasure|Trouble.
+o|inglorious league|Shameful deal.
+o|footing|Ground that we stand on.
+o|fair-play orders|Polite offers.
+o|Insinuation|Creeping into favor.
+o|base truce|Shameful break in the fighting.
+o|arms invasive|An army that's invading.
+o|cocker’d silken wanton|Spoiled, silky brat.
+p|flesh his spirit|You gave a young hunting dog a bit of meat to make it want to kill.
+o|idly|Foolishly.
+o|find no check|Not be stopped.
+o|Perchance|Maybe.
+o|the ordering of this present time|Charge of things.
+o|Our party may well|Our side could easily.
+?|Does this speech do any good?|No. It's a great speech. If you were a football team, you'd run out and win. And John says, "I've had a word with the pope." You can hear the air going out of it. You can't make somebody brave by telling him to be.
+?|Who's running the country?|Listen to the two of them. The Bastard says, "Stand up straight! Look like a king!" John says, "It's all right, the pope's going to sort it out." So the Bastard says it again, louder, and John says, "You do it, then." It takes him one line to hand over the whole war. The man with the crown hasn't got any king left in him. The man who has can never wear it.
+EXPLAIN|John's given his crown to the pope's man, and got it back again as a gift. He's hoping that this will make the French go home. The Bastard comes in and tells him how bad it is. The French have got London, and the lords have found Arthur dead. He tries to get John to stand up and fight. John's lost his nerve, and he tells the Bastard to do it for him.
+== 5.2
+WHERE|a|The Dauphin’s camp at St. Edmundsbury.
+WHO|Lewis the Dauphin, and the English lords who've joined him. Then Pandulph, and then the Bastard.
+WANT|Lewis wants England. Pandulph wants him to go home.
+BEFORE|John's made up with the pope, so the pope doesn't need this war any more.
+@ 0-2
+> Lewis, Salisbury, Melun, Pembroke, Bigot and soldiers come in, wearing armor.
+> Lewis: Lord Melun, have this copied, and keep it safe, so that we'll remember. Give the first copy back to these lords. We've written down what we've fairly agreed. When we read it over, both they and we will know why we swore on the holy bread, and we'll keep our word, and never break it.
+> Salisbury: We'll never break it on our side. Noble Dauphin, we've sworn to help you gladly, and nobody made us. But believe me, prince, I'm not happy that our sore times need a bandage like this shameful rebellion, to heal one old, rotten wound by making a lot of new ones. Oh, it hurts my soul to have to pull this sword from my side and make widows with it! And in the place where people are calling for Salisbury to come and save them, and defend them! But the times are so infected that we can't make our rights healthy again except by the hand of cruel injustice, and messy wrong. And isn't it a pity, oh, my sad friends, that we, who are sons and children of this island, were born to see an hour as sad as this? We're marching behind a stranger, across England's gentle heart, and filling up her enemies' lines... I've got to turn away and cry about the shame of having to do this... to do honor to gentlemen from a land far away, and follow flags that we don't know, here. What, here? Oh, my country, I wish that you could move! I wish that the sea god's arms, that are wrapped around you, would carry you off where you'd never know yourself, and tie you to some heathen shore. Then these two Christian armies could mix their angry blood together in friendship, and not spill it in such an unneighborly way!
+o|for our remembrance|So that we'll remember.
+o|the precedent|The first draft.
+o|perusing|Reading.
+b|took the sacrament|They ate the holy bread in church, to make the promise as strong as it could be.
+o|inviolable|Never broken.
+o|albeit|Although.
+o|unurged faith|A promise that nobody pushed us into.
+o|plaster|Bandage.
+o|contemn’d revolt|Rebellion that everybody looks down on.
+p|the inveterate canker of one wound|An old sore that's gone bad.
+j|a widow-maker|His sword.
+w|Cries out upon the name of Salisbury|People are calling for Salisbury to come and save them. And he's coming, with the enemy.
+o|physic|Medicine.
+o|We cannot deal but with|We can only work with.
+o|step after a stranger|March behind a foreigner.
+o|this enforced cause|This thing that we're made to do.
+o|grace the gentry|Do honor to the gentlemen.
+o|unacquainted colours|Flags that we don't know.
+p|Neptune’s arms, who clippeth thee about|Neptune's the god of the sea. "Clippeth" means hugs.
+o|grapple thee unto|Hook you onto, the way that you'd hook one ship onto another.
+b|a pagan shore|A country that isn't Christian. He'd rather that everybody was off on a crusade together.
+o|vein of league|Friendly mixing.
+?|What's he saying, under all the pretty words?|"I have to do something bad so that something good can happen." People have always said that. He says that the times are sick, and that it's the only medicine. He doesn't say who else thinks so. The Bastard was in the same place, with the same dead boy in front of him, and he went the other way.
+?|Do you feel sorry for him?|A bit. He's crying, and he means it. He's sick about what he's doing. But nobody's making him do it, whatever he says. He signed the paper. He's hoping that if he feels bad enough about helping the enemy, it'll come out all right. It's a speech for anybody who's ever done something that they knew was wrong, and talked the whole way through it.
+@ 3-6
+> Lewis: You've shown a noble heart. Great feelings are wrestling inside you, and they make an earthquake of goodness. Oh, what a noble fight you've had, between what you're forced to do and what you love! Let me wipe off these tears that do you honor, making their silver way down your cheeks. I've melted at a lady's tears, and that's only an ordinary flood. But when a man cries like this, and it's a storm in his soul that's blown up the shower, it startles me. I'm more amazed than if I'd seen the whole roof of heaven covered in burning stars. Lift up your head, famous Salisbury, and be great-hearted, and heave this storm away. Leave tears like that to babies, who've never seen the big world in a rage, and have never met luck except at parties, full of warm blood and fun and gossip. Come on, come on. You're going to put your hand as deep into the rich purse of good luck as Lewis himself. And so are all of you nobles who tie your strength to mine. And I think that an angel just spoke.
+> Pandulph comes in.
+> Lewis: Look, the holy messenger's coming quickly, to give us permission from the hand of heaven, and put the name of "right" on what we're doing with his holy breath.
+> Pandulph: Greetings, noble prince of France! Here's what's next. King John's made up with Rome. He held out for so long against the holy church, that great city and mother church of Rome, and now his spirit's come in to us. So roll up your threatening flags, and tame the savage spirit of wild war. Let it be like a lion that somebody's brought up by hand. It can lie gently at the feet of peace, and do no harm except look fierce.
+o|temper|Character.
+o|affections|Feelings.
+o|compulsion and a brave respect|Being forced, and a fine love for your country.
+p|honourable dew|His tears.
+o|progress|Travel, like a king going around his country.
+o|effusion|Pouring out.
+j|Startles mine eyes|He's laying it on very thick. An earthquake, a storm, and the whole sky full of burning stars. It's one man having a cry.
+o|Figured quite o’er|Covered all over.
+o|meteors|Shooting stars. They were bad luck.
+o|Commend|Leave.
+o|full of warm blood|Healthy and happy.
+o|sinews|Strength. They're the strings that tie your muscles on.
+j|the purse of rich prosperity|After all those tears about his country, Lewis has got just the thing: money.
+j|an angel spake|He says it because the cardinal's coming in. An angel was a gold coin, too, and he's just been talking about purses.
+o|apace|Fast.
+o|warrant|Permission.
+o|reconciled|Made friends again.
+o|metropolis and see|Mother city, and the pope's own place.
+o|wind up|Roll up.
+o|foster’d up at hand|Brought up by people.
+o|show|Looks.
+@ 7-9
+> Lewis: You'll have to excuse me, your grace. I'm not going back. I'm too high-born to be somebody's property, or second in command under somebody's orders, or a useful servant and a tool for any king in the whole world. It was your breath that first lit the dead coal of war between me and this kingdom that we've punished, and you brought the stuff to feed the fire with. Now it's much too big to be blown out with the same weak wind that lit it. You taught me what my rights look like. You told me about my claim to this land. You pushed this whole business into my heart. And now you come and tell me that John's made his peace with Rome? What's that peace got to do with me? By the honor of my marriage bed, after young Arthur, I say that this land's mine. And now that it's half conquered, do I have to go back because John's made his peace with Rome? Am I Rome's slave? Has Rome paid a penny? Has it sent any men, or any weapons, to hold this up? Isn't it me who's paying for it all? Who else but me, and the people who owe me service, are sweating at this business, and keeping this war going? Haven't I heard these islanders shouting "Long live the king!" in French, as I sailed past their towns? Haven't I got the best cards here, to win this easy game, and the prize is a crown? And now am I supposed to give up a set that I've already won? No, no, I swear on my soul, nobody's ever going to say that.
+> Pandulph: You're only looking at the outside of this.
+> Lewis: Outside or inside, I'm not going back till my try at this has been as glorious as I was promised, and as I hoped for, before I raised this fine army. I picked out these fiery spirits from the whole world, to stare down conquest, and win fame right in the jaws of danger and death. (A trumpet blows.) What's this cheerful trumpet calling us for?
+o|shall pardon me|Will have to excuse me.
+o|back|Go back.
+o|propertied|Used like a thing.
+o|secondary at control|Second in command, who does what he's told.
+p|Your breath first kindled|Pandulph said it himself: it's his breath. Lewis is telling him that you can light a fire by blowing, but you can't always blow it out.
+o|chastised|Punished.
+o|interest to|Claim to.
+o|enterprise|Bold plan.
+j|What is that peace to me|He's asked a very good question.
+o|After young Arthur|Now that Arthur's gone. So that's what he was marrying.
+o|munition|Weapons and supplies.
+o|underprop|Hold up.
+o|liable|Bound to serve.
+b|Vive le roi|It's French for "Long live the king!" These are English people, shouting it at a Frenchman.
+o|bank’d|Sailed along past.
+p|the best cards for the game|He's playing cards, and he's got the winning hand.
+o|the yielded set|The game that I've already won.
+o|ample|Big.
+o|head of war|Army.
+o|cull’d|Picked.
+o|outlook|Stare down.
+o|renown|Fame.
+o|lusty|Lively.
+?|Did Pandulph see this coming?|He's used to moving people about. He told France to break its promise, and France broke it. He told Lewis to go and take England, and Lewis went. Now he's told him to stop, and Lewis says no, and he hasn't got anything to say back. "You're only looking at the outside of it." The cleverest man in the play's started something that he can't stop.
+@ 10-14
+> The Bastard comes in, with others.
+> Bastard: By the fair rules of the world, listen to me. I've been sent to speak. My holy lord of Milan, I've come from the king to find out how you've got on for him. When you answer me, I'll know how much I've been allowed to say.
+> Pandulph: The Dauphin's too stubborn, and he won't come to terms, whatever I say. He says straight out that he won't put down his weapons.
+> Bastard: By all the blood that rage ever breathed, the young man's quite right. Now hear our English king. This is his majesty, speaking through me. He's ready, and so he ought to be. This silly, rude visit, this fancy-dress party in armor, this badly planned romp, these cheeky boys without a beard between them, they make the king smile. He's quite ready to whip this dwarf of a war, with its tiny weapons, out of his lands. This hand was strong enough to beat you at your own door, and make you jump over the half-door. You had to dive down hidden wells like buckets, and crouch in the straw on your stable floors, and lie locked in chests and trunks like things at a pawnbroker's. You cuddled up to pigs. You went looking for a nice safe place in cellars and prisons. You shivered and shook even when one of your own French cockerels crowed, because you thought that his voice was an Englishman with a sword. Is that winning hand going to be weak here, after it whipped you in your own bedrooms? No! I'm telling you, the brave king's got his armor on. He's hovering like an eagle over its nest, and he'll swoop on anything annoying that comes near it. And you, you worthless, ungrateful rebels, you bloody Neros, ripping open the womb of your dear mother England, blush for shame! Your own ladies, and pale-faced girls, are coming tripping along after the drums like Amazons. They've changed their thimbles for steel gloves, and their needles for spears, and their gentle hearts for something fierce and bloody.
+> Lewis: You can stop boasting there, and turn around and go in peace. All right, you can out-scold us. Goodbye. Our time's too precious to spend it with a loudmouth like you.
+o|audience|A hearing.
+o|dealt|Got on.
+w|I do know the scope|When I've heard your answer, I'll know how much I'm allowed to say.
+o|wilful-opposite|Stubborn, and against us.
+o|temporize|Come to terms.
+o|flatly|Straight out.
+j|The youth says well|The Bastard's thrilled. He was afraid that there might be peace.
+o|apish|Silly, like a monkey.
+p|This harness’d masque|A masque was a fancy-dress party with dancing. Harness is armor.
+o|unadvised revel|Badly thought-out party.
+o|unhair’d|With no beards.
+j|this dwarfish war, these pygmy arms|Tiny little war, tiny little weapons.
+o|cudgel you|Beat you with a stick.
+o|take the hatch|Jump over the half-door to get away.
+p|To dive like buckets|Frenchmen, he says, were hiding down wells.
+o|litter|Straw.
+p|like pawns|Things that you leave with somebody when you borrow money.
+o|thrill|Shiver.
+j|your nation’s crow|A cockerel. It's a sign of France, because "Gallus" was the Latin for both.
+o|chastisement|A whipping.
+o|gallant monarch|Brave king. John's gone home to lie down.
+o|aery|Eagle's nest.
+o|souse|Swoop down on.
+o|annoyance|Anything that means harm.
+o|degenerate|Fallen a long way down.
+o|ingrate revolts|Ungrateful rebels.
+b|bloody Neroes|Nero was a Roman emperor who had his own mother killed. People said that he had her cut open.
+b|Like Amazons|Women soldiers in the Greek stories.
+o|armed gauntlets|Steel gloves.
+o|inclination|Mood.
+o|thy brave|Your boasting.
+o|outscold|Shout louder than.
+o|brabbler|Loudmouth.
+?|What do you make of all these insults?|He's calling the French army a dance, a dwarf, and a lot of boys with no beards. He says that the last time they met an Englishman, they hid in the pigsty. It's schoolboy stuff, and it's meant to make his own side laugh. He's frightened, I think. He knows how many men he's got.
+?|Is any of this true?|Not much of it. The "gallant monarch" is weak and frightened, and he's given everything up. The Bastard's making up a king. He's describing the one that he wishes he had. He's so good at it that you nearly believe him, and I think that the French nearly do. He started this play laughing at people who talk big. Now it's his job.
+@ 15-20
+> Pandulph: Let me speak.
+> Bastard: No, I'm going to speak.
+> Lewis: We won't listen to either of you. Beat the drums, and let the tongue of war argue for our claim, and why we're here.
+> Bastard: Yes, your drums will cry out when they're beaten. And so will you, when you are. Just start up an echo with the noise of your drum, and there's another drum all ready, right here, that'll boom back just as loud as yours. Bang another one, and another one as loud as yours will rattle the sky's ear, and make fun of the deep mouth of the thunder. King John's here, and he's ready for war. He doesn't trust this limping messenger, and he only used him for fun, not because he needed him. And on his forehead sits Death, with his bare ribs, and his job today's to eat French soldiers by the thousand.
+> Lewis: Beat our drums. Let's find out about this danger.
+> Bastard: And you'll find it, Dauphin, don't you worry. (They go.)
+o|attend to|Listen to.
+o|Plead|Argue, like a lawyer.
+j|being beaten, will cry out|You beat a drum and it makes a noise. He's going to beat the French, and they'll make one too.
+o|clamour|Noise.
+o|braced|Tightened up, ready to play.
+o|reverberate|Boom back.
+o|welkin’s|Sky's.
+o|halting|Limping. He's slow, and he can't make up his mind.
+j|rather for sport than need|He's covering up for John. "We didn't really need the pope. It was just for fun."
+o|office|Job.
+EXPLAIN|The English lords swear to help Lewis, and Salisbury cries about it. Then Pandulph comes and tells Lewis to stop the war, because John's said sorry to the pope. Lewis won't. He says that he isn't the pope's servant, and he's halfway to winning. The Bastard turns up, and makes a grand, rude speech, pretending that King John's as fierce as a lion. So there's going to be a battle.
+== 5.3
+WHERE|a|The field of battle.
+WHO|King John, who's ill, and Hubert.
+WANT|John wants to lie down.
+BEFORE|The French wouldn't stop, and the two armies are fighting.
+@ 0-8
+> There's fighting. King John and Hubert come in.
+> King John: How's it going for us today? Oh, tell me, Hubert.
+> Hubert: Badly, I'm afraid. How's your majesty?
+> King John: This fever that's bothered me for so long is pressing down on me. Oh, my heart's sick!
+> A messenger comes in.
+> Messenger: My lord, your brave cousin, Faulconbridge, wants your majesty to leave the battlefield, and send me to tell him which way you're going.
+> King John: Tell him that I'm going to Swinstead, to the abbey there.
+> Messenger: Cheer up. The Dauphin was expecting a big load of men and supplies, and they were wrecked three nights ago on the Goodwin Sands. Richard's only just had the news. The French have stopped fighting hard, and they're falling back.
+> King John: Oh, dear! This cruel fever's burning me up, and it won't let me enjoy this good news. Let's go to Swinstead. Get me to my stretcher right away. I'm so weak, and I'm going to faint. (They go.)
+o|field|Battlefield.
+b|toward Swinstead|He really went to Swineshead Abbey, in Lincolnshire. Shakespeare's history book got the name wrong.
+o|supply|Fresh men and food.
+b|Goodwin Sands|A big sandbank in the sea off Kent. It's wrecked hundreds of ships.
+o|coldly|Without much heart.
+o|tyrant|Cruel, like a bad king.
+o|my litter|A bed with poles, that people could carry.
+o|straight|Right away.
+?|Isn't this good news?|It's the best news that he's had. The French have lost their ships, and they're giving up ground. And he can't even be pleased. He's been running a fever for a long time, he says. The Bastard's told everybody that he's got Death sitting on his forehead, ready to eat the French. He has got Death there. It isn't for the French.
+EXPLAIN|They're fighting, and it doesn't look good for the English. John's got a fever, and he's too weak to stay. A messenger says that the French ships have been wrecked, but John's too ill to care. He asks them to carry him to an abbey.
+== 5.4
+WHERE|a|Another part of the field.
+WHO|The English lords who went over to the French. Then Melun, who's dying.
+WANT|Melun wants to tell the truth before he dies.
+BEFORE|The lords and Lewis swore on an altar to be friends for ever.
+@ 0-10
+> Salisbury, Pembroke and Bigot come in.
+> Salisbury: I didn't think that the king had so many friends.
+> Pembroke: Get up and at it again! Put some spirit into the French. If they go down, we go down too.
+> Salisbury: It's that bastard devil Faulconbridge. In spite of everything, he's holding up the whole battle by himself.
+> Pembroke: They say that King John's very ill, and he's left the battlefield.
+> Melun comes in, wounded.
+> Melun: Take me to the English rebels here.
+> Salisbury: They called us something else when we were happy.
+> Pembroke: It's Count Melun.
+> Salisbury: He's dying.
+> Melun: Run, noble Englishmen! You've been bought and sold. Pull your thread back out of the rough eye of rebellion, and welcome home the loyalty that you threw away. Find King John, and fall down at his feet. If the French win this noisy day, Lewis means to pay you for all your trouble by cutting off your heads. He's sworn to do it, and I swore it with him, and many more of us did, on the altar at Saint Edmundsbury. It was the same altar where we swore to be your dear friends, and love you for ever.
+o|stored with|Well supplied with.
+o|miscarry|Lose, and are killed.
+j|misbegotten|Born in the wrong way. It's true, and it's all that he can think of to say.
+o|In spite of spite|Whatever happens.
+o|upholds the day|Is keeping the battle going.
+o|sore sick|Very ill.
+o|revolts|Rebels.
+j|When we were happy we had other names|He's called them rebels. They used to be called lords.
+o|bought and sold|Tricked, betrayed.
+p|Unthread the rude eye|You've put your thread through the eye of the wrong needle. Pull it out again.
+o|recompense|Pay back.
+j|the pains you take|Your trouble. You'll get what you've earned.
+o|many moe|Many more.
+b|the altar at Saint Edmundsbury|They swore twice at the same altar. One time the English could hear it, and the other time they couldn't.
+?|Who's winning?|The rebels are surprised. They thought that England would fall over if you pushed it. And there's one man holding it up, and he's the king's bastard nephew, with no land. They can't stand him. But you can hear that they're a bit proud of him, too. He's one of theirs.
+@ 11-13
+> Salisbury: Can this be possible? Can it be true?
+> Melun: Isn't horrible death right in front of me? I've only got a little life left, and it's bleeding away, like a wax doll that loses its shape and melts by the fire. What in the world would make me lie now, when lying isn't any use to me any more? Why would I tell you something false, when it's true that I've got to die here, and live somewhere else because of the truth? I'll say it again. If Lewis wins today, and those eyes of yours ever see another day break in the east, then he's broken his oath. This very night, its black, poisonous breath's already steaming around the burning head of the old, weak, tired sun. This very night, this bad night, you'll stop breathing. You've been traitors, and there's a fine for that, and you'll pay it with all your lives, and a traitor will collect it, if Lewis wins today with your help. Give my love to a man called Hubert, who's with your king. I love him, and there's this as well, that my grandfather was an Englishman. That's what woke my conscience up, and made me tell you all this. In return for it, please carry me away from the noise and the racket of the battlefield, to somewhere that I can think what's left of my thoughts in peace, and let my body and soul part company, with prayers and holy wishes.
+> Salisbury: We believe you. And curse my soul if I don't love the look of this lovely chance to walk back along the road that we ran away on, and that damned us! We're like a flood that's going down again. We'll leave our wild, overflowing ways, and drop back down inside the banks that we've spilled over, and run on calmly and obediently, right to our ocean, to our great King John. I'll give you my arm, to help you away from here. I can see the cruel pains of death in your eyes. Let's go, my friends! We're running away again. But it's a happy new start, and it's meant to put an old thing right. (They go, helping Melun.)
+o|a quantity|A small bit.
+p|a form of wax|People thought that a witch could make a wax doll of you, and melt it, and you'd die.
+o|Resolveth|Melts.
+o|deceit|Lying.
+o|live hence|Live on somewhere else. In heaven, he hopes.
+o|forsworn|Breaking his oath.
+o|contagious|Catching. People thought that night air made you ill.
+o|crest|The top of the head. The sun's an old soldier, going to bed.
+o|expire|Stop.
+j|the fine of rated treachery|"Fine" means a payment, and it means an end, too. "Rated" means that somebody's worked out what it costs.
+b|one Hubert|We've never heard that they were friends. It's a lovely thing to find out about him. A French lord's dying, and he's thinking about Hubert.
+o|respect|Reason.
+o|For that|Because.
+o|In lieu whereof|In return for that.
+o|rumour|Noise.
+o|remnant|What's left.
+o|contemplation|Quiet thinking.
+o|beshrew|Curse.
+o|favour|Look.
+o|untread|Walk back over.
+p|a bated and retired flood|A flood that's gone down. They were a river that had burst its banks. John used the same idea about himself, a long time ago.
+o|rankness|Being too full.
+o|o’erlook’d|Spilled over.
+j|our great King John|He was a murderer this morning.
+o|cruel pangs|Cruel pains.
+j|New flight|They're running away again, but this time it's in the right direction.
+o|intends old right|Means to go back to what was right before.
+?|Can you believe Melun?|A dying man's got nothing to gain. That's what he says himself, and people in those days thought that it was as good as proof. He's just saved the lives of men that he'd sworn to kill, because of his English grandfather, and because he likes Hubert. He's hardly in the play, and he does the one thing that nobody else in it seems to manage. He tells the truth when he doesn't have to.
+EXPLAIN|The rebel lords find a French lord who's dying, and he tells them a secret. If the French win, Lewis is going to cut all their heads off. He's sworn it, on the same altar where he swore to be their friend. So they turn round and go home to King John.
+== 5.5
+WHERE|a|The French camp.
+WHO|Lewis, and then a messenger.
+WANT|Lewis wants to enjoy winning.
+BEFORE|It's evening. The English lords have left him, and he doesn't know it yet.
+@ 0-8
+> Lewis and his men come in.
+> Lewis: I thought that the sun in the sky didn't want to go down. It stopped, and made the western sky blush, when the English went backward over their own ground, and gave way weakly. Oh, we came off well! After all that bloody work, we said good night with a round of shots that we didn't even need, and wound up our torn flags with nobody to stop us. We were the last on the field, and nearly the masters of it!
+> A messenger comes in.
+> Messenger: Where's my prince, the Dauphin?
+> Lewis: Here. What's the news?
+> Messenger: Count Melun's been killed. He talked the English lords into leaving us again. And the supplies that you've wanted for so long have been wrecked and sunk on the Goodwin Sands.
+> Lewis: Oh, what nasty, evil news! Curse you for it! I didn't think that I'd be as sad tonight as this has made me. Who was it that told me that King John had run away, an hour or two before the night came stumbling in and separated our tired armies?
+> Messenger: Whoever said it, it's true, my lord.
+> Lewis: Well, keep a good watch and take good care tonight. I'll be up before the day is, to try my luck at tomorrow's adventure. (They go.)
+o|methought|I thought.
+o|loath|Not wanting.
+p|made the western welkin blush|It was a red sunset. He thinks that the sky was ashamed of the English.
+o|measure backward|Walk back over.
+o|In faint retire|Falling back weakly.
+o|bravely|Splendidly.
+o|volley|A lot of shots at once.
+o|tattering|Torn.
+o|clearly|With nobody in the way.
+j|almost lords of it|He nearly won. He doesn't seem to hear himself say "almost".
+o|again fall’n off|Left you.
+o|foul shrewd|Nasty and bad.
+o|stumbling night|You can't see where you're putting your feet.
+o|keep good quarter|Guard the camp well.
+o|adventure|Luck, chance.
+?|What's Lewis lost?|The English lords, who were half his army, and all his fresh men, who are at the bottom of the sea. He's told both things in one breath. Two minutes ago he was watching the sunset. I quite like him here. He swears at the messenger, and then he tells everybody to get some sleep, because he's going to be up early.
+EXPLAIN|Lewis thinks that he's nearly won. Then a messenger tells him that the English lords have left him, and that his ships have sunk. He's upset, but he's going to fight again in the morning.
+== 5.6
+WHERE|a|An open place in the neighbourhood of Swinstead Abbey.
+WHO|Hubert and the Bastard, in the dark.
+WANT|They're looking for each other.
+BEFORE|The king went off to the abbey, very ill. Something's happened to him there.
+@ 0-12
+> The Bastard and Hubert come in, from different sides.
+> Hubert: Who's there? Speak, hey! Speak quickly, or I'll shoot.
+> Bastard: A friend. Who are you?
+> Hubert: On England's side.
+> Bastard: Where are you going?
+> Hubert: What's it got to do with you? Why can't I ask you your business, the way that you're asking me mine?
+> Bastard: Hubert, I think?
+> Hubert: You think right. I'll take a chance, and believe that you're my friend, if you know my voice so well. Who are you?
+> Bastard: Anybody you like. And if you'd like to be nice to me, you can think that I'm a kind of Plantagenet.
+> Hubert: What a bad memory I've got! You and the blind night have put me to shame. Forgive me, brave soldier, for not knowing your voice when I heard it.
+> Bastard: Come on, never mind being polite. What's the news?
+> Hubert: Well, I'm walking about here in the black face of the night to find you.
+> Bastard: Keep it short, then. What's the news?
+b|Who’s there|It's so dark that neither of them can see who he's talking to. It's a scary start, with two men and at least one weapon.
+j|Of the part of England|On England's side. A few hours ago that would've been a harder question.
+o|demand|Ask.
+o|perfect|Right.
+o|upon all hazards|Taking the risk.
+j|I come one way of the Plantagenets|He's a Plantagenet on one side. He can still joke about it.
+o|eyeless|Blind.
+o|’scape the true acquaintance|Get past without my knowing it.
+o|sans compliment|Without the politeness. "Sans" is French for "without".
+@ 13-20
+> Hubert: Oh, my dear sir, it's news that suits the night. It's black, and frightening, and horrible, and there's no comfort in it.
+> Bastard: Show me the wound itself. I'm not a woman, and I won't faint.
+> Hubert: I'm afraid that a monk's poisoned the king. When I left him, he could hardly speak. I rushed out to tell you about this terrible thing, so that you'd be better armed for the shock than if you'd only heard about it later.
+> Bastard: How did he take it? Who tasted his food?
+> Hubert: A monk, I tell you, a villain who'd made up his mind. His own insides suddenly burst. The king can still talk, and maybe he'll get better.
+> Bastard: Who did you leave looking after his majesty?
+> Hubert: Why, don't you know? The lords have all come back, and they've brought Prince Henry with them. He asked the king to forgive them, and he did, and they're all around his majesty now.
+> Bastard: Hold back your anger, mighty heaven, and don't test us with more than we can carry! I'll tell you, Hubert, half my army got caught by the tide tonight, crossing these flats. The Lincoln Washes have swallowed them up. I was on a good horse, and I only just got away. Go ahead of me, and take me to the king. I'm afraid that he'll be dead before I get there. (They go.)
+o|comfortless|With no comfort.
+o|swoon|Faint.
+b|poison’d by a monk|Some of the old books said so. The monks had good reason to hate him, after what he'd taken from them. Really he seems to have died of a bad stomach.
+o|acquaint|Tell.
+o|the sudden time|What's happened so fast.
+o|at leisure|Later on.
+b|who did taste to him|Kings had a man who tried their food first, to see if it was poisoned.
+o|resolved|Determined.
+w|Whose bowels suddenly burst out|The monk tasted it. He knew what was in it, and he ate it, so that the king would.
+o|peradventure|Maybe.
+b|Prince Henry|John's son. This is the first time that anybody's said that he had one. He'll be King Henry the Third.
+o|bear above our power|Carry more than we're able to.
+b|These Lincoln Washes|It's a wide, flat, muddy bay on the east coast. The tide comes in faster than you can run. The real King John lost his treasure there, a few days before he died, and people are still looking for it.
+o|flats|Low, wet land by the sea.
+o|or ere|Before.
+?|Why does Shakespeare do this scene in the dark?|It's how it feels. Nobody knows who's alive, or who's on which side, or where the ground is. These two find each other just by their voices. A little while ago, the Bastard was asking Hubert if he was a murderer. Now they're about the only two people in England who trust each other.
+EXPLAIN|Hubert and the Bastard bump into each other in the dark. Hubert's got terrible news: a monk's poisoned the king. The lords have come back, and the king's forgiven them. The Bastard's got bad news too. Half his army's been drowned by the tide.
+== 5.7
+WHERE|a|The orchard in Swinstead Abbey.
+WHO|Prince Henry, who's John's young son, and the lords. Then the king, and the Bastard.
+WANT|John wants to be cool.
+BEFORE|A monk's poisoned the king.
+@ 0-7
+> Prince Henry, Salisbury and Bigot come in.
+> Prince Henry: It's too late. The poison's rotted all the life in his blood. His clear mind (and some people think that the soul has its little house there) is saying silly things, and that tells us that his life's nearly over.
+> Pembroke comes in.
+> Pembroke: His highness is still talking. He believes that if we bring him out into the open air, it'll cool down the burning of that cruel poison that's attacking him.
+> Prince Henry: Let them bring him out here, into the orchard. Is he still raving? (Bigot goes.)
+> Pembroke: He's quieter than when you left him. He was singing just now.
+> Prince Henry: Oh, how foolish sickness is! When terrible pain goes on for long enough, it can't feel itself. Death's eaten up the outside parts, and gone off, unseen. Now he's laying siege to the mind. He pricks it and wounds it with armies of strange dreams, and they all crowd into that last fort, and trip over themselves. It's strange that Death should sing. I'm the baby of this pale, weak swan, who's singing a sad hymn for his own death. His weak body's an organ pipe, and he's singing his soul and body to their last rest.
+> Salisbury: Be comforted, prince. You were born to put some shape into the mess that he's left behind, all rough and shapeless.
+o|touch’d corruptibly|Infected, and going bad.
+o|idle comments|Silly talk.
+o|mortality|Life.
+o|allay|Calm down.
+o|fell|Cruel.
+o|assaileth|Attacks.
+o|rage|Rave, like somebody with a fever.
+o|vanity|Foolishness.
+o|in their continuance|When they go on and on.
+p|legions of strange fantasies|Armies of mad ideas. His mind's a castle, and they're all trying to get in at once.
+o|throng and press|Crowding and pushing.
+o|last hold|Last fort.
+o|Confound|Ruin.
+p|the cygnet to this pale faint swan|A cygnet's a baby swan. People believed that swans were silent all their lives, and sang once, just before they died.
+o|doleful|Sad.
+o|organ-pipe of frailty|His weak throat.
+o|indigest|Shapeless lump. He means England.
+@ 8-13
+> Servants and Bigot come in, carrying King John in a chair.
+> King John: Ah, well, now my soul's got room for its elbows. It wouldn't go out through windows or doors. There's such a hot summer in my chest that all my insides are crumbling into dust. I'm a scribbled drawing, done with a pen on a bit of parchment, and I'm shriveling up in this fire.
+> Prince Henry: How is your majesty?
+> King John: Poisoned, that's how. Badly. Dead, left behind, thrown away. And none of you will tell the winter to come and stick its icy fingers in my stomach, or let my kingdom's rivers run through my burned-up chest, or beg the north to make its freezing winds kiss my dry lips, and comfort me with cold. I'm not asking you for much. I'm asking for cold comfort. And you're so mean, and so ungrateful, that you won't give it to me.
+> Prince Henry: Oh, I wish that there was some power in my tears to help you!
+> King John: The salt in them is hot. There's a hell inside me, and the poison's shut up in there like a devil, to torture blood that's been sentenced, and can't be let off.
+p|my soul hath elbow-room|He's outside, and his soul can stretch its arms. It wants to get out.
+p|so hot a summer in my bosom|The poison burns.
+p|a scribbled form, drawn with a pen|Somebody did a quick drawing of a man on a bit of skin, and dropped it in the fire. He's curling up at the edges.
+j|ill fare|Prince Henry said, "How fares your majesty?" He's dying, and he's making a pun.
+o|forsook|Left behind.
+o|my maw|My stomach.
+o|entreat|Beg.
+o|bleak|Freezing.
+o|parched|Dried up.
+j|cold comfort|It means hardly any comfort. He really does want something cold. People still say it.
+o|strait|Mean.
+o|virtue|Power to heal.
+j|The salt in them is hot|His son's crying over him, and even that hurts.
+o|unreprievable condemned|Sentenced, with no way out.
+?|Are you sorry for him?|I am, and I didn't think that I'd be. He's been a thief, and a coward, and he ordered a child to be killed. But listen to what he's asking for. He wants a bit of cold. He's a king, he owns all the rivers in England, and nobody can give him a drink that'll help. He doesn't say sorry. He doesn't say Arthur's name. But hot irons were going to be put in a boy's eyes, because of him. Now he's the one who's burning.
+@ 14-19
+> The Bastard comes in.
+> Bastard: Oh, I'm boiling hot from rushing so hard and so fast to see your majesty!
+> King John: Oh, cousin, you've come to close my eyes. The ropes of my heart are cracked and burned. All the rigging that my life was supposed to sail with has turned into one thread, one little hair. My heart's got one poor string to hold it up, and it'll only last till you've told me your news. And then all this that you're looking at is just a lump of earth, and a model of a king who's been ruined.
+> Bastard: The Dauphin's getting ready to come here, and heaven knows how we're going to face him. In one night, when I was moving, and it seemed like a good time to do it, the best part of my army was swallowed up in the Washes, with no warning, by a flood that nobody expected. (The king dies.)
+> Salisbury: You're breathing this dead news into an ear that's just as dead. My lord! My king! He was a king a minute ago, and now he's this.
+> Prince Henry: That's how I've got to run on, too, and that's how I'll stop. What's certain in this world, what hope is there, what is there to hold on to, when this was a king just now, and now it's clay?
+o|scalded|Burned with hot water.
+o|spleen of speed|Eager hurry.
+o|set mine eye|Close my eyes, when I'm dead.
+p|The tackle of my heart|Tackle and shrouds are the ropes on a ship. They're all gone but one.
+o|stay|Hold up.
+o|clod|Lump of earth.
+o|module|Model, empty copy.
+o|confounded|Ruined.
+o|hitherward|To come this way.
+o|upon advantage did remove|Was moving, because it was a good time to.
+o|unwarily|With no warning.
+j|these dead news in as dead an ear|He's telling the king all about the war, and the king's died in the middle of it.
+o|run on|Go on living.
+o|surety|Certainty.
+b|and now is clay|Somebody said "clay" about Arthur, too. It's what the king and the boy have both come to.
+@ 20-29
+> Bastard: Have you gone like that? I'm only staying behind to get revenge for you. Then my soul will wait on you in heaven, the way that it's always been your servant on earth. Now, now, you stars, you're moving in your right places again. Where are your armies? Show us how you've mended your loyalty, and come back with me right away, and push ruin and endless shame out of the weak door of our fainting country. Let's go and look for them at once, or they'll be looking for us. The Dauphin's raging right at our heels.
+> Salisbury: You don't know as much as we do, then, it seems. Cardinal Pandulph's inside, having a rest. He came from the Dauphin half an hour ago, and he's brought an offer of peace that we can accept with honor. The Dauphin means to leave this war right away.
+> Bastard: He'll be all the quicker to do it when he sees that we're strong enough to defend ourselves.
+> Salisbury: No, it's more or less done already. He's sent a lot of his wagons to the coast, and he's put his whole case and his quarrel in the cardinal's hands. You and I and some other lords can hurry over to him this afternoon, if you think that it's right, and finish this business off happily.
+> Bastard: Let's do that. And you, my noble prince, with some other princes who can be spared, will go with your father's funeral.
+> Prince Henry: His body has to be buried at Worcester. It's what he wanted.
+> Bastard: Then it'll go there. And may you be lucky, sweet prince, when you put on the royal power and the glory of this land, that's come down to you! I'm on my knees, and I humbly give you my loyal service, and I'll truly obey you for ever.
+> Salisbury: And we offer you our love in the same way, and there'll never be a stain on it.
+> Prince Henry: I've got a kind heart, and it'd like to thank you. But it doesn't know how to do it, except with tears.
+> Bastard: Oh, let's not cry any more than we have to, because time's already had plenty of sadness out of us. This England never did, and never will, lie at the proud feet of a conqueror, except when it had first helped to wound itself. Now that these princes of hers have come home again, let the whole of the rest of the world come at us with its weapons, and we'll give it a shock. Nothing will ever make us sorry, if England just stays true to itself. (They go.)
+o|the office for thee of revenge|The job of paying them back for you.
+o|still|Always.
+p|you stars that move in your right spheres|He means the lords. They've come back to where they ought to be.
+o|sinewed|Strong.
+o|carriages|Wagons.
+o|disposing|Arranging.
+o|post|Hurry.
+o|consummate|Finish.
+o|interr’d|Buried.
+b|At Worcester|He's still there, in the cathedral. You can go and see him.
+o|happily|With good luck.
+o|lineal state|Royal power that comes down in the family.
+o|bequeath|Give.
+o|subjection|Obedience.
+o|tender|Offer.
+o|a spot|A stain.
+o|but needful woe|Only as much sadness as we need.
+o|beforehand with our griefs|Already had its share of our sadness.
+b|This England never did|These lines are still famous in England. People have quoted them in every war. But read all of it. He says that nobody's ever beaten England, except when it had already hurt itself.
+p|the three corners of the world|England's the fourth corner, so that's everybody else.
+o|shock them|Meet them with a crash.
+o|rue|Be sorry.
+o|If England to itself do rest but true|If England only stays faithful to itself. The trouble all through this play's been people who said one thing and did another. It's the last line, and it's got an "if" in it.
+?|Is that how the war ends?|Yes, just like that. The Bastard comes in, all ready for a last great fight, and they tell him that it's over. The cardinal's fixed it, and he's having a lie-down. It's a bit of a letdown, and I think that it's meant to be. Nobody won. The French ran out of ships, and the English ran out of king.
+?|Who's this new king?|He's a boy. In real life he was nine. We met him about five minutes ago, and he's done nothing but cry. The play started with a boy who should've been king, and it ends with a different boy who is. They kneel to him at once, all of them. I think that they've learned something about what happens when people don't.
+?|What did the Bastard learn?|When he came in, he wanted a bit of fun. He sold his land for a joke, and he told us that he was going to worship money. Then he watched people for a while. He ends up as the only man who never changed sides. There's a boy on the throne who's got no idea what to do, and the Bastard could probably take it off him. He's Richard's son, and everybody would follow him. He goes down on his knees. I think that's the answer to his own speech about what's-in-it-for-me.
+EXPLAIN|They carry the king out into the orchard. He's burning up inside, and he begs for something cold. The Bastard comes to tell him about the war, and he dies while he's listening. Then it turns out that the French are giving up, and the fighting's over. John's son's going to be king, and everybody kneels to him. The Bastard says that nobody can beat England, as long as it doesn't beat itself.
