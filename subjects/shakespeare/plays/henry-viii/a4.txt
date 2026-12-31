@@ -1,0 +1,328 @@
+== 4.1
+WHERE|a|A street in Westminster.
+WHO|The two gossiping gentlemen again, and a third one. Then a long parade, with Queen Anne in it.
+WANT|They want a good place to stand.
+BEFORE|The king's married Anne, and she's just been crowned.
+@ 0-7
+> The two gentlemen come in, and meet each other.
+> First Gentleman: It's good to see you, once again.
+> Second Gentleman: And you.
+> First Gentleman: Have you come to find a place to stand here, and see Lady Anne go by, after her coronation?
+> Second Gentleman: It's the only thing that I've come for. The last time that we met, the Duke of Buckingham was coming from his trial.
+> First Gentleman: That's very true. But that time it was sad. This time everybody's happy.
+> Second Gentleman: That's good. I'm sure that the people of London have shown how loyal they are, as much as they can. And to be fair to them, they're always ready to. They've celebrated today with shows, and floats, and fine things to look at.
+> First Gentleman: They've never been grander. And I promise you, sir, they've never gone down better.
+o|well met|Good to see.
+o|take your stand|Find a place to stand.
+o|behold|See.
+o|encounter|Meeting.
+j|once again|It's the same two. They've turned up for every big event since act two.
+o|offer’d|Gave us.
+o|at full|Completely.
+o|royal minds|Loyalty to the king.
+o|forward|Ready.
+o|Pageants|Shows on carts, with people dressed up.
+o|better taken|Better liked.
+@ 8-12
+> Second Gentleman: Can I be bold, and ask you what's on that paper in your hand?
+> First Gentleman: Yes. It's a list of the people who've got special jobs to do today, because it's the custom at a coronation. The Duke of Suffolk's first, and he gets to be the High Steward. Next is the Duke of Norfolk. He's the Earl Marshal. You can read the rest.
+> Second Gentleman: Thank you, sir. If I hadn't known those customs, I'd have been grateful for your paper. But please, what's happened to Katharine, the princess dowager? How's her business going?
+> First Gentleman: I can tell you that, too. The Archbishop of Canterbury, and some other learned and reverend fathers, held a court lately, at Dunstable, six miles from Ampthill, where the princess was living. They kept calling her to come to it, but she didn't turn up. And to cut it short, because she wasn't there, and because of the king's worry, all these learned men agreed that she was divorced, and that the marriage had never counted. Since then they've moved her to Kimbolton, and she's still there now, and she's ill.
+> Second Gentleman: Oh, the poor good lady! (Trumpets.) There are the trumpets. Keep close, the queen's coming. (Music.)
+o|offices|Jobs.
+o|custom|Tradition.
+o|high-steward|The one in charge of the day.
+o|earl marshal|The one who puts everybody in the right place.
+o|beholding|Grateful.
+j|had I not known those customs|"I'd have been so grateful for that, if I didn't know it already." There's one of him in every crowd.
+o|dowager|Widow.
+o|lay|Was living.
+o|cited|Called to court.
+o|not appearance|Not turning up.
+o|scruple|Worry about right and wrong.
+o|main assent|General agreement.
+o|of none effect|Not real.
+o|late|Recent. In the next line but one, it means the one that's over.
+o|removed|Moved.
+o|stand close|Keep back.
+b|the queen is coming|The people in the theater couldn't have been to a real one, so this was worth a lot. It would've been a wonderful sight. They spent a fortune on the clothes. One man who saw it complained that it made great people look ordinary.
+?|Why does he read us a list?|It's a program. They're about to put on the biggest parade that the theater can manage, and you'd like to know who's who. So a man in the street's got it on a bit of paper, and he reads it out, and his friend says that he knew already.
+?|Is that how it ended?|Yes. There's no big scene. She wasn't even there. Some bishops met in a small town, and signed something, and twenty-four years of being married never happened. And you hear about it from a man who's waiting for a parade.
+@ 13
+> This is the order of the parade. There's a cheerful blast of trumpets. Then two judges come. Then the Lord Chancellor, with the purse and the mace carried in front of him. Then the choir, singing, with music. Then the Mayor of London, carrying the mace, and a herald called Garter, in his coat of arms, with a gold-colored copper crown on his head. Then the Marquess of Dorset, carrying a gold scepter, with a small gold crown on. The Earl of Surrey's with him, carrying the silver rod with the dove on it, and wearing an earl's crown. They've got gold chains round their necks. Then the Duke of Suffolk, in his grand robes and his crown, carrying a long white stick, because he's the High Steward. The Duke of Norfolk's with him, with the marshal's stick, and a crown. They've got gold chains on too. Then four barons from the Cinque Ports, carrying a cloth roof on poles, and the queen's under it, in her robe, with her hair down, and lots of pearls in it, and her crown on. The Bishops of London and Winchester are on each side of her. Then the old Duchess of Norfolk, in a gold crown with flowers on it, carrying the back of the queen's dress. Then some ladies or countesses, with plain gold rings on their heads. They all walk across the stage, slowly and grandly.
+@ 14-25
+> Second Gentleman: What a royal parade, believe me! I know these ones. Who's that, carrying the scepter?
+> First Gentleman: The Marquess of Dorset. And that's the Earl of Surrey, with the rod.
+> Second Gentleman: He's a bold, brave gentleman. That must be the Duke of Suffolk?
+> First Gentleman: That's him, the High Steward.
+> Second Gentleman: And that's my lord of Norfolk?
+> First Gentleman: Yes.
+> Second Gentleman: Heaven bless you! (He's looking at the queen.) You've got the sweetest face that I ever looked at. Sir, as I've got a soul, she's an angel. Our king's got the whole of the Indies in his arms, and more, and it's richer, when he hugs that lady. I can't blame his conscience.
+> First Gentleman: The ones who are carrying the royal cloth over her are four barons from the Cinque Ports.
+> Second Gentleman: Those men are lucky, and so's everybody who's near her. I suppose that the one who's carrying the back of her dress is that noble old lady, the Duchess of Norfolk.
+> First Gentleman: Yes. And all the rest are countesses.
+> Second Gentleman: You can tell by their crowns. They really are stars, and sometimes they're falling ones.
+> First Gentleman: That's enough of that. (The parade goes out, and then there's a great blast of trumpets.)
+o|train|Procession.
+o|bears|Carries.
+o|all the Indies|All the gold in the world.
+o|strains|Hugs.
+j|I cannot blame his conscience|It's the same joke as Suffolk's. He's taken one look at her, and he understands the king's conscience completely.
+b|cloth of honour|The canopy that they held over her.
+b|the Cinque-ports|Five harbors in the south of England. They looked after the king's ships, and they got to carry the canopy.
+o|coronets|Small crowns.
+p|sometimes falling ones|He says that they're stars. Then he says that some of them fall. He means that they're no better than they should be, and his friend tells him to shush.
+@ 26-33
+> A third gentleman comes in.
+> First Gentleman: God bless you, sir! Where have you been roasting?
+> Third Gentleman: In the crowd, in the Abbey. You couldn't have pushed another finger in there. I'm choking, just from how strong they smelled, they were all so happy.
+> Second Gentleman: Did you see the ceremony?
+> Third Gentleman: I did.
+> First Gentleman: How was it?
+> Third Gentleman: It was well worth seeing.
+> Second Gentleman: Good sir, tell us about it.
+o|broiling|Cooking.
+o|wedged|Squeezed.
+o|stifled|Choked.
+j|the mere rankness of their joy|Rankness is a strong smell. It's May. They've been standing in there since dawn, in wool.
+@ 34-36
+> Third Gentleman: As well as I can. The rich stream of lords and ladies brought the queen to a place that they'd got ready for her, in the choir, and then they stood back from her. And her grace sat down to rest for a while, for half an hour or so, in a rich throne, and let the people have a good look at how beautiful she is. Believe me, sir, she's the loveliest woman who ever lay down beside a man. And when the people had got a full view of her, there was a noise like the ropes of a ship make in a stiff storm. It was as loud, and it had as many tunes. Hats and cloaks flew up, and jackets too, I think, and if their faces had been loose, they'd have lost them today. I never saw such joy before. There were women with great big bellies, who hadn't got half a week to go, and they were shaking the crowd, and knocking people about in front of them, like battering rams in the old wars. No man alive could've said, "This is my wife," in there. They were all woven together so strangely, in one piece.
+> Second Gentleman: But what happened next?
+> Third Gentleman: At last her grace got up, and walked modestly to the altar, and she knelt there, and lifted up her lovely eyes to heaven, like a saint, and prayed. Then she got up again, and bowed to the people. And then she got all the royal things that make a queen, from the Archbishop of Canterbury: the holy oil, and Edward the Confessor's crown, and the rod, and the bird of peace, and all those signs were nobly put on her. And when that was done, the choir, and all the best musicians in the kingdom, sang "Te Deum" together. So she went away, and she walked back again, just as grandly, to York Place, where they're having the feast.
+o|fell off|Stood back.
+o|chair of state|Throne.
+o|opposing freely|Letting everybody see.
+o|person|Body.
+o|goodliest|Loveliest.
+p|the shrouds make at sea|Shrouds are the ropes on a ship. They scream when the wind's strong.
+o|tempest|Storm.
+o|Doublets|Jackets.
+j|Been loose, this day they had been lost|They were throwing everything up in the air. If their faces had come off, they'd have thrown those too.
+o|Great-bellied|Pregnant.
+p|like rams|A battering ram was a big log, for knocking down doors. It was a woman's belly.
+o|press|Crowd.
+o|reel|Stagger.
+o|woven|Mixed up.
+o|At length|At last.
+o|modest paces|Quiet steps.
+o|devoutly|Religiously.
+o|makings|Things that make you a queen.
+b|Edward Confessor’s crown|He was a holy king of England, five hundred years before.
+o|bird of peace|A dove, on top of a stick.
+o|emblems|Signs.
+b|“Te Deum.”|A Latin hymn, to thank God.
+o|parted|Left.
+o|paced|Walked.
+?|Did they really love her?|Not according to the people who were there. They said that hardly anybody took his hat off. A lot of people loved Katherine, and called Anne some very rude names. But this play was written for people who'd loved Anne's daughter. So everybody's cheering.
+@ 37-47
+> First Gentleman: Sir, you mustn't call it York Place any more. That's over. Since the cardinal fell, it's lost that name. It's the king's now, and it's called Whitehall.
+> Third Gentleman: I know. But it's changed so lately that the old name's still fresh in my mind.
+> Second Gentleman: Which two reverend bishops were they, who walked on each side of the queen?
+> Third Gentleman: Stokesly and Gardiner. Gardiner's the Bishop of Winchester. He was the king's secretary, and he's just been promoted. The other one's the Bishop of London.
+> Second Gentleman: People say that the one from Winchester's no great friend of the archbishop's, good Cranmer.
+> Third Gentleman: The whole country knows that. But there isn't a big break between them yet. When it comes, Cranmer's going to find a friend who won't run away from him.
+> Second Gentleman: Who's that, please?
+> Third Gentleman: Thomas Cromwell. The king thinks a lot of him, and he really is a good friend. The king's put him in charge of the jewel house, and he's on the Privy Council already.
+> Second Gentleman: He'll deserve more.
+> Third Gentleman: Yes, there's no doubt about it. Come on, gentlemen, come my way, and it's to the court, and you can be my guests there. I can get a few things done. While we walk there, I'll tell you some more.
+> Both: We're at your service, sir. (They go.)
+j|You must no more call it York-place|It was Wolsey's house. It's where the party was. The king liked it, so he took it, and moved in.
+b|call’d Whitehall|They lived there for a hundred and fifty years. It burned down, and all that's left is the name. It's what people in London call the government.
+o|lately alter’d|Changed just now.
+o|preferr’d|Promoted.
+o|held no great good lover|Thought to be no great friend.
+o|virtuous|Good.
+o|breach|Break.
+o|shrink|Run away.
+o|esteem|Respect.
+o|worthy|Good.
+b|privy council|The small group who gave the king advice. They ran everything.
+j|Something I can command|He's letting them know that he's quite important.
+o|thither|There.
+?|Why does it matter what it's called?|It's one line, and it's got a whole life in it. Wolsey built that house. He's been dead for five minutes, and they've already painted out his name. The man says that he keeps forgetting. Give him another year.
+?|What's this scene for?|It's a party, and you can see how good it is. But listen to what's going on underneath. They ask about Katherine, and she's dying. They mention a palace, and it used to be Wolsey's. They talk about Gardiner and Cranmer, and that's the next fight. Everything that they're cheering about has got somebody under it.
+EXPLAIN|The two gossips meet again, to watch the new queen, Anne, come back from being crowned. There's a long parade. A third man's been inside the church, and he tells them how the crowd went mad. They also say that Katherine's ill, and that the cardinal's palace belongs to the king now.
+== 4.2
+WHERE|a|Kimbolton.
+WHO|Katherine, who used to be queen. She's dying. Griffith and Patience are looking after her.
+WANT|She wants the king to be good to her daughter, and her servants.
+BEFORE|She's heard that Cardinal Wolsey's dead.
+@ 0-5
+> Katherine comes in. She's sick, and she's leaning on Griffith, her servant, and Patience, her maid.
+> Griffith: How are you, your grace?
+> Katherine: Oh, Griffith, I'm sick to death! My legs are bending to the ground, like branches with too much fruit on them. They'd like to put their load down. Bring me a chair. There, now I think that I feel a bit better. Didn't you tell me, Griffith, while you were helping me along, that that great child of honor, Cardinal Wolsey, was dead?
+> Griffith: Yes, madam. But I think that your grace was in so much pain that you didn't listen.
+> Katherine: Please, good Griffith, tell me how he died. If he died well, then perhaps he's gone ahead of me, to show me how.
+> Griffith: They say that he did, madam. The tough Earl of Northumberland arrested him at York, and brought him along to answer the charges, like a man with a bad stain on him. And he suddenly fell sick, and he got so ill that he couldn't sit on his mule.
+o|loaden|Loaded.
+o|burthen|Load.
+o|methinks|It seems to me.
+o|ease|Comfort.
+o|child of honour|Great man.
+o|gave no ear|Didn't listen.
+o|Prithee|Please.
+o|happily|Perhaps.
+j|he stepp’d before me|She's not being nasty. She really wants to know how you do it.
+o|voice goes|People say.
+o|stout|Tough.
+o|sorely tainted|Badly disgraced.
+o|answer|Trial.
+o|sit|Ride.
+?|Why does she want to know?|They're both dying of the same thing, in a way. He was the man who did it to her, and then it was done to him. She'd like to hear that he made a good end. Then maybe she can.
+@ 6-11
+> Katherine: Oh, poor man!
+> Griffith: At last, by going slowly, he came to Leicester, and stayed at the abbey. The reverend abbot, and all his monks, gave him an honorable welcome. And he said this to him: "Oh, father abbot, I'm an old man, and the storms of the state have broken me, and I've come to lay my tired bones down here with you. Be kind, and give him a little earth!" So he went to bed, and his sickness kept chasing him, hungrily. And three nights after this, at about eight o'clock, when he'd said himself that he'd die, he was full of being sorry, and he never stopped praying, and crying, and grieving. And he gave his honors back to the world, and his soul to heaven, and he slept in peace.
+> Katherine: Then may he rest in peace, and may what he did wrong lie lightly on him! But let me say this much about him, Griffith, and I'll still be kind. He was a man with no end to his pride, and he always counted himself with princes. By his plotting, he tied up the whole kingdom. He bought and sold church jobs, and thought that it was fair. What he thought was the only law that he had. He'd tell lies in front of the king, and he was always two-faced, in what he said, and in what he meant. He never seemed sorry for anybody, except when he was going to ruin them. His promises were like he was then, mighty. But what he did about them was like he is now, nothing. He was bad with his own body, and he set the clergy a bad example.
+> Griffith: Noble madam, the bad things that people do are cut in brass, and we write the good things in water. Please, your highness, can I say something good about him now?
+> Katherine: Yes, good Griffith. I'd be spiteful, if I said no.
+> Griffith: This cardinal came from a humble family, but there's no doubt that he was made for honor, from his cradle. He was a scholar, and a ripe one, and a good one. He was very wise, and he spoke well, and he could talk people round. He was proud and sour to people who didn't love him, but if you wanted his friendship, he was as sweet as summer. And though he could never get enough, and that was a sin, when he was giving, madam, he was like a prince. Those two colleges can always prove it, that he built up in you, Ipswich and Oxford! One of them fell when he did. It didn't want to live longer than the good man who made it. The other one isn't finished, but it's so famous, and so full of learning, and it's still growing so much, that the Christian world will always talk about how good he was. When he was knocked down, it heaped happiness on him. Because then, and not till then, he knew himself, and found out what a blessing it is to be small. And to give his old age more honor than any man could give it, he died fearing God.
+o|roads|Stages of the journey.
+o|abbot|The head of a house of monks.
+o|covent|Monks.
+b|A little earth for charity|He's asking for a grave. It's nearly exactly what he said. He died there in November 1530, and nobody's sure any more where he's buried.
+o|eagerly|Fiercely.
+o|Foretold|Said beforehand.
+o|repentance|Being sorry for his sins.
+o|Continual meditations|Praying all the time.
+o|his blessed part|His soul.
+o|speak|Describe.
+o|unbounded stomach|Pride without any limits.
+o|ranking|Counting.
+o|suggestion|Tricks.
+o|Tied|Tied up, controlled.
+o|simony|Selling jobs in the church.
+o|the presence|Front of the king.
+o|untruths|Lies.
+o|double|Two-faced.
+o|performance|What he did.
+p|His promises were, as he then was, mighty|It's neat, isn't it? "His promises were big, like he was then. What he did about them was nothing, like he is now." She's been thinking about it.
+o|ill|Bad. He had a girlfriend, and two children.
+o|clergy|Priests.
+p|Men’s evil manners live in brass|We cut the bad things into metal, so that they'll last. And if they did something good, we write it with a finger, on water. It's one of the wisest lines in the play, and it's a servant who says it.
+o|malicious|Spiteful.
+o|stock|Family.
+o|fashion’d to|Made for.
+o|cradle|A baby's bed.
+o|Exceeding|Very.
+o|persuading|Good at talking people round.
+o|Lofty|Proud.
+o|sought|Wanted.
+o|unsatisfied in getting|Never full.
+o|bestowing|Giving.
+o|princely|Generous.
+b|Ipswich and Oxford|He started two colleges. The king shut one down. The other one's still in Oxford, and it's very famous. It's called Christ Church. They filmed bits of Harry Potter in it.
+o|outlive|Live longer than.
+o|art|Learning.
+o|overthrow|Fall.
+o|felt himself|Knew himself.
+?|Is that true?|Try it. Think of somebody famous who's dead, and see what you remember first. Griffith isn't telling her that she's wrong. He just says, very politely, that there's another half.
+?|Which one's right about him?|They both are. She tells you the worst, and it's all true. Then he tells you the best, and that's all true as well. It's still the same man. The play's been waiting for four acts to put them side by side. I don't know many better things in Shakespeare than how quietly it's done.
+@ 12-13
+> Katherine: After I'm dead, I don't want anybody else to announce me, or to tell people what I did when I was alive, and stop my good name from going rotten, except for an honest storyteller like Griffith. I hated him most, when he was alive, and you've told the truth so gently, and like such a good Christian, that you've made me honor him, now that he's ashes. Peace be with him! Patience, stay near me, and put me down lower. I won't be giving you trouble for long. Good Griffith, get the musicians to play me that sad tune that I called my funeral bell, while I sit here and think about the heavenly music that I'm going to. (Sad, serious music.)
+> Griffith: She's asleep. Good girl, let's sit down quietly, in case we wake her up. Softly, gentle Patience.
+o|herald|Somebody who announces you.
+o|corruption|Going rotten.
+o|chronicler|Person who writes history.
+j|Whom I most hated living|He's changed her mind. She's got a few hours left, and she's still able to change it.
+o|modesty|Fairness.
+o|still|Always.
+o|note|Tune.
+o|knell|Funeral bell.
+o|celestial harmony|Heaven's music.
+o|softly|Quietly.
+@ 14-15
+> Katherine has a dream, and we can see it. Six people come in, one after another, with light, serious steps. They've got white robes on, and crowns of bay leaves on their heads, and gold masks on their faces, and branches of bay or palm in their hands. First they bow to her, and then they dance. At certain points, the first two hold an extra crown of leaves over her head, and the other four curtsy to her. Then the two who were holding it give it to the next two, and they do the same thing, and hold it over her head. And when they've done that, they give it to the last two, and they do the same. And as if somebody had breathed it into her, she shows in her sleep that she's happy, and holds up her hands to heaven. So they dance till they disappear, and they take the crown of leaves with them. The music goes on.
+> Katherine: Spirits of peace, where are you? Have you all gone, and left me behind here, being miserable?
+o|wretchedness|Misery.
+@ 16-24
+> Griffith: Madam, we're here.
+> Katherine: I'm not calling you. Didn't you see anybody come in, since I went to sleep?
+> Griffith: Nobody, madam.
+> Katherine: No? Didn't you see a holy crowd, just now, asking me to a feast? Their faces were so bright that they shone a thousand beams on me, like the sun. They promised me that I'd be happy for ever, and they brought me crowns of leaves, Griffith. I don't feel that I'm good enough to wear them yet. But I will be, I'm sure.
+> Griffith: I'm very happy, madam, that you're having such good dreams.
+> Katherine: Tell the musicians to stop. They sound harsh to me, and heavy. (The music stops.)
+> Patience: Do you see how much her grace has changed, all of a sudden? How long her face has got? How pale she looks, and how cold, like earth? Look at her eyes!
+> Griffith: She's going, girl. Pray, pray.
+> Patience: Heaven comfort her!
+o|blessed troop|Holy crowd.
+o|banquet|Feast.
+o|garlands|Crowns of leaves.
+o|worthy|Good enough.
+b|They promised me eternal happiness|Eternal means everlasting. You've just watched it: six people in white and gold, dancing round her. They've given her a crown. Anne got one in the last scene, with a thousand people shouting. Hers is made of leaves, and nobody can see it but her, and you.
+o|assuredly|Certainly.
+o|Possess your fancy|Fill your mind.
+o|leave|Stop.
+o|harsh|Rough.
+o|note|Notice.
+o|drawn|Thin.
+o|Mark|Look at.
+?|Is it a real vision?|You saw it. That's the clever bit. Nobody else on the stage did. If it was only a dream, they needn't have shown it to you. Shakespeare hardly ever lets you see inside somebody's head like that.
+@ 25-34
+> A messenger comes in.
+> Messenger: If it please your grace...
+> Katherine: You're a cheeky fellow. Don't we deserve more respect?
+> Griffith: It's your fault. You know that she won't give up the greatness that she's used to, and you behave as rudely as that. Go on, kneel.
+> Messenger: I humbly beg your highness to forgive me. I was in a hurry, and it made me rude. There's a gentleman waiting to see you, who's come from the king.
+> Katherine: Let him come in, Griffith. But never let me see this fellow again. (Griffith and the messenger go.)
+> Griffith comes back, with Capucius.
+> Katherine: If I can still see properly, you must be the ambassador from the emperor, my royal nephew, and you're called Capucius.
+> Capucius: Yes, madam. I'm your servant.
+> Katherine: Oh, my lord, the times have changed so strangely, and so have my titles, since you first knew me. But please, what do you want with me?
+j|Deserve we no more reverence|She's dying. She can hardly sit up. And he didn't kneel. She's still the queen, as far as she's concerned.
+o|saucy|Cheeky.
+o|to blame|In the wrong.
+o|wonted|Usual.
+o|use|Show.
+o|unmannerly|Rude.
+o|staying|Waiting.
+o|Admit him entrance|Let him in.
+o|alter’d|Changed.
+?|Why's she so sharp with him?|They've taken her crown, and her house, and her daughter, and her name. The one thing left is how people behave when they come in. She's been so gentle for the whole scene. And you suddenly see what she was like when she was queen.
+@ 35-41
+> Capucius: Noble lady, first, I'm at your grace's service. And next, the king's asked me to visit you. He's very sad that you're so weak, and he's sent me with his royal good wishes, and he begs you, with all his heart, to be comforted.
+> Katherine: Oh, my good lord, that comfort's come too late. It's like a pardon when you've already been executed. That gentle medicine would've cured me, if I'd got it in time. But now I'm past all comforts here, except for prayers. How's his highness?
+> Capucius: Madam, he's in good health.
+> Katherine: May he always be! And may he always do well, when I'm living with worms, and my poor name's been sent out of the kingdom! Patience, has that letter that I got you to write been sent off yet?
+> Patience: No, madam. (She gives it to Katherine.)
+> Katherine: Sir, I humbly beg you to give this to my lord, the king.
+> Capucius: I will, very gladly, madam.
+o|commendations|Good wishes.
+o|heartily entreats|Begs, with all his heart.
+j|a pardon after execution|It's kind of him. It's a bit late.
+o|physic|Medicine.
+o|flourish|Do well.
+p|I shall dwell with worms|She says it so calmly.
+@ 42-43
+> Katherine: I've asked him in it to be good to the picture of our pure love, his young daughter. May blessings fall on her as thick as the dews of heaven! I've begged him to bring her up well. She's young, and she's got a noble, modest nature, and I hope that she'll deserve it. And I've asked him to love her a little, for the sake of her mother, who loved him, and heaven knows how much. The next poor thing that I ask is that his noble grace will have some pity on my poor women, who've followed me loyally for so long, through good luck and bad. I dare to swear, and I shouldn't tell lies now, that there isn't one of them who doesn't deserve a really good husband, for her goodness, and because her soul's truly beautiful, and because she's honest, and behaves well. Let him be a nobleman. And I'm sure that the men who get them will be happy. The last thing's for my men. They're the poorest, but being poor could never get them away from me. I'd like them to have their wages properly paid, and something extra to remember me by. If heaven had been pleased to give me a longer life, and enough money, we wouldn't have said goodbye like this. That's all that's in it. And, my good lord, by whatever you love most in this world, and because you'd wish Christian peace to the souls of the dead, be a friend to these poor people, and push the king to do me this last bit of justice.
+> Capucius: By heaven, I will, or you can say that I'm not a man!
+o|commended|Asked for.
+o|model|Picture.
+o|chaste|Pure.
+b|his young daughter|It's Mary. She was twenty by then, really, and he wouldn't let her come and see her mother. She'll be queen one day, and she'll burn three hundred Protestants, and people will call her Bloody Mary. The play doesn't go near it.
+o|virtuous breeding|A good upbringing.
+o|deserve|Be worth it.
+o|petition|Request.
+o|both my fortunes|My good luck and my bad.
+o|avow|Swear.
+o|decent carriage|Good behavior.
+o|duly|Properly.
+o|over|Extra.
+o|able means|Enough money.
+o|right|Justice.
+o|urge|Push.
+o|fashion|Shape.
+?|Is it a true letter?|There's a famous one. She called him "my most dear lord, king and husband", and she asked for just these things. At the end it says, "My eyes desire you above all things." Some people think that somebody made it up. If you'd like it to be real, so would I.
+@ 44
+> Katherine: Thank you, honest lord. Remember me very humbly to his highness. Say that his long trouble's leaving this world now. Tell him that I blessed him when I was dying, because I will. My eyes are getting dim. Goodbye, my lord. Griffith, goodbye. No, Patience, you mustn't leave me yet. I've got to go to bed. Call some more women in. When I'm dead, good girl, have me treated with honor. Scatter white flowers over me, so that the whole world can know that I was a faithful wife right up to my grave. Preserve my body, and then lay me out. They've unqueened me, but bury me like a queen, and like a king's daughter. I can't say any more. (They go, helping Katherine along.)
+o|humility|Humbleness.
+j|his long trouble now is passing|She means herself. It might be the nicest thing that she says about him, or it might be the sharpest.
+o|dim|Dark.
+o|used with honour|Treated with respect.
+o|strew|Scatter.
+o|maiden flowers|White flowers. They were for girls who'd died before they were married, or for women who'd been faithful.
+o|embalm|Preserve.
+o|unqueen’d|Stopped from being queen. She's made up the word.
+o|inter|Bury.
+o|can|Can say.
+?|Did he do what she asked?|No. He didn't come, and he didn't let her daughter go. He buried her as a princess, and not as a queen. He was said to have dressed all in yellow, and danced. But her grave's still there, in Peterborough. People leave pomegranates on it, because it was her badge, and there's a sign that says "Katharine the Queen".
+EXPLAIN|Katherine's living in the country, and she's dying. She hears that Wolsey's dead. She says what was bad about him, and her servant Griffith says what was good, and she thanks him for it. She has a dream about angels, who give her a crown. Then a man comes with a message from the king. She sends the king a letter, and asks him to look after her daughter, and her servants. She says that she wants to be buried like a queen.

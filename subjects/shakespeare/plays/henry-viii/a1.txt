@@ -1,0 +1,816 @@
+== 1.P
+WHERE|e|
+WHO|One actor, by himself, talking to you.
+WANT|He wants you to be quiet, and to be sad.
+BEFORE|Nothing's happened yet.
+@ 0
+> Prologue: I'm not here to make you laugh any more. What we're showing you now has got a heavy, serious face. It's sad, and grand, and moving, full of greatness and sorrow. They're noble scenes, the kind that make your eyes run. If you can feel pity, you can let a tear fall here, if you like. The story's going to deserve it. If you've paid your money because you hope that you can believe what you see, you may find some truth here too. If you've only come to see one or two fine shows, and you'll say that the play's all right if you get them, then keep still, and be willing, and I promise that you'll get your shilling's worth in two short hours. The only people who'll be let down are the ones who came to hear a jolly, dirty play, and the noise of shields, or to see a man in a long patchwork coat with yellow edges. Because, kind listeners, you should know that if we put the truth that we've chosen next to a show like that, with a fool and a fight in it, we'd be throwing away our own brains, and people's good opinion that what we're going to show you is only what's true. And we'd never have an understanding friend left. So, for goodness' sake, since everybody knows that you're the best and the luckiest audience in town, be as sad as we'd like to make you. Imagine that you're seeing the very people in our noble story, as if they were alive. Imagine that you're seeing them when they're great, with crowds pushing and sweating behind them, and a thousand friends. And then, in a moment, see how soon all that greatness runs into misery. And if you can be cheerful after that, I'll say that a man can cry on his wedding day.
+o|bear a weighty and a serious brow|Have a heavy, serious face.
+o|high|Grand.
+o|working|Moving. It works on your feelings.
+o|state|Greatness.
+o|woe|Sorrow.
+o|flow|Cry.
+o|pass|Be good enough.
+o|still|Quiet.
+o|undertake|Promise.
+b|their shilling|A shilling bought you one of the best seats. You could stand up for a penny.
+b|two short hours|They always said two hours. This one's more like three.
+o|bawdy|Dirty.
+o|targets|Shields.
+b|a long motley coat|It's what a fool wore: a coat made of patches. There'd been another play about King Henry the Eighth, and it had a fool in it, and a fight. He's being rude about it.
+o|guarded|Edged.
+o|deceived|Disappointed.
+o|gentle hearers|Kind listeners.
+o|rank|Put side by side.
+o|forfeiting|Losing.
+o|opinion|Good name.
+b|To make that only true we now intend|The other name for this play was All Is True. That's what people called it when it was new.
+o|happiest|Luckiest.
+o|sad|Serious.
+o|general throng|Crowd of ordinary people.
+p|How soon this mightiness meets misery|It's the whole play, in one line. It happens to one person, and then it happens to another one, and then it happens again.
+o|merry|Cheerful.
+?|Is it true?|Quite a lot of it is. Whole speeches are copied out of the history books. But it squashes twenty years into three hours, and it's very careful about what it leaves out. Queen Elizabeth had only been dead for ten years, and it's about her mom and dad.
+?|Did Shakespeare write this one?|About half of it. He wrote it in 1613, with a younger man called John Fletcher, who took over his job. The experts mostly agree about who did which scene. A lot of them think that this speech is by Fletcher.
+EXPLAIN|An actor comes out, and tells you that this isn't a funny play. It's a true story, about great people who fall. He says that you ought to be sad.
+== 1.1
+WHERE|a|London. An ante-chamber in the palace.
+WHO|The Duke of Buckingham, the Duke of Norfolk and Lord Abergavenny. Cardinal Wolsey walks through.
+WANT|Buckingham wants to tell the king what he thinks of the cardinal.
+BEFORE|King Henry's just been to France, to meet the French king. It was the most expensive party in the world.
+@ 0-5
+> The Duke of Norfolk comes in through one door. The Duke of Buckingham and Lord Abergavenny come in through the other.
+> Buckingham: Good morning, it's good to see you. How have you been, since we last saw each other in France?
+> Norfolk: Thank you, your grace, I've been well. And I've been amazed at what I saw there ever since.
+> Buckingham: I caught a fever at the wrong time, and it kept me a prisoner in my room, when those two glorious suns, those two lights of the world, met in the valley of Andren.
+> Norfolk: Between Guynes and Arde. I was there, and I saw them greet each other on horseback. And when they got down, I saw how they held on to each other, and hugged, as if they were growing together. And if they had, what four kings could've weighed as much as the one that you'd have made out of those two?
+> Buckingham: All that time, I was my bedroom's prisoner.
+o|Good morrow|Good morning.
+o|well met|It's good to see you.
+o|ye|You.
+o|Healthful|Healthy.
+o|fresh|New.
+o|admirer|Somebody who's amazed.
+o|untimely ague|Fever at a bad time.
+o|Stay’d|Kept.
+o|chamber|Bedroom.
+b|Those suns of glory|King Henry the Eighth of England and King Francis the First of France. They met in a field in June 1520. They put up tents made of gold cloth, and people still call it the Field of the Cloth of Gold.
+o|vale|Valley.
+o|’Twixt|Between.
+o|salute|Greet.
+o|Beheld|Saw.
+o|lighted|Got off their horses.
+o|clung|Held on.
+o|embracement|Hug.
+o|as they|As if they.
+o|compounded|Made of two put together.
+j|my chamber’s prisoner|He wasn't ill, in history. He was there. Shakespeare needs somebody who hasn't seen it, so that he can be told about it.
+?|Why's it so hard to read?|It's the worst bit in the play, and it's right at the start. Norfolk's trying to describe something that's too big for words, so his sentences get as fancy as the party. You only need one thing out of it: it cost a fortune, and everybody showed off. After this page it gets easier.
+@ 6-8
+> Norfolk: Then you missed seeing all the glory on earth. You could say that, till then, splendor had been single, and now it had got married to somebody above it. Every day taught the next day how to do it, till the last one had all the wonders of the ones before. Today the French would be all glittering, all in gold, like pagan gods, and they'd outshine the English. And tomorrow they'd make Britain look like India, and every man who stood there looked like a gold mine. Their tiny pages were like little angels, all covered in gold. And the ladies, who weren't used to work, nearly sweated from carrying all that splendor, so that the work was as good as makeup. This show would be called the best ever, and then the next night made it look like a fool and a beggar. The two kings shone the same. First one was the best, and then the other, depending on which one was there. Whoever you were looking at was the one that you praised. And when they were both there, people said that they could only see one, and nobody who could tell the difference dared to wag his tongue and say which was better. That's what people call them, suns. And when these suns sent their messengers out, to challenge the noble gentlemen to a fight, they did things that you can't even imagine. So now that we've seen that it could happen, people believed that old fairy story about Bevis.
+> Buckingham: Oh, you're going too far.
+> Norfolk: As I'm a gentleman, and I love the truth, because it's honorable, however well anybody told it to you, it'd lose some of the life that was in the thing itself. It was all fit for a king. Nothing went against the plan. It was in such good order that you could see everything. Everybody did his job, and did it perfectly.
+p|pomp was single, but now married|Pomp's splendor. It's as if splendor had been a bachelor, and now it's found a rich wife.
+o|its|Its own.
+o|clinquant|Glittering.
+o|heathen|Pagan.
+o|Shone down|Outshone.
+p|Made Britain India|Everybody thought that India was full of gold.
+o|Show’d|Looked.
+o|dwarfish pages|Little serving boys.
+o|cherubins|Little angels.
+o|gilt|Gold-colored.
+o|madams|Ladies.
+o|toil|Work.
+o|The pride|The fine clothes.
+j|Was to them as a painting|The clothes were so heavy that it made their cheeks go pink, and they didn't need any makeup.
+o|masque|Show with costumes and dancing.
+o|cried incomparable|Called the best ever.
+o|ensuing|Next.
+o|lustre|Shine.
+o|presence|Being there.
+o|him in eye|Whoever you were looking at.
+o|discerner|Person who can tell the difference.
+o|Durst|Dared.
+o|censure|Judgment.
+o|phrase|Call.
+o|heralds|Messengers.
+o|compass|Reach.
+o|fabulous|Like a fairy story.
+o|got credit|Was believed.
+b|Bevis|He was a knight in an old story, who killed giants. Nobody'd believed a word of it till now.
+o|worship|Being a gentleman.
+o|affect|Love.
+o|tract|Story.
+o|discourser|Speaker.
+o|action’s self was tongue to|The thing told you itself, by happening.
+o|disposing|Arranging.
+o|nought rebell’d|Nothing went wrong.
+o|office|People in charge.
+o|full function|Whole job.
+?|What was this party like?|There was a palace made of wood and canvas, with glass windows, and two fountains that ran with wine. There were about five thousand people on each side. The French said that the two kings had a wrestling match, and that Henry lost. It went on for two and a half weeks.
+@ 9-18
+> Buckingham: Who was in charge? I mean, who put the body and the arms and legs of this great entertainment together, do you think?
+> Norfolk: Somebody that you'd certainly never expect to be in that kind of business.
+> Buckingham: Please, who, my lord?
+> Norfolk: It was all organized by the good sense of the very reverend Cardinal of York.
+> Buckingham: May the devil take him! There isn't a pie that his ambitious finger isn't in. What business had he got with all this wild showing off? I'm amazed that a lump of fat like that can soak up the kind sun's rays, with his great big body, and keep them off the earth.
+> Norfolk: Well, sir, there's something in him that drives him to it. He hasn't got a great family to hold him up, that marks out the way for the ones who come after. Nobody's called him up for great things that he's done for the crown. He isn't related to important people who can help him. He's like a spider. He lets us know that he makes his own way, with a web that he's spun out of himself, by the strength of what he's worth. It's a gift that heaven gave him, and it buys him the place next to the king.
+> Abergavenny: I can't tell what heaven's given him. Let somebody wiser look into that. But I can see his pride peeping out through every bit of him. Where did he get that, if it wasn't from hell? The devil must be a miser, or he's given it all away already, and this one's starting a new hell in himself.
+> Buckingham: On this trip to France, why the devil did he take it on himself to choose who should go with the king, without asking the king? He made up the list of all the gentlemen, and for the most part they were the ones that he wanted to give a lot of expense to, and very little honor. And his own letter had to bring in anybody that he put on the paper, without asking the honorable council.
+> Abergavenny: I know relations of mine, three at least, who've made such a hole in their estates with this that they'll never be as rich as they used to be.
+> Buckingham: Oh, lots of them broke their backs, carrying their houses on them for this great journey. And what did all that vanity do, except start a conversation that never got anywhere?
+o|sport|Entertainment.
+o|certes|Certainly.
+o|promises no element|Wouldn't seem to belong.
+o|order’d|Organized.
+o|discretion|Good sense.
+b|Cardinal of York|It's Thomas Wolsey. He was the king's chief minister, and he ran the country. A cardinal's one of the most powerful men in the Catholic Church.
+o|speed|Take.
+j|no man’s pie is freed|We still say it: he's got a finger in every pie.
+o|fierce vanities|Wild showing off.
+o|keech|Lump of fat, that a butcher sells.
+j|with his very bulk|He's so fat that he blocks out the sun. The sun's the king.
+o|beneficial|Kind.
+o|stuff|Something.
+o|puts him to these ends|Drives him to do these things.
+o|propp’d|Held up.
+o|ancestry|A great family.
+o|Chalks successors their way|Draws the line for the ones who come next.
+o|feats|Great deeds.
+o|allied|Related.
+o|eminent assistants|Powerful helpers.
+p|spider-like|A spider makes its web out of its own body. Nobody gives it anything. He means it as an insult, but it's really quite a big compliment.
+o|gives us note|Lets us know.
+o|merit|Worth.
+o|graver|Wiser.
+o|Pierce|See.
+o|whence|From where.
+o|niggard|Miser.
+j|he begins|If the devil's got no pride left to give away, then Wolsey must be making his own.
+o|going out|Trip.
+o|privity|Knowledge.
+o|appoint|Choose.
+o|attend on|Go with.
+o|file|List.
+o|charge|Expense.
+o|council out|Council not being asked.
+o|fetch him in|Bring in whoever.
+o|papers|Writes down.
+o|Kinsmen|Relations.
+o|sicken’d their estates|Made themselves so much poorer.
+o|abound|Be rich.
+p|laying manors on ’em|They sold their houses to buy clothes for it. So he says that they were wearing their houses on their backs.
+o|minister communication|Lead to talk.
+o|issue|Result.
+?|How can a priest be running the country?|It was normal. The church had the best schools, so it had the best brains. Priests could read, and write, and add up, and they had no children to leave things to. If you were poor and clever, it was the only ladder that there was.
+?|Why do they hate him so much?|He's clever, and he's rich, and his dad was a butcher. The lords think that running England's their job. They've been doing it for five hundred years. And here's a man from a meat shop who's better at it than they are, and he knows it.
+@ 19-26
+> Norfolk: I'm sorry to say that I think the peace between the French and us isn't worth what it cost to make it.
+> Buckingham: After that horrible storm that came next, everybody was like somebody with a voice from God. They hadn't talked to each other about it, and they all broke out with the same prophecy, that this storm had torn the clothes off the peace, and it meant that it was going to be broken suddenly.
+> Norfolk: And it's come out now, like a bud. France has cracked the agreement, and taken our merchants' goods, at Bordeaux.
+> Abergavenny: Is that why they've shut the ambassador up?
+> Norfolk: Yes, it is.
+> Abergavenny: That's a fine thing to call a peace. And we paid much too much for it!
+> Buckingham: Why, it was our reverend cardinal who managed the whole business.
+> Norfolk: If your grace doesn't mind my saying so, people have noticed the private quarrel between you and the cardinal. Here's my advice, and it comes from a heart that wants you to have honor, and to be safe. When you think about how much the cardinal hates you, think about how powerful he is, too. And think about this. Whatever his hatred wants to do, he's got the power to find somebody to do it. You know what he's like. He takes revenge. And I know that his sword's got a sharp edge. It's long, and you could say that it reaches a long way. And if it won't reach, he throws it. Keep my advice in your heart, and you'll find that it's good for you. Look, here comes that rock that I'm telling you to keep away from.
+o|Grievingly|Sadly.
+o|not values|Isn't worth.
+o|conclude|Settle.
+b|the hideous storm|There really was one. The wind blew down the tents, and people said that it was a sign.
+o|inspired|Filled with God's voice.
+o|not consulting|Without asking each other.
+o|tempest|Storm.
+o|Dashing|Ripping.
+o|aboded|Was a sign of.
+o|breach|Breaking.
+o|flaw’d the league|Cracked the agreement.
+o|attach’d|Seized.
+o|Marry|Yes, indeed.
+o|proper title|Fine name. He's being sarcastic.
+o|superfluous rate|Price that's far too high.
+o|carried|Managed.
+o|Like it your grace|If your grace doesn't mind.
+o|The state|People who matter.
+o|difference|Quarrel.
+o|malice|Hatred.
+o|potency|Power.
+o|effect|Do.
+o|wants not|Doesn't lack.
+o|minister|Servant.
+p|his sword|He hasn't got a real one. He's a priest. It's his power.
+o|Bosom up|Keep in your heart.
+o|counsel|Advice.
+o|wholesome|Good for you.
+o|Lo|Look.
+o|shunning|Keeping away from.
+?|Did they really believe in signs?|Yes, most of them. If the wind blew your tent down, God was telling you something. It's worth remembering, because the king believes it, too, and it's going to matter a lot.
+?|Is it good advice?|It's very good. Norfolk hates Wolsey as well. But he keeps his mouth shut, and he waits. Keep an eye on him. He's still going to be here at the end, and most of them aren't.
+@ 27-33
+> Cardinal Wolsey comes in, with the bag that holds the king's seal carried in front of him, and some of the guard, and two secretaries with papers. As he goes by, the cardinal stares at Buckingham, and Buckingham stares at him, and they're both full of scorn.
+> Wolsey: The Duke of Buckingham's manager, eh? Where's what he told them?
+> First Secretary: Here, sir.
+> Wolsey: Is the man himself ready?
+> First Secretary: Yes, your grace.
+> Wolsey: Well, then we'll know some more. And Buckingham won't look so grand. (Wolsey goes, with his people.)
+> Buckingham: That butcher's dog has got a poisonous bite, and I haven't got the power to muzzle him. So I'd better not wake him up, when he's asleep. A beggar's book-learning's worth more than a noble's blood.
+b|surveyor|The man who looked after his land for him, and collected the rent.
+o|examination|Answers that were written down.
+o|lessen this big look|Stop looking so proud.
+j|This butcher’s cur|He's a butcher's boy, so he's a butcher's dog.
+o|venom-mouth’d|Poisonous.
+o|muzzle|Tie its mouth shut.
+o|slumber|Sleep.
+o|book|Learning.
+o|Outworths|Is worth more than.
+@ 34-38
+> Norfolk: What, are you angry? Ask God to calm you down. That's the only medicine that'll do you any good.
+> Buckingham: I could see in his face that he's got something against me. His eyes insulted me, as if I was something that he'd trodden in. He's cheating me with some trick, right this minute. He's gone to the king. I'll go after him, and stare him down.
+> Norfolk: Wait, my lord, and let your good sense ask your temper what it is that you're going to do. When you climb a steep hill, you've got to start slowly. Anger's like a fiery horse. If you let him go the way that he wants, his own spirit wears him out. Nobody in England can give me advice as well as you. So be as good to yourself as you'd be to a friend.
+> Buckingham: I'm going to the king. And I'll use an honorable mouth to shout down that cheeky man from Ipswich, or else I'll tell everybody that it makes no difference who you are.
+> Norfolk: Listen. Don't make the furnace so hot for your enemy that you burn yourself. If we go too wild and too fast, we can run right past what we're running at, and miss it. Don't you know that when a fire makes the pot boil over, it looks as if there's more in it, but it's wasting it? Listen to me. I'll say it again. There isn't anybody in England who could tell you what to do better than you could, if you'd only use some cool sense to put out your angry fire, or even turn it down.
+o|chafed|Angry.
+o|temperance|Calmness.
+o|appliance|Medicine.
+o|Matter|Something.
+o|reviled|Insulted.
+o|abject object|Something disgusting.
+o|bores|Cheats.
+o|outstare|Stare down.
+o|choler|Anger.
+p|A full-hot horse|If you let him gallop as fast as he likes, he'll soon be too tired to go on.
+o|Self-mettle|His own spirit.
+o|quite cry down|Shout down.
+b|This Ipswich fellow’s|Wolsey came from a town called Ipswich. He's saying, "that nobody".
+o|insolence|Cheek.
+o|difference in no persons|No difference between a duke and a butcher.
+o|Be advised|Think about it.
+o|singe|Burn.
+p|The fire that mounts the liquor|It's a pot boiling over. It looks as if you've got more soup, and you've got less.
+o|augment|Make bigger.
+p|the sap of reason|Sap's the juice in a tree. A green stick won't burn.
+o|quench|Put out.
+o|allay|Calm.
+?|Does Buckingham listen?|He says thank you, and then he does exactly the same thing. He's told three times, in three different pictures, to calm down: a horse, a furnace and a pot. He's heard every word, and he goes straight on. He thinks that if you're right, you're safe.
+@ 39-42
+> Buckingham: Sir, I'm grateful to you, and I'll go along with what you say. But this fellow's proud, right to the top. It isn't my temper that makes me name him. I've got honest reasons, and information, and proof as clear as a spring in July, when you can see every bit of gravel. And I know that he's crooked, and he's a traitor.
+> Norfolk: Don't say "traitor".
+> Buckingham: I'll say it to the king, and I'll stand by it, as firm as a rock on the shore. Listen. This holy fox, or wolf, or both, because he's as greedy as he's cunning, and he's as fond of doing harm as he's good at it, and his mind and his job are giving each other a disease, yes, and back again. He only wanted to show how grand he was in France, as well as here at home. So he put it into our master the king's head to make that last expensive agreement, and have the meeting that swallowed up so much money, and broke like a glass when you're washing it.
+> Norfolk: Honestly, it did.
+o|prescription|Advice, like a doctor's.
+o|top-proud|As proud as you can get.
+o|gall|Bitterness.
+o|motions|Reasons.
+o|intelligence|Information.
+o|founts|Springs of water.
+o|vouch|Proof.
+o|Attend|Listen.
+o|equal ravenous|Just as greedy.
+o|subtle|Cunning.
+o|prone to mischief|Ready to do harm.
+o|perform’t|Do it.
+o|place|Job.
+o|reciprocally|Both ways.
+o|suggests|Tempts.
+o|interview|Meeting.
+o|treasure|Money.
+p|like a glass|You know how it is. You're washing up, and you're being careful, and it just goes.
+@ 43-45
+> Buckingham: Please, let me go on, sir. This cunning cardinal wrote the terms of the agreement just as he liked. And they were signed because he shouted, "Let it be so." And it was as much use as giving a crutch to a dead man. But our lord the cardinal did it, so it's all right. Good old Wolsey did it, and he can't make a mistake. Now here's what comes next, and I think that it's a kind of puppy, and its mother's called treason. The Emperor Charles came to visit us, and he pretended that it was to see the queen, his aunt. That was his excuse, but he really came to whisper to Wolsey. He was afraid that this meeting between England and France might do him some harm, if we were friends. He could see trouble peeping out of the agreement. So he makes a secret deal with our cardinal, and I believe, and I'm right to, because I'm sure that the emperor paid before he promised, so that he got what he asked for before he'd asked for it. And when the road had been made, and paved with gold, this is what the emperor wanted: would he please change the king's mind, and break that peace? The king ought to know, and he will soon, from me, that this is how the cardinal buys and sells his honor, whenever he feels like it, and for himself.
+> Norfolk: I'm sorry to hear this about him. And I wish that somebody had got it a bit wrong.
+> Buckingham: No, not a syllable. I'm telling you exactly what he's like, and that's how he'll look when it's proved.
+o|give me favour|Let me go on.
+o|articles o’ the combination|Terms of the agreement.
+o|drew|Wrote.
+o|ratified|Signed.
+o|to as much end|As useful.
+j|As give a crutch to the dead|It's a bit late for that.
+j|Who cannot err|He's being very sarcastic.
+o|dam|Mother.
+b|Charles the emperor|He was the most powerful man in Europe, and he ruled Spain, and Germany, and a lot more. King Henry's wife, Queen Katherine, was his aunt.
+o|pretence|Excuse.
+o|colour|Excuse.
+o|visitation|A visit.
+o|amity|Friendship.
+o|prejudice|Harm.
+o|menaced|Threatened.
+o|privily|Secretly.
+o|trow|Believe.
+o|suit was granted|Request was given to him.
+o|foresaid|That I talked about.
+o|Something mistaken|A bit misunderstood.
+o|pronounce|Describe.
+o|in proof|When it's proved.
+?|Is he right about Wolsey?|He's got no proof in his hand, just now. But a lot of people thought so. Wolsey took money from everybody, France and Spain both, and he made England's friends and enemies change places. So Buckingham may well be right. It isn't going to help him.
+@ 46-53
+> Brandon comes in, with an officer in front of him, and two or three of the guard.
+> Brandon: Do your job, officer.
+> Sergeant: Sir, my lord the Duke of Buckingham, and Earl of Hereford, Stafford and Northampton, I'm arresting you for high treason, in the name of our great king.
+> Buckingham: You see, my lord, the net's fallen on me! They're going to kill me with plots and tricks.
+> Brandon: I'm sorry to see you lose your freedom, and to have to watch it. The king wants you to go to the Tower.
+> Buckingham: It won't do me any good to say that I'm innocent. They've put a dye on me, and it makes the whitest bit of me look black. May heaven's will be done, in this and in everything! I obey. Oh, my Lord Abergavenny, goodbye!
+> Brandon: No, he's got to go with you. (To Abergavenny.) The king wants you to go to the Tower too, till you hear what else he's decided.
+> Abergavenny: As the duke said, may heaven's will be done, and I'll obey what the king wants!
+o|office|Job.
+o|execute|Do.
+j|Arrest thee of high treason|He's just finished saying that he's going to accuse Wolsey of treason. Wolsey got there first. He's had this ready since the start of the scene.
+o|perish|Die.
+o|device and practice|Plots and tricks.
+o|pleasure|Wish.
+o|nothing|Not at all.
+o|plead|Argue.
+p|that dye is on me|Somebody's poured black dye on him, and now everything that he does is going to look black.
+o|bear you company|Go with you.
+o|determines|Decides.
+@ 54-59
+> Brandon: Here's an order from the king to arrest Lord Montacute, and the duke's priest, John de la Car, and one Gilbert Peck, his secretary...
+> Buckingham: I see, I see. These are the arms and legs of the plot. No more, I hope.
+> Brandon: And a monk from the Chartreux.
+> Buckingham: Oh, Nicholas Hopkins?
+> Brandon: Yes.
+> Buckingham: My manager's a liar. The great cardinal's shown him some gold. They've measured my life already. I'm the shadow of poor Buckingham. This very minute a cloud's taking my shape, and blocking out my clear sun. My lord, goodbye. (They go.)
+o|attach|Arrest.
+o|confessor|The priest that he tells his sins to.
+o|chancellor|Secretary.
+b|the Chartreux|The Carthusian monks. They were famous for hardly ever speaking. This one spoke a bit too much.
+o|false|A traitor.
+o|spann’d|Measured. It's the width of your hand.
+p|I am the shadow of poor Buckingham|He's gone already. It's only the outline that's still standing here. And the king was his sun, and there's a cloud in front of it.
+?|Why doesn't he fight?|He's a duke, and he's been surrounded by guards, in the king's name. If he fights, he's a traitor. If he doesn't, he's a traitor anyway. He's got it worked out by the end of the sentence.
+?|Who's got him?|His own manager. It's the man who collected his rents. He knew everything, and somebody's paid him. Buckingham works it out in about two lines, and he's not even angry. He just goes quiet.
+EXPLAIN|The Duke of Norfolk tells the Duke of Buckingham all about a wonderful party in France, where the two kings met. Buckingham says that Cardinal Wolsey wasted everybody's money on it, and that he's a traitor, and that he's going to tell the king so. Norfolk tells him to be careful. Then some officers come in, and arrest Buckingham for treason. Wolsey's paid his manager to talk.
+== 1.2
+WHERE|a|The same. The council-chamber.
+WHO|King Henry, Cardinal Wolsey and Queen Katherine. Then the Duke of Buckingham's manager.
+WANT|The queen wants to help the poor. Wolsey wants to get rid of Buckingham.
+BEFORE|Buckingham's just been arrested.
+@ 0-4
+> Trumpets. The king comes in, leaning on the cardinal's shoulder, with the nobles, and Sir Thomas Lovell. The cardinal sits down at the king's feet, on his right side.
+> King: I thank you for taking such good care of me, with my life, and the best part of it. There was a gang with a loaded gun pointing at me, and I'm grateful to you for stopping it. Have that gentleman of Buckingham's called in. I'll hear him swear to what he's confessed, himself, and he's going to go through his master's treasons again, one by one.
+> There's a noise outside, and people shouting, "Make way for the queen!" Queen Katherine comes in, with the Duke of Norfolk showing her the way, and the Duke of Suffolk. She kneels. The king gets up from his throne, and lifts her up, and kisses her, and sits her down next to him.
+> Queen Katherine: No, I've got to kneel for longer. I've come to ask for something.
+> King: Get up, and sit down beside us. You needn't ever mention half of what you want. You've got half our power. And the other half's yours before you ask. Say what you want, and take it.
+o|best heart|Best part.
+o|i’ the level|In the line of fire.
+o|full-charged confederacy|Gang of plotters, loaded like a gun.
+o|choked|Stopped.
+o|justify|Prove.
+o|relate|Tell.
+o|suitor|Somebody who's asking for something.
+o|suit|Request.
+o|moiety|Half.
+j|Repeat your will and take it|"Say what you want, and it's yours." He's very fond of her. Remember how he talks to her here.
+?|What are they like together?|Look at what he does. He gets up, and he lifts her off the floor, and he kisses her, and he sits her next to him. They've been married for about twelve years. She's older than he is, and she's clever, and he listens to her. It's a good marriage. That's why it's in here.
+@ 5-8
+> Queen Katherine: Thank you, your majesty. I'm asking you to love yourself, and as part of that, not to forget about your honor, or how great your job is. That's what I've come for.
+> King: Go on, my lady.
+> Queen Katherine: Quite a lot of people have been asking me, and they're loyal people, because your subjects are badly upset. Orders have been sent out to them, and it's cracked the heart of all their loyalty. My good lord cardinal, they're saying the bitterest things about you, because they think that you're the one who put these taxes on them. But our master the king, and may heaven keep any dirt off his honor, even he hasn't escaped. They're saying rude things. Yes, it's the kind of talk that breaks right through loyalty, and it nearly looks like a noisy rebellion.
+> Norfolk: It doesn't nearly look like it. It is one. Because of these taxes, all the cloth-makers can't afford to keep the many people who work for them. So they've sent away the spinners, and the combers, and the cleaners, and the weavers. They don't know how to do anything else, and they're hungry, and they haven't got any other way to live. They're so desperate that they don't care what happens, and they're all in an uproar. There's danger there, and it's one of them.
+o|Not unconsider’d leave|Not forget about.
+o|dignity|Greatness.
+o|office|Job, as king.
+o|petition|Request.
+o|proceed|Go on.
+o|solicited|Asked.
+o|true condition|A loyal kind.
+o|in great grievance|Very unhappy.
+o|commissions|Orders to collect money.
+o|flaw’d|Cracked.
+o|vent reproaches|Let out their blame.
+o|putter on|The one who started it.
+o|exactions|Heavy taxes.
+o|soil|Dirt.
+o|unmannerly|Rude.
+j|yet the king our master|She's very careful. First she says that they're all blaming the cardinal. Then, "and you a little bit, too, dear."
+o|clothiers|Cloth-makers.
+o|to them longing|Who belong to them.
+o|put off|Sacked.
+o|spinsters|People who spin wool. Most of them were women, and that's where the word comes from.
+o|carders|People who comb wool.
+o|fullers|People who clean cloth.
+o|compell’d|Forced.
+o|means|Ways to live.
+o|Daring the event to the teeth|Not caring what happens to them.
+p|danger serves among them|Danger's joined up, like a soldier.
+@ 9-14
+> King: Taxes! What on? And what tax? My lord cardinal, they're blaming you for it as well as us. Do you know about this tax?
+> Wolsey: Please, sir, I only know a small part of anything that the government does. I'm only marching in the front row with the others, and we're all in step.
+> Queen Katherine: No, my lord, you don't know any more than the others. But you make the things that they all know about, and they aren't good for the people who don't want to know about them, and who've got to meet them, whether they like it or not. These taxes that my king wants to hear about, it hurts just to listen to them, and if you've got to carry them, your back breaks under the load. They say that you thought of them, or else they're shouting at you much too hard.
+> King: Taxes again! What sort of tax? Tell us, what kind of tax is it?
+> Queen Katherine: I'm going much too far, and trying your patience. But I'm being brave, because you promised that you'd forgive me. What's hurting your subjects is these orders. They make everybody pay a sixth of everything that they own, and it's got to be paid at once. And they say that it's for your wars in France. It's making people say bold things. Their tongues spit out their duty, and their hearts have gone cold, and loyalty's frozen in them. They used to pray for you, and now they swear at you. It's got so far that all this good obedience does whatever its temper tells it. I wish that your highness would think about it quickly, because there's nothing more important.
+> King: I swear, this isn't what we want.
+j|and what taxation|He's never heard of it. It's his own tax.
+o|a single part|One small part.
+o|in aught|Of anything.
+o|front but in that file|Only stand in the front of that line.
+o|tell steps|Keep in step.
+j|You know no more than others|She's got a sharp tongue. "Oh, no, you don't know any more than they do. You just thought of it."
+o|frame|Make.
+o|alike|By everybody.
+o|Perforce|Whether they like it or not.
+o|would have note|Wants to know about.
+o|pestilent to the bearing|Horrible to hear about. "Bearing" also means carrying.
+o|devised|Thought up.
+o|exclamation|Complaint.
+o|venturous|Bold.
+o|tempting of|Testing.
+o|bolden’d|Made brave.
+o|grief|Complaint.
+o|substance|Money and goods.
+o|levied|Collected.
+p|Tongues spit their duties out|They used to bless the king. Now it tastes nasty in their mouths.
+o|Allegiance|Loyalty.
+o|tractable|Easily led.
+o|incensed will|Angry mood.
+o|primer|More important.
+?|Who's winning this argument?|She is, easily. She came in, and knelt down, and in about five minutes she's stopped a tax, and made the cardinal look like a liar. It's the last time in the play that she gets what she asks for.
+?|How could the king not know?|He'd let Wolsey do the work. He liked hunting, and music, and tennis, and being looked at. So there's a huge tax, in his name, and his wife's got to tell him. He's a bit frightening, this king, but in this scene he's mostly just been out of the room.
+@ 15-16
+> Wolsey: And as for me, I've only gone as far in this as one vote, and I didn't even give that till the clever judges had said yes. If I'm being insulted by ignorant tongues, that don't know what I'm able to do, or what I'm like, but still want to write the history of what I've done, then let me say that it's only what happens when you've got a high place. It's the thorn bush that goodness has got to push its way through. We mustn't stop doing what's necessary because we're afraid of meeting spiteful critics. They're like hungry fish, that always follow a ship that's just been fitted out, and never get anything but wanting it. The best things that we do are often misunderstood, by people who are sick, or weak, and they say that we didn't do them, or that we shouldn't have. And the worst things that we do please a coarser sort of person, just as often, and they shout that it's the best thing that we ever did. If we stand still, because we're afraid that people will laugh at us, or grumble, when we move, we ought to grow roots here where we sit, or else just sit here like statues.
+> King: When things are done well, and carefully, you don't need to be afraid of them. When things are done that have never been done before, you've got to be afraid of what'll come of them. Is there any other order that's been like this one? I don't believe that there is. We mustn't tear our subjects away from the law, and stick them on to whatever we feel like. A sixth of everything? That's a payment to make you shake! Why, we're taking branches, and bark, and part of the trunk, from every tree. And though we leave it with a root, when it's been hacked about like that, the air's going to drink up the sap. Send our letters to every county where they're arguing about this, and pardon everybody freely who's said no to this order. Please see to it. I'm leaving it to you.
+o|single voice|One vote.
+o|pass’d me|Given by me.
+o|approbation|Approval.
+o|Traduced|Insulted.
+o|faculties|Abilities.
+o|person|What I'm like.
+o|chronicles of my doing|The history of what I've done.
+o|place|High office.
+p|the rough brake|A brake's a patch of thorns. If you're good, you've got to push through it, and get scratched.
+o|stint|Stop.
+o|cope malicious censurers|Meet spiteful critics.
+p|As ravenous fishes|Hungry fish follow a new ship. They never get to eat it.
+o|new-trimm’d|Just fitted out.
+o|vainly longing|Wanting it for nothing.
+o|oft|Often.
+o|sick interpreters|Unhealthy people who twist it.
+o|not allow’d|Not approved.
+o|grosser quality|Coarser sort of people.
+o|cried up|Praised.
+o|carp’d|Grumbled.
+o|State-statues|Statues of important people.
+o|exempt themselves|Free themselves.
+o|example|Anybody having done it before.
+o|issue|Result.
+o|precedent|Something the same that's been done before.
+o|rend|Tear.
+o|will|Whatever we want.
+p|From every tree lop, bark, and part o’ the timber|If you keep cutting bits off a tree, it'll die, even if you leave the roots. The people are the tree.
+o|hack’d|Chopped about.
+o|denied|Refused.
+?|Is he clever, or is he just talking?|He's very clever. He's turned himself into a ship, and everybody who's complaining into fish. You can't argue with it, because he hasn't really said anything. If you hear somebody talking like this on the news, count how long it takes them to answer the question.
+?|Did you notice what he didn't say?|He never said that it was wrong. He never said sorry. He made a lovely speech about how lonely it is to be good. It's so well done that you nearly forget the question, which was, "Did you take a sixth of everything that they own?"
+@ 17-22
+> Wolsey: (to the secretary) A word with you. Get letters written to every county, about the king being kind, and forgiving them. The people are upset, and they think badly of me. Have it put about that it was because I asked for it that this has been canceled, and they've been forgiven. I'll tell you soon what else to do. (The secretary goes.)
+> The duke's manager comes in.
+> Queen Katherine: I'm sorry that the Duke of Buckingham has made you angry with him.
+> King: It makes a lot of people sad. The gentleman's got a good education, and he's a wonderful speaker. Nature never gave anybody more. He's been so well taught that he could teach great teachers, and never need to ask anybody else for help. But look, when all those noble gifts turn out to be badly used, because the mind's gone bad, they change into something nasty, ten times uglier than they were ever beautiful. This man was so perfect that they called him a wonder. When we listened to him, we were nearly enchanted, and an hour of him talking didn't seem like a minute. And he, my lady, has taken all those graces that he used to have, and dressed them up like monsters, and he's turned as black as if he'd been smeared with hell. Sit by us. You'll hear things about him that'd make honor sad. This gentleman was the one that he trusted. Tell him to go through those plots again, that he's told us about already. We can't feel them too little, or hear about them too much.
+> Wolsey: Come forward, and be brave, and tell us what you've found out about the Duke of Buckingham, like a careful subject.
+> King: Speak freely.
+o|grieved commons|Unhappy ordinary people.
+o|Hardly conceive|Think badly.
+o|noised|Put about.
+o|revokement|Canceling.
+o|anon|Soon.
+j|That through our intercession|He's just been told off for the tax. And he tells his secretary to say that it was his idea to cancel it. It takes him three seconds.
+o|Is run in|Has fallen into.
+o|grieves|Makes sad.
+o|rare|Wonderful.
+o|bound|In debt. Nature's been good to him.
+o|furnish|Supply.
+o|disposed|Used.
+o|vicious|Evil.
+o|complete|Perfect.
+o|enroll’d|Listed.
+o|ravish’d|Enchanted.
+o|habits|Clothes. It means his behavior, too.
+o|besmear’d|Dirtied.
+o|recount|Tell again.
+o|fore-recited practises|Plots that he's told us about already.
+o|careful|Loyal and watchful.
+o|collected|Learned.
+?|Has he made up his mind?|Yes. He's saying it all in the past. "He was wonderful. He had these gifts." Nobody's been tried yet. Nobody's even spoken. The queen says that she's sorry for him, and the king tells her how wicked he is.
+@ 23-31
+> Surveyor: First, he often used to say, and it poisoned his talk every day, that if the king died without any children, he'd manage to get the crown for himself. I've heard him say these very words to his son-in-law, Lord Abergavenny. And he swore to him that he'd get revenge on the cardinal.
+> Wolsey: Please, your highness, notice this dangerous idea of his. He's no friend of yours, and he hasn't got his wish, so he wants to do you a lot of harm. And it stretches past you, to your friends.
+> Queen Katherine: My clever lord cardinal, be kind when you say things.
+> King: Go on. What did he say gave him a right to the crown, if we had no heir? Did you ever hear him say anything about that?
+> Surveyor: He got the idea from a silly prophecy by Nicholas Hopkins.
+> King: Who was that Hopkins?
+> Surveyor: Sir, he was a Chartreux friar, and the duke's priest. He fed him with words about being king, every minute.
+> King: How do you know this?
+> Surveyor: Not long before your highness hurried off to France, the duke was at the Rose, in Saint Lawrence Poultney's parish, and he asked me what the people in London were saying about the trip to France. I said that they were afraid that the French would break their word, and the king would be in danger. Right away the duke said that that was the worry, indeed, and that he thought it was going to prove the truth of some words that a holy monk had said. "He's often sent to me," he said, "asking me to let my chaplain, John de la Car, have an hour with him, at a good time, and hear about something important. And after he'd sworn him to secrecy, as if it was a confession, that my chaplain would never tell what he said to anybody alive, except me, then he was very serious, and sure of himself, and he said this, with a lot of pauses: 'Tell the duke that the king and his heirs won't do well. Tell him to try to make the ordinary people love him. The duke's going to rule England.'"
+o|infect|Poison.
+o|without issue|Without children.
+o|carry it|Manage it.
+o|sceptre|A king's gold stick.
+o|utter|Say.
+o|menaced|Threatened.
+o|conception|Idea.
+o|friended|Helped.
+o|malignant|Full of hate.
+o|Deliver all with charity|Say it kindly.
+o|Upon our fail|If I had no heir.
+b|How grounded he his title to the crown|It means, "What did he say gave him a claim?" Buckingham came from a son of King Edward the Third. So if Henry had no son, there were people who'd say that it ought to be him. Henry had a little girl, and no boys. It's what he worried about all his life.
+o|vain|Silly.
+o|Chartreux friar|Carthusian monk.
+o|sovereignty|Being king.
+o|sped|Hurried.
+b|the Rose|One of the duke's houses, in London.
+o|perfidious|People who break their word.
+o|Presently|Right away.
+o|doubted|Suspected.
+o|verity|Truth.
+o|choice|Suitable.
+o|moment|Importance.
+o|under the confession’s seal|In secret, like a confession.
+o|demure confidence|Serious sureness.
+o|pausingly ensued|Came next, with pauses.
+o|commonalty|Ordinary people.
+?|So what did Buckingham actually do?|He listened to a monk who said that he'd be king. He told somebody that he'd thought about it. That's all that they've got, and it comes from one man, who'd been sacked. But if you had royal blood, and the king had no son, it was enough.
+@ 32-39
+> Queen Katherine: If I know who you are, you were the duke's manager, and you lost your job because his tenants complained about you. Take good care that you aren't accusing a noble person because you're angry, and spoiling your own soul, that's nobler. I say, take care. Yes, I beg you, with all my heart.
+> King: Let him go on. Carry on.
+> Surveyor: On my soul, I'm only going to tell the truth. I told my lord the duke that the devil might be fooling the monk with his tricks, and that it was dangerous for him to think about it so much, till it made him come up with a plan. And if he believed it, that was very likely to happen. He answered, "Rubbish, it can't do me any harm." And he went on to say that if the king had died, the last time that he was ill, the cardinal's head would've come off, and Sir Thomas Lovell's.
+> King: Ha! What, is it as rotten as that? Ah ha! There's harm in this man. Can you tell us any more?
+> Surveyor: I can, my lord.
+> King: Go on.
+> Surveyor: When we were at Greenwich, after your highness had told off the duke about Sir William Blomer...
+> King: I remember that. He'd sworn to be my servant, and the duke took him on as his. But go on. What happened then?
+o|spleen|Anger.
+j|lost your office|She's got him there. Buckingham sacked him, because he was cheating people. She's the only one in the room who's asked who this man is, and why he's talking.
+o|heartily beseech|Beg you with all my heart.
+o|illusions|Tricks.
+o|ruminate|Chew it over.
+o|forged|Made.
+o|like|Likely.
+o|fail’d|Died.
+o|rank|Rotten.
+o|mischief|Harm.
+o|liege|Lord.
+o|reproved|Told off.
+o|sworn|Promised.
+o|retain’d him his|Kept him for himself.
+o|hence|Came of it.
+?|Why doesn't the king stop?|She's just told him that his witness has got a grudge. It ought to end it. And he says, "Let him go on." He doesn't want to know. It's the first time that you see it: he's a man who can hear a thing perfectly well, and decide that he hasn't.
+@ 40-46
+> Surveyor: "If," he said, "I'd been locked up for that, in the Tower, I thought, then I would've done what my father meant to do to that thief Richard. When he was at Salisbury, he asked if he could come and see him. And if he'd been allowed to, while he was pretending to kneel, he would've put his knife into him."
+> King: What a giant of a traitor!
+> Wolsey: Now, madam, can his highness live freely, while this man's out of prison?
+> Queen Katherine: May God mend it all!
+> King: There's something else that wants to come out of you. What is it?
+> Surveyor: After "the duke, his father" and "the knife", he stood up tall, and he put one hand on his dagger, and the other one flat on his chest, and lifted up his eyes, and swore a horrible oath. And what it said was that, if he was treated badly, he'd go further than his father had, by as much as doing a thing goes further than only thinking about it.
+> King: So that's what he's after: putting his knife into us. He's under arrest. Have him tried right away. If he can find mercy in the law, he can have it. If he can't, he mustn't look for it from us. By day and night, he's a traitor, right to the top! (They go.)
+o|quoth|Said.
+o|committed|Sent to prison.
+b|The usurper Richard|King Richard the Third. This duke's father helped to put him on the throne, and then turned against him. Richard had his head cut off. It's in Richard III.
+o|made semblance of his duty|Was pretending to kneel.
+o|would out|Wants to come out.
+o|stretch’d him|Stood up straight.
+o|mounting|Lifting.
+o|tenour|Meaning.
+o|evil used|Badly treated.
+o|outgo|Go further than.
+o|irresolute|Not sure.
+o|period|Aim.
+o|sheathe|Bury.
+o|present|Immediate.
+o|to the height|As far as you can go.
+j|if none|"If the law won't help him, don't ask me." And he's the law.
+EXPLAIN|Queen Katherine comes to the king, to tell him that people are starving because of a new tax. He didn't know about it. He cancels it, and Wolsey pretends that it was his own idea. Then Buckingham's manager comes in. He says that Buckingham wanted to be king, and talked about stabbing him. The queen says that the man's got a grudge. The king doesn't listen, and he says that Buckingham's got to be tried for treason.
+== 1.3
+WHERE|a|An ante-chamber in the palace.
+WHO|Three cheerful lords: the Lord Chamberlain, old Lord Sands and Sir Thomas Lovell.
+WANT|They want to laugh at everybody who's come back from France in silly clothes.
+BEFORE|They're on their way to a party at the cardinal's house.
+@ 0-5
+> The Lord Chamberlain and Lord Sands come in.
+> Chamberlain: Is it possible that France can put a spell on men, and turn them into such strange mysteries?
+> Sands: New fashions may be as silly as you like, and they may not even be manly, but people follow them.
+> Chamberlain: As far as I can see, all the good that our Englishmen have got out of this last trip is only a funny face or two. But they're good ones. When they pull them, you'd swear, right away, that their very noses had been advisers to King Pepin, or Clotharius, they're so grand.
+> Sands: They've all got new legs, and they're lame ones. If you'd never seen them walk before, you'd think that they'd all got a horse disease in their knees.
+> Chamberlain: Good God, my lord! And their clothes are cut in such a pagan way that they must've worn out all the Christian ones.
+o|juggle|Trick.
+o|mysteries|Strange things.
+o|customs|Fashions.
+o|never so|Ever so.
+o|late|Recent.
+o|A fit or two o’ the face|A funny expression or two.
+o|shrewd|Nasty. We'd say, "They're good ones."
+b|To Pepin or Clotharius|They were kings of France, about nine hundred years before. So their noses look very old, and very grand.
+o|keep state|Behave so grandly.
+o|pace|Walk.
+o|spavin|A disease that horses get in their legs, that makes them limp. Springhalt's another one.
+o|reign’d|Was common.
+j|They have all new legs, and lame ones|They've learned a new, fancy way of bowing. He thinks that they look like sick horses.
+o|cut|Style.
+o|pagan|Not Christian.
+j|they’ve worn out Christendom|They've used up all the fashions in the Christian world, so they've had to start on the others.
+@ 6-12
+> Sir Thomas Lovell comes in.
+> Chamberlain: Hello! What's the news, Sir Thomas Lovell?
+> Lovell: Honestly, my lord, I haven't heard any, except for the new notice that they've stuck up on the palace gate.
+> Chamberlain: What's it about?
+> Lovell: It's about reforming our smart gentlemen who've been traveling, and who fill up the court with quarrels, and chatter, and tailors.
+> Chamberlain: I'm glad that it's there. Now I'd ask our monsieurs to think that a man at the English court can be wise, even if he's never seen the Louvre.
+> Lovell: This is how it goes: they've got to leave off all those bits of silliness and feathers that they got in France, and all the fine points of stupidity that go with it, like duels, and fireworks, and making fun of better men than they could ever be, because they've picked up some foreign wisdom. They've got to give up believing in tennis, and long stockings, and short, puffed-up pants, and all those signs that they've traveled, and start thinking like honest men again. Or else they can pack up, and go back to their old playmates. I suppose that they'll be allowed to wear out the fag end of their bad habits there, and be laughed at.
+o|proclamation|Public notice.
+o|clapp’d|Stuck.
+o|reformation|Improving.
+o|gallants|Smart young men.
+b|talk, and tailors|It really happened. In 1519 the king's council sent some of his young friends away from the court, because they'd come back from France, and all they did was talk about how much better it was.
+o|monsieurs|Frenchmen. He means the English ones.
+b|the Louvre|It was the French king's palace. It's a museum now.
+o|conditions|Terms.
+o|remnants|Leftover bits of cloth.
+j|fool and feather|They wore big feathers in their hats.
+o|honourable point of ignorance|Silly things that they're proud of.
+o|Pertaining thereunto|That go with it.
+o|renouncing clean|Giving up completely.
+b|tennis|It was the new French game. King Henry was mad about it. His court's still there, at one of his palaces.
+o|blister’d breeches|Puffed-out short pants.
+o|types|Signs.
+o|understand|Think. It's also a joke about standing on your legs.
+o|pack|Clear off.
+b|“cum privilegio,”|It's Latin, and it means "with permission." It was printed in the front of books.
+o|lag end|Last bit.
+o|lewdness|Silly, dirty ways.
+?|Who are they cross with?|It's anybody who's been abroad for two weeks, and won't stop talking about it. The coffee was better. The clothes were better. You've met one. They've been around since at least 1520.
+@ 13-18
+> Sands: It's time to give them some medicine. You can catch their diseases much too easily.
+> Chamberlain: What a loss it'll be to our ladies, not to have these pretty, silly things!
+> Lovell: Yes, indeed, there'll be some crying, my lords. The sly bastards have got a trick that works very fast, for getting ladies to lie down. There's nothing like a French song and a fiddle.
+> Sands: Let the devil fiddle with them! I'm glad that they're going, because you'll certainly never change them. Now an honest country lord like me, who's been out of the game for a long time, can bring his own simple tune, and get an hour of somebody listening. And, by Our Lady, they'll think that it's good music, too.
+> Chamberlain: Well said, Lord Sands. You're still as frisky as a colt.
+> Sands: Yes, my lord, and I always will be, as long as I've got a stump of a tooth left.
+o|physic|Medicine.
+o|trim vanities|Neat, silly things.
+o|whoresons|Bastards.
+o|speeding|Quick and successful.
+o|fellow|Equal.
+o|plain-song|Simple tune.
+j|The devil fiddle ’em|It's a rude pun.
+o|by’r lady|By Our Lady.
+o|Held current|Counted as good.
+o|colt’s tooth|Young, naughty tastes. A colt's a young horse.
+o|cast|Lost.
+j|while I have a stump|He's about sixty, and he's very pleased with himself.
+?|Why's this in the play?|You've just seen a man arrested for his life, and the next thing's three old boys making jokes about pants. It's how the whole play works. Somebody falls, and there's a party. The court doesn't stop.
+@ 19-26
+> Chamberlain: Sir Thomas, where were you going?
+> Lovell: To the cardinal's. Your lordship's been invited too.
+> Chamberlain: Oh, that's true. He's giving a supper tonight, and it's a big one, for lots of lords and ladies. All the beauties of the kingdom will be there, I promise you.
+> Lovell: That churchman's got a generous mind, really, and a hand that gives as much as the land that feeds us. His kindness falls everywhere, like dew.
+> Chamberlain: There's no doubt that he's noble. Anybody who said something else about him would have a dirty mouth.
+> Sands: He can be, my lord. He's got the money. If he was mean, it'd look like a worse sin than preaching the wrong thing. Men in his job ought to be very generous. They're there to set an example.
+> Chamberlain: True, they are. But there aren't many who set such big ones now. My boat's waiting. Your lordship can come along. Come on, good Sir Thomas, or we'll be late, and I don't want to be, because they've asked me and Sir Henry Guildford to be in charge of things tonight.
+> Sands: I'm all yours, my lord. (They go.)
+o|Whither|Where.
+o|churchman|Priest. He means Wolsey.
+o|bounteous|Generous.
+o|His dews|His gifts.
+o|black mouth|Nasty tongue.
+o|wherewithal|The money.
+o|Sparing|Being mean.
+o|ill doctrine|Bad teaching.
+o|way|Job.
+o|liberal|Generous.
+o|barge|Big rowing boat. Rich people went up and down the river in them. It was quicker than the streets.
+o|stays|Is waiting.
+o|spoke to|Asked.
+o|comptrollers|The people who run it.
+?|So is Wolsey good or bad?|They like him, because he gives good parties. The last lot hated him, because he got them ruined. You'll keep hearing two different stories about him. Hold on to both of them. There's somebody later on who'll put them side by side.
+EXPLAIN|The Lord Chamberlain and old Lord Sands make fun of all the young men who've come back from France with silly clothes and silly walks. There's a new rule that they've got to stop it, or leave. Then they all go off in a boat, to a party at Cardinal Wolsey's house.
+== 1.4
+WHERE|a|A Hall in York Place.
+WHO|Cardinal Wolsey, giving a party. Lots of lords and ladies, and one of them's called Anne Bullen. Then some shepherds in masks.
+WANT|Everybody wants to have a good time.
+BEFORE|The cardinal's got the best house in London, and he likes people to see it.
+@ 0-9
+> Music. There's a small table, with a canopy over it, for the cardinal, and a longer table for the guests. Anne Bullen comes in through one door, with a lot of other ladies and gentlemen, as guests. Sir Henry Guildford comes in through another door.
+> Guildford: Ladies, his grace sends a welcome to you all. He's giving this night to being happy, and to you. He hopes that nobody in all this noble crowd has brought any worries out with her. He'd like you all to be as cheerful as good company, and good wine, and a good welcome can make good people. Oh, my lord, you're late.
+> The Lord Chamberlain, Lord Sands and Sir Thomas Lovell come in.
+> Guildford: Just thinking about these lovely people gave me wings.
+> Chamberlain: You're young, Sir Harry Guildford.
+> Sands: Sir Thomas Lovell, if the cardinal had only half of my unholy thoughts in him, I think that some of these ladies would get a quick snack before bedtime that'd please them more. I swear, they're a sweet crowd of beauties.
+> Lovell: Oh, if only your lordship was the priest for one or two of them!
+> Sands: I wish that I was. I'd let them off lightly.
+> Lovell: Really, how lightly?
+> Sands: As lightly as you can on a feather bed.
+o|general|For everybody.
+o|dedicates|Gives.
+o|content|Happiness.
+o|bevy|Group of ladies. It's what you'd call a flock of quails.
+o|One care abroad|One worry out with her.
+o|tardy|Late.
+o|fair|Beautiful.
+o|running banquet|Quick snack.
+j|half my lay thoughts|Lay means not like a priest. Wolsey's a priest, so he isn't supposed to think about ladies. Sands does it for him.
+o|confessor|The priest that you tell your sins to. Then he gives you a punishment, that's called a penance.
+j|As easy as a down-bed|He'd forgive them in bed.
+@ 10-15
+> Chamberlain: Sweet ladies, would you like to sit down? Sir Harry, you put people in their places on that side, and I'll look after this one. His grace is coming in. No, you mustn't freeze. Two women next to each other make cold weather. Lord Sands, you're the one who'll keep them awake. Please sit down between these ladies.
+> Sands: Honestly, I will, and thank you, your lordship. Excuse me, sweet ladies. If I happen to talk a bit wildly, forgive me. I got it from my father.
+> Anne: Was he mad, sir?
+> Sands: Oh, very mad, terribly mad, and in love too. But he didn't bite anybody. He'd kiss twenty of you in one breath, just the way that I'm doing now. (He kisses her.)
+> Chamberlain: Well said, my lord. So, now you're nicely settled. Gentlemen, it's you who'll be punished, if these lovely ladies go away frowning.
+> Sands: You can leave my little flock to me.
+o|Place you|Put people in their places on.
+o|waking|Awake.
+j|Two women placed together makes cold weather|You had to go boy, girl, boy, girl.
+o|chance|Happen.
+j|Was he mad, sir|It's the first thing that she says. She's about twenty, and she's very quick.
+o|exceeding|Terribly.
+o|with a breath|In one breath.
+o|cure|Flock. It's what a priest had to look after.
+o|Let me alone|Leave it to me.
+?|Is this really a cardinal's house?|It is. There's wine, and girls, and guns, and dancing. Nobody minds, because the food's so good. Remember it when the lords are telling him what a sinner he is. They were all there.
+?|Who's Anne Bullen?|It's how they spelled Boleyn. She's one of the queen's ladies. She'd grown up at the French court, and she wasn't the prettiest girl in the room, people said, but nobody could stop looking at her. She's got about sixty lines in the whole play. She doesn't need any more than that.
+@ 16-24
+> Music. Cardinal Wolsey comes in, and sits down under his canopy.
+> Wolsey: You're welcome, my lovely guests. If any noble lady or gentleman isn't enjoying themselves, they're no friend of mine. This is to show that I mean it. And good health to you all. (He drinks.)
+> Sands: Your grace is noble. Give me a cup that's big enough to hold my thanks, and save me having to do so much talking.
+> Wolsey: Lord Sands, I'm grateful to you. Cheer up the people next to you. Ladies, you aren't very cheerful. Gentlemen, whose fault is that?
+> Sands: The red wine's got to get up into their lovely cheeks first, my lord. Then they'll talk till we can't say a word.
+> Anne: You like playing games, Lord Sands.
+> Sands: Yes, if I get to win. Here's to your ladyship. And drink to it, madam, because it's to the kind of thing...
+> Anne: That you can't show me.
+> Sands: I told your grace that they'd start talking soon. (There's a drum, and a trumpet, and guns going off.)
+o|confirm|Prove.
+o|beholding|Grateful.
+o|gamester|Joker, or player.
+j|if I make my play|If I win. It's rude, and she knows it.
+o|pledge|Drink to.
+j|You cannot show me|She's finished his dirty joke for him before he could get to it.
+o|anon|Soon.
+@ 25-31
+> Wolsey: What's that?
+> Chamberlain: Some of you, go and look. (A servant goes out.)
+> Wolsey: What's that sound, like a war, and what's it for? No, ladies, don't be afraid. All the rules of war say that nobody can touch you.
+> The servant comes back.
+> Chamberlain: Well! What is it?
+> Servant: It's a noble crowd of strangers. That's what they look like. They've got off their boat, and landed, and they're coming here, like great ambassadors from foreign princes.
+> Wolsey: Good Lord Chamberlain, go and welcome them. You can speak French. And please greet them nobly, and bring them in here to us, where this heaven full of beauty can shine right on them. Some of you, go with him. (The Chamberlain goes, with some servants. Everybody gets up, and they take away the tables.) Your feast's been broken up now, but we'll put it right. I hope that you all digest it well. And I'll shower you with another welcome. Welcome, all of you.
+o|to what end|What for.
+o|privileged|Safe.
+b|What warlike voice|They're firing off small cannons. On June 29, 1613, somebody fired one at just this moment, and a bit of burning stuff landed in the straw on the roof. The whole Globe Theatre burned down, in about an hour. Nobody was hurt. One man's pants caught fire, and somebody put them out with a bottle of beer.
+o|hither make|Are coming here.
+o|broken banquet|Feast that's been interrupted.
+o|mend|Put right.
+@ 32-35
+> Music. The king and some others come in, in disguise, dressed up like shepherds. The Lord Chamberlain brings them in. They walk straight past the cardinal, and bow to him gracefully.
+> Wolsey: What a noble crowd! What would they like?
+> Chamberlain: They don't speak any English, so they've asked me to tell your grace that people told them about this noble and beautiful party that was meeting here tonight. They respect beauty so much that they couldn't do anything else but leave their sheep. And with your kind permission, they beg you to let them look at these ladies, and have an hour's fun with them.
+> Wolsey: Tell them, Lord Chamberlain, that they've honored my poor house, and I pay them a thousand thanks for it, and I hope that they'll enjoy themselves. (They pick ladies for the dance. The king picks Anne Bullen.)
+o|by fame|From what people say.
+o|conduct|Permission.
+o|Crave leave|Ask permission.
+o|revels|Dancing and fun.
+o|done my poor house grace|Honored my poor house.
+j|Because they speak no English|It's the king, dressed up as a shepherd. Everybody knows. Everybody pretends that they don't. He really used to do this. He loved it.
+@ 36-45
+> King: It's the loveliest hand that I ever touched! Oh, beauty, I never knew you till now! (Music. They dance.)
+> Wolsey: My lord!
+> Chamberlain: Your grace?
+> Wolsey: Please tell them this from me. I think that there's somebody among them who deserves this seat more than I do, by the look of him. And if I only knew who he was, I'd give it up to him, with my love, and my duty.
+> Chamberlain: I will, my lord. (He whispers to the men in masks.)
+> Wolsey: What do they say?
+> Chamberlain: They all admit that there is one, really. They'd like your grace to find him, and he'll take the seat.
+> Wolsey: Let me see, then. With all your permission, gentlemen, I'll make my royal choice here.
+> King: You've found him, cardinal. (He takes his mask off.) You've got a lovely party here. You do well, my lord. You're a churchman, or I'll tell you, cardinal, I might be thinking something naughty.
+> Wolsey: I'm glad that your grace is in such a good mood.
+j|The fairest hand I ever touch’d|He's picked her out of the whole room. It's just a dance.
+o|person|Looks.
+j|More worthy this place than myself|He's telling the king that he knows. It's all very polite. "I think that one of you ought to have my chair."
+o|surrender|Give up.
+o|confess|Admit.
+j|My royal choice|He's teasing.
+o|unhappily|Something naughty.
+j|You are a churchman|"If you weren't a priest, I'd wonder what all these girls were doing here."
+o|pleasant|Full of jokes.
+?|Did it really happen like this?|There was a party like this one, and the king did come in dressed as a shepherd. It's all in a book about Wolsey, by one of his servants. But Anne wasn't at it. Shakespeare's put her there, so that you can watch it happen.
+@ 46-54
+> King: My Lord Chamberlain, come here, please. Who's that lovely lady?
+> Chamberlain: Please, your grace, she's Sir Thomas Bullen's daughter. He's the Viscount Rochford. She's one of her highness's ladies.
+> King: By heaven, she's a dainty one. Sweetheart, it'd be rude of me to dance with you, and not kiss you. Let's drink a health, gentlemen! Pass it round.
+> Wolsey: Sir Thomas Lovell, is the supper ready in the private room?
+> Lovell: Yes, my lord.
+> Wolsey: I'm afraid that your grace is a bit hot from dancing.
+> King: Much too hot, I'm afraid.
+> Wolsey: The air's cooler in the next room, my lord.
+> King: All of you, bring your ladies in. Sweet partner, I mustn't leave you yet. Let's have some fun. My good lord cardinal, I've got half a dozen healths to drink to these lovely ladies, and another dance to have with them. And then we can dream about which one's the prettiest. Let's have the music. (They go, with trumpets.)
+o|Prithee|Please.
+o|An’t|If it.
+o|dainty|Pretty.
+o|take you out|Ask you to dance.
+o|health|Drink.
+o|privy|Private.
+o|heated|Hot.
+j|I fear, too much|He isn't talking about the dancing.
+o|forsake|Leave.
+o|measure|Dance.
+o|best in favour|The prettiest.
+o|knock it|Start playing.
+?|What's just happened?|Nothing much. The king's danced with a girl. But his wife isn't there, and nobody's mentioned her. And it was Wolsey who gave the party. He's got everything he's ever wanted, and he's just lit the match.
+EXPLAIN|Cardinal Wolsey's giving a big party, and old Lord Sands is flirting with a lady called Anne Bullen. Then some strangers come in, dressed as shepherds. One of them's the king. He dances with Anne, and he can't stop looking at her. He finds out who she is, and he won't let go of her hand.

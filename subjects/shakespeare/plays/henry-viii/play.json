@@ -1,0 +1,314 @@
+{
+ "title": "Henry VIII",
+ "slug": "henry-viii",
+ "src": "henry-viii",
+ "sp": [
+  [
+   "1.P",
+   0,
+   "Prologue"
+  ],
+  [
+   "1.3",
+   7,
+   "Chamberlain"
+  ],
+  [
+   "1.4",
+   3,
+   "Guildford"
+  ],
+  [
+   "1.4",
+   33,
+   "Wolsey"
+  ],
+  [
+   "2.2",
+   27,
+   "King"
+  ],
+  [
+   "3.1",
+   3,
+   "Gentlewoman"
+  ],
+  [
+   "3.2",
+   99,
+   "Wolsey"
+  ],
+  [
+   "4.2",
+   32,
+   "Katherine"
+  ],
+  [
+   "5.1",
+   28,
+   "King"
+  ],
+  [
+   "5.E",
+   0,
+   "Epilogue"
+  ]
+ ],
+ "fix": [
+  [
+   "1.2",
+   24,
+   2,
+   "friended by by his wish",
+   "friended by his wish"
+  ],
+  [
+   "3.2",
+   59,
+   3,
+   "His said he did",
+   "He said he did"
+  ],
+  [
+   "4.2",
+   8,
+   13,
+   "The clergy in example",
+   "The clergy ill example"
+  ],
+  [
+   "4.2",
+   36,
+   3,
+   "past an comforts",
+   "past all comforts"
+  ],
+  [
+   "5.1",
+   4,
+   0,
+   "Came you from the king, my lord",
+   "Came you from the king, my lord?"
+  ],
+  [
+   "5.1",
+   47,
+   12,
+   "true—hearted",
+   "true-hearted"
+  ],
+  [
+   "5.4",
+   3,
+   4,
+   "as stir em.",
+   "as stir ’em."
+  ],
+  [
+   "4.1",
+   13,
+   0,
+   "The Order of the Coronation",
+   "[The Order of the Coronation.]"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.P": "An actor asks you to be sad",
+  "1.1": "The most expensive party in the world",
+  "1.2": "A tax, and a traitor",
+  "1.3": "French pants",
+  "1.4": "The shepherd who could dance",
+  "2.1": "Buckingham says goodbye",
+  "2.2": "The king's conscience",
+  "2.3": "A girl who'd never want to be queen",
+  "2.4": "The queen on her knees",
+  "3.1": "The queen and the two cardinals",
+  "3.2": "Wolsey falls",
+  "4.1": "The parade",
+  "4.2": "The other crown",
+  "5.1": "A ring, and a baby",
+  "5.2": "The archbishop at the door",
+  "5.3": "The king's ring",
+  "5.4": "Everybody wants to see the baby",
+  "5.5": "Elizabeth",
+  "5.E": "An actor asks you to clap"
+ },
+ "pitch": "This is the one with the king that you've heard of. He wants to leave his wife, and marry a girl that he met at a party. It isn't really about him, though. It's about the people who stand next to him. They go up, and then they come down, one after another: a duke, a queen, and a cardinal who runs the whole country. Every one of them gets to say goodbye, and those speeches are the best thing in it. It's nearly the last play that he worked on, and he didn't write it by himself. About half of it's by a younger writer called John Fletcher. Most experts agree about that. It's also the play that burned down the Globe Theatre.",
+ "ask": "If all these people fall, why doesn't the king?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“Not friended by his wish” (1.2)",
+  "“He said he did” (3.2)",
+  "“The clergy ill example” and “past all comforts” (4.2)",
+  "small printing slips in 5.1 and 5.4"
+ ],
+ "words": [
+  [
+   "ha",
+   "what the king shouts when he's cross, or surprised"
+  ],
+  [
+   "cardinal",
+   "one of the most powerful men in the Catholic Church"
+  ],
+  [
+   "scruple",
+   "a worry about whether something's wrong"
+  ],
+  [
+   "an’t, an",
+   "if"
+  ],
+  [
+   "presently, straight, forthwith",
+   "right away"
+  ],
+  [
+   "commission",
+   "written orders"
+  ],
+  [
+   "malice, envy",
+   "hatred, spite"
+  ],
+  [
+   "physic",
+   "medicine"
+  ],
+  [
+   "burthen",
+   "load"
+  ],
+  [
+   "fair",
+   "beautiful"
+  ],
+  [
+   "moe",
+   "more"
+  ],
+  [
+   "dowager",
+   "a widow with a title"
+  ],
+  [
+   "anon",
+   "soon"
+  ],
+  [
+   "the state",
+   "the country, or grandness"
+  ],
+  [
+   "heretic",
+   "somebody who believes the wrong things about God"
+  ]
+ ],
+ "who": [
+  [
+   "King Henry the Eighth",
+   "",
+   "He's cheerful, he's frightening, and he likes to be right."
+  ],
+  [
+   "Cardinal Wolsey",
+   "WOOL-zee",
+   "A butcher's son. He runs the country."
+  ],
+  [
+   "Queen Katherine",
+   "",
+   "From Spain. She's been the king's wife for twenty years."
+  ],
+  [
+   "Anne Bullen",
+   "BULL-en",
+   "One of the queen's ladies. We spell it Boleyn."
+  ],
+  [
+   "The Duke of Buckingham",
+   "BUCK-ing-um",
+   "He hates Wolsey, and says so."
+  ],
+  [
+   "The Duke of Norfolk",
+   "NOR-fuk",
+   "He hates Wolsey, and is careful about it."
+  ],
+  [
+   "The Duke of Suffolk",
+   "SUFF-uk",
+   "Charles, the king's best friend."
+  ],
+  [
+   "The Earl of Surrey",
+   "",
+   "Buckingham's son-in-law."
+  ],
+  [
+   "Lord Abergavenny",
+   "ab-er-GEN-ee",
+   "Another son-in-law of Buckingham's."
+  ],
+  [
+   "The Lord Chamberlain, Lord Sands, Sir Thomas Lovell, Sir Henry Guildford",
+   "LUV-el",
+   "Lords who like a party."
+  ],
+  [
+   "Cardinal Campeius",
+   "cam-PEE-us",
+   "The Pope's man, from Rome."
+  ],
+  [
+   "Thomas Cromwell",
+   "",
+   "Wolsey's servant, and then the king's."
+  ],
+  [
+   "Thomas Cranmer",
+   "CRAN-mer",
+   "The Archbishop of Canterbury. He's honest."
+  ],
+  [
+   "Gardiner",
+   "GARD-ner",
+   "The Bishop of Winchester. He isn't kind."
+  ],
+  [
+   "Griffith and Patience",
+   "",
+   "They look after Katherine."
+  ],
+  [
+   "Capucius",
+   "ca-PYOO-shus",
+   "An ambassador."
+  ],
+  [
+   "Doctor Butts",
+   "",
+   "The king's doctor."
+  ],
+  [
+   "The Old Lady",
+   "",
+   "She's Anne's friend, and she says rude things."
+  ],
+  [
+   "Three gentlemen",
+   "",
+   "They stand in the street, and know everything."
+  ],
+  [
+   "A porter and his man",
+   "",
+   "They're trying to keep the crowd out."
+  ]
+ ],
+ "checked": "The words of the play were compared with the 1623 printing. The meanings in the notes have not all been compared with another edition, so some may be wrong."
+}
