@@ -1,0 +1,597 @@
+== 3.1
+WHERE|a|A forest in the north of England.
+WHO|Two gamekeepers with crossbows. Then King Henry, in disguise, with a prayer book.
+WANT|The keepers want a deer. Henry only wants to look at his own country.
+BEFORE|Edward's king now. Henry's been hiding in Scotland.
+@ 0-5
+> Two gamekeepers come in, with crossbows in their hands.
+> First Keeper: Let's hide under these thick bushes. The deer will be coming through this clearing soon. We'll stand here, where it's covered, and pick out the best of the lot.
+> Second Keeper: I'll stay up on the hill, so that we can both shoot.
+> First Keeper: You can't. The noise of your crossbow will scare the herd, and then I'll miss my shot. We'll both stand here, and aim at the best one. And so that the time doesn't seem boring, I'll tell you what happened to me one day, in this very place where we're going to stand.
+> Second Keeper: Here comes a man. Let's wait till he's gone by.
+> King Henry comes in, disguised, with a prayer book.
+o|thick-grown brake|Thick bushes.
+o|shroud|Hide.
+o|laund|Clearing in a wood.
+o|anon|Soon.
+o|covert|Hiding place.
+o|make our stand|Wait to shoot.
+o|Culling the principal|Picking out the best.
+o|tedious|Boring.
+o|befell|Happened to.
+o|self-place|Same place.
+@ 6-10
+> King Henry: I've slipped away from Scotland, just because I love my own country, and I'm longing to look at it. No, Harry, Harry, it isn't your country. Somebody else is in your place. They've twisted your scepter out of your hand, and washed off the holy oil that they made you king with. Nobody's going to bend his knee now, and call you Caesar. No humble people crowd up to ask you for justice. No, not one man comes to you to have something put right. Because how can I help them, when I can't help myself?
+> First Keeper: Yes, here's a deer with a skin that's worth something to a keeper. This is the one who used to be king. Let's grab him.
+> King Henry: Let me hug you, bitter trouble. Wise men say that it's the wisest thing to do.
+> Second Keeper: What are we waiting for? Let's get our hands on him.
+> First Keeper: Hold on for a bit. Let's hear some more.
+o|wishful|Longing.
+j|No, Harry, Harry|He's talking to himself. Harry's short for Henry. It's what his mother might've called him.
+o|sceptre|A king's gold stick.
+o|wrung|Twisted.
+b|Thy balm wash’d off|When a king's crowned, they put holy oil on him. It's supposed to make him God's own king, and you can't wash it off. He's wondering if you can.
+b|Caesar|A name for any great king.
+o|suitors|People asking for something.
+o|redress of thee|To have you put things right.
+o|fee|Pay. A gamekeeper got to keep the skin of a deer.
+o|quondam|Former. It's Latin.
+o|adversity|Bad luck.
+o|course|Thing to do.
+o|linger|Wait.
+o|Forbear|Hold on.
+?|Why's he talking to himself?|He's got nobody else. But look, he's happy to be told. He says it as if he was reading it out. You aren't a king. That isn't your country. Nobody's going to ask you for anything. There's a bit of him that sounds relieved.
+?|Why's he come back?|He was safe in Scotland. He just wanted to see England. He's walked straight to where they'd catch him, with a prayer book in his hand, talking out loud. I don't think that he's stupid. I think that he doesn't much mind.
+@ 11
+> King Henry: My queen and my son have gone to France for help. And from what I hear, that great commander Warwick's gone there too, to ask for the French king's sister, to be Edward's wife. If that news is true, my poor queen, and my poor son, you're wasting your work. Warwick's a clever talker, and Lewis is a prince who's soon won over, if you touch his heart. But by that, Margaret might win him. She's a woman that anybody would feel sorry for. Her sighs will knock a hole in his chest. Her tears could get through a heart made of marble. A tiger would be gentle while she's grieving, and Nero would start to be sorry, if he heard her complaining, and saw her salty tears. Yes, but she's come to beg, and Warwick's come to give. She's on his left, begging for help for Henry, and he's on his right, asking for a wife for Edward. She's crying, and says that her Henry's been thrown out. He's smiling, and says that his Edward's been put in. And the poor thing's so sad that she can't say any more, while Warwick explains his claim, and smooths over what's wrong, and gives him some very strong arguments. And in the end he wins the king away from her, with a promise of his sister, and anything else that'll help to hold up King Edward. Oh, Margaret, that's what's going to happen. And then you'll be left all alone, poor soul, and you were lost when you went!
+o|aid|Help.
+o|crave|Beg for.
+o|subtle|Clever.
+o|orator|Speaker.
+b|Lewis|King Louis the Eleventh of France. They said it "Lewis".
+o|By this account|If that's true.
+o|make a battery|Make a hole, like cannons in a wall.
+b|Nero will be tainted with remorse|Nero was the cruelest of the Roman emperors. Even he'd be a bit sorry.
+o|plaints|Complaints.
+o|brinish|Salty.
+o|deposed|Thrown off the throne.
+o|install’d|Put in.
+o|title|Claim.
+o|Inferreth|Brings forward.
+j|she’s come to beg, Warwick, to give|He's got the whole thing worked out. He's imagined it so clearly that he can see where they're standing. When you get to France, in two scenes, check if he was right.
+o|forsaken|Left alone.
+o|forlorn|Lost.
+@ 12-24
+> Second Keeper: Tell me, who are you, talking about kings and queens?
+> King Henry: I'm more than I look, and less than I was born to be. I'm a man, anyway. I couldn't be less than that. And men can talk about kings, so why shouldn't I?
+> Second Keeper: Yes, but you're talking as if you were a king.
+> King Henry: Why, so I am, in my mind, and that's enough.
+> Second Keeper: But if you're a king, where's your crown?
+> King Henry: My crown's in my heart, and not on my head. It hasn't got diamonds and jewels from India on it, and you can't see it. My crown's called being content. It's a crown that kings don't often get to enjoy.
+> Second Keeper: Well, if you're a king with a crown of being content, then you and your crown had better be content to come along with us. We think that you're the king that King Edward's thrown out. We've sworn to be his loyal subjects, and we're going to arrest you, because you're his enemy.
+> King Henry: But did you never swear, and then break your oath?
+> Second Keeper: No, never one like that, and we aren't going to now.
+> King Henry: Where did you live when I was King of England?
+> Second Keeper: Here in this part of the country, where we are now.
+> King Henry: They made me king when I was nine months old. My father and my grandfather were kings, and you'd sworn to be my true subjects. So tell me, then, haven't you broken your oaths?
+> First Keeper: No. Because we were only your subjects while you were king.
+o|deck’d|Decorated.
+o|Indian stones|Jewels from India.
+b|my crown is called content|Content means being happy with what you've got. It's quite a famous line. The gamekeeper isn't impressed.
+j|Your crown content and you must be contented|It's a very good answer. "Well, you'd better be content to come with us."
+o|allegiance|Loyalty.
+o|apprehend|Arrest.
+o|dwell|Live.
+o|anointed|Made king, with holy oil.
+j|For we were subjects but while you were king|If you think about it, it's just what everybody else in the play has done. They only say it more simply.
+?|Is he right?|Henry's got a good point: he never stopped being the king. They just stopped calling him that. And the gamekeepers have got a good point too. They need to know who to obey, and it's whoever's sitting there. He's too polite to say that they're wrong.
+@ 25-29
+> King Henry: Why, am I dead? Aren't I breathing, like a man? Oh, you simple men, you don't know what you're swearing! Look, I blow this feather away from my face, and the air blows it back to me again. It obeys my breath when I blow, and it gives in to another one when that blows. It always does what the strongest wind tells it. That's how light you ordinary men are. But don't break your oaths. I'm not going to make you guilty of that sin by asking you nicely. Go wherever you want, and the king will do what he's told. You be the kings. Give me your orders, and I'll obey.
+> First Keeper: We're true subjects of the king, King Edward.
+> King Henry: And you'd be Henry's again, if he was sitting where King Edward is.
+> First Keeper: We order you, in God's name, and in the king's, to come with us to the officers.
+> King Henry: In God's name, lead the way. Let your king's name be obeyed. And whatever God wants, let your king do it. And whatever he wants, I humbly give in to it. (They go.)
+p|Look, as I blow this feather|He really does it. He blows a feather up, and it comes back down. It's what Cade said about the crowd in the last play. Henry isn't angry about it.
+o|yielding|Giving in.
+o|gust|Wind.
+o|lightness|Being easily blown about.
+o|entreaty|Asking.
+j|And be you kings, command, and I’ll obey|He could talk them out of it, I think. They're half ready to be talked to. But it'd make them break an oath, so he won't.
+o|seated|On the throne.
+o|charge|Order.
+o|perform|Do.
+?|Is he being rude about them?|It'd be rude from anybody else. He's saying that ordinary people go whichever way the wind blows. But he isn't cross, and he's right. Every lord in the play's done it too, and they weren't so honest about it.
+EXPLAIN|Two gamekeepers are waiting for a deer, and Henry walks by, in disguise, with a prayer book. He's come back because he missed England. They listen to him talking to himself, and work out who he is. He has a gentle little argument with them, about who they ought to be loyal to. Then he goes along with them.
+== 3.2
+WHERE|a|London. The palace.
+WHO|King Edward and his two brothers, with a widow called Lady Grey. Then Richard, by himself.
+WANT|Lady Grey wants her husband's land back. Edward wants Lady Grey.
+BEFORE|Warwick's gone to France, to fix up a wedding for Edward.
+@ 0-11
+> King Edward, Richard, Clarence and Lady Grey come in.
+> King Edward: Brother of Gloucester, this lady's husband, Sir Richard Grey, was killed in the battle at Saint Albans, and the winner took his land. She's asking now to have that land back. It'd be right, and we can't really say no, because the good gentleman lost his life fighting for the house of York.
+> Richard: Your highness ought to say yes to her. It'd be shameful to refuse her.
+> King Edward: It would. But I'm going to wait a bit.
+> Richard: (to Clarence) Oh, is that how it is? I can see that the lady's got something to say yes to, before the king's going to say yes to what she's humbly asking.
+> Clarence: (to Richard) He knows how to hunt. Look how well he's keeping downwind of her!
+> Richard: (to Clarence) Quiet!
+> King Edward: Widow, we'll think about what you're asking. Come back some other time, to find out what we've decided.
+> Lady Grey: Kind lord, I can't bear to wait. Please, your highness, tell me now. And whatever pleases you will satisfy me.
+> Richard: (to Clarence) Oh, yes, widow? Then I promise that you'll get all your land, if what pleases him gives you pleasure. Keep your guard up, or honestly, you'll get hit.
+> Clarence: (to Richard) I'm not worried about her, unless she happens to fall down.
+> Richard: (to Clarence) God forbid! He'll take advantage of it.
+b|This lady’s husband, Sir Richard Grey|He was called John, really, and he was killed fighting for the other side, for Henry. Shakespeare gets it right in Richard III.
+o|suit|Request.
+o|repossess|Get back.
+o|slain|Killed.
+o|in quarrel of|Fighting for.
+o|grant|Give, say yes to.
+o|were dishonour|Would be shameful.
+o|make a pause|Wait a bit.
+j|I see the lady hath a thing to grant|He wants something from her first. The two brothers stand at the back, and make rude jokes all the way through.
+j|how true he keeps the wind|If you're hunting a deer, you stay where it can't smell you.
+o|brook|Stand.
+o|resolve|Answer.
+j|what your pleasure is, shall satisfy me|She means, "Whatever you decide." They hear something quite different.
+o|warrant|Promise.
+o|An if|If.
+o|Fight closer|Keep your guard up. It's from fencing.
+o|chance to fall|Happens to fall down.
+o|vantages|Advantage.
+?|Why can we hear the brothers?|They're called asides. Everybody in the theater can hear them, and the people on the stage can't. So you've got two men standing beside you, telling you what's really going on. It makes you one of the gang. Then the gang leaves, and there's just Richard.
+@ 12-20
+> King Edward: How many children have you got, widow? Tell me.
+> Clarence: (to Richard) I think that he's going to ask her for a child.
+> Richard: (to Clarence) No, you can whip me if he does. He'd sooner give her two.
+> Lady Grey: Three, my kind lord.
+> Richard: (to Clarence) You'll have four, if you do what he says.
+> King Edward: It'd be a pity if they lost their father's land.
+> Lady Grey: Then have pity, great lord, and give it to them.
+> King Edward: Lords, leave us alone. I want to see how clever this widow is.
+> Richard: (to Clarence) Yes, we'll leave you to it. And you'll have your way, till your youth goes away, and leaves you with a crutch. (Richard and Clarence step back.)
+j|to beg a child of her|There was a law that let the king take over a child who'd inherited something. It means the other thing too.
+o|whip me|Whip me if I'm wrong.
+o|dread|Great, to be feared.
+o|give us leave|Leave us alone.
+o|try|Test.
+o|wit|Cleverness.
+w|good leave have you; for you will have leave|He uses "leave" five times, and it means something different nearly every time: permission, and getting your own way, and saying goodbye.
+@ 21-34
+> King Edward: Now tell me, madam, do you love your children?
+> Lady Grey: Yes, every bit as much as I love myself.
+> King Edward: And wouldn't you do a lot, to do them some good?
+> Lady Grey: I'd put up with some harm, to do them good.
+> King Edward: Then get your husband's land, to do them good.
+> Lady Grey: That's why I came to your majesty.
+> King Edward: I'll tell you how you can get that land.
+> Lady Grey: Then I'll owe your highness my service.
+> King Edward: What service will you do me, if I give it to you?
+> Lady Grey: Whatever you order, if I'm able to do it.
+> King Edward: But you'll object to what I'm asking.
+> Lady Grey: No, kind lord, unless I can't do it.
+> King Edward: Yes, but you can do what I'm going to ask.
+> Lady Grey: Why, then, I'll do what your grace orders.
+o|full|Just.
+o|sustain|Put up with.
+o|bind|Tie.
+o|rests in me|I'm able.
+o|take exceptions to|Object to.
+o|boon|Favor.
+o|except|Unless.
+?|What's Lady Grey thinking?|She's not a fool. She's been a widow for years, and she's got three boys and no money. I think that she knows where he's going from about the second question. But she can't say so. If she's wrong, she's insulted the king. So she's very polite, and she makes him say it.
+@ 35-50
+> Richard: (to Clarence) He's working on her hard. A lot of rain wears marble away.
+> Clarence: (to Richard) He's as red as fire! So then her wax has got to melt.
+> Lady Grey: Why's my lord stopped? Aren't you going to tell me what I've got to do?
+> King Edward: It's an easy job. You've only got to love a king.
+> Lady Grey: That's soon done, because I'm your subject.
+> King Edward: Why, then, I'm happy to give you your husband's land.
+> Lady Grey: I'll say goodbye, with many thousands of thanks.
+> Richard: (to Clarence) It's a deal. She's signing it with a curtsy.
+> King Edward: But wait. I mean what love leads to.
+> Lady Grey: That's what I mean too, my loving lord.
+> King Edward: Yes, but not in the same way, I'm afraid. What kind of love do you think that I'm working so hard to get?
+> Lady Grey: My love till I die, and my humble thanks, and my prayers. It's the kind of love that good people ask for, and good people give.
+> King Edward: No, honestly, I didn't mean love like that.
+> Lady Grey: Why, then you don't mean what I thought you did.
+> King Edward: But now you can partly see what's in my mind.
+> Lady Grey: My mind's never going to say yes to what I think your highness is aiming at, if I'm aiming right.
+o|plies|Works on.
+j|much rain wears the marble|If he keeps on and on, she'll give in.
+o|perform’d|Done.
+j|’tis but to love a king|All right, she says. Everybody loves the king. Thanks for the land. Goodbye.
+o|The match is made|It's a bargain. A match is also a marriage.
+o|curtsy|A bend of the knees, that women did to a king.
+o|stay|Wait.
+o|fruits of love|What love leads to.
+o|liege|Lord.
+o|sue|Ask.
+o|by my troth|Honestly.
+o|perceive|See.
+o|if I aim aright|If I'm guessing right.
+?|Does she know what he means?|I think that she does by now. It's a clever answer. She takes his words the nice way, says thank you, and heads for the door. She's giving him a chance to stop, and not look silly.
+@ 51-60
+> King Edward: To tell you plainly, I want to go to bed with you.
+> Lady Grey: To tell you plainly, I'd rather go to bed in prison.
+> King Edward: Why, then you won't get your husband's land.
+> Lady Grey: Why, then my good name can be all I've got to live on. I won't buy the land by losing that.
+> King Edward: Then you're doing a big wrong to your children.
+> Lady Grey: Then your highness is doing a wrong to them, and to me. But, great lord, this joking mood of yours doesn't go with how serious my request is. Please let me go, with a yes or a no.
+> King Edward: Yes, if you'll say yes to what I'm asking for. No, if you say no to it.
+> Lady Grey: Then no, my lord. I've got nothing else to ask.
+> Richard: (to Clarence) The widow doesn't like him. She's frowning.
+> Clarence: (to Richard) He's got the clumsiest way with women in the whole Christian world.
+o|lie with|Sleep with.
+j|I had rather lie in prison|He's stopped being clever, and she hasn't. "I'd sooner lie down in jail."
+o|honesty|Good name. For a woman it meant not sleeping with men.
+o|dower|What a widow lived on.
+o|purchase|Buy.
+o|merry inclination|Joking mood.
+o|Accords|Agrees.
+o|sadness|Seriousness.
+o|knits her brows|Frowns.
+o|bluntest wooer|Clumsiest lover.
+o|Christendom|The Christian world.
+?|Is this funny?|It's written to be. It goes back and forth like a tennis match, and there are two men heckling. But look at what it is. He's the king, and she's come to him for help, and he's told her that he'll give it to her if she sleeps with him. She says no. She's the first person who's stood up to him, and he's never wanted anything so much.
+@ 61-69
+> King Edward: (to himself) I can tell by her face that she's modest, right through. I can tell by how she talks that nobody's cleverer. She's so perfect that she ought to be a queen. She's meant for a king, one way or the other. She's going to be my mistress, or else my queen. (To Lady Grey.) Suppose that King Edward took you for his queen?
+> Lady Grey: That's easier to say than to do, my kind lord. I'm the right sort of subject to make jokes with, but I'm not at all the right sort to be a queen.
+> King Edward: Sweet widow, I swear to you by my crown, I'm only saying what's in my soul. I want to have you for my love.
+> Lady Grey: And I won't give in to that. I know that I'm too low to be your queen, and I'm too good to be your mistress.
+> King Edward: You're picking holes, widow. I meant my queen.
+> Lady Grey: Your grace won't like it, when my sons call you father.
+> King Edward: No more than you'll mind my daughters calling you mother. You're a widow, and you've got some children. And by God's mother, I'm only a bachelor, and I've got some others. Why, it's a happy thing, to be the father of lots of sons. Don't say any more. You're going to be my queen.
+> Richard: (to Clarence) The holy father's finished hearing her confession.
+> Clarence: (to Richard) If he turned himself into a priest, it was so that he could get at her underclothes.
+o|argue|Prove.
+o|replete with|Full of.
+o|incomparable|Better than anybody's.
+o|challenge sovereignty|Deserve to be a queen.
+o|jest withal|Joke with.
+o|state|Royal rank.
+o|yield unto|Give in to.
+o|concubine|Mistress.
+j|too mean to be your queen|It's the best answer in the scene. She's not good enough for one thing, and too good for the other. It's what does it.
+o|cavil|Quibble.
+o|grieve|Make unhappy.
+j|I, being but a bachelor|He's not married, and he's got some children. He doesn't even notice what he's said.
+o|ghostly father|Priest.
+o|done his shrift|Finished hearing her confession.
+j|’twas for shift|A shift was what a woman wore under her dress. It also meant a trick.
+o|shriver|Priest who hears confessions.
+@ 70-81
+> King Edward: Brothers, you're wondering what the two of us have been chatting about.
+> Richard: The widow doesn't like it. She looks very serious.
+> King Edward: You'd think it was strange, if I married her.
+> Clarence: Married her to who, my lord?
+> King Edward: Why, Clarence, to me.
+> Richard: That'd give people something to stare at for ten days, at least.
+> Clarence: That's a day longer than they stare at anything.
+> Richard: That's how big a thing it'd be.
+> King Edward: Well, go on making jokes, brothers. I can tell you both that she's getting her husband's land.
+> A nobleman comes in.
+> Nobleman: My kind lord, they've caught Henry, your enemy, and they've brought him to your palace gate, as your prisoner.
+> King Edward: See that he's taken to the Tower. And let's go, brothers, and see the man who caught him, and ask how he did it. Widow, you come along. Lords, treat her honorably. (Everybody goes but Richard.)
+o|muse what chat|Wonder what we've been talking about.
+j|To whom, my lord|He thinks that he's got her a husband. It doesn't cross his mind.
+j|ten days’ wonder|People said that everybody forgot about a thing after nine days.
+o|in extremes|As big as it can be.
+o|convey’d|Taken.
+o|apprehension|Arrest.
+?|Why's it such a bad idea?|She's older than he is. She's got children. Her husband fought on the other side. And a king's wedding was worth an army. He's throwing that away, because she's pretty, and she said no.
+?|What's just gone wrong?|Warwick's in France this minute, asking for the French king's sister. Edward's forgotten, or he doesn't care. He's so used to getting what he likes. He's just had a very pleasant afternoon, and it's going to start the war up again.
+@ 82:0-82:23
+> Richard: Yes, Edward will treat women honorably. I wish that he was worn right out, bones and marrow and all, so that no promising branch could ever grow from him, and stop me getting to the golden time that I'm looking forward to! And even when randy Edward's right to the crown is buried, there'd still be Clarence, and Henry, and his son, young Edward, between me and what my soul wants. And there'd be all the children that they might have, that nobody's expecting, to take their places before I could get into mine. It's a cold thought, for what I'm planning! Well, then, I'm only dreaming about being king, like somebody who stands on a cliff, and sees a shore, a long way off, that he'd like to walk on. He wishes that his foot could go where his eye does, and he shouts at the sea for keeping him away from it, and says that he'll empty it with a spoon, to get there. That's how I'm wishing for the crown, when it's so far away. And that's how I shout at the things that keep me from it. And so I say that I'll cut them down, and I'm flattering myself with things that can't be done. My eye's too quick, and my heart's too proud, unless my hand and my strength could keep up with them. Well, say that there isn't a kingdom for Richard, then. What other pleasure can the world give me?
+j|use women honourably|He's just been left alone, and listen to how his voice changes.
+o|wasted|Worn out, by disease.
+o|marrow|The soft part inside a bone.
+p|from his loins no hopeful branch|He's hoping that Edward never has any children.
+o|cross|Stop.
+o|lustful|Full of lust.
+o|unlook’d for issue|Unexpected children.
+o|rooms|Places.
+o|premeditation|Thought beforehand.
+o|promontory|Cliff that sticks out into the sea.
+o|tread|Walk.
+o|chides|Scolds.
+o|sunders|Separates.
+o|lade it dry|Empty it with a ladle.
+o|means|Things in the way.
+o|o’erweens|Is too proud.
+o|afford|Give.
+?|Did we know that he wanted to be king?|Not till now. He's been so busy getting his father the crown, and then his brother. This is the first time that he's said it, and I'm not sure that he'd ever said it to himself. It's about the longest speech that anybody makes in Shakespeare, and it's a man finding out what he wants.
+@ 82:24-82:47
+> Richard: I'll find my heaven in a lady's lap, and dress myself up in bright clothes, and put a spell on sweet ladies with my words and my looks. Oh, what a miserable thought! And it's less likely than getting twenty golden crowns! Why, Love swore to have nothing to do with me when I was in my mother's womb. And so that I'd never have anything to do with her soft rules, she bribed weak Nature to shrink my arm up, like a dried-up bush, and to put a hateful mountain on my back, where ugliness sits, and laughs at my body, and to shape my legs so that they don't match, and to make every part of me the wrong size, like a lump of nothing, or like a bear cub that hasn't been licked into shape, and doesn't look like its mother. So am I a man that anybody could love? Oh, what a monstrous mistake, to have a thought like that! Then, since this earth hasn't got any joy for me, except giving orders, and telling people off, and pushing around men who look better than I do, I'll make it my heaven to dream about the crown. And as long as I live, I'll count this world as nothing but hell, till this badly shaped body that holds my head up has a glorious crown all round the top of it.
+o|deck|Dress.
+o|gay ornaments|Bright clothes.
+o|witch|Put a spell on.
+o|accomplish|Get.
+o|forswore|Swore to have nothing to do with.
+o|for I should not|So that I wouldn't.
+o|corrupt frail nature|Bribe weak nature.
+o|shrub|Bush.
+o|envious|Hateful.
+o|deformity|Being badly shaped.
+o|disproportion|Make the wrong size.
+o|chaos|Mess with no shape.
+b|an unlick’d bear-whelp|People believed that bear cubs were born as lumps, and that their mother licked them into the shape of a bear.
+o|impression|Likeness.
+o|dam|Mother.
+o|harbour|Keep.
+j|am I then a man to be beloved|It's a real question, just for a second. Everybody's always told him the answer.
+o|check|Tell off.
+o|o’erbear|Push around.
+o|of better person|Better looking.
+o|account|Count.
+o|trunk|Body.
+o|impaled|Surrounded.
+?|Is it because of how he looks?|He says so. Nobody'll ever love him, so he'll have the crown. People then thought that a twisted body meant a twisted mind, and it's not true, and it's a cruel idea. But I think that it's cleverer than that. He's been called a lump, and a toad, and a monster, by everybody that he's met. He's decided to be what they said.
+@ 82:48-82:71
+> Richard: And yet I don't know how to get the crown. There are a lot of lives standing between me and home. And I'm like somebody lost in a wood full of thorns, who tears the thorns, and gets torn by them, looking for a way out, and going off the way, and not knowing how to find the open air, but working desperately to find it. That's how I'm torturing myself, to catch the English crown. And I'm going to set myself free from that torture, or chop my way out with a bloody axe. Why, I can smile, and murder people while I'm smiling, and shout, "I'm happy!" about things that hurt my heart, and wet my cheeks with fake tears, and fit my face to whatever's happening. I'll drown more sailors than the mermaid does. I'll kill more people who look at me than the basilisk. I'll make speeches as well as Nestor, and trick people more slyly than Ulysses could, and capture another Troy, like Sinon. I can put more colors on than a chameleon, and change my shape better than Proteus, when it's useful, and send that murdering Machiavelli back to school. Can I do all this, and not get a crown? Rubbish! If it was even further off, I'd pull it down. (He goes.)
+p|one lost in a thorny wood|It's the best bit. He's in a dark wood, and he's tearing at it, and it's tearing him. He isn't enjoying himself at all.
+o|rends|Tears.
+o|straying|Wandering.
+o|toiling|Working hard.
+o|hew|Chop.
+j|I can smile, and murder whiles I smile|There. He's found it. Everything before this was misery, and suddenly he's having fun.
+o|Content|I'm happy.
+o|artificial|Fake.
+o|frame|Shape.
+b|the mermaid|Mermaids sang to sailors, till they ran onto the rocks.
+o|gazers|People who look.
+b|the basilisk|A snake that killed you by looking at you.
+b|Nestor|These are all from the story of Troy. Nestor was a wise old speaker. Ulysses was the cleverest liar in Greece. Sinon was the man who talked the Trojans into bringing in the wooden horse.
+b|the chameleon|A lizard that changes color.
+b|Proteus|A sea god who could turn into anything.
+b|the murderous Machiavel|Machiavelli wrote a book about how to get power, and keep it. Richard thinks that he could teach him a thing or two. The book hadn't been written yet.
+o|set|Send.
+o|pluck|Pull.
+?|Do I need to know all these names?|Not really. It's a list of the best liars and killers that he can think of, and he's better than all of them. Just listen to how fast it goes. He's been miserable for fifty lines, and now he can't stop.
+?|Should I be scared or should I laugh?|Both. It's what's new about him. He's told you his secret, and nobody else's, and he's funny, and now you're on his side, a bit. He'll do it all the way through the next play. It's called Richard III, and it's on this shelf.
+EXPLAIN|A widow called Lady Grey asks King Edward to give her back her husband's land. He says that she can have it if she'll sleep with him. She won't. So he decides, on the spot, that he'll marry her. His brothers can't believe it. Then Richard's left alone, and he tells us that he wants to be king himself. There are a lot of people in the way, and he says that he'll smile at them, and kill them.
+== 3.3
+WHERE|a|France. The King’s palace.
+WHO|King Lewis of France and his sister Bona. Queen Margaret, her son and Lord Oxford. Then Warwick.
+WANT|Margaret wants an army. Warwick wants a wife for Edward.
+BEFORE|Edward's just decided to marry somebody else.
+@ 0-10
+> Trumpets. Lewis, the French king, comes in, with his sister Bona, and his admiral, who's called Bourbon. Prince Edward, Queen Margaret and the Earl of Oxford come in. Lewis sits down, and gets up again.
+> King Lewis: Lovely Queen of England, good Margaret, sit down with us. It isn't right for your rank and your birth that you should stand while Lewis is sitting.
+> Queen Margaret: No, mighty King of France. Margaret's got to take in her sail now, and learn for a while to serve, where kings give the orders. I've got to say, I used to be the queen of great England, in the golden days that are over. But now bad luck's stamped on my title, and put me down on the ground, in shame. So I've got to sit where my luck sits, and get used to my humble seat.
+> King Lewis: Why, tell me, lovely queen, where does all this despair come from?
+> Queen Margaret: It comes from something that fills my eyes with tears, and stops my tongue, and drowns my heart in trouble.
+> King Lewis: Whatever it is, you go on being yourself, and sit down beside us. (He gives her a seat next to him.) Don't give in, and let bad luck put its yoke on your neck. Let your fearless mind go on riding over all the bad luck, like a winner. Say it plainly, Queen Margaret, and tell me what's making you sad. It'll be put right, if France can help.
+> Queen Margaret: Those kind words have cheered up my tired mind, and let my sorrows speak. They were tongue-tied. So then, noble Lewis ought to know that Henry, who's the only one that I love, was a king, and he's been turned into an exile, and he's got to live in Scotland, all alone. And that proud, ambitious Edward, Duke of York, has stolen the royal title, and the throne of England's true, holy, lawful king. That's why I, poor Margaret, have come, with my son here, Prince Edward, who's Henry's heir, to beg you for help. It's fair, and it's lawful. And if you let us down, all our hope's gone. Scotland wants to help, but it can't. Our people and our lords have both been led the wrong way. They've taken our money, and they've chased off our soldiers. And you can see what a bad way we're in ourselves.
+> King Lewis: Famous queen, be patient, and keep calm in the storm, while we think of a way to stop it.
+> Queen Margaret: The longer we wait, the stronger our enemy gets.
+> King Lewis: The longer I wait, the more I'll help you.
+> Queen Margaret: Oh, but when you're really sad, it makes you impatient. And look, here comes the one who caused my sorrow!
+o|befits|Suits.
+o|state|Rank.
+p|strike her sail|A small ship had to take down its sail when it met a big one, to show respect.
+o|Albion|England.
+o|mischance|Bad luck.
+o|trod|Stamped.
+o|like seat unto my fortune|A seat that's as low as my luck.
+o|conform myself|Get used.
+o|despair|Having no hope.
+o|still like thyself|Always as noble as you are.
+o|yoke|The wooden bar that an ox wears on its neck.
+o|dauntless|Fearless.
+o|relief|Help.
+o|revive|Bring to life.
+o|drooping|Tired.
+o|banish’d|Sent away.
+o|a forlorn|Somebody who's lost everything.
+o|Usurps the regal title|Steals the name of king.
+o|misled|Led the wrong way.
+o|heavy plight|Bad way.
+j|sole possessor of my love|Anybody who's read Part 2 is thinking about Suffolk.
+o|Renowned|Famous.
+o|bethink a means|Think of a way.
+o|break it off|End it.
+o|stay|Wait.
+o|succour|Help.
+o|waiteth on|Goes with.
+o|breeder|Cause.
+?|Is she really that humble?|She's never been humble in her life. But she needs an army, and she knows how to get one. She sits on the floor, in front of the whole court, and makes the king ask her to get up.
+@ 11-19
+> Warwick comes in.
+> King Lewis: Who's this, coming up to us so boldly?
+> Queen Margaret: It's our Earl of Warwick, Edward's best friend.
+> King Lewis: Welcome, brave Warwick! What's brought you to France? (He comes down, and she gets up.)
+> Queen Margaret: Yes, now there's a second storm starting to blow up. He's the one who moves the wind, and the tide too.
+> Warwick: I've come from good Edward, King of England, who's my lord and master, and your sworn friend. I've come in kindness, and in real love. First, I'm to greet your royal self. Then I'm to ask you for a friendly agreement. And last, I'm to tie up that friendship with a wedding, if you'll be so kind as to give good Lady Bona, your lovely sister, to England's king, to be his lawful wife.
+> Queen Margaret: (to herself) If that happens, Henry's hope is finished.
+> Warwick: (to Bona) And, kind madam, on our king's behalf, I've been ordered to kiss your hand, humbly, if you'll let me, and to use my tongue to tell you about the passion in my king's heart. He's heard about you lately, and he listened very carefully, and it's put a picture there, of how beautiful you are, and how good.
+> Queen Margaret: King Lewis, and Lady Bona, listen to me before you answer Warwick. What he's asking for doesn't come from any honest, good love of Edward's. It comes from trickery, because he needs something. How can tyrants be safe when they're ruling at home, unless they buy themselves strong friends abroad? Here's one reason that's enough to prove that he's a tyrant: Henry's still alive. But even if he was dead, Prince Edward's standing here, King Henry's son. So watch out, Lewis, that you don't bring danger and disgrace on yourself with this agreement, and this marriage. Thieves can rule for a while, but heaven's fair, and time puts down what's wrong.
+o|unfeigned|Real.
+o|league of amity|Friendly agreement.
+o|confirm|Make firm.
+o|nuptial knot|Wedding.
+o|vouchsafe|Be so kind as.
+o|fair|Beautiful.
+o|fame|What people say.
+o|heedful|Careful.
+j|the passion of my sovereign’s heart|He's doing it beautifully. We've just seen what Edward's heart was up to.
+o|well-meant|Honest.
+o|deceit bred by necessity|Trickery, because he needs something.
+o|tyrants|Cruel rulers who've got no right to it.
+o|abroad|In other countries.
+o|alliance|Friendship between countries.
+o|suffice|Be enough.
+o|sway the rule|Hold the power.
+o|suppresseth|Puts down.
+?|Was Henry right?|Remember, in the forest, he saw all of it: Margaret crying on one side, and Warwick smiling on the other. It's happening exactly the way that he said. He's a bad king, but he understands people better than anybody.
+@ 20-28
+> Warwick: You insulting Margaret!
+> Prince: And why don't you call her queen?
+> Warwick: Because your father Henry was a thief. And you're no more a prince than she's a queen.
+> Oxford: Then Warwick's crossing out great John of Gaunt, who conquered most of Spain. And after John of Gaunt, Henry the Fourth, who was so wise that the wisest men looked at him, to see how it's done. And after that wise prince, Henry the Fifth, who was so good at fighting that he conquered the whole of France. Our Henry comes straight down from them.
+> Warwick: Oxford, how is it that, in this smooth speech, you didn't say how Henry the Sixth has lost everything that Henry the Fifth won? I'd think that these French lords would be smiling at that. But as for the rest, you've told us about a family tree that's sixty-two years long. That's a silly little time to claim a whole kingdom on.
+> Oxford: Why, Warwick, you obeyed your king for thirty-six years. Can you speak against him, and not give away your treason by blushing?
+> Warwick: Oxford's always defended what's right. Can he use a family tree as a shield for lies? For shame! Leave Henry, and call Edward king.
+> Oxford: Call him my king? It was his unfair sentence that put my elder brother to death, Lord Aubrey Vere! And more than that, my father too, when he was going downhill, and ripe with age, and nature had brought him to death's door already! No, Warwick, no. As long as life holds up this arm, this arm will hold up the house of Lancaster.
+> Warwick: And I'll hold up the house of York.
+o|Injurious|Insulting.
+j|And why not queen|He's about sixteen, and he doesn't miss a thing.
+o|disannuls|Cancels.
+o|subdue|Conquer.
+o|a mirror to the wisest|Something for the wisest to look at and copy.
+o|prowess|Skill in fighting.
+o|lineally|In a straight line.
+o|haps|Happens.
+o|discourse|Talk.
+j|these peers of France should smile|Oxford's just told the King of France that Henry the Fifth conquered France. It wasn't very tactful.
+o|pedigree|Family tree.
+o|threescore|Sixty.
+o|silly|Tiny.
+o|make prescription for|Claim, because you've had it a long time.
+o|bewray|Give away.
+o|fence|Defend.
+o|buckler falsehood|Use as a shield for lies.
+o|doom|Sentence.
+o|mellow’d|Ripe.
+o|upholds|Holds up.
+?|Whose side should the king be on?|Whichever one's going to win. He's sorry for Margaret, and he likes her. But if Edward's going to be the king of England, he'd like to have him in the family. It's not personal. Then it gets personal.
+@ 29-40
+> King Lewis: Queen Margaret, Prince Edward and Oxford, please would you stand to one side, while I talk some more with Warwick? (They stand back.)
+> Queen Margaret: I hope to heaven that Warwick's words don't put a spell on him!
+> King Lewis: Now, Warwick, tell me, on your conscience, is Edward your true king? I wouldn't want to join up with somebody who wasn't chosen lawfully.
+> Warwick: I'll bet my good name and my honor on it.
+> King Lewis: But do the people like him?
+> Warwick: All the more, because Henry was so unlucky.
+> King Lewis: And one more thing. Let's drop all the pretending. Tell me truly how much he loves our sister Bona.
+> Warwick: It seems to be as much as you'd expect from a king like him. I've often heard him say myself, and swear it, that this love of his was a plant that'd live for ever. The root's fixed in the soil of her goodness, and the leaves and the fruit are kept growing by the sunshine of her beauty. Spite can't hurt it, but her scorn can, unless Lady Bona gives him back his love, and stops the pain.
+> King Lewis: Now, sister, let's hear what you've decided.
+> Bona: If you say yes, so will I, and if you say no, so will I. (To Warwick.) But I've got to say that often, before today, when I've heard people talk about how good your king is, my ears have tempted my good sense to want him.
+> King Lewis: Then here it is, Warwick. Our sister's going to be Edward's wife. And we'll write out an agreement right now, about what your king's got to settle on her, that'll be weighed up against her dowry. Come here, Queen Margaret, and be a witness that Bona's going to be the wife of the English king.
+> Prince: Edward's wife, but not the English king's.
+o|conference|Talk.
+o|bewitch|Put a spell on.
+o|loath|Unwilling.
+o|link|Join.
+o|pawn my credit|Bet my good name.
+o|gracious|Liked.
+o|dissembling|Pretending.
+o|beseem|Suit.
+o|Exempt from envy|Free from spite.
+o|disdain|Scorn. He means Bona's.
+o|quit|Pay back, cure.
+j|Myself have often heard him say and swear|I don't believe that Edward ever said anything like this. Warwick's making it up, because it's a good match, and he wants it.
+o|resolve|Decision.
+o|desert|Goodness.
+o|recounted|Told.
+o|tempted judgment to desire|Made my good sense want him.
+o|forthwith|Right now.
+o|articles|Terms.
+o|drawn|Written out.
+o|Touching the jointure|About the money that the husband settles on his wife.
+o|counterpoised|Balanced.
+@ 41-52
+> Queen Margaret: You liar, Warwick! It was your plan to use this marriage to make what I'm asking for useless. Before you came, Lewis was Henry's friend.
+> King Lewis: And he still is, and he's Margaret's friend too. But if your claim to the crown's weak, and it looks as if it may be, with Edward doing so well, then it's only right for me to be let off giving you the help that I promised you just now. But I'll still show you all the kindness that somebody of your rank needs, and somebody of mine can give.
+> Warwick: Henry's living in Scotland now, and he's comfortable. He's got nothing, so he can't lose anything. And as for you, our old queen, you've got a father who can afford to keep you. You'd do better to bother him than to bother France.
+> Queen Margaret: Shut up, you cheeky, shameless Warwick, shut up! You think that you put kings up and pull them down! I'm not going away from here till I've used my words and my tears, and they're both full of truth, to make King Lewis see your sly tricks, and your lord's false love. You're both birds of the same feather. (Somebody blows a horn, outside.)
+> King Lewis: Warwick, that's some messenger, for us or for you.
+> A messenger comes in.
+> Post: (to Warwick) My lord ambassador, these letters are for you, from your brother, Marquess Montague. (To Lewis.) These are from our king, to your majesty. (To Margaret.) And, madam, these are for you. I don't know who they're from. (They all read their letters.)
+> Oxford: I like to see that. Our lovely queen's smiling at her news, and Warwick's frowning at his.
+> Prince: No, look at how Lewis is stamping, as if he'd been stung. I hope that it's all for the best.
+> King Lewis: Warwick, what's your news? And yours, lovely queen?
+> Queen Margaret: Mine's the kind that fills my heart with joy that I never hoped for.
+> Warwick: Mine's full of sorrow, and it's made me sick at heart.
+o|device|Trick.
+o|make void|Cancel.
+o|reason|Fair.
+j|And still is friend to him and Margaret|He was going to give her an army a minute ago. Now he'll be very kind to her instead.
+o|estate|Rank.
+o|quondam|Former.
+j|You have a father able to maintain you|Everybody knows that her father hasn't got any money.
+o|impudent|Cheeky.
+o|will not hence|Won't go away.
+o|behold|See.
+o|conveyance|Trickery.
+o|birds of selfsame feather|We still say it: birds of a feather.
+o|post|Messenger.
+o|nettled|Stung.
+o|unhoped|That I never hoped for.
+?|What's in the letters?|All three of them say the same thing. Edward's married the widow. It's lovely to watch: nobody says anything for a bit, and one of them's smiling, and one's frowning, and one's stamping his foot. Two lines ago everything was settled.
+@ 53-57
+> King Lewis: What! Has your king married Lady Grey? And now, to smooth over your cheating, and his, has he sent me a piece of paper, telling me to be patient? Is this the friendship that he wants with France? Does he dare to laugh at us like this?
+> Queen Margaret: I told your majesty so before. This proves how much Edward loves people, and how honest Warwick is.
+> Warwick: King Lewis, I swear here, in front of heaven, and by my hope of ever getting there, that I had nothing to do with this bad thing that Edward's done. He isn't my king any more, because he's disgraced me. But he's disgraced himself most of all, if he could see how shameful it is. Did I forget that my father died before his time, because of the house of York? Did I let it go, when he insulted my niece? Did I put the royal crown on his head? Did I push Henry out of what he was born to? And is this my reward, in the end, to be shamed? Shame on him! What I've earned is honor. And to mend the honor that I've lost because of him, I'm giving him up, here and now, and I'm going back to Henry. My noble queen, let old quarrels go, and from now on I'm your true servant. I'll take revenge for the wrong that he's done to Lady Bona, and I'll plant Henry back where he used to be.
+> Queen Margaret: Warwick, those words have turned my hate into love. I forgive you, and I forget everything that you've done wrong, and I'm happy that you're turning into King Henry's friend.
+> Warwick: I'm so much his friend, yes, his real friend, that if King Lewis will be so kind as to give us a few troops of picked soldiers, I'll undertake to land them on our coast, and drive that tyrant off his throne, by war. His new bride isn't going to help him. And as for Clarence, my letters tell me that he's very likely to leave him now, because he got married for lust, and not for honor, or to make our country strong and safe.
+o|soothe|Smooth over.
+o|forgery|Cheating.
+o|presume|Dare.
+o|scorn|Laugh at.
+o|protest|Swear.
+o|bliss|Happiness.
+o|clear from|Not guilty of.
+b|My father came untimely to his death|It was Salisbury, the old man that Richard saved three times. He was killed after the battle where York died.
+b|the abuse done to my niece|The history books said that Edward had tried to rape a girl in Warwick's own house. Warwick's never said a word about it till now.
+o|impale him|Put round his head.
+o|guerdon’d|Rewarded.
+o|repair|Mend.
+o|grudges|Old quarrels.
+o|servitor|Servant.
+o|replant|Put back.
+j|I here renounce him and return to Henry|It takes him about eleven lines to change the king of England.
+j|quite forget old faults|She had York's head cut off, and Warwick's friends killed her friends. It's all forgotten. They need each other.
+o|furnish|Supply.
+o|undertake|Promise.
+o|matching|Marrying.
+o|wanton|Loose.
+?|Is it really about the wedding?|It's about being made a fool of. He's stood up in front of the whole French court, and sworn on his honor, and Edward didn't even warn him. He's the man who makes kings, and he's been left standing there like an errand boy. There are better reasons for a war. I don't know that there are many truer ones.
+@ 58-67
+> Bona: Dear brother, how will Bona get her revenge, unless you help this poor queen?
+> Queen Margaret: Famous prince, how can poor Henry live, unless you save him from black despair?
+> Bona: My quarrel and this English queen's are the same.
+> Warwick: And mine, lovely Lady Bona, joins up with yours.
+> King Lewis: And mine with hers, and yours, and Margaret's. So in the end I've definitely made up my mind. You're going to get help.
+> Queen Margaret: Let me thank you all at once, very humbly.
+> King Lewis: Then, English messenger, hurry back, and tell false Edward, that so-called king of yours, that Lewis of France is sending some party guests over, to have a dance with him and his new bride. You've seen what's happened. Go and scare your king with it.
+> Bona: Tell him that I hope he'll be a widower soon, and I'll wear a crown of willow for him.
+> Queen Margaret: Tell him that I've put away my black clothes, and I'm ready to put on armor.
+> Warwick: Tell him from me that he's done me wrong, and so I'll take his crown off him before long. There's your reward. Off you go. (The messenger goes.)
+o|distressed|Unhappy.
+o|foul|Dark, bad.
+o|in post|Fast.
+o|supposed|So-called.
+p|masquers|People who came to your party in costume, and danced. He means soldiers.
+o|revel it|Party.
+o|fear thy king withal|Scare your king with it.
+o|widower|A man whose wife's dead.
+b|the willow garland|You wore willow leaves if somebody had let you down in love.
+o|mourning weeds|Black clothes.
+j|I’ll uncrown him ere’t be long|He says it to a messenger, as if he was cancelling an order.
+?|Why does everybody send a message?|Each of them gets a little rhyme, or a joke, and you can hear what they're like. The king's sarcastic. His sister's hurt. Margaret can't wait. And Warwick's is only two lines, and it's the one that matters.
+@ 68-73
+> King Lewis: But, Warwick, you and Oxford are going to cross the sea with five thousand men, and fight false Edward. And when the time's right, this noble queen and the prince will come after you, with fresh soldiers. But before you go, just clear up one doubt that I've got. What promise will you give us that you'll be truly loyal?
+> Warwick: This will prove that I'm loyal, and that I always will be. If our queen and this young prince agree, I'll join him to my eldest daughter, who's my joy, right away, in holy marriage.
+> Queen Margaret: Yes, I agree, and thank you for the offer. Edward, my son, she's lovely, and she's good, so don't wait. Give Warwick your hand. And give him your promise with your hand, and never take it back, that nobody but Warwick's daughter will be yours.
+> Prince: Yes, I'll have her, because she deserves it. And here, to swear to it, I'm giving you my hand. (He gives his hand to Warwick.)
+> King Lewis: What are we waiting for now? We'll call up these soldiers, and you, Lord Bourbon, our high admiral, will take them over the sea, with our royal ships. I can't wait for Edward to fall, by bad luck in war, for making fun of a French lady, and pretending to marry her. (Everybody goes but Warwick.)
+> Warwick: I came here as Edward's ambassador, but I'm going back as his sworn, deadly enemy. The job that he gave me was about a marriage. But the answer that he gets will be a terrible war. Hadn't he got anybody but me to make a fool of? Then nobody but me will turn his joke into sorrow. I was the one who did most to lift him up to the crown, and I'll be the one who does most to bring him down again. It isn't that I'm sorry for Henry, or for how miserable he is. I want revenge on Edward, for making fun of me. (He goes.)
+o|as occasion serves|When the time's right.
+o|supply|Extra soldiers.
+o|pledge|Promise.
+o|assure|Prove.
+o|wedlock bands|Marriage.
+o|motion|Offer.
+o|irrevocable|That can't be taken back.
+b|mine eldest daughter|She was called Anne, and she was really the younger one. In Richard III, she's the widow that Richard talks into marrying him.
+o|levied|Called up.
+o|waft|Carry over the water.
+o|mocking marriage|Pretending to marry.
+o|ambassador|Messenger between kings.
+o|mortal foe|Deadly enemy.
+o|charge|Job.
+o|stale|Fool. It's a thing that you use as bait.
+o|chief|Main one.
+o|mockery|Making fun.
+j|Not that I pity Henry’s misery|He's honest about it, when nobody's listening.
+?|Who does Margaret think she's got?|She's got the best soldier in England, and a French army, and a wife for her son. An hour ago she was sitting on the floor. But the man who's done it doesn't care about Henry, or about her. He only wants to hurt Edward. If Edward said sorry nicely, what would happen then?
+EXPLAIN|Margaret's in France, begging the king for an army. Warwick comes in, and asks for the king's sister to marry Edward, and everybody says yes. Then the letters come. Edward's already married Lady Grey. The French king's furious, and so's his sister. Warwick's so ashamed that he changes sides. He and Margaret make friends, and his daughter's going to marry her son. They're going to put Henry back on the throne.
