@@ -184,5 +184,41 @@
   "title": "Timon of Athens",
   "kind": "Tragedy, about money",
   "about": "A man gives everything away, and finds out what his friends are worth."
+ },
+ {
+  "slug": "king-john",
+  "title": "King John",
+  "kind": "History, politics",
+  "about": "A bad king, a little boy with a better claim, and a joker who sees through everybody."
+ },
+ {
+  "slug": "henry-vi-part-i",
+  "title": "Henry VI, Part 1",
+  "kind": "History, war",
+  "about": "A baby becomes king, the lords start fighting, and a French girl called Joan starts winning."
+ },
+ {
+  "slug": "henry-vi-part-ii",
+  "title": "Henry VI, Part 2",
+  "kind": "History, politics",
+  "about": "A gentle king, a fierce queen, a murder, and a mob that marches on London."
+ },
+ {
+  "slug": "henry-vi-part-iii",
+  "title": "Henry VI, Part 3",
+  "kind": "History, civil war",
+  "about": "Two families tear England apart, and a man called Richard learns to smile while he does it."
+ },
+ {
+  "slug": "henry-viii",
+  "title": "Henry VIII",
+  "kind": "History",
+  "about": "A king wants a new wife, and everybody near him rises and falls."
+ },
+ {
+  "slug": "pericles",
+  "title": "Pericles",
+  "kind": "Adventure, a late play",
+  "about": "Storms, pirates and a riddle, and a father who's lost everything he loves."
  }
 ]

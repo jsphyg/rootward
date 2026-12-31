@@ -1,0 +1,265 @@
+{
+ "title": "King John",
+ "slug": "king-john",
+ "src": "king-john",
+ "sp": [
+  [
+   "1.1",
+   18,
+   "King John"
+  ],
+  [
+   "1.1",
+   53,
+   "Bastard"
+  ],
+  [
+   "3.4",
+   7,
+   "King Philip"
+  ],
+  [
+   "4.1",
+   22,
+   "Hubert"
+  ],
+  [
+   "4.2",
+   23,
+   "King John"
+  ],
+  [
+   "4.2",
+   31,
+   "King John"
+  ],
+  [
+   "5.2",
+   5,
+   "Lewis"
+  ]
+ ],
+ "fix": [
+  [
+   "3.1",
+   70,
+   4,
+   "They swirl asunder",
+   "They whirl asunder"
+  ],
+  [
+   "5.4",
+   13,
+   7,
+   "cabby run on",
+   "calmly run on"
+  ],
+  [
+   "5.6",
+   20,
+   2,
+   "I’ll tell tree",
+   "I’ll tell thee"
+  ],
+  [
+   "2.1",
+   77,
+   12,
+   "gives the victors way",
+   "give the victors way"
+  ],
+  [
+   "2.1",
+   88,
+   0,
+   "power then we denies",
+   "power than we denies"
+  ],
+  [
+   "3.1",
+   57,
+   1,
+   "calfs-skin",
+   "calf’s-skin"
+  ]
+ ],
+ "show": {
+  "Pembroke Bigot": "Pembroke and Bigot"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "Borrowed majesty",
+  "2.1": "Whose town is it?",
+  "3.1": "A wicked day, and not a holy day",
+  "3.2": "Austria's head",
+  "3.3": "A thing to say",
+  "3.4": "Constance",
+  "4.1": "Hot irons",
+  "4.2": "Crowned again",
+  "4.3": "The wall is high",
+  "5.1": "The pope's crown",
+  "5.2": "The Dauphin won't go home",
+  "5.3": "A fever",
+  "5.4": "A dying man tells the truth",
+  "5.5": "Nearly",
+  "5.6": "Two men in the dark",
+  "5.7": "The orchard"
+ },
+ "pitch": "King John's on the throne of England, and a lot of people think that it belongs to a little boy. There's a war about it, and then a wedding, and then the war again. Everybody makes big promises, and hardly anybody keeps one. And there's a man called the Bastard, who's come along for the ride, and who tells you what he thinks of them all. It isn't put on very often, and it ought to be. It's got one of the best angry mothers in Shakespeare, and one of the scariest scenes.",
+ "ask": "Who keeps a promise in this play, and what does it cost him?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“whirl asunder” and “calf’s-skin” (3.1)",
+  "“calmly run on” (5.4)",
+  "“I’ll tell thee” (5.6)",
+  "“give the victors way” and “than we” (2.1)"
+ ],
+ "words": [
+  [
+   "France, England, Austria",
+   "often the king or duke, not the country"
+  ],
+  [
+   "Dauphin",
+   "the King of France's oldest son"
+  ],
+  [
+   "Bastard",
+   "a man whose parents weren't married; it's used here almost like a name"
+  ],
+  [
+   "usurp",
+   "steal a throne"
+  ],
+  [
+   "title",
+   "a legal right to own something"
+  ],
+  [
+   "powers",
+   "an army"
+  ],
+  [
+   "colours",
+   "flags"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "issue",
+   "result, or child"
+  ],
+  [
+   "forsworn",
+   "having broken an oath"
+  ],
+  [
+   "legate",
+   "somebody who speaks for the pope"
+  ],
+  [
+   "commodity",
+   "what's in it for you"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "brave (as a verb)",
+   "stand up to, or show off at"
+  ]
+ ],
+ "who": [
+  [
+   "King John",
+   "",
+   "King of England. He's got the crown, and he isn't sure about the right to it."
+  ],
+  [
+   "Queen Elinor",
+   "EL-in-or",
+   "His mother. She's old, sharp, and tough."
+  ],
+  [
+   "Arthur",
+   "",
+   "John's nephew, a boy. Lots of people think that he should be king."
+  ],
+  [
+   "Constance",
+   "",
+   "Arthur's mother. She never stops fighting for him."
+  ],
+  [
+   "The Bastard, Philip Faulconbridge",
+   "FAW-kun-brij",
+   "King Richard the Lionheart's son, but his parents weren't married. He becomes Sir Richard."
+  ],
+  [
+   "Lady Faulconbridge, Robert Faulconbridge, James Gurney",
+   "",
+   "The Bastard's mother, his half-brother, and his mother's servant."
+  ],
+  [
+   "Hubert",
+   "",
+   "A man who works for the king."
+  ],
+  [
+   "Lady Blanch",
+   "BLANCH",
+   "John's niece, from Spain."
+  ],
+  [
+   "King Philip of France",
+   "",
+   "He's gone to war to help Arthur."
+  ],
+  [
+   "Lewis, the Dauphin",
+   "LOO-iss; DAW-fin",
+   "King Philip's son."
+  ],
+  [
+   "The Duke of Austria",
+   "",
+   "He wears a lion's skin, and says that he killed King Richard."
+  ],
+  [
+   "Pandulph",
+   "PAN-dulf",
+   "A cardinal. The pope sent him."
+  ],
+  [
+   "Salisbury, Pembroke, Bigot, Essex",
+   "SAWLZ-bree",
+   "English lords."
+  ],
+  [
+   "Chatillon, Melun",
+   "shuh-TIL-yun; muh-LOON",
+   "French lords."
+  ],
+  [
+   "Peter of Pomfret",
+   "",
+   "A man who says what's going to happen."
+  ],
+  [
+   "The citizens of Angiers",
+   "AN-jeerz",
+   "They'd like everybody to leave their town alone."
+  ],
+  [
+   "Prince Henry",
+   "",
+   "John's son. He turns up at the end."
+  ]
+ ],
+ "checked": "The words of the play were compared with the first complete printing of 1623. The meanings in the notes have not all been compared with another edition, so some may be wrong."
+}
