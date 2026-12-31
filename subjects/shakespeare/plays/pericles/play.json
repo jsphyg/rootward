@@ -1,0 +1,279 @@
+{
+ "title": "Pericles",
+ "slug": "pericles",
+ "src": "pericles",
+ "sp": [
+  [
+   "1.P",
+   0,
+   "Gower"
+  ],
+  [
+   "1.1",
+   14,
+   "Pericles"
+  ],
+  [
+   "1.1",
+   27,
+   "Antiochus"
+  ],
+  [
+   "2.P",
+   4,
+   "Gower"
+  ],
+  [
+   "3.P",
+   4,
+   "Gower"
+  ],
+  [
+   "3.1",
+   3,
+   "Pericles"
+  ],
+  [
+   "3.2",
+   35,
+   "Cerimon"
+  ],
+  [
+   "4.2",
+   44,
+   "Bawd"
+  ],
+  [
+   "4.4",
+   4,
+   "Gower"
+  ],
+  [
+   "4.6",
+   22,
+   "Bawd"
+  ]
+ ],
+ "fix": [
+  [
+   "2.1",
+   47,
+   7,
+   "Twixt me and death",
+   "’Twixt me and death"
+  ]
+ ],
+ "show": {},
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.P": "A dead poet tells you a story",
+  "1.1": "The riddle",
+  "1.2": "The man who told him off",
+  "1.3": "A murderer who's too late",
+  "1.4": "Ships full of bread",
+  "2.P": "A letter, and a shipwreck",
+  "2.1": "Three fishermen",
+  "2.2": "Six shields",
+  "2.3": "Nobody can eat",
+  "2.4": "A kingdom without a king",
+  "2.5": "The angriest happy father in the world",
+  "3.P": "A wedding, and a cat",
+  "3.1": "Born in a storm",
+  "3.2": "The chest on the beach",
+  "3.3": "Will you look after my baby?",
+  "3.4": "The letter in the chest",
+  "4.P": "Fourteen years later",
+  "4.1": "A basket of flowers",
+  "4.2": "Sold",
+  "4.3": "She did it for their daughter",
+  "4.4": "A tomb with nobody in it",
+  "4.5": "Two men who want to go to church",
+  "4.6": "The girl who said no",
+  "5.P": "The same harbor",
+  "5.1": "Marina",
+  "5.2": "Nearly the end",
+  "5.3": "The sea gives everything back"
+ },
+ "pitch": "This is a fairy tale, with ships in it. A prince solves a riddle, and it's so terrible that he has to run away. He gets shipwrecked, and he wins a princess, and then he loses her in a storm, on the night that their baby's born. It jumps over fourteen years, and it stops in six different places, and an old poet keeps coming out to tell you where you are. It isn't all by Shakespeare. Nearly everybody thinks that another man, probably George Wilkins, wrote most of the first two acts. They're a bit clumsy, so don't give up. Act three starts in the middle of a storm, and it's suddenly wonderful. And there's a scene in act five, with a father and a girl, that's one of the best things that he ever wrote. Some of it's set in a brothel, so it isn't one for small children.",
+ "ask": "If you'd lost everything, would you dare to hope?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "a missing apostrophe in “’Twixt me and death” (2.1)"
+ ],
+ "words": [
+  [
+   "bawd",
+   "a woman who runs a brothel"
+  ],
+  [
+   "pandar",
+   "a man who runs one"
+  ],
+  [
+   "straight, presently",
+   "right away"
+  ],
+  [
+   "physic",
+   "medicine"
+  ],
+  [
+   "fair",
+   "beautiful"
+  ],
+  [
+   "still",
+   "always"
+  ],
+  [
+   "livery",
+   "a uniform"
+  ],
+  [
+   "tempest",
+   "a storm"
+  ],
+  [
+   "resolve",
+   "tell, or explain"
+  ],
+  [
+   "crave",
+   "ask for"
+  ],
+  [
+   "goodly",
+   "fine, or lovely"
+  ],
+  [
+   "hie",
+   "hurry"
+  ],
+  [
+   "woe",
+   "sadness"
+  ],
+  [
+   "maid",
+   "a girl who isn't married"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "prithee",
+   "please"
+  ]
+ ],
+ "who": [
+  [
+   "Gower",
+   "GOW-er",
+   "An old poet, back from the dead. He tells the story."
+  ],
+  [
+   "Pericles",
+   "PERRY-kleez",
+   "The Prince of Tyre. He's kind, and he's very unlucky."
+  ],
+  [
+   "Antiochus",
+   "an-TIE-oh-kus",
+   "The king of Antioch. He's got a horrible secret."
+  ],
+  [
+   "His daughter",
+   "",
+   "She hasn't got a name."
+  ],
+  [
+   "Thaliard",
+   "THAL-yard",
+   "He's been told to kill Pericles."
+  ],
+  [
+   "Helicanus and Escanes",
+   "hel-ih-KAY-nus, ESS-ka-neez",
+   "They look after Tyre while Pericles is away."
+  ],
+  [
+   "Cleon",
+   "KLEE-on",
+   "The governor of Tarsus. He's weak."
+  ],
+  [
+   "Dionyza",
+   "die-oh-NIE-za",
+   "His wife. She isn't."
+  ],
+  [
+   "Three fishermen",
+   "",
+   "They find Pericles on the beach."
+  ],
+  [
+   "King Simonides",
+   "sigh-MON-ih-deez",
+   "A good king, who likes a joke."
+  ],
+  [
+   "Thaisa",
+   "thay-EE-sa",
+   "His daughter. She marries Pericles."
+  ],
+  [
+   "Lychorida",
+   "lie-KOR-ih-da",
+   "Marina's nurse."
+  ],
+  [
+   "Marina",
+   "ma-REE-na",
+   "Pericles and Thaisa's daughter. She was born at sea."
+  ],
+  [
+   "Cerimon",
+   "SERRY-mon",
+   "A lord in Ephesus who's a wonderful doctor."
+  ],
+  [
+   "Philemon",
+   "",
+   "He helps Cerimon."
+  ],
+  [
+   "Leonine",
+   "",
+   "He's been told to kill Marina."
+  ],
+  [
+   "Three pirates",
+   "",
+   "They come at just the right time, or the wrong one."
+  ],
+  [
+   "The Pandar and the Bawd",
+   "",
+   "A man and his wife. They run a brothel."
+  ],
+  [
+   "Boult",
+   "BOLT",
+   "Their servant."
+  ],
+  [
+   "Lysimachus",
+   "lie-SIM-a-kus",
+   "The governor of Mytilene (mit-ih-LEE-nee)."
+  ],
+  [
+   "Diana",
+   "",
+   "The goddess of the moon."
+  ]
+ ],
+ "checked": "This play isn't in the big 1623 book of Shakespeare's plays, so its words couldn't be compared with that printing, the way that the other plays' words were. It comes from a cheap copy from 1609, that's full of mistakes, and a few lines in it don't make sense to anybody. The notes say so when that happens. The meanings in the notes have not all been compared with another edition, so some may be wrong."
+}
