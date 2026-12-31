@@ -1,0 +1,396 @@
+{
+ "title": "Henry VI, Part 3",
+ "slug": "henry-vi-part-iii",
+ "src": "henry-vi-part-iii",
+ "sp": [
+  [
+   "1.2",
+   21,
+   "York"
+  ],
+  [
+   "1.4",
+   3,
+   "York"
+  ],
+  [
+   "2.1",
+   8,
+   "Richard"
+  ],
+  [
+   "4.2",
+   3,
+   "Warwick"
+  ]
+ ],
+ "fix": [
+  [
+   "1.1",
+   107,
+   0,
+   "Prince of Whales",
+   "Prince of Wales"
+  ],
+  [
+   "1.1",
+   29,
+   5,
+   "and kneel for grace",
+   "And kneel for grace"
+  ],
+  [
+   "1.2",
+   9,
+   0,
+   "Mine boy?",
+   "Mine, boy?"
+  ],
+  [
+   "1.2",
+   18,
+   10,
+   "do we finger thus",
+   "do we linger thus"
+  ],
+  [
+   "1.3",
+   11,
+   0,
+   "Had thy brethren",
+   "Had I thy brethren"
+  ],
+  [
+   "1.4",
+   18,
+   0,
+   "stay; lets hear",
+   "stay; let’s hear"
+  ],
+  [
+   "5.2",
+   2,
+   17,
+   "who durst mine when",
+   "who durst smile when"
+  ],
+  [
+   "4.1",
+   26,
+   1,
+   "you give me leave",
+   "you shall give me leave"
+  ],
+  [
+   "2.1",
+   14,
+   7,
+   "revenge for me",
+   "revenge for me."
+  ],
+  [
+   "2.1",
+   20,
+   1,
+   "held three dearly",
+   "held thee dearly"
+  ],
+  [
+   "2.2",
+   0,
+   0,
+   "Prince of Whales",
+   "Prince of Wales"
+  ],
+  [
+   "2.3",
+   11,
+   5,
+   "if with they will",
+   "if with thy will"
+  ],
+  [
+   "2.6",
+   22,
+   3,
+   "two hour’s life",
+   "two hours’ life"
+  ],
+  [
+   "4.3",
+   21,
+   0,
+   "are thou here",
+   "art thou here"
+  ],
+  [
+   "5.4",
+   1,
+   24,
+   "but ruthless sea",
+   "but a ruthless sea"
+  ],
+  [
+   "5.6",
+   7,
+   2,
+   "An yet",
+   "And yet"
+  ]
+ ],
+ "show": {
+  "Gloucester": "Richard"
+ },
+ "names": [
+  "Everyone"
+ ],
+ "titles": {
+  "1.1": "York on the throne",
+  "1.2": "A promise with a hole in it",
+  "1.3": "The boy and the lion",
+  "1.4": "The paper crown",
+  "2.1": "Three suns",
+  "2.2": "Everybody shouts",
+  "2.3": "Warwick kills his horse",
+  "2.4": "Two sons, hunting",
+  "2.5": "The king on the molehill",
+  "2.6": "Clifford's candle",
+  "3.1": "Two gamekeepers",
+  "3.2": "The widow, and what Richard wants",
+  "3.3": "Three letters in France",
+  "4.1": "Nobody likes the wedding",
+  "4.2": "Warwick comes back",
+  "4.3": "A king in his nightgown",
+  "4.4": "The queen's baby",
+  "4.5": "A hunting trip",
+  "4.6": "Henry's free",
+  "4.7": "The keys of York",
+  "4.8": "The lion and the lamb",
+  "5.1": "Four armies and a rose",
+  "5.2": "The cedar tree",
+  "5.3": "The black cloud",
+  "5.4": "A ship in a storm",
+  "5.5": "The prince won't kneel",
+  "5.6": "In the Tower",
+  "5.7": "The kiss"
+ },
+ "pitch": "Two families want the same crown, and it goes back and forth between them till nearly everybody's dead. The crown changes heads so often that you'll want to count. There's a queen who fights better than the men do, and a king who sits on a little hill and wishes that he was a shepherd. And there's a boy called Richard, who starts out loving his father, and ends up as somebody else. It's the fastest and the most violent of the three Henry VI plays, and it runs straight into Richard III. Read Part 2 first if you can. Shakespeare may not have written all of it. Some experts think that he had a partner, maybe Christopher Marlowe, and they still argue about who wrote what.",
+ "ask": "When does Richard stop being anybody's brother?",
+ "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
+ "fixes": [
+  "“and kneel” and “Prince of Wales” (1.1, 2.2)",
+  "“Had I thy brethren here” (1.3)",
+  "“revenge for me” (2.1)",
+  "“you shall give me leave” (4.1)",
+  "“art thou here too” (4.3)",
+  "“And yet, for all his wings” (5.6)",
+  "Montgomery's lines in 4.7 and Somerville's in 5.1, which had other people's names on them"
+ ],
+ "words": [
+  [
+   "liege, sovereign",
+   "king"
+  ],
+  [
+   "usurp",
+   "steal a throne"
+  ],
+  [
+   "the diadem",
+   "the crown"
+  ],
+  [
+   "title",
+   "a claim, a right to something"
+  ],
+  [
+   "power, powers",
+   "an army"
+  ],
+  [
+   "puissant",
+   "strong"
+  ],
+  [
+   "foe, foeman",
+   "enemy"
+  ],
+  [
+   "straight, forthwith, presently",
+   "right away"
+  ],
+  [
+   "amain",
+   "at full speed"
+  ],
+  [
+   "belike",
+   "I suppose"
+  ],
+  [
+   "mean",
+   "low, not noble"
+  ],
+  [
+   "wot",
+   "know"
+  ],
+  [
+   "perjured",
+   "somebody who's broken an oath"
+  ],
+  [
+   "ere",
+   "before"
+  ],
+  [
+   "the field",
+   "the battlefield"
+  ]
+ ],
+ "who": [
+  [
+   "King Henry the Sixth",
+   "",
+   "He's gentle and religious, and he hates fighting. His family's called Lancaster."
+  ],
+  [
+   "Queen Margaret",
+   "",
+   "His French wife. She runs his army."
+  ],
+  [
+   "Prince Edward",
+   "",
+   "Their son. He's called Ned."
+  ],
+  [
+   "The Duke of York",
+   "",
+   "Richard. He says that he ought to be king."
+  ],
+  [
+   "Edward",
+   "",
+   "York's eldest son. He'll be King Edward the Fourth."
+  ],
+  [
+   "George, the Duke of Clarence",
+   "",
+   "York's next son. He can't stay on one side."
+  ],
+  [
+   "Richard, the Duke of Gloucester",
+   "GLOSS-ter",
+   "York's third son. He's clever, and he's got a crooked back."
+  ],
+  [
+   "The Earl of Rutland",
+   "",
+   "York's youngest boy in this play."
+  ],
+  [
+   "The Earl of Warwick",
+   "WOR-ick",
+   "The richest lord in England. People call him the kingmaker."
+  ],
+  [
+   "The Marquess of Montague",
+   "MON-ta-gyoo",
+   "Warwick's brother."
+  ],
+  [
+   "Lord Clifford",
+   "",
+   "He's on the king's side. York killed his father."
+  ],
+  [
+   "The Earls of Northumberland, Westmoreland and Oxford",
+   "",
+   "More lords on the king's side."
+  ],
+  [
+   "The Duke of Exeter",
+   "",
+   "He's on the king's side too, most of the time."
+  ],
+  [
+   "The Duke of Somerset",
+   "SUM-er-set",
+   "He changes sides with Clarence."
+  ],
+  [
+   "The Duke of Norfolk, Lord Hastings and Lord Stafford",
+   "",
+   "On York's side."
+  ],
+  [
+   "Lady Grey, later Queen Elizabeth",
+   "",
+   "A widow, with three children."
+  ],
+  [
+   "Lord Rivers",
+   "",
+   "Her brother."
+  ],
+  [
+   "King Lewis of France and Lady Bona",
+   "LOO-iss, BOH-na",
+   "The French king, and his sister."
+  ],
+  [
+   "Henry, Earl of Richmond",
+   "",
+   "A boy. He doesn't say anything, but watch him."
+  ],
+  [
+   "A son who's killed his father, and a father who's killed his son",
+   "",
+   "They haven't got names."
+  ]
+ ],
+ "who_fix": [
+  [
+   "4.7",
+   20,
+   "Montgomery"
+  ],
+  [
+   "4.7",
+   22,
+   "Montgomery"
+  ],
+  [
+   "4.7",
+   24,
+   "Montgomery"
+  ],
+  [
+   "4.7",
+   30,
+   "Montgomery"
+  ],
+  [
+   "4.7",
+   33,
+   "Montgomery"
+  ],
+  [
+   "5.1",
+   7,
+   "Somerville"
+  ],
+  [
+   "5.1",
+   9,
+   "Somerville"
+  ],
+  [
+   "5.1",
+   11,
+   "Somerville"
+  ]
+ ],
+ "checked": "The words of the play were compared with the 1623 printing. The meanings in the notes have not all been compared with another edition, so some may be wrong."
+}
