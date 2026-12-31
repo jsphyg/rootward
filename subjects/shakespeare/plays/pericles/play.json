@@ -99,9 +99,7 @@
  "pitch": "This is a fairy tale, with ships in it. A prince solves a riddle, and it's so terrible that he has to run away. He gets shipwrecked, and he wins a princess, and then he loses her in a storm, on the night that their baby's born. It jumps over fourteen years, and it stops in six different places, and an old poet keeps coming out to tell you where you are. It isn't all by Shakespeare. Nearly everybody thinks that another man, probably George Wilkins, wrote most of the first two acts. They're a bit clumsy, so don't give up. Act three starts in the middle of a storm, and it's suddenly wonderful. And there's a scene in act five, with a father and a girl, that's one of the best things that he ever wrote. Some of it's set in a brothel, so it isn't one for small children.",
  "ask": "If you'd lost everything, would you dare to hope?",
  "base": "It is based on the Globe text, edited by William George Clark and William Aldis Wright in the 1800s, with modern spelling.",
- "fixes": [
-  "a missing apostrophe in “’Twixt me and death” (2.1)"
- ],
+ "fixes": [],
  "words": [
   [
    "bawd",
@@ -275,5 +273,5 @@
    "The goddess of the moon."
   ]
  ],
- "checked": "This play isn't in the big 1623 book of Shakespeare's plays, so its words couldn't be compared with that printing, the way that the other plays' words were. It comes from a cheap copy from 1609, that's full of mistakes, and a few lines in it don't make sense to anybody. The notes say so when that happens. Many of the single old words were compared with a published Shakespeare glossary. The notes on jokes, whole lines and what’s going on were not compared with another edition, so some may be wrong."
+ "checked": "This play isn't in the big 1623 book of Shakespeare's plays, so its words couldn't be compared with that printing, the way that the other plays' words were. It comes from a cheap copy from 1609, that's full of mistakes, and a few lines in it don't make sense to anybody. The notes say so when that happens. One missing apostrophe was put back, in “’Twixt me and death” (2.1), and nothing else in the play was changed. Many of the single old words were compared with a published Shakespeare glossary. The notes on jokes, whole lines and what’s going on were not compared with another edition, so some may be wrong."
 }
