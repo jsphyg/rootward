@@ -34,14 +34,14 @@ def words(sec):
         if len(td)==1: rows.append(('',''.join(td[0].itertext())))
         elif td: rows.append((re.sub(r'\s+',' ',''.join(td[0].itertext())).strip(),''.join(td[1].itertext())))
     return rows
-SRC={}
+RENUM=C.get('renum',{});SRC={}
 def add(f,act):
     p=os.path.join(R,f)
     if not os.path.exists(p): return
     for sec in ET.parse(p).getroot().iter(X+'section'):
         ty=(sec.get(T) or '')
         if not re.search('scene|prologue|epilogue|chorus',ty): continue
-        i=sec.get('id') or '';m=re.search(r'scene-\d+-(\d+)$',i);SRC[f'{act}.'+(m[1] if m else 'E' if 'epilogue' in ty+i else 'P')]=words(sec)
+        i=sec.get('id') or '';m=re.search(r'scene-\d+-(\d+)$',i);k=f'{act}.'+(m[1] if m else 'E' if 'epilogue' in ty+i else 'P');SRC[RENUM.get(k,k)]=words(sec)
 add('prologue.xhtml',1)
 if os.path.exists(os.path.join(R,'induction.xhtml')):
     for sec in ET.parse(os.path.join(R,'induction.xhtml')).getroot().iter(X+'section'):

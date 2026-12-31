@@ -1,0 +1,892 @@
+== 4.1
+WHERE|a|The coast of Kent.
+WHO|Some pirates, and their prisoners. One of the prisoners is Suffolk, in disguise.
+WANT|The captain wants money for the prisoners. Suffolk wants to be let go.
+BEFORE|Suffolk was on his way to France. The spirit said that he'd die by water.
+@ 0-7
+> Drums. There's a fight at sea, and guns go off. A captain, a master, a master's mate, Walter Whitmore and others come in. They've got prisoners with them, and one of them's Suffolk.
+> Captain: The bright day, that tells all our secrets, and makes us sorry for things, has crept down into the arms of the sea. And now wolves are howling out loud, and waking up the tired horses that pull along the sad, tragic night. Their wings are sleepy, and slow, and drooping, and they're brushing dead men's graves, and breathing dirty, sickly darkness into the air out of their misty mouths. So bring out the soldiers from the ship that we caught. While our little ship's at anchor here in the Downs, they're going to settle their ransom on the sand, or else they'll stain this gray shore with their blood. Master, I'm giving you this prisoner for free. And you, his mate, make some money out of this one. The other one, Walter Whitmore, is your share.
+> First Gentleman: How much is my ransom, master? Tell me.
+> Master: A thousand crowns, or else you put your head on the block.
+> Mate: And you'll give just as much, or yours comes off.
+> Captain: What, do you think it's a lot to pay two thousand crowns, when you've got the name and the style of gentlemen? Cut both of the villains' throats. You're going to die. How can a tiny sum like that make up for the lives of the men that we lost in the fight!
+> First Gentleman: I'll pay it, sir. So don't kill me.
+> Second Gentleman: And so will I, and I'll write home for it right away.
+o|gaudy|Bright.
+o|blabbing|Telling secrets. In the daylight, people can see what you've done.
+o|remorseful|Sorry.
+o|bosom|Arms, heart.
+p|the jades|Tired old horses. Night's got a carriage, and it's pulled through the sky.
+o|melancholy|Sad.
+o|flagging|Drooping.
+o|Clip|Brush against.
+o|contagious|Full of disease.
+o|prize|Ship that they've captured.
+o|pinnace|Small, light ship.
+b|the Downs|A place off the coast of Kent, where ships could wait safely.
+o|discolour’d|Dirty-colored.
+o|make boot|Make money.
+o|crowns|Gold coins.
+o|port|Style.
+o|counterpoised|Balanced.
+o|petty|Tiny.
+j|The lives of those which we have lost|He sounds like a pirate, and he sounds like a poet. He's a businessman too. He's giving out prisoners like cakes.
+o|straight|Right away.
+?|Are they really pirates?|Suffolk calls them that. They're Englishmen, with a ship, who catch other ships. They talk about the country as if they cared about it more than he does. I believe them.
+@ 8-18
+> Whitmore: I lost my eye when we were climbing onto the ship. (To Suffolk.) So you're going to die, to pay me back for it. And so would these two, if I had my way.
+> Captain: Don't be in such a hurry. Take a ransom, and let him live.
+> Suffolk: Look at my badge of Saint George. I'm a gentleman. Fix my price at whatever you like, and you'll get it.
+> Whitmore: And so am I. My name's Walter Whitmore. What's this! Why did you jump? What, are you afraid of death?
+> Suffolk: I'm afraid of your name. There's death in the sound of it. A fortune-teller worked out my stars, and told me that I'd die by water. But don't let that make you bloodthirsty. Your name's Gaultier, if you say it right.
+> Whitmore: Gaultier or Walter, I don't care which it is. Nobody's ever put a smear of shame on our name, but we've wiped off the stain with our sword. So if I ever sell my revenge, like a shopkeeper, let them break my sword, and tear up my coat of arms, and spoil it, and tell the whole world that I'm a coward!
+> Suffolk: Wait, Whitmore. Your prisoner's a prince. I'm the Duke of Suffolk, William de la Pole.
+> Whitmore: The Duke of Suffolk, all wrapped up in rags!
+> Suffolk: Yes, but these rags aren't any part of the duke. Jove went about in disguise sometimes, so why shouldn't I?
+> Captain: But nobody ever killed Jove, and somebody's going to kill you.
+> Suffolk: You nobody, you low peasant, King Henry's blood, the honorable blood of Lancaster, mustn't be spilled by a worn-out stable boy like you. Haven't you kissed your hand to me, and held my stirrup? Didn't you walk along beside my mule, with your hat off, and think that you were lucky when I nodded? How often have you served me with my cup, and eaten off my plate, and knelt at the table, when I've been having dinner with Queen Margaret? Remember that, and let it take you down a bit. Yes, and calm down this pride of yours, that ought never to have been born. Remember how you stood in our waiting room, waiting respectfully for me to come out! This hand of mine's written letters for you, so it ought to put a spell on that wild tongue.
+o|laying the prize aboard|Getting onto the ship that they caught.
+o|rash|Hasty.
+b|my George|A badge with Saint George on it. It meant that he was a Knight of the Garter, like the lords in the last play.
+o|Rate me|Price me.
+o|start’st|Jump.
+o|affright|Scare.
+j|Thy name affrights me|"Walter" was said just like "water", without the L. "By water he'll die." It's not the sea. It's the man standing in front of him.
+o|cunning man|Fortune-teller.
+o|calculate my birth|Work out my stars.
+j|Gaultier|It's the French for Walter. He's trying to talk his way out by correcting his pronunciation.
+o|rightly sounded|Pronounced properly.
+o|base|Low.
+o|blur|Smear.
+o|merchant-like|Like a shopkeeper.
+o|arms|Coat of arms.
+o|defaced|Spoiled.
+o|proclaim’d|Called in public.
+o|Stay|Wait.
+o|muffled up|Wrapped.
+b|Jove|The king of the Roman gods. He was always dressing up as something, mostly to chase women.
+o|Obscure|Unknown.
+o|swain|Peasant.
+o|jaded groom|Worn-out stable boy.
+b|foot-cloth mule|Rich men rode on mules with a long, fancy cloth over them.
+o|plodded|Walked.
+o|trencher|Wooden plate.
+o|board|Table.
+o|crest-fall’n|Ashamed.
+o|allay|Calm down.
+o|abortive|Badly born.
+o|voiding lobby|Waiting room.
+o|duly|Properly.
+o|writ in thy behalf|Written letters for you.
+o|charm|Put a spell on.
+?|Is it fair, for a prophecy?|It's a cheat, and it's a lovely one. All this time you've been waiting for him to drown. And a man with one eye says, "My name's Walter."
+?|Why does he tell them who he is?|He can't help it. He was quite safe. The captain wanted a ransom, and he'd have got one. But he thinks that if they know that he's the Duke of Suffolk, they'll fall on their knees. People always have. It's the stupidest thing that he could say, and it kills him.
+@ 19-26:15
+> Whitmore: Tell me, captain, shall I stab this lost fellow?
+> Captain: First let my words stab him, the way that he's stabbed me.
+> Suffolk: You low slave, your words are blunt, and so are you.
+> Captain: Take him away, and chop his head off, on the side of our longboat.
+> Suffolk: You don't dare to. You'd lose your own.
+> Captain: Yes, I do, Pole.
+> Suffolk: Pole!
+> Captain: Pool! Sir Pool! My lord! Yes, a gutter, a puddle, a drain! Your filth and your dirt muddy the silver spring that England drinks from. I'm going to dam up that wide mouth of yours now, for swallowing the kingdom's treasure. Your lips kissed the queen, and now they'll sweep the ground. You smiled when good Duke Humphrey died, and you'll be grinning at the wind, that can't feel anything, for no reason at all, and it'll hiss back at you, because it hates you. And I hope that you get married to the hags in hell, because you dared to marry a great king to the daughter of a worthless one, who's got no people, or money, or crown. You've got big by devilish cleverness, and like that greedy Sulla, you've stuffed yourself with lumps of your own mother's bleeding heart.
+o|forlorn|Lost.
+o|blunt|Not sharp. And rude.
+o|Convey|Take.
+o|long-boat|The big rowing boat that a ship carried.
+j|Pool! Sir Pool! lord|His name's Pole, and they said it "pool". So the captain makes it a dirty pool of water. That's water again.
+o|kennel|Gutter.
+o|sink|Drain.
+o|yawning|Wide open.
+o|For swallowing|To stop it swallowing.
+o|in vain|For nothing.
+o|senseless|That can't feel.
+o|in contempt|To show that it despises you.
+o|hags|Ugly old witches.
+o|affy|Engage to be married.
+o|diadem|Crown.
+o|policy|Cleverness.
+b|ambitious Sylla|Sulla was a Roman who marched on his own city, and had thousands of people murdered.
+o|overgorged|Stuffed too full.
+o|gobbets|Lumps.
+p|thy mother’s bleeding heart|His mother's England.
+@ 26:16-28:*
+> Captain: You sold Anjou and Maine to France. The false, rebelling Normans are too proud to call us their lords, because of you, and Picardy's killed its governors, and taken our forts by surprise, and sent the ragged soldiers home wounded. Princely Warwick, and all the Nevils, who've never pulled out their terrible swords for nothing, hate you, and they're getting ready to fight. And now the house of York, that was pushed away from the crown by the shameful murder of an innocent king, and by high, proud, creeping cruelty, is burning for revenge. Their flags are full of hope, and they've got our half-hidden sun on them, trying hard to shine, and underneath it says, in Latin, "In spite of the clouds." The common people here in Kent are up in arms. And to finish, shame and poverty have crept into our king's palace, and it's all because of you. Go on! Take him away.
+> Suffolk: Oh, I wish that I was a god, so that I could shoot thunder at these worthless, crawling, miserable slaves! Small things make low men proud. This villain here's the captain of one little boat, and he makes bigger threats than Bargulus, the strong pirate from Illyria. Drones don't suck eagles' blood. They only rob beehives. It's impossible for me to be killed by a low servant like you. Your words make me angry. They don't make me sorry. I'm going to France with a message from the queen. I'm ordering you to take me safely across the Channel.
+> Captain: Walter...
+o|revolting|Rebelling.
+o|thorough|Through.
+o|Disdain|Are too proud.
+o|surprised our forts|Captured our forts suddenly.
+o|encroaching|Creeping forward.
+o|colours|Flags.
+b|half-faced sun|Edward the Third had a badge with the sun coming out of the clouds. York's using it.
+b|Invitis nubibus|"In spite of the clouds," in Latin. The sun's going to come out anyway.
+o|reproach and beggary|Shame and being poor.
+o|paltry|Worthless.
+o|servile|Slavish.
+o|abject drudges|Miserable slaves.
+b|Bargulus|A famous pirate, a long time ago. Shakespeare would've read about him at school.
+p|Drones|Male bees, who don't do any work. He thinks that he's an eagle.
+o|vassal|Servant.
+o|remorse|Being sorry.
+o|of message|With a message.
+o|charge|Order.
+o|waft|Carry across the water.
+?|How does a pirate know all this?|I don't think that he would, really. But he's more than a pirate. He's saying what the whole country thinks, and he's got the list by heart: France, Gloucester, the queen, the money. He's like the crowd at the door in Act 3, only this time Suffolk hasn't got the queen to beg for him.
+@ 29-39
+> Whitmore: Come on, Suffolk, I've got to take you across to your death.
+> Suffolk: "Cold fear's taking hold of my arms and legs." It's you that I'm afraid of.
+> Whitmore: You'll have a reason to be afraid before I've finished with you. What, are you scared now? Will you bend down now?
+> First Gentleman: My kind lord, beg him. Talk to him nicely.
+> Suffolk: Suffolk's royal tongue is stern, and rough. It's used to giving orders. Nobody's taught it to beg for favors. God forbid that we should honor men like these by asking humbly. No, let my head go down on the block before these knees bend to anybody, except God in heaven, and my king. I'd sooner have my head dancing on top of a bloody pole than stand with my hat off to a common servant. If you're really noble, you're free from fear. I can stand more than you dare to do.
+> Captain: Drag him away, and don't let him talk any more.
+> Suffolk: Come on, soldiers. Show me how cruel you can be, so that nobody will ever forget this death of mine! Great men are often killed by dirty beggars. A Roman gladiator and a bandit murdered sweet Cicero. Brutus, the bastard, stabbed Julius Caesar. Wild men on an island killed Pompey the Great. And Suffolk's being killed by pirates. (Whitmore and the others go, with Suffolk.)
+> Captain: And as for these men, whose ransom we've fixed, we want one of them to go. So you come with us, and let him go. (Everybody goes but the First Gentleman.)
+> Whitmore comes back with Suffolk's body.
+> Whitmore: Leave his head and his lifeless body lying there, till the queen, his mistress, buries it. (He goes.)
+> First Gentleman: Oh, what a savage, bloody sight! I'll carry his body to the king. If he doesn't get revenge for it, his friends will. And so will the queen. He was dear to her when he was alive. (He goes, with the body.)
+b|Gelidus timor occupat artus|"Cold fear's got hold of my arms and legs." It's Latin. He's terrified, and he's still showing off.
+o|daunted|Scared.
+o|stoop|Bend.
+o|entreat|Beg.
+o|speak him fair|Talk to him nicely.
+o|imperial|Royal.
+o|stern|Hard.
+o|plead|Beg.
+o|suit|Asking.
+o|Save|Except.
+p|dance upon a bloody pole|They used to stick traitors' heads on poles. He'd rather have that than take his hat off.
+o|uncover’d|With my hat off.
+o|vulgar|Common.
+o|exempt|Free.
+o|execute|Do.
+o|Hale|Drag.
+o|bezonians|Beggars.
+o|sworder|Gladiator.
+o|banditto|Bandit.
+b|sweet Tully|Cicero, the great Roman speaker.
+b|Brutus’ bastard hand|Some people said that Brutus was Caesar's own son.
+j|and Suffolk dies by pirates|He's putting himself on the list with Caesar. It's his last speech, and he's giving himself a good review.
+o|barbarous|Savage.
+o|spectacle|Sight.
+o|held him dear|Loved him.
+?|Is he brave?|In the end, yes. He won't beg. He could've, and it might have worked. I don't like him, and I can't quite despise him. Lots of people in this play die badly, and he dies exactly the way he's always been.
+EXPLAIN|Some pirates have captured Suffolk's ship. He's in disguise, and they'd have let him go for money. But he can't resist telling them who he is. One of them's called Walter, which sounded like "water", and he remembers what the spirit said. He won't beg, and they cut off his head.
+== 4.2
+WHERE|a|Blackheath.
+WHO|Jack Cade, and a crowd of workmen from Kent. Then Sir Humphrey Stafford and his brother, with the king's soldiers.
+WANT|Cade wants to be king, and he's got a list of changes.
+BEFORE|York's hired Cade to stir up trouble, and pretend to be a Mortimer.
+@ 0-16
+> George Bevis and John Holland come in.
+> Bevis: Come on, get yourself a sword, even if it's only made of a strip of wood. They've been up for two days.
+> Holland: Then they've got all the more need to go to sleep now.
+> Bevis: I'm telling you, Jack Cade, the cloth maker, is going to dress the country up new, and turn it, and put a new surface on it.
+> Holland: It needs it, because it's worn right through. Well, I say that it's never been a cheerful world in England since gentlemen came in.
+> Bevis: Oh, what miserable times! Nobody cares how good a man is, if he works with his hands.
+> Holland: The nobles think that they're too good to wear a leather apron.
+> Bevis: No, and it's worse than that. The king's council aren't good workmen.
+> Holland: True. And yet they say, "Work hard at your job." That's as good as saying, let the rulers be working men. So we ought to be rulers.
+> Bevis: You've got it. There's no better sign of a fine mind than a hard hand.
+> Holland: I can see them! I can see them! There's Best's son, the leather maker from Wingham...
+> Bevis: We'll give him our enemies' skins, to make dog leather out of.
+> Holland: And Dick the butcher...
+> Bevis: Then sin's knocked down like an ox, and wickedness has its throat cut like a calf.
+> Holland: And Smith the weaver...
+> Bevis: So their thread of life's all spun.
+> Holland: Come on, come on, let's join in with them.
+o|lath|Thin strip of wood.
+j|They have the more need to sleep now|"They've been up for two days" means that they've been rebelling. He thinks that they must be tired.
+o|clothier|Cloth maker.
+p|to dress the commonwealth, and turn it|When a coat was worn out, you turned the cloth over, and brushed it up, and it was as good as new. He's going to do that to England.
+o|nap|Soft surface on cloth.
+o|threadbare|Worn thin.
+o|came up|Came into fashion.
+o|regarded|Respected.
+o|handicrafts-men|People who make things with their hands.
+o|think scorn|Think it beneath them.
+o|leather aprons|What workmen wore.
+o|vocation|Job. It's from the church's teaching.
+o|magistrates|Rulers.
+j|therefore should we be magistrates|Everybody's got to work. Rulers ought to work. So workers ought to be rulers. It isn't a bad argument, really. It's only that he's got it back to front.
+o|brave|Fine.
+o|tanner|Somebody who makes leather.
+b|dog’s-leather|Cheap leather, for gloves.
+o|iniquity|Wickedness.
+o|Argo|He means "ergo", which is Latin for "so".
+j|thread of life is spun|He's a weaver, so he'd know about thread. In the old stories, when your thread was spun, you died.
+?|Who are these two?|They're a couple of workmen, and they aren't very excited about it. They're just going along. They might be the actors' own names. People think that somebody forgot to change them.
+@ 17-37
+> Drums. Cade, Dick the butcher, Smith the weaver and a sawyer come in, with a huge crowd.
+> Cade: We, John Cade, called after our father, or the man they say was our father...
+> Dick: (to himself) Or after stealing a barrel of herrings, more like.
+> Cade: Because our enemies are going to fall down in front of us, and we've been given a spirit for putting down kings and princes... Tell them to be quiet.
+> Dick: Quiet!
+> Cade: My father was a Mortimer...
+> Dick: (to himself) He was an honest man, and a good bricklayer.
+> Cade: My mother was a Plantagenet...
+> Dick: (to himself) I knew her well. She was a midwife.
+> Cade: My wife comes from the Lacy family...
+> Dick: (to himself) That's right, she was a peddler's daughter, and she sold a lot of laces.
+> Smith: (to himself) But lately she can't go about with her fur-covered pack, so she takes in washing here at home.
+> Cade: So I come from an honorable house.
+> Dick: (to himself) Yes, honestly, a field's honorable, and that's where he was born, under a hedge. His father never had a house, except for the lockup.
+> Cade: I'm brave.
+> Smith: (to himself) He's got to be. You've got to be brave to beg.
+> Cade: I can stand a lot of pain.
+> Dick: (to himself) There's no question about that. I've seen him whipped three market days in a row.
+> Cade: I'm not afraid of a sword or of fire.
+> Smith: (to himself) He doesn't need to be afraid of a sword. Nothing could get through that coat.
+> Dick: (to himself) But I think that he ought to be afraid of fire. They burned his hand for stealing sheep.
+o|termed of|Named after.
+o|supposed|So-called.
+o|cade|Barrel.
+j|of stealing a cade of herrings|Cade's making a grand speech, and Dick's right behind him, muttering. He's his friend, too.
+j|My father was a Mortimer|He's doing what York told him to do.
+j|a good bricklayer|A Mortimer sounds like "mortar", the stuff between the bricks.
+b|a Plantagenet|It's the family name of the kings.
+o|midwife|Woman who helps babies get born.
+o|descended of|From the family of.
+j|sold many laces|Lacy was a noble family. Laces were for tying up your clothes.
+o|peddler|Somebody who sells things door to door.
+o|bucks|Dirty clothes.
+j|the field is honourable|A "field" was the background on a coat of arms. He means a real one, with mud.
+o|cage|Lockup.
+o|Valiant|Brave.
+o|A’ must needs|He's got to be.
+o|of proof|Too strong for a sword to get through. It's his only coat, and it's stiff with dirt.
+o|burnt i’ the hand|Marked with a hot iron. They did that to thieves.
+?|Are his own men laughing at him?|Yes, and they're following him too. They know quite well that he's not a Mortimer. I don't think that they care. Nobody's ever asked them what they wanted before. If the man who asks them's a sheep thief, well, at least he asked.
+@ 38-42
+> Cade: So be brave, because your captain's brave, and he swears that he'll change things. In England you're going to get seven halfpenny loaves for a penny. The three-ring beer mug will have ten rings on it, and I'll make it a crime to drink weak beer. The whole kingdom will belong to everybody, and my horse will eat grass in the middle of Cheapside. And when I'm king, and I'm going to be king...
+> All: God save your majesty!
+> Cade: Thank you, good people. There won't be any money. Everybody will eat and drink on my bill. And I'll dress them all in the same clothes, so that they get on like brothers, and worship me as their lord.
+> Dick: The first thing that we'll do is, let's kill all the lawyers.
+> Cade: Yes, I'm going to do that. Isn't it a sad thing, that they make the skin of an innocent lamb into paper? And that when somebody's scribbled on the paper, it can ruin a man? Some people say that it's the bee that stings. But I say that it's the bee's wax. I only ever put my seal on one thing, and I've never belonged to myself since. What's this! Who's there?
+o|reformation|Changing things for the better.
+j|seven halfpenny loaves sold for a penny|You usually got two. Bread cost far too much, and this is the first thing that he thinks of. It's funny, and it's hungry.
+b|three-hooped pot|A wooden beer mug had three rings around it. Ten rings is a much bigger beer for the same money.
+o|felony|Serious crime.
+o|small beer|Weak, watery beer.
+o|in common|Shared by everybody.
+b|Cheapside|The main shopping street in London, with all the goldsmiths. He's going to have grass on it.
+o|palfrey|Riding horse.
+o|on my score|On my bill.
+o|apparel|Dress.
+o|livery|Uniform.
+j|like brothers and worship me their lord|He gets rid of all the lords in one breath, and he's put himself back in the next.
+j|let’s kill all the lawyers|It's one of the most famous lines in Shakespeare. Lawyers have it on mugs. Remember who's saying it. He's a butcher.
+o|lamentable|Sad.
+o|parchment|Paper made out of sheepskin.
+o|scribbled o’er|Written all over.
+o|undo|Ruin.
+j|I did but seal once to a thing|He signed something, and it ruined him. He didn't know what it said. It's a joke, and it's the truest thing in the scene.
+?|Does Shakespeare agree with him?|No. He went to lawyers all the time, and he wrote this for a crowd with a lot of law students in it. They'd have roared. Dick isn't saying it because lawyers are bad. He's saying it because if you want to do whatever you like, they're in the way.
+?|What have they got against writing?|If you couldn't read, writing was what other people did to you. It took away your field, or your freedom. Somebody read it out, and you put a cross at the bottom. So it isn't as mad as it sounds. And then look at what they do with it.
+@ 43-57
+> Some people come in, bringing the clerk of Chatham.
+> Smith: It's the clerk of Chatham. He can read and write, and do sums.
+> Cade: Oh, that's monstrous!
+> Smith: We caught him setting the boys' handwriting lessons.
+> Cade: Here's a villain!
+> Smith: He's got a book in his pocket with red letters in it.
+> Cade: No, then he's a magician!
+> Dick: Yes, he can write contracts, and he can do lawyers' handwriting.
+> Cade: I'm sorry about it. He's a decent-looking man, on my honor. He won't die, unless I find him guilty. Come here, fellow, I've got to question you. What's your name?
+> Clerk: Emmanuel.
+> Dick: They always write that at the top of letters. It's going to go badly for you.
+> Cade: Leave it to me. Do you usually write your name? Or have you got a mark of your own, like an honest, straightforward man?
+> Clerk: Sir, thank God, I was so well brought up that I can write my name.
+> All: He's confessed! Take him away! He's a villain and a traitor.
+> Cade: Take him away, I say! Hang him, with his pen and his inkpot around his neck. (Somebody takes the clerk out.)
+o|clerk|Teacher, or a man who works in the church.
+o|cast accompt|Do sums.
+o|setting of boys’ copies|Writing out things for boys to copy.
+b|red letters|Books had red letters for the holy days. He thinks that it's a book of spells.
+o|conjurer|Magician.
+o|obligations|Legal contracts.
+o|court-hand|The special handwriting that lawyers used.
+o|proper|Good-looking.
+o|hither|Here.
+o|sirrah|What you called a servant.
+o|examine|Question.
+b|Emmanuel|It means "God with us." People wrote it at the top of letters, for luck.
+o|use to|Usually.
+o|Let me alone|Leave it to me.
+j|like an honest plain-dealing man|If you can't write, you're honest.
+j|He hath confessed|He's said, quite proudly, that he can write his name.
+o|pen and ink-horn|Pen and inkpot.
+?|Is this funny?|It's very funny, right up to the end, and then they hang him. Nobody's changed the tone. The jokes go on, and there's a man outside with an inkpot around his neck. I think that's what Shakespeare's after. You laughed, and look what you were laughing at.
+@ 58-71
+> Michael comes in.
+> Michael: Where's our general?
+> Cade: Here I am, you particular fellow.
+> Michael: Run, run, run! Sir Humphrey Stafford and his brother are close by, with the king's army.
+> Cade: Stand still, villain, stand still, or I'll knock you down. We'll fight him with a man who's as good as he is. He's only a knight, isn't he?
+> Michael: That's all.
+> Cade: To be equal to him, I'll make myself a knight right now. (He kneels down.) Get up, Sir John Mortimer. (He gets up.) Now let me at him!
+> Sir Humphrey Stafford and his brother come in, with a drum and soldiers.
+> Stafford: You rebel peasants, the filth and scum of Kent, you're all going to be hanged. Put your weapons down. Go home to your cottages, and leave this servant. The king will forgive you, if you turn back.
+> Brother: But he'll be angry, and furious, and ready to spill blood, if you go on. So give in, or die.
+> Cade: I don't care about these slaves in their silk coats. It's you, good people, that I'm talking to. I hope to be your king, some day, because I'm the rightful heir to the crown.
+> Stafford: You villain, your father was a plasterer. And you're a cloth cutter yourself, aren't you?
+> Cade: And Adam was a gardener.
+> Brother: So what?
+o|particular|Special. He's trying out a long word.
+o|hard by|Close by.
+o|fell|Knock.
+o|encountered|Met in battle.
+o|presently|Right now.
+j|I will make myself a knight|You needed a king for that. He kneels down in front of himself, and gets up again.
+o|hinds|Peasants.
+o|groom|Servant.
+o|revolt|Turn back.
+o|wrathful|Angry.
+o|inclined|Ready.
+o|yield|Give up.
+o|pass not|Don't care.
+o|silken-coated|Dressed in silk.
+o|shearman|Somebody who trims cloth.
+j|And Adam was a gardener|Adam was the first man, and everybody comes from him. So nobody's any better than anybody else. There was an old rhyme about it that rebels used to sing.
+@ 72-82
+> Cade: Well, here's what. Edmund Mortimer, Earl of March, married the Duke of Clarence's daughter, didn't he?
+> Stafford: Yes, sir.
+> Cade: He had two children by her, twins.
+> Brother: That isn't true.
+> Cade: Yes, that's the question. But I say it's true. They gave the older one to a nurse to look after, and a beggar woman stole him away. He didn't know what family he'd been born in, and when he grew up he turned into a bricklayer. I'm his son. Say that I'm not, if you can.
+> Dick: No, it's all too true, so he's going to be king.
+> Smith: Sir, he made a chimney in my father's house, and the bricks are still alive today to prove it. So don't say that it isn't true.
+> Stafford: And will you believe what this low slave says? He doesn't know what he's talking about.
+> All: Yes, we will. So go away.
+> Brother: Jack Cade, the Duke of York's taught you this.
+> Cade: (to himself) He's lying, because I made it up myself. (Out loud.) Go on, fellow, tell the king from me that I don't mind if he goes on being king, for the sake of his father, Henry the Fifth. In his time boys played marbles for French coins. But I'm going to be protector over him.
+b|Edmund Mortimer, Earl of March|It's the family tree that York did in his garden. Cade's learned it, and he's added a bit.
+o|put to nurse|Given to a nurse.
+o|parentage|Parents.
+o|came to age|Grew up.
+j|the bricks are alive at this day to testify|There's a chimney. So it must be true.
+o|credit|Believe.
+o|drudge|Slave.
+j|for I invented it myself|It's one of the best jokes in the play, and it's got a nasty edge. York did teach him. Cade's starting to believe his own story.
+o|Go to|Come on.
+b|span-counter|A boys' game, a bit like marbles. In Henry's day, he says, England had so much French money that children played with it.
+@ 83-92
+> Dick: And another thing, we'll have Lord Say's head, for selling the dukedom of Maine.
+> Cade: And there's a good reason for that. It's left England maimed, and it'd have to walk with a stick, if it wasn't for my strength holding it up. Fellow kings, I'm telling you that this Lord Say has castrated the country, and made it a eunuch. And more than that, he can speak French, so he's a traitor.
+> Stafford: Oh, what gross, miserable ignorance!
+> Cade: No, answer me, if you can. The French are our enemies. Come on, then, I'm only asking you this. If a man speaks with an enemy's tongue, can he be a good adviser, or not?
+> All: No, no, so we'll have his head.
+> Brother: Well, we can see that nice words don't work. Attack them with the king's army.
+> Stafford: Messenger, off you go, and tell every town that anybody who's up in arms with Cade's a traitor. And the ones who run away before the battle's over will be hanged outside their own front doors, where their wives and children can see them, as an example. And you who are the king's friends, follow me. (The two Staffords and their soldiers go.)
+> Cade: And you who love the people, follow me. Now show that you're men. This is for freedom. We won't leave one lord, or one gentleman. Don't let anybody off, except people who've got patched-up shoes on. They're careful, honest men, and they'd take our side if they dared to.
+> Dick: They're all in order, and marching toward us.
+> Cade: But we're in order when we're the most out of order. Come on, march forward. (They go.)
+b|Lord Say|He was the king's treasurer. They think that he helped to sell France.
+j|is England mained|Maine, and maimed, which means crippled. It's the pun that Warwick made, only the other way up.
+o|fain|Forced.
+o|puissance|Strength.
+o|gelded|Cut the balls off.
+o|eunuch|A man who's been castrated.
+o|gross|Stupid.
+j|he can speak French; and therefore he is a traitor|The queen's French, too. And it was a duke who really gave Maine away.
+o|counsellor|Adviser.
+o|prevail|Work.
+o|Assail|Attack.
+o|up with|In rebellion with.
+o|clouted shoon|Patched shoes, or shoes with nails in.
+o|thrifty|Careful with money.
+o|take our parts|Take our side.
+j|then are we in order when we are most out of order|It's a great line. I'm not sure that he knows how good it is.
+?|What does he want, in the end?|He says that it's all for freedom, and that everybody will be equal. He also says that he'll be king. I don't think that he's noticed that you can't have both.
+?|Who's right here?|Stafford calls them filth. It's the first thing that he says. He's got every chance to talk to them, and he offers to hang them in front of their children. So I'm not on his side. But they've just hanged a teacher. Shakespeare could've made it easy for us, and he won't.
+EXPLAIN|Jack Cade's got a crowd of workmen together, and he tells them that he's really a Mortimer, and ought to be king. His friends make jokes behind his back. He promises them cheap bread, and more beer, and no more money. They want to kill all the lawyers. They catch a schoolteacher who can write his own name, and they hang him for it. Then two knights turn up with the king's army, and insult them, and they all go off to fight.
+== 4.3
+WHERE|a|Another part of Blackheath.
+WHO|Cade and his men, after the fight.
+WANT|Cade wants to go on to London.
+BEFORE|They've beaten the king's soldiers, and both the Staffords are dead.
+@ 0-7
+> Drums. They fight, and both the Staffords are killed. Cade and the others come in.
+> Cade: Where's Dick, the butcher from Ashford?
+> Dick: Here, sir.
+> Cade: They fell down in front of you like sheep and oxen, and you acted as if you'd been in your own slaughterhouse. So here's how I'll reward you. Lent's going to be twice as long as it is, and you'll have a license to kill for ninety-nine years.
+> Dick: That's all I want.
+> Cade: And to tell the truth, you don't deserve any less. I'm going to wear this, to remember that we won. (He puts on Sir Humphrey's armor.) And my horse will drag the bodies along behind it till I get to London, and we'll have the mayor's sword carried in front of us there.
+> Dick: If we want to do well, and do some good, let's break open the prisons and let the prisoners out.
+> Cade: Don't you worry about that, I promise you. Come on, let's march toward London. (They go.)
+o|behavedst thyself|Acted.
+b|the Lent shall be as long again|For the forty days before Easter, you weren't supposed to eat meat, so most butchers had to shut. A few had a special license, and got rich. Dick's going to get one, and Lent's going to be eighty days.
+o|a hundred lacking one|Ninety-nine.
+o|monument|Reminder.
+b|the mayor’s sword borne before us|When the king came into London, somebody walked in front of him with a sword. He wants that.
+o|thrive|Do well.
+o|gaols|Jails.
+o|I warrant thee|I promise you.
+?|How did they win?|They're butchers and weavers, and they've beaten trained soldiers. The play doesn't tell us how. But there are thousands of them, and they've got nothing to lose. Now they're wearing the knights' armor. An hour ago they were going to share everything out, and Cade's already dressing up as a lord.
+EXPLAIN|Cade's side has won. He tells Dick the butcher that he killed those knights like cattle, and gives him a license for it. He puts on the dead man's armor, and they set off for London.
+== 4.4
+WHERE|a|London. The palace.
+WHO|The king and queen, with Buckingham and Lord Say. The queen's holding Suffolk's head.
+WANT|The king wants to talk to the rebels. The queen can't think about anything but Suffolk.
+BEFORE|The rebels are on their way to London, and they've sent the king a letter.
+@ 0-8
+> The King comes in, with a letter from the rebels, and the Queen, with Suffolk's head, and the Duke of Buckingham, and Lord Say.
+> Queen Margaret: I've often heard that sorrow makes your mind soft, and scared, and weak. So I should think about revenge, and stop crying. But who can stop crying, and look at this? His head can lie here on my beating heart. But where's the body, that I ought to be hugging?
+> Buckingham: What answer's your grace going to give to the rebels' letter?
+> King Henry: I'll send some holy bishop to talk to them. God forbid that so many simple souls should be killed by the sword! And I'll talk to Jack Cade, their general, myself, rather than have a bloody war cut them all down. But wait, I'll read it over again.
+> Queen Margaret: Oh, you savage villains! This lovely face ruled over me, like a planet, and couldn't it make them feel any pity? They weren't even good enough to look at it.
+> King Henry: Lord Say, Jack Cade's sworn that he'll have your head.
+> Say: Yes, but I hope that your highness will have his.
+> King Henry: What's this, madam! Are you still crying, and grieving that Suffolk's dead? I'm afraid, my love, that if I'd been dead, you wouldn't have grieved so much for me.
+> Queen Margaret: No, my love, I wouldn't grieve for you, I'd die for you.
+o|degenerate|Weak.
+o|throbbing|Beating.
+j|where’s the body that I should embrace|She's walking up and down the palace with a man's head in her arms. Her husband's reading a letter. Nobody says anything about it for a bit.
+o|entreat|Talk to them.
+o|perish|Die.
+o|parley|Talk.
+o|barbarous|Savage.
+p|like a wandering planet|People thought that the planets had power over you. His face did that to her.
+o|enforce|Force.
+o|relent|Feel pity.
+o|lamenting|Crying.
+j|Thou wouldst not have mourn’d so much for me|He says it so quietly. He's known for a long time.
+j|but die for thee|It's a very neat answer. She doesn't look up when she says it, I should think.
+?|Does he believe her?|I don't think that he does. But he lets it go. He's lost France, and his uncle, and there's an army coming up the road. He can't lose her as well.
+?|Why doesn't the king get angry?|He's gentle, and he's worn out, and he loves her. He watches his wife cuddling another man's head, and what he says is, "I don't think that you'd be this sad about me." I find it hard to read. It isn't even a complaint.
+@ 9-16
+> A messenger comes in.
+> King Henry: What is it! What's the news? Why have you come in such a hurry?
+> Messenger: The rebels are in Southwark. Run, my lord! Jack Cade's saying that he's Lord Mortimer, and that he comes from the Duke of Clarence's family. He's calling your grace a thief, in front of everybody, and he's sworn to crown himself in Westminster. His army's a ragged crowd of workmen and peasants, rough, and with no mercy. Killing Sir Humphrey Stafford and his brother's given them the heart and the courage to go on. They're saying that all scholars, and lawyers, and people from court, and gentlemen, are lying caterpillars, and they're going to kill them.
+> King Henry: Oh, those poor, lost men! They don't know what they're doing.
+> Buckingham: My kind lord, go back to Kenilworth, till we can raise an army to put them down.
+> Queen Margaret: Oh, if the Duke of Suffolk was alive now, these rebels from Kent would soon be calmed down!
+> King Henry: Lord Say, the traitors hate you, so come away with us to Kenilworth.
+> Say: That might put your grace's own life in danger. They hate the sight of me. So I'll stay here in the city, and live alone, as secretly as I can.
+b|Southwark|It's just over the river from London. It's where Shakespeare's theater was.
+o|usurper|Somebody who steals a throne.
+o|multitude|Crowd.
+o|hinds|Farm workers.
+o|rude|Rough.
+o|courtiers|People who live at court.
+p|false caterpillars|They eat up everything, and they don't grow anything.
+j|they know not what they do|It's what Jesus said about the people who were killing him. "Forgive them, they don't know what they're doing."
+b|Killingworth|Kenilworth Castle, in the middle of England.
+o|power|Army.
+o|appeased|Made quiet.
+o|odious|Hateful.
+@ 17-24
+> Another messenger comes in.
+> Messenger: Jack Cade's got London Bridge. The people of the town are running away, and leaving their houses. All the crooks are thirsty for something to steal, and they're joining up with the traitor. They've sworn together to rob the city, and your royal court.
+> Buckingham: Then don't hang about, my lord. Come on, get on your horse.
+> King Henry: Come on, Margaret. God's our hope, and he'll help us.
+> Queen Margaret: My hope's gone, now that Suffolk's dead.
+> King Henry: Goodbye, my lord. Don't trust the rebels from Kent.
+> Buckingham: Don't trust anybody, or you might be betrayed.
+> Say: What I trust in is that I'm innocent. So I'm bold, and I'm firm. (They go.)
+o|rascal|Low.
+o|thirsting after prey|Thirsty for something to steal.
+o|jointly|Together.
+o|spoil|Rob.
+o|linger|Hang about.
+o|succour|Help.
+o|deceased|Dead.
+o|resolute|Firm.
+j|The trust I have is in mine innocence|Where have we heard that before? Gloucester said it to his wife.
+EXPLAIN|The queen's carrying Suffolk's head about, and crying over it. The king notices, and says, quite mildly, that she wouldn't be so upset if it was him. Messengers come in, one after another, to say that Cade's nearly there. The king runs away to Kenilworth. Lord Say stays behind in London, because he says that he hasn't done anything wrong.
+== 4.5
+WHERE|a|London. The Tower.
+WHO|Lord Scales, up on the Tower of London, and some people from the city, down below.
+WANT|The people want soldiers to help them.
+BEFORE|Cade's men have got across London Bridge.
+@ 0-3
+> Lord Scales comes in, walking about on top of the Tower. Then two or three people from the city come in, down below.
+> Scales: What's the news! Is Jack Cade dead?
+> First Citizen: No, my lord, and he doesn't look like being dead. They've won the bridge, and they're killing everybody who stands up to them. The Lord Mayor's begging your honor for some help from the Tower, to defend the city from the rebels.
+> Scales: You can have whatever help I can spare. But they're giving me trouble here myself. The rebels have tried to take the Tower. But go to Smithfield, and get some men together, and I'll send Matthew Goffe to you there. Fight for your king, and your country, and your lives. And so, goodbye. I've got to go back. (They go.)
+o|withstand|Stand up to.
+o|craves aid|Begs for help.
+o|assay’d|Tried.
+o|gather head|Get an army together.
+o|thither|There.
+o|hence|Away.
+b|the Tower|The Tower of London. It was a fort, and it had guns, and it had a prison.
+EXPLAIN|The people of London ask for help from the soldiers in the Tower. There isn't much to spare.
+== 4.6
+WHERE|a|London. Cannon Street.
+WHO|Jack Cade and his men.
+WANT|Cade wants everybody to call him Lord Mortimer.
+BEFORE|He's in the middle of London, and nobody's stopped him.
+@ 0-7
+> Jack Cade and the others come in. He hits London Stone with his stick.
+> Cade: Now Mortimer's the lord of this city. And sitting here on London Stone, I'm giving the order that, for this first year that we're king, the Pissing Fountain's going to have nothing in it but red wine, and the city's going to pay for it. And from now on, it's treason for anybody to call me anything except Lord Mortimer.
+> A soldier comes in, running.
+> Soldier: Jack Cade! Jack Cade!
+> Cade: Knock him down there. (They kill him.)
+> Smith: If this fellow's got any sense, he'll never call you Jack Cade again. I think that he's had a very fair warning.
+> Dick: My lord, there's an army getting together in Smithfield.
+> Cade: Come on, then, let's go and fight them. But first, go and set London Bridge on fire. And burn down the Tower too, if you can. Come on, let's go. (They go.)
+b|London-stone|A very old lump of stone, in the middle of London. Nobody knows who put it there. It's still there now, in a wall in Cannon Street. The real Cade really did hit it with his sword.
+o|of the city’s cost|Paid for by the city.
+b|the pissing-conduit|It was a small public fountain, and that's really what people called it, because it ran so thin.
+o|claret|Red.
+o|henceforward|From now on.
+o|treason|You died for treason.
+j|If this fellow be wise|He's dead. It's a joke, and it's the sort that people make when they're scared.
+o|fair|Clear.
+?|What's changed?|He only made that rule a second ago. The soldier was on his side. He'd run up to tell him something. When Cade started, they could all laugh at him behind his back, and he didn't mind. Now you'd get killed for it. It's taken him about a day.
+EXPLAIN|Cade sits on an old stone in the middle of London, and says that he's in charge. He orders the fountain to run with wine. He says that it's treason to call him Jack Cade. A soldier runs in, shouting, "Jack Cade!" and they kill him.
+== 4.7
+WHERE|a|London. Smithfield.
+WHO|Cade and his men, and Lord Say, who's been caught.
+WANT|Cade wants to get rid of everything written down. Lord Say wants to live.
+BEFORE|Say stayed behind in London, because he hadn't done anything wrong.
+@ 0-12
+> Drums. They fight, and Matthew Goffe and all his men are killed. Then Jack Cade comes in with his gang.
+> Cade: So, men, now some of you go and pull down the Savoy palace. Others go to the lawyers' colleges. Down with the lot of them!
+> Dick: I've got something to ask your lordship.
+> Cade: If it's a lordship, you can have it, just for calling me that.
+> Dick: It's only that the laws of England should come out of your mouth.
+> Holland: (to himself) Good Lord, it'll be sore law, then. He got a spear in the mouth, and it hasn't healed yet.
+> Smith: (to himself) No, John, it'll be stinking law. His breath stinks of toasted cheese.
+> Cade: I've thought about it, and that's what we'll do. Go on, burn all the records of the kingdom. My mouth's going to be the parliament of England.
+> Holland: (to himself) Then we'll probably have laws that bite, unless somebody pulls his teeth out.
+> Cade: And from now on, everything will belong to everybody.
+> A messenger comes in.
+> Messenger: My lord, a prize, a prize! Here's Lord Say, who sold the towns in France. He's the one who made us pay twenty-one fifteenths, and a shilling in the pound, last time they taxed us.
+> George Bevis comes in, with Lord Say.
+b|the Savoy|A palace in London. A different crowd really did burn it down, about seventy years before. Shakespeare's put the two rebellions together.
+b|the inns of court|Where the lawyers lived.
+o|suit|Request.
+o|Mass|A mild swear word.
+j|’twill be sore law|"Sore" meant harsh, and it meant that it hurts.
+o|whole|Healed.
+o|realm|Kingdom.
+j|my mouth shall be the parliament of England|He's burned everything that was written down. So the law's whatever he says. It's what they were all angry with the lords for.
+o|biting statutes|Harsh laws.
+b|one and twenty fifteens|A fifteenth was a tax. He's exaggerating.
+o|subsidy|Tax.
+?|What's so bad about burning papers?|Those papers said who owed what, and who owned what. A lot of poor people would've been glad to see them burn. But they also said what the king wasn't allowed to do to you. Now there's nothing but Cade.
+@ 13-20
+> Cade: Well, he'll have his head cut off for it ten times. Oh, you silk, you wool, no, you scratchy cloth lord! You're standing right in front of our royal justice now. What have you got to say to my majesty, for giving up Normandy to Monsieur Kiss-my-arse, the Dauphin of France? Be it known to you by these presents, and by the presence of Lord Mortimer, that I'm the broom that's going to sweep the court clean of filth like you. You've been a terrible traitor, and ruined the young people of the kingdom, by building a grammar school. Our grandfathers never had any books, except for notches on a stick, and you've had them start printing. And against the king, and his crown, and his dignity, you've built a paper mill. I'll prove it to your face, that you've got men around you who often talk about a noun, and a verb, and horrible words like that, that no Christian's ear can stand to hear. You've put in judges, to call poor men up in front of them, about things that they couldn't answer. And worse, you've put them in prison, and because they couldn't read, you've hanged them. When, really, that was the very reason why they most deserved to live. You ride on a horse with a cloth on, don't you?
+> Say: What about it?
+> Cade: Well, you shouldn't let your horse wear a cloak, when more honest men than you are going about in their shirts and trousers.
+> Dick: And working in their shirts, too. Like me, for example. I'm a butcher.
+> Say: You men of Kent...
+> Dick: What are you saying about Kent?
+> Say: Only this. It's "bona terra, mala gens."
+> Cade: Take him away, take him away! He's talking Latin!
+j|thou say, thou serge|His name's Say, and say was a kind of silk. Serge is wool, and buckram's stiff, coarse stuff. Cade works with cloth.
+o|within point-blank|Within easy range.
+o|jurisdiction regal|Royal power to judge.
+j|Mounsieur Basimecu|It's bad French. It's "baise mon cul", and it means "kiss my arse".
+j|by these presence|Lawyers' letters started, "Be it known by these presents." He's got it slightly wrong.
+o|besom|Broom.
+o|corrupted|Ruined.
+o|erecting|Building.
+b|grammar school|A school where boys learned Latin. Shakespeare went to one, so he's having fun.
+b|the score and the tally|You cut notches in a stick, to remember how much somebody owed you.
+b|caused printing to be used|There wasn't any printing in England yet. It came about twenty-five years later. Nobody minded.
+o|usually|Often.
+j|talk of a noun and a verb|It's a crime now, to know what a verb is.
+o|abominable|Horrible.
+o|justices of peace|Local judges.
+b|because they could not read|It's quite true. If you were found guilty, and you could read a line from the Bible, they let you off. If you couldn't, they hanged you. It really was the law.
+o|foot-cloth|Long cloth for a horse.
+o|hose and doublets|Tights and jackets.
+j|bona terra, mala gens|"Good land, bad people," in Latin. He's saying it to a crowd of men from Kent, who've come to kill him. I don't know what he was thinking.
+?|Has Cade got a point?|About the hanging, he's completely right. It's a shocking thing. A man who could read lived, and a man who couldn't died, for the same crime. And it's tucked away in the middle of a speech about nouns, so that you nearly miss it. That's how he works. There's something real in there, and he's doing something horrible with it.
+@ 21-31
+> Say: Only listen to me, and then take me where you like. In the Commentaries that Caesar wrote, he says that Kent's the most civilized place on this whole island. It's lovely country, because it's so rich, and the people are generous, brave, busy and well off. So I'm hoping that you've got some pity in you. I didn't sell Maine, and I didn't lose Normandy. I'd give my life to get them back. I've always been kind when I gave out justice. Prayers and tears could move me, and presents never could. When did I ever ask you for anything, except to keep up the king, and the kingdom, and you? I've given big presents to scholars, because it was my learning that got me a place with the king. And because not knowing anything's a curse from God, and knowledge is the wing that we fly to heaven with, then unless you've got devils in you, you can't murder me. This tongue's talked to foreign kings, to help you...
+> Cade: Rubbish, when did you ever hit anybody on a battlefield?
+> Say: Great men have long arms. I've often hit men that I never saw, and hit them dead.
+> Bevis: Oh, what a monstrous coward! What, you came up behind people?
+> Say: These cheeks are pale from staying awake for your good.
+> Cade: Give him a slap round the ear, and that'll make them red again.
+> Say: I've sat up so long, deciding about poor men's cases, that it's made me full of sickness and disease.
+> Cade: Then you can have some rope soup, and a bit of help from an axe.
+> Dick: Why are you shaking, man?
+> Say: It's my illness that makes me do it. It isn't fear.
+> Cade: No, he's nodding at us, as if to say, "I'll get even with you." I'll see if his head stands any steadier on a pole, or not. Take him away, and cut his head off.
+b|the Commentaries Caesar writ|Julius Caesar's book about his wars. Every schoolboy had to translate it.
+o|civil’st|Most civilized.
+o|liberal|Generous.
+o|void|Empty.
+o|recover|Get back.
+o|favour|Kindness.
+o|exacted|Demanded.
+o|maintain|Keep up.
+o|bestow’d|Given.
+o|clerks|Scholars.
+o|my book|My learning.
+o|preferr’d|Got me promoted.
+p|the wing wherewith we fly to heaven|He's telling them that learning's what gets you to God. He's telling people who've just been burning books.
+o|forbear|Hold back.
+o|parley’d unto|Talked to.
+o|behoof|Good.
+o|the field|Battle.
+p|reaching hands|He means that he could give an order, and it happened a long way off.
+j|to come behind folks|He's taken it as if he really hit people from behind.
+o|watching|Staying awake.
+o|a box|A slap.
+o|determine|Decide.
+o|causes|Cases.
+j|a hempen caudle|A caudle was a warm drink for ill people. Hemp's what they made rope out of. So it's a nice hot cup of hanging.
+o|quiver|Shake.
+o|palsy|An illness that makes you tremble.
+o|provokes me|Makes me do it.
+o|be even with|Get my own back on.
+@ 32-41
+> Say: Tell me, what have I done that's so wrong? Did I want to be rich, or to be important? Tell me. Are my boxes full of gold that I've squeezed out of people? Are my clothes expensive to look at? Who have I hurt, that you want me dead? These hands haven't spilled any innocent blood. There aren't any dirty, lying thoughts hiding in this heart. Oh, let me live!
+> Cade: (to himself) I can feel myself being sorry for him, when he talks like that. But I'll hold it in. He's going to die, even if it's only for begging for his life so well. (Out loud.) Take him away! He's got a devil under his tongue. He isn't talking in God's name. Go on, take him away, I'm telling you, and cut off his head right now. And then break into his son-in-law's house, Sir James Cromer's, and cut his head off, and bring them both back here on two poles.
+> All: We'll do it.
+> Say: Oh, my countrymen! If God was as hard as you are, when you say your prayers, what would happen to your souls after you're dead? So be sorry for me, even now, and save my life!
+> Cade: Take him away! And do what I tell you. (Some of them go, with Lord Say.) The proudest lord in the kingdom won't have a head on his shoulders, unless he pays me. No girl will get married without giving herself to me first. Men will all get their land straight from me. And we order that their wives will be as free as anybody could wish.
+> Dick: My lord, when are we going to go to Cheapside, and pick up some goods with our axes?
+> Cade: Right now, of course.
+> All: Oh, wonderful!
+> One of them comes back with the heads.
+> Cade: But isn't this more wonderful? Let them kiss each other, because they loved each other well when they were alive. Now pull them apart again, or they'll be planning to give away some more towns in France. Soldiers, don't rob the city till tonight. We'll have these carried in front of us, instead of gold sticks, and ride through the streets, and we'll have them kiss at every corner. Let's go! (They go.)
+o|affected|Loved.
+o|extorted|Got by force.
+o|apparel|Clothes.
+o|sumptuous|Expensive.
+o|harbouring|Hiding.
+o|deceitful|Lying.
+o|remorse|Pity.
+o|bridle|Hold back.
+j|an it be but for pleading so well for his life|He's sorry for him. So he's got to kill him quickly, before he gets sorrier. He's going to die because he's good with words.
+b|a familiar under his tongue|A witch's devil, that's talking for him.
+o|obdurate|Hard-hearted.
+o|fare|Go.
+o|relent|Change your minds.
+o|tribute|Money.
+o|maidenhead|Virginity. He's saying that he'll have every bride first.
+j|men shall hold of me in capite|It's a law phrase. It meant that you got your land straight from the king. "Capite" means head, so there's a joke on maidenhead.
+o|charge|Order.
+j|take up commodities upon our bills|You bought things on a bill, and paid later. A "bill" was also a sort of axe. They won't be paying.
+o|brave|Wonderful.
+j|Let them kiss one another|They've got two heads on sticks, and he's working them like puppets. The history books say that it really happened.
+o|lest|In case.
+o|defer the spoil|Put off the robbing.
+o|maces|Heavy decorated sticks, carried in front of a mayor.
+?|Why does he do that?|He's showing off. He's got a crowd, and he's got to keep giving them something. First it was cheap bread, and now it's this. I think it's the ugliest thing in the play.
+?|What do you feel about Cade now?|I liked him. I think that you're supposed to. He was funny, and he said some things that needed saying. I don't know exactly when it went wrong, and I've looked. The clerk? The soldier? There's a moment here when he nearly lets Lord Say go. He feels it, and he says so. And he squashes it. That's the last chance he gets.
+EXPLAIN|Cade's got London. He says that he's going to burn all the records, and that the law will come out of his mouth. They catch Lord Say, and Cade puts him on trial for building a school. Say makes a good, brave speech for his life. Cade feels sorry for him, and has him killed anyway. Then he puts his head and his son-in-law's on poles, and makes them kiss.
+== 4.8
+WHERE|a|Southwark.
+WHO|Cade and his crowd. Then Buckingham and old Lord Clifford, from the king.
+WANT|Both sides want the crowd.
+BEFORE|Cade's killed Lord Say, and robbed the city.
+@ 0-5
+> Drums, and then the call to go back. Cade and all his mob come in.
+> Cade: Up Fish Street! Down Saint Magnus' Corner! Kill them, and knock them down! Throw them into the Thames! (A trumpet blows, to ask for a talk.) What's this noise I can hear? Does anybody dare to be so bold as to blow the trumpet to stop, or to talk, when I'm ordering them to kill?
+> Buckingham and old Clifford come in, with some men.
+> Buckingham: Yes, here are the ones who dare to, and who are going to stop you. You should know, Cade, that we've come from the king, to speak to the people that you've led the wrong way. And we're telling them that there's a free pardon for everybody who'll leave you, and go home in peace.
+> Clifford: What do you say, countrymen? Will you turn back, and take mercy while you're being offered it, or will you let a rebel lead you to your deaths? If you love the king, and you'll take his pardon, throw up your cap, and say, "God save his majesty!" If you hate him, and you don't honor his father, Henry the Fifth, who made the whole of France shake, wave your weapon at us, and walk past.
+> All: God save the king! God save the king!
+b|Fish Street|These are streets just by London Bridge.
+o|parley|A trumpet call that asks for a talk.
+o|retreat|The trumpet call to stop fighting.
+o|ambassadors|Messengers.
+o|misled|Led the wrong way.
+o|pronounce|Declare.
+o|forsake|Leave.
+o|whilst|While.
+o|embrace|Accept.
+o|Fling|Throw.
+b|Henry the Fifth, that made all France to quake|It's the magic name. He's the king's father, and he'd been dead for nearly thirty years. They'd still do anything for him.
+j|God save the king! God save the king|It takes them about three seconds.
+@ 6-9
+> Cade: What, Buckingham and Clifford, are you as bold as that? And you, you low peasants, do you believe him? Do you want to be hanged with your pardons around your necks? Did my sword break through London's gates just so that you could leave me at the White Hart in Southwark? I didn't think that you'd ever put your weapons down till you'd got back your old freedom. But you're all quitters and cowards, and you love living like slaves to the nobles. Let them break your backs with loads, and take the houses from over your heads, and rape your wives and your daughters in front of your eyes. As for me, I'll look after myself. And so, God's curse on all of you!
+> All: We'll follow Cade, we'll follow Cade!
+> Clifford: Is Cade the son of Henry the Fifth, that you're all shouting that you'll go with him? Will he lead you right through the heart of France, and make the lowest of you earls and dukes? No, he hasn't got a home, or anywhere to run to. He doesn't know how to live, except by stealing, and robbing your friends, and us. While you're all quarreling here, those French that you beat such a short time ago could jump up, and come over the sea, and beat you. Wouldn't that be a shame? With this fighting going on at home, I can almost see them already, lording it in the streets of London, and shouting, "Peasant!" at everybody that they meet. Better to lose ten thousand low-born Cades than for you to bend down and beg a Frenchman for mercy. Go to France, go to France, and get back what you've lost! Don't hurt England. It's where you were born. Henry's got money, and you're strong, and you're men. God's on our side, so don't doubt that we'll win.
+> All: Clifford! Clifford! We'll follow the king and Clifford!
+b|the White Hart in Southwark|A pub. The real Cade really stayed there. It's a pun too: they've all got white hearts, which means cowards.
+o|given out|Given up.
+o|recovered your ancient freedom|Got your old rights back.
+o|recreants and dastards|Quitters and cowards.
+o|burthens|Loads.
+o|ravish|Rape.
+o|make shift for one|Look after myself.
+j|We’ll follow Cade, we’ll follow Cade|And back again.
+o|exclaim|Shout.
+o|conduct|Lead.
+o|the meanest|The lowest.
+o|the spoil|Stealing.
+o|at jar|Quarreling.
+o|fearful|Scared.
+o|late vanquished|Beat not long ago.
+o|make a start|Jump up suddenly.
+o|broil|Fight.
+o|Villiago|It's a rude word for a peasant. It's more Spanish or Italian than French, but never mind.
+o|miscarry|Die.
+o|stoop|Bend down.
+o|doubt not of|Don't worry about.
+j|A Clifford! a Clifford|That's four times now.
+?|Are they just stupid?|They're frightened, and they've been told that if they stop now, they can live. I'd have changed sides too. Shakespeare's hard on crowds. He was hard on lords as well.
+?|What's Clifford's trick?|He doesn't argue with anything that Cade's said. He doesn't promise them bread. He says, "Remember Henry the Fifth? Remember beating the French?" And they forget all about bread. It's a very old trick, and it still works. You can see people do it on the news.
+@ 10-11
+> Cade: Was there ever a feather that blew about so easily, to and fro, as this crowd does? You only have to say Henry the Fifth, and it drags them into a hundred kinds of trouble, and makes them leave me on my own. I can see them putting their heads together to grab me. My sword can make a way out for me, because I can't stay here. In spite of the devils, and hell, I'm coming right through the middle of you! And heaven and honor can be my witnesses, it isn't that I've got no courage. It's only because my followers are such low, shameful traitors that I've got to take to my heels. (He goes.)
+> Buckingham: What, has he run away? Go on, some of you, and follow him. The man who brings his head to the king will get a thousand crowns for a reward. (Some of them go.) Follow me, soldiers. We'll find a way for you all to make it up with the king. (They go.)
+p|Was ever feather so lightly blown|He's right about them. And he was happy enough about it when they were blowing his way.
+o|hales|Drags.
+o|mischiefs|Kinds of trouble.
+o|desolate|Alone.
+o|surprise|Grab.
+o|In despite of|In spite of.
+o|have through|Here I come, through.
+o|middest|Middle.
+o|want of resolution|Lack of courage.
+o|ignominious|Shameful.
+j|makes me betake me to my heels|"I'm not running away because I'm scared. I'm running away because you've let me down."
+o|devise a mean|Find a way.
+o|reconcile|Make friends again.
+EXPLAIN|The king's sent two lords to talk to Cade's army. They offer everybody a pardon, and they talk about Henry the Fifth and France. The crowd cheers for the king. Then Cade talks, and they cheer for Cade. Then Clifford talks again, and they cheer for the king. Cade sees how it's going, and he runs.
+== 4.9
+WHERE|a|Kenilworth Castle.
+WHO|The king and queen, and Somerset. Then Buckingham and Clifford.
+WANT|The king wishes that he wasn't one.
+BEFORE|Cade's army's given up.
+@ 0-8
+> Trumpets. The King, the Queen and Somerset come in, up on the terrace.
+> King Henry: Was there ever a king who had a throne in this world, and who wasn't any happier than I am? I'd hardly crawled out of my cradle before they made me a king, when I was nine months old. No subject ever longed to be a king the way that I long to be a subject.
+> Buckingham and old Clifford come in.
+> Buckingham: Good health, and good news, your majesty!
+> King Henry: Why, Buckingham, have you caught that traitor Cade? Or has he only gone back to get stronger?
+> A crowd of people come in, down below, with ropes around their necks.
+> Clifford: He's run away, my lord, and all his army's giving in. And here they are, humbly, with ropes on their necks, waiting for your highness's sentence, if it's life or death.
+> King Henry: Then, heaven, open your gates, that last for ever, and let in my promises, and my thanks, and my praise! Soldiers, today you've bought back your lives, and shown how much you love your king and your country. Go on being as good as this. And you can be sure that Henry may be unlucky, but he'll never be unkind. And so, I thank you all, and I forgive you all, and I'm sending you back to where you live.
+> All: God save the king! God save the king!
+o|joy’d|Enjoyed.
+o|content|Happiness.
+j|Was never subject long’d to be a king|Everybody else in the play would kill to be him. He'd swap with any of them.
+o|tidings|News.
+o|surprised|Captured.
+o|retired|Gone back.
+b|with halters on their necks|They've put ropes around their own necks. It means, "You can hang us if you want to."
+o|powers|Army.
+o|Expect|Wait for.
+o|doom|Sentence.
+o|ope|Open.
+o|entertain|Welcome.
+o|redeem’d|Bought back.
+o|infortunate|Unlucky.
+o|several countries|Different parts of the country.
+j|will never be unkind|It's true. He never is. And he's had about one minute's happiness, and here's the messenger.
+?|Why doesn't he just stop?|You can't. If you stop being king, somebody has to kill you, in case you change your mind. He'd have loved a little house with a library.
+@ 9-15
+> A messenger comes in.
+> Messenger: Please your grace, I've got to let you know that the Duke of York's just come back from Ireland, and he's marching this way, very proudly, with a big, strong army of Irish axemen, and tough foot soldiers. And as he comes along, he keeps on telling everybody that he's only fighting to get rid of the Duke of Somerset for you. He says that he's a traitor.
+> King Henry: So that's how it is for me, in trouble between Cade and York. I'm like a ship that's got away from a storm, and then the wind drops all at once, and a pirate climbs on board. Cade's only just been beaten back, and his men have scattered, and now York's up in arms, to follow on after him. Please, Buckingham, go and meet him, and ask him what this army's for. Tell him that I'll send Duke Edmund to the Tower. And, Somerset, we're going to put you in there, till he's sent his army away.
+> Somerset: My lord, I'll go to prison gladly, or to my death, if it'll do my country good.
+> King Henry: Whatever you do, don't use rough words with him. He's fierce, and he can't stand to be talked to hard.
+> Buckingham: I will, my lord. Don't worry, I'll handle it so that everything turns out well for you.
+> King Henry: Come on, wife, let's go in, and learn how to rule better. Because so far, England could curse my miserable time as king. (Trumpets. They go.)
+o|advertised|Told.
+o|puissant|Strong.
+b|gallowglasses and stout kerns|Irish soldiers. Gallowglasses had big axes, and kerns were lighter, and faster. They gave York an army to fight the Irish, and he's come back with an Irish army.
+o|hitherward|This way.
+o|array|Order, like in a parade.
+o|still proclaimeth|Keeps saying.
+o|arms|Army.
+o|state|Kingdom, or how things are.
+o|’twixt|Between.
+o|calm’d|Stopped, with no wind.
+o|dispersed|Scattered.
+o|second|Follow up.
+b|Duke Edmund|It's Somerset. That's his first name. He's standing right there.
+o|commit thee thither|Put you in there.
+o|terms|Words.
+o|brook|Stand.
+o|redound unto|Turn out for.
+j|learn to govern better|He was made king when he was nine months old. He's nearly thirty. He says it to his wife as if they were going in to do some homework.
+?|Is he a bad king?|He's a good man, and he's about the worst king that they could've had. He thinks that it's his fault, and it partly is. He can forgive people, and he does it beautifully. But he can't frighten anybody, and he's surrounded by people who only understand that.
+EXPLAIN|The king says that he's never been happy, and he wishes that he was an ordinary person. The rebels come in with ropes around their necks, and he forgives them all. Then he hears that York's landed, with an army, and he says that he only wants to get rid of Somerset. So the king agrees to put Somerset in prison.
+== 4.10
+WHERE|a|Kent. Iden’s garden.
+WHO|Jack Cade, who's starving. Alexander Iden, whose garden it is.
+WANT|Cade wants a salad.
+BEFORE|Cade's been hiding in the woods for five days.
+@ 0-3
+> Cade comes in.
+> Cade: To hell with ambition! To hell with me, for having a sword, and nearly starving! I've been hiding in these woods for five days, and I didn't dare to peep out, because the whole country's looking for me. But now I'm so hungry that if somebody promised me a thousand years of life, I couldn't stay in there any longer. So I've climbed over a brick wall, into this garden, to see if I can eat some grass, or pick a bit of salad, for once. That's a good thing for cooling down a man's stomach in this hot weather. And I think that this word "sallet" was made to do me good. Many a time, if it hadn't been for a sallet, my skull would've been split by an axe. And many a time, when I've been thirsty, and marching along bravely, it's done me for a mug to drink out of. And now the word "sallet's" got to do for my dinner.
+> Iden comes in.
+> Iden: Lord, who'd live in all that trouble at court, when he could enjoy a quiet walk like this? My father left me this little bit of land, and I'm happy with it. It's worth a whole kingdom. I don't want to get bigger by making other people smaller, or pile up money, and not care who hates me for it. It's enough for me if what I've got keeps me going, and sends the poor away from my gate happy.
+o|Fie on|To hell with.
+o|famish|Starve.
+o|durst|Dared.
+o|is laid for me|Is set with traps for me.
+o|lease|Promise of time, like renting a house.
+o|stay|Wait.
+o|Wherefore|So.
+j|sallet|It's salad. It's also a kind of soldier's helmet. He goes on about it for the rest of the speech, and he's dying of hunger.
+o|another while|For once.
+o|amiss|Wrong.
+o|brain-pan|Skull.
+o|cleft|Split.
+o|brown bill|A soldier's axe on a pole.
+o|dry|Thirsty.
+o|turmoiled|In a mess and a hurry.
+o|inheritance|What my father left me.
+o|monarchy|Kingdom.
+o|wax great|Grow big.
+o|waning|Getting smaller.
+o|envy|Hate from other people.
+o|Sufficeth|It's enough.
+o|state|Way of living.
+?|Who's this?|He's a country gentleman, and he's the only happy person in the play. He's got a garden, and some money, and he gives some of it away. He doesn't want to be anybody else. After four acts of people climbing over each other, here's a man who says, "I've got enough." And then a starving man falls over his wall.
+@ 4-7
+> Cade: Here's the owner of the place, come to catch me like a stray cow, for getting onto his land without asking. Oh, you villain, you'll turn me in, and get a thousand crowns from the king, for bringing him my head. But I'll make you eat iron like an ostrich, and swallow my sword like a big pin, before you and I say goodbye.
+> Iden: Why, you rough fellow, whoever you are, I don't know you. So why should I turn you in? Isn't it enough that you've broken into my garden, and come to rob my land, like a thief, climbing over my walls in spite of me, and I'm the owner? Do you have to insult me with this cheeky talk too?
+> Cade: Insult you! Yes, by the best blood that was ever spilled, and I'll pull your beard too! Take a good look at me. I haven't eaten any food for these five days. But you come on, you and your five men, and if I don't leave you all as dead as a doornail, I pray God that I never eat grass again.
+> Iden: No, as long as England stands, nobody's going to say that Alexander Iden, a gentleman of Kent, took an unfair advantage to fight a poor, starving man. Look me in the eye, and keep looking, and see if you can stare me down. Put your arms and legs next to mine, and you're much the smaller. Your hand's only a finger next to my fist. Your leg's a stick, compared with this great club. My foot could fight you, and all the strength that you've got. If I lift my arm up in the air, your grave's already been dug. And as for words, great words like yours, this sword of mine can tell you what I'm not going to say.
+o|lord of the soil|Owner of the land.
+o|stray|Lost farm animal.
+o|fee-simple|Land that he owns outright.
+o|leave|Permission.
+b|eat iron like an ostrich|People believed that ostriches could eat metal.
+o|ere|Before.
+o|rude companion|Rough fellow.
+o|brave|Insult.
+o|saucy|Cheeky.
+o|broached|Opened, like a barrel.
+o|beard|Pull by the beard. It was a terrible insult.
+o|meat|Food.
+o|dead as a door-nail|We still say it. It was already an old saying.
+o|esquire|Gentleman.
+o|Took odds|Had an unfair advantage.
+o|Oppose|Put against.
+o|outface|Stare down.
+o|truncheon|Thick club. He means his leg.
+o|heaved|Lifted.
+o|forbears|Doesn't say.
+j|whose greatness answers words|He's said that he won't use words, and that he won't fight a starving man. He's had quite a lot of words, and he's about to fight him.
+?|Why does he start a fight?|He's been hungry for five days, and there's a thousand crowns on his head. He can't believe that anybody would just let him have a lettuce. If he'd asked, I think that Iden would've given him lunch.
+@ 8-11
+> Cade: By my courage, he's the most complete fighter that I ever heard of! Steel, if you go blunt, or if you don't cut this big-boned peasant into chunks of beef before you go to sleep in your holder, I'm begging God on my knees to have you turned into boot nails. (They fight, and Cade falls.) Oh, I'm killed! It's hunger that's killed me, and nothing else. Let ten thousand devils come at me, and just give me the ten meals that I've missed, and I'd take them all on. Dry up, garden, and from now on be a graveyard for everybody who lives in this house, because Cade's soul has gone, and nobody ever beat it.
+> Iden: Is it Cade that I've killed, that monstrous traitor? Sword, I'll make you holy for doing this, and hang you over my tomb when I'm dead. This blood will never be wiped off your point. You'll wear it like a messenger's coat, to show off the honor that your master's won.
+> Cade: Iden, goodbye, and be proud that you've won. Tell Kent from me that she's lost her best man, and tell the whole world to be cowards. Because I was never afraid of anybody, and I've been beaten by hunger, not by courage. (He dies.)
+> Iden: Heaven can judge how much you're wronging me. Die, you damned wretch! You're the curse of the woman who gave birth to you. I'm pushing my sword into your body, and I wish that I could push your soul into hell. I'll drag you out of here by the heels, head first, to a pile of dung, and that'll be your grave. And I'll cut off your wicked head there, and take it to the king, like a winner, and leave your body for the crows to eat. (He goes.)
+o|champion|Fighter.
+o|burly-boned|Big-boned.
+o|chines|Big pieces.
+o|hobnails|Nails for boots.
+o|defy|Challenge.
+o|unconquered|Never beaten.
+o|hallow|Make holy.
+o|emblaze|Show off, like a coat of arms.
+o|exhort|Tell, urge.
+o|vanquished|Beaten.
+o|valour|Courage.
+j|famine and no other hath slain me|He says it three times. He doesn't want anybody to think that he lost. And he's right. If he'd had some dinner, it'd have gone differently.
+o|bare|Gave birth to.
+o|headlong|Head first.
+o|dunghill|Pile of dung.
+o|ungracious|Wicked.
+o|in triumph|Like a winner.
+o|trunk|Body.
+j|which shall be thy grave|What happened to that nice quiet man? He's cutting off a head on a dung heap. It's taken about five minutes.
+?|Are we supposed to be glad?|The play needs him to die. He's a murderer. But he's hungry, and he's funny about it, and he's gone out picking salad. And the man who kills him is well fed, and gets a thousand crowns. I can't be glad. I don't think that Shakespeare was, either, or he wouldn't have given him the best lines.
+EXPLAIN|Cade's been hiding in the woods with nothing to eat. He climbs into a garden to look for some salad. The owner, Alexander Iden, is a quiet man who's happy with what he's got. Cade picks a fight with him. Iden doesn't want to fight a starving man, but he does, and he kills him. Then he finds out who it is, and cuts off his head to take to the king.

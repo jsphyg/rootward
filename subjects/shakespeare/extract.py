@@ -53,6 +53,7 @@ def add(f,act):
         if 'scene' in ty or 'prologue' in ty or 'epilogue' in ty or 'chorus' in ty:
             i=sec.get('id') or '';m=re.search(r'scene-\d+-(\d+)$',i)
             k=f'{act}.{m[1]}' if m else f'{act}.'+('E' if 'epilogue' in ty+i else 'P')
+            k=cfg.get('renum',{}).get(k,k)   # a scene whose id in the source doesn't match its own heading
             assert k not in S,k
             S[k]=scene(sec)
 if os.path.exists(os.path.join(R,'prologue.xhtml')): add('prologue.xhtml',1)
