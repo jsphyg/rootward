@@ -1,0 +1,574 @@
+== 2.P
+WHERE|e|
+WHO|Gower again. Then some people who act a bit of the story without talking.
+WANT|He wants to get Pericles from Tarsus onto the next beach.
+BEFORE|Pericles saved everybody in Tarsus from starving.
+@ 0-1
+> Gower comes in.
+> Gower: You've seen a mighty king here who got his own child to sin with him. That's certain. And you've seen a better prince, and a kind lord, and people are going to respect him, for what he says and what he does. So be patient, the way that people ought to be, till he's got through his troubles. I'll show you that when people have a hard time, and still behave like kings, they lose a crumb, and they win a mountain. The good man, whose life I bless, is still at Tarsus. Everybody there thinks that every word he says is like the Bible. And they've put up a statue of him, to remember what he did, and to make him famous. But there's other news, and it's coming for your eyes to see. Why do I need to talk?
+o|I wis|Certainly. It was an old-fashioned word even then.
+o|benign|Kind.
+o|awful|Full of greatness, somebody you'd respect.
+o|necessity|Hard times.
+o|mite|Tiny bit.
+o|conversation|Way of living.
+o|benison|Blessing.
+j|all is writ he speken can|Everything that he says is as true as the Bible. "Speken" isn't a real word any more. He's talking like a very old book.
+o|tidings|News.
+?|Why does Gower talk so oddly?|He's supposed to be from two hundred years before, so Shakespeare's friend has put in old words, like "speken" and "killen". They'd have sounded funny to people then, too. If you can't follow a line, don't worry. You're not meant to feel that he's modern.
+@ 2-3
+> There's a dumb show, with nobody speaking. Pericles comes in at one door, talking to Cleon, with all their servants. A gentleman comes in at another door, with a letter for Pericles. Pericles shows the letter to Cleon. He gives the messenger a reward, and makes him a knight. Pericles goes out by one door, and Cleon goes out by another.
+@ 4
+> Gower: Good Helicanus stayed at home, but he wasn't like a lazy bee, who eats the honey that the others have made. He tries to kill what's bad, and to keep what's good alive. And he does what his prince wanted, and he sends him word of everything that happens in Tyre: how Thaliard came, all ready to do something wicked, and wanted to murder him, and that it wasn't safe for him to rest in Tarsus any longer. So he sailed away, and it's not often comfortable for men out there. Because now the wind starts to blow. The thunder up above, and the deep sea down below, make it so rough that the ship that ought to keep him safe gets wrecked, and split in two. And the good prince has lost everything, and the waves are throwing him from one shore to another. All his men are dead, and all his things are gone, and nobody's escaped except him. Then Luck got tired of being nasty, and threw him up on land, to cheer him up. And here he comes. Forgive old Gower, and don't ask him what's next. It's in the play. (He goes.)
+b|Good Helicane|Helicanus. He's cut the end off, to fit the line.
+p|honey like a drone|A drone's a male bee, who sits about, and doesn't make any honey.
+o|labours|Work.
+o|killen|Kill.
+o|fulfil|Do.
+o|haps|Happens.
+o|full bent with|Set on.
+o|intent|A plan.
+o|put forth|Sailed.
+o|been|Are.
+o|ease|Comfort.
+o|deeps|Deep sea.
+o|tost|Thrown.
+o|perishen|Die.
+o|pelf|Money and goods.
+o|Ne aught escapen|And nothing escaped.
+o|to give him glad|To cheer him up.
+o|longs|Belongs to.
+?|What did we miss?|He got a letter from Helicanus. It said that a man had come to Tyre, to murder him, so he'd better not stay in one place. He got on a ship, and it sank. That's about a year of his life, and Gower does it in twenty lines. It's how the play works: a bit of story, and then a scene, and then a bit of story.
+EXPLAIN|Gower's back. Pericles is a hero in Tarsus, and they've put up a statue of him. Then a letter comes, to say that he's still in danger. So he sails off, and there's a storm, and he loses everything. He's washed up on a beach.
+== 2.1
+WHERE|a|Pentapolis. An open place by the sea-side.
+WHO|Pericles, soaking wet. Three fishermen.
+WANT|Pericles wants to get warm.
+BEFORE|His ship's been wrecked, and everybody else has drowned.
+@ 0-7
+> Pericles comes in, wet.
+> Pericles: Stop being angry now, you furious stars in heaven! Wind, and rain, and thunder, remember that a man on this earth's only a thing that's got to give in to you. And I'm made that way too, so I'm obeying you. Oh, the sea's thrown me on the rocks, and washed me from shore to shore, and only left me enough breath to think about dying next. You've got such great power. Let it be enough for you to have taken everything that a prince had. And now that you've thrown me out of your watery grave, all I'll ask for is to die here in peace.
+> Three fishermen come in.
+> First Fisherman: Hey there, Leather-Coat!
+> Second Fisherman: Ha, come on, and bring the nets in!
+> First Fisherman: Hey, Patchy-Pants, I'm talking to you!
+> Third Fisherman: What is it, boss?
+> First Fisherman: Look how slow you're being! Come on, or I'll come and get you, and you'll be sorry.
+o|cease your ire|Stop being angry.
+o|substance|Thing.
+o|yield|Give in.
+o|ensuing|Coming.
+o|suffice|Be enough for.
+o|bereft|Robbed.
+o|crave|Ask for.
+j|What, ho, Pilch|They've got silly names. A pilch was a leather coat. Patch-breech means that he's got a patch on the seat of his pants.
+o|with a wanion|With a curse on you.
+?|Is there a joke in the names?|There is. He's just had a prince talking to the stars, in lovely long lines. And then three men come in, and they're called Leather-Coat, and Patchy-Pants, and they're shouting about nets. It's as if somebody had opened a window in a stuffy room.
+@ 8-11
+> Third Fisherman: Honestly, boss, I'm thinking about the poor men who got wrecked in front of us just now.
+> First Fisherman: Oh, the poor souls, it made my heart sad to hear how pitifully they shouted to us to help them, when, goodness knows, we could hardly help ourselves.
+> Third Fisherman: Well, boss, didn't I say so, when I saw how the porpoise was bouncing and rolling about? They say that they're half fish, and half meat. Damn them, they never come without me thinking that I'm going to get soaked. Boss, I wonder how the fishes live in the sea.
+> First Fisherman: Why, the way that men do on land. The big ones eat up the little ones. The best thing that I can think of for our rich misers is a whale. He plays, and he rolls about, and he chases the poor little fish in front of him, and in the end he eats the lot, in one mouthful. I've heard of whales like that on land. They never shut their mouths till they've swallowed the whole parish, church, steeple, bells and all.
+o|cast away|Shipwrecked.
+o|well-a-day|Oh dear.
+o|scarce|Hardly.
+b|the porpus|It's a porpoise. It's like a small dolphin. Sailors thought that if they were jumping about, there was going to be a storm.
+o|marvel|Wonder.
+p|the great ones eat up the little ones|It's the best bit of this scene. He asks how fish live, and the other one says, "The same as us."
+o|fitly|Well.
+o|a’ plays|He plays.
+o|fry|Baby fish.
+o|devours|Eats.
+o|gaping|Opening their mouths.
+b|swallowed the whole parish|Rich men used to buy up all the land, and push everybody out. A whole village would disappear, church and all.
+o|steeple|Church tower.
+@ 12-19
+> Pericles: (to himself) There's a neat lesson in that.
+> Third Fisherman: But, boss, if I'd been the man who rings the bells, I'd have been up in the bell tower that day.
+> Second Fisherman: Why, man?
+> Third Fisherman: Because he'd have swallowed me too. And when I was in his belly, I'd have kept the bells jangling so much that he'd never have stopped, till he threw up the bells, and the steeple, and the church, and the parish again. But if good King Simonides thought like me...
+> Pericles: (to himself) Simonides!
+> Third Fisherman: We'd clean the country of these lazy bees, who steal the honey from the ones who made it.
+> Pericles: (to himself) How well these fishermen explain what's wrong with people, by talking about the fish in the sea! And they pick up from their watery kingdom everything that people can be praised for, or found out in! (To them.) Peace be on your work, honest fishermen.
+> Second Fisherman: Honest! What's that, good fellow? If it's a day that suits you, look for it in the calendar, and nobody will mind if you take it.
+o|moral|Lesson.
+o|sexton|Man who looks after the church, and rings the bells.
+o|belfry|Bell tower.
+o|jangling|Noise of bells.
+o|cast|Threw.
+o|of my mind|Thinking the same way as me.
+o|purge|Clean.
+o|finny subject|Fish. They're the sea's people.
+o|infirmities|Weaknesses.
+o|recollect|Gather up.
+o|approve|Praise.
+o|detect|Find out.
+j|Honest! good fellow, what’s that|"What's honest? Never heard of it."
+b|If it be a day fits you|This line's got muddled in the printing. Nobody quite knows what he means.
+?|Why are they so good?|They're the first people in the play who sound like people. They're working, and they're cold, and they make each other laugh. And they've got everything worked out. Two kings have talked in this play, and neither of them said anything as clever as the one about the whale.
+@ 20-28
+> Pericles: You can see that the sea's thrown me up on your coast.
+> Second Fisherman: What a drunken rogue the sea must've been, to throw you up in our way!
+> Pericles: The waters and the wind have used a man for a ball, to play with, in that huge tennis court, and he begs you to feel sorry for him. He's asking you, and he's never been used to begging.
+> First Fisherman: No, friend, can't you beg? Here in our country, in Greece, there are people who get more by begging than we can by working.
+> Second Fisherman: Can you catch any fish, then?
+> Pericles: I've never done it.
+> Second Fisherman: Well, then you'll starve, that's certain. You can't get anything here these days, unless you can fish for it.
+> Pericles: I've forgotten what I used to be. But being in need makes me think about what I am. I'm a man who's packed full of cold. My veins are chilled, and there's only enough life in them to warm up my tongue, to ask you to help me. And if you say no, then when I'm dead, please see that I get buried, because I'm a man.
+> First Fisherman: Die, he says? God forbid! I've got a coat here. Come on, put it on, and keep yourself warm. Now, my word, he's a handsome fellow! Come on, you'll come home with me, and we'll have meat for holidays, and fish for the days when you can't eat meat, and puddings and pancakes as well, and you'll be welcome.
+o|knave|Rogue.
+p|that vast tennis-court|He was the ball. The wind hit him one way, and the sea hit him back.
+o|entreats|Begs.
+o|want|Being in need.
+o|throng’d up|Filled up.
+o|chill|Cold.
+o|For that|Because.
+o|quoth-a|He says.
+o|afore me|My word.
+o|flesh|Meat.
+b|fasting-days|On some days the church said that you couldn't eat any meat.
+j|puddings and flap-jacks, and thou shalt be welcome|Flap-jacks are pancakes. He's never seen him before, and he gives him his coat, and he tells him what's for dinner. It's what Pericles did for Tarsus. It's come back to him, from somebody who's never heard of it.
+@ 29-44
+> Pericles: Thank you, sir.
+> Second Fisherman: Listen, my friend. You said that you couldn't beg.
+> Pericles: I was only asking.
+> Second Fisherman: Only asking! Then I'll start asking too, and that way I won't get whipped.
+> Pericles: Why, do all your beggars get whipped, then?
+> Second Fisherman: Oh, not all of them, my friend, not all of them. If all your beggars got whipped, I wouldn't want a better job than to be the one who does it. But, boss, I'll go and pull the net up. (He goes, with the third fisherman.)
+> Pericles: (to himself) How well their honest fun goes with their work!
+> First Fisherman: Listen, sir, do you know where you are?
+> Pericles: Not really.
+> First Fisherman: Why, I'll tell you. This is called Pentapolis, and our king's the good Simonides.
+> Pericles: Do you call him the good King Simonides?
+> First Fisherman: Yes, sir, and he deserves it, because he rules peacefully, and he runs things well.
+> Pericles: He's a happy king, if his people call him good, because of how he rules them. How far's his court from this shore?
+> First Fisherman: Well, sir, it's half a day's journey. And I'll tell you this, he's got a beautiful daughter, and tomorrow's her birthday. And princes and knights have come from all over the world, to fight on horseback for her love.
+> Pericles: If my luck was as good as my wishes, I'd want to be one of them.
+> First Fisherman: Oh, sir, things have got to be the way that they are. And if a man can't get something, he can lawfully try to do a deal for it, with his wife's soul.
+o|Hark|Listen.
+j|I’ll turn craver too|Beggars got whipped. So if you're only "craving", you're all right.
+o|office|Job.
+o|beadle|Officer who whipped people.
+o|mirth|Fun.
+o|becomes|Suits.
+b|Pentapolis|It means "five cities". It was in north Africa, really. The fishermen think that it's in Greece.
+o|peaceable|Peaceful.
+o|Marry|Well.
+o|just and tourney|Fight on horseback, with long spears.
+o|make|Be.
+o|lawfully deal for|Try to buy, fair and square.
+b|his wife’s soul|It's another line that got muddled. Don't worry about it.
+?|What was so bad about begging?|You could be whipped for it. If you didn't have any work, and you walked about, asking for food, they could tie you to a cart, and beat you till you bled. The fisherman's joking about it. He's seen it. And then he gives a beggar his own coat.
+@ 45-49
+> The second and third fishermen come back, pulling up a net.
+> Second Fisherman: Help, boss, help! There's a fish stuck in the net, like a poor man's rights in a law court. It'll hardly come out. Ha! Damn it, it's come at last, and it's turned into some rusty armor.
+> Pericles: Armor, friends! Please, let me see it. Thank you, Luck. After all my troubles, you're giving me something at last, to mend myself with. And it was mine to start with. It's something that my family left to me. My dead father gave it to me, and he told me this very strictly, right when he was dying: "Keep it, my Pericles. It's been a shield between me and death." And he pointed to this piece for the arm. "Keep it, because it saved me. If you ever need it that much, and I hope that the gods keep you from it, it may protect you." It went wherever I went, I loved it so much, till the rough sea, that doesn't let anybody off, took it, when it was angry. But now that it's calm, it's given it back. Thank you for it. My shipwreck isn't so bad now, since I've got here what my father left me in his will.
+> First Fisherman: What do you mean, sir?
+> Pericles: I mean to beg you, kind friends, for this valuable coat, because it was once a king's shield. I know it by this mark. He loved me very much, and I'd like to have it, for his sake. And I'd like you to take me to your king's court, where I can look like a gentleman, with this on. And if my bad luck ever gets better, I'll pay you back for your kindness. Till then I'll go on owing you.
+j|like a poor man’s right in the law|If you were poor, and you went to court, it got stuck, and it never came out.
+o|bots on’t|Damn it. Bots are worms that horses get.
+o|crosses|Troubles.
+o|repair|Mend.
+o|heritage|Things from my family.
+o|bequeath|Leave, in a will.
+o|charge|Order.
+o|brace|Armor for your arm.
+o|kept|Lived.
+o|dearly|Much.
+o|ill|Bad thing.
+o|worth|Value.
+o|target|Shield.
+o|bounties|Kindness.
+o|rest|Stay.
+?|Isn't that a bit lucky?|It's ridiculously lucky. It's a big ocean, and it's one net, and it's his dad's armor. That's the kind of story that it is. The sea takes everything, and then it gives one thing back. Try to enjoy it. It's going to do it again, and it's going to be something a lot better than armor.
+@ 50-56
+> First Fisherman: Why, are you going to fight for the lady?
+> Pericles: I'm going to show how well I've learned to fight.
+> First Fisherman: Why, then take it, and may the gods bring you luck with it!
+> Second Fisherman: Yes, but listen, my friend. We were the ones who made up this suit, through the rough seams of the water. There's a certain way of saying thank you, there are certain tips. I hope, sir, that if you do well, you'll remember where you got it.
+> Pericles: Believe me, I will. You've helped me, and I'm dressed in steel. And in spite of all that the sea stole from me, this jewel's still in its place on my arm. I'm going to get myself a horse that's worth as much as you are, and it'll step so nicely that anybody who looks at it will be happy to see it walk. It's only that I haven't got a skirt to go under my armor yet, my friend.
+> Second Fisherman: We'll get you one, for sure. You can have my best coat, to make one out of, and I'll take you to the court myself.
+> Pericles: Then let honor be the only thing that I'm aiming at. Today I'll go up, or else I'll just add one bad thing to another. (They go.)
+o|virtue I have borne|Skill that I've got.
+o|do’e|Do you.
+j|’twas we that made up this garment|They're dressmakers, all of a sudden. They pulled it through the water, like a thread through cloth. So they'd like a tip.
+o|condolements|It's the wrong word. He means a share, I think.
+o|vails|Tips.
+o|thrive|Do well.
+o|furtherance|Help.
+o|rapture|Stealing.
+o|holds his building|Stays in its place.
+o|courser|Fast horse.
+o|gazer joy|Person looking happy.
+o|tread|Step.
+o|unprovided|Without.
+o|bases|A skirt that knights wore over their legs.
+o|provide|Get one.
+?|Do they get their tip?|I don't think that we ever hear. He says that he'll remember them. Then he wins the princess, and everything goes mad. I'd like to think that somebody turned up on that beach, one day, with a bag of gold.
+EXPLAIN|Pericles is washed up on a beach, half dead. He meets three fishermen, who are making jokes. They're kind to him, and they give him a coat. They tell him about their good king, and his daughter, and a big contest tomorrow. Then they pull up their net, and his father's old armor's in it. So he's going to go and fight for the princess.
+== 2.2
+WHERE|a|The same. A public way or platform leading to the lists. A pavilion by the side of it for the reception of King, Princess, Lords, etc.
+WHO|King Simonides and his daughter Thaisa. Six knights go by.
+WANT|They all want to win Thaisa.
+BEFORE|It's her birthday, and there's going to be a big fight on horseback.
+@ 0-6
+> King Simonides, Thaisa, some lords and some servants come in.
+> Simonides: Are the knights ready to start the show?
+> First Lord: They are, my lord. And they're waiting for you to come, so that they can show themselves to you.
+> Simonides: Tell them that we're ready. And here's our daughter. It's her birth that these shows are in honor of. She's sitting here, like the child of beauty, that nature made for men to see, and to be amazed when they've seen her. (A lord goes.)
+> Thaisa: My royal father, you like to say much greater things about me than I deserve.
+> Simonides: That's how it ought to be. Princes are a pattern, that heaven makes to look like itself. Jewels lose their shine if you don't look after them, and princes lose their fame if people don't respect them. Now it's your honor, daughter, to explain the picture that each knight's got on his shield.
+> Thaisa: And I'll do it, to keep up my honor.
+o|triumph|Show, with fighting.
+o|liege|Lord.
+o|stay|Are waiting for.
+o|Return|Answer.
+o|gat|Made.
+o|express|Say.
+o|commendations|Praise.
+o|merit’s|Real worth's.
+o|fit|Right.
+o|neglected|Not looked after.
+o|renowns|Fame.
+b|in his device|A device was a picture on your shield, with a few clever words. People loved working them out. Shakespeare got paid to make one up for a real lord, in 1613.
+@ 7-16
+> A knight comes in, and walks past. His squire shows his shield to the princess.
+> Simonides: Who's the first one who's putting himself forward?
+> Thaisa: A knight from Sparta, my famous father. And the picture on his shield is a black man from Ethiopia, reaching up to the sun. The words are, "Your light is life to me."
+> Simonides: He loves you well, if you're what he lives on. (The second knight walks past.) Who's the second one?
+> Thaisa: A prince from Macedon, my royal father. And the picture on his shield is a knight in armor, who's been beaten by a lady. The motto's in Spanish. "More by gentleness than by force." (The third knight walks past.)
+> Simonides: And what's the third?
+> Thaisa: The third's from Antioch. And his picture's a knight's crown of leaves. The words are, "The top of glory has led me on." (The fourth knight walks past.)
+> Simonides: What's the fourth?
+> Thaisa: A burning torch that's turned upside down. The words are, "What feeds me puts me out."
+> Simonides: That shows that beauty's got the power to do what it wants. It can set you on fire, and it can kill you. (The fifth knight walks past.)
+o|prefer|Put forward.
+o|renowned|Famous.
+o|Ethiope|Man from Ethiopia.
+o|The word|The motto.
+b|“Lux tua vita mihi.”|"Your light is my life." It's Latin.
+b|“Piu por dulzura|It's meant to be Spanish. It's a bit of a mess, but you can tell what he means.
+o|wreath of chivalry|Crown for a brave knight.
+b|“Me pompae|"The top of glory has carried me on."
+b|“Quod me alit|"What feeds me puts me out." If you turn a torch upside down, its own wax puts it out.
+o|inflame|Set on fire.
+@ 17-24
+> Thaisa: The fifth's a hand with clouds all round it, holding out some gold that somebody's testing with a stone. The motto's this: "That's how you should test if somebody's true." (The sixth knight, Pericles, walks past.)
+> Simonides: And what's the sixth, and the last one, that the knight himself gave you, so politely, and so gracefully?
+> Thaisa: He seems to be a stranger. But what he's brought is a dried-up branch, that's only green at the top. The motto is, "I live in this hope."
+> Simonides: That's got a neat meaning. He's in such a poor way now, and he hopes that you'll make his luck grow again.
+> First Lord: He'd better mean something better than he looks, because his outside doesn't say anything good about him. By his rusty clothes, he looks as if he's had more practice with a whip, driving a cart, than with a spear.
+> Second Lord: He may well be a stranger, because he's come to a grand show in very strange clothes.
+> Third Lord: And he's let his armor get rusty till today, on purpose, so that he could rub it clean in the dust.
+> Simonides: What people think is only a fool. It makes us judge what a man's like inside by what he's wearing outside. But wait, the knights are coming. We'll go up into the gallery. (They go.) (There's a lot of shouting outside, and they all shout, "The shabby knight!")
+o|environed|Surrounded.
+o|touchstone|A stone that you rubbed gold on, to see if it was real.
+b|“Sic spectanda|"This is how you test if somebody's true."
+o|courtesy|Good manners.
+p|A wither’d branch|It's dead, except for a bit of green at the end. All the rest have got lovely shields, with gold on them. He's found a stick.
+b|“In hac spe vivo.”|"I live in this hope."
+o|dejected|Unhappy.
+o|flourish|Grow.
+o|just commend|Fair praise.
+o|whipstock|Handle of a whip.
+o|strangely furnished|Oddly dressed.
+o|on set purpose|On purpose.
+j|to scour it in the dust|To scour is to rub clean. He's saying that he's going to fall off.
+o|scan|Judge.
+o|habit|Clothes.
+j|Opinion’s but a fool|All the lords are laughing at his rust. The king isn't. He says that only an idiot judges people by what they've got on.
+o|withdraw|Go.
+?|Why's he the only one who hands it over himself?|All the rest have got a squire, to carry their shield, and he hasn't got anybody. So he's got to do it. And that means that he's the only one who gets to stand right in front of her, and look at her.
+?|Do I have to remember these?|No. There are six of them, and it's like a fashion show. But look at the last one. The others are all about love, and fire, and glory. His is about being nearly dead, and not quite. She has to say it out loud: "I live in this hope." I think that's when it happens.
+?|Isn't that line the wrong way round?|It is, if you read it slowly. He says that we judge the outside by the inside, and he must mean that we judge the inside by the outside. Maybe the printer got it muddled up, or maybe the writer did. You can tell what he means. Don't laugh at people's clothes.
+EXPLAIN|The king and his daughter Thaisa watch the knights ride by. Each one's got a picture on his shield. The last one's Pericles, in rusty armor, with nobody to carry his shield for him, and a dead branch for a picture. The lords make fun of him, and the king tells them not to. Then they all start fighting, and you hear the crowd shouting for him.
+== 2.3
+WHERE|a|The same. A hall of state: a banquet prepared.
+WHO|King Simonides, Thaisa, and all the knights, at a big dinner.
+WANT|Thaisa wants to know who the shabby knight is.
+BEFORE|Pericles won the fight.
+@ 0-6
+> King Simonides, Thaisa, lords, servants and the knights come in, from the fighting.
+> Simonides: Knights, there's no need to say that you're welcome. If I wrote how well you fight, in front of what you've done, like the title page of a book, it'd be more than you expect, and more than it needs, because anything good speaks for itself when you see it. Get ready to have fun, because fun goes with a feast. You're princes, and you're my guests.
+> Thaisa: (to Pericles) But you're my knight, and my guest. I'm giving you this winner's crown of leaves, and I'm making you the king of today's happiness.
+> Pericles: It was more by luck, lady, than because I deserved it.
+> Simonides: Call it whatever you like, you won today. And I hope that there's nobody here who's jealous of it. When Art makes an artist, she decides to make some of them good, and others much better, and you're the one that she took the most trouble over. Come on, queen of the feast, because that's what you are, daughter. Sit down in your place here. Show the rest where to sit, as they deserve.
+> Knights: Good Simonides, you're doing us a great honor.
+> Simonides: Having you here makes our days happy. We love honor. If anybody hates honor, he hates the gods above.
+o|superfluous|Not needed.
+o|volume|Book.
+o|in show|When it's seen.
+o|commends|Praises.
+o|becomes|Suits.
+o|wreath|Crown of leaves.
+o|merit|Being good.
+o|framing|Making.
+o|decreed|Decided.
+o|exceed|Be better.
+o|her labour’d scholar|The pupil that she's worked hardest on.
+o|Marshal|Arrange.
+o|grace|Honor.
+o|glads|Makes happy.
+@ 7-16
+> Marshal: Sir, your place is over there.
+> Pericles: Somebody else ought to have it.
+> First Knight: Don't argue, sir. We're gentlemen, and we aren't jealous of great people, in our hearts or in our eyes, and we don't look down on low ones.
+> Pericles: You're very polite knights.
+> Simonides: Sit, sir, sit.
+> Pericles: (to himself) By Jove, who's the king of our thoughts, it's strange. I can't eat this fine food, because I'm only thinking about her.
+> Thaisa: (to herself) By Juno, who's the queen of marriage, everything that I eat has got no taste, because I wish that he was my dinner. (To Simonides.) He's certainly a brave gentleman.
+> Simonides: He's only a country gentleman. He hasn't done any more than the other knights have. He's broken a spear or so. Let's leave it at that.
+> Thaisa: To me he's like a diamond next to glass.
+> Pericles: (to himself) That king's like a picture of my father to me, and it tells me how glorious he was once. He had princes sitting round his throne, like stars, and he was the sun, for them to bow to. Everybody who saw him was like a smaller light, and took off his crown, because he was so far above them. And now his son's like a glowworm at night, that's got fire in the dark, and hasn't got any in the daylight. So I can see that Time's the king of men. He's their father, and he's their grave too, and he gives them what he wants to, and not what they ask for.
+o|yonder|Over there.
+j|Some other is more fit|He's won, and he still thinks that he should be sitting at the bottom.
+o|Contend|Argue.
+o|despise|Look down on.
+o|right courteous|Very polite.
+o|cates|Fine food.
+b|By Juno|She was the queen of the gods, and she looked after marriages.
+o|viands|Food.
+o|unsavoury|Without any taste.
+j|Wishing him my meat|She'd like to eat him up. They're both sitting there, looking at each other, and not eating. Her father's watching.
+o|gallant|Fine.
+o|staff|Spear.
+j|He’s but a country gentleman|He's teasing her. He likes him as much as she does.
+o|reverence|Bow to.
+o|beheld|Saw.
+o|vail|Take off.
+o|supremacy|Being the greatest.
+p|a glow-worm in the night|It's a little beetle that shines in the dark. In the daylight you can't see it.
+o|crave|Ask for.
+?|How do we know that it's real?|They both do the same thing. They're sitting at opposite ends of a long table, with all that food, and neither of them can swallow. They don't know about each other. We do. It's one of the nicest things about watching a play.
+?|Why's he so sad?|The king reminds him of his dad. He's sitting at somebody else's table, in rusty armor, and he remembers being a prince. He could tell them who he is. He doesn't. I think that he wants to see what they'll make of him without it.
+@ 17-26
+> Simonides: Well, knights, are you having fun?
+> Knights: Who could do anything else, with your majesty here?
+> Simonides: Here, with a cup that's full to the brim, and you fill yours up to the lips of the one that you love, we drink your health.
+> Knights: We thank your grace.
+> Simonides: But wait a bit. That knight over there's sitting there too sadly, as if what we've laid on at our court wasn't good enough for him. Haven't you noticed it, Thaisa?
+> Thaisa: What's it got to do with me, father?
+> Simonides: Oh, listen, my daughter. In this, princes ought to live like the gods above, who give freely to everybody who comes to honor them. And princes who don't are like gnats. They make a noise, and when you've killed one, you're amazed at how small it is. So, to make it sweeter for him that he's come, say that we're drinking this big cup of wine to him.
+> Thaisa: Oh, father, it isn't right for me to be so bold with a knight that I don't know. He may be offended that I've offered it, because men think that it's cheeky when women give them things.
+> Simonides: What! Do what I tell you, or you'll make me angry.
+> Thaisa: (to herself) Now, by the gods, nothing could please me more.
+o|stored unto the brim|Full to the top.
+o|melancholy|Sad.
+o|entertainment|Welcome.
+o|countervail|Be as good as.
+o|attend|Listen.
+p|like to gnats|A gnat makes a big noise, and then you squash it, and there's nothing there.
+o|standing-bowl|Big cup with a foot.
+o|befits|Suits.
+o|proffer|Offer.
+o|impudence|Cheek.
+o|move|Make angry.
+j|he could not please me better|She said, "Oh, no, Father, I couldn't possibly," and she's nearly out of her chair.
+?|Is she tricking her father?|He's tricking her as well. He likes the boy, and he can see that she does, so he pretends to give her an order. And she pretends that she doesn't want to do it. They're both terrible at it, and they're both having fun. Think about that other father, with his riddle.
+@ 27-35:3
+> Simonides: And tell him, too, that we'd like to know from him where he's from, and what his name is, and who his parents are.
+> Thaisa: (to Pericles) The king, my father, sir, has drunk your health.
+> Pericles: I thank him.
+> Thaisa: He wishes that it was that much more blood in your life.
+> Pericles: I thank him, and you too, and I'll gladly drink to him.
+> Thaisa: And he'd also like to know from you where you're from, and what your name is, and who your parents are.
+> Pericles: I'm a gentleman from Tyre. My name's Pericles. I've been taught about books, and about fighting. I was looking for adventures in the world, and the rough sea robbed me of my ships and my men, and after the shipwreck it drove me onto this shore.
+> Thaisa: (to Simonides) He thanks your grace. He says that he's called Pericles, a gentleman from Tyre, and that it's only because he was unlucky at sea that he lost his ships and his men, and got thrown up on this shore.
+> Simonides: Now, by the gods, I'm sorry about his bad luck, and I'm going to wake him up out of his sadness. Come on, gentlemen, we've been sitting here for too long over nothing, and we're wasting time, when there's some more fun to have.
+o|parentage|Family.
+o|pledge|Drink to.
+o|reft|Robbed.
+o|trifles|Small things.
+o|revels|Fun.
+@ 35:4-39:*
+> Simonides: You can go just as you are, in your armor. It'll be just right for a soldiers' dance. I won't have any excuses, about how loud music's too rough for ladies' heads, because they love men in armor as well as they do in bed. (The knights dance.) So, it was a good idea to ask, because it was done so well. Come on, sir. Here's a lady who needs to get out of breath too. And I've heard that you knights of Tyre are excellent at getting ladies to skip about, and that you're just as good at the slow dances.
+> Pericles: The ones who practice are, my lord.
+> Simonides: Oh, that's as good as saying that you don't want to be told how polite you are. (The knights and the ladies dance.) Let go, let go. Thanks, gentlemen, all of you. You've all done well. (To Pericles.) But you were the best. Pages, bring some lights, and take these knights to their different rooms! (To Pericles.) As for yours, sir, we've told them to put you next to our own.
+> Pericles: I'm at your grace's service.
+> Simonides: Princes, it's too late to talk about love, and I know that that's what you're aiming at. So go off to bed, all of you. Tomorrow you can all do your best to win. (They go.)
+o|address’d|Dressed.
+o|harsh|Rough.
+j|they love men in arms as well as beds|"In arms" means in armor, and it means the other thing.
+o|breathing|Exercise.
+o|trip|Skip. It's a bit rude, too.
+o|measures|Slow dances.
+o|denied|Not given.
+j|Unclasp, unclasp|"All right, you can let go now." The music's stopped, and they haven't.
+o|several lodgings|Own rooms.
+o|level|Aim.
+o|betake|Go.
+o|speeding|Winning.
+?|Is it love at first sight?|It is, and it's all done with food. Neither of them can eat. The king's making it as hard for them as he can, and he's having a wonderful time. Remember the other king, with a daughter that he wouldn't let anybody have. This one's pushing her across the table.
+EXPLAIN|Pericles won. Thaisa puts the winner's crown on him, and they can't stop looking at each other. He's sad, because the king reminds him of his father. The king sends her over to cheer him up, and find out who he is. He says that he's just a gentleman from Tyre. Then they all dance.
+== 2.4
+WHERE|a|Tyre. A room in the Governor’s house.
+WHO|Helicanus, who's looking after Tyre, and Escanes. Then some cross lords.
+WANT|The lords want a king.
+BEFORE|Pericles has been away for a long time, and nobody knows if he's alive.
+@ 0-10
+> Helicanus and Escanes come in.
+> Helicanus: No, Escanes, I'll tell you this. Antiochus was sleeping with his own daughter. And the highest gods didn't want to keep back his punishment any longer. They'd got it ready for that horrible, deadly crime. So right at the top of all his pride, and all his glory, when he was sitting in a chariot that was worth more than you could count, with his daughter next to him, a fire came down from heaven, and shriveled up their bodies, till they were disgusting. They stank so much that all the people who'd worshipped them before they fell now think that it's beneath them to use their hands to bury them.
+> Escanes: It was very strange.
+> Helicanus: And yet it was only fair. This king was great, but being great couldn't stop heaven's arrow. Sin got what it had earned.
+> Escanes: That's very true.
+> Two or three lords come in.
+> First Lord: Look, there's nobody that he'll listen to, in private, or in the council, except for him.
+> Second Lord: We won't be upset any longer without saying something about it.
+> Third Lord: And a curse on anybody who won't back us up.
+> First Lord: Come with me, then. Lord Helicanus, a word.
+> Helicanus: With me? You're welcome. Good day, my lords.
+o|minding|Wanting.
+o|vengeance|Punishment.
+o|in store|Ready.
+o|heinous capital offence|Horrible crime, that you should die for.
+o|inestimable|Too much to count.
+o|shrivell’d|Dried up.
+o|loathing|Disgust.
+o|adored|Worshipped.
+o|ere|Before.
+o|Scorn|Are too proud.
+o|bar|Stop.
+o|shaft|Arrow.
+j|sin had his reward|It's a very quick way of getting rid of a villain. A thunderbolt! We never see him again.
+o|conference|Talk.
+o|respect|Influence.
+o|grieve|Upset us.
+o|reproof|Complaint.
+o|second|Support.
+?|Did the daughter deserve it?|No. I don't think so at all. She got burned up, in the same chariot as him, and nobody says a word about it. Gower thinks that she was bad. I think that it's the unfairest thing in the play. Later on there'll be another daughter who's in terrible danger, and the gods will be a bit more careful.
+@ 11-15
+> First Lord: You ought to know that our complaints have come up to the top, and now they're overflowing at last.
+> Helicanus: Your complaints! What about? Don't be unfair to the prince that you love.
+> First Lord: Then don't be unfair to yourself, noble Helicanus. If the prince is alive, let us go and greet him, or let us know which bit of the earth is lucky enough to have him breathing on it. If he's alive anywhere in the world, we'll look for him. If he's resting in his grave, we'll find him there. And then we'll know for certain. Either he's alive, to rule us, or he's dead, and we've got a reason to cry at his funeral, and we're left free to choose somebody.
+> Second Lord: And to tell the truth, we think it's most likely that he's dead. And we know that this kingdom hasn't got a head on it. A good house without a roof soon falls to bits. So you, noble sir, who know best how to rule, and how to be a king, we're bowing to you now, as our king.
+> All: Long live noble Helicanus!
+o|griefs|Complaints.
+o|at length|At last.
+o|wrong not|Don't be unfair to.
+o|salute|Greet.
+p|what ground’s made happy|He's saying that the ground's lucky, if he's breathing on it.
+o|resolved|Certain.
+o|election|Choice.
+o|the strongest in our censure|Most likely, we think.
+o|goodly|Fine.
+o|submit unto|Bow to.
+j|Live, noble Helicane|They've offered him the crown. He's old, and he's been running the place for years. All that he's got to do is say yes.
+?|Why do they need a king so badly?|They say that a house without a roof falls to bits. If nobody's in charge, somebody will fight to be, and then it's a war. They aren't being nasty. They've waited a long time, and there hasn't been a letter. You'd get worried too.
+@ 16-18
+> Helicanus: For the sake of honor, don't give me your votes. If you love Prince Pericles, don't. If I took what you're offering me, I'd be jumping into the sea, where there's an hour of trouble for every minute of rest. Let me beg you to put up with your king being away for one more year. If that time's up, and he hasn't come back, I'll be old, and patient, and I'll wear your yoke. But if I can't get you to do this for love, go and look for him, like nobles, like noble subjects, and spend your courage on the search. And if you find him, and get him to come back, you'll sit round his crown like diamonds.
+> First Lord: Anybody who won't give in to good sense is a fool. And since Lord Helicanus is telling us to, we'll do our best, and go traveling.
+> Helicanus: Then you love us, and we love you, and we'll shake hands. When the lords stick together like this, a kingdom will always stand. (They go.)
+o|forbear your suffrages|Don't vote for me.
+o|entreat|Beg.
+o|Forbear the absence|Put up with being without.
+o|expired|Over.
+o|yoke|Heavy wooden bar that an ox wears.
+o|win|Get.
+o|adventurous worth|Courage.
+o|enjoineth|Orders.
+o|endeavour us|Do our best.
+o|peers thus knit|Lords join together like this.
+?|Would you say yes?|Most people in Shakespeare would. They'd have said yes, and then had Pericles murdered. Helicanus says, "Give him a year." He's the best man in the play, I think, and he never gets anything for it.
+EXPLAIN|Antiochus is dead. He was hit by fire from heaven. So Pericles could go home. But he doesn't know, and nobody knows where he is. The lords of Tyre want Helicanus to be their king instead. He says no. He asks them to wait for a year, and go and look for Pericles.
+== 2.5
+WHERE|a|Pentapolis. A room in the palace.
+WHO|King Simonides, who's enjoying himself. Pericles and Thaisa.
+WANT|He wants Pericles to marry his daughter. He's pretending that he doesn't.
+BEFORE|Thaisa's written her father a letter.
+@ 0-6
+> King Simonides comes in at one door, reading a letter, and the knights meet him.
+> First Knight: Good morning to good Simonides.
+> Simonides: Knights, I've got to tell you this from my daughter. She isn't going to get married for the next twelve months. Only she knows the reason, and there's no way that I can get it out of her.
+> Second Knight: Can't we see her, my lord?
+> Simonides: Honestly, there isn't any way. She's shut herself up in her room so strictly that it's impossible. She's going to wear Diana's uniform for one more year. She's sworn it, in front of the moon, and she won't break it, on her honor as a virgin.
+> Third Knight: We don't want to say goodbye, but we're going. (The knights go.)
+> Simonides: So, that's got rid of them nicely. Now for my daughter's letter. She tells me in it that she's going to marry the stranger knight, or else she'll never look at the day or the light again. That's good, my girl. You've chosen the same one as I have. I like that very much. Look how sure she is about it, and she doesn't care if I like it or not! Well, I do approve of her choice, and I'm not going to let it be put off any longer. Hush! Here he comes. I've got to pretend.
+o|Good morrow|Good morning.
+o|undertake|Start on.
+o|access|A way in.
+o|strictly|Firmly.
+b|Diana’s livery|Diana was the goddess of the moon, and of women who weren't married. A livery's a uniform. She means that she won't get married for a year. Cynthia's another name for the same goddess.
+o|vow’d|Sworn.
+o|Loath|Not wanting.
+j|They are well dispatch’d|It's a complete lie. He's made it all up, to get rid of them.
+o|absolute|Sure.
+o|commend|Praise.
+o|Soft|Hush.
+o|dissemble|Hide.
+@ 7-19
+> Pericles comes in.
+> Pericles: I wish good Simonides all the luck there is!
+> Simonides: And the same to you, sir! I'm grateful to you for your sweet music last night. I promise you, my ears have never been better fed, with such a lovely, pleasing sound.
+> Pericles: That's because your grace likes to praise people, and not because I deserve it.
+> Simonides: Sir, you're Music's master.
+> Pericles: I'm the worst of all her pupils, my good lord.
+> Simonides: Let me ask you one thing. What do you think of my daughter, sir?
+> Pericles: She's a very good princess.
+> Simonides: And she's beautiful too, isn't she?
+> Pericles: Like a beautiful day in summer. Amazingly beautiful.
+> Simonides: Sir, my daughter thinks a lot of you. Yes, so much that you've got to be her teacher, and she's going to be your pupil. So watch out.
+> Pericles: I'm not good enough to be her schoolteacher.
+> Simonides: She doesn't think so. Read what she's written here, if you don't believe me.
+o|beholding|Grateful.
+b|your sweet music|He must've been playing, or singing, last night, after we stopped watching.
+o|Protest|Promise.
+o|desert|Being good enough.
+o|virtuous|Good.
+j|she is fair too, is she not|He's enjoying this so much.
+j|you must be her master|Pericles thinks that he's being asked to give music lessons.
+o|peruse|Read.
+o|else|If you don't believe me.
+@ 20-28
+> Pericles: (to himself) What's this? A letter, saying that she loves the knight of Tyre! It's a sly trick of the king's, to have my life. (To Simonides.) Oh, don't try to trap me, kind lord. I'm a stranger, and a gentleman in trouble, and I never aimed as high as loving your daughter. I've only tried to do everything that I could to honor her.
+> Simonides: You've put a spell on my daughter, and you're a villain.
+> Pericles: By the gods, I haven't. I never thought of doing you any wrong. And I never started anything yet that could've won her love, or made you angry.
+> Simonides: Traitor, you're lying.
+> Pericles: Traitor!
+> Simonides: Yes, traitor.
+> Pericles: If anybody calls me a traitor, unless it's the king, he's a liar, right down in his throat.
+> Simonides: (to himself) Now, by the gods, I like how brave he is.
+> Pericles: What I do is as noble as what I think, and neither of them ever tasted of anything low. I came to your court for honor's sake, and not to be a rebel against her. And if anybody thinks something else about me, this sword's going to prove that he's the enemy of honor.
+j|’Tis the king’s subtlety to have my life|The last time that a king had a daughter, there was a riddle, and a row of heads. He's not going to be caught again.
+o|entrap|Catch in a trap.
+o|gracious|Kind.
+o|distressed|In trouble.
+o|bent all offices|Did everything I could.
+o|bewitch’d|Put a spell on.
+o|levy offence|Mean any harm.
+o|commence|Start.
+o|displeasure|Anger.
+j|unless it be the king|He's just told somebody that he's a liar. Then he remembers who he's talking to.
+o|applaud|Admire.
+o|relish’d|Tasted.
+o|base|Low.
+o|accounts|Thinks.
+?|Is he right to be scared?|Of course he is. He's been here before. There's a king, and he's got a beautiful daughter, and he hands you something to read. Last time it was a riddle, and it nearly killed him. This time it's a love letter. It's the same scene, turned inside out.
+@ 29-38
+> Simonides: No? Here comes my daughter. She can tell us.
+> Thaisa comes in.
+> Pericles: Then, since you're as good as you're beautiful, tell your angry father if my tongue ever asked you, or my hand ever signed its name to any syllable, that made love to you.
+> Thaisa: Why, sir, suppose you had. Who'd be offended by something that'd make me happy?
+> Simonides: Yes, my girl, are you as sure of yourself as that? (To himself.) I'm glad of it, with all my heart. (To them.) I'll tame you. I'll make you obey me. Are you going to give your love, and your affection, to a stranger, when I haven't said yes? (To himself.) And for all I know, his blood may be as great as mine, and I can't think that it isn't. (To them.) So listen to me, my girl, either make what you want fit with what I want, and you, sir, you listen, either do as I tell you, or I'll make you... man and wife. No, come on, your hands and your lips have got to sign it too. And now that you're joined, I'm going to destroy your hopes, like this. And here's something else to make you sad: God give you joy! Well, are you both pleased?
+> Thaisa: Yes, if you love me, sir.
+> Pericles: As much as I love my life, or the blood that feeds it.
+> Simonides: Well, do you both agree?
+> Both: Yes, if it please your majesty.
+> Simonides: It pleases me so much that I'm going to see you married. And then get yourselves to bed, as fast as you can. (They go.)
+o|Resolve|Tell.
+o|solicit|Ask.
+o|subscribe|Sign.
+j|Who takes offence at that would make me glad|"Did he say that he loved you?" "No. Why, who'd mind if he did?"
+o|peremptory|Sure of yourself.
+o|subjection|Being ruled.
+o|consent|Permission.
+o|Bestow|Give.
+o|aught|Anything.
+o|contrary|Opposite.
+o|frame|Fit.
+j|or I will make you—|He's shouting, and he's waving his arms, and they're terrified. "Or I'll make you... man and wife."
+j|I’ll thus your hopes destroy|He's still pretending to be furious, while he's putting their hands together.
+o|fosters|Feeds.
+o|wed|Married.
+?|When do you think they guess?|I think that she guesses first. She knows him. It's Pericles who's really scared, because he's met a king like this before, and it wasn't a joke that time. You can play it so that he's still got his hand on his sword when he finds out that he's married.
+?|Is he a good father?|He's a lovely one, and he's a terrible actor. He wants her to be happy, and he likes the boy, and he can't resist frightening them for five minutes first. After Antiochus, it's like opening a window.
+EXPLAIN|King Simonides gets rid of the other knights. Thaisa's written to tell him that she loves Pericles. He's delighted, but he pretends to be furious. He shouts at Pericles, and Pericles stands up to him. Then Thaisa comes in, and says that she wouldn't mind being loved by him. The king shouts at both of them, and then he tells them to get married.
