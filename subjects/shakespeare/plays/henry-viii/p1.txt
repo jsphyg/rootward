@@ -1,0 +1,245 @@
+== 1.P
+WHERE|e|
+WHO|One actor, by himself, talking to you.
+WANT|He wants you to be quiet, and to be sad.
+BEFORE|Nothing's happened yet.
+@ 0
+> Prologue: I'm not here to make you laugh any more. What we're showing you now has got a heavy, serious face. It's sad, and grand, and moving, full of greatness and sorrow. They're noble scenes, the kind that make your eyes run. If you can feel pity, you can let a tear fall here, if you like. The story's going to deserve it. If you've paid your money because you hope that you can believe what you see, you may find some truth here too. If you've only come to see one or two fine shows, and you'll say that the play's all right if you get them, then keep still, and be willing, and I promise that you'll get your shilling's worth in two short hours. The only people who'll be let down are the ones who came to hear a jolly, dirty play, and the noise of shields, or to see a man in a long patchwork coat with yellow edges. Because, kind listeners, you should know that if we put the truth that we've chosen next to a show like that, with a fool and a fight in it, we'd be throwing away our own brains, and people's good opinion that what we're going to show you is only what's true. And we'd never have an understanding friend left. So, for goodness' sake, since everybody knows that you're the best and the luckiest audience in town, be as sad as we'd like to make you. Imagine that you're seeing the very people in our noble story, as if they were alive. Imagine that you're seeing them when they're great, with crowds pushing and sweating behind them, and a thousand friends. And then, in a moment, see how soon all that greatness runs into misery. And if you can be cheerful after that, I'll say that a man can cry on his wedding day.
+== 1.1
+WHERE|a|London. An ante-chamber in the palace.
+WHO|The Duke of Buckingham, the Duke of Norfolk and Lord Abergavenny. Cardinal Wolsey walks through.
+WANT|Buckingham wants to tell the king what he thinks of the cardinal.
+BEFORE|King Henry's just been to France, to meet the French king. It was the most expensive party in the world.
+@ 0-5
+> The Duke of Norfolk comes in through one door. The Duke of Buckingham and Lord Abergavenny come in through the other.
+> Buckingham: Good morning, it's good to see you. How have you been, since we last saw each other in France?
+> Norfolk: Thank you, your grace, I've been well. And I've been amazed at what I saw there ever since.
+> Buckingham: I caught a fever at the wrong time, and it kept me a prisoner in my room, when those two glorious suns, those two lights of the world, met in the valley of Andren.
+> Norfolk: Between Guynes and Arde. I was there, and I saw them greet each other on horseback. And when they got down, I saw how they held on to each other, and hugged, as if they were growing together. And if they had, what four kings could've weighed as much as the one that you'd have made out of those two?
+> Buckingham: All that time, I was my bedroom's prisoner.
+@ 6-8
+> Norfolk: Then you missed seeing all the glory on earth. You could say that, till then, splendor had been single, and now it had got married to somebody above it. Every day taught the next day how to do it, till the last one had all the wonders of the ones before. Today the French would be all glittering, all in gold, like pagan gods, and they'd outshine the English. And tomorrow they'd make Britain look like India, and every man who stood there looked like a gold mine. Their tiny pages were like little angels, all covered in gold. And the ladies, who weren't used to work, nearly sweated from carrying all that splendor, so that the work was as good as makeup. This show would be called the best ever, and then the next night made it look like a fool and a beggar. The two kings shone the same. First one was the best, and then the other, depending on which one was there. Whoever you were looking at was the one that you praised. And when they were both there, people said that they could only see one, and nobody who could tell the difference dared to wag his tongue and say which was better. That's what people call them, suns. And when these suns sent their messengers out, to challenge the noble gentlemen to a fight, they did things that you can't even imagine. So now that we've seen that it could happen, people believed that old fairy story about Bevis.
+> Buckingham: Oh, you're going too far.
+> Norfolk: As I'm a gentleman, and I love the truth, because it's honorable, however well anybody told it to you, it'd lose some of the life that was in the thing itself. It was all fit for a king. Nothing went against the plan. It was in such good order that you could see everything. Everybody did his job, and did it perfectly.
+@ 9-18
+> Buckingham: Who was in charge? I mean, who put the body and the arms and legs of this great entertainment together, do you think?
+> Norfolk: Somebody that you'd certainly never expect to be in that kind of business.
+> Buckingham: Please, who, my lord?
+> Norfolk: It was all organized by the good sense of the very reverend Cardinal of York.
+> Buckingham: May the devil take him! There isn't a pie that his ambitious finger isn't in. What business had he got with all this wild showing off? I'm amazed that a lump of fat like that can soak up the kind sun's rays, with his great big body, and keep them off the earth.
+> Norfolk: Well, sir, there's something in him that drives him to it. He hasn't got a great family to hold him up, that marks out the way for the ones who come after. Nobody's called him up for great things that he's done for the crown. He isn't related to important people who can help him. He's like a spider. He lets us know that he makes his own way, with a web that he's spun out of himself, by the strength of what he's worth. It's a gift that heaven gave him, and it buys him the place next to the king.
+> Abergavenny: I can't tell what heaven's given him. Let somebody wiser look into that. But I can see his pride peeping out through every bit of him. Where did he get that, if it wasn't from hell? The devil must be a miser, or he's given it all away already, and this one's starting a new hell in himself.
+> Buckingham: On this trip to France, why the devil did he take it on himself to choose who should go with the king, without asking the king? He made up the list of all the gentlemen, and for the most part they were the ones that he wanted to give a lot of expense to, and very little honor. And his own letter had to bring in anybody that he put on the paper, without asking the honorable council.
+> Abergavenny: I know relations of mine, three at least, who've made such a hole in their estates with this that they'll never be as rich as they used to be.
+> Buckingham: Oh, lots of them broke their backs, carrying their houses on them for this great journey. And what did all that vanity do, except start a conversation that never got anywhere?
+@ 19-26
+> Norfolk: I'm sorry to say that I think the peace between the French and us isn't worth what it cost to make it.
+> Buckingham: After that horrible storm that came next, everybody was like somebody with a voice from God. They hadn't talked to each other about it, and they all broke out with the same prophecy, that this storm had torn the clothes off the peace, and it meant that it was going to be broken suddenly.
+> Norfolk: And it's come out now, like a bud. France has cracked the agreement, and taken our merchants' goods, at Bordeaux.
+> Abergavenny: Is that why they've shut the ambassador up?
+> Norfolk: Yes, it is.
+> Abergavenny: That's a fine thing to call a peace. And we paid much too much for it!
+> Buckingham: Why, it was our reverend cardinal who managed the whole business.
+> Norfolk: If your grace doesn't mind my saying so, people have noticed the private quarrel between you and the cardinal. Here's my advice, and it comes from a heart that wants you to have honor, and to be safe. When you think about how much the cardinal hates you, think about how powerful he is, too. And think about this. Whatever his hatred wants to do, he's got the power to find somebody to do it. You know what he's like. He takes revenge. And I know that his sword's got a sharp edge. It's long, and you could say that it reaches a long way. And if it won't reach, he throws it. Keep my advice in your heart, and you'll find that it's good for you. Look, here comes that rock that I'm telling you to keep away from.
+@ 27-33
+> Cardinal Wolsey comes in, with the bag that holds the king's seal carried in front of him, and some of the guard, and two secretaries with papers. As he goes by, the cardinal stares at Buckingham, and Buckingham stares at him, and they're both full of scorn.
+> Wolsey: The Duke of Buckingham's manager, eh? Where's what he told them?
+> First Secretary: Here, sir.
+> Wolsey: Is the man himself ready?
+> First Secretary: Yes, your grace.
+> Wolsey: Well, then we'll know some more. And Buckingham won't look so grand. (Wolsey goes, with his people.)
+> Buckingham: That butcher's dog has got a poisonous bite, and I haven't got the power to muzzle him. So I'd better not wake him up, when he's asleep. A beggar's book-learning's worth more than a noble's blood.
+@ 34-38
+> Norfolk: What, are you angry? Ask God to calm you down. That's the only medicine that'll do you any good.
+> Buckingham: I could see in his face that he's got something against me. His eyes insulted me, as if I was something that he'd trodden in. He's cheating me with some trick, right this minute. He's gone to the king. I'll go after him, and stare him down.
+> Norfolk: Wait, my lord, and let your good sense ask your temper what it is that you're going to do. When you climb a steep hill, you've got to start slowly. Anger's like a fiery horse. If you let him go the way that he wants, his own spirit wears him out. Nobody in England can give me advice as well as you. So be as good to yourself as you'd be to a friend.
+> Buckingham: I'm going to the king. And I'll use an honorable mouth to shout down that cheeky man from Ipswich, or else I'll tell everybody that it makes no difference who you are.
+> Norfolk: Listen. Don't make the furnace so hot for your enemy that you burn yourself. If we go too wild and too fast, we can run right past what we're running at, and miss it. Don't you know that when a fire makes the pot boil over, it looks as if there's more in it, but it's wasting it? Listen to me. I'll say it again. There isn't anybody in England who could tell you what to do better than you could, if you'd only use some cool sense to put out your angry fire, or even turn it down.
+@ 39-42
+> Buckingham: Sir, I'm grateful to you, and I'll go along with what you say. But this fellow's proud, right to the top. It isn't my temper that makes me name him. I've got honest reasons, and information, and proof as clear as a spring in July, when you can see every bit of gravel. And I know that he's crooked, and he's a traitor.
+> Norfolk: Don't say "traitor".
+> Buckingham: I'll say it to the king, and I'll stand by it, as firm as a rock on the shore. Listen. This holy fox, or wolf, or both, because he's as greedy as he's cunning, and he's as fond of doing harm as he's good at it, and his mind and his job are giving each other a disease, yes, and back again. He only wanted to show how grand he was in France, as well as here at home. So he put it into our master the king's head to make that last expensive agreement, and have the meeting that swallowed up so much money, and broke like a glass when you're washing it.
+> Norfolk: Honestly, it did.
+@ 43-45
+> Buckingham: Please, let me go on, sir. This cunning cardinal wrote the terms of the agreement just as he liked. And they were signed because he shouted, "Let it be so." And it was as much use as giving a crutch to a dead man. But our lord the cardinal did it, so it's all right. Good old Wolsey did it, and he can't make a mistake. Now here's what comes next, and I think that it's a kind of puppy, and its mother's called treason. The Emperor Charles came to visit us, and he pretended that it was to see the queen, his aunt. That was his excuse, but he really came to whisper to Wolsey. He was afraid that this meeting between England and France might do him some harm, if we were friends. He could see trouble peeping out of the agreement. So he makes a secret deal with our cardinal, and I believe, and I'm right to, because I'm sure that the emperor paid before he promised, so that he got what he asked for before he'd asked for it. And when the road had been made, and paved with gold, this is what the emperor wanted: would he please change the king's mind, and break that peace? The king ought to know, and he will soon, from me, that this is how the cardinal buys and sells his honor, whenever he feels like it, and for himself.
+> Norfolk: I'm sorry to hear this about him. And I wish that somebody had got it a bit wrong.
+> Buckingham: No, not a syllable. I'm telling you exactly what he's like, and that's how he'll look when it's proved.
+@ 46-53
+> Brandon comes in, with an officer in front of him, and two or three of the guard.
+> Brandon: Do your job, officer.
+> Sergeant: Sir, my lord the Duke of Buckingham, and Earl of Hereford, Stafford and Northampton, I'm arresting you for high treason, in the name of our great king.
+> Buckingham: You see, my lord, the net's fallen on me! They're going to kill me with plots and tricks.
+> Brandon: I'm sorry to see you lose your freedom, and to have to watch it. The king wants you to go to the Tower.
+> Buckingham: It won't do me any good to say that I'm innocent. They've put a dye on me, and it makes the whitest bit of me look black. May heaven's will be done, in this and in everything! I obey. Oh, my Lord Abergavenny, goodbye!
+> Brandon: No, he's got to go with you. (To Abergavenny.) The king wants you to go to the Tower too, till you hear what else he's decided.
+> Abergavenny: As the duke said, may heaven's will be done, and I'll obey what the king wants!
+@ 54-59
+> Brandon: Here's an order from the king to arrest Lord Montacute, and the duke's priest, John de la Car, and one Gilbert Peck, his secretary...
+> Buckingham: I see, I see. These are the arms and legs of the plot. No more, I hope.
+> Brandon: And a monk from the Chartreux.
+> Buckingham: Oh, Nicholas Hopkins?
+> Brandon: Yes.
+> Buckingham: My manager's a liar. The great cardinal's shown him some gold. They've measured my life already. I'm the shadow of poor Buckingham. This very minute a cloud's taking my shape, and blocking out my clear sun. My lord, goodbye. (They go.)
+== 1.2
+WHERE|a|The same. The council-chamber.
+WHO|King Henry, Cardinal Wolsey and Queen Katherine. Then the Duke of Buckingham's manager.
+WANT|The queen wants to help the poor. Wolsey wants to get rid of Buckingham.
+BEFORE|Buckingham's just been arrested.
+@ 0-4
+> Trumpets. The king comes in, leaning on the cardinal's shoulder, with the nobles, and Sir Thomas Lovell. The cardinal sits down at the king's feet, on his right side.
+> King: I thank you for taking such good care of me, with my life, and the best part of it. There was a gang with a loaded gun pointing at me, and I'm grateful to you for stopping it. Have that gentleman of Buckingham's called in. I'll hear him swear to what he's confessed, himself, and he's going to go through his master's treasons again, one by one.
+> There's a noise outside, and people shouting, "Make way for the queen!" Queen Katherine comes in, with the Duke of Norfolk showing her the way, and the Duke of Suffolk. She kneels. The king gets up from his throne, and lifts her up, and kisses her, and sits her down next to him.
+> Queen Katherine: No, I've got to kneel for longer. I've come to ask for something.
+> King: Get up, and sit down beside us. You needn't ever mention half of what you want. You've got half our power. And the other half's yours before you ask. Say what you want, and take it.
+@ 5-8
+> Queen Katherine: Thank you, your majesty. I'm asking you to love yourself, and as part of that, not to forget about your honor, or how great your job is. That's what I've come for.
+> King: Go on, my lady.
+> Queen Katherine: Quite a lot of people have been asking me, and they're loyal people, because your subjects are badly upset. Orders have been sent out to them, and it's cracked the heart of all their loyalty. My good lord cardinal, they're saying the bitterest things about you, because they think that you're the one who put these taxes on them. But our master the king, and may heaven keep any dirt off his honor, even he hasn't escaped. They're saying rude things. Yes, it's the kind of talk that breaks right through loyalty, and it nearly looks like a noisy rebellion.
+> Norfolk: It doesn't nearly look like it. It is one. Because of these taxes, all the cloth-makers can't afford to keep the many people who work for them. So they've sent away the spinners, and the combers, and the cleaners, and the weavers. They don't know how to do anything else, and they're hungry, and they haven't got any other way to live. They're so desperate that they don't care what happens, and they're all in an uproar. There's danger there, and it's one of them.
+@ 9-14
+> King: Taxes! What on? And what tax? My lord cardinal, they're blaming you for it as well as us. Do you know about this tax?
+> Wolsey: Please, sir, I only know a small part of anything that the government does. I'm only marching in the front row with the others, and we're all in step.
+> Queen Katherine: No, my lord, you don't know any more than the others. But you make the things that they all know about, and they aren't good for the people who don't want to know about them, and who've got to meet them, whether they like it or not. These taxes that my king wants to hear about, it hurts just to listen to them, and if you've got to carry them, your back breaks under the load. They say that you thought of them, or else they're shouting at you much too hard.
+> King: Taxes again! What sort of tax? Tell us, what kind of tax is it?
+> Queen Katherine: I'm going much too far, and trying your patience. But I'm being brave, because you promised that you'd forgive me. What's hurting your subjects is these orders. They make everybody pay a sixth of everything that they own, and it's got to be paid at once. And they say that it's for your wars in France. It's making people say bold things. Their tongues spit out their duty, and their hearts have gone cold, and loyalty's frozen in them. They used to pray for you, and now they swear at you. It's got so far that all this good obedience does whatever its temper tells it. I wish that your highness would think about it quickly, because there's nothing more important.
+> King: I swear, this isn't what we want.
+@ 15-16
+> Wolsey: And as for me, I've only gone as far in this as one vote, and I didn't even give that till the clever judges had said yes. If I'm being insulted by ignorant tongues, that don't know what I'm able to do, or what I'm like, but still want to write the history of what I've done, then let me say that it's only what happens when you've got a high place. It's the thorn bush that goodness has got to push its way through. We mustn't stop doing what's necessary because we're afraid of meeting spiteful critics. They're like hungry fish, that always follow a ship that's just been fitted out, and never get anything but wanting it. The best things that we do are often misunderstood, by people who are sick, or weak, and they say that we didn't do them, or that we shouldn't have. And the worst things that we do please a coarser sort of person, just as often, and they shout that it's the best thing that we ever did. If we stand still, because we're afraid that people will laugh at us, or grumble, when we move, we ought to grow roots here where we sit, or else just sit here like statues.
+> King: When things are done well, and carefully, you don't need to be afraid of them. When things are done that have never been done before, you've got to be afraid of what'll come of them. Is there any other order that's been like this one? I don't believe that there is. We mustn't tear our subjects away from the law, and stick them on to whatever we feel like. A sixth of everything? That's a payment to make you shake! Why, we're taking branches, and bark, and part of the trunk, from every tree. And though we leave it with a root, when it's been hacked about like that, the air's going to drink up the sap. Send our letters to every county where they're arguing about this, and pardon everybody freely who's said no to this order. Please see to it. I'm leaving it to you.
+@ 17-22
+> Wolsey: (to the secretary) A word with you. Get letters written to every county, about the king being kind, and forgiving them. The people are upset, and they think badly of me. Have it put about that it was because I asked for it that this has been canceled, and they've been forgiven. I'll tell you soon what else to do. (The secretary goes.)
+> The duke's manager comes in.
+> Queen Katherine: I'm sorry that the Duke of Buckingham has made you angry with him.
+> King: It makes a lot of people sad. The gentleman's got a good education, and he's a wonderful speaker. Nature never gave anybody more. He's been so well taught that he could teach great teachers, and never need to ask anybody else for help. But look, when all those noble gifts turn out to be badly used, because the mind's gone bad, they change into something nasty, ten times uglier than they were ever beautiful. This man was so perfect that they called him a wonder. When we listened to him, we were nearly enchanted, and an hour of him talking didn't seem like a minute. And he, my lady, has taken all those graces that he used to have, and dressed them up like monsters, and he's turned as black as if he'd been smeared with hell. Sit by us. You'll hear things about him that'd make honor sad. This gentleman was the one that he trusted. Tell him to go through those plots again, that he's told us about already. We can't feel them too little, or hear about them too much.
+> Wolsey: Come forward, and be brave, and tell us what you've found out about the Duke of Buckingham, like a careful subject.
+> King: Speak freely.
+@ 23-31
+> Surveyor: First, he often used to say, and it poisoned his talk every day, that if the king died without any children, he'd manage to get the crown for himself. I've heard him say these very words to his son-in-law, Lord Abergavenny. And he swore to him that he'd get revenge on the cardinal.
+> Wolsey: Please, your highness, notice this dangerous idea of his. He's no friend of yours, and he hasn't got his wish, so he wants to do you a lot of harm. And it stretches past you, to your friends.
+> Queen Katherine: My clever lord cardinal, be kind when you say things.
+> King: Go on. What did he say gave him a right to the crown, if we had no heir? Did you ever hear him say anything about that?
+> Surveyor: He got the idea from a silly prophecy by Nicholas Hopkins.
+> King: Who was that Hopkins?
+> Surveyor: Sir, he was a Chartreux friar, and the duke's priest. He fed him with words about being king, every minute.
+> King: How do you know this?
+> Surveyor: Not long before your highness hurried off to France, the duke was at the Rose, in Saint Lawrence Poultney's parish, and he asked me what the people in London were saying about the trip to France. I said that they were afraid that the French would break their word, and the king would be in danger. Right away the duke said that that was the worry, indeed, and that he thought it was going to prove the truth of some words that a holy monk had said. "He's often sent to me," he said, "asking me to let my chaplain, John de la Car, have an hour with him, at a good time, and hear about something important. And after he'd sworn him to secrecy, as if it was a confession, that my chaplain would never tell what he said to anybody alive, except me, then he was very serious, and sure of himself, and he said this, with a lot of pauses: 'Tell the duke that the king and his heirs won't do well. Tell him to try to make the ordinary people love him. The duke's going to rule England.'"
+@ 32-39
+> Queen Katherine: If I know who you are, you were the duke's manager, and you lost your job because his tenants complained about you. Take good care that you aren't accusing a noble person because you're angry, and spoiling your own soul, that's nobler. I say, take care. Yes, I beg you, with all my heart.
+> King: Let him go on. Carry on.
+> Surveyor: On my soul, I'm only going to tell the truth. I told my lord the duke that the devil might be fooling the monk with his tricks, and that it was dangerous for him to think about it so much, till it made him come up with a plan. And if he believed it, that was very likely to happen. He answered, "Rubbish, it can't do me any harm." And he went on to say that if the king had died, the last time that he was ill, the cardinal's head would've come off, and Sir Thomas Lovell's.
+> King: Ha! What, is it as rotten as that? Ah ha! There's harm in this man. Can you tell us any more?
+> Surveyor: I can, my lord.
+> King: Go on.
+> Surveyor: When we were at Greenwich, after your highness had told off the duke about Sir William Blomer...
+> King: I remember that. He'd sworn to be my servant, and the duke took him on as his. But go on. What happened then?
+@ 40-46
+> Surveyor: "If," he said, "I'd been locked up for that, in the Tower, I thought, then I would've done what my father meant to do to that thief Richard. When he was at Salisbury, he asked if he could come and see him. And if he'd been allowed to, while he was pretending to kneel, he would've put his knife into him."
+> King: What a giant of a traitor!
+> Wolsey: Now, madam, can his highness live freely, while this man's out of prison?
+> Queen Katherine: May God mend it all!
+> King: There's something else that wants to come out of you. What is it?
+> Surveyor: After "the duke, his father" and "the knife", he stood up tall, and he put one hand on his dagger, and the other one flat on his chest, and lifted up his eyes, and swore a horrible oath. And what it said was that, if he was treated badly, he'd go further than his father had, by as much as doing a thing goes further than only thinking about it.
+> King: So that's what he's after: putting his knife into us. He's under arrest. Have him tried right away. If he can find mercy in the law, he can have it. If he can't, he mustn't look for it from us. By day and night, he's a traitor, right to the top! (They go.)
+== 1.3
+WHERE|a|An ante-chamber in the palace.
+WHO|Three cheerful lords: the Lord Chamberlain, old Lord Sands and Sir Thomas Lovell.
+WANT|They want to laugh at everybody who's come back from France in silly clothes.
+BEFORE|They're on their way to a party at the cardinal's house.
+@ 0-5
+> The Lord Chamberlain and Lord Sands come in.
+> Chamberlain: Is it possible that France can put a spell on men, and turn them into such strange mysteries?
+> Sands: New fashions may be as silly as you like, and they may not even be manly, but people follow them.
+> Chamberlain: As far as I can see, all the good that our Englishmen have got out of this last trip is only a funny face or two. But they're good ones. When they pull them, you'd swear, right away, that their very noses had been advisers to King Pepin, or Clotharius, they're so grand.
+> Sands: They've all got new legs, and they're lame ones. If you'd never seen them walk before, you'd think that they'd all got a horse disease in their knees.
+> Chamberlain: Good God, my lord! And their clothes are cut in such a pagan way that they must've worn out all the Christian ones.
+@ 6-12
+> Sir Thomas Lovell comes in.
+> Chamberlain: Hello! What's the news, Sir Thomas Lovell?
+> Lovell: Honestly, my lord, I haven't heard any, except for the new notice that they've stuck up on the palace gate.
+> Chamberlain: What's it about?
+> Lovell: It's about reforming our smart gentlemen who've been traveling, and who fill up the court with quarrels, and chatter, and tailors.
+> Chamberlain: I'm glad that it's there. Now I'd ask our monsieurs to think that a man at the English court can be wise, even if he's never seen the Louvre.
+> Lovell: This is how it goes: they've got to leave off all those bits of silliness and feathers that they got in France, and all the fine points of stupidity that go with it, like duels, and fireworks, and making fun of better men than they could ever be, because they've picked up some foreign wisdom. They've got to give up believing in tennis, and long stockings, and short, puffed-up pants, and all those signs that they've traveled, and start thinking like honest men again. Or else they can pack up, and go back to their old playmates. I suppose that they'll be allowed to wear out the fag end of their bad habits there, and be laughed at.
+@ 13-18
+> Sands: It's time to give them some medicine. You can catch their diseases much too easily.
+> Chamberlain: What a loss it'll be to our ladies, not to have these pretty, silly things!
+> Lovell: Yes, indeed, there'll be some crying, my lords. The sly bastards have got a trick that works very fast, for getting ladies to lie down. There's nothing like a French song and a fiddle.
+> Sands: Let the devil fiddle with them! I'm glad that they're going, because you'll certainly never change them. Now an honest country lord like me, who's been out of the game for a long time, can bring his own simple tune, and get an hour of somebody listening. And, by Our Lady, they'll think that it's good music, too.
+> Chamberlain: Well said, Lord Sands. You're still as frisky as a colt.
+> Sands: Yes, my lord, and I always will be, as long as I've got a stump of a tooth left.
+@ 19-26
+> Chamberlain: Sir Thomas, where were you going?
+> Lovell: To the cardinal's. Your lordship's been invited too.
+> Chamberlain: Oh, that's true. He's giving a supper tonight, and it's a big one, for lots of lords and ladies. All the beauties of the kingdom will be there, I promise you.
+> Lovell: That churchman's got a generous mind, really, and a hand that gives as much as the land that feeds us. His kindness falls everywhere, like dew.
+> Chamberlain: There's no doubt that he's noble. Anybody who said something else about him would have a dirty mouth.
+> Sands: He can be, my lord. He's got the money. If he was mean, it'd look like a worse sin than preaching the wrong thing. Men in his job ought to be very generous. They're there to set an example.
+> Chamberlain: True, they are. But there aren't many who set such big ones now. My boat's waiting. Your lordship can come along. Come on, good Sir Thomas, or we'll be late, and I don't want to be, because they've asked me and Sir Henry Guildford to be in charge of things tonight.
+> Sands: I'm all yours, my lord. (They go.)
+== 1.4
+WHERE|a|A Hall in York Place.
+WHO|Cardinal Wolsey, giving a party. Lots of lords and ladies, and one of them's called Anne Bullen. Then some shepherds in masks.
+WANT|Everybody wants to have a good time.
+BEFORE|The cardinal's got the best house in London, and he likes people to see it.
+@ 0-9
+> Music. There's a small table, with a canopy over it, for the cardinal, and a longer table for the guests. Anne Bullen comes in through one door, with a lot of other ladies and gentlemen, as guests. Sir Henry Guildford comes in through another door.
+> Guildford: Ladies, his grace sends a welcome to you all. He's giving this night to being happy, and to you. He hopes that nobody in all this noble crowd has brought any worries out with her. He'd like you all to be as cheerful as good company, and good wine, and a good welcome can make good people. Oh, my lord, you're late.
+> The Lord Chamberlain, Lord Sands and Sir Thomas Lovell come in.
+> Guildford: Just thinking about these lovely people gave me wings.
+> Chamberlain: You're young, Sir Harry Guildford.
+> Sands: Sir Thomas Lovell, if the cardinal had only half of my unholy thoughts in him, I think that some of these ladies would get a quick snack before bedtime that'd please them more. I swear, they're a sweet crowd of beauties.
+> Lovell: Oh, if only your lordship was the priest for one or two of them!
+> Sands: I wish that I was. I'd let them off lightly.
+> Lovell: Really, how lightly?
+> Sands: As lightly as you can on a feather bed.
+@ 10-15
+> Chamberlain: Sweet ladies, would you like to sit down? Sir Harry, you put people in their places on that side, and I'll look after this one. His grace is coming in. No, you mustn't freeze. Two women next to each other make cold weather. Lord Sands, you're the one who'll keep them awake. Please sit down between these ladies.
+> Sands: Honestly, I will, and thank you, your lordship. Excuse me, sweet ladies. If I happen to talk a bit wildly, forgive me. I got it from my father.
+> Anne: Was he mad, sir?
+> Sands: Oh, very mad, terribly mad, and in love too. But he didn't bite anybody. He'd kiss twenty of you in one breath, just the way that I'm doing now. (He kisses her.)
+> Chamberlain: Well said, my lord. So, now you're nicely settled. Gentlemen, it's you who'll be punished, if these lovely ladies go away frowning.
+> Sands: You can leave my little flock to me.
+@ 16-24
+> Music. Cardinal Wolsey comes in, and sits down under his canopy.
+> Wolsey: You're welcome, my lovely guests. If any noble lady or gentleman isn't enjoying themselves, they're no friend of mine. This is to show that I mean it. And good health to you all. (He drinks.)
+> Sands: Your grace is noble. Give me a cup that's big enough to hold my thanks, and save me having to do so much talking.
+> Wolsey: Lord Sands, I'm grateful to you. Cheer up the people next to you. Ladies, you aren't very cheerful. Gentlemen, whose fault is that?
+> Sands: The red wine's got to get up into their lovely cheeks first, my lord. Then they'll talk till we can't say a word.
+> Anne: You like playing games, Lord Sands.
+> Sands: Yes, if I get to win. Here's to your ladyship. And drink to it, madam, because it's to the kind of thing...
+> Anne: That you can't show me.
+> Sands: I told your grace that they'd start talking soon. (There's a drum, and a trumpet, and guns going off.)
+@ 25-31
+> Wolsey: What's that?
+> Chamberlain: Some of you, go and look. (A servant goes out.)
+> Wolsey: What's that sound, like a war, and what's it for? No, ladies, don't be afraid. All the rules of war say that nobody can touch you.
+> The servant comes back.
+> Chamberlain: Well! What is it?
+> Servant: It's a noble crowd of strangers. That's what they look like. They've got off their boat, and landed, and they're coming here, like great ambassadors from foreign princes.
+> Wolsey: Good Lord Chamberlain, go and welcome them. You can speak French. And please greet them nobly, and bring them in here to us, where this heaven full of beauty can shine right on them. Some of you, go with him. (The Chamberlain goes, with some servants. Everybody gets up, and they take away the tables.) Your feast's been broken up now, but we'll put it right. I hope that you all digest it well. And I'll shower you with another welcome. Welcome, all of you.
+@ 32-35
+> Music. The king and some others come in, in disguise, dressed up like shepherds. The Lord Chamberlain brings them in. They walk straight past the cardinal, and bow to him gracefully.
+> Wolsey: What a noble crowd! What would they like?
+> Chamberlain: They don't speak any English, so they've asked me to tell your grace that people told them about this noble and beautiful party that was meeting here tonight. They respect beauty so much that they couldn't do anything else but leave their sheep. And with your kind permission, they beg you to let them look at these ladies, and have an hour's fun with them.
+> Wolsey: Tell them, Lord Chamberlain, that they've honored my poor house, and I pay them a thousand thanks for it, and I hope that they'll enjoy themselves. (They pick ladies for the dance. The king picks Anne Bullen.)
+@ 36-45
+> King: It's the loveliest hand that I ever touched! Oh, beauty, I never knew you till now! (Music. They dance.)
+> Wolsey: My lord!
+> Chamberlain: Your grace?
+> Wolsey: Please tell them this from me. I think that there's somebody among them who deserves this seat more than I do, by the look of him. And if I only knew who he was, I'd give it up to him, with my love, and my duty.
+> Chamberlain: I will, my lord. (He whispers to the men in masks.)
+> Wolsey: What do they say?
+> Chamberlain: They all admit that there is one, really. They'd like your grace to find him, and he'll take the seat.
+> Wolsey: Let me see, then. With all your permission, gentlemen, I'll make my royal choice here.
+> King: You've found him, cardinal. (He takes his mask off.) You've got a lovely party here. You do well, my lord. You're a churchman, or I'll tell you, cardinal, I might be thinking something naughty.
+> Wolsey: I'm glad that your grace is in such a good mood.
+@ 46-54
+> King: My Lord Chamberlain, come here, please. Who's that lovely lady?
+> Chamberlain: Please, your grace, she's Sir Thomas Bullen's daughter. He's the Viscount Rochford. She's one of her highness's ladies.
+> King: By heaven, she's a dainty one. Sweetheart, it'd be rude of me to dance with you, and not kiss you. Let's drink a health, gentlemen! Pass it round.
+> Wolsey: Sir Thomas Lovell, is the supper ready in the private room?
+> Lovell: Yes, my lord.
+> Wolsey: I'm afraid that your grace is a bit hot from dancing.
+> King: Much too hot, I'm afraid.
+> Wolsey: The air's cooler in the next room, my lord.
+> King: All of you, bring your ladies in. Sweet partner, I mustn't leave you yet. Let's have some fun. My good lord cardinal, I've got half a dozen healths to drink to these lovely ladies, and another dance to have with them. And then we can dream about which one's the prettiest. Let's have the music. (They go, with trumpets.)
