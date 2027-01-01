@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<!-- Shows the site at phone width, for checking the layout: #page or #page,dark -->
+<meta charset="utf-8"><title>Phone view</title>
+<style>body{margin:0;background:#888}iframe{width:390px;height:800px;border:0;display:block;margin:auto;background:#fff}</style>
+<iframe id="f"></iframe>
+<script>
+function show(){const [p,t]=(location.hash.slice(1)||'today').split(',');const f=document.getElementById('f');f.onload=()=>{if(t)f.contentDocument.documentElement.dataset.theme=t};f.src='about:blank';setTimeout(()=>f.src='../site/index.html#'+p,30)}
+addEventListener('hashchange',show);show();
+</script>

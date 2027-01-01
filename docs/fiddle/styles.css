@@ -91,6 +91,10 @@ textarea{width:100%;display:block;margin-top:8px;padding:12px;border:2px solid v
 .dial.good .btn.alt{color:#fff;border-color:#fff}.dial.good .btn.live{border-color:#fff}
 canvas{width:100%;height:auto;display:block;background:var(--panel)}
 
+@media(max-width:760px){.find{gap:12px;margin-top:0}.find .pic{padding:6px}.find .dial{margin:6px 0 0}.pickers .seg{margin:6px 0}}
+#float{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:10px 18px;background:var(--now);border-top:2px solid var(--accent);font-weight:700}#float[hidden]{display:none}#float span{flex:1}
+@media(max-width:760px){#float{bottom:calc(62px + env(safe-area-inset-bottom))}}
+
 /* song player */
 .deck{background:var(--panel);padding:10px 14px;margin-top:14px}.deck #say{min-height:1.6em;margin:0;font-weight:700}
 .tempo{display:flex;align-items:center;gap:8px}.tempo button{width:46px;height:46px;border:2px solid var(--ink);background:transparent;border-radius:6px;font-size:24px;line-height:1;cursor:pointer}.tempo b{min-width:9.6em;text-align:center}
