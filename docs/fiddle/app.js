@@ -163,7 +163,7 @@ function tunerPage(){
 }
 
 // ---- practice room
-var TOOLS={finder:['Finger finder','Shows where your finger really landed.'],steady:['Steady bow','Long, even bows.'],ear:['Too low, too high?','Train your ear. No fiddle needed.']};
+var TOOLS={finder:['Finger finder','Shows where your finger really landed.'],steady:['Steady bow','Long, even bows.'],ear:['Ear game','Train your ear. No fiddle needed.']};
 function practicePage(){
  var tool=TOOLS[st.tool]?st.tool:'finder';
  main.innerHTML='<div class="wrap"><h1>Practice room</h1><div class="seg" role="group" aria-label="Choose a tool">'+Object.keys(TOOLS).map(function(k){return '<button data-t="'+k+'" aria-pressed="'+(k===tool)+'">'+TOOLS[k][0]+'</button>'}).join('')+'</div><div id="tool"></div></div>';
@@ -176,11 +176,11 @@ function micButton(b,idleText,look,say,ready){
   micOn(look,function(){b.textContent=idleText;b.classList.remove('live')},say).then(function(y){if(y){b.textContent='Stop listening';b.classList.add('live');ready()}});
  };
 }
-var FINGERS=[[2,'1','First'],[3,'2','Low second'],[4,'2','High second'],[5,'3','Third']];
+var FINGERS=[[2,'1','1'],[3,'2','Low 2'],[4,'2','High 2'],[5,'3','3']];
 function finder(box){
  var f=Array.isArray(st.find)&&H.STRINGS[st.find[0]]&&FINGERS.some(function(x){return x[0]===st.find[1]})?st.find:[1,2],gate,hit=0,run=0,away=true,seen=0;
  function note(){return T.OPEN[f[0]]+f[1]}
- box.innerHTML='<div class="pickers"><div class="seg" role="group" aria-label="String">'+H.STRINGS.map(function(s,i){return '<button data-s="'+i+'">'+s.id+'</button>'}).join('')+'</div><div class="seg" role="group" aria-label="Finger">'+FINGERS.map(function(x){return '<button data-f="'+x[0]+'">'+x[2]+'</button>'}).join('')+'</div></div><div class="two find"><div class="dial" id="fDial"><p id="fSay" role="status"></p><p id="fHelp"></p><p class="dots" id="fHits"></p><div class="row"><button class="btn big" id="fMic">Listen</button><button class="btn alt" id="fHear">Hear the note</button></div></div><div id="fBoard" class="pic"></div></div><p class="sub">Tune first, then play the note with your bow. The ring on the picture shows where your finger landed. Distances are for a full-size violin.</p>';
+ box.innerHTML='<div class="pickers"><div class="seg" role="group" aria-label="String"><span>String</span>'+H.STRINGS.map(function(s,i){return '<button data-s="'+i+'">'+s.id+'</button>'}).join('')+'</div><div class="seg" role="group" aria-label="Finger"><span>Finger</span>'+FINGERS.map(function(x){return '<button data-f="'+x[0]+'">'+x[2]+'</button>'}).join('')+'</div></div><div class="two find"><div class="dial" id="fDial"><p id="fSay" role="status"></p><p id="fHelp"></p><p class="dots" id="fHits"></p><div class="row"><button class="btn big" id="fMic">Listen</button><button class="btn alt" id="fHear">Hear the note</button></div></div><div id="fBoard" class="pic"></div></div><p class="sub">Tune first, then play the note with your bow. The ring on the picture shows where your finger landed. Distances are for a full-size violin.</p>';
  function rest(t){$('fSay').textContent=t;$('fHelp').textContent='';$('fDial').className='dial';var h=$('heard');if(h)h.innerHTML=''}
  function hits(){$('fHits').innerHTML='In the green: '+[0,1,2,3,4].map(function(i){return '<i class="'+(i<hit?'on':'')+'"></i>'}).join('')+(hit>=5?' Five. Take a break or try another finger.':'')}
  function draw(){
