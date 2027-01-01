@@ -24,7 +24,7 @@ function nextLesson(){return C.lessons.find(function(l){return st.done.indexOf(l
 // ---- microphone: one listener at a time, looked at 25 times a second, never recorded
 var mic=null,micRun=0;
 function micOff(){micRun++;var m=mic;mic=null;if(!m)return;clearInterval(m.timer);if(m.stream)m.stream.getTracks().forEach(function(t){t.stop()});if(m.ctx)m.ctx.close();if(m.off)m.off()}
-function micOn(look,off,say){
+function micOn(look,off,say,raw){
  micOff();S.stop();
  var run=++micRun,m=mic={off:off,quiet:0};
  say('Allow the microphone when your browser asks.');
@@ -37,11 +37,11 @@ function micOn(look,off,say){
   if(run!==micRun){stream.getTracks().forEach(function(t){t.stop()});return false}
   m.stream=stream;
   stream.getAudioTracks()[0].onended=function(){if(mic===m)micOff()};
-  var an=m.ctx.createAnalyser();an.fftSize=4096;m.ctx.createMediaStreamSource(stream).connect(an);
-  var buf=new Float32Array(4096);
+  var size=raw?8192:4096,an=m.ctx.createAnalyser();an.fftSize=size;m.ctx.createMediaStreamSource(stream).connect(an);
+  var buf=new Float32Array(size);
   m.timer=setInterval(function(){
    if(performance.now()<m.quiet)return look(null); // the page is making its own sound
-   an.getFloatTimeDomainData(buf);look(H.look(buf,m.ctx.sampleRate));
+   an.getFloatTimeDomainData(buf);if(raw)look(buf,m.ctx.sampleRate);else look(H.look(buf,m.ctx.sampleRate));
   },40);
   return true;
  }).catch(function(e){
@@ -138,32 +138,32 @@ var HEAR=[['Plain','Straight as a ruler. Nothing moves.',3,0,0,0],['Slow rolls',
 
 // ---- tuner
 function tunerPage(){
- var pick=2,ok=[0,0,0,0],gate=H.steady(),good=0,last=0,order=[2,1,0,3];
- main.innerHTML='<div class="wrap tuner"><h1>Tuner</h1><p class="sub">Pick the string you are plucking. Start with A, then D, G and E.</p><div class="strings" role="group" aria-label="String">'+H.STRINGS.map(function(s,i){return '<button data-s="'+i+'" style="--c:var(--s'+i+')"><b>'+s.id+'</b><small>'+s.place+'</small><i></i></button>'}).join('')+'</div>'+
+ var pick=2,ok=[0,0,0,0],gate=H.tuner(),good=0,last=0;
+ main.innerHTML='<div class="wrap tuner"><h1>Tuner</h1><p class="sub">Pick the string you are plucking. Start with A, then D, G and E. Rest a finger lightly across the other strings so only one rings.</p><div class="strings" role="group" aria-label="String">'+H.STRINGS.map(function(s,i){return '<button data-s="'+i+'" style="--c:var(--s'+i+')"><b>'+s.id+'</b><small>'+s.place+'</small><i></i></button>'}).join('')+'</div>'+
  '<div class="dial" id="dial"><p id="tSay" role="status">Press Listen, then pluck the string.</p><div class="scale" aria-hidden="true"><span>too low</span><em></em><span>too high</span><i id="needle" hidden></i></div><p id="tNum"></p><p id="tHelp"></p></div>'+
  '<div class="row"><button class="btn big" id="tMic">Listen</button><button class="btn alt" id="tHear">Hear this note</button></div>'+
- '<section class="care"><h2>So you don’t snap a string</h2><ul><li>Come up to the note from below, in tiny turns, and pluck after each one.</li><li>If the sound isn’t changing, stop. You may be turning the wrong peg.</li><li>If you go past the note, loosen. Never keep tightening.</li><li>Keep your face back from the strings, above all with the E.</li><li>Look at the bridge now and then. It should stand straight up.</li></ul>'+pic('pegs')+'</section></div>';
+ '<section class="care"><h2>So you don’t snap a string</h2><ul><li><b>Trust your ear over this tuner.</b> Press Hear this note. If your string is already as high, stop tightening, whatever the screen says.</li><li>Come up to the note from below, in tiny turns, and pluck after each one.</li><li>If the sound isn’t rising, stop. You may be turning the wrong peg.</li><li>Old strings can snap even when you do it right. If one looks worn or kinked, replace it first.</li><li>If you go past the note, loosen. Never keep tightening.</li><li>Putting on a new string? It starts floppy and the tuner can’t follow it yet. Bring it up by ear toward Hear this note, one small turn and one pluck at a time. The tuner joins in once you are close.</li><li>Keep your face back from the strings, above all with the E.</li><li>Look at the bridge now and then. It should stand straight up.</li></ul>'+pic('pegs')+'</section></div>';
  function show(){main.querySelectorAll('.strings button').forEach(function(b,i){b.setAttribute('aria-pressed',i===pick);b.classList.toggle('ok',!!ok[i]);b.querySelector('i').textContent=ok[i]?'✓ in tune':''})}
  function idle(t){$('needle').hidden=true;$('tSay').textContent=t;$('tNum').textContent='';$('tHelp').textContent='';$('dial').className='dial'}
  function choose(i){pick=i;gate.reset();good=0;show();idle(mic?'Pluck the '+H.STRINGS[i].id+' string.':'Press Listen, then pluck the '+H.STRINGS[i].id+' string.')}
  main.querySelectorAll('.strings button').forEach(function(b,i){b.onclick=function(){choose(i)}});
- function look(r){
-  if(!r){gate.reset();return}
-  var f=gate.frame(r),now=performance.now();
-  if(!f){if(last&&now-last>2600){last=0;good=0;idle(ok[pick]?H.STRINGS[pick].id+' is in tune. Pick the next string.':'Pluck the '+H.STRINGS[pick].id+' string again.')}return}
+ function look(x,rate){
+  if(!x){gate.reset();return}
+  var v=gate.frame(x,rate,pick),now=performance.now();
+  if(!v){if(last&&now-last>2600){last=0;good=0;idle(ok[pick]?H.STRINGS[pick].id+' is in tune. Pick the next string.':'Pluck the '+H.STRINGS[pick].id+' string again.')}return}
   last=now;
-  var c=H.cents(f,H.STRINGS[pick].hz),a=H.tuneAdvice(c);
+  var c=v.cents,a=H.tuneAdvice(v,H.STRINGS[pick].id),sure=v.kind==='note'&&c>=-500;
   $('dial').className='dial '+a.state;$('tSay').textContent=a.say;
-  $('needle').hidden=false;$('needle').style.left=(50+Math.max(-48,Math.min(48,Math.abs(c)<=50?c*.8:(c>0?40:-40)+(c-(c>0?50:-50))*.04)))+'%';
-  $('tNum').textContent=Math.round(c)===0?'Right on the note':Math.abs(c)>=100?'About '+plural(Math.round(Math.abs(c)/100),'piano key')+' too '+(c<0?'low':'high')+'.':Math.abs(Math.round(c))+' cents too '+(c<0?'low':'high')+'. 100 cents is one piano key.';
+  $('needle').hidden=!sure;if(sure)$('needle').style.left=(50+Math.max(-48,Math.min(48,Math.abs(c)<=50?c*.8:(c>0?40:-40)+(c-(c>0?50:-50))*.04)))+'%';
+  $('tNum').textContent=!sure?'':Math.round(c)===0?'Right on the note':Math.abs(c)>=100?'About '+plural(Math.round(Math.abs(c)/100),'piano key')+' too '+(c<0?'low':'high')+'.':Math.abs(Math.round(c))+' cents too '+(c<0?'low':'high')+'. 100 cents is one piano key.';
   $('tHelp').textContent=a.help;
   if(a.state==='good'){if(++good>=6&&!ok[pick]){ok[pick]=1;show();if(ok.every(Boolean))$('tHelp').textContent='All four are in tune. Check them once more, then go and play.';st.tuned=today();save()}}
-  else{good=0;if(a.state!=='good'&&ok[pick]&&Math.abs(c)>14&&Math.abs(c)<250){ok[pick]=0;show()}}
+  else{good=0;if(sure&&ok[pick]&&Math.abs(c)>14&&Math.abs(c)<250){ok[pick]=0;show()}}
  }
  $('tMic').onclick=function(){
   if(mic){micOff();return}
   var b=this;
-  micOn(look,function(){if($('tMic')===b){b.textContent='Listen';b.classList.remove('live')}},idle).then(function(y){if(y){b.textContent='Stop listening';b.classList.add('live');idle('Pluck the '+H.STRINGS[pick].id+' string.')}});
+  micOn(look,function(){if($('tMic')===b){b.textContent='Listen';b.classList.remove('live')}},idle,true).then(function(y){if(y){b.textContent='Stop listening';b.classList.add('live');idle('Pluck the '+H.STRINGS[pick].id+' string.')}});
  };
  $('tHear').onclick=function(){gate.reset();hear(H.STRINGS[pick].hz,2.5)};
  show();

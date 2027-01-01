@@ -7,6 +7,8 @@ A beginner course in folk fiddle (the violin), a companion to the banjo course. 
 - `site/lessons.js`: the lessons. `site/art.js`: every picture, drawn as SVG. `site/audio.js`: sound out. `site/app.js`: the screens.
 - `site/audio/`: real violin notes from VSCO 2 Community Edition (CC0), see its README.
 
-Check it with `node subjects/fiddle/tests/pitch.test.js`, `node subjects/fiddle/tests/follow.test.js`, `node subjects/fiddle/tests/vibrato.test.js` and `node subjects/fiddle/tests/tunes.test.js`.
+Check it with `node subjects/fiddle/tests/pitch.test.js`, `node subjects/fiddle/tests/follow.test.js`, `node subjects/fiddle/tests/vibrato.test.js`, `node subjects/fiddle/tests/tuner.test.js`, `node subjects/fiddle/tests/tuner-mix.test.js` and `node subjects/fiddle/tests/tunes.test.js`.
 
 The microphone sound is analyzed in the page and never recorded or sent. Progress is kept in the browser under `fiddle-path-v1`.
+
+The tuner has one safety rule: never say tighten unless a clean, single string is a little low. Anything mixed, far off or unclear says so instead. `tuner.test.js` and `tuner-mix.test.js` guard it, so run both before changing `tuneLook`, `tuner` or `tuneAdvice`.
