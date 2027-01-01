@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anatomy of a car engine</title>
+<meta name="claude:search" content="A long scroll explainer on how a car engine works, in plain language, with a live 3D model you can turn and zoom. A four-cylinder gasoline engine comes apart as you scroll, then each part gets its own close-up: block, pistons, crankshaft, cylinder head, valves and camshafts, timing chain, a cutaway of the four strokes that you can step through, fuel and spark, intake, exhaust, oil, cooling and the belt, with labels, footnotes and tables of engine layouts and landmark engines.">
+<meta property="og:title" content="Anatomy of a car engine"><meta property="og:description" content="How a car engine works, in plain language, with a 3D engine that comes apart as you scroll."><meta property="og:image" content="https://jsphyg.github.io/rootward/car-engine/thumb.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23233f8c'/%3E%3Cpath d='M8 7h16v9H8z M14 16h4v5h-4z' fill='%23fff'/%3E%3Ccircle cx='16' cy='24' r='4' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="vendor/three.module.min.js"><link rel="modulepreload" href="live.js"><link rel="modulepreload" href="engine.js"><link rel="modulepreload" href="parts.js"><link rel="modulepreload" href="model.js">
+<link rel="preload" as="image" href="img/whole.webp" fetchpriority="high">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1c1a17;--mute:#625d55;--soft:#79746b;--blue:#233f8c;--line:#b7c1dd;--rule:#d9d4ca;--paper:#ebeae6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2{font-weight:600;line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(38px,4.6vw,52px)}h2{font-size:clamp(28px,3vw,38px)}
+p{margin:0 0 1em;max-width:64ch}
+a{color:var(--blue)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+/* layout: words on the left, one sticky plate on the right */
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0 3.4vw;padding-inline:max(4vw,56px) 22px}
+.stage{grid-column:2;grid-row:1;position:sticky;top:0;height:100vh;height:100svh;padding-block:14px 22px;display:flex;flex-direction:column}
+#fig{color:var(--soft);font-size:12px;letter-spacing:.08em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame{position:relative;flex:1;overflow:hidden;background:var(--paper);border-radius:20px;isolation:isolate}
+.pl{position:absolute;inset:0;opacity:0;transition:opacity .55s ease;z-index:0}
+.pl.on{opacity:1;z-index:1}
+.pl>img,.pl>canvas,.pl>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#plates{pointer-events:none;user-select:none;-webkit-user-select:none}.frame.live #plates{visibility:hidden;transition:visibility 0s linear .4s}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:2;opacity:0;transition:opacity .32s ease;pointer-events:none}
+.frame.live #gl{opacity:1}
+.frame{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;outline:none}.frame.held{cursor:grabbing}.frame:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#ov{position:absolute;inset:0;z-index:3;pointer-events:none}
+#ov svg{position:absolute;inset:0;width:100%;height:100%}
+#ov g,#ov span{transition:opacity .42s cubic-bezier(.3,0,.3,1)}
+#ov line{stroke:var(--blue);stroke-width:1}
+#ov circle{fill:var(--blue);stroke:#fff;stroke-width:1.2}
+#ov span{position:absolute;left:0;top:0;white-space:nowrap;color:var(--blue);font-size:12px;line-height:1.3;background:rgba(255,255,255,.9);padding:3px 8px;border-radius:2px}
+.ctl{position:absolute;z-index:4;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:2px 14px 2px 2px;background:rgba(255,255,255,.92);border:1px solid #e2e0db;border-radius:999px;color:var(--soft);opacity:0;visibility:hidden;transition:opacity .3s,border-color .2s,box-shadow .2s,visibility 0s linear .3s;white-space:nowrap}
+.ctl.on{opacity:1;visibility:visible;transition:opacity .3s,border-color .2s,box-shadow .2s}
+.ctl.hl{color:var(--blue);border-color:var(--blue);box-shadow:0 0 0 3px rgba(35,63,140,.14)}
+.ctl button{height:38px;min-width:38px;display:grid;place-items:center;border:0;border-radius:999px;background:none;color:inherit;cursor:pointer;padding:0;touch-action:manipulation}
+.ctl button:hover{color:var(--ink)}
+.ctl button:focus-visible,.ctl input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.ctl label,.ctl output{display:flex;align-items:center;gap:8px;font:400 12px "JetBrains Mono",monospace;letter-spacing:.04em}
+.ctl input{width:92px;height:20px;accent-color:var(--blue);cursor:pointer}
+#cap{flex:none;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;height:28px}
+#zoom{position:absolute;z-index:4;right:12px;bottom:76px;display:grid;background:rgba(255,255,255,.92);border:1px solid #e2e0db;border-radius:999px;color:var(--soft)}#zoom[hidden]{display:none}
+#zoom button{width:36px;height:36px;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer;padding:0;touch-action:manipulation;border-radius:50%}#zoom button:hover{color:var(--ink)}#zoom button:focus-visible{outline:2px solid var(--blue)}
+#tip{position:absolute;z-index:4;left:14px;bottom:14px;background:rgba(255,255,255,.92);border:1px solid #e2e0db;border-radius:999px;padding:9px 14px;color:var(--blue);font-size:12px;line-height:1.3;pointer-events:none;opacity:0;transition:opacity .4s}#tip.on{opacity:1}
+.home{flex:none;font-size:12px;text-decoration:none;padding:2px 0 8px}.home:hover{text-decoration:underline}
+.text{grid-column:1;grid-row:1}
+.ch{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:12vh}
+.ch p{text-align:justify;hyphens:auto}
+.ch p.short{font-size:clamp(20px,1.55vw,23px);line-height:1.38;text-align:left;hyphens:manual;font-weight:600;margin-bottom:.85em;max-width:48ch;text-wrap:pretty}
+#cyc{position:absolute;z-index:4;left:12px;right:12px;top:12px;display:grid;justify-items:center;gap:7px;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s linear .3s;pointer-events:none}
+#cyc.on{opacity:1;visibility:visible;transition:opacity .3s;pointer-events:auto}
+#cyc div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,470px);background:rgba(255,255,255,.94);border:1px solid #e2e0db;border-radius:999px;padding:3px}
+#cyc button{height:38px;border:0;border-radius:999px;background:none;color:var(--mute);font:500 13px "JetBrains Mono",monospace;cursor:pointer;padding:0;touch-action:manipulation}
+#cyc button:hover{color:var(--ink)}#cyc button.on{background:var(--blue);color:#fff}#cyc button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+#cyc p{margin:0;font-size:15px;line-height:1.35;text-align:center;color:var(--ink);background:rgba(255,255,255,.9);padding:4px 12px;border-radius:12px}
+.sum{list-style:none;margin:0 0 1.2em;padding:0;max-width:64ch}.sum li{padding:8px 0;border-bottom:1px dotted var(--rule);line-height:1.45}
+.kick{color:var(--blue);font-size:15px;margin-bottom:18px}
+.drop::first-letter{float:left;font-size:4.4em;line-height:.82;padding:.06em .08em 0 0;font-weight:600}
+.jobs{list-style:none;margin:0 0 22px;padding:0;max-width:64ch}
+.jobs li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px dotted var(--rule);font-size:15.5px;line-height:1.45}
+.jobs li>b{color:var(--blue);font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;padding-top:3px}
+.part{border-bottom:1px dotted var(--blue);cursor:default;transition:color .2s}
+.part.on,.part:hover,.part:focus-visible{color:var(--blue);outline:none}
+.part:focus-visible{border-bottom-style:solid}
+.fn{cursor:help;outline:none}
+.fn sup{display:inline-grid;place-items:center;min-width:15px;height:15px;margin-left:3px;padding:0 3px;border:1px solid var(--line);border-radius:2px;color:var(--blue);font:500 10.5px "JetBrains Mono",monospace;line-height:1;vertical-align:super;transition:background .2s,color .2s}
+.fn:hover sup,.fn:focus sup{background:var(--blue);border-color:var(--blue);color:#fff}
+.fn:focus-visible sup{outline:2px solid var(--blue);outline-offset:2px}
+.fn-pop{position:fixed;left:0;top:0;width:min(340px,calc(100vw - 24px));z-index:40;display:block;padding:14px 16px;background:#f7f8fb;border:1px solid #d9dfee;border-radius:3px;box-shadow:0 10px 28px -12px rgba(28,26,23,.25);font:400 14.5px/1.55 "Source Serif 4",Georgia,serif;color:#45413a;text-align:left;hyphens:manual;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .18s,transform .18s,visibility 0s linear .18s}
+.fn-pop b{color:var(--ink)}
+.fn:hover .fn-pop,.fn:focus .fn-pop,.fn:focus-within .fn-pop{opacity:1;visibility:visible;transform:none;transition-delay:.12s,.12s,.12s}
+.band{padding:clamp(48px,7vw,96px) max(4vw,16px) 0 max(4vw,56px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:80ch}
+.htab{width:100%;border-collapse:collapse;margin-top:26px}
+.htab thead th{text-align:left;color:var(--blue);font-weight:500;font-size:11.5px;padding:0 24px 10px 0;border-bottom:1px solid var(--ink);white-space:nowrap}
+.htab td,.htab tbody th{padding:16px 24px 16px 0;border-bottom:1px dotted var(--rule);vertical-align:top;text-align:left;font-size:15px;line-height:1.5}
+.htab .hn{font-size:16.5px;font-weight:600;white-space:nowrap}
+.htab .fd{color:var(--mute);font-size:11.5px;white-space:nowrap;padding-top:19px}
+.htab .kn{color:var(--mute);width:52%}
+.htab .sig{padding-right:0}
+.htab tbody tr:last-child>*{border-bottom:0}
+footer{padding:clamp(56px,8vw,112px) max(4vw,16px) 28px;text-align:center;color:var(--soft);font-size:11px;letter-spacing:.08em}
+.toc{position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:30;margin:0;padding:12px 10px 12px 0;list-style:none}
+.toc li{margin:0;padding:0}
+.toc a{display:block;position:relative;width:40px;height:11px;outline:none;--w:8px;--k:0}
+.toc a::before{content:"";position:absolute;left:0;top:4.75px;height:1.5px;width:var(--w);border-radius:1px;background:color-mix(in srgb,var(--ink) calc(28% + var(--k)*72%),#fff);transition:width .32s cubic-bezier(.2,.9,.25,1),background-color .25s}
+.toc a.on{--w:18px}.toc a.on::before{background:var(--ink)}.toc a:focus-visible::before{background:var(--blue)}
+.toc .tlab{position:absolute;left:0;top:0;pointer-events:none;white-space:nowrap;font:500 11.5px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;background:rgba(255,255,255,.96);padding:3px 8px;border-radius:3px;box-shadow:0 4px 14px -6px rgba(28,26,23,.3);opacity:0;transition:opacity .2s}
+.toc .tlab b{color:var(--blue);font-weight:500;margin-right:8px}
+.toc.hov .tlab{opacity:1}
+.toc.live a::before{transition:none}
+@media (min-width:900px){.ch.tall{min-height:230vh}.ch.tall>div{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center}.ch.tall{justify-content:flex-start;padding-block:0}}
+@media (max-width:899px){
+ .wrap{display:block;padding:0}.toc{display:none}
+ .stage{height:54vh;height:54svh;z-index:5;background:var(--bg);padding:6px 10px 8px}
+ #cap{height:24px}#fig{font-size:11px}#tip{left:8px;bottom:8px}#zoom{right:8px}
+ .text{padding-inline:max(5vw,16px)}
+ .ch{min-height:auto;padding-block:5svh 34svh}.ch:first-child{padding-top:3svh}
+ .ch p{text-align:left}.ch.tall{padding-bottom:44svh}
+ .band{padding-inline:max(5vw,16px)}
+ #ov span{font-size:10.5px;padding:2px 5px}
+ .ctl{bottom:8px;left:8px;transform:none}#cyc{top:6px;left:6px;right:6px;gap:4px}#cyc button{font-size:11.5px;height:36px;letter-spacing:-.02em}#cyc p{font-size:13.5px}
+}
+@media (max-width:760px){.htab thead{display:none}.htab,.htab tbody{display:block}.htab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border-bottom:1px dotted var(--rule)}.htab td,.htab tbody th,.htab .kn{padding:0;border:0;width:auto}.htab .fd{padding-top:3px;text-align:right}.htab .kn,.htab .sig{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <div class="stage">
+  <div id="cap"><div id="fig" class="mono">FIG_001 · The whole engine</div><a class="mono home" href="../">← Atlas</a></div>
+  <div class="frame" tabindex="0" role="group" aria-label="The engine part described in the text. Drag, or use the arrow keys, to turn it; plus and minus to zoom.">
+   <div id="plates"></div>
+   <canvas id="gl"></canvas>
+   <div id="ov" aria-hidden="true"></div>
+   <div id="tip" class="mono">Drag to turn</div>
+   <div id="zoom" hidden><button type="button" data-z="1.5" aria-label="Zoom in"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5"><path d="M7 2v10M2 7h10"/></svg></button><button type="button" data-z=".667" aria-label="Zoom out"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10"/></svg></button><button type="button" data-z="0" aria-label="Back to the starting view"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 4.6A5 5 0 1 1 2 7.4M3 1.6v3.2h3.2"/></svg></button></div>
+   <div class="ctl" id="run"><button id="pz" type="button" aria-label="Pause"></button><label for="spd">speed <input id="spd" type="range" min="0" max="100" value="50"></label></div>
+   <div id="cyc" aria-label="The four strokes of cylinder one"><div role="group" aria-label="Go to a stroke"></div><p></p></div>
+  </div>
+ </div>
+ <div class="text">
+  <section class="ch" data-n="The whole engine" data-plate="whole">
+   <h1>Anatomy of a car engine</h1>
+<p class="short">A car engine burns fuel in small, timed bursts and turns each push into spinning motion.</p>
+   <p class="drop">That is the whole idea. Everything else you see here, the chains, pumps, pipes and springs, is there to make those bursts happen at the right moment, thousands of times a minute, without the engine melting or wearing itself out.</p>
+   <p>This is a two-liter gasoline engine with four cylinders in a row, the kind found in more ordinary cars than any other. At highway speed it lights about a hundred small fires every second.<span class="fn" tabindex="0" aria-describedby="fn1"><sup>1</sup><span class="fn-pop" role="tooltip" id="fn1"><b>The sum.</b> At 3,000 turns a minute the crankshaft goes round 50 times a second. Each cylinder fires once every two turns, so that is 25 fires a second per cylinder, and there are four cylinders: 100.</span></span></p>
+  </section>
+  <section class="ch tall" data-n="Pulled apart" data-plate="layers">
+   <div class="kick mono">Pulled apart</div>
+<p class="short">It looks complicated, but there are only five jobs being done.</p>
+   <p>Point at any underlined name to light up that part. The lower half is the <span class="part" data-part="block" tabindex="0">block</span>, a heavy casting with four round holes in it. The upper half is the <span class="part" data-part="head" tabindex="0">cylinder head</span>, the lid that closes those holes. Most of the important parts live inside one or the other.</p>
+   <ol class="jobs">
+    <li><b>Make the push</b><span><span class="part" data-part="piston" tabindex="0">Pistons</span> slide up and down in the block. Burning gas shoves them down.</span></li>
+    <li><b>Make it spin</b><span>The <span class="part" data-part="crank" tabindex="0">crankshaft</span> turns that up-and-down into round-and-round, and the <span class="part" data-part="fly" tabindex="0">flywheel</span> smooths it out.</span></li>
+    <li><b>Breathe</b><span><span class="part" data-part="valves" tabindex="0">Valves</span> let air in and smoke out. <span class="part" data-part="cams" tabindex="0">Camshafts</span> push them open, driven by the <span class="part" data-part="timing" tabindex="0">timing chain</span>.</span></li>
+    <li><b>Light the fire</b><span>Injectors add the fuel, and <span class="part" data-part="coils" tabindex="0">coils</span> and <span class="part" data-part="plugs" tabindex="0">spark plugs</span> light it.</span></li>
+    <li><b>Stay alive</b><span>Oil stops metal rubbing on metal. Coolant carries the heat away.</span></li>
+   </ol>
+   <p>We’ll take them one at a time, starting from the bottom.</p>
+  </section>
+  <section class="ch" data-n="The block" data-plate="block">
+   <div class="kick mono">The block</div>
+<p class="short">The block is the skeleton. Every other part bolts to it or moves inside it.</p>
+   <p>It is one big casting: molten metal poured into a mold, usually aluminum today and iron in older or harder-working engines. The four round holes are the <span class="part" data-part="bores" tabindex="0">cylinders</span>. Each one here is 86 mm (about 3.4 inches) across.<span class="fn" tabindex="0" aria-describedby="fn2"><sup>2</sup><span class="fn-pop" role="tooltip" id="fn2"><b>Where “two-liter” comes from.</b> Engine size is the space the pistons sweep. Each piston here is 86 mm wide and travels 86 mm, which sweeps half a liter. Four of them make 1,998 cubic centimeters, sold as 2.0 liters.</span></span></p>
+   <p>Aluminum is light but soft, so each cylinder is lined with a thin iron sleeve that can take the rubbing. The sleeve is finished with a fine crosshatch of scratches, on purpose. The scratches hold a film of oil, and that film is what the piston really slides on.</p>
+   <p>The moat around the cylinders is a passage for coolant. The flat top, called the deck, has to be almost perfectly flat, because a thin <span class="part" data-part="gasket" tabindex="0">head gasket</span> is all that seals it to the head.<span class="fn" tabindex="0" aria-describedby="fn3"><sup>3</sup><span class="fn-pop" role="tooltip" id="fn3"><b>A “blown head gasket”</b> means this seal has failed. Burning gas, coolant and oil can then leak into each other. White sweet-smelling smoke, milky oil or sudden overheating are the classic signs, and the repair is expensive mostly because so much has to come off to reach it.</span></span></p>
+  </section>
+  <section class="ch" data-n="Pistons and rods" data-plate="piston">
+   <div class="kick mono">Pistons and rods</div>
+<p class="short">A piston is a plug that slides in the cylinder. When the fuel burns, it gets shoved down, hard.</p>
+   <p>At full throttle the burning gas can push on one <span class="part" data-part="piston" tabindex="0">piston</span> with about three tons of force.<span class="fn" tabindex="0" aria-describedby="fn4"><sup>4</sup><span class="fn-pop" role="tooltip" id="fn4"><b>The sum.</b> Peak pressure can pass 50 bar, about 725 pounds on every square inch. The top of this piston is about 9 square inches, so the total is roughly 6,500 pounds.</span></span> A <span class="part" data-part="pin" tabindex="0">wrist pin</span> joins it to the <span class="part" data-part="rods" tabindex="0">connecting rod</span>, which carries the push down to the crankshaft. The pin is a hinge: it lets the rod swing while the piston goes straight up and down.</p>
+   <p>The piston doesn’t quite touch the cylinder wall. Three springy <span class="part" data-part="rings" tabindex="0">rings</span> in grooves around the top close the gap. The upper two keep the burning gas above the piston. The bottom one scrapes extra oil back down.<span class="fn" tabindex="0" aria-describedby="fn5"><sup>5</sup><span class="fn-pop" role="tooltip" id="fn5"><b>Why old engines burn oil.</b> When the rings wear, oil slips up past them and burns along with the fuel. That is blue smoke from the tailpipe.</span></span></p>
+   <p>Watch them for a moment. The pistons move in pairs, the outer two together and the inner two together, so that two are always going up while two are coming down. That keeps the engine balanced.</p>
+  </section>
+  <section class="ch" data-n="The crankshaft" data-plate="crank">
+   <div class="kick mono">The crankshaft</div>
+<p class="short">The crankshaft turns up-and-down into round-and-round, the same way your legs turn bicycle pedals.</p>
+   <p>Your knee goes up and down, the pedal goes in a circle. Here the piston is the knee, the rod is the shin, and the offset part of the <span class="part" data-part="crank" tabindex="0">crankshaft</span> is the pedal. The four offsets are called crankpins.</p>
+   <p>The big fan-shaped lumps are counterweights. They balance the weight of the pistons and rods, the way the small weights on a car wheel stop it shaking. Five smooth sections called journals rest in the block, held by <span class="part" data-part="caps" tabindex="0">bearing caps</span>. They never touch the metal around them while the engine runs. They float on a film of oil thinner than a hair.<span class="fn" tabindex="0" aria-describedby="fn6"><sup>6</sup><span class="fn-pop" role="tooltip" id="fn6"><b>What “the engine seized” means.</b> If the oil runs out, that film disappears. Metal touches metal, heats up, and welds itself together. It can happen within minutes, which is why the red oil light means stop now, not at the next exit.</span></span></p>
+   <p>At the back is the <span class="part" data-part="fly" tabindex="0">flywheel</span>, a heavy disc. The pushes come in bursts, and the disc’s weight carries the engine smoothly from one to the next. The teeth around its edge are for the starter motor, and its face is where the engine hands its power to the transmission.</p>
+  </section>
+  <section class="ch" data-n="The cylinder head" data-plate="head">
+   <div class="kick mono">The cylinder head</div>
+<p class="short">The head is the lid. It closes the top of each cylinder and holds the doors for air and exhaust.</p>
+   <p>You are looking at it from underneath, as the piston sees it. Each shallow dome is a <span class="part" data-part="chamber" tabindex="0">combustion chamber</span>, and this is where the fuel actually burns. The <span class="part" data-part="head" tabindex="0">head</span> is full of hidden passages: air in on one side, exhaust out on the other, coolant and oil in between.</p>
+   <p>Each dome has four valves. The two larger ones are <span class="part" data-part="valI" tabindex="0">intake valves</span>, which let air in. The two smaller ones are <span class="part" data-part="valE" tabindex="0">exhaust valves</span>, which let burnt gas out. Intake gets the bigger doors because air only drifts in under gentle suction, while exhaust is blasted out under pressure.<span class="fn" tabindex="0" aria-describedby="fn7"><sup>7</sup><span class="fn-pop" role="tooltip" id="fn7"><b>What “16-valve” means.</b> Four valves for each of four cylinders. Two small doors open up more total area than one big one, and lighter valves can move faster. Older engines made do with two per cylinder.</span></span></p>
+   <p>The small hole in the middle is for the spark plug. Putting it in the center means the flame has the same short trip in every direction, so the fuel burns quickly and evenly.</p>
+  </section>
+  <section class="ch" data-n="Valves and camshafts" data-plate="valves">
+   <div class="kick mono">Valves and camshafts</div>
+<p class="short">Valves are the doors. The camshaft is a spinning rod with bumps on it that push the doors open.</p>
+   <p>Follow one <span class="part" data-part="cams" tabindex="0">cam lobe</span>, the egg-shaped bump. As it comes around, its nose presses on a small metal cup called a <span class="part" data-part="buckets" tabindex="0">bucket</span>, and the bucket pushes the <span class="part" data-part="valves" tabindex="0">valve</span> down and open. When the bump has passed, a stiff <span class="part" data-part="springs" tabindex="0">spring</span> snaps the valve shut again.</p>
+   <p>The shape of the bump decides everything: how far the valve opens, and for how long. That is why tuners talk about a “hot cam.” It simply has bigger bumps, which let in more air at high speed and make the engine run roughly at low speed.<span class="fn" tabindex="0" aria-describedby="fn8"><sup>8</sup><span class="fn-pop" role="tooltip" id="fn8"><b>Variable valve timing</b>, sold under names like VVT-i, VTEC and VANOS, gets the best of both. The engine can shift when the valves open as it speeds up. Some versions can change how far they open too.</span></span></p>
+   <p>There are two camshafts here, one for intake and one for exhaust. That is the “DOHC” on the cover: dual overhead camshafts. Slow it down with the <span class="part" data-ctl tabindex="0">speed control</span> under the picture.</p>
+  </section>
+  <section class="ch" data-n="The timing chain" data-plate="timing">
+   <div class="kick mono">The timing chain</div>
+<p class="short">The timing chain keeps the top and bottom of the engine in step, so the doors open at the right moment.</p>
+   <p>It works like a bicycle chain. The small <span class="part" data-part="sprockets" tabindex="0">sprocket</span> at the bottom is on the crankshaft. The two big ones are on the camshafts, and they have exactly twice as many teeth, 42 against 21. So the camshafts turn once for every two turns of the crank. The next chapter shows why it has to be two.</p>
+   <p>Plastic <span class="part" data-part="guides" tabindex="0">guide rails</span> stop the <span class="part" data-part="chain" tabindex="0">chain</span> from whipping about. One of them is pressed against the chain by a small piston fed with engine oil, which takes up the slack as the chain wears.</p>
+   <p>If the chain slips or breaks, the timing is lost. In many engines an open valve and a rising piston share the same space at different moments, so they collide, and the engine is usually wrecked.<span class="fn" tabindex="0" aria-describedby="fn9"><sup>9</sup><span class="fn-pop" role="tooltip" id="fn9"><b>Chain or belt?</b> Many engines use a toothed rubber belt here instead. It is quieter and cheaper, but it ages. Makers typically ask for a new one somewhere between 60,000 and 100,000 miles. The owner’s manual gives the number for your car, and it is not one to skip.</span></span></p>
+  </section>
+  <section class="ch" data-n="The four strokes" data-plate="strokes">
+   <div class="kick mono">The four strokes</div>
+<p class="short">Suck, squeeze, bang, blow. Every cylinder repeats these four steps, over and over.</p>
+   <p>Here the front of the engine is sliced away so you can see into the first cylinder. Red marks the cut metal. Press a step’s name above the picture to go to it.</p>
+   <ol class="jobs">
+    <li><b>1 Intake</b><span>The intake valve opens and the piston drops, pulling in air and fuel. It works like a syringe.</span></li>
+    <li><b>2 Compression</b><span>Both valves close. The piston comes up and squeezes the mixture into about a tenth of the space.</span></li>
+    <li><b>3 Power</b><span>The spark lights it. The gas gets ferociously hot, swells, and drives the piston down.</span></li>
+    <li><b>4 Exhaust</b><span>The exhaust valve opens and the rising piston pushes the burnt gas out.</span></li>
+   </ol>
+   <p>Only one step in four makes power. The other three live off the flywheel and the other cylinders. With four cylinders, one of them is always on its power stroke.<span class="fn" tabindex="0" aria-describedby="fn10"><sup>10</sup><span class="fn-pop" role="tooltip" id="fn10"><b>Firing order.</b> The cylinders don’t fire 1-2-3-4. They fire 1-3-4-2, which spreads the pushes along the crankshaft instead of walking down it from one end.</span></span></p>
+   <p>Four steps take two full turns of the crank, but each valve needs to open only once in that time. That is why the camshafts turn at half speed.<span class="fn" tabindex="0" aria-describedby="fn11"><sup>11</sup><span class="fn-pop" role="tooltip" id="fn11"><b>Who worked it out.</b> Nikolaus Otto built the first successful four-stroke engine in Germany in 1876. Engineers still call this the Otto cycle.</span></span></p>
+  </section>
+  <section class="ch" data-n="Fuel and spark" data-plate="spark">
+   <div class="kick mono">Fuel and spark</div>
+<p class="short">To burn, fuel needs to be a fine mist, mixed with the right amount of air, and lit at the right instant.</p>
+   <p>An <span class="part" data-part="injectors" tabindex="0">injector</span> is a tiny electric tap. It opens for a few thousandths of a second and sprays gasoline as a mist. All four are fed by one pipe, the <span class="part" data-part="rail" tabindex="0">fuel rail</span>. Here they spray just outside the intake valves; many newer engines spray straight into the cylinder instead.<span class="fn" tabindex="0" aria-describedby="fn12"><sup>12</sup><span class="fn-pop" role="tooltip" id="fn12"><b>Port or direct?</b> Spraying into the cylinder cools the air and allows a harder squeeze, so you get more power from less fuel. But gasoline no longer washes over the intake valves, and soot can build up on them. Some makers now fit both kinds.</span></span></p>
+   <p>The recipe is about 14.7 pounds of air to one pound of gasoline. An engine mostly eats air.</p>
+   <p>Then the <span class="part" data-part="plugs" tabindex="0">spark plug</span> lights it. Each plug has its own <span class="part" data-part="coils" tabindex="0">ignition coil</span>, which turns the battery’s 12 volts into 20,000 or more. That is enough to make electricity jump the <span class="part" data-part="electrode" tabindex="0">gap</span> at the tip, about a millimeter wide, as a small bolt of lightning. The flame needs time to spread, so the spark comes slightly before the piston reaches the top.<span class="fn" tabindex="0" aria-describedby="fn13"><sup>13</sup><span class="fn-pop" role="tooltip" id="fn13"><b>Knock.</b> If the mixture goes off by itself before the flame reaches it, you hear a metallic pinging, and it can damage pistons. Higher-octane fuel resists that. It does not hold more energy, so it helps only if the engine was designed to need it.</span></span></p>
+  </section>
+  <section class="ch" data-n="Air in" data-plate="intake">
+   <div class="kick mono">Air in</div>
+<p class="short">The gas pedal doesn’t control gas. It controls air, and the computer adds fuel to match.</p>
+   <p>Air comes through a filter and then past the <span class="part" data-part="throttle" tabindex="0">throttle</span>, a round flap in a pipe. Press the pedal and the flap opens. At idle it is nearly shut, and the engine is breathing through a crack.</p>
+   <p>Behind it is the <span class="part" data-part="intake" tabindex="0">intake manifold</span>: a tank that holds a reserve of air, with one curved pipe to each cylinder. The pipes are the same length so every cylinder gets the same share. Today it is usually molded plastic, which is light and keeps the air cool. Cool air is denser, so more of it fits.</p>
+   <p>More air means more fuel can be burned, and that means more power. That is the whole point of a turbocharger.<span class="fn" tabindex="0" aria-describedby="fn14"><sup>14</sup><span class="fn-pop" role="tooltip" id="fn14"><b>How a turbo works.</b> Exhaust gas spins a small fan. That fan is on the same shaft as another one, which packs extra air into the intake. The energy was going out of the tailpipe anyway. It lets a small engine pull like a bigger one when you ask it to, and sip fuel when you don’t.</span></span></p>
+  </section>
+  <section class="ch" data-n="Exhaust out" data-plate="exhaust">
+   <div class="kick mono">Exhaust out</div>
+<p class="short">The exhaust carries burnt gas away, and it is where most of the pollution gets cleaned up.</p>
+   <p>Four pipes, one from each cylinder, join into one. This is the <span class="part" data-part="exhaust" tabindex="0">exhaust manifold</span>, and it can get hot enough to glow. The brown tint is what heat does to bare steel.</p>
+   <p>The little probe is an <span class="part" data-part="o2" tabindex="0">oxygen sensor</span>. It sniffs the exhaust for leftover oxygen and tells the computer whether the last mixture had too much fuel or too little. The computer corrects the next one, many times a minute.</p>
+   <p>Next in line, just past this picture, is the catalytic converter. It is a honeycomb coated with precious metals that turns the worst gases into milder ones: carbon dioxide, nitrogen and water vapor.<span class="fn" tabindex="0" aria-describedby="fn15"><sup>15</sup><span class="fn-pop" role="tooltip" id="fn15"><b>Why thieves want it.</b> The coating is platinum, palladium and rhodium. There are only a few grams in each converter, but those metals are worth enough that people crawl under parked cars with a saw.</span></span> After that, the muffler takes care of the noise.</p>
+  </section>
+  <section class="ch" data-n="Oil" data-plate="oil">
+   <div class="kick mono">Oil</div>
+<p class="short">Oil keeps moving metal from touching. It is the one thing an engine cannot run without, even briefly.</p>
+   <p>It sits in the pan at the bottom. The <span class="part" data-part="pickup" tabindex="0">pickup</span>, a tube with a screen on its end, sucks it up. The <span class="part" data-part="pump" tabindex="0">oil pump</span> sits on the nose of the crankshaft, so it runs whenever the engine does. One gear turns inside another with one more tooth, and the spaces between them open and close, drawing oil in and squeezing it out.</p>
+   <p>The oil goes through the <span class="part" data-part="filter" tabindex="0">filter</span>, which catches dirt and metal dust, and then into a long drilled passage called the <span class="part" data-part="gallery" tabindex="0">main gallery</span>. From there it is pushed to every bearing and up to the camshafts, and it drips back down to the <span class="part" data-part="oilpool" tabindex="0">pan</span> to go around again.</p>
+   <p>Oil also carries heat away and holds dirt until you drain it. That is why you change it: it gets dirty, and the additives that protect the metal wear out.<span class="fn" tabindex="0" aria-describedby="fn16"><sup>16</sup><span class="fn-pop" role="tooltip" id="fn16"><b>What 5W-30 means.</b> The first number is how easily it flows in the cold (W is for winter), and lower is thinner. The second is how thick it stays when hot. Use the grade in the owner’s manual; the gaps between the parts were sized for it.</span></span></p>
+  </section>
+  <section class="ch" data-n="Cooling" data-plate="cool">
+   <div class="kick mono">Cooling</div>
+<p class="short">Burning fuel makes far more heat than motion. Coolant carries the extra away before the metal gives up.</p>
+   <p>The flame is briefly around 4,500&nbsp;°F, hot enough to melt the engine it is in. It doesn’t, because each burst is short and because <span class="part" data-part="water" tabindex="0">coolant</span> is always flowing through the passages around the cylinders. The front of the block is cut away here so you can see it.</p>
+   <p>The <span class="part" data-part="wpump" tabindex="0">water pump</span>, spun by the belt, pushes coolant through the block and head and out to the radiator, where moving air cools it. Then it comes back. It is half water and half antifreeze, which keeps it from freezing in winter and raises the point where it boils.</p>
+   <p>A valve called the thermostat stays shut until the engine is warm, because a cold engine wears faster and burns more fuel.<span class="fn" tabindex="0" aria-describedby="fn17"><sup>17</sup><span class="fn-pop" role="tooltip" id="fn17"><b>Where your gas money goes.</b> Only about 12 to 30 percent of the energy in the fuel ends up moving the car, according to <a href="https://www.fueleconomy.gov/feg/atv.shtml" target="_blank" rel="noopener">fueleconomy.gov</a>. Most of the rest leaves as heat, through the radiator and the tailpipe. The cabin heater is free because it borrows some of it.</span></span></p>
+  </section>
+  <section class="ch" data-n="The belt" data-plate="front">
+   <div class="kick mono">The belt</div>
+<p class="short">One rubber belt on the front of the engine runs the helpers.</p>
+   <p>The <span class="part" data-part="damper" tabindex="0">crank pulley</span> at the bottom turns with the crankshaft and drags the <span class="part" data-part="belt" tabindex="0">belt</span> around. The belt spins the <span class="part" data-part="wpump" tabindex="0">water pump</span> and the <span class="part" data-part="alternator" tabindex="0">alternator</span>, and in most cars the air conditioning too. The <span class="part" data-part="tensioner" tabindex="0">tensioner</span> is a wheel on a sprung arm that keeps it tight.</p>
+   <p>The alternator makes electricity. It runs the lights, the computer and the spark, and it refills the battery. The battery’s main job is just to start the engine.<span class="fn" tabindex="0" aria-describedby="fn18"><sup>18</sup><span class="fn-pop" role="tooltip" id="fn18"><b>Dead battery or dead alternator?</b> If the car starts with a jump and then dies again while you drive, suspect the alternator. If it runs fine all day but won’t start in the morning, suspect the battery.</span></span></p>
+   <p>A squeal when you start up is usually this belt slipping. If it snaps, you lose charging and cooling together, so the battery light and the temperature gauge will both be telling you to pull over.</p>
+  </section>
+  <section class="ch" data-n="Back together" data-plate="end">
+   <div class="kick mono">Back together</div>
+<p class="short">If you need to explain it to someone else, this is all you have to say:</p>
+   <ol class="sum">
+    <li>Air comes in, and the engine adds a mist of fuel.</li>
+    <li>A <span class="part" data-part="piston" tabindex="0">piston</span> squeezes the mixture and a spark lights it.</li>
+    <li>The burning gas pushes the piston down.</li>
+    <li>The crankshaft turns that push into spin, and the <span class="part" data-part="fly" tabindex="0">flywheel</span> passes it to the wheels through the transmission.</li>
+    <li>Valves, opened by camshafts and timed by a chain, let fresh air in and smoke out.</li>
+    <li>Oil stops the wear. Coolant takes the heat.</li>
+   </ol>
+   <p>People have been refining this machine since 1876, and the plan has hardly changed. What changed is the control. A modern engine measures its own air, fuel, heat and exhaust, and adjusts itself many times a second.</p>
+   <p>An electric motor does the same job with very few moving parts, which is a large part of why cars are changing.<span class="fn" tabindex="0" aria-describedby="fn19"><sup>19</sup><span class="fn-pop" role="tooltip" id="fn19"><b>One step further.</b> A hybrid uses both. The electric motor handles the stop-and-go driving, where a gasoline engine is at its worst, and the engine handles the steady cruising, where it is at its best.</span></span> But if you drive something with a gas pedal, this is what is happening under the hood.</p>
+  </section>
+ </div>
+</main>
+<section class="band" id="layouts" data-n="Engine layouts"><div class="in">
+ <div class="kick mono">Appendix A</div><h2>Other ways to arrange an engine</h2>
+ <p class="lead">Nearly all of them use the same four strokes. What changes is how many cylinders there are and how they are lined up, which decides how smooth, how big and how costly the engine is.</p>
+ <table class="htab" id="tH"></table></div></section>
+<section class="band" id="landmarks" data-n="Landmark engines"><div class="in">
+ <div class="kick mono">Appendix B</div><h2>Engines that changed things</h2>
+ <p class="lead">A short list, in order. Each one did something the others then had to copy or answer.</p>
+ <table class="htab" id="tM"></table></div></section>
+<nav aria-label="Sections"><ol class="toc" id="toc"></ol></nav>
+<footer class="mono">Made with Claude · After “Anatomy of a watch” by Anthony Morris &amp; Claude</footer>
+<script src="labels.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

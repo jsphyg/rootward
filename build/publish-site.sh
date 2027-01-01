@@ -54,6 +54,8 @@ mkdir -p docs/pendulum-clock
 cp -R subjects/pendulum-clock/site/. docs/pendulum-clock/
 mkdir -p docs/gravity-clock-lab
 cp -R subjects/gravity-clock-lab/site/. docs/gravity-clock-lab/
+mkdir -p docs/car-engine
+cp -R subjects/car-engine/site/. docs/car-engine/
 mkdir -p docs/small-hours
 cp -R subjects/small-hours/site/. docs/small-hours/
 mkdir -p docs/by-ear
