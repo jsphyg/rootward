@@ -38,16 +38,17 @@ for(const t of list){
   const r=follow(perform(notes,bpm,make),notes,bpm);line.push(`${name} ${r.got}/${notes.length}`);
   if(r.got!==notes.length||r.jumps)bad++;
  }
+ if(!t.warm&&t.meter===4){const sh=T.parse(t,'shuffle').notes,r=follow(perform(sh,t.bpm,bow),sh,t.bpm);line.push(`shuffle ${r.got}/${sh.length}`);if(r.got!==sh.length||r.jumps)bad++}
  // Bow changes too smooth to hear: repeats can run together, but it must still reach the end.
  const r=follow(smooth(notes,t.bpm),notes,t.bpm);line.push(`very smooth ${r.got}/${notes.length} (${r.jumps} run together)`);if(r.got<notes.length-3)bad++;
  console.log(t.id.padEnd(12),line.join('  '));
 }
 assert.strictEqual(bad,0);
 // Wrong notes must not count: everything a tone sharp, and a tune played as one endless first note.
-const buns=T.parse(T.tunes.find(t=>t.id==='buns')).notes,cab=T.parse(T.tunes.find(t=>t.id==='cabbage')).notes;
+const liza=T.parse(T.tunes.find(t=>t.id==='liza')).notes,cab=T.parse(T.tunes.find(t=>t.id==='cabbage')).notes;
 assert.strictEqual(follow(perform(cab.slice(0,12),80,bow,()=>1),cab).got,0);
 const one=bow(cab[0].midi,6);assert(follow(one,cab,80).got<=8,'one long bow never runs ahead of the beat');
 // A note played 30 cents flat is heard, and reported as low.
-const flat=follow(perform(buns,66,bow,()=>-.3),buns);
-assert.strictEqual(flat.got,buns.length);assert(flat.places.every(c=>H.place(c)==='low'&&Math.abs(c+30)<6));
+const flat=follow(perform(liza,66,bow,()=>-.3),liza);
+assert.strictEqual(flat.got,liza.length);assert(flat.places.every(c=>H.place(c)==='low'&&Math.abs(c+30)<6));
 console.log('ok');
