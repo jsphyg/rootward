@@ -28,6 +28,7 @@ Live site (GitHub Pages): https://jsphyg.github.io/rootward/
 - `project/originals/`: the first documents the project started from (rulebook, engine spec, concept list, prototype page).
 - `project/notes/`: the project's working notes (decisions, standing rules, how pages are built and published). Read `project/notes/MEMORY.md` first when picking the project back up.
 - `subjects/banjo/`: Banjo Practice Path, a standalone practice app copied to `docs/banjo/` during publication.
+- `subjects/fiddle/`: Fiddle Practice Path, a beginner folk fiddle course with a tuner and listening. `site/` is copied to `docs/fiddle/` during publication. See its `README.md` for the checks.
 - `subjects/roam/`: Roam interactive world atlas and geography quiz, copied to `docs/roam/` during publication. `build/roam-facts.py` rebuilds its `facts.json`.
 - `subjects/focus-timer/`: Focus Timer meditation app, copied to `docs/focus-timer/` during publication.
 - `subjects/motion-chimes/`: Motion Chimes, a page where movement seen by the camera plays wind chimes. Copied to `docs/motion-chimes/` during publication.

@@ -36,6 +36,8 @@ cp subjects/astronomy/dist/astronomy.html docs/astronomy/index.html
 python3 build/build_book.py --book subjects/weather-book --out docs/weather-book
 mkdir -p docs/banjo
 cp -R subjects/banjo/. docs/banjo/
+mkdir -p docs/fiddle
+cp -R subjects/fiddle/site/. docs/fiddle/
 mkdir -p docs/roam
 cp -R subjects/roam/. docs/roam/
 mkdir -p docs/focus-timer
