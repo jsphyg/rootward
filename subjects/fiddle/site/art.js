@@ -157,6 +157,19 @@ function slur(){
  b+='<path d="M90,122 Q115,142 140,119 M220,116 Q245,136 270,113" fill="none" stroke="currentColor" stroke-width="2.5"/>'+mark(90,32,0)+mark(220,32,1)+text(115,160,'one down-bow','middle','t s')+text(245,160,'one up-bow','middle','t s');
  return svg(400,172,'A curved line joins two notes played in one bow',b);
 }
+// A fingertip on the string from the side, rolling back toward the scroll, and what the note does.
+function vibrato(){
+ var skin='#d9a07a',b='',x,d='';
+ b+='<rect x="20" y="132" width="360" height="16" fill="#2b211f"/>'+line(20,126,380,126,S[1],4);
+ b+='<g transform="rotate(-24 206 122)" opacity=".38"><path d="M190,30 V104 Q190,124 206,124 Q222,124 222,104 V30Z" fill="'+skin+'"/></g>';
+ b+='<path d="M190,30 V104 Q190,124 206,124 Q222,124 222,104 V30Z" fill="'+skin+'"/><path d="M196,62 Q206,66 216,62" fill="none" stroke="#a86d49" stroke-width="2" stroke-linecap="round"/>';
+ b+='<path d="M198,20 Q172,16 152,30" fill="none" stroke="var(--accent)" stroke-width="3.5"/><path d="M160,18 L148,33 L167,35Z M192,11 L207,21 L191,29Z" fill="var(--accent)"/>';
+ b+=text(20,172,'toward the scroll','','t s')+text(380,172,'toward the bridge','end','t s')+text(238,60,'The tip stays put.','','t')+text(238,79,'The finger rolls.','','t');
+ b+=line(20,216,380,216,'currentColor',1.5,' stroke-dasharray="5 5" opacity=".6"');
+ for(x=0;x<=360;x+=3){var k=x<84?0:(1-Math.cos((x-84)/276*6.2832*4))*15;d+=(x?'L':'M')+(20+x)+','+(216+k).toFixed(1)}
+ b+='<path d="'+d+'" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linejoin="round"/>'+text(20,206,'the note','','t b')+text(20,266,'plain','','t s')+text(242,266,'down a little and back, evenly','middle','t s');
+ return svg(400,278,'A fingertip on the string rolls back toward the scroll and up again, and the note dips a little and comes back each time',b);
+}
 var STEP={C:0,D:1,E:2,F:3,G:4,A:5,B:6};
 function staffY(letter,oct,y0){return y0+40-((oct-4)*7+STEP[letter]-2)*5} // y0 = top line; E4 sits on the bottom line
 function staffLines(x,y0,w){var b='';for(var i=0;i<5;i++)b+=line(x,y0+i*10,x+w,y0+i*10,'currentColor',1,' opacity=".55"');return b}
@@ -186,7 +199,7 @@ function jam(){
 }
 var PICS={parts:[parts,'Tap a name to see what it does.'],pegs:[pegs,'Front view. Check by following the string from the peg.'],hold:[hold,'The dashed line: nose, strings and scroll agree.'],bowhold:[bowhold,'Right hand. Every finger is curved, and nothing squeezes.'],
  contact:[contact,'Too near the fingerboard sounds airy. Too near the bridge sounds glassy.'],straight:[straight,'Seen from the front, as in a mirror.'],levels:[levels,'The bridge, as you see it from behind the fiddle. Each line is where the bow lies for that string.'],
- shuffle:[shuffle,'The small table shape means down-bow. The V means up-bow.'],lefthand:[lefthand,'A slice through the neck, seen from the scroll end.'],drone:[drone,'Halfway between the D level and the A level.'],slur:[slur,'The curved line means: same bow.'],staff:[staff,'Only the height matters. Higher on the page, higher in sound.'],jam:[jam,'Each block is usually eight bars.']};
+ shuffle:[shuffle,'The small table shape means down-bow. The V means up-bow.'],lefthand:[lefthand,'A slice through the neck, seen from the scroll end.'],drone:[drone,'Halfway between the D level and the A level.'],vibrato:[vibrato,'The note dips less than a half step, which is one piano key.'],slur:[slur,'The curved line means: same bow.'],staff:[staff,'Only the height matters. Higher on the page, higher in sound.'],jam:[jam,'Each block is usually eight bars.']};
 function pic(name){
  if(PICS[name])return {svg:PICS[name][0](),cap:PICS[name][1]};
  var c={'board-open':'You see it this way when you hold the fiddle up in front of you.','board-1':'Measurements are for a full-size violin. Your ear has the final word.','board-3':'Open rings and third fingers of the same letter should sound alike.','board-2':'2 and 3 touch. There is a gap between 1 and 2.','board-d':'The same shape on both strings. An open ring means no finger.','board-angeline':'Only A, B, D, E and F♯. The E string uses 1 and 3.','board-g':'No second finger anywhere.','board-low':'On A, finger 2 sits low, next to 1. On D, it stays high, next to 3.','board-shady':'Low 2 on the E string is G.','board-joe':'High 2 on A. Low 2 on E.'};

@@ -111,3 +111,5 @@ canvas{width:100%;height:auto;display:block;background:var(--panel)}
 .nonum .num{display:none}.nonum .nm{display:none}
 #result{scroll-margin:90px}#result h2{margin-top:20px}#result p{font-size:18px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hear{background:var(--panel);padding:16px 18px 6px;margin:18px 0}.hear p{min-height:3.1em;margin-bottom:4px}
+@media(max-width:760px){.hear{margin-inline:-18px}.hear .btn{flex:1 1 40%}}

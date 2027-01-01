@@ -115,12 +115,16 @@ tuner:tunerPage,practice:practicePage};
 
 function lessonPage(l){
  var i=C.lessons.indexOf(l),t=l.play&&tuneOf(l.play),n=C.lessons[i+1],done=st.done.indexOf(l.id)>=0;
- main.innerHTML='<article class="wrap lesson"><p class="crumb"><a href="#lessons">Lessons</a> · '+(i+1)+' of '+C.lessons.length+'</p><h1>'+esc(l.title)+'</h1><p class="lead">'+esc(l.idea)+'</p><div class="two"><div>'+pic(l.pic)+(l.pic==='parts'?'<p id="partSay" class="say" role="status">Tap a name on the picture.</p>':'')+'</div><ol class="steps">'+l.steps.map(function(s){return '<li><b>'+esc(s[0])+'</b><p>'+esc(s[1])+'</p></li>'}).join('')+'</ol></div>'+
+ main.innerHTML='<article class="wrap lesson"><p class="crumb"><a href="#lessons">Lessons</a> · '+(i+1)+' of '+C.lessons.length+'</p><h1>'+esc(l.title)+'</h1><p class="lead">'+esc(l.idea)+'</p>'+(l.hear?'<section class="hear"><h2>Hear it first</h2><p id="hSay" role="status">The same note each time: F♯, finger 2 on D.</p><div class="row">'+HEAR.map(function(h,i){return '<button class="btn alt" data-h="'+i+'">'+h[0]+'</button>'}).join('')+'</div></section>':'')+'<div class="two"><div>'+pic(l.pic)+(l.pic==='parts'?'<p id="partSay" class="say" role="status">Tap a name on the picture.</p>':'')+'</div><ol class="steps">'+l.steps.map(function(s){return '<li><b>'+esc(s[0])+'</b><p>'+esc(s[1])+'</p></li>'}).join('')+'</ol></div>'+
  '<section class="do"><h2>Now practice</h2><p>'+esc(l.task)+'</p><div class="row">'+(l.go?'<a class="btn" href="#'+(l.go[0]==='tuner'?'tuner':'practice')+'" id="goTool">'+l.go[1]+'</a>':'')+(t?'<a class="btn'+(l.go?' alt':'')+'" href="#tune-'+t.id+'" id="goTune">Play '+esc(t.title)+'</a>':'')+'</div></section>'+
  '<section><h2>If it goes wrong</h2><dl class="fix">'+l.mistakes.map(function(m){return '<div><dt>'+esc(m[0])+'</dt><dd>'+esc(m[1])+'</dd></div>'}).join('')+'</dl></section>'+
  '<section class="ready"><h2>Move on when</h2><p>'+esc(l.ready)+'</p><div class="row"><button class="btn" id="done">'+(done?'Done. Go to the next lesson':'I can do this')+'</button>'+(done?'<button class="btn alt" id="undo">Mark as not done</button>':'')+'</div>'+(n?'<p class="sub">Next: '+esc(n.title)+'</p>':'')+'</section></article>';
  if($('goTool'))$('goTool').onclick=function(){if(l.go[0]!=='tuner'){st.tool=l.go[0];if(l.find)st.find=l.find;save()}};
  if($('goTune'))$('goTune').onclick=function(){st.style=l.style||'plain';save()};
+ main.querySelectorAll('[data-h]').forEach(function(b){b.onclick=function(){
+  var h=HEAR[+b.dataset.h],here=$('hSay'),f=S.start();$('hSay').textContent=h[1];
+  (h[2]?f:f.then(S.loadTunes)).then(function(){if($('hSay')!==here)return;S.stop();var t=S.now()+.05;if(h[2])S.rolled(H.midiHz(66),t,h[2],.3,h[3],h[4],h[5]);else S.bowed(66,t,4,.8)}).catch(function(){if($('hSay')===here)here.textContent='That sound didn’t load. Check your connection and try again.'});
+ }});
  $('done').onclick=function(){if(st.done.indexOf(l.id)<0)st.done.push(l.id);save();go(n?'lesson-'+n.id:'today')};
  if($('undo'))$('undo').onclick=function(){st.done=st.done.filter(function(x){return x!==l.id});save();route()};
  main.querySelectorAll('.part').forEach(function(g){
@@ -128,6 +132,9 @@ function lessonPage(l){
   g.addEventListener('click',tell);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tell()}});
  });
 }
+
+// Vibrato to listen to: label, what to listen for, seconds, rolls a second, how far down in cents, plain start.
+var HEAR=[['Plain','Straight as a ruler. Nothing moves.',3,0,0,0],['Slow rolls','This is how you practice. Down and back, once a second, then listen for how even it is.',5,1,45,1],['Vibrato','The same roll, smaller and about five times a second. It starts plain, then wavers.',4,5,35,.8],['A real fiddle','A recorded violin with a light vibrato. It is gentler than you might expect.']];
 
 // ---- tuner
 function tunerPage(){
@@ -178,13 +185,13 @@ function micButton(b,idleText,look,say,ready){
 }
 var FINGERS=[[2,'1','1'],[3,'2','Low 2'],[4,'2','High 2'],[5,'3','3']];
 function finder(box){
- var f=Array.isArray(st.find)&&H.STRINGS[st.find[0]]&&FINGERS.some(function(x){return x[0]===st.find[1]})?st.find:[1,2],gate,hit=0,run=0,away=true,seen=0;
+ var f=Array.isArray(st.find)&&H.STRINGS[st.find[0]]&&FINGERS.some(function(x){return x[0]===st.find[1]})?st.find:[1,2],gate,hit=0,run=0,away=true,seen=0,past=[];
  function note(){return T.OPEN[f[0]]+f[1]}
  box.innerHTML='<div class="pickers"><div class="seg" role="group" aria-label="String"><span>String</span>'+H.STRINGS.map(function(s,i){return '<button data-s="'+i+'">'+s.id+'</button>'}).join('')+'</div><div class="seg" role="group" aria-label="Finger"><span>Finger</span>'+FINGERS.map(function(x){return '<button data-f="'+x[0]+'">'+x[2]+'</button>'}).join('')+'</div></div><div class="two find"><div class="dial" id="fDial"><p id="fSay" role="status"></p><p id="fHelp"></p><p class="dots" id="fHits"></p><div class="row"><button class="btn big" id="fMic">Listen</button><button class="btn alt" id="fHear">Hear the note</button></div></div><div id="fBoard" class="pic"></div></div><p class="sub">Tune first, then play the note with your bow. The ring on the picture shows where your finger landed. Distances are for a full-size violin.</p>';
  function rest(t){$('fSay').textContent=t;$('fHelp').textContent='';$('fDial').className='dial';var h=$('heard');if(h)h.innerHTML=''}
  function hits(){$('fHits').innerHTML='In the green: '+[0,1,2,3,4].map(function(i){return '<i class="'+(i<hit?'on':'')+'"></i>'}).join('')+(hit>=5?' Five. Take a break or try another finger.':'')}
  function draw(){
-  gate=H.steady();run=0;away=true;
+  gate=H.steady();run=0;away=true;past=[];
   box.querySelectorAll('[data-s]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.s===f[0])});
   box.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.f===f[1])});
   var lab=FINGERS.find(function(x){return x[0]===f[1]})[1];
@@ -195,9 +202,14 @@ function finder(box){
  function look(r){
   if(!r){gate.reset();return}
   var hz=gate.frame(r);
-  if(!hz){if(++seen>6)away=true;run=0;return}
+  if(!hz){if(++seen>6)away=true;run=0;past=[];return}
   seen=0;
-  var open=H.STRINGS[f[0]].hz,want=H.midiHz(note()),c=H.cents(hz,want),mm=H.fingerMm(hz,open),off=mm-H.fingerMm(want,open),h=$('heard');
+  var open=H.STRINGS[f[0]].hz,want=H.midiHz(note()),c=H.cents(hz,want),mm,w;
+  // With vibrato, show where the whole note sits instead of chasing every roll.
+  past.push(c);if(past.length>30)past.shift();
+  w=Math.abs(c)<100?H.waver(past,3):null;if(w!==null){c=w;hz=want*Math.pow(2,c/1200)}
+  mm=H.fingerMm(hz,open);
+  var off=mm-H.fingerMm(want,open),h=$('heard');
   if(Math.abs(c)>350||mm<-3){$('fDial').className='dial';$('fSay').textContent=Math.abs(H.cents(hz,open))<45?'That is the open string':'That sounds like a different note';$('fHelp').textContent='Aim for '+T.name(note())+' on the '+H.STRINGS[f[0]].id+' string.';h.innerHTML='';return}
   var x=150+(f[0]-1.5)*(38+mm/328*26),y=34+Math.min(118,mm)*1.55,good=Math.abs(c)<=18;
   h.innerHTML='<circle cx="'+x+'" cy="'+y+'" r="17" fill="none" stroke="'+(good?'#54d68c':'#ffd166')+'" stroke-width="5"/>';
@@ -316,7 +328,7 @@ function tunePage(t){
  function clearMarks(){cells.forEach(function(n,i){n.classList.remove('good','low','high','ran');n.querySelector('.nm').textContent=song.notes[i].name});$('result').innerHTML=''}
 
  // Listening: waits for each note, then marks how close it was.
- var list=[],at=0,got=[],ears=null;
+ var list=[],at=0,got=[],ears=null,tail=0;
  function target(){var n=list[at][0];say('Play '+n.name+': '+(n.finger?(n.kind?n.kind+' ':'')+'finger '+n.finger:'open')+' on '+H.STRINGS[n.string].id+'. Note '+(at+1)+' of '+list.length+'.');light(list[at][1])}
  function finish(){
   var heard=got.filter(function(g){return g.c!==null}),low={},bad=0;
@@ -330,14 +342,21 @@ function tunePage(t){
   if($('fixit'))$('fixit').onclick=function(){st.tool='finder';st.find=[worst.n.string,worst.n.midi-T.OPEN[worst.n.string]];save()};
   $('result').scrollIntoView({block:'nearest',behavior:'smooth'});
  }
- function mark(k,c){var n=list[k];got.push({n:n[0],c:c});var p=c===null?'ran':H.place(c),w=cells[n[1]].querySelector('.nm');cells[n[1]].classList.add(p);w.textContent=n[0].name+(p==='low'?' ↓':p==='high'?' ↑':'')}
+ function mark(k,c){got[k]={n:list[k][0],c:c};show(k)}
+ function show(k){var n=list[k],c=got[k].c,p=c===null?'ran':H.place(c),w=cells[n[1]].querySelector('.nm');cells[n[1]].classList.remove('good','low','high','ran');cells[n[1]].classList.add(p);w.textContent=n[0].name+(p==='low'?' ↓':p==='high'?' ↑':'')}
  function look(r){
   if(!r){ears.reset();return}
+  if(at>=list.length){ // the last note: hear it out before the verdict
+   var z=ears.frame(r,0);if(z.more!==undefined){got[at-1].c=z.more;show(at-1)}
+   if(z.more===undefined||--tail<=0)finish();
+   return;
+  }
   var notes=list.map(function(x){return x[0]}),j=H.nextDifferent(notes,at),q=ears.frame(r,notes[at].midi,H.patience(notes[at].beats,bpm),j<0?undefined:notes[j].midi);
+  if(q.more!==undefined&&at&&got[at-1]&&got[at-1].c!==null){got[at-1].c=q.more;show(at-1)}
   if(!q.hit)return;
   if(q.jump){while(at<j)mark(at++,null)}
   mark(at,q.cents);at++;
-  if(at>=list.length)finish();else target();
+  if(at>=list.length){tail=Math.min(50,H.patience(notes[at-1].beats,bpm));say('That was the last note.')}else target();
  }
  function listen(){
   if(mic){micOff();return}

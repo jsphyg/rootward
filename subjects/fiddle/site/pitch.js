@@ -51,7 +51,10 @@ function pitch(x,rate){
 // One look for the listening modes: the pitch of the whole slice, how loud its newest part is, and the
 // quietest moment in that part, so a quick bow change still shows.
 function look(x,rate){
- var r=pitch(x,rate),n=Math.round(rate*.045),w=Math.round(rate*.0125),start=x.length-n,i,sum=0,all=0,low=Infinity;
+ var r=pitch(x,rate);
+ // A fast, wide vibrato smears over the whole slice. Its newest half still shows a clear note.
+ if(!r.hz&&r.level>=.0015)r=pitch(x.subarray(x.length>>1),rate);
+ var n=Math.round(rate*.045),w=Math.round(rate*.0125),start=x.length-n,i,sum=0,all=0,low=Infinity;
  for(i=start-w;i<x.length;i++){
   sum+=x[i]*x[i];
   if(i>=start)all+=x[i]*x[i];
@@ -95,17 +98,42 @@ function tuneAdvice(c){
 // Where a pitch sits on a string, in millimetres from the nut (the ridge by the pegs).
 function fingerMm(hz,openHz){return STRING_MM*(1-openHz/hz)}
 
+// How close a whole note was, from all the looks at it. Vibrato rolls from the note down and back, so
+// a note that wavers counts as in tune when its middle or its top is. A flat note stays flat.
+function judge(v){
+ var w=waver(v,2);if(w!==null)return w;
+ var s=v.slice().sort(function(a,b){return a-b}),n=s.length;
+ return (s[(n-1)>>1]+s[n>>1])/2;
+}
+// The verdict on a wavering note, or null when it isn't wavering (fewer than `least` turns back).
+function waver(v,least){
+ var s=v.slice().sort(function(a,b){return a-b}),n=s.length;
+ if(n<10)return null;
+ var low=s[Math.floor(n*.1)],high=s[Math.floor(n*.9)],wide=high-low;
+ if(wide<12)return null;
+ var mean=(low+high)/2,side=0,turns=0;
+ v.forEach(function(c){var k=c>mean+wide*.2?1:c<mean-wide*.2?-1:0;if(k&&k!==side){if(side)turns++;side=k}});
+ if(turns<least)return null; // it only slid, which is not vibrato
+ return Math.max(Math.min(mean,high),Math.min(high,0));
+}
+
 // Follows someone playing a tune note by note. A note counts once the right pitch has held for a few
 // looks in a row. The same note twice needs a gap or a bow change in between. A very smooth bow change
 // can't be heard, so after `patience` looks on one pitch the next one counts anyway, and if you have
 // already moved on to the next different pitch (`later`), it jumps there with you instead of sticking.
+// A hit is judged from the first moment of a note. While the note goes on, `more` is the verdict so far.
 function follower(){
- var held=[],levels=[],last=null,fresh=true,wait=0,stuck=0,gap=0,ahead=[];
- function clear(){ahead=[];held=[];levels=[];last=null;fresh=true;wait=0;stuck=0;gap=0}
+ var held=[],levels=[],last=null,fresh=true,wait=0,stuck=0,gap=0,ahead=[],note=[],lost=0,sure=0,miss=0;
+ function clear(){note=[];lost=0;ahead=[];held=[];levels=[];last=null;fresh=true;wait=0;stuck=0;gap=0}
  return {
   reset:clear,
   frame:function(r,midi,patience,later){
    var c=r.hz?cents(r.hz,midiHz(midi)):null,right=c!==null&&Math.abs(c)<=65,out={hit:false,cents:c};
+   var from=r.hz&&last!==null?cents(r.hz,midiHz(last)):null;
+   if(note.length){
+    if(from!==null&&Math.abs(from)<=80){lost=0;note.push(from);out.more=judge(note)}
+    else if(++lost>=3)note=[];
+   }
    var usual=levels.length?levels.slice().sort(function(a,b){return a-b})[levels.length>>1]:0;
    var floor=levels.length?Math.min.apply(null,levels):0,dip=r.dip===undefined?r.level:r.dip;
    levels.push(r.level);if(levels.length>7)levels.shift();
@@ -113,18 +141,21 @@ function follower(){
    if(last===midi&&later!==undefined&&later!==midi){
     var l=r.hz?cents(r.hz,midiHz(later)):null;
     if(l!==null&&Math.abs(l)<=65)ahead.push(l);else ahead=[];
-    if(ahead.length>=5){out.hit=out.jump=true;out.cents=ahead[2];last=later;fresh=false;held=[];ahead=[];wait=6;stuck=0;gap=0;return out}
+    if(ahead.length>=5){out.hit=out.jump=true;out.cents=ahead[2];note=ahead;lost=0;delete out.more;last=later;fresh=false;held=[];ahead=[];wait=6;stuck=0;gap=0;return out}
    }
    if(last===midi&&!fresh){
     gap=right?0:gap+1;stuck++;
     if(!wait&&(gap>=2||dip<usual*.5||r.level>floor*1.9+.002||stuck>(patience||45))){fresh=true;held=[]}
     else return out;
    }
-   if(!right){held=[];return out}
-   held.push(c);
-   if(held.length<4)return out;
-   var s=held.slice().sort(function(a,b){return a-b});
-   out.hit=true;out.cents=(s[1]+s[2])/2;
+   // A wide vibrato can dip out of range for an instant. That is not a new start.
+   if(!right){if(c===null||Math.abs(c)>120||++miss>2)held=[];return out}
+   if(!held.length)sure=0;
+   miss=0;held.push(c);
+   // Nearer to the last note than to this one: probably the last one wavering, so ask for longer proof.
+   if(from===null||last===midi||Math.abs(from)>=Math.abs(c))sure++;
+   if(sure<4&&held.length<14)return out;
+   out.hit=true;out.cents=judge(held);note=held;lost=0;delete out.more;
    last=midi;fresh=false;held=[];wait=6;stuck=0;gap=0;
    return out;
   }
@@ -136,6 +167,6 @@ function patience(beats,bpm){return Math.round(beats*60/bpm*1.15/.04)}
 function nextDifferent(notes,i){for(var j=i+1;j<notes.length;j++)if(notes[j].midi!==notes[i].midi)return j;return -1}
 function place(c){return c===null?'':Math.abs(c)<=18?'good':c<0?'low':'high'}
 
-var api={STRINGS:STRINGS,STRING_MM:STRING_MM,steady:steady,midiHz:midiHz,cents:cents,pitch:pitch,look:look,tuneAdvice:tuneAdvice,fingerMm:fingerMm,follower:follower,patience:patience,nextDifferent:nextDifferent,place:place};
+var api={STRINGS:STRINGS,STRING_MM:STRING_MM,steady:steady,judge:judge,waver:waver,midiHz:midiHz,cents:cents,pitch:pitch,look:look,tuneAdvice:tuneAdvice,fingerMm:fingerMm,follower:follower,patience:patience,nextDifferent:nextDifferent,place:place};
 if(typeof module!=='undefined')module.exports=api;else root.Hear=api;
 })(this);

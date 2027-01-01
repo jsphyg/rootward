@@ -270,6 +270,18 @@ var lessons=[
  task:'Play Amazing Grace slowly, twice. Record yourself on your phone and listen back once.',
  mistakes:[['Third finger landing low without the second to help','Check it against the open string. It should ring.']],
  ready:'You can play one of them from start to finish.'},
+{id:'vibrato',stage:'more',title:'Vibrato: make a long note sing',mins:10,pic:'vibrato',play:'grace',hear:true,
+ idea:'Vibrato is a small, even waver in a long note. Your fingertip stays on its spot and rolls: back toward the scroll, then up to the note again. Most folk fiddling uses little of it. It is for slow tunes and long notes, not fast ones.',
+ steps:[
+  ['Shake a jar, no fiddle','Put a little dry rice in a small closed jar. Rest your left elbow on a table and hold the jar in that hand. Rock your hand toward your shoulder and away, so it goes swish, swish, as evenly as a clock. Only your wrist and hand move.'],
+  ['Polish the string, no bow','Hold the fiddle up. Rest finger 2 on the D string without pressing. Swing the same hand motion so the finger slides an inch or two along the string and back. Your thumb stays in one place and stays soft.'],
+  ['Plant the tip and roll','Now press just enough to hold the note, so the tip stays put and the finger rolls instead of sliding. Leave a little air between the base of your first finger and the neck, or your hand can’t swing.'],
+  ['Add one long bow','Play the note plain first, and check that it is in tune. Then roll once for each slow beat. When that is even, try two rolls a beat, then three, then four. Your bow stays as smooth as before.'],
+  ['Try fingers 3 and 1','Those are the two you need for Amazing Grace. Finger 1 is usually the stiffest, so it can wait.']
+ ],
+ task:'Five minutes a day. Two minutes of silent rolling, two minutes on one long note, then Amazing Grace once. Roll only on the notes that last two beats or more.',
+ mistakes:[['Nothing moves','You are squeezing. Drop your hand, shake it out, and start again with a lighter finger and thumb. If it hurts, stop for the day.'],['A fast, nervous shake','Go back to one roll a beat. Even comes first, and speed comes later.'],['It sounds like a siren','That is normal at first. Make the rolls smaller, and come back up to the same note every time.'],['The bow shakes too','Roll without the bow for a minute, then add the bow again.']],
+ ready:'You can do four slow, even rolls in one bow. Real vibrato takes weeks or months, so don’t wait for it. Carry on with the next lesson and keep up the five minutes a day.'},
 {id:'slur',stage:'more',title:'Two notes in one bow',mins:8,pic:'slur',play:'d-scale',
  idea:'Until now every note had its own bow. When one bow carries two notes, the sound joins up. This is called a slur, and it is what makes fast tunes flow.',
  steps:[

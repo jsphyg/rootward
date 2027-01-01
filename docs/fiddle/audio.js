@@ -43,6 +43,13 @@ function tone(hz,at,length,vol){
  g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(vol,at+.05);g.gain.setValueAtTime(vol,at+Math.max(.06,length-.12));g.gain.linearRampToValueAtTime(0,at+length);
  o.connect(g).connect(out);keep(o);o.start(at);o.stop(at+length+.02);
 }
+// The same plain tone, rolling from the note down by `wide` cents and back, `rate` times a second, after `wait` seconds.
+function rolled(hz,at,length,vol,rate,wide,wait){
+ tone(hz,at,length,vol);
+ var o=live[live.length-1],n=Math.ceil(length*100),c=new Float32Array(n);
+ for(var i=0;i<n;i++){var t=i/100-wait;c[i]=t<=0?0:-wide/2*Math.min(1,t/.25)*(1-Math.cos(6.28318530718*rate*t))}
+ o.detune.setValueCurveAtTime(c,at,length);
+}
 // A plucked string, worked out sample by sample (the Karplus-Strong method).
 function guitar(midi,at,vol,short){
  var b=guitars[midi];
@@ -61,5 +68,5 @@ function click(at,strong){
  g.gain.setValueAtTime(.18,at);g.gain.exponentialRampToValueAtTime(.0001,at+.07);o.connect(g).connect(out);keep(o);o.start(at);o.stop(at+.09);
 }
 function stop(){live.slice().forEach(function(n){try{n.stop()}catch(e){}});live=[]}
-root.Sound={start:start,loadTunes:function(){return load(ARCO)},loadPizz:function(){return load(PIZZ)},bowed:bowed,plucked:plucked,tone:tone,guitar:guitar,click:click,stop:stop,now:function(){return ctx?ctx.currentTime:0}};
+root.Sound={start:start,loadTunes:function(){return load(ARCO)},loadPizz:function(){return load(PIZZ)},bowed:bowed,plucked:plucked,tone:tone,rolled:rolled,guitar:guitar,click:click,stop:stop,now:function(){return ctx?ctx.currentTime:0}};
 })(this);
