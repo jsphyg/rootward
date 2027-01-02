@@ -93,7 +93,7 @@ S('Arps and splits/Arpeggios','Ice crystals','Hold a chord up high.',[ph('Bell',
 S('Arps and splits/Arpeggios','Pulse engine','Keeps going after you let go. Press a new chord to change it.',[L(W,w_tab='Thin to wide',w_pos=.5,w_uni=3,w_spr=12,ftype=WL,cut=900,res=.3,fenv=.25,fd=.15,fs=.1,d=.25,s=.3,r=.1),L(C,c_w1='Square',c_mix=0,oct=-1,level=.4,ftype=SL,cut=400,d=.2,s=.3,r=.08)],dict(ar_on='On',ar_hold='On',ar_pat='As played',ar_div='1/16',ar_gate=.5,ar_sw=.12,bpm=120,dl_mix=.18,rv_mix=.12,l1_rate=.11,l1_key='Shared'),[('w1',0,'w_pos',.35)])
 S('Arps and splits/Splits','Bass left, piano right','Keys below middle C play bass. The rest play electric piano.',[L(C,hi=59,c_det=7,c_sub=.5,ftype=WL,cut=260,res=.2,fenv=.28,fd=.3,fs=.15,s=.7,r=.12),L(F,lo=60,f_alg='Two pairs',f_r1='1',f_r2='1',f_l2=.34,f_d2=2.2,f_r3='1',f_r4='14',f_l3=.55,f_l4=.32,f_d3=3.5,f_d4=.16,d=5,s=0,r=.3,velo=.75,ftype='Off')],dict(ch_amt=.15,rv_mix=.15))
 S('Start from scratch','Plain saw','One buzzy wave and nothing else. Build on it.',[L(C,c_mix=0,ftype='Off',s=1,r=.1)],dict(rv_mix=0))
-for more_ in ('library','classics','keyboards'): exec(compile(open(f'{H}/{more_}.py').read(),more_+'.py','exec')) # the other few hundred sounds
+for more_ in ('library','classics','keyboards','shapes'): exec(compile(open(f'{H}/{more_}.py').read(),more_+'.py','exec')) # the other few hundred sounds
 def tidy():
     assert len({p['n'] for p in P})==len(P),'two sounds share a name'; seen={}
     for p in P:

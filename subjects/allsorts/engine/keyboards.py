@@ -33,7 +33,7 @@ S('Keys/Electric pianos','Tines and strings','Two hands, two instruments, one ke
 S('Keys/Electric pianos','Little reed piano','Dry and woody, with its own small tremble.',[ep(RE_,.55,.75,.55)],dict(tr_amt=.35,tr_rate=5.6,rv_mix=.08,drive=.12))
 S('Keys/Electric pianos','Angry reed piano','Hit it. Everybody else did.',[ep(RE_,.55,1,.75,velo=.85)],dict(drive=.55,tr_amt=.2,tr_rate=6,sp_amt=.12),[('vel',0,'k_tone',.2)])
 S('Keys/Electric pianos','Soul reed piano','Round in the middle, with a spring behind it.',[ep(RE_,.2,.6,.35)],dict(tr_amt=.5,tr_rate=5.2,sp_amt=.25,drive=.2,eq_lo=1))
-S('Keys/Electric pianos','Reed through a pedal','Filtered by how hard you play.',[ep(RE_,.5,.8,.6,velo=.5,**lp(380,.62,.2,.25,0))],dict(drive=.3,rv_mix=.08),[('vel',0,'cut',.4)])
+S('Keys/Electric pianos','Reed through a pedal','Filtered by how hard you play.',[ep(RE_,.9,1,.9,velo=.5,**lp(300,.86,.45,.3,0,1))],dict(drive=.3,rv_mix=.08),[('vel',0,'cut',.4)])
 # ---- clavs
 S('Keys/Clavs','Snappy clav','Short, sharp and funky. Lift your fingers early.',[ep(CV,.6,.35,.75,ring=5,r=.035)],dict(rv_mix=.05))
 S('Keys/Clavs','Clav with a pedal','Talks back when you hit it.',[ep(CV,.55,.5,.8,ring=5,r=.04,velo=.5,**lp(420,.72,.28,.16,0))],dict(drive=.3,rv_mix=.06),[('vel',0,'cut',.42)])

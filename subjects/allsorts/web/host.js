@@ -20,7 +20,7 @@ class Allsorts {
     }
     this.node.connect(ctx.destination); for (const m of this.q) this.port(m); this.q = []; this.ready = true; if (ctx.state !== 'running') await ctx.resume(); return this.how;
   }
-  hear(m) { if (m.scope) this.emit('scope', m); else if (m.load != null) this.emit('load', m.load); else if (m.rec) this.takes && this.takes.push(...m.rec); else if (m.cap) { if (this.capBuf) { this.capBuf.push(m.cap); let p = 0; for (const v of m.cap) p = Math.max(p, Math.abs(v)); this.emit('level', p); } } }
+  hear(m) { if (m.scope) this.emit('scope', m); else if (m.frames) this.emit('frames', m); else if (m.load != null) this.emit('load', m.load); else if (m.rec) this.takes && this.takes.push(...m.rec); else if (m.cap) { if (this.capBuf) { this.capBuf.push(m.cap); let p = 0; for (const v of m.cap) p = Math.max(p, Math.abs(v)); this.emit('level', p); } } }
   delay() { return this.ctx ? ((this.ctx.baseLatency || 0) + (this.ctx.outputLatency || 0)) * 1000 : 0; }
   async micOn() { if (this.mic) return; const s = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: false, autoGainControl: false}}); this.mic = s; this.micNode = this.ctx.createMediaStreamSource(s); this.micNode.connect(this.node); }
   micOff() { if (!this.mic) return; this.micNode.disconnect(); this.mic.getTracks().forEach(t => t.stop()); this.mic = this.micNode = null; }

@@ -1,0 +1,15 @@
+// your own waves: drawing, saving, opening again, undo
+import {launch,page} from './ui.mjs'; const b=await launch(); const p=await page(b,1280,900); p.on('pageerror',e=>console.log('ERR',e.message)); const ok=(n,v,x='')=>console.log(v?'PASS':'FAIL',n,x);
+await p.click('#start');await p.waitForTimeout(900);const pick=async n=>{await p.click('#soundName');await p.fill('#find',n);await p.waitForTimeout(150);await p.click(`.list button:has-text("${n}")`);await p.waitForTimeout(150)};
+await pick('Plain wave set');await p.click('#t-layer');await p.click('text=Draw your own waves');await p.waitForTimeout(200);
+const draw=async f=>{await p.evaluate(()=>document.querySelector('.wavebox').scrollIntoView({block:'center'}));const q=await p.locator('#waves').boundingBox();await p.mouse.move(q.x+2,q.y+q.height*f(0));await p.mouse.down();for(let i=0;i<=16;i++)await p.mouse.move(q.x+2+(q.width-4)*i/16,q.y+q.height*f(i/16));await p.mouse.up();await p.waitForTimeout(150)};
+const now=()=>p.evaluate(()=>{const s=ALLSORTS.own();return s.k.map(k=>k.f+':'+Math.round(k.w.reduce((a,v)=>a+Math.abs(v),0)*10)).sort().join(' ')});
+const A=await now();await draw(x=>x<.5?.1:.9);const B=await now();ok('drawing changes the shape',A!==B,A+' -> '+B);
+await p.evaluate(()=>{const{S,LI,GP,setP}=ALLSORTS;setP(GP.length+LI.w_pos,1)});await draw(x=>.5+.4*Math.sin(x*12));const C=await now();ok('a second shape at the other end',C.split(' ').length===3,C);
+await p.click('#undo');ok('undo takes it back',await now()===B,await now());await p.click('#redo');ok('redo brings it back',await now()===C,await now());
+await p.click('#save');await p.waitForTimeout(150);await p.fill('#nm','My shapes');await p.click('.d .row button >> nth=0');await p.waitForTimeout(400);
+await pick('Felt keys');await pick('Plain wave set');await p.click('text=Draw your own waves');await p.waitForTimeout(150);await p.click('text=Start again');const D=await now();ok('start again clears it',D!==C,D);
+await p.click('#soundName');await p.click('.fold:has-text("My sounds")');await p.click('.mine button:has-text("My shapes")');await p.waitForTimeout(300);ok('the saved sound brings its shapes along',await now()===C,await now());
+await p.reload();await p.waitForTimeout(600);await p.click('#soundName');await p.waitForTimeout(150);if(!await p.locator('.mine button:has-text("My shapes")').isVisible())await p.click('.fold:has-text("My sounds")');await p.click('.mine button:has-text("My shapes")');await p.waitForTimeout(300);ok('also after opening the page again',await now()===C,await now());
+const live=await (async()=>{await p.click('#start');await p.waitForTimeout(900);await p.evaluate(()=>{const A=ALLSORTS;A.S.k=[[1,0,A.LI.w_pos,.4]];A.load({...A.S});A.synth.send('on',60,.8)});if(!await p.locator('#panel').isVisible())await p.click('#t-layer');const v=new Set();for(let i=0;i<12;i++){await p.waitForTimeout(60);v.add(await p.evaluate(()=>{const A=ALLSORTS,d=document.querySelector('#k'+(A.GP.length+A.LI.w_pos)+' .lv');return d&&d.getAttribute('transform')}))}return v.size})();ok('the dot on the knob moves',live>6,live+' places');
+await b.close();

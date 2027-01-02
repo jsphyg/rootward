@@ -42,7 +42,7 @@ L=[
  r('f_d2','Tone 2 fade','cu',.01,12,1.5,'s','How fast its brightness dies.'), r('f_d3','Tone 3 fade','cu',.01,12,2,'s','How fast its brightness dies.'), r('f_d4','Tone 4 fade','cu',.01,12,.3,'s','How fast its brightness dies.'),
  r('f_fb','Self shake','lin',0,1,0,'%','Tone 4 shakes itself. Ends in noise.'), r('f_inh','Clang','lin',0,1,0,'%','Bends the tones off pitch, like metal.'),
  # Wavetable
- r('w_tab','Wave set','opt',0,0,0,'','Each set holds 32 wave shapes.',['Saw to square','Thin to wide','Vowels','Bell metal','Sync sweep','Folded','Digital','Organ pipes']),
+ r('w_tab','Wave set','opt',0,0,0,'','Each set holds 32 wave shapes.',['Saw to square','Thin to wide','Vowels','Bell metal','Sync sweep','Folded','Digital','Organ pipes','Growl','Reeds','Hollow to full','Comb sweep','Plucked','Metal sheets','Few bits','Glassy','Two voices','Round to sharp','Laser','Wind organ','Brass swell','Crowd','Square garden','Teeth','Yours']),
  r('w_pos','Position','lin',0,1,.3,'%','Slides through the 32 shapes.'), r('w_scan','Drift','lin',0,1,0,'%','Moves the position by itself.'),
  r('w_warp','Lean','lin',0,1,0,'%','Squeezes the wave to one side for more bite.'), r('w_uni','Copies','int',1,7,1,'','Stacks copies of the sound.'), r('w_spr','Copy spread','lin',0,80,15,'c','How far out of tune the copies are.'),
  r('w_sub','Deep octave','lin',0,1,0,'%','Adds a low tone one octave down.'), r('w_noise','Hiss','sq',0,1,0,'%','Adds noise, like wind.'),
@@ -93,6 +93,10 @@ L=[
  r('k_worn','Worn wheels','lin',0,1,.2,'%','Neighbor notes leak through, as in an old machine.'),
  r('k_tone','Tone','lin',0,1,.5,'%','Left is round, right is bright.'), r('k_bark','Bark','lin',0,1,.4,'%','Hard notes growl. Play harder for more.'),
  r('k_hard','Hammer','lin',0,1,.5,'%','A soft or a hard hammer.'), r('k_ring','Ring time','exp',.2,30,8,'s','How long a held note rings.'),
+ # Wavetable, deeper
+ r('w_m1','Bend the wave','opt',0,0,0,'','Changes the shape itself, before anything else.',['Off','Restart','Squeeze','Bend','Mirror','Stairs','Fold','Flip','Ring']), r('w_a1','How much','lin',0,1,.4,'%','How far to bend it.'),
+ r('w_m2','Bend it again','opt',0,0,0,'','A second bend, on top of the first.',['Off','Restart','Squeeze','Bend','Mirror','Stairs','Fold','Flip','Ring']), r('w_a2','How much','lin',0,1,.4,'%','How far to bend it.'),
+ r('w_sm','Move its tones','opt',0,0,0,'','Takes the sound apart into pure tones, moves them, and puts it back together.',['Off','Stretch','Mouth','Fixed mouth','Smear','Scatter','Spiral','Hollow','Skew']), r('w_sa','How far','lin',-1,1,0,'%','Left and right do opposite things. The middle does nothing.'),
 ]
 SH=['Smooth','Triangle','Ramp','On / off','Random steps','Random glide']
 DIV=['1/32','1/16 triplet','1/16','1/8 triplet','1/8','1/8 dotted','1/4','1/4 dotted','1/2','1 bar']
