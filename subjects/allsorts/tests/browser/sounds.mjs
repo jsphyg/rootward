@@ -1,0 +1,6 @@
+// Plays every ready-made sound in the browser itself, on four pages at once.
+import {launch,url} from './ui.mjs'; const b=await launch(); let bad=[],n=0;
+await Promise.all([0,1,2,3].map(async k=>{const p=await (await b.newContext()).newPage();p.on('pageerror',e=>bad.push(e.message));await p.goto(url);await p.click('#start');await p.waitForFunction('ALLSORTS.synth.ready');
+ const r=await p.evaluate(async k=>{const s=ALLSORTS.synth,out=[],W=t=>new Promise(r=>setTimeout(r,t));for(const q of PRESETS.filter((q,i)=>i%4===k)){ALLSORTS.load(ALLSORTS.fromPreset(q));await W(60);const slow=Math.min(1600,1e3*Math.max(...q.l.map(l=>l.a||0))*.6),n=q.c.startsWith('Bass')?40:62;s.takes=[];s.send('rec',true);s.midiIn([0x90,n,100]);s.midiIn([0x90,n+7,100]);await W(350+slow);s.midiIn([0x80,n,0]);s.midiIn([0x80,n+7,0]);s.send('rec',false);await W(40);let pk=0,nan=0;for(const t of s.takes)for(const v of t){pk=Math.max(pk,Math.abs(v));if(!isFinite(v))nan++}const needs=q.l.some(l=>l.v_src==='Microphone'||l.v_src==='Your recording'||l.g_src==='Yours');out.push([q.n,pk,nan,needs])}s.takes=null;return out},k);
+ for(const [q,pk,nan,needs] of r){n++;if(nan||pk>.985||(pk<.004&&!needs))bad.push(q+' '+pk.toFixed(3))}}));
+await b.close();console.log(bad.length?'FAIL '+bad.join(', '):`PASS all ${n} sounds play in the browser`);

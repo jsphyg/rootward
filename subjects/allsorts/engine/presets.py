@@ -93,20 +93,24 @@ S('Arps and splits/Arpeggios','Ice crystals','Hold a chord up high.',[ph('Bell',
 S('Arps and splits/Arpeggios','Pulse engine','Keeps going after you let go. Press a new chord to change it.',[L(W,w_tab='Thin to wide',w_pos=.5,w_uni=3,w_spr=12,ftype=WL,cut=900,res=.3,fenv=.25,fd=.15,fs=.1,d=.25,s=.3,r=.1),L(C,c_w1='Square',c_mix=0,oct=-1,level=.4,ftype=SL,cut=400,d=.2,s=.3,r=.08)],dict(ar_on='On',ar_hold='On',ar_pat='As played',ar_div='1/16',ar_gate=.5,ar_sw=.12,bpm=120,dl_mix=.18,rv_mix=.12,l1_rate=.11,l1_key='Shared'),[('w1',0,'w_pos',.35)])
 S('Arps and splits/Splits','Bass left, piano right','Keys below middle C play bass. The rest play electric piano.',[L(C,hi=59,c_det=7,c_sub=.5,ftype=WL,cut=260,res=.2,fenv=.28,fd=.3,fs=.15,s=.7,r=.12),L(F,lo=60,f_alg='Two pairs',f_r1='1',f_r2='1',f_l2=.34,f_d2=2.2,f_r3='1',f_r4='14',f_l3=.55,f_l4=.32,f_d3=3.5,f_d4=.16,d=5,s=0,r=.3,velo=.75,ftype='Off')],dict(ch_amt=.15,rv_mix=.15))
 S('Start from scratch','Plain saw','One buzzy wave and nothing else. Build on it.',[L(C,c_mix=0,ftype='Off',s=1,r=.1)],dict(rv_mix=0))
+exec(compile(open(H+'/library.py').read(),'library.py','exec')) # the other few hundred sounds
 def tidy():
     assert len({p['n'] for p in P})==len(P),'two sounds share a name'; seen={}
     for p in P:
         f=p['c'].split('/'); assert all(x and x==x.strip() for x in f),p['c']
         for i in range(len(f)): seen.setdefault('/'.join(f[:i+1]),len(seen))
-    P.sort(key=lambda p:(lambda f:[seen['/'.join(f[:i+1])] for i in range(len(f))]+[1e9])(p['c'].split('/')))
+    P.sort(key=lambda p:(lambda f:[f[0]=='Start from scratch']+[seen['/'.join(f[:i+1])] for i in range(len(f))]+[1e9])(p['c'].split('/')))
 tidy()
 def loud(x,sr=48000):
     from scipy.signal import lfilter,butter,sosfilt
     b,a=[1.53512485958697,-2.69169618940638,1.19839281085285],[1,-1.69065929318241,.73248077421585]; y=lfilter(b,a,x,axis=0); y=lfilter([1,-2,1],[1,-1.99004745483398,.99007225036621],y,axis=0); p=(y**2).sum(1); k=int(.4*sr); c=np.cumsum(np.r_[0,p]); m=(c[k:]-c[:-k])/k; return -.691+10*np.log10(m.max()+1e-12)
-def play(args):
+def play_once(args):
     i,tr=args; from host import Synth,S as so; p=P[i]; s=Synth(); s.patch(p['l'],{**p['g'],'trim':tr},p['k'])
-    sr=48000; t=np.arange(sr*4)/sr; mic=np.random.RandomState(1).randn(len(t))*.08*(np.sin(t*9)>0) if p['n']=='Robot voice' else None
-    ch=p['chord'] or [60,64,67]; [s.on(n,.75) for n in ch]; x=s.run(2.5,mic); [s.off(n) for n in ch]; z=s.run(1); pk=abs(np.r_[x,z]).max(); so.s_quiet(); return loud(np.r_[x,z]),float(pk)
+    sr=48000; t=np.arange(sr*12)/sr; mic=np.random.RandomState(1).randn(len(t))*.08*(np.sin(t*9)>0) if any(l.get('v_src')=='Microphone' for l in p['l']) else None
+    ch=p['chord'] or [60,64,67]; [s.on(n,.75) for n in ch]; x=s.run(max([2.5]+[l.get(k,0)+1.2 for l in p['l'] for k in ('a','fa')]),mic); [s.off(n) for n in ch]; z=s.run(1); pk=abs(np.r_[x,z]).max(); so.s_quiet(); return loud(np.r_[x,z]),float(pk)
+def play(args): # sounds that change by chance are played three times, and the middle result counts
+    i,_=args; p=P[i]; luck=any(c[0]=='rand' for c in p['k']) or any(str(v).startswith('Random') for v in p['g'].values()) or any(l['eng'] in (GR,V) for l in p['l'])
+    r=sorted(play_once(args) for _ in range(3 if luck else 1)); return r[len(r)//2]
 if __name__=='__main__':
     from multiprocessing import Pool; import params as PR
     # A sound that hasn't changed keeps the level it had, so only new or edited sounds are played here. --all measures every one again.
