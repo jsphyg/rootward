@@ -96,7 +96,7 @@ struct Line{f32 d[RING];int w=0;void clear(){memset(d,0,sizeof d);} inline void 
   inline f32 at(f32 k){int i=(int)k;f32 f=k-i;f32 a=raw(i-1),b=raw(i),c=raw(i+1),e=raw(i+2);return b+.5f*f*(c-a+f*(2*a-5*b+4*c-e+f*(3*(b-c)+e-a)));}}; // at(1)=newest; needs k>=2
 struct LV{ bool on=false;int eng=0;Env amp,fil;f32 ampV=0,filV=0,gL=0,gR=0,fg=0;bool fresh=true;
   f32 ph[20],rmsc[20];f32 fb1=0,fb2=0;f32 me[4];f32 pos=0,clock=0;
-  Svf s1[2],s2[2];f32 lad[2][4];f32 dz[2];f32 zl=0,zr=0;
+  Svf s1[2],s2[2],hp[2];f32 lad[2][4];f32 cmb[2][4096];int cw=0;bool cOn=false;f32 cLp[2];f32 sy[7][5],bo[7],fx[2],wx=0;f32 dz[2];f32 zl=0,zr=0;
   Grain gr[14];f32 gnext=0;
   f32 hc[PARTS],hs[PARTS],ha[PARTS],hr[PARTS],hd=1;
   Line A,B;Pole lo,lo2,dc;f32 apz[4],xz=0,exc=0,el=0;Svf body[3];f32 mc[16],ms[16],mr[16],mi[16],mw[16];f32 lastF=0,lastD=0,lastM=-1;int burst=0,blen=0;f32 bamp=0,nz=0;
@@ -121,6 +121,40 @@ void classic(LV&v,const f32*p,f32 hz,const f32*fm,f32 fd){ f32*L=v.out[0],*R=v.o
       for(int i=0;i<N;i++){f32 x=fd?wr(q+fm[i]*fd):q;f32 y=w==1?(tb(T,wr(x+pw),CT)-tb(T,x,CT))*.8f:w==3?fsin(x)*1.25f:tb(T,x,CT)*(w==2?1.35f:1);L[i]+=y*l;R[i]+=y*r;q+=inc;if(q>=1)q-=1;} ph=q;}}
   f32 sb=p[L_c_sub],ns=p[L_c_noise];if(sb>.001f){f32 inc=hz*.5f/SR,q=v.ph[14];for(int i=0;i<N;i++){f32 y=fsin(q)*1.1f;y=(y+.25f*fsin(q*3))*sb*.7f;L[i]+=y;R[i]+=y;q+=inc;if(q>=1)q-=1;}v.ph[14]=q;}
   if(ns>.0001f)for(int i=0;i<N;i++){L[i]+=rb()*ns*.7f;R[i]+=rb()*ns*.7f;} }
+
+// ---- Classic with its two waves tied together ----
+inline f32 blepQ(f32 u){return u>=2?0:u>=1?(2-u)*(2-u)*(2-u)*(2-u)*(1/24.f):.5f-u*(2/3.f)+u*u*u*(1/3.f)-u*u*u*u*.125f;} // what is left of a softened jump, u samples away from it
+inline f32 cw1(const f32*T,int w,f32 x,f32 pw){return w==1?(tb(T,wr(x+pw),CT)-tb(T,x,CT))*.8f:w==3?fsin(x)*1.25f:tb(T,x,CT)*(w==2?1.35f:1);}
+inline bool classicMore(const f32*p){return p[L_c_sync]>.5f||p[L_c_xm]>.001f||p[L_c_ring]>.001f||p[L_c_fold]>.001f||p[L_c_l3]>.001f;}
+void classicX(LV&v,const f32*p,f32 hz,const f32*fm,f32 fd){ f32*L=v.out[0],*R=v.out[1];int n=(int)p[L_c_uni];f32 mix=p[L_c_mix],gA=cosf(mix*PI/2),gB=sinf(mix*PI/2),nr=.62f/sqrtf((f32)n),pw=p[L_c_pw];
+  bool sync=p[L_c_sync]>.5f;f32 xm=p[L_c_xm]*p[L_c_xm]*6,rg=p[L_c_ring];int wa=(int)p[L_c_w1],wb=(int)p[L_c_w2];f32 hzB=hz*p2((p[L_c_semi]+p[L_c_det]*.01f)/12);
+  if(v.fresh){memset(v.sy,0,sizeof v.sy);memset(v.bo,0,sizeof v.bo);v.fx[0]=v.fx[1]=0;v.wx=0;if(sync)for(int u=0;u<7;u++)v.ph[7+u]=0;}
+  for(int u=0;u<n;u++){f32 k=n>1?u*2.f/(n-1)-1:0,det=p2(k*p[L_c_spr]/1200),ia=cl(hz*det/SR,0,.45f),ib=cl(hzB*(sync?det:p2(-k*p[L_c_spr]/1200))/SR,0,.45f);f32 pan=k*.8f*((u&1)?1:-1),s0=sqrtf((1-pan)*.5f)*1.414f,s1=sqrtf((1+pan)*.5f)*1.414f;
+    // darker tables leave room for the new tones, so they don't fold back as false ones
+    f32 dry=1-rg;f32 al=gA*nr*s0*dry,ar=gA*nr*s1*dry,bl=gB*nr*s1*dry,br=gB*nr*s0*dry,rl=rg*nr*1.5f*s0,rr=rg*nr*1.5f*s1;
+    f32 dk=(1+rg)*(1+p[L_c_fold]*p[L_c_fold]*4);int mA=cmip(ia*(1+xm*1.5f)*dk),mB=cmip(ib*dk*(1+xm*.5f));const f32*TA=wa==2?TRI[mA]:SAW[mA],*TB=wb==2?TRI[mB]:SAW[mB];bool raw=sync&&wb<2;f32 ed=1-pw,hiB=1.6f*pw,loB=1.6f*(pw-1);f32 qa=v.ph[u],qb=v.ph[7+u],bo=v.bo[u],*y=v.sy[u];
+    for(int i=0;i<N;i++){ f32 a=cw1(TA,wa,fd?wr(qa+fm[i]*fd):qa,pw); y[3]+=raw?(wb?(qb<ed?hiB:loB):2*qb-1):cw1(TB,wb,qb,pw); // y[3] is now, y[1] is two samples ago and finished
+      bo=y[1];L[i]+=a*al+bo*bl+a*bo*rl;R[i]+=a*ar+bo*br+a*bo*rr; y[0]=y[1];y[1]=y[2];y[2]=y[3];y[3]=y[4];y[4]=0;
+      f32 inc=ia*(1+xm*bo);qa+=inc; auto soft=[&](f32 j,f32 t){y[1]+=j*blepQ(2-t);y[2]+=j*blepQ(1-t);y[3]-=j*blepQ(t);y[4]-=j*blepQ(1+t);};
+      auto go=[&](f32 len,f32 end){f32 e=qb+len;if(wb&&qb<ed&&e>=ed)soft(loB-hiB,end+(e-ed)/ib);if(e>=1){e-=1;soft(wb?hiB-loB:-2,end+e/ib);if(wb&&e>=ed)soft(loB-hiB,end+(e-ed)/ib);}qb=e;};
+      bool over=qa>=1;if(raw){if(!over)go(ib,0);}else{qb+=ib;if(qb>=1)qb-=1;}
+      if(qa>=1){qa-=1;if(qa>=1)qa-=floorf(qa);if(sync){f32 t=cl(qa/(inc>1e-9f?inc:1e-9f),0,1);if(raw){go((1-t)*ib,t);soft((wb?hiB:-1)-(wb?(qb<ed?hiB:loB):2*qb-1),t);qb=0;go(t*ib,0);}else{f32 old=wr(qb-t*ib);soft(cw1(TB,wb,0,pw)-cw1(TB,wb,old,pw),t);qb=wr(t*ib);}}}
+      else if(qa<0){qa+=1;if(qa<0)qa-=floorf(qa);} }
+    v.ph[u]=qa;v.ph[7+u]=qb;v.bo[u]=bo; }
+  f32 l3=p[L_c_l3];if(l3>.001f){int w=(int)p[L_c_w3];f32 inc=cl(hz*p2((p[L_c_semi3]-p[L_c_det]*.006f)/12)/SR,0,.45f),q=v.ph[15],g=l3*.62f;const f32*T=w==2?TRI[cmip(inc)]:SAW[cmip(inc)];for(int i=0;i<N;i++){f32 y=cw1(T,w,q,pw)*g;L[i]+=y;R[i]+=y;q+=inc;if(q>=1)q-=1;}v.ph[15]=q;}
+  f32 sb=p[L_c_sub],ns=p[L_c_noise];if(sb>.001f){f32 inc=hz*.5f/SR,q=v.ph[14];for(int i=0;i<N;i++){f32 y=fsin(q)*1.1f;y=(y+.25f*fsin(q*3))*sb*.7f;L[i]+=y;R[i]+=y;q+=inc;if(q>=1)q-=1;}v.ph[14]=q;}
+  f32 fo=p[L_c_fold],w0=v.wx,w1=fo>.001f?.3f+fo*fo*7:0;v.wx=w1;if(w0>0||w1>0){for(int c=0;c<2;c++){f32*o=c?R:L,z=v.fx[c];for(int i=0;i<N;i++){f32 g=w0+(w1-w0)*(i+1)/N+.0001f,b=fminf(1,(g)*1.2f),x=o[i],d=x-z,m=fabsf(d)>1e-3f?(cosf(g*z*1.5f)-cosf(g*x*1.5f))/(g*1.5f*d):sinf(g*1.5f*(x+z)*.5f);z=x;o[i]=x*(1-b)+m*.75f*b;}v.fx[c]=z;}}
+  if(ns>.0001f)for(int i=0;i<N;i++){L[i]+=rb()*ns*.7f;R[i]+=rb()*ns*.7f;} }
+
+// ---- filters with a temper of their own ----
+void steepLow(LV&x,f32 g0,f32 g1,f32 res){ f32 k2=lp(.7654f,.03f,powf(res,.7f)),dg=(g1-g0)/N;for(int c=0;c<2;c++){f32*o=x.out[c],g=g0;Svf a=x.s1[c],b=x.s2[c];for(int i=0;i<N;i++){g+=dg;f32 q=1/(1+g*(g+1.8478f)),v3=o[i]-a.b,v1=q*(a.a+g*v3),v2=a.b+g*v1;a.a=2*v1-a.a+TINY;a.b=2*v2-a.b;q=1/(1+g*(g+k2));v3=v2-b.b;v1=q*(b.a+g*v3);v2=b.b+g*v1;b.a=cl(2*v1-b.a+TINY,-6,6);b.b=2*v2-b.b;o[i]=v2;}x.s1[c]=a;x.s2[c]=b;} }
+void acidLow(LV&x,f32 cut0,f32 cut1,f32 res,f32 dr){ f32 sc=1/lp(.5f,1.4134f,sqrtf(res)),k=16.6f*powf(res,.8f),pre=1+k*.3f,dg_=1+dr*dr*9,un=1/powf(dg_,.62f);bool dv=dr>.002f;
+  for(int c=0;c<2;c++){f32*o=x.out[c],*z=x.lad[c],pv=x.dz[c];for(int b=0;b<N;b+=8){f32 f=lp(cut0,cut1,(b+8)/(f32)N)*sc,g=tanf(PI*cl(f,8,SR*.44f)/(SR*2)),B=1+2*g,e4=g/B,i3=1/(B-g*e4),e3=g*i3,i2=1/(B-g*e3),e2=g*i2,i1=1/(B-2*g*e2),e1=2*g*i1,Gt=e4*e3*e2*e1,kk=1/(1+k*Gt);
+      for(int i=b;i<b+8;i++){f32 nw=o[i],ac=0;for(int h=0;h<2;h++){f32 in=h?nw:(pv+nw)*.5f;if(dv)in=sat(in*dg_)*un;in*=pre;f32 f4=z[3]/B,f3=(z[2]+g*f4)*i3,f2=(z[1]+g*f3)*i2,f1=(z[0]+2*g*f2)*i1,S=f4+e4*(f3+e3*(f2+e2*f1));f32 u=(in-k*S)*kk;u=sat(u*.22f)*4.5455f;f32 y1=f1+e1*u,y2=f2+e2*y1,y3=f3+e3*y2,y4=f4+e4*y3;z[0]=2*y1-z[0]+TINY;z[1]=2*y2-z[1];z[2]=2*y3-z[2];z[3]=2*y4-z[3];ac+=y4;}pv=nw;o[i]=ac*.5f*(1+.5f*res);}}x.dz[c]=pv;} }
+void growl(LV&x,bool high,f32 cut0,f32 cut1,f32 res,f32 dr){ f32 k=2.12f*powf(res,.6f),dg_=1+dr*dr*9,un=1/powf(dg_,.62f);f32 g0=tanf(PI*cl(cut0,8,SR*.44f)/(SR*2)),g1=tanf(PI*cl(cut1,8,SR*.44f)/(SR*2)),dg=(g1-g0)/N;
+  for(int c=0;c<2;c++){f32*o=x.out[c],z1=x.lad[c][0],z2=x.lad[c][1],pv=x.dz[c],g=g0;for(int i=0;i<N;i++){g+=dg;f32 G1=g/(1+g),H=1-G1,nw=o[i],ac=0,den=1/(1-k*G1*H);for(int h=0;h<2;h++){f32 in=h?nw:(pv+nw)*.5f;in=sat(in*dg_*.7f)*un*1.43f;f32 u=(in+k*H*(z1*H-z2))*den,b=H*(G1*u+z1*H-z2);f32 fb=k*b;fb=fb>0?sat(fb*.6f)*1.667f:sat(fb*.42f)*2.38f;u=in+fb;f32 v1=G1*(u-z1)+z1;z1=2*v1-z1+TINY;f32 y=G1*(v1-z2)+z2;z2=2*y-z2;ac+=high?u-2*v1+y:y;}pv=nw;o[i]=ac*.5f;}x.lad[c][0]=cl(z1,-8,8);x.lad[c][1]=cl(z2,-8,8);x.dz[c]=pv;} }
+void comb(LV&x,f32 cut0,f32 cut1,f32 res,f32 dr){ if(!x.cOn){memset(x.cmb,0,sizeof x.cmb);x.cLp[0]=x.cLp[1]=0;x.cw=0;x.cOn=true;} f32 D0=cl(SR/cut0-.5f,2,4090),D1=cl(SR/cut1-.5f,2,4090),fb=.985f*powf(res,.45f),damp=lp(.85f,.25f,dr),g=1-fb*.55f;
+  for(int c=0;c<2;c++){f32*o=x.out[c],*d=x.cmb[c],z=x.cLp[c];int w=x.cw;for(int i=0;i<N;i++){f32 D=D0+(D1-D0)*(i+1)/N;int k=(int)D;f32 f=D-k;f32 a=d[(w-k)&4095],b=d[(w-k-1)&4095];a+=(b-a)*f;z+=(a-z)*damp+TINY;f32 y=o[i]*g+z*fb;d[w]=sat(y*.5f)*2;w=(w+1)&4095;o[i]=y;}x.cLp[c]=z;}x.cw=(x.cw+N)&4095; }
 
 const f32 RAT[17]={.5f,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16};
 void fmEng(LV&v,const f32*p,f32 hz,f32 vel,const f32*fm,f32 fd){ f32*L=v.out[0],*R=v.out[1];int alg=(int)p[L_f_alg];f32 inh=p[L_f_inh];const f32 IB[4]={0,.07f,.131f,.213f};f32 inc[4],am[4],d[4];
@@ -220,7 +254,7 @@ void vocoder(int l){ Voc&o=voc[l];const f32*p=vp[l];f32*L=busL[l],*R=busR[l];int
 
 // ---------- notes ----------
 void trigger(LV&v,bool fresh){v.fresh=fresh;v.amp.st=1;v.fil.st=1;if(fresh){v.amp.e=v.fil.e=0;v.ampV=v.filV=0;v.fb1=v.fb2=0;v.clock=0;v.pos=0;v.burst=0;for(auto&x:v.ph)x=rf();if(v.eng==1)for(int k=0;k<4;k++)v.ph[k]=0;
-    for(auto&g:v.gr)g.on=false;for(int c=0;c<2;c++){v.s1[c]=v.s2[c]=Svf();for(auto&z:v.lad[c])z=0;v.dz[c]=0;}v.fg=-1;v.gL=v.gR=-1;v.lo.z=v.lo2.z=v.dc.z=0;for(auto&b:v.body)b=Svf();for(auto&z:v.apz)z=0;}else v.burst=-1;
+    for(auto&g:v.gr)g.on=false;for(int c=0;c<2;c++){v.s1[c]=v.s2[c]=v.hp[c]=Svf();v.cOn=false;for(auto&z:v.lad[c])z=0;v.dz[c]=0;}v.fg=-1;v.gL=v.gR=-1;v.lo.z=v.lo2.z=v.dc.z=0;for(auto&b:v.body)b=Svf();for(auto&z:v.apz)z=0;}else v.burst=-1;
   for(auto&m:v.me)m=1;}
 void start(Voice&v,int note,f32 vel,bool fresh){ bool any=false;for(auto&o:V)if(o.used&&o.gate&&&o!=&v)any=true;if(!any)for(auto&r:recPos)r=0;
   f32 from=G(G_glide)>.002f&&lastNote>=0?(f32)lastNote:(f32)note;if(fresh){v.cnote=from;for(int k=0;k<3;k++){v.lph[k]=0;v.lr[k]=rb();v.lr2[k]=rb();}v.lt=0;v.rnd1=rb();v.pk=1;}v.used=true;v.gate=true;v.pedal=false;v.dying=false;v.note=note;v.vel=vel;v.tnote=note;v.age=++clockN;v.pend=-1;lastNote=note;newest=&v;
@@ -259,16 +293,19 @@ void renderVoice(Voice&v){ f32 mov=G(G_m_mov),dt=N/SR; v.lt+=dt; f32 src[NSRC]={
     auto push=[&](int par,f32 a){for(int i=0;i<nm;i++)if(mod[i]==par){add[par]+=a;return;}mod[nm++]=par;add[par]=a;};
     for(auto&c:cab){if(!c.src||(c.layer!=l&&c.layer!=5)||c.amt==0)continue;if(c.src>=S_L1&&c.src<=S_L3){int s=c.src-S_L1;if(s>=l||!v.lv[s].on)continue;if(c.par==L_level){rgS=s;rgA=c.amt;}else if(c.par==L_fine||c.par==L_semi){fmS=s;fmA=c.amt*fabsf(c.amt)*1.2f;}continue;}if(c.par==L_on||c.par==L_eng||c.par>=NL)continue;push(c.par,c.amt*src[c.src]);}
     if(chr!=0)push(CHAR[x.eng],chr*.8f); for(int i=0;i<nm;i++)p[mod[i]]=toReal(LI[mod[i]],Ln(l,mod[i])+add[mod[i]]);
-    f32 note=v.cnote+p[L_oct]*12+p[L_semi]+p[L_fine]*.01f+bendS*G(G_bend);f32 hz=cl(440*p2((note-69)/12),14,SR*.45f);
+    f32 note=v.cnote+p[L_oct]*12+p[L_semi]+p[L_fine]*.01f+bendS*G(G_bend),ag=p[L_age],agF=0,agT=1;if(ag>.001f){u32 h=(v.age*4u+l+1)*2654435761u;h^=h>>15;h*=2246822519u;h^=h>>13;f32 r1=(h&1023)/512.f-1,r2=(h>>10&1023)/512.f-1,r3=(h>>20&1023)/512.f-1,t=v.lt+(h&255);ag*=ag;note+=ag*(.16f*r1+.07f*fsin(t*.23f)+.05f*fsin(t*.61f+r2));agF=ag*(.5f*r2+.2f*fsin(t*.17f+r1));agT=p2(ag*r3*.9f);}f32 hz=cl(440*p2((note-69)/12),14,SR*.45f);
     f32*L=x.out[0],*R=x.out[1];memset(x.out,0,sizeof x.out);static const f32 zero[N]={0};const f32*fm=fmS>=0?v.lv[fmS].out[0]:zero;
-    switch(x.eng){case 0:classic(x,p,hz,fm,fmA);break;case 1:fmEng(x,p,hz,v.vel,fm,fmA);break;case 2:waveEng(x,p,hz,fm,fmA);break;case 3:grainEng(x,p,hz,mov);break;case 4:harmEng(x,p,hz,l,mov);break;case 5:physEng(x,p,hz,v.vel);break;default:voiceEng(x,p,hz);if(newest==&v||!newest)memcpy(vp[l],p,sizeof p);}
+    switch(x.eng){case 0:if(classicMore(p))classicX(x,p,hz,fm,fmA);else classic(x,p,hz,fm,fmA);break;case 1:fmEng(x,p,hz,v.vel,fm,fmA);break;case 2:waveEng(x,p,hz,fm,fmA);break;case 3:grainEng(x,p,hz,mov);break;case 4:harmEng(x,p,hz,l,mov);break;case 5:physEng(x,p,hz,v.vel);break;default:voiceEng(x,p,hz);if(newest==&v||!newest)memcpy(vp[l],p,sizeof p);}
     if(rgS>=0){const f32*a=v.lv[rgS].out[0];f32 g=fabsf(rgA);for(int i=0;i<N;i++){f32 m=lp(1,a[i]*1.6f,g);L[i]*=m;R[i]*=m;}}
     // filter
-    f32 fe[N],ae[N];x.fil.run(fe,N,rA(p[L_fa]),rD(p[L_fd]),p[L_fs],rD(p[L_fr]*kR));int ft=(int)p[L_ftype];f32 cut=ft?p[L_cut]:20000;if(ft){cut*=p2(p[L_fenv]*fe[N-1]*8+p[L_ftrk]*(note-60)/12+bri*3.5f);}else if(bri<-.02f){ft=2;cut=17000*p2(bri*5+.0f);p[L_res]=0;}x.filV=fe[N-1];
-    if(ft){f32 dr=p[L_fdrv],dg_=1,do_=1;if(dr>.002f){dg_=1+dr*dr*9;do_=1/powf(dg_,.62f);if(ft!=1)for(int c=0;c<2;c++){f32*o=x.out[c],z=x.dz[c];for(int i=0;i<N;i++){f32 m=(z+o[i])*.5f;z=o[i];o[i]=(sat(m*dg_)+sat(o[i]*dg_))*.5f*do_;}x.dz[c]=z;}} f32 g1=ft==1?tanf(PI*cl(cut,8,SR*.46f)/(SR*2)):gOf(cut),g0=x.fg<0?g1:x.fg,dg=(g1-g0)/N;x.fg=g1;f32 res=p[L_res];
+    f32 fe[N],ae[N];x.fil.run(fe,N,rA(p[L_fa]),rD(p[L_fd]*agT),p[L_fs],rD(p[L_fr]*kR));int ft=(int)p[L_ftype];f32 cut=ft?p[L_cut]:20000;if(ft){cut*=p2(p[L_fenv]*fe[N-1]*8+p[L_ftrk]*(note-60)/12+bri*3.5f+agF);}else if(bri<-.02f){ft=2;cut=17000*p2(bri*5+.0f);p[L_res]=0;}x.filV=fe[N-1];
+    if(p[L_hpf]>17){f32 g=gOf(p[L_hpf]),q=1/(1+g*(g+1.25f));for(int c=0;c<2;c++){f32*o=x.out[c];Svf s=x.hp[c];for(int i=0;i<N;i++){f32 in=o[i],v3=in-s.b,v1=q*(s.a+g*v3),v2=s.b+g*v1;s.a=2*v1-s.a+TINY;s.b=2*v2-s.b;o[i]=in-1.25f*v1-v2;}x.hp[c]=s;}}
+    if(ft>=7){f32 c0=x.fg<0?cut:x.fg;x.fg=cut;cut=cl(cut,8,SR*.45f);c0=cl(c0,8,SR*.45f);if(ft==7)acidLow(x,c0,cut,p[L_res],p[L_fdrv]);else if(ft==10)comb(x,c0,cut,p[L_res],p[L_fdrv]);else growl(x,ft==9,c0,cut,p[L_res],p[L_fdrv]);}
+    else if(ft){f32 dr=p[L_fdrv],dg_=1,do_=1;if(dr>.002f){dg_=1+dr*dr*9;do_=1/powf(dg_,.62f);if(ft!=1)for(int c=0;c<2;c++){f32*o=x.out[c],z=x.dz[c];for(int i=0;i<N;i++){f32 m=(z+o[i])*.5f;z=o[i];o[i]=(sat(m*dg_)+sat(o[i]*dg_))*.5f*do_;}x.dz[c]=z;}} f32 g1=ft==1?tanf(PI*cl(cut,8,SR*.46f)/(SR*2)):gOf(cut),g0=x.fg<0?g1:x.fg,dg=(g1-g0)/N;x.fg=g1;f32 res=p[L_res];
       if(ft==1){f32 k=res*res*4.1f*.3f+res*4.1f*.7f,cmp=1+k*.45f;bool dv=dr>.002f;for(int c=0;c<2;c++){f32*o=x.out[c],*z=x.lad[c],g=g0,pv=x.dz[c];for(int i=0;i<N;i++){g+=dg;f32 G1=g/(1+g),G4=G1*G1*G1*G1,nw=o[i],ac=0;for(int h=0;h<2;h++){f32 in=h?nw:(pv+nw)*.5f;if(dv)in=sat(in*dg_)*do_;in*=cmp;f32 S=(((z[0]*G1+z[1])*G1+z[2])*G1+z[3])/(1+g);f32 y=(G4*in+S)/(1+k*G4);f32 u=sat((in-k*y)*.6f)*1.6667f;for(int s=0;s<4;s++){f32 t=(u-z[s])*G1;f32 q=t+z[s];z[s]=q+t+TINY;u=q;}ac+=u;}pv=nw;o[i]=ac*.5f;}x.dz[c]=pv;}}
+      else if(ft==6)steepLow(x,g0,g1,res);
       else{f32 k=2-1.96f*powf(res,.7f);for(int c=0;c<2;c++){f32*o=x.out[c];Svf s=x.s1[c];f32 g=g0;for(int i=0;i<N;i++){g+=dg;f32 in=o[i],a1=1/(1+g*(g+k)),v3=in-s.b,v1=a1*(s.a+g*v3),v2=s.b+g*v1;s.a=2*v1-s.a+TINY;s.b=2*v2-s.b;s.a=cl(s.a,-8,8);o[i]=ft==2?v2:ft==3?v1*lp(1,k,.6f)*1.4f:ft==4?in-k*v1-v2:in-k*v1;}x.s1[c]=s;}} }
-    x.amp.run(ae,N,rA(p[L_a]*kA),rD(p[L_d]),p[L_s],rD(p[L_r]*kR));x.ampV=ae[N-1];
+    x.amp.run(ae,N,rA(p[L_a]*kA),rD(p[L_d]*agT),p[L_s],rD(p[L_r]*kR));x.ampV=ae[N-1];
     f32 g=p[L_level]*lp(1,v.vel*v.vel*1.1f+.02f,p[L_velo]),pn=(p[L_pan]+1)*.5f,gl1=g*cosf(pn*PI/2)*1.1f,gr1=g*sinf(pn*PI/2)*1.1f;if(x.gL<0){x.gL=gl1;x.gR=gr1;}f32 a=x.gL,b=x.gR,da=(gl1-a)/N,db=(gr1-b)/N;x.gL=gl1;x.gR=gr1;f32*bl=busL[l],*br=busR[l];
     for(int i=0;i<N;i++){a+=da;b+=db;f32 yl=L[i]*ae[i],yr=R[i]*ae[i];bl[i]+=yl*a;br[i]+=yr*b;}if(!(fabsf(L[N-1])<1e4f)){x.amp.st=0;x.on=false;memset(bl,0,sizeof(f32)*N);memset(br,0,sizeof(f32)*N);}
     x.fresh=false;if(x.amp.st)alive=true;if(x.ampV>pk)pk=x.ampV;}

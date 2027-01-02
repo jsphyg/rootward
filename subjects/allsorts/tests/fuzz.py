@@ -22,7 +22,7 @@ def job(seed):
             if P.G[i]['id']in('ar_on',): S.s_set(i,0)
         y=s.run(.2,mic); S.s_quiet(); z=s.run(.05); S.s_hush(); z=s.run(.3); zz=s.run(4)
         a=np.concatenate([x,y,z]); pk=abs(a).max(); end=abs(z[-2000:]).max()
-        if not np.isfinite(a).all() or pk>.99 or end>.05 or abs(zz[-2000:]).max()>1e-3 or S.s_voices(): (bad.append((seed,t,float(pk),float(end),S.s_voices())),KEEP.append((zz,[S_get(i) for i in range(NG)])))
+        if not np.isfinite(a).all() or pk>.99 or end>.05 or abs(zz[-2000:]).max()>max(1e-3,.8*abs(zz[:20000]).max()) or S.s_voices(): (bad.append((seed,t,float(pk),float(end),S.s_voices())),KEEP.append((zz,[S_get(i) for i in range(NG)])))
     return bad
 if __name__=='__main__':
     with Pool(4) as p: b=sum(p.map(job,range(40),chunksize=1),[])

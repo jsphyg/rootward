@@ -18,7 +18,7 @@ L=[
  r('lo','Lowest key','int',0,127,0,'note','Keys below this stay silent for this layer.'),
  r('hi','Highest key','int',0,127,127,'note','Keys above this stay silent for this layer.'),
  r('velo','Touch','lin',0,1,.6,'%','How much harder playing makes it louder.'),
- r('ftype','Filter','opt',0,0,2,'','What gets carved away.',['Off','Warm low','Smooth low','Middle only','High only','Notch']),
+ r('ftype','Filter','opt',0,0,2,'','What gets carved away.',['Off','Warm low','Smooth low','Middle only','High only','Notch','Steep low','Acid low','Growl low','Growl high','Comb']),
  r('cut','Brightness','exp',30,20000,12000,'hz','Where the carving starts. Lower is darker.'),
  r('res','Edge','lin',0,1,.1,'%','A whistle right at the carving point.'),
  r('fenv','Opens with note','lin',-1,1,0,'%','How far the filter shape below moves the brightness.'),
@@ -68,6 +68,15 @@ L=[
  r('v_vow','Vowel','lin',0,1,0,'vow','Slides through ah, eh, ee, oh, oo.'), r('v_mov','Vowel drift','lin',0,1,0,'%','Moves through the vowels by itself.'),
  r('v_shift','Mouth size','lin',-12,12,0,'st','Left is a giant, right is a mouse.'), r('v_car','Buzz','lin',0,1,.7,'%','How bright the robot is underneath.'),
  r('v_air','Breath','sq',0,1,.12,'%','Whisper mixed into the buzz. Helps you hear S and T.'), r('v_snap','Clearness','lin',0,1,.6,'%','How tightly it follows your words.'),
+ # added Jan 2: always at the end, so older numbers keep their places
+ r('hpf','Low cut','exp',16,8000,16,'hz','Takes away the deep part first. All the way left is off.'),
+ r('age','Age','lin',0,1,0,'%','Every note is a little off, and wanders, like an old synth with warm parts.'),
+ r('c_sync','Lock B to A','opt',0,0,0,'','Each time wave A starts over, wave B has to start over too.',['Off','On']),
+ r('c_xm','B shakes A','lin',0,1,0,'%','Wave B wobbles the pitch of wave A, far too fast to hear as a wobble.'),
+ r('c_ring','A times B','lin',0,1,0,'%','Multiplies the two waves. New tones appear that neither one had.'),
+ r('c_fold','Fold','lin',0,1,0,'%','Bends the tops of the wave back down, again and again.'),
+ r('c_w3','Wave C','opt',0,0,0,'','A third wave.',WAV), r('c_l3','C volume','lin',0,1,0,'%','How loud wave C is.'),
+ r('c_semi3','C half steps','int',-24,24,-12,'','Moves wave C by piano keys.'),
 ]
 SH=['Smooth','Triangle','Ramp','On / off','Random steps','Random glide']
 DIV=['1/32','1/16 triplet','1/16','1/8 triplet','1/8','1/8 dotted','1/4','1/4 dotted','1/2','1 bar']

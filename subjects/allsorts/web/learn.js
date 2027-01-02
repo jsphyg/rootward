@@ -66,7 +66,7 @@ const School = (() => {
   // ---------- what the synth tells us ----------
   document.addEventListener('click', e => { const b = e.target.closest('button'); if (!L || !b) return; const k = b.id || (b.closest('.band.empty') ? 'add' : b.textContent); L.clicks[k] = (L.clicks[k] || 0) + 1; }, true);
   $('#learn').onclick = list; $('#learnFirst').onclick = async () => { if (await wake()) go(); };
-  return {go, list, begin: id => begin(byId[id]), stop, ALL, get now() { return X && X.id; }, get solved() { return solved; }, get L() { return L; }, hear, check, secret: () => MYSTERIES[X.game][M0],
+  return {go, list, wants: ids => !!X && X.want.some(w => ids.includes(w.replace(/^L\d:/, ''))), begin: id => begin(byId[id]), stop, ALL, get now() { return X && X.id; }, get solved() { return solved; }, get L() { return L; }, hear, check, secret: () => MYSTERIES[X.game][M0],
     note(n, v) { if (!L) return; if (M) hush(); if (held.size <= 1) L.t = now(); lastHz = 440 * 2 ** ((n - 69 + 12 * toReal(LP[LI.oct], S.x[at(X.sel || 0, 'oct')])) / 12); L.heard.add(n); L.since.add(n); L.played++; L.soft = Math.min(L.soft, v); L.hard = Math.max(L.hard, v); watch(); },
     turned(i) { if (!L) return; if (M) hush(); L.since = new Set(held.keys()); L.played = held.size ? 1 : 0; widen(L.all, i, S.x[i]); }, plugged() { if (L) { L.played = 0; L.since = new Set(); L.soft = 1; L.hard = 0; L.t = now(); } }, loaded() { if (L) { L.rngLoad = new Map(); L.played = 0; L.since = new Set(); } }};
 })();
