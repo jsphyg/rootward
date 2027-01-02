@@ -1,0 +1,14 @@
+# Allsorts synth
+One synth, seven ways of making sound, up to four layers, played from a MIDI keyboard in Chrome.
+
+- `site/index.html` is the finished synth for Atlas, copied to `docs/allsorts/` during publication. `dist/Allsorts synth.html` is the same thing without the Atlas link, to keep and open from your own disk.
+- `engine/synth.cpp` is all the sound code. It has no page or browser code, so a plugin could use the same file. Its outside interface is the `s_...` functions at the bottom.
+- `engine/params.py` is the one list of knobs. It writes `engine/params.h` and `web/params.js`.
+- `engine/presets.py` holds the ready-made sounds. It plays each one, evens out the loudness and writes `web/presets.js`.
+- `web/` is the page: `core.js` (sound side), `host.js` (speakers, microphone, MIDI), `app.js` (screen), `build.py` (puts it all in one file).
+
+Build: `./build.sh && python3 engine/presets.py && python3 web/build.py` (needs clang, and ziglang, numpy and scipy from pip).
+
+Tests: `tests/tuning.py` (in tune?), `alias.py` (false tones), `clicks.py` (clicks, stuck notes), `talk.py` (robot voice), `fuzz.py` (1,000 random sounds), `synth.test.js` (quick check with Node alone), `speed.mjs` (processor use), `sheet.py` (a picture of every sound), `browser/` (the page in headless Chromium with a pretend MIDI keyboard; needs @sparticuz/chromium and playwright-core).
+
+Knob order is part of saved sounds only by name, so adding knobs is safe; renaming one drops it from old saves.

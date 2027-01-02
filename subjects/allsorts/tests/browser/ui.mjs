@@ -1,0 +1,3 @@
+import {chromium} from 'playwright-core'; const F=new URL('../../site/index.html',import.meta.url).href; export const url=process.env.URL_||F;
+export const launch=()=>chromium.launch({executablePath:'/tmp/chromium',args:['--no-sandbox','--autoplay-policy=no-user-gesture-required','--allow-file-access-from-files'].slice(0,2),headless:true});
+export const page=async(b,w=1280,h=800,touch=false)=>{const c=await b.newContext({viewport:{width:w,height:h},hasTouch:touch});const p=await c.newPage();p.on('pageerror',e=>console.log('PAGEERROR',e.message));p.on('console',m=>{if(/error|warn/.test(m.type())&&!/ERR_|fonts/.test(m.text()))console.log('CON',m.text().slice(0,300))});await p.goto(url);return p};
