@@ -1,28 +1,29 @@
 <!DOCTYPE html>
 <html lang="en" data-look="white"><head><meta charset="utf-8"><title>Allsorts synth</title>
-<meta name="claude:search" content="A playable software synthesizer for a MIDI keyboard, computer keys or touch. It stacks up to four layers of seven sound types (classic, FM, wavetable, granular, additive, physical modeling, vocoder) with cables, effects, an arpeggiator, 55 ready-made sounds and saving. Plain black lines on white, with four soft-colored layers whose edges move with the sound. Also called a virtual synth or soft synth.">
+<meta name="claude:search" content="A playable software synthesizer for a MIDI keyboard, computer keys or touch. It stacks up to four layers of seven sound types (classic, FM, wavetable, granular, additive, physical modeling, vocoder) with cables, effects, an arpeggiator, ready-made sounds in folders, saving, and more than 100 short built-in lessons that teach sound from the very start. Plain black lines on white, with four soft-colored layers whose edges move with the sound. Also called a virtual synth or soft synth.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>/*CSS*/</style></head><body>
 <header>
   <h1>Allsorts synth</h1>
   <div class="pick"><button id="prev" aria-label="Previous sound">‹</button><button id="soundName" aria-haspopup="dialog"><b></b><span></span></button><button id="next" aria-label="Next sound">›</button></div>
-  <div class="acts"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button><button id="surprise">Surprise me</button><button id="save">Save</button></div>
+  <div class="acts"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button><button id="surprise">Surprise me</button><button id="save">Save</button><button id="learn">Learn</button></div>
   <button id="midi" class="pill" data-s="off"><i></i><span>No MIDI keyboard yet</span></button>
   <button id="setup">Setup</button>
 </header>
 <main>
-  <section class="sweet" aria-label="Layers"><canvas id="cv"></canvas><div id="bands"></div><div id="wake"><button id="start">Turn on the sound</button><p id="wakeSay">This also asks to use your MIDI keyboard.</p></div></section>
+  <section class="sweet" aria-label="Layers"><canvas id="cv"></canvas><div id="bands"></div><div id="wake"><button id="start">Turn on the sound</button><p id="wakeSay">This also asks to use your MIDI keyboard.</p><button id="learnFirst">New to this? Start the lessons</button></div></section>
   <p id="tip" role="status"></p>
   <section class="big" id="big" aria-label="Main knobs"></section>
   <nav id="tabs" aria-label="Details"></nav>
   <section id="panel" hidden></section>
 </main>
 <footer>
+  <div id="lesson" hidden><canvas id="lpic" role="img" aria-label="Live picture of the sound"></canvas><p id="ltext" aria-live="polite"></p><div id="lbtns"></div></div>
   <div id="info" hidden></div>
   <div class="play"><div class="wheels"><label>Bend<input id="bend" type="range" min="-1" max="1" step="0.01" value="0" orient="vertical"></label><label>Mod<input id="wheel" type="range" min="0" max="1" step="0.01" value="0" orient="vertical"></label></div><div id="keys" aria-label="Piano keys"></div></div>
 </footer>
 <svg id="wires" aria-hidden="true"></svg>
 <dialog id="dlg"></dialog>
-<script>/*PARAMS*/</script><script>/*PRESETS*/</script><script>/*HOST*/</script><script>/*LOOKS*/</script><script>/*APP*/</script>
+<script>/*PARAMS*/</script><script>/*PRESETS*/</script><script>/*HOST*/</script><script>/*LESSONS*/</script><script>/*LOOKS*/</script><script>/*APP*/</script>
 </body></html>

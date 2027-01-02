@@ -1,0 +1,5 @@
+// Evens out how loud the lessons start. Run with Node after changing a lesson's sound: writes lesson-levels.js.
+const fs = require('fs'), path = require('path'), R = f => fs.readFileSync(path.join(__dirname, f), 'utf8'), {LESSONS, MYSTERIES} = require('./lessons.js'), {play, rms, peak} = require('../tests/render.js'); const out = {};
+const level = (id, l, g, k) => { let t = 1; for (let n = 0; n < 3; n++) { const x = play({l, g: {...g, trim: t}, k}, {hold: 1.2}), r = rms(x, 0, 1.2, .3), p = peak(x); t = Math.min(6, t * Math.min(.085 / r, .55 / p)); } out[id] = +t.toFixed(3); };
+for (const x of LESSONS.flatMap(c => c.x)) { if (x.set) level(x.id, x.set.l, x.set.g, x.set.k); if (x.game) MYSTERIES[x.game].forEach((m, i) => level(x.id + '_' + i, [{...(m.eng ? {} : x.set.l[0]), ...m, eng: m.eng || 'Classic'}], x.set.g, [])); }
+fs.writeFileSync(path.join(__dirname, 'lesson-levels.js'), '// Made by levels.js. Do not edit.\nconst LESSON_LEVELS = ' + JSON.stringify(out) + ';\n'); console.log(Object.keys(out).length, 'levels', JSON.stringify(out).slice(0, 300));
