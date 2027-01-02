@@ -1,0 +1,15 @@
+// drawn paths, knobs of a sound's own, and quick cables: save, reopen, undo, old files
+import {launch,page} from './ui.mjs'; const b=await launch(); const p=await page(b,1280,900); p.on('pageerror',e=>console.log('FAIL error',e.message)); const ok=(n,v,x='')=>console.log(v?'PASS':'FAIL',n,x);
+const J=f=>p.evaluate(f);await p.click('#start');await p.waitForTimeout(900);const pick=async n=>{await p.click('#soundName');await p.fill('#find',n);await p.waitForTimeout(150);await p.click(`.list button:has-text("${n}")`);await p.waitForTimeout(150)};
+await pick('Plain drawn path');await p.click('#t-wob');await J(()=>document.querySelector('#path1').scrollIntoView({block:'center'}));const now=()=>J(()=>JSON.stringify([ALLSORTS.S.w,ALLSORTS.S.n,ALLSORTS.S.k]));const pts=()=>J(()=>ALLSORTS.S.w[0].length);
+const at=async(x,y)=>{const q=await p.locator('#path1').boundingBox();return[q.x+10+(q.width-20)*x,q.y+12+(q.height-24)*(1-y)/2]};const tap=async(x,y)=>{await p.mouse.click(...await at(x,y));await p.waitForTimeout(60)};
+await tap(.25,.8);ok('a tap adds a point',await pts()===4,await pts());await tap(.7,-.9);await p.waitForTimeout(500);await tap(.25,.8);await tap(.25,.8);ok('two taps remove it',await pts()===4,await pts());
+await p.click('#undo');await p.waitForTimeout(100);ok('undo',await pts()===5,await pts());await p.click('#redo');
+await p.click('.snp >> nth=0');const s=await at(.7,-.9),e=await at(.52,.27);await p.mouse.move(...s);await p.mouse.down();await p.mouse.move(...e,{steps:5});await p.mouse.up();ok('snap to grid',await J(()=>ALLSORTS.S.w[0].some(q=>q[0]===.5&&q[1]===.25)),await J(()=>JSON.stringify(ALLSORTS.S.w[0])));
+await p.click('#hands .knob >> nth=0');await p.click('#info button:has-text("Name this knob")');await p.fill('.nm input','Gravel');await p.click('.nm button');ok('named',await p.locator('#hands b').first().textContent()==='Gravel');
+await p.click('#t-fx');const dk=await J(()=>'#k'+ALLSORTS.GI.drive);await p.click(dk);await p.selectOption('#mv','16');await p.waitForTimeout(100);ok('plugged from the bar',await J(()=>ALLSORTS.S.k.some(c=>c[0]===16&&c[1]===4)));ok('arc on the knob',await p.locator(dk+' .m path').count()===1);
+await p.locator('#info .am input').evaluate(n=>{n.value=.8;n.dispatchEvent(new Event('input'))});ok('slider in the bar',await J(()=>ALLSORTS.S.k.some(c=>c[0]===16&&c[3]===.8)));
+await p.click('#t-fx');ok('its knob stays up front',await p.locator('#hands .knob').count()===1);const A=await now();
+await p.click('#save');await p.waitForTimeout(150);await p.fill('#nm','My path');await p.click('.d .row button >> nth=0');await p.waitForTimeout(400);await pick('Felt keys');ok('other sounds have none',!await p.locator('#hands').isVisible());
+await p.reload();await p.waitForTimeout(600);await p.click('#soundName');await p.waitForTimeout(150);if(!await p.locator('.mine button:has-text("My path")').isVisible())await p.click('.fold:has-text("My sounds")');await p.click('.mine button:has-text("My path")');await p.waitForTimeout(300);ok('saved and opened again',await now()===A,await now());
+await b.close();

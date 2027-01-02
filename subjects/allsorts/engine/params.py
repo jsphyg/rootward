@@ -98,7 +98,8 @@ L=[
  r('w_m2','Bend it again','opt',0,0,0,'','A second bend, on top of the first.',['Off','Restart','Squeeze','Bend','Mirror','Stairs','Fold','Flip','Ring']), r('w_a2','How much','lin',0,1,.4,'%','How far to bend it.'),
  r('w_sm','Move its tones','opt',0,0,0,'','Takes the sound apart into pure tones, moves them, and puts it back together.',['Off','Stretch','Mouth','Fixed mouth','Smear','Scatter','Spiral','Hollow','Skew']), r('w_sa','How far','lin',-1,1,0,'%','Left and right do opposite things. The middle does nothing.'),
 ]
-SH=['Smooth','Triangle','Ramp','On / off','Random steps','Random glide']
+SH=['Smooth','Triangle','Ramp','On / off','Random steps','Random glide','Drawn','Chaos']
+WDIV=['Off','1/32','1/16','1/8 triplet','1/8','1/8 dotted','1/4 triplet','1/4','1/4 dotted','1/2','1 bar','2 bars','4 bars','8 bars']
 DIV=['1/32','1/16 triplet','1/16','1/8 triplet','1/8','1/8 dotted','1/4','1/4 dotted','1/2','1 bar']
 G=[ r('vol','Master volume','sq',0,1,.75,'%','Overall loudness.'),
  r('trim','Sound level','sq',0,6,1,'x','Evens out how loud this sound is next to the others.'),
@@ -126,6 +127,28 @@ G+=[ r('mode','Play','opt',0,0,0,'','Chords, or one note at a time.',['Chords','
  r('tr_amt','Tremble','lin',0,1,0,'%','Louder and softer, over and over.'), r('tr_rate','Tremble speed','exp',.3,14,5,'hz',''), r('tr_wid','Side to side','lin',0,1,0,'%','Left, it trembles in place. Right, it swings between your ears.'),
  r('sp_amt','Spring','lin',0,1,0,'%','A metal spring in a box, as in old guitar amps. Boingy.'),
 ]
+# a fourth wobble, then the extra knobs of all four, then the sound's own knobs (added Jan 2)
+G+=[r('l4_sh','Shape','opt',0,0,0,'','The path the wobble follows.',SH), r('l4_rate','Speed','exp',.03,40,1,'hz','Wobbles per second.'), r('l4_fade','Ease in','sq',0,5,0,'s','The wobble grows after the note starts.'), r('l4_key','Restarts','opt',0,0,1,'','Each key starts its own wobble, or all keys share one.',['Shared','Each key'])]
+for i in (1,2,3,4):
+    G+=[r(f'x{i}_div','Lock to tempo','opt',0,0,0,'','How long one round takes, counted in beats. Tempo is under Arpeggiator and play.',WDIV), r(f'x{i}_run','Goes around','opt',0,0,0,'','Once turns it into a path that each note follows one time.',['Over and over','Once']),
+        r(f'x{i}_from','Starts at','lin',0,1,0,'%','Where on the path it begins.'), r(f'x{i}_soft','Soften','lin',0,1,0,'%','Rounds off the corners and jumps.'), r(f'x{i}_way','Pulls','opt',0,0,0,'','Both ways around the knob, or only up or down from it. Down is the one for ducking and gating.',['Both ways','Only up','Only down'])]
+G+=[r(f'mk{i}',f'My knob {i}','lin',0,1,0,'%','A knob of your own. Plug it into as many things as you like, then turn them all at once.') for i in (1,2,3,4)]
+# paths to start drawing from: [across 0 to 1, up -1 to 1, bend of the line that follows -1 to 1]
+def steps(v): return [q for i,y in enumerate(v) for q in ([i/len(v),y,0],[(i+1)/len(v),y,0])]
+PATHS={'Hill':[[0,-1,0],[.5,1,0],[1,-1,0]], 'Pump':[[0,-1,.45],[.55,1,0],[1,1,0]], 'Pluck':[[0,1,-.6],[1,-1,0]], 'Swell and drop':[[0,-1,.6],[.8,1,0],[.86,-1,0],[1,-1,0]],
+ 'Gate':steps([1,-1]*4), 'Gallop':steps([1,-.2,.5,1,-.2,.5,1,0]), 'Stairs up':steps([-1,-.6,-.2,.2,.6,1]), 'Stairs down':steps([1,.6,.2,-.2,-.6,-1]), 'Zigzag':[[0,0,0],[.125,1,0],[.375,-.75,0],[.58,.55,0],[.75,-.35,0],[.9,.2,0],[1,0,0]],
+ 'Bounce':[[0,1,.5],[.22,-1,-.5],[.38,.3,.5],[.54,-1,-.5],[.65,-.3,.5],[.76,-1,-.5],[.84,-.65,.5],[.92,-1,0],[1,-1,0]], 'Heartbeat':[[0,-1,0],[.06,1,-.4],[.2,-1,0],[.26,.4,-.4],[.42,-1,0],[1,-1,0]], 'Jumpy':steps([-.2,.7,-1,.3,1,-.5,.1,-.8]), 'Two hills':[[0,-1,0],[.2,.4,0],[.4,-.6,0],[.7,1,0],[1,-1,0]], 'Creep up':[[0,-1,.8],[1,1,0]]}
+def bend(t,c): k=1+abs(c)*6; return t**k if c>=0 else 1-(1-t)**k
+def path(p,n=1025):
+    """points -> the line the engine follows"""
+    import numpy as np
+    if isinstance(p,str): p=PATHS[p]
+    o=np.empty(n); j=0
+    for i in range(n):
+        x=i/(n-1)
+        while j<len(p)-2 and x>=p[j+1][0]: j+=1
+        a,b=p[j],p[j+1]; w=b[0]-a[0]; o[i]=b[1] if w<1e-6 else a[1]+(b[1]-a[1])*bend(min(1,max(0,(x-a[0])/w)),a[2])
+    return o
 def norm(p,v):
     lo,hi,k=p['lo'],p['hi'],p['kind']
     if hi==lo: return 0
@@ -138,5 +161,5 @@ if __name__=='__main__':
     h+='struct PI_{float lo,hi;int kind;float def;};\n'
     for n,a in (('LI',L),('GI',G)): h+='constexpr PI_ %s[]={%s};\n'%(n,','.join('{%g,%g,%d,%.7g}'%(p['lo'],p['hi'],K[p['kind']],norm(p,p['d'])) for p in a))
     open(here+'/params.h','w').write(h)
-    js='// Made by engine/params.py. Do not edit.\nconst ENGINES=%s;\nconst LAYER_PARAMS=%s;\nconst GLOBAL_PARAMS=%s;\n'%tuple(json.dumps(x,ensure_ascii=False).replace('}, {','},\n {') for x in (ENG,L,G))
+    js='// Made by engine/params.py. Do not edit.\nconst ENGINES=%s;\nconst LAYER_PARAMS=%s;\nconst GLOBAL_PARAMS=%s;\nconst PATHS=%s;\n'%tuple(json.dumps(x,ensure_ascii=False).replace('}, {','},\n {') for x in (ENG,L,G,PATHS))
     open(here+'/../web/params.js','w').write(js); print(len(L),len(G))

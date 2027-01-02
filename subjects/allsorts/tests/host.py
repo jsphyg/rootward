@@ -3,9 +3,9 @@ import ctypes as C, numpy as np, json, os, re, sys
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE+'/../engine'); import params as P
 S=C.CDLL(HERE+'/../build/libsynth.so'); f=C.c_float
 for n,a in dict(s_init=[f],s_set=[C.c_int,f],s_cable=[C.c_int]*4+[f],s_on=[C.c_int,f],s_bend=[f],s_wheel=[f],s_press=[f],s_recset=[C.c_int,f,f]).items(): getattr(S,n).argtypes=a
-for n in 's_mic s_outL s_outR s_pic s_rec s_scope s_src'.split(): getattr(S,n).restype=C.POINTER(f)
+for n in 's_mic s_outL s_outR s_pic s_rec s_scope s_src s_path s_wob'.split(): getattr(S,n).restype=C.POINTER(f)
 LI={p['id']:i for i,p in enumerate(P.L)}; GI={p['id']:i for i,p in enumerate(P.G)}; NG=len(P.G); NL=len(P.L)
-SRC=dict(w1=1,w2=2,w3=3,fenv=4,aenv=5,vel=6,wheel=7,press=8,key=9,rand=10,l1=11,l2=12,l3=13,vib=14)
+SRC=dict(w1=1,w2=2,w3=3,fenv=4,aenv=5,vel=6,wheel=7,press=8,key=9,rand=10,l1=11,l2=12,l3=13,vib=14,w4=15,k1=16,k2=17,k3=18,k4=19)
 def setp(name,v,layer=None):
     p=P.L[LI[name]] if layer is not None else P.G[GI[name]]
     if isinstance(v,str): v=p['opts'].index(v)
@@ -21,7 +21,10 @@ class Synth:
                 for k,v in layers[l].items():
                     if k!='pic': setp(k,v,l)
                 if 'pic' in layers[l]: np.ctypeslib.as_array(S.s_pic(l),(32,64))[:]=layers[l]['pic']
-        for k,v in g.items(): setp(k,v)
+        for k,v in g.items():
+            if k=='names': continue
+            if k.endswith('_pts'): np.ctypeslib.as_array(S.s_path(int(k[1])-1),(1025,))[:]=P.path(v)
+            else: setp(k,v)
         for i in range(16): S.s_cable(i,0,0,0,0)
         for i,(a,l,d,amt) in enumerate(cables): S.s_cable(i,SRC[a],{'fx':4,'all':5}.get(l,l),GI[d] if l=='fx' else LI[d],amt)
         S.s_jump()

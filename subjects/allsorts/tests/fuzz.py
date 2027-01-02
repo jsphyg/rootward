@@ -12,7 +12,7 @@ def job(seed):
             S.s_set(i,r.random())
         for i in range(NG): 
             if P.G[i]['id']=='vol': S.s_set(i,.87)
-        for i in range(12): S.s_cable(i,r.randrange(15),r.choice([0,1,2,3,4,5]),r.randrange(NL),r.uniform(-1,1))
+        for i in range(12): S.s_cable(i,r.randrange(20),r.choice([0,1,2,3,4,5]),r.randrange(NL),r.uniform(-1,1))
         setp('on',1,0); S.s_jump(); ks=[r.randrange(20,110) for _ in range(5)]; mic=np.random.randn(s.sr)*.2
         for k in ks: s.on(k,r.random())
         S.s_wheel(r.random()); S.s_bend(r.uniform(-1,1)); S.s_pedal(r.randrange(2)); x=s.run(.25,mic)
