@@ -6,7 +6,7 @@ K=dict(lin=0,exp=1,int=2,sq=3,cu=4,opt=2)
 def r(id,name,kind,lo,hi,d,unit='',help='',opts=None):
     if kind=='opt': lo,hi=0,len(opts)-1
     return dict(id=id,name=name,kind=kind,lo=lo,hi=hi,d=d,unit=unit,help=help,opts=opts)
-ENG=['Classic','FM','Wavetable','Grains','Harmonics','Physical','Voice']
+ENG=['Classic','FM','Wavetable','Grains','Harmonics','Physical','Voice','Keys']
 WAV=['Saw','Square','Triangle','Sine']
 L=[
  r('on','On','int',0,1,0), r('eng','Sound type','opt',0,0,0,opts=ENG),
@@ -77,6 +77,22 @@ L=[
  r('c_fold','Fold','lin',0,1,0,'%','Bends the tops of the wave back down, again and again.'),
  r('c_w3','Wave C','opt',0,0,0,'','A third wave.',WAV), r('c_l3','C volume','lin',0,1,0,'%','How loud wave C is.'),
  r('c_semi3','C half steps','int',-24,24,-12,'','Moves wave C by piano keys.'),
+ # Keys: organs and electric pianos
+ r('k_mod','Keyboard','opt',0,0,0,'','What kind of keyboard it is.',['Wheel organ','Transistor organ','Tine piano','Reed piano','Clav','Electric grand']),
+ r('k_b1','One octave down','int',0,8,8,'','Pull it down for more. Organ players call this the 16 foot bar.'),
+ r('k_b2','Low fifth','int',0,8,0,'','Pull it down for more. Organ players call this the 5⅓ foot bar.'),
+ r('k_b3','The note itself','int',0,8,8,'','Pull it down for more. Organ players call this the 8 foot bar.'),
+ r('k_b4','One octave up','int',0,8,6,'','Pull it down for more. Organ players call this the 4 foot bar.'),
+ r('k_b5','High fifth','int',0,8,0,'','Pull it down for more. Organ players call this the 2⅔ foot bar.'),
+ r('k_b6','Two octaves up','int',0,8,0,'','Pull it down for more. Organ players call this the 2 foot bar.'),
+ r('k_b7','High third','int',0,8,0,'','Pull it down for more. Organ players call this the 1⅗ foot bar.'),
+ r('k_b8','Higher fifth','int',0,8,0,'','Pull it down for more. Organ players call this the 1⅓ foot bar.'),
+ r('k_b9','Three octaves up','int',0,8,0,'','Pull it down for more. Organ players call this the 1 foot bar.'),
+ r('k_perc','Ping','opt',0,0,0,'','A short ping on the first key you press. Lift every key to hear it again.',['Off','An octave up','A high fifth']),
+ r('k_pd','Ping fade','exp',.05,2,.3,'s','How fast the ping dies.'), r('k_click','Key click','lin',0,1,.35,'%','The small crackle as a key goes down.'),
+ r('k_worn','Worn wheels','lin',0,1,.2,'%','Neighbor notes leak through, as in an old machine.'),
+ r('k_tone','Tone','lin',0,1,.5,'%','Left is round, right is bright.'), r('k_bark','Bark','lin',0,1,.4,'%','Hard notes growl. Play harder for more.'),
+ r('k_hard','Hammer','lin',0,1,.5,'%','A soft or a hard hammer.'), r('k_ring','Ring time','exp',.2,30,8,'s','How long a held note rings.'),
 ]
 SH=['Smooth','Triangle','Ramp','On / off','Random steps','Random glide']
 DIV=['1/32','1/16 triplet','1/16','1/8 triplet','1/8','1/8 dotted','1/4','1/4 dotted','1/2','1 bar']
@@ -100,6 +116,11 @@ G+=[ r('mode','Play','opt',0,0,0,'','Chords, or one note at a time.',['Chords','
  r('dl_mix','Echo','lin',0,1,0,'%','How loud the repeats are.'), r('dl_div','Echo time','opt',0,0,5,'','Follows the tempo.',DIV[:9]), r('dl_fb','Repeats','lin',0,.95,.4,'%',''), r('dl_tone','Echo tone','lin',0,1,.5,'%','Darker repeats sound further away.'),
  r('rv_mix','Space','lin',0,1,.15,'%','How much room you hear.'), r('rv_size','Room size','lin',0,1,.5,'%',''), r('rv_tone','Room tone','lin',0,1,.5,'%',''),
  r('eq_lo','Bass','lin',-12,12,0,'db',''), r('eq_hi','Treble','lin',-12,12,0,'db',''),
+ # added Jan 2, always at the end
+ r('rs_amt','Spinning speaker','lin',0,1,0,'%','A speaker that turns inside its box. Made for organs.'), r('rs_spd','Spin','opt',0,0,1,'','It takes a moment to speed up, like a real one.',['Stopped','Slow','Fast']),
+ r('en_amt','Ensemble','lin',0,1,0,'%','Turns one player into a whole section. Made for strings.'),
+ r('tr_amt','Tremble','lin',0,1,0,'%','Louder and softer, over and over.'), r('tr_rate','Tremble speed','exp',.3,14,5,'hz',''), r('tr_wid','Side to side','lin',0,1,0,'%','Left, it trembles in place. Right, it swings between your ears.'),
+ r('sp_amt','Spring','lin',0,1,0,'%','A metal spring in a box, as in old guitar amps. Boingy.'),
 ]
 def norm(p,v):
     lo,hi,k=p['lo'],p['hi'],p['kind']

@@ -10,17 +10,17 @@ const School = (() => {
   const label = i => { const p = info(i); return p.opts ? p.opts[toReal(p, S.x[i])] : toReal(p, S.x[i]); };
   const sounding = () => held.size > 0 || voices > 0;
   function fresh() { // what has happened since the lesson began
-    const Q = {heard: new Set(), since: new Set(), played: 0, soft: 1, hard: 0, clicks: {}, seenM: new Map(), rng: new Map(), all: new Map(), rngLoad: new Map(), t: 0, both: false, drawn: false, rec0: rec, pic0: null};
+    const Q = {heard: new Set(), since: new Set(), played: 0, soft: 1, hard: 0, clicks: {}, seenM: new Map(), rng: new Map(), all: new Map(), rngLoad: new Map(), bar: new Map(), t: 0, both: false, drawn: false, rec0: rec, pic0: null};
     return Object.defineProperties(Q, Object.getOwnPropertyDescriptors({
       v: (id, l) => { const i = l == null ? par(id) : at(l, id); return toReal(info(i), S.x[i]); }, g: id => toReal(info(GI[id]), S.x[GI[id]]), x: id => S.x[par(id)], opt: id => label(par(id)),
-      seen: id => Q.seenM.get(par(id)) || new Set(), range: id => wide(Q.rng, id), moved: id => wide(Q.all, id), sinceLoad: id => wide(Q.rngLoad, id), did: k => Q.clicks[k] || 0,
+      seen: id => Q.seenM.get(par(id)) || new Set(), range: id => wide(Q.rng, id), moved: id => wide(Q.all, id), movedWhile: id => wide(Q.bar, id), sinceLoad: id => wide(Q.rngLoad, id), did: k => Q.clicks[k] || 0,
       cable: (s, d) => S.k.find(c => c[0] === SRCID[s] && c[3] !== 0 && (c[1] === 4 ? GP[c[2]].id : LP[c[2]].id) === d), linked: id => Object.values(cc).includes(id),
       get hold() { return held.size ? now() - Q.t : 0; }, get holding() { return held.size; }, get playing() { return sounding(); }, get name() { return S.name; }, get mine() { return S.mine && Q.clicks.save > 0; }, get folder() { return S.mine && S.cat.split('/').length > 1; }, get wheel() { return +$('#wheel').value; }, get bend() { return Math.max(Q.bent || 0, +$('#bend').value); }, get rec() { return rec && rec !== Q.rec0; }, get mic() { return !!synth.mic; }}));
   }
   const wide = (m, id) => { const r = m.get(par(id)); return r ? r[1] - r[0] : 0; };
   const widen = (m, i, x) => { const r = m.get(i); if (!r) m.set(i, [x, x]); else { r[0] = Math.min(r[0], x); r[1] = Math.max(r[1], x); } };
   function watch() { if (!X || solved || M) return; const on = sounding();
-    for (const w of X.want) { const i = par(w); if (i < 0) continue; widen(L.all, i, S.x[i]); if (on) { widen(L.rng, i, S.x[i]); widen(L.rngLoad, i, S.x[i]); if (info(i).opts && L.played) { if (!L.seenM.has(i)) L.seenM.set(i, new Set()); L.seenM.get(i).add(label(i)); } } }
+    if (on && X.id === 'ke1') for (let j = 1; j < 10; j++) { const i = par('k_b' + j); widen(L.bar, i, S.x[i]); } for (const w of X.want) { const i = par(w); if (i < 0) continue; widen(L.all, i, S.x[i]); if (on) { widen(L.rng, i, S.x[i]); widen(L.rngLoad, i, S.x[i]); if (info(i).opts && L.played) { if (!L.seenM.has(i)) L.seenM.set(i, new Set()); L.seenM.get(i).add(label(i)); } } }
     L.bent = Math.max(L.bent || 0, +$('#bend').value); if (held.size > 1) L.both = true; if (L.pic0 && S.p[X.sel || 0] !== L.pic0 && S.p[X.sel || 0]) L.drawn = true; if (X.ok(L)) win(); }
   function win() { solved = true; note = ''; done.add(X.id); store.set('learned', [...done]); say_(); point(); }
 
